@@ -225,12 +225,14 @@ theorem x24cert_of_params (pr : X24Params) (hpOK : paramsOK pr) (k : Fin 7 → �
           = ((k i : ℤ) : ℝ) / ((pr.D : ℕ) : ℝ) := by
           simp only [rowLo]
           rw [if_neg hi0, rowK_rowOfParams pr k hi0]
+          rfl
         rw [hlo]
         exact hf1
       · have hhi : rowHi (rowOfParams pr k) i
           = (((k i : ℤ) + 1 : ℤ) : ℝ) / ((pr.D : ℕ) : ℝ) := by
           simp only [rowHi]
           rw [if_neg hi0, rowK_rowOfParams pr k hi0]
+          rfl
         rw [hhi]
         exact hf2
   exact x24row_cert (rowOfParams pr k) hrow hbox'
