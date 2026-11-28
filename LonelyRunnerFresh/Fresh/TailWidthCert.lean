@@ -84,7 +84,7 @@ theorem widthLeafOK_sound {copies cap den : Nat} (hcap1 : 1 ≤ cap) (hden : 0 <
       exact absurd hlow' (by linarith)
     · simp only [Bool.and_eq_true] at h
       obtain ⟨hc, hw⟩ := h
-      have hcw : windowCheck (decodeCell box (k - 2)) = true := by
+      have hcw : windowCheck (decodeCellW copies cap box (k - 2)) = true := by
         have h' := hc
         simp only [slowCheck, Bool.and_eq_true] at h'
         exact h'.1
@@ -103,7 +103,7 @@ theorem widthLeafOK_sound {copies cap den : Nat} (hcap1 : 1 ≤ cap) (hden : 0 <
         · rw [if_neg hic, Nat.cast_min]
           exact le_min (scaled_le_cap ordered hcap i) (hbox i).2
       obtain ⟨hW, hcl⟩ := slow_sound hc hwork pin
-      exact ⟨time (decodeCell box (k - 2)).lo, time (decodeCell box (k - 2)).hi, hW,
+      exact ⟨time (decodeCellW copies cap box (k - 2)).lo, time (decodeCellW copies cap box (k - 2)).hi, hW,
         width_of_checked_cell hden hw hcw, hcl⟩
 
 /-- **Splits compose** [L]: the two halves of a split box carry `WidthOK`. -/
@@ -145,6 +145,38 @@ theorem checkWCode_sound {copies cap den : Nat} (hcap1 : 1 ≤ cap) (hden : 0 < 
       exact widthLeafOK_sound hcap1 hden hbox pin ordered fixed hcap h
     · simp only [Bool.and_eq_true] at h
       exact widthOK_split (ih _ _ h.1) (ih _ _ h.2)
+
+/-- **Halving along a path** [L]: the `boxAt_split` composition for `WidthOK`, used to
+assemble a large root from separately kernel-checked subtrees. -/
+theorem boxAtW_split {copies cap den : Nat} {b : Box} (p : List Bool)
+    (hl : WidthOK copies cap den (boxAt b (p ++ [false])))
+    (hr : WidthOK copies cap den (boxAt b (p ++ [true]))) :
+    WidthOK copies cap den (boxAt b p) := by
+  rw [boxAt_append] at hl hr
+  exact widthOK_split hl hr
+
+/-- Specializations of `checkWCode_sound` for the four checks, with the two side
+conditions discharged here so that the generated slice files' subtree leaves are
+plain term applications. -/
+theorem checkCode_sound_cap17 :
+    ∀ (d : Nat) (box : Box) (code : Nat), checkWCode 0 17 25 d box code = true →
+      WidthOK 0 17 25 box :=
+  checkWCode_sound (by decide) (by decide)
+
+theorem checkCode_sound_cap51 :
+    ∀ (d : Nat) (box : Box) (code : Nat), checkWCode 0 51 64 d box code = true →
+      WidthOK 0 51 64 box :=
+  checkWCode_sound (by decide) (by decide)
+
+theorem checkCode_sound_twofast :
+    ∀ (d : Nat) (box : Box) (code : Nat), checkWCode 1 17 10 d box code = true →
+      WidthOK 1 17 10 box :=
+  checkWCode_sound (by decide) (by decide)
+
+theorem checkCode_sound_threefast :
+    ∀ (d : Nat) (box : Box) (code : Nat), checkWCode 2 17 6 d box code = true →
+      WidthOK 2 17 6 box :=
+  checkWCode_sound (by decide) (by decide)
 
 /-! ## Slices: checking the codes in separate kernel declarations -/
 
@@ -236,6 +268,7 @@ theorem bandClearPoint_of_retained_cell {den : Nat} {g : Fin 7 → ℝ} {L U : �
 #print axioms widthLeafOK_sound
 #print axioms widthOK_split
 #print axioms checkWCode_sound
+#print axioms boxAtW_split
 #print axioms wseg_of_chunk
 #print axioms wseg_join
 #print axioms wslice_of_seg

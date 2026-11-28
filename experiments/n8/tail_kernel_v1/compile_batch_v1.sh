@@ -1,13 +1,15 @@
 #!/bin/zsh
 # Sequential compiler for the TailW data/slice/kernel files (E984).
-# ONE lean process at a time, per the contended-machine discipline.
-# Usage: compile_batch_v1.sh <jobfile>
-# Each jobfile line: <path-relative-to-Fresh-root>   (compiled to build/<path>.olean)
-# rc, seconds and a scan of the output are appended to the TSV named by $2 (default: build_tailw_v1.tsv).
+# ONE lean process at a time across ALL batches, via a shlock global lock,
+# per the contended-machine discipline.
+# Usage: compile_batch_v1.sh <jobfile> [tsv]
 set -u
 FRESH="/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh"
 JOBFILE="$1"
 TSV="${2:-/Users/trentpalelei/Desktop/Math Ex/experiments/n8/tail_kernel_v1/build_tailw_v1.tsv}"
+LOCK=/tmp/tailw_lean_v1.lock
+until shlock -f "$LOCK" -p $$; do sleep 20; done
+trap 'rm -f "$LOCK"' EXIT
 cd "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner" || exit 1
 LP_RAW=$(lake env printenv LEAN_PATH)
 LP="$FRESH/build:$(echo "$LP_RAW" | tr ':' '\n' | grep -v 'LonelyRunner/.lake/build/lib/lean' | tr '\n' ':')"

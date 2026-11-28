@@ -34,7 +34,7 @@ WHICH = {
     "threefast": (2, 17, 6),
 }
 
-MAX_LEAVES = 3600
+MAX_LEAVES = int(os.environ.get("MAX_LEAVES", "3600"))
 MAX_ROOTS = 1500
 MAX_ROOTS_TRIVIAL = 6000
 MEMO_CAP = 4_000_000
@@ -210,6 +210,29 @@ def code_leaves(code):
     return code_leaves(left) + code_leaves(right)
 
 
+CUT_LEAVES = int(os.environ.get("CUT_LEAVES", "3200"))
+
+
+def cut_root(copies, cap, den, box, path, depth, out):
+    """Cut an oversized root tree into subtree files of at most CUT_LEAVES leaves.
+
+    out gathers (path, code) leaf entries; the returned value is a nested
+    cut tree: ("leaf",) at emitted subtrees, ("split", l, r) at cut points.
+    """
+    code = emit(copies, cap, den, box, depth)
+    if code is None:
+        raise RuntimeError("coverWith failed inside a cut root")
+    if code_leaves(code) <= CUT_LEAVES:
+        out.append((list(path), code))
+        return "leaf"
+    if depth == 0:
+        raise RuntimeError("cut reached depth 0")
+    i = widest(box)
+    l = cut_root(copies, cap, den, left(box, i), path + [False], depth - 1, out)
+    r = cut_root(copies, cap, den, right(box, i), path + [True], depth - 1, out)
+    return ("split", l, r)
+
+
 def root_tuples(a):
     ts = []
     for b in range(a, 27):
@@ -234,13 +257,24 @@ def main():
             fails.append((A, B, C, D, E))
         codes.append(code)
     dt = time.time() - t0
-    chunks = []
+    # partition into regular chunks and cut entries for oversized roots
+    units = []  # ("chunk", start, count) or ("cut", start, roottuple, cuttree, files)
     i = 0
     while i < len(ts):
+        if codes[i] is None:
+            i += 1
+            continue
+        lv = code_leaves(codes[i])
+        if lv > MAX_LEAVES:
+            out = []
+            tree = cut_root(copies, cap, den, root_box(*ts[i]), [], 32, out)
+            units.append(("cut", i, ts[i], tree, out))
+            i += 1
+            continue
         j = i
         leaves = 0
         while j < len(ts):
-            if codes[j] is None:
+            if codes[j] is None or code_leaves(codes[j]) > MAX_LEAVES:
                 break
             leaves += code_leaves(codes[j])
             n_roots = j - i + 1
@@ -249,39 +283,64 @@ def main():
                (not all_leaves and (n_roots >= MAX_ROOTS or leaves >= MAX_LEAVES)):
                 break
             j += 1
-        chunks.append((i, j - i))
+        units.append(("chunk", i, j - i))
         i = j
     prefix = which
     manifest = {
         "which": which, "copies": copies, "cap": cap, "den": den, "a": a,
         "roots": len(ts), "seconds": round(dt, 1), "fails": fails,
         "total_leaves": sum(code_leaves(c) for c in codes if c is not None),
+        "cuts": 0,
         "chunks": [],
     }
-    for idx, (start, count) in enumerate(chunks):
-        cs = codes[start:start + count]
-        if any(c is None for c in cs):
+    chunk_idx = 0
+    cut_idx = 0
+    for u in units:
+        if u[0] == "chunk":
+            _, start, count = u
+            cs = codes[start:start + count]
+            thm = f"{prefix}_s{a:02d}c{chunk_idx:04d}"
+            fname = f"S{a:02d}C{chunk_idx:04d}.lean"
+            chunk_idx += 1
+            body = ", ".join(hex(c) for c in cs)
+            with open(os.path.join(outdir, fname), "w") as f:
+                f.write("import Fresh.TailWidthCertCode\n\n"
+                        "namespace Fresh.TailWidthCert.TailW." + prefix + "\n"
+                        "open Fresh.TailStrip49 Fresh.TailStrip49Cert Fresh.TailWidthCert\n"
+                        "set_option maxRecDepth 100000\n"
+                        "set_option maxHeartbeats 0\n\n"
+                        f"theorem {thm} : wChunkOK {copies} {cap} {den} {a} {start} "
+                        f"[{body}] = true := by decide +kernel\n\n"
+                        f"end Fresh.TailWidthCert.TailW.{prefix}\n")
             manifest["chunks"].append({"start": start, "count": count,
-                                       "file": None, "thm": None})
-            continue
-        thm = f"{prefix}_s{a:02d}c{idx:04d}"
-        fname = f"S{a:02d}C{idx:04d}.lean"
-        body = ", ".join(hex(c) for c in cs)
-        with open(os.path.join(outdir, fname), "w") as f:
-            f.write("import Fresh.TailWidthCertCode\n\n"
-                    "namespace Fresh.TailWidthCert.TailW." + prefix + "\n"
-                    "open Fresh.TailStrip49 Fresh.TailWidthCert\n"
-                    "set_option maxRecDepth 100000\n"
-                    "set_option maxHeartbeats 0\n\n"
-                    f"theorem {thm} : wChunkOK {copies} {cap} {den} {a} {start} "
-                    f"[{body}] = true := by decide +kernel\n\n"
-                    f"end Fresh.TailWidthCert.TailW.{prefix}\n")
-        manifest["chunks"].append({"start": start, "count": count,
-                                   "file": fname, "thm": thm})
+                                       "file": fname, "thm": thm})
+        else:
+            _, start, t, tree, out = u
+            files = []
+            for k, (path, code) in enumerate(out):
+                thm = f"{prefix}_s{a:02d}r{start:05d}p{k:03d}"
+                fname = f"S{a:02d}R{start:05d}P{k:03d}.lean"
+                plit = "[" + ", ".join("true" if x else "false" for x in path) + "]"
+                with open(os.path.join(outdir, fname), "w") as f:
+                    f.write("import Fresh.TailWidthCertCode\n\n"
+                            "namespace Fresh.TailWidthCert.TailW." + prefix + "\n"
+                            "open Fresh.TailStrip49 Fresh.TailStrip49Cert Fresh.TailWidthCert\n"
+                            "set_option maxRecDepth 100000\n"
+                            "set_option maxHeartbeats 0\n\n"
+                            f"theorem {thm} : checkWCode {copies} {cap} {den} 40 "
+                            f"(boxAt (rootOf ({t[0]}, {t[1]}, {t[2]}, {t[3]}, {t[4]})) "
+                            f"{plit}) {hex(code)} = true := by decide +kernel\n\n"
+                            f"end Fresh.TailWidthCert.TailW.{prefix}\n")
+                files.append({"idx": k, "path": path, "code": code,
+                              "file": fname, "thm": thm})
+            manifest["chunks"].append({"start": start, "count": 1, "kind": "cut",
+                                       "root": list(t), "cut": tree, "files": files})
+            manifest["cuts"] += 1
+            cut_idx += 1
     with open(os.path.join(outdir, f"manifest_{which}_{a:02d}.json"), "w") as f:
         json.dump(manifest, f)
     print(f"{which} slice {a}: {len(ts)} roots, {manifest['total_leaves']} leaves, "
-          f"{len(fails)} fails, {len(chunks)} chunks, {dt:.1f}s", flush=True)
+          f"{len(fails)} fails, {chunk_idx} chunks, {cut_idx} cuts, {dt:.1f}s", flush=True)
 
 
 if __name__ == "__main__":
