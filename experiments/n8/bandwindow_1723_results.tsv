@@ -1,0 +1,5 @@
+BandWindow1723Data.lean	FAIL	8.3	4.6	exit 1; Fresh/BandWindow1723Data.lean:66:4: error: mod_cast has type; Fresh/BandWindow1723Data.lean:70:4: error: mod_cast has type; Fresh/BandWindow1723Data.lean:91:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+BandWindow1723Data.lean	FAIL	8.6	5.1	exit 1; Fresh/BandWindow1723Data.lean:66:4: error: linarith failed to find a contradiction; Fresh/BandWindow1723Data.lean:70:4: error: linarith failed to find a contradiction
+BandWindow1723Data.lean	PASS	10.6	5.9	1/1 axioms all in {propext, Classical.choice, Quot.sound}
+BandWindow1723_0.lean	FAIL	11.2	20.7	exit 1; Fresh/BandWindow1723_0.lean:1084:4: error: maximum number of errors (100; from option `maxErrors`) reached, exiting
+BandWindow1723_0.lean	PASS	68.4	110.5	2/2 axioms all in {propext, Classical.choice, Quot.sound}
