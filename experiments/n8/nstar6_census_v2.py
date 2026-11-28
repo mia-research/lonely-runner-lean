@@ -136,7 +136,7 @@ def certify(cell, G=5, cap=None):
         b, c = a + d1_, a + d1_ + e
         for (t0, t1, ms, ri) in win_pieces4(a, b, c):
             pc = piece_conditions(t0, t1, ms)
-            if any(all(holds(cn, v) for cn in pc) for v in allpts): continue
+            if pc in cand: continue
             cand.append(pc)
     # dedupe pieces by conditions signature
     seen = set(); uniq = []
