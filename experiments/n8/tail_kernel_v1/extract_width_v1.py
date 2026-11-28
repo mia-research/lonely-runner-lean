@@ -23,6 +23,7 @@ Usage: python3 extract_width_v1.py <which> <a> <outdir>
 """
 
 import sys, os, json, time
+sys.set_int_max_str_digits(0)  # subtree codes exceed the 4300-digit default
 
 SCALE = 8388608
 MAX_TOP = 51 * SCALE

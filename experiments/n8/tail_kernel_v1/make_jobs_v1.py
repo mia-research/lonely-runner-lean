@@ -31,10 +31,21 @@ def main():
         if not slices_only:
             for c in m["chunks"]:
                 lines.append(f"Fresh/TailW/{which}/{c['file']}")
-        lines.append(f"Fresh/TailW/{which}/Slice{a:02d}.lean")
+        sl = f"Fresh/TailW/{which}/Slice{a:02d}.lean"
+        lines.append(sl)
+    kept = []
+    skipped = 0
+    for rel in lines:
+        olean = os.path.join(FRESH, "build", rel[:-5] + ".olean")
+        src = os.path.join(FRESH, rel)
+        if os.path.exists(olean) and os.path.getmtime(olean) > os.path.getmtime(src):
+            skipped += 1
+            continue
+        kept.append(rel)
     with open(out, "w") as f:
-        f.write("\n".join(lines) + "\n")
-    print(f"{which}: {len(lines)} jobs -> {out}; missing slices: {missing}")
+        f.write("\n".join(kept) + "\n")
+    print(f"{which}: {len(kept)} jobs ({skipped} up-to-date skipped) -> {out}; "
+          f"missing slices: {missing}")
     if missing:
         sys.exit(1)
 
