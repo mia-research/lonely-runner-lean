@@ -134,10 +134,11 @@ def certify(cell, G=5, cap=None):
     allpts = list(grids)
     for (a, d1_, e) in allpts:
         b, c = a + d1_, a + d1_ + e
+        if any(all(holds(cn, (a, d1_, e)) for cn in pc) for pc in cand): continue
         for (t0, t1, ms, ri) in win_pieces4(a, b, c):
             pc = piece_conditions(t0, t1, ms)
-            if pc in cand: continue
             cand.append(pc)
+            break
     # dedupe pieces by conditions signature
     seen = set(); uniq = []
     for pc in cand:
