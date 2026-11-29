@@ -1,0 +1,5 @@
+45_47: leaves 6, certified 6, failed 0 {'verify': 0, 'piece re-search': 0, 'caps': 0, 'budget': 0, 'cover': 0}, pieces 6, signatures 1, 0s
+43_45: leaves 30, certified 30, failed 0 {'verify': 0, 'piece re-search': 0, 'caps': 0, 'budget': 0, 'cover': 0}, pieces 64, signatures 17, 6s
+47_49: leaves 285, certified 285, failed 0 {'verify': 0, 'piece re-search': 0, 'caps': 0, 'budget': 0, 'cover': 0}, pieces 491, signatures 139, 49s
+47_49_D64: leaves 1, certified 1, failed 0 {'verify': 0, 'piece re-search': 0, 'caps': 0, 'budget': 0, 'cover': 0}, pieces 2, signatures 2, 0s
+TOTAL: leaves 322, certified 322, failed 0, pieces 563, signatures 159
