@@ -1,0 +1,6 @@
+29_31: leaves 966, certified 966, failed 0 {'piece re-search': 0, 'cover': 0, 'budget': 0, 'verify': 0, 'caps': 0}, pieces 2051, signatures 326, 288s
+31_33: leaves 1377, certified 1377, failed 0 {'piece re-search': 0, 'cover': 0, 'budget': 0, 'verify': 0, 'caps': 0}, pieces 3001, signatures 487, 458s
+33_35: leaves 1134, certified 1134, failed 0 {'piece re-search': 0, 'cover': 0, 'budget': 0, 'verify': 0, 'caps': 0}, pieces 2405, signatures 388, 395s
+35_37_window: leaves 377, certified 143, failed 234 {'piece re-search': 0, 'cover': 0, 'budget': 0, 'verify': 0, 'caps': 234}, pieces 261, signatures 24, 628s
+39_41: leaves 340, certified 340, failed 0 {'piece re-search': 0, 'cover': 0, 'budget': 0, 'verify': 0, 'caps': 0}, pieces 677, signatures 79, 24s
+TOTAL: leaves 4194, certified 3960, failed 234, pieces 8395, signatures 1304
