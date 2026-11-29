@@ -1,0 +1,11 @@
+E984 source audit (audit_sources_v1.py), 2026-11-29:
+files scanned: 2189 (TailWidthCertCode, TailWidthCert, TailSlowWidthKernel,
+TailTwoFastKernel, all TailW data + slice files present at scan time).
+Comment-stripped banned-token matches: 24 — every one is the token `axiom`
+inside a `#print axioms ...` gate command (the required per-theorem footprint
+lines) in TailWidthCert.lean / TailSlowWidthKernel.lean / TailTwoFastKernel.lean.
+The single raw `native_decide` hits are in doc comments (TailWidthCertCode.lean's
+header describes WHAT is being replaced; TailSlowWidthKernel.lean's header says
+"without the compiler-trust pathway ... `native_decide`").
+Comment-stripped: 0 sorry, 0 native_decide, 0 unsafe, 0 implemented_by,
+0 extern, 0 axiom DECLARATIONS in the new sources.
