@@ -1,0 +1,1 @@
+{"which": "threefast", "copies": 2, "cap": 17, "den": 6, "a": 15, "roots": 1365, "seconds": 0.0, "fails": [], "total_leaves": 1365, "chunks": [{"start": 0, "count": 1365, "file": "S15C0000.lean", "thm": "threefast_s15c0000"}]}

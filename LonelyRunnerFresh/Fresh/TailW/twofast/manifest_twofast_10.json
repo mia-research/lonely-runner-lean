@@ -1,0 +1,1 @@
+{"which": "twofast", "copies": 1, "cap": 17, "den": 10, "a": 10, "roots": 4845, "seconds": 0.0, "fails": [], "total_leaves": 4845, "chunks": [{"start": 0, "count": 4845, "file": "S10C0000.lean", "thm": "twofast_s10c0000"}]}

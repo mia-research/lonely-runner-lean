@@ -1,0 +1,1 @@
+{"which": "cap17", "copies": 0, "cap": 17, "den": 25, "a": 19, "roots": 330, "seconds": 0.0, "fails": [], "total_leaves": 330, "chunks": [{"start": 0, "count": 330, "file": "S19C0000.lean", "thm": "cap17_s19c0000"}]}

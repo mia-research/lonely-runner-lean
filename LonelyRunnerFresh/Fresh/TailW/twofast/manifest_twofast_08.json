@@ -1,0 +1,1 @@
+{"which": "twofast", "copies": 1, "cap": 17, "den": 10, "a": 8, "roots": 7315, "seconds": 0.0, "fails": [], "total_leaves": 7315, "cuts": 0, "chunks": [{"start": 0, "count": 5999, "file": "S08C0000.lean", "thm": "twofast_s08c0000"}, {"start": 5999, "count": 1316, "file": "S08C0001.lean", "thm": "twofast_s08c0001"}]}

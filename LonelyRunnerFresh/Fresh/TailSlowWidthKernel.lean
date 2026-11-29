@@ -102,7 +102,7 @@ theorem bandClearPoint_of_slow_cap17_kernel {g : Fin 7 → ℝ}
     (pin : g 0 = 1) (ordered : Monotone g) (hslow : g 5 ≤ 17) (hfast : 50 ≤ g 6) :
     Fresh.BandNoCarve.BandClearPoint g := by
   obtain ⟨L, U, hW, hwid, hcl⟩ := widthCells_of_slices (by decide) (by decide)
-    (by decide) allSlicesCap17 g pin ordered (fun i hi => Nat.not_lt_zero _ hi) hslow
+    (by decide) allSlicesCap17 g pin ordered (fun i hi => False.elim hi) hslow
   exact bandClearPoint_of_retained_cell (by decide) hW hwid hcl
     (by exact_mod_cast hfast)
 
@@ -113,7 +113,7 @@ theorem bandClearPoint_of_slow_cap51_kernel {g : Fin 7 → ℝ}
     (pin : g 0 = 1) (ordered : Monotone g) (hslow : g 5 ≤ 51) (hfast : 128 ≤ g 6) :
     Fresh.BandNoCarve.BandClearPoint g := by
   obtain ⟨L, U, hW, hwid, hcl⟩ := widthCells_of_slices (by decide) (by decide)
-    (by decide) allSlicesCap51 g pin ordered (fun i hi => Nat.not_lt_zero _ hi) hslow
+    (by decide) allSlicesCap51 g pin ordered (fun i hi => False.elim hi) hslow
   exact bandClearPoint_of_retained_cell (by decide) hW hwid hcl
     (by exact_mod_cast hfast)
 
