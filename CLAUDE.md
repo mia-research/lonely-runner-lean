@@ -23,6 +23,12 @@ In this project specifically:
 
 ---
 
+## READ EVERY TURN (n=8 work)
+
+**`docs/n8/RULES_n8_v5.md` is read before every reply on Order 8**, including after compaction, and each reply opens with its one-line `Rules:` check. It outranks memory notes and earlier documents where they differ. If it is not in context, read it first. Every Order 8 reply draft, subagent brief and log entry goes through the **`rules-auditor`** agent before it is sent (draft only; it returns verbatim quotes with rule numbers, or CLEAN).
+
+---
+
 ## 0. Tooling: Claude Code only
 
 **No local LLM agents.** Qwen, DeepSeek, Gemma, and Codex subagent scripts
@@ -63,6 +69,7 @@ needs an independent eye.
 | **Promoting any consolidated / handover / master / summary document** — **mandatory, before promotion** | **`compile-diff`** |
 | **ECC work only** (`btc_puzzle_investigation/`, `secp256k1_arithmetic/`): **before running any leakage test, sweep, scan, or anomaly drill** — **mandatory, pre-registration**. Not for LRC or any other work (owner: *"you don't need prereg, that was just for the ECC work"*, 2026-09-24; *"prereg is only for ecc work"*, 2026-09-26) | **`experiment-designer`** |
 | **Writing or revising any `feedback_*` / `project_*` memory** — **mandatory** | **`memory-drafter`** |
+| **Any Order 8 (n=8) reply, subagent brief or log entry** — **mandatory, before sending** | **`rules-auditor`** (checks the draft against `docs/n8/RULES_n8_v5.md`) |
 
 Trust-but-verify: a subagent's summary is what it intended to do, not always
 what it did. After a subagent writes or edits, spot-check the diff.
@@ -211,6 +218,8 @@ separate times a "hard/research-grade" obstacle dissolved the moment the paper's
 own treatment was read (e.g. (1,±2) → BHK Cases 5.2.9/5.2.11, a plain pigeonhole).
 De-risk scripts and structural sweeps come AFTER the source, and only for the
 gaps the source genuinely glosses — not as the first move.
+
+**Exceptions are understood, always** (owner 2026-11-01, all work). Every exception, counterexample and outlier gets (i) its distinguishing feature, (ii) what forces it, (iii) same or different mechanism, each with an artifact; otherwise it is marked *not understood* and is the next step, before any new run or sweep. A count of exceptions is not an understanding of them. Order 8: `RULES_n8_v5.md` rule 22.
 
 **No editorializing — state facts, not difficulty verdicts.** Do not label steps
 "research-grade", "hardest piece", "biggest chunk", "huge", "great news", or rank

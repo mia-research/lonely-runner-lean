@@ -22,8 +22,10 @@ Usage: python3 extract_width_v1.py <which> <a> <outdir>
    which in {cap17, cap51, twofast, threefast}
 """
 
-import sys, os, json, time
+import sys, os, json, time, gc
 sys.set_int_max_str_digits(0)  # subtree codes exceed the 4300-digit default
+gc.disable()  # the memo dict is acyclic; refcounting suffices, and the
+              # cyclic collector's scans over millions of entries dominate
 
 SCALE = 8388608
 MAX_TOP = 51 * SCALE

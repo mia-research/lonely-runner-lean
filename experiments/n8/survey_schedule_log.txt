@@ -8,3 +8,10 @@
 BANDS 125-129 DONE
 [2026-11-20 ~05:00] [127,129) COMPLETE 0 leaves (606,921,952 roots / 902,526,300 nodes). Frontier [25,129). Launching [129,131)+[131,133).
 BANDS 129-133 DONE
+[2026-11-20 mid] [129,133) COMPLETE 0 leaves (banked E879). Launching [133,135)+[135,137).
+[2026-11-20 late] schedule-fire (stale bands long done). Checking [133,137); launching [137,139)+[139,141).
+[2026-11-21] schedule-fire (stale). Chaining [141,143)+[143,145).
+BANDS 133-137 DONE
+BANDS 137-141 DONE
+BANDS 141-145 DONE
+[2026-11-21] chaining [145,147)+[147,149).

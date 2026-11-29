@@ -38,6 +38,7 @@ def main():
     pieces = sys.argv[1]
     cidx = int(sys.argv[2]); nchunks = int(sys.argv[3])
     outdir = sys.argv[4]
+    name = sys.argv[5] if len(sys.argv) > 5 else 'S%02d' % cidx
     # load roots
     roots = []
     for line in open(pieces):
@@ -91,7 +92,6 @@ def main():
     P('coverage: params-range/root-box intersections failing:', nbad, '(must be 0)')
 
     # ---------- emit ----------
-    name = 'S%02d' % cidx
     L = []
     w = L.append
     w('import Fresh.X24ParamsCore')

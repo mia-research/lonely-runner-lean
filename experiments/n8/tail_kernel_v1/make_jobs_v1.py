@@ -8,6 +8,7 @@ Usage: python3 make_jobs_v1.py <which> <jobfile> [--slices-only]
 """
 
 import json, os, sys
+sys.set_int_max_str_digits(0)  # subtree codes exceed the 4300-digit default
 
 FRESH = "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh"
 
@@ -25,12 +26,17 @@ def main():
             missing.append(a)
             continue
         m = json.load(open(mp))
-        if m["fails"] or any(c["file"] is None for c in m["chunks"]):
+        if m["fails"] or any(c.get("file") is None and c.get("kind") != "cut"
+                             for c in m["chunks"]):
             missing.append(a)
             continue
         if not slices_only:
             for c in m["chunks"]:
-                lines.append(f"Fresh/TailW/{which}/{c['file']}")
+                if c.get("kind") == "cut":
+                    for f in c["files"]:
+                        lines.append(f"Fresh/TailW/{which}/{f['file']}")
+                else:
+                    lines.append(f"Fresh/TailW/{which}/{c['file']}")
         sl = f"Fresh/TailW/{which}/Slice{a:02d}.lean"
         lines.append(sl)
     kept = []

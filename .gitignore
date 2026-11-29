@@ -37,3 +37,6 @@ btc_puzzle_investigation/_decomp_cache_*.pkl
 btc_puzzle_investigation/scripts/session_*/p*_feats.npz
 # local ledger backups
 btc_puzzle_investigation/.CLAIMS.md.bak_*
+
+# Lean build output (35 GB in history; keep out of git)
+LonelyRunnerFresh/build/

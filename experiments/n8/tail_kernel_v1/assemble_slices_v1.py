@@ -11,6 +11,7 @@ Usage: python3 assemble_slices_v1.py <which>
 """
 
 import json, os, sys
+sys.set_int_max_str_digits(0)  # subtree codes exceed the 4300-digit default
 
 FRESH = "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh"
 
