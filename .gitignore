@@ -40,3 +40,4 @@ btc_puzzle_investigation/.CLAIMS.md.bak_*
 
 # Lean build output (35 GB in history; keep out of git)
 LonelyRunnerFresh/build/
+experiments/n8/bandwin4143_41_43_d1_v1.jsonl
