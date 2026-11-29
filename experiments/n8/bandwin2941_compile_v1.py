@@ -178,16 +178,8 @@ def main():
         for m, (leaf, qs) in enumerate(part):
             A(f"  · exact wleaf2941_{r}_{leaf} g h{m}")
         A("")
-        A("set_option maxRecDepth 800000 in")
-        A("/-- The chunk totality in `Fresh.BandComp`'s h2941 slot form")
-        A("(`BandCertData5T` is `BandWindowType`'s second disjunct). -/")
-        A(f"theorem wchunk2941_{r}_{c}_total (g : Fin 7 → ℝ)")
-        A(f"    (h : {disj_text(leaf_terms)}) :")
-        A("    Fresh.BandNoCarve.BandCertData5T g ∨ Fresh.BandNoCarve.BandSideWindowV g :=")
-        A(f"  Or.inl (Or.inr (Or.inl (wchunk2941_{r}_{c}_wt g h)))")
-        A("")
         A(f"#print axioms wpiece2941_{piece_recs[0][0]}")
-        A(f"#print axioms wchunk2941_{r}_{c}_total")
+        A(f"#print axioms wchunk2941_{r}_{c}_wt")
         A("")
         A(f"end Fresh.BandWin2941_{r}_{c}")
         fname = f"BandWin2941_{r}_{c}.lean"
@@ -201,6 +193,7 @@ def main():
     # grand
     L = []
     A = L.append
+    A("import Fresh.BandComp")
     for (r, c, n, terms) in chunk_files:
         A(f"import Fresh.BandWin2941_{r}_{c}")
     A("")
@@ -247,7 +240,7 @@ def main():
     A("  rcases h with " + " | ".join(
         f"h{m}" for m in range(len(chunk_files))))
     for m, (r, c, _, _) in enumerate(chunk_files):
-        A(f"  · exact wchunk2941_{r}_{c}_total g h{m}")
+        A(f"  · exact Or.inl (Or.inr (Or.inl (wchunk2941_{r}_{c}_wt g h{m})))")
     A("")
     A("#print axioms bandWin2941_tranche")
     A("")

@@ -855,15 +855,7 @@ theorem wchunk2941_3_1_wt (g : Fin 7 → ℝ)
   · exact wleaf2941_3_375 g h13
   · exact wleaf2941_3_376 g h14
 
-set_option maxRecDepth 800000 in
-/-- The chunk totality in `Fresh.BandComp`'s h2941 slot form
-(`BandCertData5T` is `BandWindowType`'s second disjunct). -/
-theorem wchunk2941_3_1_total (g : Fin 7 → ℝ)
-    (h : (((∀ i, wF0_7687 i ≤ g i ∧ g i ≤ wF1_7687 i) ∨ ((∀ i, wF0_7688 i ≤ g i ∧ g i ≤ wF1_7688 i) ∨ (∀ i, wF0_7689 i ≤ g i ∧ g i ≤ wF1_7689 i))) ∨ (((∀ i, wF0_7690 i ≤ g i ∧ g i ≤ wF1_7690 i) ∨ ((∀ i, wF0_7691 i ≤ g i ∧ g i ≤ wF1_7691 i) ∨ (∀ i, wF0_7692 i ≤ g i ∧ g i ≤ wF1_7692 i))) ∨ (((∀ i, wF0_7693 i ≤ g i ∧ g i ≤ wF1_7693 i) ∨ ((∀ i, wF0_7694 i ≤ g i ∧ g i ≤ wF1_7694 i) ∨ (∀ i, wF0_7695 i ≤ g i ∧ g i ≤ wF1_7695 i))) ∨ (((∀ i, wF0_7696 i ≤ g i ∧ g i ≤ wF1_7696 i) ∨ ((∀ i, wF0_7697 i ≤ g i ∧ g i ≤ wF1_7697 i) ∨ (∀ i, wF0_7698 i ≤ g i ∧ g i ≤ wF1_7698 i))) ∨ (((∀ i, wF0_7699 i ≤ g i ∧ g i ≤ wF1_7699 i) ∨ ((∀ i, wF0_7700 i ≤ g i ∧ g i ≤ wF1_7700 i) ∨ (∀ i, wF0_7701 i ≤ g i ∧ g i ≤ wF1_7701 i))) ∨ (((∀ i, wF0_7702 i ≤ g i ∧ g i ≤ wF1_7702 i) ∨ ((∀ i, wF0_7703 i ≤ g i ∧ g i ≤ wF1_7703 i) ∨ (∀ i, wF0_7704 i ≤ g i ∧ g i ≤ wF1_7704 i))) ∨ (((∀ i, wF0_7705 i ≤ g i ∧ g i ≤ wF1_7705 i) ∨ ((∀ i, wF0_7706 i ≤ g i ∧ g i ≤ wF1_7706 i) ∨ (∀ i, wF0_7707 i ≤ g i ∧ g i ≤ wF1_7707 i))) ∨ (((∀ i, wF0_7708 i ≤ g i ∧ g i ≤ wF1_7708 i) ∨ ((∀ i, wF0_7709 i ≤ g i ∧ g i ≤ wF1_7709 i) ∨ (∀ i, wF0_7710 i ≤ g i ∧ g i ≤ wF1_7710 i))) ∨ ((∀ i, wF0_7711 i ≤ g i ∧ g i ≤ wF1_7711 i) ∨ ((∀ i, wF0_7712 i ≤ g i ∧ g i ≤ wF1_7712 i) ∨ ((∀ i, wF0_7713 i ≤ g i ∧ g i ≤ wF1_7713 i) ∨ ((∀ i, wF0_7714 i ≤ g i ∧ g i ≤ wF1_7714 i) ∨ ((∀ i, wF0_7715 i ≤ g i ∧ g i ≤ wF1_7715 i) ∨ ((∀ i, wF0_7716 i ≤ g i ∧ g i ≤ wF1_7716 i) ∨ (∀ i, wF0_7717 i ≤ g i ∧ g i ≤ wF1_7717 i)))))))))))))))) :
-    Fresh.BandNoCarve.BandCertData5T g ∨ Fresh.BandNoCarve.BandSideWindowV g :=
-  Or.inl (Or.inr (Or.inl (wchunk2941_3_1_wt g h)))
-
 #print axioms wpiece2941_7687
-#print axioms wchunk2941_3_1_total
+#print axioms wchunk2941_3_1_wt
 
 end Fresh.BandWin2941_3_1
