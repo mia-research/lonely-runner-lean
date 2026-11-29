@@ -22908,3 +22908,149 @@ Existence step named (rule 1): none made. The compositions are hypothesis-carryi
 
 **E987 session-2 amendment (2026-11-29)**: (1) `Fresh/NStarSixInterior.lean` LANDED [L; axiom gate PASS, `[propext, choice, Quot.sound]`]: `margin_win6` (a NStarK-5 1/5-clear instant of {1,a,b} widens to a 1/6-clear window θ₀ ± 1/(30b) inside the 1/6-range — the 1/5→1/6 margin is exactly 1/30 in reading units) and `fast_interior_big6` (c ≥ 25·b, d ≥ c ⇒ ClearInRange 6: c sweeps 5/3 over the margin window ⇒ whole c-good arc inside by contains_arc6 ⇒ d-sweep point by sweep_clear6). Effect: the fast-interior generated region is bounded to c/b ∈ (5, 25) (the margin-window form there is E987's falsified 414/4000; c ≥ 25b is this lemma; the pilot's hfi hypothesis narrows to the strip when wired). (2) `rotation_high6`/`arc_stretch6` DERIVED, NOT LANDED (a first Lean draft had two sorries and was withdrawn, not committed): arc_stretch6 — arc n of a inside W₀ ((a−1)/6 ≤ n ≤ 5(a−1)/6) with the phase window L(n) = b(6n+1)/(6a) ∈ [m − α/3, m + 1/2] (i.e. 6am − 2d₁ ≤ b(6n+1) ≤ a(6m+3)) gives a b-clear stretch of b-length ≥ 1/3 inside the arc (4 max/min cases: ≥ min(1/2 + α/3, W, 1/3, m+5/6−L ≥ 1/3 from L ≤ m+1/2)); with c ≥ 5·b the sweep over it is ≥ 5/3 ⇒ contains_arc6 ⇒ the 4-window ⇒ top_sweep6. The phase-advance: g(n) = 1/6 + (n+1/6)α, advance α per arc, window width 1/2 + α/3; forward jump possible only for α > 3/4; α ≤ 3/4: budget j ≤ 1/(2α) + 2/3 discharged by d₁(2a−8) ≥ 3a (α ≥ 3/(2a−8) ≥ 3/(4a−16) ≥ 1/(2B−4/3), B = n₁−n₀ > (2a−5)/3, n₁ = ⌊5(a−1)/6⌋); α > 3/4: backward walk by 1−α per step, budget α ≤ (B−5/2)/(B−4/3) (a=20: 0.88; a=40: 0.95; a=100: 0.987); rotation_low6: d₁(a+6) ≤ 2a (window at m = n₀ directly: 6n₀+1 ≤ a+6 ⟹ d₁(6n₀+1) ≤ 2a). All three need the c ≥ 5·b threshold (c-tight c < 5b stays with the generated covers). (3) NOT landed this session: the bisection+G-escalation tree port (tree generator instrumented at `nstar6_census_v2.py`, certification rates measured 10/20, 4/20, 9/20 at matched granularity; leaf emission + chunk files + `nStarK_six_data_of_tree` remain), the level-6 payload data file (BandWindow1723Data-style win_leaf6: endpoint-form window pieces with shifts, all conditions linear in (a, d₁, e) — shape already proved as `clear_win_bounds` + `top_sweep6` + `top_len`), and the pilot's hfi-guard narrowing to the strip (fast_interior_big6 is landed and ready to consume the ≥ 25b half).
 ## E988 (2026-11-29, ZCode session): the X24 tier-1 params tranche LANDED end-to-end — 12,671 rows → 99 segments → 8 chunks → grand disjunction, all `[propext, Classical.choice, Quot.sound]` [L; commits f9984076 + X24Grand]. (1) The kernel caught an EMITTER bug the python verification missed: the chunk emitter re-derived ranges with the ceil−1 convention (the E832 floor-cell instrument's `row_region_cells`), while Lean's closed-face certificate (`cellOK`: `pN·(k+1) ≤ (8j+7)·pD·D` — needed because a reading value can approach the cell's top face arbitrarily closely, so even half-open cells demand the closed inequality) requires the floor−1 convention `k ≤ floor(D(8j+7)pD/pN) − 1` — the kernel rejected 1,559/1,584 rows of T01 via `decide`. The `_fixed` jsonl (04:33) ALREADY carried the corrected ranges — only the emitter was stale; the fix was to emit the jsonl's `ranges` verbatim (all 12,671 rows pass the exact python mirror of paramsOKB). (2) Two more compile mechanics: the per-chunk `decide` recursion-caps on 1,584-row lists (maxRecDepth insufficient) — fixed by the E918-C bulkSeg pattern: 128-row segments, per-segment decides, `simp [paramsT01, List.all_append, segOK_*]` assembly; 99 segments over 8 chunks. (3) `Fresh/X24Grand.lean`: the 8-way covering-conditional disjunction → `BandCertData5T g`, the hX24 slot's conclusion half (schema-6 split half pending; rule 7(b) covering status unchanged). (4) HONEST OPEN ITEM: the 142,231-certified/36,779-split root partition was measured BEFORE the range-convention fix — the census must be re-run against the floor−1 ranges (roots whose cells sat in lost boundary top cells move to the split set); the fraction will shift by the boundary-cell rate. Next: census v2 re-run, then the schema-6 split-tranche route
+
+## E989 (2026-11-29): M071's phase test on every one-fast crosser of E340, and the pinning set against the landing. On the 4,786 E340 members with one reading above `7 d_min` and `R* > 7`, every shift `f′ = f + 8k/R*` (`k = ±1..±10`, `f′ > 7`; 49,857 shifts) leaves `A_1(S)`, and the new landing is at most 7 (49,857 of 49,857) [T, exact]. E983's quarter-lap test catches 45,487 of them. The other 4,370 fail the exact one-zone condition, which is the quarter-lap test with `f`'s own offset in its zone added: the zone is half the quarter-lap band [P]. On 4,781 members `A_1(S)` spans less than half a lap of shift (at most `13/35` of `8/R*`), and on the other 5 its second component lies at a non-integer shift index, so every `k ≠ 0` leaves `A_1(S)` on all 4,786 [P per member]
+
+**Owner (2026-11-28):** *"Yes, go on"*, on E983's Proposed line (derive the span of `A_1(S)` from the slow set through the same phase, and set it against the landing).
+
+**Numbering.** Two entries carry the number E983: this session's M071 entry (log line 22844) and a parallel session's band-assembly entry (line 22882). Neither is renumbered here. In this entry, "E983" means the M071 entry. This entry was drafted as E988; a parallel session's entry took E988 (log line 22910) first, so it is E989. The scripts below say E984 (v1) or E988 (v2 to v5) in their docstrings. E984 is also a parallel session's number (log line 22883), and all five scripts belong to this entry.
+
+**Map:** goal G2 (rules file), `d_max` side, owner item M071 (*"How a fast reading can be shifted by 8k/R* without changing the path"*). E983 covered E938's 460 shifts. Place: the slow set's first-arc windows and the one fast reading's zones over them (E930 item 1, E939 item 2, E983 item 1).
+
+**Record read (rule 13):** E983 in full; E938 items 4 and 5; E939 item 2. A search of all of `docs/n8` for `A_1(S)`, `quarter-lap` and `m071_` hits only the running log, `V22_LOG_REGISTER_A_v1.md` and `transfer_2026_11_11/digests/digest_07.md`. In the log the hits are E77 (`arc_count`, line 2690), E465 (line 12906), E654 and E655 (lines 14805 to 14888, the quarter-lap landing instants `t* = c/(4s)`, a different object), E939 (line 20476, where `A_1(S)` is defined) and E983 (lines 22844 to 22880). The other two files list E77 and E655 only. No earlier entry tests the shift beyond E938's 460. Reuse: E983's phase test (`inside`), E939's one-reading walk as `two_fast_tail_v4.pass_set` with `e = 0`, and E938's cascade call through `wall_window_index_v5.cascade`. Population: `LonelyRunner/experiments/nN/redo/disc_records_v1.pkl` (E340), filtered to members with exactly one reading above 7 and `R* > 7`.
+
+**1. The phase test on all one-fast crossers** [T, exact; `m071_phase_general_v1.py` (SHA-256 begins `efdd753b`) and `.out`].
+- 4,786 members. `f ∈ A_1(S)` on 4,786 of 4,786. `A_1(S)` has one component on 4,781 and two on 5.
+- 49,857 shifts. The cascade and `A_1(S)` agree on every shift: `f′ ∉ A_1(S)` exactly when the new `R*` is at most 7. No shift disagrees.
+- The phase test fails at some first-arc window on 45,487 shifts. On all 45,487, `f′ ∉ A_1(S)` and the new `R*` is at most 7.
+- The phase test passes at every window on 4,370 shifts. On all 4,370, `f′ ∉ A_1(S)` and the new `R*` is at most 7. So the test is sufficient, not necessary. By `k`, these are: `k = 9` (2,325), `2` (1,041), `10` (599), `8` (248), `7` (77), `−2` (67), `−8` (11), `−9` (2).
+
+**2. The exact one-zone condition** [P, from E930 item 1 and E983 item 1].
+- **Setup.** Suppose `f` passes `[a, b]` in zone `p`, and the phase interval `[ka/R*, kb/R*]` lies in `(q − 1/4, q + 1/4)`. The interval has length below `1/2`, so `q` is unique, and the only zone in which `f′` can pass is `p + q`.
+- **Offsets.** Write `e(R) = fR − 8p`, which lies in `(−1, 1)` on `[a, b]`, and `φ(R) = 8kR/R* − 8q`, which lies in `(−2, 2)`.
+- **Condition.** `f′` passes iff `e(R) + φ(R)` lies in `(−1, 1)` at `R = a` and `R = b`. Both terms are linear in `R`, so checking the two ends is enough.
+- **Comparison.** E983's quarter-lap test is `|φ| < 2`, the part that does not depend on `f`. The exact band has half that width and is centred on `−e`.
+
+**3. The 4,370** [T, exact; `m071_phase_general_v2.py` (`fbed9397`) and `.out`]. For each one, take the first first-arc window that `f′` does not pass with one zone:
+- **Which window.** It is window 1 (from `R = 1`) on 4,233 shifts, window 2 on 123 and window 3 on 14.
+- **Which end.** `f′R` leaves zone `p + q` at `a` (1,528) or at `b` (2,842); 0 shifts fail at neither end.
+- **The landing.** The new `R*` is at or before that window's end on 4,370 of 4,370.
+- **The two terms.** `|φ| > 1` at the failing end on 1,669 shifts. On the other 2,701, `f`'s own offset carries the sum out of the zone. The offset and the phase have the same sign on 4,329 and opposite signs on 41.
+
+**4. Why the new `R*` is so often exactly 1** [P; T, exact; `m071_phase_general_v3.py` (`ac43c599`) and `.out`].
+- **Derivation.** At `R = 1` every slow reading `w ≤ 7` has `wR ∈ [1, 7]`, so it is clear. So `R = 1` is lonely iff `f′` is clear there, that is, iff `f′ mod 8 ∈ [1, 7]`.
+- **Check.** Over all 49,857 shifts, the new `R*` equals 1 exactly when `f′` is clear at `R = 1` (35,898 of 49,857), and it differs from 1 exactly when `f′` is not clear there (13,959). No shift breaks this.
+
+**5. The pinning set against the landing** [T, exact; P per member; `m071_phase_general_v5.py` (`d10e0c8b`) and `.out`; `m071_phase_general_v3.py` and `_v4.py` (`1c621c92`) for the 5].
+- **One component (4,781 members).** The span of `A_1(S)`, measured in laps of the shift (`span·R*/8`), is below `1/2` on 4,781 of 4,781. The largest is `13/35` (about `0.371`, steer), at `R*` about `10.646` (steer). The largest span itself is `3559865490013121/12314530231091200` (about `0.289`, steer). Since `f` lies inside `A_1(S)` and `|8k/R*| ≥ 8/R*` exceeds the span, every integer `k ≠ 0` takes `f′` out of `A_1(S)` [P per member].
+- **Two components (5 members).** The span is `8.49` laps or more (steer), and the component without `f` lies at a shift index `κ = (x − f)R*/8`, with `x` running over that component. The `κ` ranges are about `(9.910, 9.992)`, `(−7.914, −7.626)` twice, `(7.165, 7.171)` and `(7.530, 7.536)` (steer; exact values in v2's and v3's `.out`). None contains an integer, so every `k ≠ 0` leaves `A_1(S)` on these 5 as well [P per member]. The nearest whole-lap shift is `k = 10` on the first member: the range's upper end is `16896231596872155597/1690968520397511704` (about `9.992`, steer), below 10.
+- **What this does not do.** The span is computed per member from `S`'s windows. It is not given here as a closed formula in `S`, which E983's Proposed line asked for.
+
+**Rule 22.**
+- **The 4,370 shifts that pass the quarter-lap test but leave `A_1(S)`** (item 1).
+  - (i) The phase stays within a quarter lap of one integer at every first-arc window.
+  - (ii) Forced by item 2. At the first window `f′` does not pass, `e + φ` leaves `(−1, 1)` at one end. That holds at `a` or `b` on 4,370 of 4,370 (item 3).
+  - (iii) The same one-zone mechanism as E983. The quarter-lap test is the part of it that does not depend on `f`.
+  - **Understood.**
+- **The new `R*` equal to 1** (35,898 shifts).
+  - (i) The landing is at the first instant.
+  - (ii) Forced by `f′` being clear at `R = 1` while every slow reading is clear there (item 4; 49,857 of 49,857).
+  - (iii) The same mechanism: `f′` does not pass window 1 at its start.
+  - **Understood.**
+- **The 5 members with two components** (item 5).
+  - (i) Each has exactly two first-arc windows (`_v4.out`). The second component of `A_1(S)` sits at a non-integer `κ`.
+  - (ii) The second component is a set of `f′` whose shift `δ = f′ − f` puts the phase `δR/8` within the zone band of an integer at both windows. At the second component's centre, the largest distance to an integer is between about `0.053` and `0.204` lap (steer; `_v3.out`). A whole-lap shift reaches it only if some integer `k` lies in its `κ` range, and none does (item 5).
+  - (iii) The same one-zone mechanism. The second component is `f`'s zones repeated at other laps at both windows.
+  - What sets these 5 apart from the 542 other members with two first-arc windows and one component (`_v4.out`: 542 and 5) is **not understood**.
+- **Shared values.** Two pairs of the 5 have the same window-2 phases to six decimals (steer): about `(−2.9487, −3.0528)` and about `(2.8974, 3.0017)`. Members 2 and 3 also have the same `κ` range to six decimals (steer). This is **not understood**.
+
+**Still not understood, in order:**
+- the two items just above: what separates the 5 two-component members from the 542, and the shared window-2 phases;
+- the span of `A_1(S)` as a closed formula in `S`, and why the largest ratio over the 4,781 is the exact value `13/35` (item 5);
+- from E983: why the high landings need exactly one fast reading; M071 for two or more fast readings; E973's list from E969's four LP items on.
+
+**Proposed:** the first item: compare the 5 with the 542 two-window members window by window (the window positions and lengths, and the zones of `f` at each), with the pass-set ends written as `(8p ± 1)/a` and `(8p ± 1)/b`.
+
+Existence step named (rule 1): existence at the AP is taken as proved, as the owner states. This entry bounds where a shifted landing falls; nothing here makes existence open.
+
+**Consequence (M7):**
+- On every E340 member with one fast reading and `R* > 7`, the fast reading's continuous value is pinned by the slow set: a shift by any whole number of laps `8k/R*` takes it out of `A_1(S)`. Checked by the cascade for `k = ±1..±10` [T, exact, 49,857 of 49,857]; for every `k ≠ 0` [P per member]; that the landing then falls in the first arc is [PROVISIONAL: covering, as E939 item 2].
+- E983's quarter-lap test is the `f`-free half of the exact one-zone condition. The exact condition adds `f`'s offset in its zone.
+- This is a part of the `d_max` side of G2 [PARTIAL: one fast reading; E340's members with `R* > 7`; the cascade check for `k = ±1..±10` only; the span not derived from `S`]. Nothing committed.
+
+## E990 (2026-11-29): why 5 of E989's two-window members have a second pinning component and 542 do not. On all 547 E340 members with one reading above `7 d_min`, `R* > 7` and two first-arc windows `[1, b1]`, `[a2, b2]`, window 1 ends at `b1 = 7/s6` (`s6` the top slow reading). `A_1(S)` gets a second component only when two things both hold: window 1 has a pass interval at a second lap, and one of window 2's pass intervals overlaps it. The 547 split four ways [P per member; T, exact]: 368 have no second window-1 lap (`s6 ≤ 105/17`); 167 have one, but every window-2 interval ends before it; 7 have window-2 intervals on both sides, and the window-1 interval falls in the gap between two of them; 5 have an overlap, and these are E989's 5. In the two window-end families that contain the 5, closed link inequalities in the slow readings decide it exactly (82 of 82 and 14 of 14) [P per family; T, exact]. E989's shared phases are understood too. The phases are invariant under moving `d_min` alone [P]. Each pair matches such a move to within `5.1·10⁻¹⁶` (steer) [OBS, exact spreads]
+
+**Owner (2026-11-29):** *"Yes, compare them"*, on E989's Proposed line (the 5 two-component members against the 542 two-window members, window by window).
+
+**Map:** goal G2 (rules file), `d_max` side, owner item M071. E989 left two items **not understood**: what separates the 5 from the 542, and the shared window-2 phases. Place: the slow set's two first-arc windows and the one fast reading's pass intervals over them (E930 item 1, E939 item 2, E989 item 2).
+
+**Record read (rule 13):** E989 in full (log line 22912) and its five scripts' `.out` files. Reuse: E930's pass interval `((8p − 1)/a, (8p + 1)/b)`, the setter form of window ends (E979's link convention, `(8j ± 1)/s`), `two_fast_tail_v4` for the windows and the walk, and E938's cascade call. A search of all of `docs/n8` for `two-window`, `second component` and `105/17` gives 53 hits. Outside E989 and the tail and band work, where `two-window` names a different object (the first two arcs of `d_min`, e.g. log lines 18456 to 18896 and `transfer_2026_11_11_v2/`), there are four log hits. `second component` at lines 11680 and 19515 is a different object. `105/17` at line 12238 is an idle window. At line 20498 it is E939's `k1 = 2` item: window 1's lap-2 cell `(15, 17·max S/7)` is nonempty iff `max S > 105/17`. That result is reused in item 2. E939's **not understood** "intersection" kind (each window passable, no `f` passing all) is a related object, and this entry does not settle it.
+
+**1. The pass intervals and the walk agree** [T, exact; `m071_twowin_compare_v1.py` (SHA-256 begins `b91906b9`) and `.out`].
+- **Rebuilding `A_1(S)`.** Write `I1(q) = (8q − 1, (8q + 1)/b1)` and `I2(p) = ((8p − 1)/a2, (8p + 1)/b2)`. Then `A_1(S) = (7, ∞) ∩ ⋃ I1 ∩ ⋃ I2`. Rebuilt this way, it equals the walk's `A_1(S)` on 547 of 547.
+- **One overlap per lap.** At `f`'s window-1 lap, exactly one window-2 interval meets `I1(p1)` (547 of 547; `_v4.out`).
+
+**2. The four classes** [P per member; T, exact; `m071_twowin_compare_v6.py` (`6de96c9d`) and `.out`].
+- **Window 1's second lap.** `b1 = 7/s6` on 547 of 547. So `I1(2) = (15, 17 s6/7)` is nonempty iff `s6 > 105/17` (about `6.176`, steer) [P, E939's `k1 = 2` item, reused], which matches on 547 of 547.
+- **N, 368 members:** no window-1 interval above 7 except `f`'s own.
+- **R, 167 members:** a second window-1 lap exists, but every window-2 interval ends at or before its left end.
+- **L, 7 members:** window-2 intervals lie on both sides of the second window-1 interval and none meets it. Five are family β (below), each at lap 1 `(7, 9 s6/7)`. The gap there runs from about `6.93`–`7.00` to about `8.40`–`8.49` (steer). The other two are family γ, at lap 2 `(15, 17 s6/7)`, with a gap from about `14.05` to `15.94`–`15.96` (steer).
+- **H, 5 members:** an overlap. These are exactly E989's 5 two-component members.
+- **Totals.** 368 + 167 + 7 = 542 with one component, and 5 with two.
+
+**3. Closed criteria in the two families that hold the 5** [P per family, from item 1's six links per pair; T, exact; `m071_twowin_compare_v8.py` (`5747cc02`) and `.out`].
+- **What a family is.** Each window end is `(8j ± 1)/s` for one slow reading `s` (`m071_twowin_compare_v2.py` (`50e76233`) and `_v3.py` (`282dbca8`)). The 547 fall into four families of `(b1, a2, b2)`:
+  - α: `(7/s6, 25/s6, 23/s5)`, 82 members;
+  - β: `(7/s6, 17/s3, 31/s6)`, 14 members;
+  - γ: `(7/s6, 25/s6, 15/s3)`, 446 members;
+  - δ: `(7/s6, 17/s5, 23/s6)`, 5 members.
+- **How a link is read.** A pair `(p1, p2)` is nonempty iff `max(7, 8p1 − 1, (8p2 − 1)/a2) < min((8p1 + 1)/b1, (8p2 + 1)/b2)`. With the window ends written through their setters, each link is a linear inequality in the slow readings.
+- **α.**
+  - The pair `(1, 4)` needs `s6 > 49/9`, `s5 > 161/33` and `s5/s6 > 713/825`. It is nonempty on 82 of 82.
+  - The pair `(2, 7)` needs `s6 > 105/17`, `s5 > 115/19` and `s5/s6 > 253/285` (the link `55 s6/25 < 17 s6/7` always holds).
+  - Two components occur iff both pairs are nonempty: predicted 4, found 4; predicted 78 with one, found 78.
+- **β.**
+  - The pair `(1, 4)` needs `s6 > 49/9`, `s6 > 217/33` and `s3/s6 < 153/217`.
+  - The pair `(2, 9)` needs `s6 > 105/17`, `s6 > 465/73`, `s3/s6 < 289/497` and `s3/s6 < 1241/2201`.
+  - Two components occur iff both pairs are nonempty: predicted 1, found 1; predicted 13 with one, found 13.
+- **Correction.** The docstring of `_v3.py` claims that the link `15 < 17 s6/7` follows from `s6 > s5 > 115/19`. It does not, since `105/17 > 115/19`. Its α `(1, 4)` list also omits `7 < 9 s6/7`. `_v8.py` restates every link, and its counts match `_v3`'s. `_v3` and its `.out` are left as run.
+- **Two outputs to read with care.** In `_v4.out`, the label "higher window-1 laps unreached by window 2" is true vacuously when window 1 has only one lap above 7. In `_v5.py`, the filter tested window 2's reach, not window 1's lap-2 interval, so its run did not isolate the 2 members it was written for. `_v6.py` supersedes both for the classification. Notes I had appended to `_v3.out`, `_v4.out` and `_v5.out` were removed, so those files are as run; the notes are here instead.
+- **γ and δ** have no two-component member. γ is in N (321), R (123) or L (2). δ is in R (5).
+
+**4. The shared phases of E989** [P; T, exact; `m071_twowin_compare_v7.py` (`8d9e034a`) and `.out`; pairing from `_v2.out`].
+- **The pairs.** In E989's order, take the ratios `ρ_i(m)/ρ_i(n)` over `i = 2..7`. For members 2 and 3 they lie within an exact spread of `5221251353275757/13283337942176856970423631560521` (about `3.9·10⁻¹⁶`, steer) around `λ ≈ 1.017432` (steer). For members 4 and 5 the spread is `16024523947740467/31935033440258430921427650660250` (about `5.0·10⁻¹⁶`, steer) around `λ ≈ 0.980921` (steer). Exactly, the ratios are not equal.
+- **What the pairs are** [OBS]. The readings are stored binary floats with power-of-two denominators. Each pair matches one arrangement with only `d_min`'s speed moved, relative to the other six, to within that spread. This is not shown exactly; the pairs were matched with a `10⁻⁹` threshold (`_v7.py`).
+- **Why the phases match** [P for an exact `d_min`-only move; the members match it to within the spreads above]. Under that move every window end `(8j ± 1)/s` with `s ≠ d_min` scales by `1/λ`, and `f` and the component ends scale by `λ`. So the phases `(x − f)a2/8`, `(x − f)b2/8` are unchanged.
+- **Members 2 and 3.** `R*` is `145/f` on both, so it scales by `1/λ`, and under an exact move `κ = (x − f)R*/8` would be unchanged as well [P]. The exact `κ` values of the two members differ by about `2.5·10⁻¹⁶` (steer), the size of the spreads.
+- **Members 4 and 5.** `R*` is `25/ρ₂` on member 4 and `65/ρ₆` on member 5. At member 5, `25/ρ₂` is about `8.840` (steer), which lies in `(7, 9)`, where `d_min` itself is in its zone. So it is not a lonely instant there, and the landing moves to the next edge. That is why their `κ` ranges differ (about `7.165` against `7.530`, steer) while the phases agree.
+
+**Rule 22.**
+- **E989's 5 two-component members.**
+  - (i) Window 1 has a second lap interval, and a window-2 interval overlaps it (class H).
+  - (ii) Forced by the links of item 3. In α that is `s6 > 105/17`, `s5 > 115/19` and `s5/s6 > 253/285`, on top of `(1, 4)`. In β it is `s6 > 465/73` and `s3/s6 < 1241/2201`, on top of `(1, 4)`. The 542 each fail at least one link: classes N, R and L of item 2.
+  - (iii) The same one-zone pass mechanism (E930). The second component is a second pair of laps that the same windows let through.
+  - **Understood.**
+- **The 7 in class L.** These are near misses; see item 2 for their gaps.
+  - (i) Window-2 intervals lie on both sides of the second window-1 interval.
+  - (ii) Forced by the spacing `8/a2` of window 2's intervals. The window-1 interval at the other lap falls in the gap between two consecutive ones. In β this is the `(1, 4)` link `7 < 33 s6/31` failing, since `s6 ≤ 217/33` on all 5 (item 3's β rows, `(True, False, True)`). In γ the two lie between `I2(7)` and `I2(8)`. `I2(8)` starts at `63 s6/25`, which is beyond `17 s6/7` for every `s6`, because `63/25 > 17/7`.
+  - (iii) The same mechanism.
+  - **Understood.**
+- **E989's shared phases and shared `κ`** (item 4; `_v2.py` and `_v7.py`).
+  - (i) Two pairs of the 5 match a `d_min`-only move to within about `5·10⁻¹⁶` (steer).
+  - (ii) The phases are invariant under such a move [P]. `κ` is invariant too when `R*` keeps its setter (members 2 and 3). It is not when the setter changes because a candidate edge falls in `d_min`'s zone `(7, 9)` (members 4 and 5).
+  - (iii) Not a separate mechanism. The pass intervals are the same one-zone mechanism, and the shared values come from a symmetry of it, scaling by `λ`, that the population happens to sample twice.
+  - **Understood**, with the pairing graded [OBS] (item 4).
+
+**Still not understood, in order:**
+- why no member with three or more first-arc windows has a second component (4,239 members, E989's `_v4.out`);
+- the span of `A_1(S)` against the landing as a formula: for one component it is `min_i (8p_i + 1)/b_i − max(7, max_i (8p_i − 1)/a_i)` over `f`'s laps `p_i` [P, from item 1's form], but which ends bind, and why the largest ratio over E989's 4,781 is exactly `13/35`, is not derived;
+- from E983 and E989: why the high landings need exactly one fast reading; M071 for two or more fast readings; E973's list from E969's four LP items on.
+
+**Proposed:** the first item: for the 4,239 members with three or more windows, the same class split (N, R, L, H) with the third window's intervals added, to see which link removes every second pair.
+
+Existence step named (rule 1): existence at the AP is taken as proved, as the owner states. This entry describes the set that pins the fast reading; it bounds where landings fall and makes no existence step open.
+
+**Consequence (M7):**
+- On E989's two-window members, whether the fast reading has a second pinning component is decided by the slow readings alone. Window 1 must allow a second lap (`s6 > 105/17`), and a window-2 interval must lie inside it. In families α and β this comes down to closed link inequalities [P per family; T, exact, 96 of 96].
+- In every case the second component lies off the whole-lap shifts (E989 item 5), so M071's conclusion there stands. Nothing committed.
+## E989 (2026-11-29, ZCode session): the X24 split-tranche — 100% plane coverage, the two-sided side-window route CLOSED with data (0/601), the subdivision pilot LANDED+GATED [T exact; L pilot standard-three; commit a504b2c3]. (1) The plane census (`x24_split_planes_v1.py`): every one of the 36,779 split roots straddles a 25-anchored comb plane `25ρⱼ = cρ₇` (112 distinct planes; modal `25ρ₆ = 23ρ₇` straddles 14,124 = 38%). (2) **Negative result, soundness-disciplined**: after fixing two extrema-role bugs in the search (the unsound draft had reported 4 two-sided roots and was withdrawn, never committed), 0/601 tested split roots admit two-sided D=1 side-window certificates — the pinch window X = 25/ρ₇ puts ρ₆·X ∈ [23, 23.9] inside the zone (23,25), so ρ₆ is in the way on one side; near-ρ₇ splits are multi-window. The E846 two-side compression does NOT transfer to the X24 splits; the route closes as measured, with the geometry recorded. (3) **The working route: subdivision** — each split root → 64 sorted D=2 child cells, each an exact uniform-lap row (X24Row + kernel-decided rowOKB), the per-root totality composing the 64-way piece-face disjunction via x24row_cert into BandCertData5T — the hX24 slot's first disjunct. `Fresh/X24SplitPilot.lean`: REAL_EXIT=0, 0 sorries, both footprints standard-three (gate from one complete run). Measured scale rate: 2–5 distinct (p,j)-rows per root at D=2; ~10 chunk files ≈ 40 min/chunk — the scale-out is resumed. (4) Composition after both tranches: `X24RowCover ∨ X24SplitCover` discharges BandComp's hX24 slot by `exact` (one skeleton file)
