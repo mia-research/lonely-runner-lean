@@ -66,6 +66,7 @@ namespace Fresh.BandWin2941Grand
 open Fresh.BandWin2941_0_0 Fresh.BandWin2941_0_1 Fresh.BandWin2941_0_2 Fresh.BandWin2941_0_3 Fresh.BandWin2941_0_4 Fresh.BandWin2941_0_5 Fresh.BandWin2941_0_6 Fresh.BandWin2941_0_7 Fresh.BandWin2941_1_0 Fresh.BandWin2941_1_1 Fresh.BandWin2941_1_2 Fresh.BandWin2941_1_3 Fresh.BandWin2941_1_4 Fresh.BandWin2941_1_5 Fresh.BandWin2941_1_6 Fresh.BandWin2941_1_7 Fresh.BandWin2941_1_8 Fresh.BandWin2941_1_9 Fresh.BandWin2941_1_10 Fresh.BandWin2941_2_0 Fresh.BandWin2941_2_1 Fresh.BandWin2941_2_2 Fresh.BandWin2941_2_3 Fresh.BandWin2941_2_4 Fresh.BandWin2941_2_5 Fresh.BandWin2941_2_6 Fresh.BandWin2941_2_7 Fresh.BandWin2941_2_8 Fresh.BandWin2941_3_0 Fresh.BandWin2941_3_1 Fresh.BandWin2941_4_0 Fresh.BandWin2941_4_1 Fresh.BandWin2941_4_2
 
 set_option maxRecDepth 800000 in
+set_option maxHeartbeats 0 in
 /-- **The tranche's grand totality**: the whole-band leaves' disjunction
 (grouped by the chunks) gives `BandCertData5T ∨ BandSideWindowV` --
 `Fresh.BandComp`'s h2941 slot shape. -/

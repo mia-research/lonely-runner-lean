@@ -231,6 +231,7 @@ def main():
     A(f"open {opens}")
     A("")
     A("set_option maxRecDepth 800000 in")
+    A("set_option maxHeartbeats 0 in")
     A("/-- **The tranche's grand totality**: the whole-band leaves' disjunction")
     A("(grouped by the chunks) gives `BandCertData5T ∨ BandSideWindowV` --")
     A("`Fresh.BandComp`'s h2941 slot shape. -/")
