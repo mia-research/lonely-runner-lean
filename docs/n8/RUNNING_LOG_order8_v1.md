@@ -23127,3 +23127,200 @@ Existence step named (rule 1): existence at the AP is taken as proved, as the ow
 **Not done:** cap51's slice-2 extraction + 3,385-file compile tail + the two kernel files + `gate_v1.lean` (all queued, resume: run `compile_batch_v1.sh` on regenerated `jobs_cap51_v1.txt`, then the two kernel files, then `gate_v1.lean`; every stage's TSV is the ledger); the E928-consequence restatements of other files over `cells_kernel` (untouched); grades of the four original checks remain [L, `native_decide`] until the gate — the originals are NOT edited and stay as the sound route they are. Nothing in `LonelyRunner/LRC` touched. Existence step named (rule 1): none — this removes the compiler-trust pathway from one step of the route through `TailBelow17` ([PROVISIONAL: covering]) and supplies no step of rules 1–4.
 
 **Consequence (M7) [L]:** three of the four width checks are kernel-clean now, with the standard axioms and their consumers' covering tag unchanged; `bandClearPoint_of_slow_cap17` and friends can be re-based onto the gated slices by the two kernel files once cap51 lands. With E937's `tailBelow17_of_above51` already kernel-clean, the tail's `native_decide` exposure after cap51 is zero: all five E927 checks then stand on proved soundness over kernel-checked data.
+
+## E992 (2026-11-29): the 108 of E991, by window shape. These are the members whose lap-2 piece is removed with no window of length at least `2/15`. They fall into seven setter patterns of the windows up to the one that removes the piece. On four shapes, which cover 102 of the 108, the cut-off is a closed inequality in the slow readings [P per shape]. Each was tested on every E340 one-fast crosser with that shape, not only on the 108, and matches exactly [T]:
+- window 2 at `(25/s6, 23/s5)` (α, E990), 367 of 367;
+- window 2 at `(25/s6, 15/s3)` (γ), 435 of 435;
+- window 2 at `(9/s4, 7/s3)` (here δ₂), 504 of 504;
+- α followed by window 3 at `(17/s3, 31/s6)`, 21 of 21.
+The other 6 have their inequalities written per member [P per member]
+
+**Owner (2026-11-29):** *"Yes, do the 108"*, on E991's Proposed line (group the 108 by the setters of windows 2 and 3, write each group's removing link as an inequality in the slow readings, and test it on the group).
+
+**Map:** goal G2 (rules file), `d_max` side, owner item M071. E991's first Still-not-understood item. Place: the slow set's first-arc windows and window 1's lap-2 pass interval `P = (15, 17 s6/7)` cut by the later windows (E930 item 1, E939's `k1 = 2` item, E990, E991).
+
+**Record read (rule 13):** E990 and E991 in full (log lines 22981, 23058). I searched all of `docs/n8` for the link constants `9/s4`, `15/s3`, `969/1633`, `153/217`, `141/245`, `225/49` and `75/19`. Outside E989 to E991, the only hits are three substring matches (`75/196` in `transfer_2026_11_11_v2/lean_kernel/Fresh/CascadeFifthReading.lean` and two digest lines). I searched the Lean trees for the same constants: three generated certificate files in `LonelyRunnerFresh/Fresh/` (`M4FixRung2_1_4_5_5_5_6_16`, `M4FixRung2_1_1_4_5_8_12_14`, `M4CertRung2_1_2_4_6_8_9_14`) carry `153/217` as a value in a lookup table, not as this link. No earlier treatment of these window shapes was found. Reuse: E990's setter form of window ends and its α criterion (`m071_twowin_compare_v8.py`), and E991's walk with laps carried (`m071_multiwin_split_v2.py`, `_v3.py`). Notation: `s_i` is the `i`-th slow reading, with `s_1 = d_min = 1`. A window end `m/s_i` gives the pass-interval ends `(8p ± 1)s_i/m`.
+
+**1. The 108 and their removing links** [T, exact; `m071_the108_v2.py` (SHA-256 begins `b19e3059`), `.out` and `.pkl`]. `m071_the108_v1.py` (`2668a3aa`) stopped on an ambiguous setter, and its `.out` is the traceback. The run identifies the 108 by E991's conditions: 55 with 3 windows, 42 with 4, 11 with 5. Window 1 ends at `7/s6` on all 108. By the setters of the windows up to the one that removes the piece:
+- **δ₂ = `(9/s4, 7/s3)` removes it at window 2:** 34 members. On 33, `P` lies between lap 3 (ending at `25 s3/7 ≤ 15`) and lap 4 (starting at `31 s4/9 ≥ 17 s6/7`). On 1, window 2 has length zero (below).
+- **γ₂ = `(25/s6, 15/s3)` at window 2:** 29. `P` lies between lap 7 (`57 s3/15 ≤ 15`) and lap 8 (`63 s6/25 ≥ 17 s6/7`).
+- **α₂ = `(25/s6, 23/s5)` at window 2:** 26. On 23, `P` lies between lap 7 (`57 s5/23 ≤ 15`) and lap 8. On 3, every interval ends at or before 15, with lap 8 empty.
+- **α₂, then β₃ = `(17/s3, 31/s6)` at window 3:** 13. The piece left by α₂'s lap 7 lies between β₃'s lap 8 (`65 s6/31`) and lap 9 (`71 s3/17`).
+- **δ₂, then α₃ at window 3:** 3. The piece left by δ₂'s lap 4 is cut off by α₃'s lap 7 (`57 s5/23 ≤ 15`).
+- **`(9/s3, 15/s6)` at window 2:** 2. Lap 4 ends at `33 s6/15 ≤ 15`, and lap 5 is empty.
+- **α₂, then `(33/s5, 15/s2)` at window 3:** 1. Lap 10 ends at `81 s2/15 ≤ 55 s6/25`, and lap 11 is empty.
+- **Total:** 34 + 29 + 26 + 13 + 3 + 2 + 1 = 108.
+
+**2. Closed criteria, tested beyond the 108** [P per shape, derivations in `m071_the108_v3.py`'s docstring; T, exact; `m071_the108_v3.py` (`b79a9b38`) and `.out`]. Population: every E340 one-fast crosser (`R* > 7`, any window count) with `max S > 105/17`, `f` at window-1 lap 1, and the named shape.
+- **α₂.**
+  - Laps up to 6 end at or below `49 s5/23 < 15`. Lap 8 starts at `63 s6/25`, which is beyond `17 s6/7` because `63/25 > 17/7`.
+  - So `P` is removed iff lap 7 misses it: `s5 ≤ 115/19`, or lap 7 is empty (`s5/s6 ≤ 253/285`). This is E990's α criterion read the other way.
+  - Prediction against removal: 335 removed and 32 kept, 367 of 367.
+- **γ₂.**
+  - Lap 8 lies beyond, as for α₂. `P` is removed iff lap 6 and lap 7 both miss it: `(s3 ≤ 225/49 or s3/s6 ≤ 141/245)` and `(s3 ≤ 75/19 or s3/s6 ≤ 11/19)`.
+  - Laps up to 5 end below 15 when `s3 < 225/41`, which holds on all 435.
+  - Removed on 435 of 435, predicted on 435 of 435.
+- **δ₂.**
+  - The pair test: lap 3 below (`s3 ≤ 21/5`) and lap 4 above (`s4/s6 ≥ 153/217`).
+  - It equals removal on 504 of 504 (380 removed, 124 kept) and agrees with the test over laps 1 to 40.
+- **α₂ then β₃** (the piece survives α₂ in its lap 7 alone).
+  - `P` is removed iff `65 s6/31 ≤ lo` and `71 s3/17 ≥ hi`, where `(lo, hi)` is the piece after α₂. `hi = 57 s5/23` on 21 of 21, so the second link is `s3/s5 ≥ 969/1633`.
+  - On 19, `lo = 55 s6/25`, and the first link holds for every reading because `65/31 < 55/25`. On 2, `lo = 15`, and the first link is `s6 ≤ 465/73`.
+  - Predicted and removed on 21 of 21.
+- **Not tested beyond the 108:** δ₂ then α₃ (3), `(9/s3, 15/s6)` (2), and α₂ then `(33/s5, 15/s2)` (1). Their inequalities are those of item 1, holding per member.
+
+**Rule 22.**
+- **The zero-length window 2** (1 member).
+  - (i) Both ends of window 2 are set by two readings at once: `7/s3 = 9/s4`, so `s4/s3 = 9/7` exactly, and window 2 is the single instant `7/s3`.
+  - (ii) Forced by that tie in the stored readings: `s3` leaves its zone at the instant `s4` enters its own.
+  - (iii) The same mechanism, δ₂ with `a2 = b2`. It is counted in δ₂'s 504, where the prediction matches.
+  - **Understood.**
+- **The 32 α₂ and 124 δ₂ members that keep `P` past window 2** (item 2). (i) The inequality fails. (ii) Forced by it: a pass interval meets `P`. (iii) The same mechanism. Whether each loses the piece later, or keeps it as a second component, is E991's split (`_v2.out`: no member with three or more windows keeps one, and E990's two-window H class holds the rest). **Understood.**
+- **The 6 not tested beyond the 108** (δ₂ then α₃, 3; `(9/s3, 15/s6)`, 2; α₂ then `(33/s5, 15/s2)`, 1).
+  - (i) The removing window has a setter shape other than the four tested: α₃ = `(25/s6, 23/s5)` as window 3 after δ₂, `(9/s3, 15/s6)` as window 2, or `(33/s5, 15/s2)` as window 3 after α₂.
+  - (ii) Forced by the removing link of item 1, which holds on each, with the binding ends listed in `m071_the108_v2.out` and per member in `.pkl`.
+  - (iii) The same one-zone pass mechanism as the four tested shapes: a lap's interval ending below the piece, or the next lap empty.
+  - **Understood per member.** The test beyond the 108 is not run for these three shapes.
+
+**Still not understood, in order:**
+- that three or more first-arc windows leave no second component for every slow set. Item 2 shows the cut-offs are inequalities that can fail: α₂ keeps `P` on 32 members and δ₂ on 124. So the claim is a fact about E340's population, and a later window removes the piece in each case;
+- which ends set the span of `A_1(S)`, and why the largest span ratio over E989's 4,781 is exactly `13/35` (E989, E991 item 2);
+- from E983: why the high landings need exactly one fast reading; M071 for two or more fast readings; E973's list from E969's four LP items on.
+
+**Proposed:** the first item, at its smallest case. The members where α₂ or δ₂ keeps `P` and a third window removes it: write the third window's cut-off as in item 2, and check whether the window order forces it, given the first two windows' inequalities.
+
+Existence step named (rule 1): existence at the AP is taken as proved, as the owner states. This entry describes the set that pins the fast reading; it bounds where landings fall and makes no existence step open.
+
+**Consequence (M7):**
+- In the four main window shapes, whether the fast reading keeps a second lap at a window is a closed inequality in two or three slow readings. Each was tested beyond the 108 on every crosser with that shape, with exact agreement (367, 435, 504 and 21) [P per shape; T, exact].
+- On these shapes, whether the fast reading keeps a second lap reduces to a finite list of slow-reading inequalities [P per shape]. This is part of G2's `d_max` side for one fast reading [PARTIAL: four shapes tested beyond the 108; three shapes per member; the general claim not derived].
+- Nothing committed.
+
+## E993 (2026-11-29): does the order of the gaps force the third window's cut-off? No. Population: E340 one-fast crossers with `max S > 105/17`, `f` at window-1 lap 1, and three or more first-arc windows. On 235 of them, window 2 keeps part of the lap-2 interval `P = (15, 17 s6/7)`, and window 3 removes it on all 235. The cut-offs fall into 22 groups of window shapes, each a closed link between window 3's ends and the surviving piece's ends [T, exact]. For the largest family (δ₂ then α₃, 123 members and 1 with a tie), a relaxation keeps only the reading order, the window order, and the links by which window 2 keeps the piece and window 3 would keep it too. It has 18,918 points on a `1/50` grid [T, exact], so the order and those links do not force the cut-off. Every one of the 18,918 points is a slow set with a different window structure: a window of length at least `2/7` empties its `A_1` by E991 item 2's bound [L, E445; PROVISIONAL: covering, as tagged there: a window length against a zone width, supporting where the pass intervals lie]. Near the 235 members, 53,248 perturbed slow sets give no slow set with three or more windows and two components [T, exact]. What forces the cut-off is the rest of the window structure, which is not derived
+
+**Owner (2026-11-29):** *"Yes, check it"*, on E992's Proposed line (for the members where window 2 keeps `P`, write window 3's cut-off and check whether the window order forces it).
+
+**Map:** goal G2 (rules file), `d_max` side, owner item M071. E992's first Still-not-understood item, at its smallest case. Place: the slow set's first-arc windows and window 1's lap-2 pass interval `P` cut by windows 2 and 3 (E930 item 1, E939's `k1 = 2` item, E990 to E992).
+
+**Record read (rule 13):** E990 to E992 in full (log lines 22981, 23058, 23131). Reuse: E992's setter notation and its α₂, δ₂ and β₃ shapes, E991 item 2's length bound (E445's `long_cell_survives` [L]), E991's exact walk, and `two_fast_tail_v4.clear_windows`. I searched `docs/n8` and both Lean trees for `window order`, and the `docs/n8` files containing `relaxation` (69) for `window order`, `9/s5` and `third window`. The only hit is E992's Proposed line (log line 23190); there is no earlier test of this question.
+
+**1. The 235 and their third-window cut-offs** [T, exact].
+- **Artifacts.** `m071_third_gap_v1.py` (SHA-256 begins `8f3e7494`) computed every member and wrote `m071_third_gap_v1.pkl` (`536365d6`). It then stopped while grouping: window 1's right-end tag carried 17 as a string, and its `.out` is the traceback. `m071_third_gap_v2.py` (`cd35fb2d`) groups from the `.pkl` with that tag read as `17 s6/7`.
+- **Counts.** 235 members: 52 with 3 windows, 153 with 4 and 30 with 5. Window 3 keeps no piece on 235 of 235. There are 22 groups by (window 2 shape, window 3 shape, laps, mode, binding ends).
+- **The largest groups:**
+  - δ₂ `(9/s4, 7/s3)` lap 4, then α₃ `(25/s6, 23/s5)`: 123 in seven groups, and 1 more where `7/s3 = 9/s4` (E992's tie). The piece runs from `lo = 15` or `31 s4/9` to `hi = 17 s6/7`.
+    - Reach below, 97: α₃'s last nonempty interval ends at or below `lo`, at lap 6 (`49 s5/23`, 86, lap 7 empty), lap 7 (`57 s5/23`, 10, lap 8 empty) or lap 5 (`41 s5/23`, 1, lap 6 empty). The tie member is of this kind, at lap 6.
+    - Gap, 26: lap 7 ends at `57 s5/23 ≤ lo` and lap 8 starts at `63 s6/25 ≥ hi`, which holds for every `s6` because `63/25 > 17/7`.
+  - `(9/s4, 15/s6)` lap 4, then `(17/s4, 23/s5)`, 40. Lap 4 ends at `33 s5/23 ≤ 15`, and lap 5 is empty.
+  - α₂ lap 7, then β₃ `(17/s3, 31/s6)`, 21. These are E992's, between `65 s6/31` and `71 s3/17`.
+  - The remaining 50 are in 11 smaller groups (`_v2.out`), each a reach-below link with the next lap empty.
+
+**2. Does the order force it?** [T, exact; `m071_third_gap_v4.py` (`013f0494`) and `.out`].
+- **(A) The relaxation.** It is taken for the δ₂ then α₃ family. Constraints:
+  - `1 < s2 < s3 < s4 < s5 < s6 ≤ 7` and `s6 > 105/17`;
+  - the window order `7/s6 < 9/s4 < 7/s3 < 25/s6 < 23/s5 ≤ 7`;
+  - δ₂'s lap 4 meets `P`: `31 s4/9 < 17 s6/7` and `33 s3/7 > 15`;
+  - α₃'s lap 7 meets the piece: `57 s5/23 > max(15, 31 s4/9)`, `55 s6/25 < min(17 s6/7, 33 s3/7)` and `55 s6/25 < 57 s5/23`.
+  - On the grid of step `1/50` in `s3..s6`, with `s2 = (1 + s3)/2`, 18,918 points satisfy all of them, exactly. So the order and these links do not force the cut-off.
+- **(B) Realisation.** Each of the 235 members was perturbed 300 times (`s2..s6`, relative size `10⁻³` to `5·10⁻²`, denominators `10⁶`, seed 11), keeping the order, `s6 ≤ 7` and `s6 > 105/17`. That gives 53,248 slow sets; another 17,252 were rejected. Each one's exact `A_1` was computed from the pass intervals, starting from `(7, 2/L)`.
+  - Slow sets with three or more windows: 5,105 with one component, 701 with none (3 windows), 12,169 with one and 34,544 with none (4 or more windows).
+  - None has two components.
+
+**Rule 22.**
+- **The 2 candidates of `m071_third_gap_v3.py` (`a79b217d`).** v3 found two perturbed slow sets with three windows and two or three components. The cascade gives `R* = 1` at the midpoint of every extra component.
+  - (i) Window 1 is very short: `7/s6` within about `2.4·10⁻⁵` of 1 (steer).
+  - (ii) Forced by `two_fast_tail_v4.pass_set`, line 35. For a first window with `(b + a) > 8·10⁴ (b − a)` it returns `(7, ∞)`, so every `f` was counted as passing window 1.
+  - (iii) An instrument artifact, not a mechanism. `_v4.py` repeats v3 with the same seeds and the exact pass intervals, and finds 0 candidates; the per-class counts move by at most 3.
+  - The shortcut does not affect E989 to E992's population results. On all 4,786 one-fast crossers, the exact rebuild equals the walk: E990 item 1, 547 of 547, and E991 item 1, 4,239 of 4,239.
+  - **Understood.**
+- **The relaxation points of (A)**, all 18,918 (`m071_third_gap_v7.py` (`664827c6`) and `.out`; `_v5.py` (`d60120c1`) and `_v6.py` (`2c3b5cc6`) ran the first 400 in loop order and agree).
+  - (i) Their real windows are not the family's. They have 7 to 9 first-arc windows (7 on 4,675, 8 on 13,057, 9 on 1,186). An extra window `(9/s5, 7/s4)` comes before δ₂'s, because `s4/s5 < 7/9` (18,918 of 18,918), so δ₂ is not window 2. On the first 400, δ₂ is window 3 and α₃ is window 3 on none (`_v5.out`).
+  - (ii) Forced by a window of length at least `2/7` (18,918 of 18,918) [L, E445; PROVISIONAL: covering: a window length against a zone width, supporting that no fast reading above 7 passes that window]. By E991 item 2, `2/L ≤ 7`, so `A_1` is empty. The longest window is window 4 on 18,885: `(9/s3, 7/s2)` 9,048, `(17/s5, 7/s2)` 9,668, `(9/s3, 15/s4)` 22, and 147 where two readings set one end at once. On 33 it is `(41/s6, 39/s5)`, at window 7 or 8. The relaxation constrains none of these windows.
+  - (iii) The same mechanism, the length bound.
+  - **Understood**, 18,918 of 18,918: no relaxation point is a slow set of the family's window type, and each has an empty `A_1` by the length bound.
+
+**Still not understood, in order:**
+- what in the window structure forces window 3's cut-off. Item 2 shows the order and the keep links alone do not force it, and no perturbed slow set with three or more windows keeps two components. A relaxation that fixes each member's whole window type is not run;
+- E992's general item, that three or more first-arc windows leave no second component for every slow set;
+- which ends set the span of `A_1(S)`, and why the largest span ratio is exactly `13/35`;
+- from E983: why the high landings need exactly one fast reading; M071 for two or more fast readings; E973's list from E969's four LP items on.
+
+**Proposed:** the first item. For each of the 235, fix its whole window type: every window's setters and the order of all window ends. Add the links by which window 2 keeps the piece and window 3 would keep it too. Then decide exactly whether that system has a point: a rational witness checked by recomputing the windows, or a Farkas certificate checked in Fractions.
+
+Existence step named (rule 1): existence at the AP is taken as proved, as the owner states. This entry describes the set that pins the fast reading; it bounds where landings fall and makes no existence step open.
+
+**Consequence (M7):**
+- The order of the gaps, with the keep links, does not force the third window's cut-off [T, exact: 18,918 relaxation points]. Near the 235 members, no slow set with three or more windows keeps two components [T, exact: 53,248 slow sets].
+- Every relaxation point (18,918 of 18,918) has an empty `A_1` through a window the relaxation leaves out, by the length bound [L, E445; PROVISIONAL: covering, as tagged in item 2]. The window structure as a whole is the object to test next.
+- Nothing committed.
+
+## E994 (2026-11-29): E993's 235 with each member's window structure fixed, decided exactly. Population: E993's 235 one-fast crossers. Two levels of fixed structure, each a system of linear relations in the slow readings. **CELL** is the order of every slow zone endpoint `(8j ± 1)/s_i` in `[1, 7]`. It fixes every first-arc window. At CELL, window 3's cut-off is forced on 235 of 235: for each pair of laps, window 2 and window 3 cannot both keep part of `P`, with an exact Motzkin certificate checked in Fractions [P per cell, 76 distinct cells; T, exact; undecided 0]. So window 3 removes window 2's piece for every slow set in those 76 cells, not only at the 235 members [P per cell; PROVISIONAL: covering, through E930 item 1, which supports reading a second pass-interval piece as a second component of `R* > 7`]. **TYPE** is every window's setters and the order of all window ends. At TYPE the cut-off is forced on 87 and not forced on 148. Every TYPE witness (5 distinct slow sets) has 8 to 10 real windows and a window of length at least `2/7`, so its `A_1` is empty [L, E445; PROVISIONAL: covering: a window length against a zone width, supporting that no fast reading above 7 passes that window]. What TYPE leaves out is that the stretches between windows are covered by zones [PROVISIONAL: covering: the slow zones cover the stretches between windows, supporting that the type's windows are the only ones]
+
+**Owner (2026-11-29):** *"Yes, run it"*, on E993's Proposed line (for each of the 235, fix the whole window type and decide exactly whether window 2 and window 3 can both keep the piece: a rational witness checked by recomputing the windows, or a Farkas certificate checked in Fractions).
+
+**Map:** goal G2 (rules file), `d_max` side, owner item M071. E993's first Still-not-understood item: what in the window structure forces window 3's cut-off. Place: the slow set's first-arc windows and window 1's lap-2 pass interval `P = (15, 17/b1)` cut by windows 2 and 3 (E930 item 1, E939's `k1 = 2` item, E990 to E993).
+
+**Record read (rule 13):** E990 to E993 in full (log lines 22981, 23058, 23131, 23199). I searched the log, `docs/n8` and both Lean trees for `Farkas` and `Motzkin`.
+- **Hits.** 23 lines in the log, 47 files in `docs/n8`, and `FourDistinct.lean` in both Lean trees (`LonelyRunnerFresh/Fresh/` and `LonelyRunner/LonelyRunnerFresh/Fresh/`, line 320 in the first: a `linarith` tree generated from an exact Fourier–Motzkin check). The 23 log lines, by entry: E49 (1694), E50 (1722), E124 (4486), E319 (10755), E337 (10921), E344 (10981, 10985), E347 (11008), E354 (11072, 11073), E359 (11116), E373 (11226), E420 (11811), E447 (12579), E830 (18398), E836 (18510, 18514, 18518), E837 (18533, 18541), E949 (21166, 21218) and E993 (23248, its Proposed line, which this entry carries out). I read the hit lines of E347, E420 and E949 for the method. The `docs/n8` files outside the log were not read hit by hit.
+- **Reuse.** The certificate is E420's form, and finding it is E949's: the LP finds the support, and Fractions solve and check it. The code is new. E420's `LonelyRunner/experiments/nN/redo/modgap_tree_exact_v1.py` builds its rows for that entry's cell tree, not for window ends and pass intervals. The windows come from `fast_cover_v1.clear_windows`, and the members are E993's (`m071_third_gap_v1.pkl`).
+
+**1. The decision** [T, exact; `m071_window_type_v1.py` (SHA-256 begins `57e22201`), `.out` and `.pkl`].
+- **The relations.** Every comparison of window or zone ends `n1/s_i < n2/s_j` is the linear relation `n2 s_i − n1 s_j > 0`, homogeneous in `(s1, …, s6)` with `s1 = d_min = 1`. A member's exact ties become equalities. Both levels add `0 < s1 < s2 < … < s6`. CELL also keeps each reading's first endpoint above 7 above 7.
+- **Why CELL fixes the windows** [P]. `clear_windows` reads only the order of the zone endpoints in `[1, 7]` and of 1 and 7. So every slow set in a member's cell has the member's windows, with the same setters.
+- **The keep links.** For laps `(p2, p3)`: `P`, window 2's lap-`p2` interval `((8p2 − 1)/a2, (8p2 + 1)/b2)` and window 3's lap-`p3` interval all meet. That is every low end below every high end, a conjunction.
+- **Laps 2 to 15 are exhaustive** [P]. A window has `1 ≤ a < b ≤ 7`. So `(8p − 1)/a < 17` needs `p ≤ 15`, and `(8p + 1)/b > 15` needs `p ≥ 2`.
+- **Deciding.** An LP (scipy HiGHS, steer only) proposes either a witness or a certificate.
+  - A witness is a rational point checked exactly on every relation.
+  - A certificate is `y ≥ 0` on the strict relations with sum 1, and `w` free on the equalities, with `Σ y c + Σ w e = 0` exactly. Any point satisfying the strict relations would give `0 = Σ y_k (c_k · s) > 0`.
+  - When `p2` alone (`P` with window 2) has a certificate, it covers every `p3`.
+- **CELL.** Forced on 235 of 235.
+  - At the other laps, window 2 alone is impossible: 3,055 certificates.
+  - At each member's own lap `p2`, all 14 values of `p3` have certificates: 235 × 14 = 3,290.
+  - Undecided 0.
+- **TYPE.** Forced on 87, not forced on 148, undecided 0.
+
+**2. Checks** [T, exact; `m071_window_type_v2.py` (`00bb909f`) and `.out`].
+- Each member satisfies its own base relations exactly (asserted in v1).
+- Each member keeps `P` at window 2 at exactly one lap (235 of 235). That lap is the one CELL finds feasible (235). Every other lap has a certificate (3,055).
+- At each member, the window-3 keep relations fail for every `p3` (235 of 235).
+
+**3. What the certificates use** [T, exact; `_v2.out`, and by group `m071_window_type_v3.py` (`d2e90c2e`) and `.out`].
+- **By kind.** Of the 3,290 window-3 certificates, 117 use no cell relation: the keep relations and the reading order decide them. The others use 1 to 5 cell relations (902, 1,139, 741, 345 and 46).
+- **By group, TYPE verdict:**
+  - δ₂ then α₃, 123 members: not forced at TYPE. The cell relations used most are `1 < 7/s6`, `15/s5 < 17/s6`, `33/s6 < 31/s5`, `23/s5 < 15/s3` and `41/s5 < 47/s6`.
+  - `(9/s4, 15/s6)` then `(17/s4, 23/s5)`, 40: forced at TYPE.
+  - α₂ then β₃, 21: forced at TYPE.
+  - `(9/s2, 15/s6)` then `(25/s5, 23/s4)`, 15: not forced.
+  - `(9/s3, 15/s6)` then `(17/s4, 23/s6)`, 14: forced.
+  - `(9/s3, 15/s6)` then `(17/s3, 23/s5)`, 10: forced.
+  - α₂ then `(33/s5, 15/s2)`, 9: not forced.
+  - `(17/s3, 31/s6)` then `(33/s4, 47/s6)`, 2: forced.
+  - The tie member, window 2 the single instant `7/s3 = 9/s4`, 1: not forced.
+- **Distinct structures.** The 235 occupy 76 distinct cells and 17 distinct window types (`m071_window_type_v4.py` (`95f3f18a`) and `.out`).
+
+**Rule 22.**
+- **The 148 members not forced at TYPE** (5 distinct witness slow sets; `_v2.out` item (c)).
+  - (i) Each witness's real windows are not the type's: 10 windows on 124 members, 9 on 15 and 8 on 9.
+  - (ii) Forced by a window of length at least `2/7` (148 of 148) [L, E445; PROVISIONAL: covering: a window length against a zone width, supporting that no fast reading above 7 passes that window]. By E991 item 2, `A_1` is empty (0 components on 148 of 148). TYPE has no relation saying that the stretches between windows are covered by zones, and the witnesses open extra windows there [PROVISIONAL: covering: the slow zones cover the stretches between windows, supporting that the type's windows are the only ones].
+  - (iii) The same mechanism as E993's relaxation points.
+  - **Understood.** CELL, which carries those relations, is forced on all 148.
+- **The 25 members with an exact tie in their cell** (`m071_window_type_v5.py` (`d261c2ca`) and `.out`; by group in `_v3.out`).
+  - (i) Two endpoints coincide at the stored readings. On 19, `s6 = 7` exactly (`1 = 7/s6` and `7 = 49/s6`), and window 1 is the single instant 1. On 3, `7/s3 = 9/s5`. There is 1 each of `9/s2 = 23/s6`, `7/s3 = 9/s4` and `7/s2 = 9/s3`.
+  - (ii) Forced by the stored readings. The cell is then a lower-dimensional piece, and the certificate carries the equalities with free multipliers.
+  - (iii) The same mechanism: forced at CELL on all 25.
+  - **Understood.**
+
+**Still not understood, in order:**
+- E992's general item, that three or more first-arc windows leave no second component for every slow set. Item 1 proves window 3's cut-off on the 76 cells that hold the 235 [P per cell]. Other cells with three or more windows, and windows past the third, are not decided;
+- which ends set the span of `A_1(S)`, and why the largest span ratio is exactly `13/35`;
+- from E983: why the high landings need exactly one fast reading; M071 for two or more fast readings; E973's list from E969's four LP items on.
+
+**Proposed:** the first item, from the 76 cells outward. Cross one relation of each certificate's support at a time. Then decide each neighbouring cell exactly, with item 1's procedure extended to every window and lap, for whether `A_1` has a second component.
+
+Existence step named (rule 1): existence at the AP is taken as proved, as the owner states. This entry describes the set that pins the fast reading; it bounds where landings fall and makes no existence step open.
+
+**Consequence (M7):**
+- Window 3's cut-off is forced by the order of the slow zone endpoints. On each of the 76 cells that hold the 235 members, no slow set lets windows 2 and 3 both keep `P` [P per cell, exact certificates; PROVISIONAL: covering, through E930 item 1, for the reading as `R* > 7`].
+- Window setters and the order of window ends force it on 87 members and not on 148. There the covering of the stretches between windows is needed [PROVISIONAL: covering: the slow zones cover the stretches between windows, supporting that the type's windows are the only ones]. Without it the witnesses gain windows, one of length at least `2/7` [L, E445; PROVISIONAL: covering, as tagged in Rule 22].
+- For G2's `d_max` side this is a finite description per cell [PARTIAL: 76 cells; window 3 only; other cells not decided].
+- Nothing committed.
