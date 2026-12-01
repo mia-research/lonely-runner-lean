@@ -23452,3 +23452,954 @@ Existence step named (rule 1): none made. This entry checks where landings fall;
 **E988 amendment (2026-11-30, same session): the v3 mixed-endpoint emitter's soundness story, stated fully.** (1) The two independent checks agree: every v3-emitted leaf passes exact corner verification (309,888 checks, 0 violations — arc conditions and per-witness length at all 8 corners of every leaf box), AND v3 certifies NONE of v2's 69 probe-certified cells — correct, because v2's grid-point certification carried two independent soundness bugs: (a) the pair-form (cap-2 + cap-5 windows) leaves the d ∈ [c, 2c] sub-range uncovered (win_leaf6_cap with K=2 needs d ≥ 2c; K=5 needs d ≥ 5c; the wedge d ∈ [c, 2c] has no covering window); (b) the length filter ran at the grid POINT's c, not at the corners' — a smaller corner-c invalidates the length. So v2's shallow-depth "certifications" were unsound and v3's rejection is the correct behavior; v3 is sound (verified) and complete (the mixed-endpoint arcs are exactly the all-corner good set, so v3 certifies every certifiable cell — a strict improvement over the grid sweep, not bit-for-bit). (2) The all-form leaf (cap-1, target 1/(3c_lo)) dominates: it serves every d ≥ c with no d-split; cap-inf over a BOX is algebraically dead (the mixed arc is always shorter than 2/(3c_hi) for ratio > 1). (3) The band trees now RUN: band-1 3880 leaves/1750 opens in 7s, band-2 4608/3028 in 13s, band-3 4382/6495 in 27s (v2: band-1 unfinished at 31+ CPU-min). The opens need deeper bisection (MAXD was 14) — the opens' c-ratio hasn't converged to ≤ 5/3 (the cap-1/m=0 condition); MAXD 18-20 with the same emitter will close most; the remainder feeds hmid as before. (4) The detached band-1 run (PID 59067, nstar6_band1_v2.json, the OLD v2 emitter) is superseded by the v3 outputs nstar6_band{1,2,3}_v3.json ✓ landed in-tree. Next session: the v3-leaf → Lean chunk emitter (the win_leaf6_all payload takes window+shifts+box; leaves close by linarith from box bounds — the BandWindow1723 pattern), then the per-band grand theorems discharging hmid/hct band-by-band, and the hfi strip (4-var pieces) + rotation-backward branch.
 ## E997-AMEND (2026-11-30): the NStar6 emitter session completed before shutdown — v3 is a STRUCTURAL replacement, sound and complete [T: 0 violations over 309,888 exact corner checks on all v3 leaves; bands 1-3: 12,850 leaves / 9,673 opens]. (1) The emitter speedup landed as more than vectorization: `nstar6_tree_emit_v3.py` replaces the 27/125/729-grid-point sweep with the DIRECT all-corner computation (mixed-endpoint arcs [(m+1/6)/x_lo, (m+5/6)/x_hi] per reading = the exact intersection-over-corners) — band-1's 3,880 leaves in 7 SECONDS (v2: 31+ CPU-min unfinished); the numpy-steered two-phase companion (`nstar6_fastclear_v1.py`) verified bit-for-bit vs the old win_pieces4 on 2,457 exact points (0 mismatches). (2) **v2 had TWO independent soundness bugs, both found by the verification loop and both FIXED by v3**: pair-form leaves left `d ∈ [c, 2c]` uncovered, and the length filter fired at the grid point's c instead of the corners' — v3 certifies NONE of v2's 69 probe-certified cells (correct: those certifications were unsound) and its mixed-endpoint arcs ARE the exact all-corner good set, verified from both directions. E997's emitter-bug item resolves: the fix is v3 itself. (3) The remaining `nStarK_six : NStarK 6` path is unchanged and now cheaper: (a) v3→Lean chunk emitter + per-band grand theorems discharging hmid/hct (mechanical, the BandWindow1723 pattern — opens need deeper MAXD until c-ratio ≤ 5/3); (b) hfi strip 4-var pieces; (c) rotation-backward. NStarK 7 = NStarK 6 + the landed ladder. All 5 commits axiom-clean standard-three
 ## E997-AMEND-2 (2026-11-30): the tail dispatch skeleton LANDED before shutdown — `Fresh/TailDispatchRebuilt.lean` [L; pushed 3366a7ba, both compositions standard-three from one complete run]. (1) `TailDispatchSlots`: one field per E850-E862 mechanism, each documented with its log entry + consumption chain + discharge status — cap17/cap51 dischargeable NOW kernel-clean; twoFast/threeFast in flight (cap51 slices); narrowCore LANDED kernel-clean and routed directly; anchoredLift's rebuild MUST carry E857's phase-control caveat (the scale-4097 counterexample refutes the naive transport — preserved in the slot doc); blockLap/relLapFiniteness/upperBlockReserve small rebuilds; harmonicPhase moderate (mod-9 instance); nearLinePlane marked NEW MATHEMATICS (placeholder, the named redesign risk, cannot yet be stated); closeResidue = the umbrella, signature mirroring `bandClearPoint_above51_of_retained_residual`'s residual exactly. (2) `tailAbove51_of_dispatch` proved to `tailBelow17_of_above51`'s EXACT `above` premise (normalize → Tuple.sort with pin + hd51 → sector routing cap17→cap51→twoFast→threeFast→narrowCore→closeResidue → `cascadeLandsBelow17_of_clearPoint`); `tailBelow17_rebuilt` composes to the full premise. (3) The dependency order is in the file header: cap51 slices → small rebuilds (orderable anytime) → NStarK 6/7 → nearLinePlane → closeResidue last. (4) Correction to the agent's stale note: the [25,29) Grand abort was ALREADY fixed inline (E997; the R tail runs on the fixed Grand). With this, BOTH premises' skeletons are landed: BandCertData6 via BandComp + the wired tranche slots; TailBelow17 via TailDispatchRebuilt + the NStarK flight — the next session assembles proofs into named slots on both fronts simultaneously
+
+## E999 (2026-11-30): correction to E998 item 3. The fast-reading step `nStarK_succ_fast` / `cell_step` is the owner's native R8 (`LRC/Spec/FastRunnerN.lean`, `lonely_of_fast_runner`, 2026-09-24; used natively at order six by `OrderSixN.lonely_six_of_fast`), ported in `Fresh/TailFast.lean` (lines 9 to 14); it is not the shape E924 withdrew. E924 withdrew E923, review items B1 and B7 and `Fresh/TailExistence.lean` for making existence open (rule 1); its item 2 calls the step "the literature's order-reduction argument", as the way E923 supplied its restated conjecture. That provenance label does not fit: the step is native R8. What remains of E998's flag is the window: `NStarK k` requires the lower-order clear instant in the first two windows, which the native orders 6 and 7 (`lonelyRunnerAtN_six`, `lonelyRunnerAtN_seven`, no window) do not give. Put to the owner as a ruling. No run
+
+**Owner (2026-11-30):** *"Rule on NStarK first"*, after E998.
+
+**Map:** none; a correction and a ruling request.
+
+**Record read (rule 13):** `LonelyRunner/LonelyRunner/LRC/Spec/FastRunnerN.lean` lines 1 to 60 and 117 to 141; `LRC/Spec/OrderSixN.lean` lines 20 to 35 and 213 to 219; `Fresh/TailFast.lean` lines 1 to 16; E924 item 2 (line 19703) in full; `MANUSCRIPT_v21.md` section 17A (line 3393 on) and section 6A row "No window, no bound on when" (line 1747); rule 7 in full. Name search over the 22 files for `lonelyRunnerAtN|lonely_six_nat|lonely_seven_nat|OrderSixN|OrderSevenN|RealSixN|RealSevenN|existenceAtN` (none) and `FastRunnerN` (`TailFast.lean` only). File count: 22 files in `LonelyRunnerFresh/Fresh/*.lean` mention `NStarK` or `NStarAtMostOne` (21 mention `NStarK`, the defining file included).
+
+**1. What stands from E998:** items 1 and 2 (E992 to E996 studied a proxy). Item 3's account of the band and zone premises (coverings, E925's displacement derivation owed) stands. Item 3's sentence "E924 item 2 names this shape as imported" is withdrawn: the step is native R8.
+
+**2. The window.** `NStarK k` (`TailFastLadder.lean:49`, OWED) asks for a `1/k`-clear instant of the slow set in reading 1's range of the first two windows; R8 then places the order-`k+1` instant within the cell. The native lower orders give a clear instant with no window. The window is what makes `TailFast.cascadeLandsBelow17_of_fast` land below 17, as `TailBelow17` (`FilterAssembly.lean:1102`) asks. A bound on when the instant falls is the shape the firewall's row excludes as a requirement and that rule 7 lists as a cap; the 2026-10-05 relaxation names counting tools and coverings.
+
+**3. E998's Proposed line:** its "then the `R*` bound from the same moves" is withdrawn as a target; a bound on `R*` stated for its own sake is a bound on when. E938 [P] ties a finite catalogue by `S`-names to a bounded `R*`; the bound is to come from where the cascade lands, or from high-`R*` outcomes being repeats at another scale (M071).
+
+**Ruling requested:** whether the window in `NStarK` is (1) dropped, the fast-top part resting on R8 with the native orders as they stand, its landing premise becoming loneliness alone (the replacement E924 recorded, review item B1, as making existence open); (2) kept as a tagged Lean step under an extended relaxation; or (3) owed until it comes from where the cascade lands, with that line paused.
+
+Existence step named (rule 1): none made.
+
+**Consequence (M7):** E998 item 3 corrected as above. Nothing committed.
+
+## E1000 (2026-11-30): owner ruling on E999's question: the window in `NStarK` must come from where the cascade lands, not from a separate proof. `NStarK 6` and `NStarK 7` (= `NStarAtMostOne`, `Fresh/TailFast.lean:130`) stay OWED until then, and the other session's line proving the window version separately (E987, E988: `NStarK 6`, `NStarSix*`, `nStarK_six_full`) is paused. R8 itself (`LRC/Spec/FastRunnerN.lean`, ported in `Fresh/TailFast.lean`) is native and unaffected. No run
+
+**Owner (2026-11-30):** chose *"Window from the cascade"* on the choice card put with E999's question (E999's "Ruling requested" option (3)), whose text read: "The window must come from where the cascade lands (the G1 and G2 work), not from a separate proof. NStarK stays owed until then, and the other session pauses that line."
+
+**Map:** none; a ruling.
+
+**1. What the ruling covers.** The requirement that the slow set's `1/k`-clear instant lie in reading 1's range of the first two windows (`InRangeK`, `TailFastLadder.lean:40`). It is to be read from the cascade's landing (G1, G2), not supplied by a separate proof. `NStarK 3`, `NStarK 4` and `NStarK 5` are already theorems [L]: `nStarK_three` (`TailFastLadderBase.lean:55`; its fast-top case goes through `cell_step`, tagged [PROVISIONAL: covering] in `TailFastLadder.lean`), `nStarK_four` (`Box4.lean:111`; the covering tags are in `NStarFour.lean`), `nStarK_five` (`NStarFiveFinal.lean:53`; its leaves carry [PROVISIONAL: covering] in their own files). Each carries the window, proved separately. Whether the ruling applies to them is not stated in the option text and is not ruled; they are left as they are. The files already built (22 in `LonelyRunnerFresh/Fresh/` mention `NStarK` or `NStarAtMostOne`) stay as they are; nothing is moved or edited by this entry.
+
+**2. For the parallel session.** The line of E987 and E988 (proving `NStarK 6` by region map, analytic families and generated pieces, towards `NStarK 7`) is paused by this ruling. It was not reachable from this session by message; this entry is the record.
+
+**3. What does not change.** R8 (`lonely_of_fast_runner`) and its cell form; the band and zone premises (coverings, under the 2026-10-05 relaxation, with E925's displacement derivation owed); E998 items 1 and 2 and E999.
+
+Existence step named (rule 1): none made.
+
+**Consequence (M7):** the fast-top part of `TailBelow17` is owed to the cascade's landing. The next step is E938's open item through the cascade (E998, with E999 item 3's withdrawal of the `R*` bound as a target). Nothing committed.
+
+## E1001 (2026-11-30): E938's open item, started. E998's Proposed reading of the 92 high landings' moves was already done at E939 item 1 (each passes every first-arc slow window inside one zone of the one fast reading); what stays open is E939 item 4's: why no crosser with two or more fast readings lands at `R* ≥ 11`. On E340's 4,939 crossers, through the cascade, the landing splits into two parts: `a1`, the slow set's own first clear instant at or after 9 (`d_min`'s exit), and the excess `R* − a1` that the fast readings add. Both parts are smaller with more fast readings: `a1` at most about 11.34, 10.21 and 9.62 with one, two and three fast readings, and the excess at most about 2.32, 1.42 and 0 (floats steer; exact maxima in item 2) [OBS, exact; PARTIAL: E340's crossers only]. At the 92, a high landing comes from either part: in 25 the slow set itself opens at or after 11 and the fast reading is clear there; in 67 the fast reading is in the way at `a1` and carries the landing on, one zone per slow window [T, exact]. Why fewer slow readings give a smaller part of each kind is **not understood**. No covering set, cell or LP is used
+
+**Owner (2026-11-30):** *"Yes, start it"*, on E1000's next step.
+
+**Map:** goal G2 (rules file); owner items M062 and M071 (*"why R* < 12"*, E938's Consequence). Place: the cascade's landing at the gate crossers, split at `d_min`'s exit 9 into the slow set's own opening and the fast readings' run after it (E929 item 1 [P]: the landing is `F`'s cascade started at the opening of one of `S`'s windows).
+
+**Record read (rule 13):** E938 and E939 in full; E975 to E978 (headers); E983 (header and its Still-not-understood list); E989 to E996 (headers); `rstar_dmax_v1.py`, `rstar_dmax_v1b.py` and `.out`; `gate_single_fast_v2.py`; `wall_window_index_v5.py` (`cascade`, `windows`, `f_run`). Search: `grep -n "exactly one fast\|exactly one reading above\|one reading above .7 d_min\|need one fast\|need exactly one"` over the log, hits at lines 1116, 20356, 20419, 20444, 22820, 22870, 22912, 22920, 22970, 22981, 23047, 23105, 23188, 23246, 23316, 23388, 23432, 23440, 23446; each was read at the hit.
+
+**Correction to E998's Proposed line.** It asked to read the cascade's moves at the 92 high landings. E939 item 1 had done that: all 92 have `|F| = 1`, each first-arc pass is one move of the fast reading inside one zone, first lap 1. E998's record search did not include E939's body. Nothing else in E998 changes.
+
+**1. The crossers by number of fast readings** [OBS, exact; `experiments/n8/two_fast_stop_v1.py` (SHA-256 begins `f485f024`), `.out` and `.pkl`].
+- E340's 4,939 crossers (`R* > 7`, `d_min = 1`): `|F| = 1` in 4,786 (92 with `R* ≥ 11`, 4,694 in `[9, 11)`), `|F| = 2` in 149 and `|F| = 3` in 4, all in `[9, 11)`. None lies in `(7, 9)`.
+- The largest `R*` is `9903520314283042199192993792/854305237337811163612999167`, `82190693199511552/7884906295975985` and `6896136929411072/716708666853555` for one, two and three fast readings (about 11.59, 10.42 and 9.62, steer).
+- Every first-arc pass is one move when `|F| = 1` (4,786 of 4,786). With `|F| = 2` some pass takes two moves (149 of 149), and with `|F| = 3` three (4 of 4), as E939 item 4 recorded.
+- Landing kind: with `|F| = 1` and `R* ≥ 11`, 64 `F` exits and 28 openings; with `|F| = 2`, 133 and 16; with `|F| = 3`, 0 and 4.
+
+**2. The slow set's own opening after 9** [OBS, exact; `two_fast_stop_v2.py` (`80677104`), `two_fast_stop_v3.py` (`09ffd1c2`) and `two_fast_stop_v4.py` (`c546b099`), each with `.out`; v4 writes the exact `a1` and `R* − a1` of every crosser to `two_fast_stop_v4.pkl`].
+- `a1` is the first instant at or after 9 at which every slow reading is clear. `T ≥ a1` in every case, since `T` is clear for every slow reading and lies after 9.
+- Largest `a1`: `55169095435288576/4865960463302635` with one fast reading and `R* ≥ 11` (about 11.34); `242636247699934533880228347904/22112534925549525333035500709` with one and `R* < 11` (about 10.97); `18577348462903296/1819936999386841` with two (about 10.21); `6896136929411072/716708666853555` with three (about 9.62).
+- The excess `R* − a1` (the fast readings' run inside the slow windows after `a1`), largest: `765685081769632321310210129920/330207960295268905352436177113` at the 92 (about 2.32), `4503599627370496/2561832902252233` for the other one-fast crossers (about 1.76), `11226536535727687/7884906295975985` with two fast readings (about 1.42), and 0 at all 4 with three (v4). Smallest `a1` at the 92: `653632340742680785146737590272/70738328896169433166419062593` (about 9.24).
+- At the 92, the slow reading whose zone ends at `a1` is rank 4 at lap 6 in 79, rank 3 at lap 4 in 10 and rank 6 at lap 7 in 3 (ranks within `S`, `d_min` rank 1). `T = a1` in 25, `T` inside `S`'s first window after 9 in 54, and in a later window in 13.
+
+**3. The two kinds of high landing** [T, exact; `two_fast_stop_v4.py` and `.out`].
+- **The slow set opens late** (25 of the 92). `T = a1`: the landing is the opening of `S`'s first window after 9 (kind `open`, 25 of 25), and `f` is clear there (25 of 25). Here `a1 ≥ 11`.
+- **The fast reading carries it on** (67 of the 92). `f` is in the way at `a1`. In 54 the landing is `f`'s exit inside `S`'s first window after 9. In 13, `f` first passes one or two more slow windows after 9, each in one move of `f` (23 passes: lap 8 in 10, lap 9 in 13), and the landing is an `f` exit (10) or the next window's opening (3).
+- On this population a slow set with fewer readings opens earlier after 9, and the fast readings, which must also pass every first-arc window by chains of zones (E939 item 4, E975 item 1), add less after it. Neither is derived. The `a1` values belong to the slow sets of E340's crossers, a population selected by crossing the gate, so they are not a bound on all slow sets.
+
+**Rule 22.**
+- **The 25 with `T = a1`** and **the 67 with `T > a1`** (including those with `a1` near 9.24). (i) Features as in item 3. (ii) Forced by E929 item 1 [P]: the landing is `F`'s cascade started at the opening of `S`'s window; if `f` is clear at the opening, `T` is the opening; otherwise `f`'s one-zone passes (E930 item 1, `one_move_pass_iff` [L]) carry it to an `f` exit or a later opening. (iii) The same mechanism as E939's first-arc passes, continued after 9. **Understood.**
+- The open item stays **not understood**: (i) the feature, one fast reading at every `R* ≥ 11`, is as E938 records; (ii) what forces it is not derived; item 2 splits it into the slow set's opening after 9 and the fast readings' excess, and both are smaller with more fast readings on this population; (iii) whether the two parts come from one mechanism is not tested.
+
+**Proposed:** (a) the slow set's opening after 9 as a property of `S` alone: on E340's crossers' slow sets (five and six readings), read from the cascade of `S` started at 9 which slow reading sets the opening and at which lap, and what keeps five readings' opening earlier; (b) the excess, from the fast readings' moves inside the slow windows after `a1`. No new population.
+
+Existence step named (rule 1): none made. Every statement here locates a landing that exists.
+
+**Consequence (M7):** E939 item 4's open item is now stated in two cascade parts, the slow set's opening after 9 and the fast readings' excess after it [OBS, PARTIAL: E340's crossers]. G2's question "why R* < 12" (M062, M071) is unchanged. Nothing committed.
+
+## E1002 (2026-11-30): E1001's Proposed (a), the slow set's own opening after 9, read from the slow set's cascade started at 9 on the 4,879 distinct slow sets of E340's crossers (4,726 of six readings, 149 of five, 4 of four). Every one of the 67 six-reading sets that opens at or after 11 opens at reading 4's exit at lap 6, `a1 = 49/s4`, after reading 6 at lap 8, and its chain revisits a reading (67 of 67). Without a revisit the latest openings are about 10.99, 10.21 and 9.62 (steer) for six, five and four readings. No five- or four-reading chain revisits a reading (153 of 153). Every revisit is carried across the revisited reading's clear gap by two or more other moves, and one move could not do it in any of the 470 [P per case, PROVISIONAL: covering; T, exact]. Why five slow readings never revisit is **not understood** [PARTIAL: E340's crossers' slow sets]
+
+**Owner (2026-11-30):** *"Yes, run it"*, on E1001's Proposed (a).
+
+**Map:** goal G2 (rules file); M062 and M071 (*"why R* < 12"*). Place: the slow set's cascade from `d_min`'s exit at 9 to its first clear instant `a1` (E1001 item 2), which is where every gate crosser's fast readings start their run (E929 item 1 [P]).
+
+**Record read (rule 13):** E1001 in full; E977 item 1 (the revisit condition for two fast readings, `x > 3y`); E929 item 1; E939 items 1 and 4. Search: `grep -n "revisit\|recurs"` over the log, 135 lines. Read at the hits that concern a reading passing again in a chain: E141 (line 4868, the relay as a descending wave repeated lap after lap), E163 (line 5396, bridges recur; why "no return" is the conjecture itself), E170 (lines 5504 to 5510, pair recurrence), E203 (lines 6871 to 6906, passages, bridges and revisits: "each cluster obstructs once" is not the mechanism), E977 items 1 and 4. The other hits are about recursion of windows or documents, or recurrences of setters in other populations; they were not read in full.
+
+Units: `d_min = 1`, instants as `R = 8t`. `s2 < … < s6` are the slow readings above 1, by rank in `S`.
+
+**1. The chains** [T, exact; `experiments/n8/slow_open9_v1.py` (SHA-256 begins `64c67394`), `.out` and `.pkl`].
+- The slow set's cascade from `R = 9` (`wall_window_index_v5.cascade`, started at `t = 9/8`). `d_min` is clear on `[9, 15]`, so every move is set by `s2` to `s6`.
+- Moves: up to 8 for six readings, up to 3 for five, up to 3 for four. No move (`a1 = 9`) in 497 six-reading and 49 five-reading sets.
+- A reading recurs in the chain in 395 of 4,726 six-reading sets, and in none of the 149 five-reading and 4 four-reading sets.
+- Largest `a1`: `55169095435288576/4865960463302635` (six), `18577348462903296/1819936999386841` (five), `6896136929411072/716708666853555` (four); about 11.34, 10.21 and 9.62 (steer).
+
+**2. The openings at or after 11** [T, exact; `slow_open9_v2.py` (`30f8dfd0`) and `.out`].
+- 67 six-reading sets have `a1 ≥ 11`. In all 67 the last two moves are reading 6 at lap 8 and reading 4 at lap 6, and `a1 = 49/s4`, reading 4's exit from its lap-6 zone.
+- In all 67 a reading recurs (`slow_open9_v4.py` (`dedb0827`) and `.out`): reading 4 at laps 5 and 6 in 49, reading 6 at laps 7 and 8 in 44, reading 5 at laps 6 and 7 in 12; 33 have more than one.
+- Of the 328 six-reading sets that revisit but open below 11, none has reading 4 recurring at laps 5 and 6. 34 also end with reading 6 at lap 8 and reading 4 at lap 6, at `49/s4 < 11`; the other 294 end with reading 2 at lap 3 then reading 6 at lap 8 (158), reading 5 at lap 7 then reading 6 at lap 8 (135), or reading 4 at lap 7 then reading 5 at lap 8 (1) (v4).
+- Without a recurrence, the largest `a1` is `55169095435288576/5019785052192171` (six readings, about 10.99, steer), and the five- and four-reading values of item 1. With a recurrence, `55169095435288576/4865960463302635`.
+- Recurrences by reading and laps, with the moves between the two visits: reading 4 at laps 5 and 6 (49, with 3 to 5 moves between) or 6 and 7 (1); reading 5 at 6 and 7 (65) or 7 and 8 (1); reading 6 at 7 and 8 (354); 2 to 5 moves between.
+
+**3. A revisit needs two or more bridging moves here** [P per case, PROVISIONAL: covering; T, exact; `slow_open9_v3.py` (`80c3da9b`) and `.out`].
+- Between two visits of `x` at laps `p` and `p + 1`, the state crosses `x`'s clear gap `[(8p + 1)/x, (8p + 7)/x]`, of length `6/x`, on other readings' zones. One zone of `y`, of length `2/y`, holds that gap only if `y < x/3` [PROVISIONAL: covering; the claim supported is that no single other move carries the state across `x`'s gap]. `d_min` cannot, being clear on `[9, 15]`, and every gap here ends at or before 15 (470 of 470).
+- At all 470 recurrences no slow reading other than `d_min` is below `x/3`. So each revisit takes two or more other moves, as item 2's counts show.
+
+**4. Reading.** On these slow sets, an opening at or after 11 is reading 4's exit at lap 6, reached only after the chain has revisited a reading, and a revisit takes at least three moves before it: the first visit and two bridging moves. Five slow readings never revisited here. This is why, on this population, the slow side of the landing reaches 11 only with six slow readings, and with six slow readings there is room for one fast reading only. That it must be so for every slow set is not derived.
+
+**Rule 22.**
+- **The 67 openings at or after 11.** (i) Feature: `a1 = 49/s4` after reading 6 at lap 8, with a recurrence. (ii) Per case, the chain's exact moves place the witness (item 2); why the chain must revisit to reach reading 4's lap-6 zone is not derived. (iii) 34 of the 328 revisiting sets that open below 11 end with the same two moves; for them the opening is again reading 4's lap-6 exit, `49/s4`, since a cascade's last state is its last setter's exit, and it is below 11. They also differ in what recurs: reading 4 recurs at laps 5 and 6 in 49 of the 67 and in none of the 328 (v4). The other 18 of the 67 have only reading 6 recurring, so that difference does not separate all 67, and whether it is the forcing feature is not tested. A revisit here is a reading passing again on its next lap, E203's definition of a revisit (line 6890). Status: **not understood**, for (ii) and (iii).
+- **No recurrence with five or four slow readings** (153 of 153). (i) Feature: every chain uses each reading at most once, and at most 3 moves. (ii) Not derived. Item 3 shows that a revisit needs two bridging moves, but a five-reading set has four readings above 1, so the count alone does not exclude it. (iii) Not tested. Status: **not understood**.
+- **The 497 and 49 sets with `a1 = 9`.** (i) Feature: every slow reading is clear at 9. (ii) Forced by the definition: no reading is blocked at the start, so the cascade makes no move. (iii) Not a different mechanism. Understood.
+
+**Caution (E163, the oracle memory).** In general form, "five slow readings never revisit, so the opening comes before 11" says when the chain stops at the latest, the shape E163 found to be the conjecture itself and the oracle memory lists as imported. Here it is a description of these chains only, and the next step reads where the zones sit, not a bound.
+
+**Proposed:** the not-understood item, as a place: for each five-reading slow set of E340's crossers, at each reading `x` the chain visits, find which of the other readings' zones lie in `x`'s clear gap after the visit and why they fail to link across it, from the chain's own states. No new population.
+
+Existence step named (rule 1): none made. Every statement here locates a landing that exists.
+
+**Consequence (M7):** E1001's slow part is now one cascade feature on this population: an opening at or after 11 needs a revisit in the slow set's chain from 9, and a revisit needs two bridging moves [T, exact; P per case, PROVISIONAL: covering, for item 3]. Five-reading slow sets did not revisit, which is not understood. Nothing committed.
+
+## E1003 (2026-11-30): E1002's Proposed, read as a place, and a deletion test. Five readings can revisit and open at or after 11: deleting one reading above `d_min` from E340's 395 revisiting six-reading slow sets leaves a five-reading set that still revisits in 659 of the 1,975 deletions, and 34 distinct five-reading sets open at or after 11, all at their parent's opening [T, exact]. So E1002's "no five-reading chain revisits" is a property of E340's two-fast crossers' slow sets, not of five readings, and E1002 item 4's reading of it as the reason the slow side reaches 11 only with six readings is withdrawn. None of the 34 is an E340 crosser's slow set. At the five-reading crossers' openings, the next zone after `a1` arrives within `3/4` (in `R`) in every one, and which reading's it is varies [T, exact]. Why two fast readings and a slow set that opens at or after 11 do not occur together in E340 is **not understood**
+
+**Owner (2026-11-30):** *"Yes, run it"*, on E1002's Proposed (the five-reading chains' gaps, as a place).
+
+**Map:** goal G2 (rules file); M062 and M071. Place: the slow set's cascade from 9 and the instant `a1` where it opens (E1001 item 2, E1002).
+
+**Record read (rule 13):** E1001 and E1002 in full; E141, E163 and E203 at the lines E1002 read; rule 3 (freezing). Reuse: `slow_open9_v1.pkl` and its chain function.
+
+Units: `d_min = 1`, instants as `R = 8t`; `s2 < … < s6` are the slow readings above 1, by rank.
+
+**1. The five-reading openings, as a place** [T, exact; `experiments/n8/slow_gap9_v1.py` (SHA-256 begins `463fa140`), `.out`].
+- At `a1` every reading is clear, so each reading the chain visited is inside its clear gap. The next zone entry of any reading above 1 after `a1`, by reading and lap, over the 149 five-reading sets: reading 4 at lap 5 (37), 6 (82) or 7 (10); reading 5 at lap 9 (13); reading 3 at lap 6 (2); reading 2 at lap 3 (1) or 4 (4). No rule is stated from this distribution; which reading arrives next, and why, is not derived.
+- The hole from `a1` to that entry is below `1/4` in 48, in `[1/4, 1/2)` in 72 and in `[1/2, 3/4)` in 29 (in `R`).
+
+**2. Deletion test** [T, exact; `slow_gap9_v1.py` item (c) and `slow_gap9_v2.py` (`c7b02eba`), each with `.out`; v2 writes `.pkl`].
+- Each of the 395 six-reading sets whose chain from 9 revisits a reading had each reading above 1 deleted in turn, and the slow cascade from 9 was rerun on the five that remain (1,975 runs).
+- The child still revisits after deleting reading 2 in 0 of 395, reading 3 in 212, reading 4 in 230, reading 5 in 169 and reading 6 in 48.
+- It opens at or after 11 in 34 runs: after deleting reading 3 (19) or reading 5 (15). The 34 children are distinct five-reading sets. All 34 revisit, all open exactly at their parent's opening, and none is the slow set of an E340 crosser (checked against `slow_open9_v1.pkl`).
+- In 30 of the 34 the deleted reading never set a move in the parent's chain, and the child's chain is the parent's chain. In 4 it did set a move, and the child reaches the same opening by another chain.
+- The 659 revisiting children (`slow_gap9_v3.py` (`bde41fff`) and `.out`): in 461 the deleted reading never set a move in the parent's chain and the child's chain is the parent's; in 69 it set a move and the child's chain is the parent's with that move removed; in 129 it set a move and the child's chain is different.
+- Revisiting six-reading chains use 3 (131), 4 (199) or 5 (65) distinct readings above 1 (v1 item (b)).
+
+**Rule 22.**
+- **The 461 revisiting children with the parent's chain** (30 of them open at or after 11). (i) Feature: five readings that revisit, the deleted reading never a setter. (ii) Reduced to the parent [P]: a cascade step moves to the latest exit among the blocked readings, so a reading that never sets a move changes no state, and at the final state every reading is clear; deleting it leaves the chain and the opening as they were. What forces the parent's chain is not derived: 30 of the parents are E1002's 67, marked not understood there, and 431 are among E1002's 328 revisiting sets that open below 11, whose chains E1002 did not explain. (iii) The same chain as the parent's. Status: **not understood**, through the parents.
+- **The 69 children whose chain is the parent's less one move.** (i) Feature: the deleted reading set a move, and the rest of the chain is unchanged. (ii) Not derived. (iii) Not tested. Status: **not understood**.
+- **The 129 children with a different chain** (4 of them open at or after 11). (i) Feature: the deleted reading set a move, and the child's chain differs, still revisiting. (ii) Not derived. (iii) Not tested. Status: **not understood**.
+- **Deleting reading 2 removes every revisit** (395 of 395). (i) Feature as stated. (ii) Not derived. (iii) Not tested. Status: **not understood**.
+- **E340's 149 five-reading slow sets never revisit** (E1002). (i) Feature: they are the slow sets of crossers with two fast readings. (ii) Not forced by five readings, by item 2. What keeps them from revisiting is not derived; the selection is that two fast readings pass every first-arc slow window (E939 item 4). (iii) Not tested. Status: **not understood**.
+
+**Proposed:** the rule 22 items, from the chains already computed and no new run or population: for the 69 and the 129, compare the parent's and the child's chains state by state from the deleted reading's move on, and find what carries the child past that point; for the deletion of reading 2, find which link of every revisit reading 2's zone holds; for the revisiting six-reading chains (the 461's parents), what carries each revisit across the revisited reading's gap, move by move; for E340's 149 five-reading slow sets, item 1's holes read against each chain, to find which link fails at each visited reading's gap. No new run is proposed while these are open.
+
+Existence step named (rule 1): none made. Every statement here locates a landing that exists.
+
+**Consequence (M7):** E1002 item 4's reading is withdrawn: on the slow side alone, five readings can open at or after 11 (34 sets) [T, exact]. E1001's open item is now: why, in E340, two fast readings and a late slow opening do not occur together. Nothing committed.
+
+## E1004 (2026-11-30): E1003's open rule 22 items, from the slow chains from 9 already defined. (1) The 69 children: the deleted reading's moves are the parent's last moves, and the child opens where that reading first set a move, earlier than the parent [P per case; T, exact, 69 of 69]. (2) The 129: the chains first differ at the deleted reading's first move (129 of 129) [P]; there the child takes the next blocked reading in 122 and stops in 7; 98 reach the parent's opening and 31 open earlier; why the 98 meet again is **not understood**. (3) Reading 2 sets a move between the two visits of every revisit, at its first zone after 9 (470 of 470: lap 3 in 468, and lap 4 in the 2 revisits of the one chain whose `s2 > 25/9`), which is consistent with deleting it removing every revisit (395 of 395); why no other bridge forms without it is **not understood**. (4) Reading 2's first zone after 9 is a move of all 395 revisiting six-reading chains, and its lap-3 zone a move of 2,028 six-reading and 51 five-reading chains that do not revisit; what decides is **not understood** [T, exact; PARTIAL: the slow sets of E340's crossers and their deletions]
+
+**Owner (2026-11-30):** *"Yes, run it"*, on E1003's Proposed.
+
+**Map:** goal G2 (rules file); M062 and M071. Place: the slow set's cascade from 9 (E1002, E1003).
+
+**Record read (rule 13):** E1002 and E1003 in full; E938 item 4. Reuse: `slow_open9_v1.pkl`, the chain function of `slow_gap9_v2.py`.
+
+Units: `d_min = 1`, instants as `R = 8t`; readings above 1 by rank in `S`.
+
+**1. The 69 children whose chain is the parent's less the deleted reading's moves** [P per case; T, exact; `experiments/n8/slow_bridge9_v1.py` (SHA-256 begins `4a9a0353`) item (A), `.out`].
+- In all 69 the deleted reading's moves are a suffix of the parent's chain, and the child opens earlier than the parent.
+- Forced [P]: up to the deleted reading's first move the two chains agree, since that reading set no move before it. The child's chain ends there, so at that state no other reading is blocked; in the parent the deleted reading was the only one in the way. The child's opening is that state.
+- The child still revisits because the revisit lies in the common part of the chain.
+
+**2. The 129 children with a different chain** [T, exact; v1 item (B)].
+- The chains first differ at the deleted reading's first move in the parent (129 of 129). Forced [P], as in item 1.
+- At that state the child moves to the latest exit among the readings still blocked there (122; each such setter was also blocked there in the parent), or stops because none is (7, which then open at that state, as in item 1).
+- Openings: the parent's in 98, earlier in 31. The 31 are the 7 that stop and 24 that continue (v3).
+
+**3. What bridges each revisit** [T, exact; v1 item (C) and `slow_bridge9_v2.py` (`5773c4fb`), each with `.out`].
+- At every one of the 470 revisits in the 395 revisiting six-reading chains, reading 2 sets one of the bridging moves (470 of 470); at lap 3 in 468. With `q` the least lap whose exit `(8q + 1)/s2` is after 9, reading 2's bridging move is at lap `q` in 470 of 470, and `q = 3` in 394 chains, `q = 4` in 1 (`slow_bridge9_v4.py` (`4dd448c7`) and `.out`). The other 2 are the two revisits of one chain, with `s2 > 25/9`, where reading 2 bridges at lap 4 (`slow_bridge9_v3.py` (`1fdc8bd8`) and `.out`).
+- The bridges come in 23 patterns of ranks and laps. The most frequent: reading 3 at lap 4 then reading 2 at lap 3 across reading 6's gap (117), the same followed by reading 5 at lap 7 (86), and reading 2 at lap 3 then reading 5 at lap 7 (44).
+- Reading 2's lap-3 zone `(23/s2, 25/s2)` is a move in 394 of the 395 revisiting chains; in the other one it lies before 9 (`25/s2 ≤ 9`), and that chain is the one of the previous line.
+
+**4. Reading 2's lap-3 zone in the chains that do not revisit** [T, exact; v2].
+- Six readings, no revisit (4,331): a move in 2,028, passed by the chain without being a move in 844, after the opening in 352, before 9 in 1,107.
+- E340's five-reading sets (149, none revisits): a move in 51, passed in 15, after the opening in 38, before 9 in 45.
+- At the five-reading openings, reading 2's next zone is the first to open after `a1` in 5 of 149 (v1 item (D)). No rule is stated from this; which reading's zone opens first after `a1` is not derived (E1003 item 1).
+
+**Rule 22.**
+- **The 69.** (i) Feature: the deleted reading's moves end the parent's chain. (ii) Forced as in item 1 [P]. (iii) The same in-the-way mechanism as E938 item 4's shifts: at the earlier landing every other reading is clear and the removed reading was the only one in the way. **Understood.**
+- **The 129, first difference.** (i)–(iii) as in item 2 [P]. **Understood** for where they differ. **The 7 that stop there**: forced as in item 1 [P]; **understood**. **The 98 that reach the parent's opening again** and **the 24 that continue and open earlier**: (i) as stated; (ii) not derived; (iii) not tested. Status: **not understood**.
+- **The one chain bridged at reading 2's lap 4** (its 2 revisits). (i) Feature: `s2 > 25/9`. (ii) Reading 2's first zone after 9 is the least lap `q` with exit `(8q + 1)/s2 > 9`. Here the lap-3 zone ends at `25/s2 ≤ 9` and the lap-4 zone after 9, so `q = 4` (`slow_bridge9_v4.py` (`4dd448c7`) and `.out`: `q = 3` in 394 chains, `q = 4` in this one). (iii) The same bridge as the other 468: in all 470 revisits reading 2 bridges at its lap `q` (v4). **Understood.**
+- **Deleting reading 2 removes every revisit.** (i) Feature as stated. (ii) Reading 2 is in every bridge (item 3), so the parent's bridges are gone; why the remaining readings form no other bridge is not derived. (iii) Not tested. Status: **not understood**.
+- **Reading 2's lap-3 move without a revisit.** (i) Feature: 2,028 six-reading and 51 five-reading chains use it as a move and do not revisit. (ii) Not derived. (iii) Not tested. Status: **not understood**.
+- **The 5 five-reading openings where reading 2's zone opens first.** (i) As stated. (ii) Not derived. (iii) Not tested. Status: **not understood**.
+
+**Proposed:** the open items, from the chains already computed and no new run or population: for the 98 and the 24, compare child and parent state by state from the first difference to where they meet or part; for the reading-2 deletion, at each parent revisit, which readings are blocked at each state of the would-be bridge once reading 2 is gone; for reading 2's lap-3 move, compare the moves after it in the 394 revisiting chains with those in the 2,028 six-reading and 51 five-reading chains that do not revisit; for the 5 of 149, with E1003 item 1's open question of which reading's zone opens first after `a1`, read from the chains' last states.
+
+Existence step named (rule 1): none made. Every statement here locates a landing that exists.
+
+**Consequence (M7):** E1003's 69 are understood, and the 129 are understood up to where their chains meet again. Every revisit in these slow chains is bridged by reading 2 [T, exact]. Nothing committed.
+
+## E1005 (2026-11-30): E1004's open items, from the slow chains from 9 already defined. (1) A deletion child opens at the parent's opening or earlier, and earlier exactly when the deleted reading is in the way at the child's opening in the parent's set (1,975 of 1,975: 1,416 earlier, 559 the same) [P; T, exact]. This settles E1004's 98 and 24. (2) A chain that repeats a reading passes that reading's whole clear gap after 9 inside `(9, a)` [P]. With reading 2 deleted, no remaining reading of the 395 children has a whole clear gap inside `(9, c)`, so none can repeat [P per case; T, exact, 395 of 395]. (3) A repeated setter is a proxy for the object: 149 further six-reading sets, and 5 children, pass a reading's whole clear gap inside `(9, a)` without that reading setting a move at both ends, because another reading's exit is later or a move jumps the zone [P per case; T, exact]. (4) E1004's comparison of moves after reading 2's lap-3 move restates the definition of a repeat and is withdrawn as a test; what decides whether a chain using that move crosses a whole gap stays **not understood**, as do E1004's 5 of 149 and why reading 2 is needed in every crossing of the 395 [PARTIAL: the slow sets of E340's crossers and their deletions]
+
+**Owner (2026-11-30):** *"Yes, run it"*, on E1004's Proposed.
+
+**Map:** goal G2 (rules file); M062 and M071. Place: the slow set's cascade from 9 (E1002 to E1004).
+
+**Record read (rule 13):** E1004 in full; E1003's header and rule 22 block; rules file v5 in full. Search of `docs/n8/*.md` for "whole clear gap", "clear gap crossed" and "crosses a whole": no earlier use. "revisit" occurs 45 times in the log; before E1002 it is E203's (line 6871 on): a cluster of the sweep passing again on a later lap, a relay across laps (E141, E163). Whether E203's revisits and item 3's crossing are the same object is not tested. Reuse: `slow_open9_v1.pkl`; the chain function of `slow_gap9_v2.py`.
+
+Units: `d_min = 1`, instants as `R = 8t`. Readings above 1 are named by rank in `S`. The clear gap of `y` after lap `p` is `G = [(8p + 1)/y, (8p + 7)/y]`.
+
+**0. The fact used throughout** [P]. At a state, the cascade moves to the latest exit among the blocked readings. That reading stays blocked until its exit, so no clear instant lies between the state and the move. The chain from 9 therefore opens at the first instant at or after 9 where every reading of the set is clear.
+
+**1. Deletion children** [P; T, exact; `experiments/n8/slow_alone9_v1.py` (SHA-256 begins `d9cde242`) item (1), `.out`].
+- Let `a` be the parent's opening and `c` the child's, with reading `x` deleted. An instant clear for the parent's set is clear for the child's, so `c ≤ a` (item 0).
+- If `c < a`, every reading but `x` is clear at `c` and the parent is not, so `x` is in the way at `c`. If `c = a`, `x` is clear there.
+- Counts: 1,416 earlier with `x` in the way at `c`; 559 the same with `x` clear at `c`; 0 later (1,975 of 1,975).
+- So a child opens at the first instant in `[9, a)` where `x` alone is in the way, if there is one, and at `a` otherwise. This covers E1004's 69, its 7, its 98 (no such instant) and its 24 (such an instant after the first difference). E1004's proposed move-by-move comparison is not needed for them and was not run.
+
+**2. A repeat needs a whole clear gap before the opening** [P; T, exact; `slow_alone9_v2.py` (`f0831e6c`) and `.out`].
+- If `y` sets moves at laps `p < p'`, the lap-`p` move's state is at or after 9, so `(8p + 1)/y > 9`. The lap-`p'` move's state is inside `y`'s lap-`p'` zone and before `a`, so `(8p + 7)/y < a`. So `G` lies inside `(9, a)` [P]. Every point of `G` is then in some other reading's zone (item 0) [PROVISIONAL: covering, supporting "a repeat crosses a gap the other readings cover"]; `G` has length `6/y ≥ 6/7`, so a repeat needs `a > 9 + 6/7` [P].
+- Check: every one of the 395 repeating six-reading sets, and every one of the 659 repeating children, has a whole clear gap inside `(9, a)` (v2).
+- **Reading 2 deleted** (395 children): no remaining reading has a whole clear gap inside `(9, c)` (395 of 395, v2). So none of these children can repeat [P per case]. This is why the deletion removes every repeat. On each of the parent's 470 repeats, the zones of the readings other than `x` and reading 2 leave part of `x`'s gap uncovered (470 of 470, v1 item (2)) [PROVISIONAL: covering, supporting "the child opens inside `x`'s gap"]. Reading 2's zones cover that part in all 470, which item 0 forces, since `G` lies inside `(9, a)` [PROVISIONAL: covering, supporting "reading 2 completes each cover"].
+
+**3. Crossing a whole gap without a repeated setter** [P per case; T, exact; `slow_alone9_v3.py` (`6f7b82b3`) and `.out`].
+- 149 six-reading sets that do not repeat a setter still have a whole clear gap of a reading inside `(9, a)` (v2; 172 such gaps), and so do 5 children with a reading other than reading 2 deleted.
+- Classes of the 172 gaps, by what the chain does at the gap's two zones (the zone ending at `G`'s start and the zone starting at `G`'s end):
+  - (A) A chain state lies in both zones, and `y` does not set the move at the first: 132 (rank 6 in 126, rank 5 in 4, rank 4 in 2). At that state `y` is blocked, and another blocked reading has the later exit and sets the move.
+  - (B) `y` sets the first move, and a state lies in the second zone where another reading sets the move: 15 (rank 5).
+  - (C) `y` sets the first move, and reading 2's lap-3 move jumps from before the second zone to after it: 2 (rank 5); in all 5 children the same, with rank 5.
+  - (D) No state lies in the first zone, and a state lies in the second: 23 (rank 6). The first zone is jumped.
+- Forced [P]: the setter at a state is the blocked reading with the latest exit, and a move from before a zone to after it leaves no state in it.
+- So "repeats a setter" (E1002 to E1004) counts a proxy. The object is the chain crossing a reading's whole clear gap after 9, which occurs in 544 of the 4,726 six-reading sets (395 + 149), in none of the 153 five- and four-reading sets, and in 664 of the 1,580 children with a reading other than reading 2 deleted (659 + 5).
+
+**4. The moves after reading 2's lap-3 move** [T, exact; v1 item (3)].
+- In the 394 repeating chains that use reading 2's lap-3 zone as a move (all 395 but the one whose lap-3 zone lies before 9, E1004 item 3), a reading set before that move sets one after it (394 of 394). In the 2,028 six-reading and 51 five-reading chains without a repeat it never does (0). With item 3 of E1004 (reading 2 sets a move inside every repeat), both counts follow from the definition of a repeat, so this comparison does not test anything and is withdrawn as a test.
+- Moves after it, for the record: repeating chains 1: 158, 2: 177, 3: 59; six-reading chains without a repeat 0: 392, 1: 1,143, 2: 471, 3: 22; five-reading 0: 2, 1: 49.
+
+**5. E1004's 5 of 149** [T, exact; v1 item (4)]. At these five-reading openings, reading 2's next entry is the least of the next entries, by the selection. The last setters are rank 4 at lap 5 (1, reading 2's next zone at lap 3), rank 5 at lap 7 (2, lap 4), and none, with `a1 = 9` (2, lap 4). Which zone comes first after `a1` is the least next entry `(8q − 1)/y` over the readings, computed per case. No rule across the 149 is derived.
+
+**Rule 22.**
+- **E1004's 98 and 24.** (i) Feature: whether some instant in `[9, a)` has the deleted reading alone in the way. (ii) Forced as in item 1 [P], with the counts in v1. (iii) The same in-the-way mechanism as E1004's 69 and 7. **Understood.**
+- **Deleting reading 2 removes every repeat.** (i) Feature: no remaining reading has a whole clear gap inside `(9, c)`. (ii) Forced as in item 2 [P per case, v2]. (iii) The same mechanism as the parents: a repeat needs a whole gap crossed. **Understood**, in the sense that no repeat can form. Why no other reading's zones complete the crossing without reading 2 (v1 item (2): 470 of 470 uncovered without it) is **not understood**: (ii) is the per-case covering count only, with no derivation.
+- **The 149 and the 5 (whole gap crossed without a repeated setter).** (i) Feature: the reading whose gap is crossed does not set both end moves. (ii) Forced as in item 3, classes (A) to (D) [P per case, v3]. (iii) The same mechanism as the 395: other readings' zones cover a whole clear gap after 9 [PROVISIONAL: covering, supporting "the same mechanism"]. **Understood.**
+- **Reading 2's lap-3 move without a crossing** (E1004's item, restated for item 3's object). (i) Feature: reading 2's lap-3 zone is a move, and no whole clear gap lies inside `(9, a)` (v1 item (3) with v2). (ii) Not derived; item 4's comparison was withdrawn as a restatement. (iii) Not tested. Status: **not understood**.
+- **The 5 of 149** (E1004). (i) Feature: reading 2's next entry after `a1` is the least of the next entries; last setters as in item 5. (ii) Not derived: the per-case minimum states which entry is least, not why. (iii) Not tested. Status: **not understood**.
+
+**Proposed:** the three open items, from the chains already computed and no new run or population: (a) on the 544 six-reading sets whose chain crosses a whole clear gap after 9 (item 3's object, replacing the setter count), check whether reading 2 has a zone inside every crossed gap, and, where the readings other than the crossed one and reading 2 leave part of the gap uncovered, read from the zone lengths `2/y` and positions which reading's zone is the one that completes the cover, with each step tagged [PROVISIONAL: covering]; (b) for the chains that use reading 2's lap-3 move and cross no whole gap, compare where `a` falls against `9 + 6/y` for each reading, from item 2's length condition; (c) for the 5 of 149, compare reading 2's next entry with the others' from the last states, as a difference in laps and positions.
+
+Existence step named (rule 1): none made. Every statement here locates a landing that exists.
+
+**Consequence (M7):** E1004's 98 and 24 are understood (item 1). A repeated setter is a proxy; the object is a whole clear gap crossed after 9, in 544 of the 4,726 six-reading sets, not 395. For E340's five- and four-reading slow sets, E1002's "no five- or four-reading chain revisits" also holds for the object (0 of 153). Nothing committed.
+
+## E1006 (2026-11-30): E1005's three open items, from the slow chains from 9 already defined. (a) Reading 2 is needed in every crossed whole clear gap of the 544 six-reading sets that cross one (of 4,726; 796 of 796 gaps) [PROVISIONAL: covering]: without it, the other readings' zone length inside the gap is short of the gap's length in 455 [PROVISIONAL: counting tool], and in the other 341 the length suffices but leaves one or two holes, all under reading 2's lap-3 zone [PROVISIONAL: covering]; why the holes fall there is **not understood**. (b) Whether a chain crosses a whole gap is decided by its opening `a` against `F`, the earliest end of a whole clear gap after 9 [P]; a crossing opening lies at or after the exit of the reading that gives `F`, so `a − F ≥ 2/y_F ≥ 2/7` [P; T, exact, 544 of 544]. Why the 1,879 chains that use reading 2's lap-3 move open before `F` is **not understood**. (c) At E340's five-reading openings, neither `s2` nor `a1` separates the 5 where reading 2's next entry is least from the other 144; **not understood** [T, exact; PARTIAL: the slow sets of E340's crossers]
+
+**Owner (2026-11-30):** *"Yes, run them"*, on E1005's Proposed.
+
+**Map:** goal G2 (rules file); M062 and M071. Place: the slow set's cascade from 9 (E1002 to E1005).
+
+**Record read (rule 13):** E1005 in full; E1004 items 3 and 4; E1003 item 1; E340's population as defined in E1001 and E1002; rules file v5 in full. The record search for the crossing object is E1005's (no earlier use; E203's revisits not tested as the same object). Reuse: `slow_open9_v1.pkl`; the chain and gap functions of `slow_alone9_v2.py`.
+
+Units: `d_min = 1`, instants as `R = 8t`. Readings above 1 are named by rank in `S`. The clear gap of `y` after lap `p` is `G = [(8p + 1)/y, (8p + 7)/y]`, of length `6/y`; `y`'s zone at lap `m` is `((8m − 1)/y, (8m + 1)/y)`, of length `2/y`. A crossed gap is a whole clear gap inside `(9, a)` (E1005 item 3).
+
+**1. Which readings each crossed gap needs** [T, exact; `experiments/n8/slow_cross9_v1.py` (SHA-256 begins `23ea7a54`) item (a), `.out`].
+- The 544 of the 4,726 six-reading sets that cross a whole gap (E1005 item 3) have 796 crossed gaps. For each, a reading `z` is needed if the zones of the readings other than 1, `y` and `z` leave a point of `G` uncovered [PROVISIONAL: covering, supporting "reading 2 is needed"].
+- Reading 2 is needed in all 796, and its zone meets `G` in all 796. It is the only reading needed in 81. Reading 3 is needed in 419, reading 4 in 197, reading 5 in 277, reading 6 in 177 (sums over the 14 patterns in `.out`).
+- **By length** [PROVISIONAL: counting tool, supporting "reading 2 is needed in the 455"]. In 455 of the 796 the total length inside `G` of the zones of readings other than 1, `y` and 2 is less than `6/y`, so they cannot cover `G`.
+- **By position** (the other 341). The length suffices, so the zones overlap; they leave one hole (332) or two (9), and every hole lies under reading 2's lap-3 zone `(23/s2, 25/s2)` (341 of 341; `slow_cross9_v2.py` (`443aaabc`) item (a'), `.out`) [PROVISIONAL: covering, supporting "reading 2's lap-3 zone fills the hole"].
+
+**2. What decides a crossing** [P; T, exact; v1 item (b), v2 item (b')].
+- Let `F` be the least end `(8p + 7)/y` over readings `y` and laps `p` with `(8p + 1)/y > 9`. Any later gap of the same reading ends later, so a whole clear gap lies inside `(9, a)` exactly when `a > F` [P] (checked: 4,726 of 4,726 six-reading sets agree, v1's assertion).
+- At `F` the reading `y_F` that gives it enters its next zone. A crossing opening is clear for `y_F`, so it is at or after that zone's exit: `a ≥ F + 2/y_F` [P]. Checked in 544 of 544; equality, the opening at `y_F`'s exit, in 307. So no opening falls in `(F, F + 2/y_F)`.
+- `y_F` is rank 5 in 155 crossings and rank 6 in 389. In the chains without a crossing it is any of ranks 2 to 6 (v1 item (b)).
+- The chains that use reading 2's lap-3 move: 543 of the 544 crossings. The other one has `s2 > 25/9`, so reading 2's lap-3 zone ends before 9, and its lap-4 zone is the one meeting all three of its crossed gaps (`slow_cross9_v3.py` (`b9ac494c`) and `.out`) and 1,879 chains without a crossing. With E1005's 149, `1,879 + 149 = 2,028`, E1004's count.
+- So what decides is whether the opening comes after `F`. Why it comes before `F` in the 1,879 is the landing itself for these sets; it is not derived here.
+
+**3. E340's five-reading openings** [T, exact; v1 item (c), v2 item (c')].
+- The reading whose next entry after `a1` is least: rank 4 in 129 (laps 5, 6, 7: 37, 82, 10), rank 5 in 13 (lap 9), rank 3 in 2 (lap 6), rank 2 in 5 (lap 4 in 4, lap 3 in 1). This agrees with E1003 item 1's 129.
+- In the 5, reading 2 is less than 1.17 laps (steer) from its next entry at `a1`, and its entry comes 0.027 to 0.352 after `a1` (steer). Reading 2 is within 1 lap of its next entry in 33 of the 149, and least in 4 of those.
+- The ranges of `s2` (2.43 to 3.40 in the 5, 2.43 to 4.76 in the 144) and of `a1` (9 to 9.46 in the 5, 9 to 10.21 in the 144) overlap (steer), so neither separates the 5.
+
+**Rule 22.**
+- **Reading 2 needed in every crossed gap, the 455.** (i) Feature: the other readings' zone length inside `G` is short of `6/y`. (ii) Forced by length [PROVISIONAL: counting tool; v1]. (iii) The same crossing as the rest; only the reason reading 2 is needed differs. **Understood.**
+- **The 341.** (i) Feature: enough length, holes only under reading 2's lap-3 zone (v2) [PROVISIONAL: covering]. (ii) Not derived: what places the overlaps so that the holes fall there. (iii) Not tested. Status: **not understood**.
+- **What decides a crossing.** (i) `a > F`. (ii) Forced as in item 2 [P]. (iii) One condition for all six-reading sets. **Understood.** **The 1,879 that open before `F`**: (i) as stated; (ii) not derived; (iii) not tested. Status: **not understood**.
+- **The one crossing without reading 2's lap-3 move.** (i) Feature: `s2 > 25/9`. (ii) Forced: reading 2's lap-3 zone `(23/s2, 25/s2)` ends before 9, so it cannot be a move of a chain from 9 [P]; its lap-4 zone meets the crossed gaps instead (v3). (iii) The same as E1004's lap-4 bridge: reading 2 at its first zone after 9. **Understood.**
+- **No opening in `(F, F + 2/y_F)`.** (i) and (ii) as in item 2 [P]; (iii) the same zone-exit rule as every opening. **Understood.**
+- **The 5 of 149.** (i) Reading 2's next entry is the least; no feature found in `s2` or `a1` (v2). (ii) Not derived. (iii) Not tested. Status: **not understood**.
+
+**Proposed:** the three open items, from the chains already computed and no new run or population: (a) for the 341, the positions of the other readings' zones next to each hole against reading 2's lap-3 zone, read as differences of their laps, with each step tagged [PROVISIONAL: covering]; (b) for the 1,879, the last move's reading and lap, and how far its exit lies before `F`; (c) for the 5 of 149, every reading's phase at `a1` against the 144's, as lap distances.
+
+Existence step named (rule 1): none made. Every statement here locates a landing that exists.
+
+**Consequence (M7):** In these slow sets, every crossing of a whole clear gap after 9 needs reading 2 [PROVISIONAL: covering], by length in 455 of 796 gaps [PROVISIONAL: counting tool] and through its lap-3 zone in the rest [PROVISIONAL: covering]. A crossing is the opening coming after `F`, and it then comes at least `2/y_F` after it [P]. Nothing committed.
+
+## E1007 (2026-11-30): E1006's three open items, from the slow chains from 9 already defined. The slow opening after 9 is read from the readings' first zones after 9: if their run from 9 ends at `A0` at or before `F`, the earliest entry of a second zone, the slow set opens at `A0` and crosses no whole gap; if the run passes `F`, it crosses [P; PROVISIONAL: covering; T, exact, 4,879 of 4,879 slow sets; `A0 = F` in none]. This settles E1006's 1,879 early openings. In every one of the 544 crossings, reading 2's first zone is a link of the run up to `F`, and with reading 2 deleted the run ends before `F` (544 of 544) [P per case; PROVISIONAL: covering], which replaces E1006 item 1's per-gap covering as the reason reading 2 is needed. Each of E1006's 341 gaps has a hole starting at the exit of reading 3's lap-4 zone; 9 gaps have a second hole, starting elsewhere [PROVISIONAL: covering, supporting "where the holes fall"]. Why reading 2's first zone is a link of every crossing run, the 9 second holes, and E1006's 5 of 149, are **not understood** [PARTIAL: the slow sets of E340's crossers]
+
+**Owner (2026-11-30):** *"Yes, run them"*, on E1006's Proposed.
+
+**Map:** goal G2 (rules file); M062 and M071. Place: the slow set's cascade from 9 (E1002 to E1006).
+
+**Record read (rule 13):** E1006 and E1005 in full; rules file v5 in full. Search of the log for "first zone": 17 lines (2788, 15371, 15609, 18011, 18400, 18889, 18939, 19932, 20916, 21427, 21823, 21830, 22656, and four in E1004 to E1006). Zone-chain objects among them: E81 (line 2780), the first zones of the four fastest readings as a staircase at the start, overlapping when neighbouring ratios are under `9/7`; E830 (line 18395), greedy zone chains over `[1, 7]`, with the strict overlap of consecutive zones `p → q` as a linear inequality in the readings; E954 (line 21412), the cascade path from `R = 1` as a chain of zones with START and ENTRY ratio bounds; E963 (line 21813), the chain followed from the AP. Whether any is the same object as item 1's run after 9 is not tested. Search of `docs/n8` for "first zone" (29 files besides the log), each line read: manuscripts v8 to v22 carry the same two lines (v22 lines 1949 and 4083): a chain of first zones of readings `s, s − 1, …` persists only while `2s > n + 1` (`consecutive_break`), and the first-zone overlap bound `s/s′ < 9/7` (`first_stretch_overlap`, `LRC/ConstructionN/Coords.lean` and `LRC/Construction8/Coords.lean`), both for first-lap zones from the start, not first zones after 9; the transfer digests restate E81, E696, E701 (the three-zone check: a middle zone can be dropped when the third holds the first's exit) and E830; `transfer_2026_11_11_v2/N8_KERNEL_AND_GAPS.md` line 93 states a checked strict interval-chain criterion for a closed interval and a finite zone list (first zone holds the left end, each new zone starts strictly inside the reach); `PROOF_OBLIGATION_DAG_v1.md` line 23 is about word covers. Item 1's run is a chain of that interval-chain kind on `[9, A0]`; that it is the same criterion is not checked. Search of the Lean trees for `firstZone`/`first_zone`: `Fresh/BlockLanding2.lean:74`, `clearFirst_zone_form` (the clear point is the least point at or after `a` in no zone, item 0 of E1005 in Lean form), and `Fresh/SmallDmin.lean:37`, `crosser_first_zone`. Reuse: `slow_open9_v1.pkl`; the functions of `slow_cross9_v1.py` and `_v2.py`.
+
+Units: `d_min = 1`, instants as `R = 8t`. Readings above 1 are named by rank in `S`. The **first zone** of `y` after 9 is `Z_y = ((8m − 1)/y, (8m + 1)/y)` with `m` the least lap whose exit `(8m + 1)/y` is after 9. `F` is as in E1006 item 2: the least end `(8p + 7)/y` of a whole clear gap after 9, which is the entry of `y`'s zone after its first zone, so `F` is the earliest entry of a second zone. The **run** from 9: start with `r = 9`; while some first zone has entry `< r <` exit, set `r` to the latest such exit. `A0` is the final `r`.
+
+**1. The opening from first zones** [P; T, exact; `experiments/n8/slow_first9_v1.py` (SHA-256 begins `1dad0f7a`) item (B), `.out`].
+- Every point of `[9, A0)` lies in a first zone, by construction [PROVISIONAL: covering, supporting "the opening is not before `A0`"], so the opening `a ≥ A0`.
+- The run stops: `r` strictly increases, each step to the exit of a first zone, and there are finitely many. Reading 1 is one of the readings; its first zone after 9 is `(15, 17)`.
+- If `A0 ≤ F`: at `A0` no first zone contains it (the run stopped); every second zone starts at or after `F ≥ A0` and is open, so none contains `A0`; later zones start later still; and every zone before a first zone ends at or before 9. So every reading is clear at `A0`, and `a = A0` (E1005 item 0). No whole gap ends before `F ≥ a`, so none lies inside `(9, a)` and none is crossed [P].
+- If `A0 > F`: `a ≥ A0 > F`, so a whole gap is crossed (E1006 item 2) [P].
+- The scripts leave reading 1 out of the run and of `F`; its first zone `(15, 17)` starts after every opening here (E1001's exact maximum, log line 23510), so the counts are unchanged.
+- Checked on all 4,879 slow sets: 4,182 six-reading, 149 five-reading and 4 four-reading sets with `A0 < F` and `a = A0`; 544 six-reading sets with `A0 > F`, all crossing; `A0 = F` in none.
+- So, without a crossing, the slow opening after 9 is the end of the run of first zones, and every move of the chain is a first zone, since second zones start at or after `F ≥ a` and are open [P]: the last setter is at its first zone in all 1,879 of E1006's early openings.
+
+**2. Reading 2 in the crossings** [P per case; T, exact; `slow_first9_v2.py` (`cc96eb9f`) item (D), `.out`].
+- Reading 2's first zone is in the run in all 544, and in every one of the 25 orders in which the run's zones reach `F` (rank order, in `.out`; for example 6, 3, 2 in 109 and 4, 3, 2 in 71).
+- With reading 2 deleted, the remaining set's run ends before its own `F` in 544 of 544 [PROVISIONAL: covering, supporting "reading 2 is needed"]. By item 1 that child crosses no whole gap and opens at its run's end [P per case]. This is E1005 item 2's finding (the 395 children with reading 2 deleted have no whole gap), now on all 544 and from the run.
+- The zone that first carries the run past `F` is reading 2's in 404, reading 5's in 133 and reading 3's in 7.
+- Reading 2's first zone is its lap-3 zone in 543 of 544 (v1); the other has `s2 > 25/9`, understood at E1006's rule 22 entry (log line 23734, artifact `slow_cross9_v3.py`): its lap-3 zone ends before 9, so its first zone after 9 is lap 4, the same link.
+
+**3. E1006's 341 holes** [T, exact; v1 item (A), v2 item (D)].
+- [PROVISIONAL: covering, supporting "where the holes fall", for this item's first two bullets] Each of the 341 gaps has a hole beginning at the exit of reading 3's lap-4 zone (341 of 341), which is reading 3's first zone in 543 of the 544 crossings. It ends at G's end, the crossed reading's re-entry (155, crossed reading rank 5), or at reading 5's lap-7 entry (186, crossed reading rank 6).
+- The 9 gaps with two holes have a second hole ending at the entry of reading 3's lap-4 zone, beginning at reading 4's lap-5 exit (4) or reading 6's lap-7 exit (5).
+- All 350 holes lie inside reading 2's lap-3 zone `(23/s2, 25/s2)` [PROVISIONAL: covering, supporting "reading 2's first zone fills the holes"].
+- So each of the 341 holes that start at reading 3's lap-4 exit is a place where reading 3's lap-4 zone ends and only reading 2's first zone continues the cover [PROVISIONAL: covering, supporting "the hole is where reading 2's first zone is needed"]. Whether this is a link of item 2's run, and whether the one crossing whose reading 3 lap-4 zone is not its first zone is among the 341 gaps, were not checked.
+
+**4. E340's five-reading openings** [T, exact; v1 item (C), v2 item (E)].
+- All 149 have `A0 < F` (item 1), so each opens at the end of its run of first zones.
+- In the 5 where reading 2's next entry is least, reading 2's first zone starts at or after `a1`, so it is not in the run. That holds in 71 of the 149 (the scripts test the start against `a1`, not run membership), and in 5 of those 71 its first entry comes before every other reading's next entry.
+- In the other 144, the least next entry is a first zone in 106 and a later zone in 38.
+
+**Rule 22.**
+- **The 1,879 that open before `F`.** (i) Feature: the run of first zones ends before `F`. (ii) Forced as in item 1 [P]. (iii) The same law as every slow set. **Understood.**
+- **Reading 2 needed in every crossing.** (i) Feature: its first zone is a link of every crossing run (544 of 544), and without it the run stops before `F` (544 of 544). (ii) Per case [T]; why reading 2's first zone, and not another reading's, is the link in all 544 is not derived. (iii) Not tested. Status: **not understood**.
+- **The 341 holes.** (i) Feature: each starts at the exit of reading 3's lap-4 zone and lies under reading 2's first zone (item 3) [PROVISIONAL: covering]. (ii) Per case [T]; why reading 2's first zone is what continues the cover there comes under the previous item. Status: **not understood**, joined to the previous item.
+- **The 9 second holes.** (i) Feature: they end at the entry of reading 3's lap-4 zone and start at reading 4's lap-5 exit (4) or reading 6's lap-7 exit (5). (ii) Not derived. (iii) Not tested. Status: **not understood**.
+- **The one crossing whose reading 3 lap-4 zone is not its first zone.** (i) Feature: reading 3's lap-4 zone is not its first zone after 9. (ii) Not derived. (iii) Not tested. Status: **not understood**.
+- **The 5 of 149.** (i) Feature: reading 2's first zone starts at or after `a1` (71 of 149) and its first entry is the earliest next entry (5 of the 71). (ii) Not derived. (iii) Not tested. Status: **not understood**.
+
+**Proposed:** the open items, from the chains already computed and no new run or population: (a) for the 544 and the 4,182, the overlap of each consecutive pair of first zones in the run as E830's linear inequality `(8j_p + 1) y_q − (8j_q − 1) y_p > 0`, to read why the run up to `F` needs reading 2's first zone, with each step tagged [PROVISIONAL: covering]; (b) the one crossing whose reading 3 lap-4 zone is not its first zone, read from its first zones; (c) for the 71 five-reading sets whose reading 2 first zone starts at or after `a1`, reading 2's first entry against the other readings' next entries, as lap distances; (d) for the 9 second holes, the zones of reading 4 (lap 5), reading 6 (lap 7) and reading 3 (lap 4) against reading 2's lap-3 zone, as differences of laps, tagged [PROVISIONAL: covering]; (a) also tests whether item 1's run is `N8_KERNEL_AND_GAPS.md`'s interval-chain criterion and E830's chain type.
+
+Existence step named (rule 1): none made. Every statement here locates a landing that exists.
+
+**Consequence (M7):** On these slow sets the opening after 9 is a law of first zones: the end of their run from 9 if it stops at or before `F`, and a crossing if it passes `F` [P; PROVISIONAL: covering]. Every crossing goes through reading 2's first zone. Nothing committed.
+
+## E1008 (2026-11-30): E1007's four open items, from the slow sets already defined. (a) In each of the 544 crossings, the run of the other readings' first zones, with reading 2 deleted, stops at a point `r0` before that set's own `F`, and reading 2's first zone holds `r0` [P given `r0 < A0`; T, exact, 544 of 544; PROVISIONAL: covering]. The break is at the exit of reading 3's first zone in 522, of reading 4's lap-5 zone in 17 and of reading 6's lap-7 zone in 5; in 397 the next first zone does not overlap by E830's inequality and reading 2's first zone holds its entry, and in 147 no first zone is left [T, exact]. Why the other first zones break before `F` in every crossing is **not understood**. (b) The one crossing with reading 3's first zone at lap 5 is the set with `s2 > 25/9`; `11/3 < s3 < 41/9` puts reading 3's first zone at lap 5 [P; T, exact]. (c) E340's 5 of 149: among the readings whose first zone starts at or after `a1`, reading 2's first entry is the earliest in 7 of 71, and in 5 of those 7 it also comes before every second zone of the other readings; why is **not understood**. (d) E1007's 9 second holes are their own sets' junctions of item (a), reading 4 lap 5 or reading 6 lap 7 to reading 3 lap 4, inside reading 2's lap-3 zone [T, exact, 9 of 9; PROVISIONAL: covering]; why they fail is joined to (a). [PARTIAL: the slow sets of E340's crossers]
+
+**Owner (2026-11-30):** *"Yes, run them"*, on E1007's Proposed.
+
+**Map:** goal G2 (rules file); M062 and M071. Place: the slow set's cascade from 9 (E1002 to E1007).
+
+**Record read (rule 13):** E1007 in full, with its record search (first-zone objects in the log, `docs/n8` and the Lean trees); E830 item 2 (log line 18400) for the overlap inequality; rules file v5 in full. Reuse: `slow_open9_v1.pkl`; the functions of `slow_first9_v1.py`.
+
+**0. E1007's Proposed (a), the parts settled by construction** [P]. The run takes as its next zone one whose entry is before the current reach, which is the previous zone's exit; so every consecutive pair in every run satisfies E830's overlap inequality, in all 4,879 slow sets, and no separate count is needed. For the same reason the run is the strict interval-chain criterion of `transfer_2026_11_11_v2/N8_KERNEL_AND_GAPS.md` line 93 (first zone holds the left end, each new zone starts strictly inside the reach) applied to `[9, r]` for every `r < A0` [PROVISIONAL: covering, supporting "the run covers `[9, A0)`"]. Whether it is E830's chain type (the greedy chain over `[1, 7]`) in the same sense was not checked. The only failures of the inequality are at the break, which item 1 reads.
+
+Units and objects as in E1007: `d_min = 1`; instants `R = 8t`; readings by rank; first zones after 9, the run, `A0` and `F`. A zone is written `(rank, lap)`. E830's overlap of consecutive zones `(p, j_p) → (q, j_q)`: `(8j_p + 1) y_q − (8j_q − 1) y_p > 0`, which says `q`'s entry is before `p`'s exit.
+
+**1. Where the others' run breaks** [`experiments/n8/slow_link9_v1.py` (SHA-256 begins `173a788d`) item (a), `.out`].
+- Let `T` be the set with reading 2 deleted, and `r0` the end of `T`'s run. In all 544 crossings `r0` is before `T`'s own `F` (E1007 item 2).
+- Reading 2's first zone holds `r0` [P per case; PROVISIONAL: covering, supporting "reading 2 bridges the break"]. `T`'s first zones are among the full set's, so `r0 ≤ A0`. Where `r0 < A0`, `r0` is in some first zone of the full set (every point of `[9, A0)` is, E1007 item 1) and in none of `T`'s (the run stopped), so it is in reading 2's. Checked: reading 2's first zone holds `r0` in 544 of 544, so `r0 < A0` in all [T]. That `r0 = A0` cannot occur in a crossing is not derived. Reading 2's first zone also overlaps the zone `P` whose exit is `r0`, by E830's inequality (544 of 544).
+- The junction `P → Q`, with `Q` the next first zone of `T` to enter after `r0`:
+  - (3, 4) → (5, 7): 375. The inequality fails, `33 s5 ≤ 55 s3`, that is `s5 ≤ 5 s3/3`.
+  - (4, 5) → (3, 4): 17. It fails, `41 s3 ≤ 31 s4`.
+  - (6, 7) → (3, 4): 5. It fails, `57 s3 ≤ 31 s6`.
+  - (3, 4) with no first zone of `T` left to enter: 146; (3, 5) likewise: 1.
+- In the 397 with a `Q`, reading 2's first zone holds `Q`'s entry, so it bridges `P` to `Q` (397 of 397) [PROVISIONAL: covering]. In the 147 without one, the run of `T` ends at `P`'s exit for good.
+- In the 4,182 six-reading sets without a crossing, reading 2's first zone is in the run in 2,147 and not in 2,035.
+
+**2. The one crossing at lap 5** [P; T, exact; v1 item (b), `slow_link9_v2.py` (`49491b19`) item (b), `slow_link9_v3.py` (`52ecef71`) item (b'), each with `.out`].
+- Readings about `1, 3.197, 4.223, 5.333, 6.054, 6.997` (steer). `s2 > 25/9` and `s3 > 11/3` in this one crossing and in no other (1 of 544, v2), so it is the set of E1006's rule 22 entry (log line 23734).
+- `s3 > 11/3` puts reading 3's lap-4 exit `33/s3` before 9, and `s3 < 41/9` puts its lap-5 exit `41/s3` after 9, so its first zone after 9 is lap 5 [P]. Likewise `25/9 < s2 < 11/3` makes reading 2's lap 4. All four bounds hold exactly (v3).
+- Its run up to `F` is (4, 6), (5, 7), (3, 5), (2, 4), and with reading 2 deleted it breaks at (3, 5)'s exit with no first zone left (item 1's 1) [T]; that break is one of item 1's, not understood with them.
+
+**3. E340's 5 of 149** [T, exact; v2 item (c)].
+- v1's item (c) is withdrawn: it counted a reading skipped by the run (first zone inside `[9, a1]`, exit not the latest) as having its first zone still to come. v2 splits the readings by whether the first zone starts at or after `a1` (next entry its first entry) or before (next entry its second entry, first exit plus `6/y`).
+- In the 71 sets whose reading 2 first zone starts at or after `a1`: reading 2's first entry is the earliest of those first entries in 7; in 5 of those 7 it also comes before every second entry, and in 2 a second entry comes first. In the other 64, another reading's first entry comes earlier (2nd place in 47, 3rd in 7, 4th in 10). The comparison as lap distances, which E1007's Proposed (c) asked for, was not done; it stays in this entry's Proposed (b).
+
+**4. E1007's 9 second holes** [T, exact; v1 item (d), v3 item (d')] [PROVISIONAL: covering, supporting "what makes the second holes"].
+- Left zone (4, 5) and right zone (3, 4): 4. Left (6, 7) and right (3, 4): 5. In all 9 the two do not overlap by E830's inequality, and reading 2's lap-3 zone holds both the left exit and the right entry.
+- In each of the 9 sets, the second hole's two zones are that set's own junction `P → Q` with reading 2 deleted (9 of 9, v3).
+
+**Rule 22.**
+- **Reading 2 holds the break.** (i) Feature: `r0` lies in reading 2's first zone. (ii) Forced where `r0 < A0` [P; PROVISIONAL: covering]; `r0 < A0` is per case [T, 544 of 544], not derived. (iii) One argument for all 544 given that. Status: **not understood** for `r0 < A0`; understood given it.
+- **The break itself.** (i) Feature: a failed E830 junction (397) or no first zone left (147), at the positions in item 1. (ii) Each junction failure is an inequality in two readings, checked per case [T]; why the other readings' first zones fail to reach `F` in every crossing, and why the break is at reading 3's first-zone exit in 522 of 544, are not derived. (iii) Not tested. Status: **not understood**.
+- **The one crossing at lap 5** (why reading 3's first zone is lap 5). (i) `11/3 < s3 < 41/9`, with `25/9 < s2 < 11/3`. (ii) Forced as in item 2 [P]. (iii) The same first-zone rule as every reading. **Understood.** Its break is one of item 1's and stays with "the break itself".
+- **The 9 second holes.** (i) A failed junction (4, 5) → (3, 4) or (6, 7) → (3, 4) inside reading 2's lap-3 zone. (ii) What makes the junction fail is not derived. (iii) The same mechanism as item 1: each is its own set's break (9 of 9, v3). Status: **not understood**, joined to "the break itself".
+- **The 5 of 149.** (i) Reading 2 earliest among the first entries still to come and before every second entry (item 3). (ii) Not derived. (iii) Not tested. Status: **not understood**.
+
+**Proposed:** the open items (the break, with the 9 joined to it; `r0 < A0`; the 5 of 149), from the chains already computed and no new run or population: (a) for the 544, read the break from the first-zone exits `(8m + 1)/y` against `F`: which readings' first zones lie before reading 3's first-zone exit, and whether any first zone of `T` could start inside `(r0, F)`, and whether `r0 = A0` is possible in a crossing, with each step tagged [PROVISIONAL: covering]; (b) for the 5 of 149, the first entries `(8m − 1)/y` of the readings whose first zone is still to come, against reading 2's, as lap differences.
+
+Existence step named (rule 1): none made. Every statement here locates a landing that exists.
+
+**Consequence (M7):** Reading 2 is needed in every crossing because the other readings' first zones break before `F` and reading 2's first zone holds the break [P given `r0 < A0`; T, 544 of 544; PROVISIONAL: covering]; the break is a failed E830 junction or the last first zone, mostly at reading 3's first-zone exit. Nothing committed.
+
+## E1009 (2026-11-30): E1008's open items, from the slow sets already defined. A run of first zones can pass `F` only if some first zone exits after `F` [P]. In 156 of the 544 crossings, reading 2's first zone is the only one that does, so deleting reading 2 leaves a run that cannot pass `F` [P per case]. In the other 388 a first zone of another reading exits after `F` (reading 2's does too in 247 of them, not in 141), and reading 2's first zone is needed to bridge a failed junction on the way (E1008 item 1) [PROVISIONAL: covering]; why is **not understood**. With reading 2 deleted, `F` is unchanged in all 544 [T]; with E1007 item 2's `r0 < F(T)` [T; PROVISIONAL: covering], this gives E1008's `r0 < A0` [P given both checks], which stays **not understood** as a derivation. E340's 5 of 149: in all 71 sets whose reading 2 first zone is still to come at `a1`, reading 2's entry is the earliest in time exactly when its lap distance to it is the least, so the 7 are the sets where reading 2 has the least lap distance; no threshold on that distance alone separates them; why is **not understood** [PARTIAL: the slow sets of E340's crossers]
+
+**Owner (2026-11-30):** *"Yes, run them"*, on E1008's Proposed.
+
+**Map:** goal G2 (rules file); M062 and M071. Place: the slow set's cascade from 9 (E1002 to E1008).
+
+**Record read (rule 13):** E1008 and E1007 in full; rules file v5 in full. Search of the log for the notation used below (`u_y`): lines 12579 (`a/w`), 18887 (E877, describing E873's search, `1/ρ_y`), 18937, 18967, 19013 and 19105 (E880, E881, E884, E888, the same `1/ρ_y`). So this entry writes `w_y` (the scripts call it `u`). Reuse: `slow_open9_v1.pkl`; the functions of `slow_first9_v1.py` and `slow_link9_v1.py`.
+
+Units and objects as in E1007 and E1008: `d_min = 1`; instants `R = 8t`; readings by rank; first zones after 9, the run, `A0`, `F`; `T` is the set with reading 2 deleted and `r0` the end of its run.
+
+**0. Lap distance after 9** [P]. For a reading `y` whose first zone after 9 is at lap `m`, let `w_y = (8m + 1) − 9y`, in `(0, 8]`: how far, in laps times 8, `y` still runs from `R = 9` to its first-zone exit. Its first zone is `(9 + (w_y − 2)/y, 9 + w_y/y)` and its second-zone entry is `9 + (w_y + 6)/y`, so `F = 9 + min_y (w_y + 6)/y`. A first zone holds 9 exactly when `w_y < 2`.
+
+**1. What a crossing needs** [P; T, exact; `experiments/n8/slow_phase9_v2.py` (SHA-256 begins `e7282999`) and `.out`].
+- The run ends at a first-zone exit or at 9, so `A0` is at most the latest first-zone exit. A crossing (`A0 > F`, E1007 item 1) therefore needs some first zone to exit after `F` [P].
+- Ranks whose first zone exits after `F`, over the 544 crossings: reading 2 alone in 156; readings 2 and 5 in 241; 2, 3, 5 in 3; 2, 4, 5 in 3; 5 alone in 126; 3 and 5 in 10; 4 and 5 in 5.
+- **The 156.** No reading of `T` has a first zone exiting after `F`, and `F` is the same for `T` (below), so `T`'s run cannot pass `F`, that is `r0 ≤ F` [P per case]; the strict `r0 < F` is E1007 item 2's count. They are E1008's 147 where no first zone of `T` is left after `r0`, and 9 more where one is left but exits before `F` (v2).
+- **The 388.** Some reading of `T` has a first zone exiting after `F` (reading 5 in all 388, by the rows above), but `T`'s run breaks before reaching it, at one of E1008 item 1's failed junctions, which reading 2's first zone bridges [PROVISIONAL: covering, supporting "reading 2 bridges the junction"]. In 141 of these, reading 2's first zone does not itself exit after `F`.
+- Reading 2's first-zone exit is the latest of all in 189 of the 544, not in 355.
+- E1008's Proposed (a), its other two parts (`slow_phase9_v3.py` (`210717fd`) item (1), `.out`): with reading 2 deleted, the first zones lying wholly before reading 3's first-zone exit are those of readings 4 and 6 in 370, 4, 5 and 6 in 166, and 6 alone in 8 (reading 4's first zone is not wholly before reading 3's exit there); a first zone of `T` starts inside `(r0, F)` in 397 (E1008's junctions) and in none of the 147.
+
+**2. `r0 < A0`** [P given two checks; T, exact; v2 and `slow_phase9_v1.py` (`f294dec1`) item (B), each with `.out`].
+- `F(T) = F` in all 544: reading 2's second-zone entry `F_2 = 9 + (w_2 + 6)/s2` is never the least (544 of 544).
+- E1007 item 2 found `r0 < F(T)` in 544 of 544 [T; PROVISIONAL: covering, supporting "reading 2 is needed"]. With `F(T) = F`, `r0 < F < A0` [P given both checks]. It still rests on two counts, `F_2` never the least and `r0 < F(T)`; neither is derived.
+- Also, `r0` is at most the latest first-zone exit of `T`, which is before `F_2` in all 544, by at least about 1.43 (steer).
+
+**3. Phases in the crossings** [T, exact; v1 item (A), v3 item (1), v4]. `w_2 > 2` in all 544 (exact, v3; about 2.11 to 4.23, steer), so reading 2's first zone never holds 9. Reading 3's holds 9 in 11 of 544 (`w_3 < 2`); in all 11 its first zone is lap 4 and `s3 > 31/9`, so its lap-4 entry `31/s3` is before 9 [P; `slow_phase9_v4.py` (`c1eb1003`) and `.out`]. The reading giving `F` is reading 5 in 155 and reading 6 in 389, the same for `T`.
+
+**4. E340's 5 of 149** [T, exact; v1 item (C)].
+- In each of the 71 five-reading sets whose reading 2 first zone is still to come at `a1`, take `d_y = (8m − 1) − y·a1`, the lap distance (times 8) to the first entry of each reading whose first zone is still to come.
+- Reading 2's entry is the earliest of these in 7, and in all 7 its `d_2` is also the least. In the other 64 its `d_2` is not strictly the least (64 of 64). So reading 2 is first in time exactly when it is first in lap distance, in all 71. The full order of these readings by time equals their order by lap distance in 60 of the 71, not in 11 (v3 item (2)).
+- The largest `d_2` among the 7 is above the smallest among the 64 (v3), and the smallest among the 7 is below the largest among the 64 (v4), both exact comparisons, so no threshold on `d_2` alone separates them in either direction.
+
+**Rule 22.**
+- **The 156.** (i) Only reading 2's first zone exits after `F`. (ii) Forced as in item 1 [P per case]. (iii) The same rule as every crossing: a run passes `F` only through a first zone exiting after it. **Understood.**
+- **The 388.** (i) Another reading's first zone exits after `F`, and `T`'s run breaks at a failed junction first. (ii) Each junction failure is a per-case inequality [T]; why the junction before that zone fails in all 388 is not derived. (iii) Not tested. Status: **not understood**.
+- **`r0 < A0`.** (i) `F(T) = F` and `r0 < F(T)`. (ii) Follows from those two [P], but each is a per-case count [T], and `r0 < F(T)` in the 388 is the open item above. (iii) One argument for all 544 given the counts. Status: **not understood**.
+- **The 5 of 149.** (i) Reading 2 has the least lap distance to its first entry among the readings whose first zone is still to come (7 of 71), and its entry is before every second entry (5 of the 7). (ii) Not derived. (iii) Not tested. Status: **not understood**.
+- **The 11 crossings whose reading 3 first zone holds 9.** (i) `w_3 < 2`. (ii) Forced by `s3 > 31/9` with lap 4 [P, v4]. (iii) The same first-zone rule as every reading. **Understood.**
+- **The 8 where reading 4's first zone is not wholly before reading 3's exit.** (i) As stated (v3). (ii) Not derived. (iii) Not tested. Status: **not understood**.
+- **The 11 of 71 whose full order by time differs from the order by lap distance.** (i) As stated (v3). (ii) Not derived. (iii) Not tested. Status: **not understood**.
+
+**Proposed:** the open items (the 388, `r0 < A0` with them, the 8, the 5 of 149 and the 11 of 71), from the chains already computed and no new run or population: (a) for the 388, write each failed junction in lap distances `w` (E830's inequality becomes `(w_p)/y_p ≤ (w_q − 2)/y_q`) and compare with where the zone exiting after `F` lies, tagged [PROVISIONAL: covering]; (b) for the 5 of 149 and the 11 of 71, the lap distances `d_y` against `w_y` and `a1 − 9`, as differences, with each reading's speed (time is `d_y/y`); (c) for `F(T) = F`, compare `F_2` with the other second-zone entries in `w` terms; (d) for the 8, reading 4's first zone against reading 3's in `w` terms.
+
+Existence step named (rule 1): none made. Every statement here locates a landing that exists.
+
+**Consequence (M7):** A crossing needs a first zone exiting after `F` [P]; in 156 of the 544 that zone is reading 2's alone, which settles reading 2's need there. E1008's `r0 < A0` follows from `F` being unchanged when reading 2 is deleted and from `r0 < F(T)` [PROVISIONAL: covering], both counts over the 544. Nothing committed.
+
+## E1010 (2026-11-30): E1009's open items, in lap distances after 9. (a) In each of E1009's 388, every first zone of a reading of `T` (reading 2 deleted) above 1 that exits after `F` starts at or after `r0`, and the next zone after the break is one of them (388 of 388): the zone that could carry the run past `F` starts after the others' run has ended [T, exact; PROVISIONAL: covering]. Why it starts that late is **not understood**. (b) E1009's 8 are exactly the sets whose late zones are readings 4 and 5: reading 4's first zone exits after `F` there (8 of 8, and no other set has that pair) [T, exact]. (c) E1009's 11 of 71: the time order and the lap-distance order of the next entries can differ only where a slower reading enters later with the smaller lap distance, and all 11 are of that kind [P; T, exact]; what puts these 11 in that window, with reading 5 the faster partner in all, is **not understood**; reading 2's time being least forces its lap distance to be least [P]. (d) `F` unchanged when reading 2 is deleted follows from two speed conditions, `s6 > 7 s2/4` and reading 2's first zone not holding 9, which hold in all 544 [P given both; T, exact]; why they hold in a crossing is **not understood**. E340's 5 of 149 stay **not understood** [PARTIAL: the slow sets of E340's crossers]
+
+**Owner (2026-11-30):** *"Yes, run them"*, on E1009's Proposed.
+
+**Map:** goal G2 (rules file); M062 and M071. Place: the slow set's cascade from 9 (E1002 to E1009).
+
+**Record read (rule 13):** E1009 and E1008 in full; rules file v5 in full. Search of the log for the new terms: "late zone" (no earlier use) and `t_y` (no earlier use). Reuse: `slow_open9_v1.pkl`; the functions of `slow_first9_v1.py` and `slow_link9_v1.py`; E1009's `w_y` (its record search for the notation stands).
+
+Units and objects as in E1007 to E1009: `d_min = 1`; instants `R = 8t`; readings by rank; first zones after 9, the run, `A0`, `F`; `T`, `r0`, `P → Q` as in E1008; `w_y` as in E1009 item 0, with first zone `(9 + (w_y − 2)/y, 9 + w_y/y)` and second-zone entry `9 + (w_y + 6)/y`. A **late zone** is the first zone after 9 of a reading above 1 that exits after `F` (reading 1's next zone `(15, 17)` is after every opening here and is left out, as in E1007 item 1).
+
+**1. The 388** [T, exact; `experiments/n8/slow_w9_v1.py` (SHA-256 begins `3dc180b1`) item (a), `.out`] [PROVISIONAL: covering, supporting "the late zone is out of the others' reach"].
+- In each of the 388, every late zone of `T` starts at or after `r0` (388 of 388). Given that `T`'s run stops at `r0 < F` (E1007 item 2's count [T; PROVISIONAL: covering, supporting "reading 2 is needed"], with `F(T) = F`, item 4), this is forced [P]: a late zone starting before `r0` would hold `r0`, since it exits after `F > r0`, and the run would not have stopped there.
+- The next first zone of `T` after `r0`, `Q`, is a late zone in all 388.
+- Late zones of `T`: reading 5 alone in 367, readings 3 and 5 in 13, readings 4 and 5 in 8.
+- Junctions: (3, 4) → (5, 7) in 375, and (4, 5) → (3, 4) in 13.
+- In `w` terms the junction fails when `w_p/y_p ≤ (w_q − 2)/y_q`: the late zone's entry is at or after `P`'s exit. What makes the late zone's entry that late, against the earlier first zones' exits, is not derived.
+
+**2. E1009's 8** [T, exact; v1 item (b), `slow_w9_v3.py` (`a8275e03`) and `.out`]. In all 8, reading 4's first zone starts at or after `r0`, the junction is (3, 4) → (5, 7), and reading 4's first zone exits after `F`, so the late zones of `T` are readings 4 and 5 (v3: 8 of 8, and no set outside the 8 has that pair). They are item 1's row of 8. So reading 4's first zone is not before reading 3's exit because it is itself a late zone.
+
+**3. E1009's 11 of 71** [P; T, exact; v1 item (c)].
+- With `δ = a1 − 9`, a reading whose first zone is still to come enters after time `t_y = (w_y − 2)/y − δ`, and its lap distance is `d_y = y t_y`.
+- For two such readings `y < z`: if `t_y < t_z` then `d_y = y t_y < z t_z = d_z`, so a faster reading entering later can never have the smaller lap distance. The orders differ only when the slower reading enters later in time yet has the smaller lap distance, `t_z < t_y < (z/y) t_z` [P].
+- All 11 are of that kind: reading 2 against reading 5 in 6, reading 3 against reading 5 in 5 (v1). None the other way (0).
+- Reading 2 is the slowest, so if its `t_2` is the least, its `d_2` is the least [P] (71 of 71 agree). E1009's converse, `d_2` least only when `t_2` is, holds in all 71 but is not derived.
+
+**4. `F` unchanged when reading 2 is deleted** [P given two conditions; T, exact; v1 item (d), `slow_w9_v2.py` (`ffd26d00`), each with `.out`].
+- Every `w ≤ 8`, so `F ≤ 9 + 14/s6`. When `w_2 > 2`, reading 2's second-zone entry is `F_2 = 9 + (w_2 + 6)/s2 > 9 + 8/s2`. So `s6 > 7 s2/4` and `w_2 > 2` together give `F < F_2`, and then `F(T) = F` [P].
+- `s6 > 7 s2/4` holds in all 544 (v2), and `F < 9 + 8/s2` in all 544 (v1).
+- `w_2 > 2` means reading 2's first zone starts after 9. For the 543 crossings with reading 2's first zone at lap 3, it is `s2 < 23/9` (543 of 543, v2); for the other, at lap 4 (E1008 item 2's set), it is `s2 < 31/9`, which holds there since `w_2 > 2` exactly in all 544 (E1009, `slow_phase9_v3.py`).
+- Why a crossing has `s6 > 7 s2/4` and reading 2's first zone not holding 9 is not derived.
+
+**Rule 22.**
+- **The 388.** (i) Every late zone of `T` starts after `r0`. (ii) Forced by the run stopping before `F` [P]; why the run stops before a late zone starts, that is why its entry is that late, is not derived. (iii) One condition for all 388. Status: **not understood**.
+- **The 8.** (i) Reading 4's first zone is a late zone. (ii) As for the 388 [T]. (iii) The same as the 388: they are its row of 8 (v3). Status: **not understood**, joined to the 388.
+- **The 11 of 71.** (i) A slower reading enters later in time with the smaller lap distance, `t_z < t_y < (z/y) t_z`, with reading 5 as `z` in all 11. (ii) That the reversal can only take this form is forced by `d_y = y t_y` [P]; what puts these 11 sets, and not the other 60, inside the window is not derived. (iii) The same arithmetic for all 71. Status: **not understood**.
+- **`r0 < A0`** (E1009). (i) `F(T) = F` and `r0 < F(T)`. (ii) `F(T) = F` now follows from two speed conditions (item 4); `r0 < F(T)` is still E1007 item 2's per-case count. (iii) As in E1009. Status: **not understood**, joined to the 388.
+- **`F` unchanged.** (i) `s6 > 7 s2/4` and `w_2 > 2`. (ii) Follows from them [P]; each holds per case [T], not derived. (iii) One argument for all 544 given them. Status: **not understood**.
+- **The 5 of 149.** (i) As in E1009. (ii) Not derived; item 3 shows only that reading 2's time order and lap-distance order agree in one direction. (iii) Not tested. Status: **not understood**.
+
+**Proposed:** the open items (the 388 with the 8 and `r0 < A0`, `F` unchanged, the 11 of 71, the 5 of 149), from the chains already computed and no new run or population: (a) for the 388, the late zone's entry `9 + (w_q − 2)/y_q` against the earlier first zones' exits and against `F`, as conditions on `w` and speed, tagged [PROVISIONAL: covering]; (b) for `F` unchanged, compare `s6/s2` and `s2` in the 544 crossings with the 4,182 sets without one; (c) for the 5 of 149 and the 11 of 71, `(w_y − 2)/y` for each reading still to come, against `δ` and against reading 5's; (d) for `r0 < A0`, `r0 < F` read from the same late-zone entries as (a).
+
+Existence step named (rule 1): none made. Every statement here locates a landing that exists.
+
+**Consequence (M7):** In every crossing that needs reading 2 for a bridge, the zone that could carry the others past `F` starts after their run ends [T, exact; P given the stop; PROVISIONAL: covering]. `F` is unchanged without reading 2 because `s6 > 7 s2/4` and reading 2's first zone starts after 9 [P given both; T, exact, both true in all 544]. Nothing committed.
+
+## E1011 (2026-11-30): owner asks for a step back: are we still proving order eight through the framework, and what forces the cascade to locate the isolation of any set of speeds. Answer recorded: locating is forced by the move rule [P; L `clearFirst_zone_form`, `LRC.Spec.doors_agree`]. In the framework, the isolation it locates comes from the AP and is moved by displacement (rule 1); in the parts of the record read here (listed below; not a search of the whole record), the pieces of "the displacement is forced" are C14 (E218 to E223), the mover ladder from the AP (E553 to E573) and the rule 4 step (E772, E794, E926); what is owed is named below [PARTIAL: the record as read]. E1001 to E1010 drifted from that frame: one population, deletion children instead of displacements, per-case speed inequalities, no link to the AP or to rule 4. E1005 item 0 and E1007 item 1 stand as general results. No run
+
+**Owner (2026-11-30):** *"Lets do a step back first and make sure we aren't driftiong, that we are trying to prove n=8 via the framework, what forces the cascade to alway locate the isolation of any given set of speeds?"*, after E1010.
+
+**Map:** goal G2 (rules file); rule 1 (the displacement is what is to be shown), rule 3, rule 4. No new place; a check of E1001 to E1010 against rules 1, 8 and 10.
+
+**Record read (rule 13):** rules file v5 in full; E998 and E999 in full; E1005 to E1010 (the drafts as appended); `MECHANISM_MAP_v5.md` §2 G (lines 270 to 290), §7 and C14 (lines 849 to 855); E794 and E926 in full; E929 to E933 (headers). Lean, by `grep -rn "theorem <name>"`: `clearFirst_zone_form` (`LonelyRunnerFresh/Fresh/BlockLanding2.lean:74`), `isolation_iff_bounded_relocation` (`Fresh/BoundedRelocation.lean:137`), `escape_phase` (`Fresh/EscapePhase.lean:109`), `s1_all_landing` (`Fresh/OneMoverAll.lean:33`), `three_movers_large` (`Fresh/ThreeMoverLandingAll.lean:1047`), `doors_agree` (nested repo, `LRC/Spec/Doors.lean`). Search for the AP in E1001 to E1010: `awk 'NR>=23492'` over the log, `grep -w "AP\|grid\|displace\|displacement\|deviation"`: one hit, a record-search line of E1007 (no use of the AP, a grid or a deviation). The mover-ladder entries E553 to E573 were read through their memory notes, not in the log (no `## E55x` to `## E57x` headers in this log; not searched in other logs).
+
+**1. What forces the cascade to locate the isolation** [P, E1005 item 0; L, `clearFirst_zone_form`].
+- At each instant the cascade moves to the latest exit among the readings blocked there. Every instant it passes over lies inside a zone of a reading blocked at the start of that move, so no instant it passes over is clear.
+- So, from its start, it stops at the first clear instant at or after the start, and only there. `doors_agree` gives the same in the target's terms: the cascade arrives exactly when the runner is lonely.
+- This is a property of the move rule alone. It holds for every finite set of positive readings, with no population and no covering.
+
+**2. Where the isolation it finds comes from, in the framework** (rules 1, 3 and 4).
+- At the AP the isolation exists (rule 1; owner's frame, M000, M036).
+- Any arrangement is the AP plus a deviation. The deviation displaces the isolation and does not destroy it; what is to be shown is that the displacement is forced (rule 1).
+- In the record as read here (not a search of the whole record) [PARTIAL]:
+  - **C14** (E218 to E223) [derived + VERIFIED on E219's populations]: under a change of one reading, the isolation is handed off across leaving faces and is displaced only when a reading enters its slot at the isolation instant; the relocation then follows the move rule from that reading's exit [reasoned, E219].
+  - **The mover ladder from the AP** (E553 to E573) [L; PROVISIONAL: covering, on the landing covers]: `s1_all_landing` (one runner of the AP moved to any speed, every subject); two movers with both disparities at least `D0`, subject not a mover; `three_movers_large` (three movers, all at least 280). Owed there: the subject among the movers, two movers below `D0`, three or more movers below the large regime, and the path.
+  - **The rule 4 step** (E772, E794, E926) [L for the two theorems named; OWED for the step]: `isolation_iff_bounded_relocation`: the isolation of `w` holds iff the relocations of the grids near `w` stay bounded. `escape_phase`: in every escape at a rational limit, runner `i` of the approximant separates from runner `i` of the limit by phase `Δᵢ·t ≥ δ(w)`. Owed, as E794 states it: unbounded relocation forces two runners at one speed.
+- G2's catalogue is the finite form of the same: arrangements sorted by how the cascade finds the displaced isolation.
+
+**3. E1001 to E1010 against the frame.**
+- One population: the slow sets of E340's crossers; every entry is tagged PARTIAL (rule 14).
+- E1005 to E1010 compare a set with its child with reading 2 deleted. A deletion is a different arrangement, not a displacement from the AP, and none of the ten entries names the AP or a deviation from it (rule 1).
+- Items were closed by per-case speed inequalities (`s6 > 7 s2/4`, `s5 ≤ 5 s3/3`, `s2 < 23/9`), checked per case and tagged [PROVISIONAL: covering]; none was derived from the AP or from the move rule.
+- The line grew from the owner's question why `R*` stays below 12 (E999); E999 withdrew a bound on `R*` as a target in itself.
+- What stands as general: E1005 item 0 (the cascade never passes a clear instant) [P], which is item 1 here; E1007 item 1 (the slow opening after 9 is the end of the run of first zones when that run stops before `F`, and a crossing otherwise) [P for every slow set started at 9].
+
+**4. Open items carried (rule 22).** From E1005 to E1010, each **not understood** as recorded there: the 388 (why the late zone starts after `r0`), E1009's 8 joined to it, `F` unchanged (why a crossing has `s6 > 7 s2/4` and `w_2 > 2`), E1010's 11 of 71, and E340's 5 of 149. Rule 22 makes them the next step before any new run. Each is a fact about deleting reading 2 from one population, so whether to finish them or hold them while the work returns to displacement is put to the owner.
+
+**Proposed:** return to displacement, using the general results above. Start at the AP, where the landing is known (E566 to E570), and read what moving one reading does to E1007's run of first zones: by C14 the landing moves only when a zone enters at the landing instant, which in E1007's objects is a first-zone entry or the second-zone entry `F` reaching `A0`. A derivation first; a run checks it afterwards. Subject to the owner's ruling on item 4.
+
+Existence step named (rule 1): none made. Existence at the AP is the owner's frame (rule 1); this entry records where the work on the displacement stands.
+
+**Consequence (M7):** the question "what forces the cascade to locate the isolation" has two parts: locating, from the move rule [P; L `clearFirst_zone_form`]; and that the displaced isolation is there to be located, which is rule 1's displacement, with C14, the mover ladder and the rule 4 step as its pieces in the record as read here [PARTIAL] and their owed parts named in item 2. E1001 to E1010 moved neither part. Nothing committed.
+
+## E1012 (2026-11-30): owner: back to displacement. E1011's Proposed (follow the landing from the AP and read what moving a reading does to the chain) is a rebuild of E960 to E965 and is withdrawn (rule 13): E962 proved the chain changes only where a zone edge meets one of its stops [P], E963 found every arrangement's chain begins with an untouched piece of the AP's chain and leaves it at a stop fixed by ratio thresholds (49,025/49,025) [T, exact; PARTIAL: E954's populations, one path per case], and E965 proved the chain locally determined by ratio comparisons [L]. The displacement line stopped at E967's move-type test, approved by the owner on 2026-11-26 and not run (E974). E974 item 1 bears on it. No run
+
+**Owner (2026-11-30):** *"Back to displacement"*, on E1011's ask whether to finish the five open items of E1005 to E1010 first or go back to displacement. Read as: the five stay **not understood** as recorded in E1007 to E1010, held by the owner's ruling, and the work goes back to displacement.
+
+**Map:** goal G2 (rules file); rule 1 (the displacement is what is to be shown); rule 13. Place: the cascade's chain along the straight path from the AP (E960 to E967).
+
+**Record read (rule 13):** E960 and E961 (headers); E962 (header); E963 (header and items 1 to 4); E964 and E965 (headers); E967 in full; E968 to E972 (headers and owner lines); E970's Proposed; E973's "Still not understood" list and Proposed; E974 (Standing and item 1); the owner's lines at log lines 22080, 22274, 22481 and 22846; E112, E113, E115 (path route, by the summary at log lines 3975 to 3990 and 6018 to 6030); the `PathForm` line at log line 12084. Searches: `ls experiments/n8 | grep -iE "path|deform|from_ap|handoff"` (hits include `ap_path_v1.py` to `ap_path_v2.py`, `ap_path_chain_v1.py`, `ap_path_end_v1.py`, `ap_path_read_v1.py`, `ap_path_missed_v1.py`, `ap_deformation_series_v1.py`); `grep -n "straight path\|path from the AP\|from the AP to"` over the log (E52, E112 to E115, E178, E382, the `PathForm` line, E960 to E963 among the hits); `grep -n "move type\|grid quotient\|terminals7_J"` over the log after E967 (three hits: E970's Proposed, E974 item 1, `cell_members7_J1.pkl`'s description); `find . -name "terminals7_J*"` (`LonelyRunner/experiments/nN/redo/terminals7_J{1,2,3}.pkl`).
+
+**Process.** E1011's record read did not include E960 to E967, and its Proposed restated their method. E1011 item 2's three pieces of the displacement leave out E960 to E965, which are on the straight path from the AP itself.
+
+**1. What the record has on the displacement along the path from the AP.**
+- **Lean, path form** (log line 12084) [L]: `PathForm.displacementPath_iff : DisplacementPath ↔ LonelyRunnerEight`, through sorting, the straight path from the AP `(1, …, 8)` and relabelling. A restatement of the conjecture, as that entry says.
+- **E960** [T, exact at every event found; events found by a float grid of 2,400 steps; PARTIAL: E954's populations, one path per case]: on all 49,025 paths the AP's clear point at `R = 1` gives way to its clear point at 3 (47,458) or 5 (1,567); no landing on any path exceeds 15.
+- **E962** [P]: the chain can change only where a zone edge meets one of its stops, and nothing before that stop changes.
+- **E963** [T 49,025/49,025, exact; PARTIAL as E960]: just after `λ = 0` the chain is the AP's own, `1 → 9/7 → 3/2 → 9/5 → 9/4 → 17/7 → 3` (continuing to 5 on 1,567). At `λ = 0`, `R = 1` is clear because reading 7's lap-1 zone starts exactly at 1. Every arrangement's chain begins with a piece of the AP's chain that no change on the path touches, and the stop where it leaves is read off the arrangement alone. On the 47,458, the departure stop is fixed by ratio thresholds taken in order along the AP chain, mostly `r_j / r_k > 7/9` at a stop `9/r_k`.
+- **E964** [P] and **E965** [L, `Fresh.RatioDecisions.cascade_locally_determined`]: each decision is a reading ratio against a fraction `(8a ∓ 1)/(8b + 1)`, and the chain is fixed by the comparisons it consults at its own stops. Along the paths, in all 412,223 crossings found, the AP's value and the arrangement's value of the ratio lie on opposite sides of the fraction [T, exact; PARTIAL as E960].
+- So E1011's Proposed is in the record: the landing followed from the AP, with each change read as a zone edge meeting a stop.
+
+**2. Where the line stopped.**
+- E967 proposed, for G2, the move type with the lap read through the grid quotient (E448's `idx`, `ridx = (idx − 1) mod 8 + 1` and the sign of `e`), with the start and the end, tested on the complete trees `terminals7_J{1,2,3}`: (a) whether the set of move types stops growing from J = 1 to J = 3; (b) whether the type with the current position fixes the next move.
+- The owner approved the order on 2026-11-26 (*"Yes, start there"*, log line 22080): E965's three items first, then the test. E968 and E969 read E965's items; E970 sorted the open list into tool, description and arrangement groups; the owner ruled the arrangement item first (line 22274), read in E971 and E972; E973 tested the tool and description groups.
+- E974 then moved to the bound on `R*` on the owner's question (line 22481) and records that the test was not run. E975 to E996 followed the bound and `A_1(S)`; E998 found E992 to E996 on a proxy; E1001 to E1010 are E1011's drift.
+- E974 item 1 [T, exact; `lift_test_v1.py`, `lift_test_v3.py`]: on the 7,567 exact J1 members landing above 7, raising reading 7 by `8k` (`d = 1`; `k` = 1 to 12, 20, 50, 100, 1,000) gives a landing of at most 7 in every case, with the original arrangement at the new landing blocked by reading 7 alone. That entry calls this the quotient's own move. It is to be read against test (b) when the test runs.
+
+**3. E1007's law placed.** E1007 item 1 [P] gives the slow set's opening from any start as the end of its run of first zones, when that run stops before `F`. In E963's terms it reads the part of a slow set's chain inside `d_min`'s second window. How it joins E963's departure stop is not read.
+
+**Rule 22.**
+- E1005 to E1010's five items: **not understood**, held by the owner's ruling above.
+- E973's "Still not understood" list (the 2 seeds with no zero route row, E969's four LP items, E955's `c(t)` items, and the rest of that list): **not understood** as recorded there. The owner moved the work to the bound after it (E974); whether they hold E967's test is put to the owner.
+
+**Proposed:** E967's move-type test as approved, on `terminals7_J{1,2,3}`, with each chain checked exactly by the cascade (the cells are float-LP, E322, E331) and E974 item 1 read against (b). Subject to the owner's ruling on E973's list.
+
+Existence step named (rule 1): none made. Existence at the AP is the owner's frame; this entry records where the displacement line stands.
+
+**Consequence (M7):** the displacement along the path from the AP is described in the record in the cascade's own objects: an untouched prefix of the AP's chain, a departure stop fixed by ratio thresholds, then a chain fixed by its ratio comparisons (E962 to E965) [P, L; T on E954's populations]. The step after that, of record, is E967's test. E1011's Proposed is withdrawn. Nothing committed.
+
+## E1013 (2026-11-30): E967's move-type test, run on the complete trees `terminals7_J{1,2,3}`. (a) Past the gate (window B, `R_lo > 7`), with the quotient labels and laps dropped (T2), J3 adds no type: 217, 238, 238 for J = 1, 2, 3; with the lap read through the quotient (T3) it adds 2: 414, 448, 450, both in cells with reading 7 in `(23, 25)` and both **not understood**. Below the gate (window A) both keep growing: T2 269, 610, 649 (41 new at J3), T3 426, 1,259, 1,642 (393 new). (b) Under the key tested, a move's type with its setter's rank and reduced lap does not fix the next move: more than one next type at 493 of 870 window-B keys and 8,565 of 9,655 window-A keys at J3 [T, exact on the members; PARTIAL: one exact member per cell, members found for 18,452 / 271,361 / 1,768,530 of 19,679 / 293,333 / 1,878,060 cells]
+
+**Owner (2026-11-30):** *"Run the test"*, on E1012's ask whether to run E967's move-type test now with E973's open list held as recorded. Read as: E973's list stays **not understood** as recorded there, held by the owner's ruling.
+
+**Map:** goal G2 (rules file): catalogue by how the cascade finds the isolation, scale taken by the AP/grid (M075). Place: the cascade's moves on the complete path trees (E967 item 3).
+
+**Record read (rule 13):** E967 in full; E448 (the quotient's definitions and `reading_diff`, log line 12596); E332 (the transition type and `link_types_v1.out`); E966 and E377 for the A/B split by `R_lo > 7`; E970 (the equal-exit label); `cell_members7_v1.py` (the jitter procedure); `chains_modulo_dmax_v1.py`, `chains_modulo_cluster_v1.py`, `chains_scale_split_v1.py`, `path_tree_par7.py` (headers, for the tree format). Search for an earlier run of the test: `grep -n "move type\|grid quotient\|terminals7_J"` over the log after E967 (three hits, none a run; E974: "E967's proposed move-type test was not run").
+
+**Objects.** Units `d_min = 1`, `R = 8t`, start `R = 1`. A reading `r` is in the way at `R` iff `|R r − 8a| < 1` for an integer lap `a`; the cascade moves to the largest exit `(8a + 1)/r` among those in the way. Quotient (E448): `idx` the nearest integer to `r`, `e = r − idx`, `ridx = (idx − 1) mod 8 + 1`, `quo = (idx − 1) div 8`. **Reduced lap** of a setter `y` at lap `a`, in the way at stop `R`: the nearest integer to `a − quo_y R`. This is my reading of E967's "the lap read through the grid quotient": E448's `reading_diff` gives `R r = R(ridx + e) + 8 quo R`, and `quo_y R` is the grid's share of `y`'s lap at `R`. A move from setter `s` to setter `y`, with `dir` faster or slower:
+- T0 = (`dir`, lap change): E332's type, redone on the complete trees as E967 asks;
+- T1 = (`dir`, `ridx_s`, sign of `e_s`, `ridx_y`, sign of `e_y`, lap change): quotient labels, laps kept;
+- T2 = the same without the lap change: quotient labels, laps dropped;
+- T3 = T1 with the reduced lap change in place of the lap change.
+
+The start is the first setter as (rank, lap, `ridx`, sign of `e`, reduced lap), and the end is the last setter in the same form. Window A is `R_lo ≤ 7` and window B is `R_lo > 7`, with `R_lo` the cell's stored landing bound (E966's split).
+
+**1. The run** [`experiments/n8/move_types_v5.py` (SHA-256 begins `37de52ae`), `.out`, per-J pickles `move_types_v5_J{1,2,3}_s1.pkl`].
+- **Members.** For J1 and J2 the stored exact members `cell_members7_J{1,2}.pkl` are used. For J3, which has none, the same jitter procedure as `cell_members7_v1.py` is used, accepting a point only if the exact cascade reproduces the cell's word. Members found: 18,452 of 19,679 cells (J1), 271,361 of 293,333 (J2), 1,768,530 of 1,878,060 (J3). Types in the cells without a member are not counted.
+- **Checks.** Every stored member reproduces its cell's word (0 mismatches in J1 and J2). Every member agrees with the independent t-unit cascade of `wall_window_index_v5.py` on the landing and the number of moves (0 disagreements in all three).
+- **Versions.**
+  - v1 (`6f84484c`) used the trees' float witnesses directly. These are LP points on cell edges, and 5,467 of J1's 19,679 missed their word.
+  - v2 (`c979968c`) labelled equal exits by the smaller reading, which is E970's convention. 99 J1 and 713 J2 stored members, all exact exit ties, then got a different label for the same instant. v3 (`6f2730e4`) uses the trees' convention, the larger reading.
+  - v3's full run forked 8 workers, each holding the J3 tree, and stalled in swap after J2. It was stopped with no J3 output.
+  - v4 (`22fc517d`) added a smoke mode, one cell in 100, and the oracle check.
+  - v5 loads each tree only after the workers start, and passes each worker its own slice.
+
+**2. (a) Do the types stop growing** [T, exact on the members].
+
+| type | A: J1 / J2 / J3 | A new at J2, J3 | B: J1 / J2 / J3 | B new at J2, J3 |
+|---|---|---|---|---|
+| T0 | 10 / 20 / 33 | 10, 13 | 16 / 21 / 25 | 5, 4 |
+| T1 | 398 / 1,751 / 3,539 | 1,374, 1,864 | 405 / 466 / 487 | 61, 21 |
+| T2 | 269 / 610 / 649 | 341, 41 | 217 / 238 / 238 | 21, 0 |
+| T3 | 426 / 1,259 / 1,642 | 839, 393 | 414 / 448 / 450 | 34, 2 |
+| start | 18 / 46 / 77 | 28, 31 | 8 / 11 / 14 | 3, 3 |
+| end | 179 / 791 / 1,458 | 618, 676 | 45 / 47 / 47 | 2, 0 |
+
+- No window-B type of J1 or J2 is missing at J3 (T2 and T3; from the counts, 217 + 21 = 238 and 448 + 2 = 450).
+- E332's type (T0) grows in both windows on the complete trees, as E332 found on the J2 leaves.
+- Window B with the quotient labels: T2 adds no type at J3, and T3 adds 2.
+- Window A keeps growing under every type. T2's growth falls from 341 new at J2 to 41 new at J3.
+
+**3. Where window B's J3 additions are** [T, exact; `move_types_newB_v1.py` (`40ac0d8b`), `move_types_newB_v2.py` (`f7d1a4e1`), each with `.out`]. Of 7,947 window-B cells in J3, the types new at J3 in window B occur in 7 cells in all: T0's in 5, T1's in 7, T3's in 2 and the start's in 7. All 7 have reading 7 in `(23, 25)` (compared as exact Fractions; the `.out` prints the range as floats, about 23.09 to 24.36, steer). In `R` units that is reading 7 in its lap-3 zone at the start: `|r_7 − 24| < 1`.
+- **The 3 new start types** are `(7, 3, ridx, sign, 1)` with (`ridx`, sign) = (7, +), (8, −), (8, +). J1 and J2 have the same three with lap 1, and J2 adds them with lap 2.
+  - Derivation [P]: with `r_7 ∈ (8J − 1, 8J + 1)`, `idx` is `8J − 1` or `8J`, so `quo = J − 1` and `ridx` is 7 or 8, and the reduced lap at `R = 1` is `J − (J − 1) = 1`.
+  - So through the quotient the start is one start at every J. The start record is new only because it keeps the raw lap.
+- **The 2 new T3 types** are `(faster, 4, +, 7, +, 3)` and `(faster, 6, +, 8, +, 2)`, one cell each. J2 has the same labels with reduced lap changes 1, 2, 4 and 1 respectively, so they are new in the reduced lap change only.
+
+**4. (b) Does the type with the position fix the next move** [T, exact on the members].
+- Key: (T3 of move `k`, rank of its setter, reduced lap of its setter). Value: T3 of move `k + 1`, or the end.
+- Keys with more than one next type:
+  - window B: 468 of 800 (J1), 487 of 859 (J2), 493 of 870 (J3);
+  - window A: 884 of 1,088 (J1), 4,638 of 5,481 (J2), 8,565 of 9,655 (J3).
+- With T1 and the raw lap in the key: B 465 / 485 / 488 and A 840 / 5,400 / 14,442.
+- What the key leaves out that the next move needs is not identified here.
+
+**Rule 22.**
+- **Window B's 3 new start types.** (i) Reading 7 in `(23, 25)`, its lap-3 zone at the start. (ii) Forced by the record keeping the raw lap: reduced, they are the J1 starts [P, item 3]. (iii) The same start as J1's lap-1 and J2's lap-2 starts. **Understood.**
+- **Window B's 2 new T3 types.** (i) A reduced lap change not seen at J2 for labels seen at J2, in two cells with reading 7 in `(23, 25)`. (ii) Not derived. (iii) Not tested against the J2 types with the same labels. Status: **not understood**.
+- **The 109,530 J3 cells without a member** (and 1,227 in J1, 21,972 in J2). (i) No jittered point within `1e-4` reproduces the word. (ii) Not read; E965 and E968 traced J1 and J2 misses to LP points on cell edges, and whether the J3 misses are the same is not tested. (iii) Not tested. Status: **not understood**.
+- E1005 to E1010's five items and E973's list: **not understood**, held by the owner's rulings (E1012; this entry).
+
+**Proposed, in rule 22's order, for the owner to rule on:**
+1. The open items of this entry first: the 2 not-understood T3 types, read against the J2 types with the same labels; then the cells without a member, read by why no jittered point reproduces the word (J3's 109,530 against E965 and E968's account of J1 and J2).
+2. Then, from the pickles and members already built, with no new population: (a) window A's 41 T2 types new at J3, by which reading moves and its `ridx`, to name the part of scale the quotient leaves in (E967 item 3: "If (a) fails, the growth names the part of scale the quotient leaves in"); (b) all 493 window-B keys at J3 with more than one next type, comparing the members' readings at the stop to find what decides between the next types.
+
+Existence step named (rule 1): none made. Existence at the AP is the owner's frame; this entry describes the cascade's moves.
+
+**Consequence (M7):** past the gate, the cascade's moves read through the grid quotient add no type from J2 to J3 with laps dropped (T2 238 and 238) and 2 with the lap through the quotient (T3 448 and 450, both in reading 7's lap-3 strip, not understood) [T; PARTIAL: one member per cell, members for 18,452 / 19,679, 271,361 / 293,333 and 1,768,530 / 1,878,060 cells]. Below the gate the set still grows. A move's type with its setter's position does not fix the next move under the key tested. Nothing committed.
+
+## E1014 (2026-11-30): E1013's open items, in the owner's order. (1) The 2 new window-B T3 types: for a lifted setter the reduced lap is a rounded phase, not a lap of the reduced reading; **understood**. (2) Every cell without a member now has an exact member (1,227 / 21,972 / 109,530 for J = 1, 2, 3). 28,547 (136, 2,767, 25,644) have interior that the jitter missed. The other 104,182 (1,091, 19,205, 83,886) have no interior near their witness: each lies on a face where closed rows of the cascade (a reading exactly on a zone edge at a stop or at the landing, an exact exit tie, or `r_7 = 8J + 1`) form a cycle that fixes a ratio of readings; **understood**. (3) Of window A's 41 T2 types new at J3, 31 carry a sign-0 label, and this exposed a defect in E1013: the quotient labels are not constant on a tree cell, so for T1, T2, T3, start and end E1013 counted the types of one point per cell, not of the cells; T0 is a function of the word and its counts are of the cells. (4) In window B, the next move is not fixed by the readings in the way at the next stop with their labels and reduced laps (263 of 2,994 such keys split at J1, 267 of 3,211 at J3); adding the reading with the latest exit splits none [T, exact on the members]
+
+**Owner (2026-11-30):** *"Yes, in that order"*, on E1013's Proposed: (1) the 2 not-understood T3 types, (2) the cells without a member, (3) window A's 41 T2 types new at J3, (4) all 493 window-B keys at J3 with more than one next type.
+
+**Map:** goal G2 (rules file); place: the cascade's moves on the complete path trees (E967 item 3, E1013).
+
+**Record read (rule 13):** E1013 in full; E965 and E968 on the J1 and J2 misses (LP points on cell edges); `path_tree_par7.py` (`feasible`, `stop_regions`, `expand2`) and `symbolic_cells_v1.py` (`Con`, `feasible`: HiGHS maximises the slack of the strict rows only, threshold `TT = 1e-9`; closed rows may be tight at the witness); `cell_members7_v1.py` (the jitter). Reuse: E1013's pickles and stored members; `move_types_v5.py`'s `cascadeR`, `qlab`, `exact_member` and its oracle.
+
+Objects as in E1013: units `d_min = 1`, `R = 8t`, start `R = 1`; quotient `idx`, `e`, `ridx`, `quo`; reduced lap; types T0 to T3; windows A (`R_lo ≤ 7`) and B (`R_lo > 7`).
+
+**1. The 2 new T3 types** [T, exact; `move_types_open_v1.py` (`b1437c10`), `move_types_open_v2.py` (`10913511`), each with `.out`].
+- The labels `(faster, 4, +, 7, +)` occur in 3,426 moves; their reduced lap changes are 1, 2 and 4 at J1 and J2, and one move at J3 has 3 (cell 1526065, move 15). The labels `(faster, 6, +, 8, +)` occur in 1,558 moves, always with change 1 except one move at J3 with 2 (cell 1530011, move 16).
+- Derivation [P]: with `R r_y = 8 a_y + δ`, `|δ| < 1`, the reduced lap of `y` is the nearest integer to `(a_y rRed_y − quo_y δ)/r_y`, where `rRed_y = ridx_y + e_y`. For `quo_y > 0` it carries the phase term `quo_y δ / r_y`, so it is a rounded phase and need not be a lap at which the reduced reading is in the way.
+- Count [T]: of the moves whose setter is lifted (`quo > 0`), the reduced reading is not in the way at the stop in 637 (J1), 811 (J2) and 822 (J3) window-B moves, and in the way in 15, 55 and 60. Both new types are of the first kind.
+- So the 2 types are new in a rounded phase, not in a lap.
+
+**2. The cells without a member.**
+- **First failure** [T, exact; `move_types_miss_v1.py` (`9e2a8887`), `move_types_miss_v2.py` (`74653883`)]. At the witness made exact, the first decision of the word that fails is always `beaten` (another reading in the way has a later exit, or an equal exit and the larger reading) or `extra` (a reading still in the way at the landing): J1 1,038 and 189, J2 18,635 and 3,337, J3 93,827 and 15,703. Every witness is within `1e-12` of a face of its cell (steer), with 2 exact ties at J3.
+- **Face crossing** [T, exact; `move_types_miss_v3.py` (`969ffc5a`), `move_types_miss_v4.py` (`65e446be`)]. v3's fixed step of `10^-30` was below every face distance and repaired 2; that was my error. v4 crosses each failing face by the least step `10^-k`, up to 12 rounds, and repaired 128 / 2,601 / 19,803 cells. Every unrepaired cell used all 12 rounds (none stuck), so the round limit, not a dead end, stopped it.
+- **Exact rows** [T, exact rows; LP float (HiGHS), threshold `1e-9` (steer); `move_types_miss_v6.py` (`df2a2995`), `move_types_miss_v8.py` (`a6ef92e7`), each with `.out`].
+  - Each cell's rows are rebuilt from its word: the setter in the way (strict), each other reading either in the way and losing on exit (strict, with the tie row closed when the other reading is the smaller) or clear in a lap (closed), every reading clear at the landing (closed), the order rows and `r_7 ≤ 8J + 1` (closed). At every stop, every side a reading could be on within `1e-9` of the witness is tried, so no branch is chosen from the witness alone (v5, `cfdb23c2`, chose from the witness and is superseded).
+  - **Interior:** 136 / 2,767 / 25,644 cells have a point with every row slack; the LP point, made exact, reproduces the word in all of them. At the witness of each, 2 to 10 of the cell's rows are within `1e-9` of equality and 1 to 6 are violated (J1 to J3, one J3 cell with 2; `move_types_miss_forms_v1.out` and `_J3.out` (b), float, steer): the witness sits at a corner of several near-tight faces, and a jittered point must land on the correct side of all of them at once.
+  - **Face:** the rest, 1,091 / 19,205 / 83,886, have strict slack but some closed rows cannot be slack anywhere near the witness. v8 imposes those rows as equalities, maximises the slack of the others, projects the point exactly onto the equalities, and the exact cascade reproduces the word in all of them.
+  - Members typed through `move_types_v5.work` (0 mismatches, 0 oracle disagreements at every J).
+- **What forces a face** [T, exact; `move_types_miss_pairs_v2.py` (`dcb4a565`), `_J1.out`, `_J2.out`, `_J3.out`; `move_types_miss_pairs_v1.py` (`f3365240`) for J1's rows].
+  - At every face member, the closed rows that hold with equality form a cycle on the readings: 1,091 of 1,091 (J1), 19,205 of 19,205 (J2), 83,886 of 83,886 (J3). At every interior member no closed row holds with equality (136, 2,767, 25,644).
+  - Each tight row fixes the ratio of two readings: `r_z / r_p = (8c + 1)/A` or `(8c + 7)/A` for a zone edge at a stop, `(8b + 1)/(8a + 1)` for an exit tie, and `r_7 = 8J + 1`. The shortest cycle of the tight rows at the member (`move_types_miss_forms_v1.py` (`cc1812e1`), `.out` (J1, J2) and `_J3.out`) has length 2, two tight rows on one pair of readings and so on one ratio, in 1,077 (J1), 18,769 (J2) and 81,795 (J3) face members, and length 3, a triangle of ratios, in 14, 436 and 2,091. No face member has a longer shortest cycle. On J1's forced rows alone (the rows that cannot be slack, a subset of the tight ones), `move_types_miss_pairs_v1.py` finds 1,060 pairs on one ratio from opposite sides and 31 triangles.
+  - Example: cell 6570 of J1, word `(6,1) (5,1) (4,1) (3,1) (7,2) (2,1) (6,2) (5,2) (7,3)`. Reading 7 clear at the start and the window give `r_7 = 9`. Reading 7 clear at stop 3 (`R = 9/r_4`) gives `r_4 ≥ 27/5`, and reading 4 clear at the landing (`R = 25/r_7`) gives `r_4 ≤ 27/5`. So `r_4 = 27/5`: at stop 3 reading 7 sits exactly at its zone entry 15, and at the landing reading 4 does. Either strict inequality changes the word.
+  - Words [T; `move_types_miss_words_v1.py` (`2715fbf5`), `.out` (J1, J2) and `_J3.out`]: of the distinct face words, 115 of 914 (J1), 2,553 of 12,222 (J2) and 8,863 of 44,841 (J3) are also the word of a cell that is not a v8 face cell; the rest occur only on v8 face cells. `move_types_miss_v7.py`'s last line reported 0 of 1,091 and is wrong: it compared against a set from which every miss word had been removed.
+- **Types added** (v8 `.out`): J1 T1 B +1, T3 A +1 and B +1, end A +1 and B +1; J2 T1 A +6 and B +1, T3 A +4 and B +1, end A +4 and B +1; J3 T1 A +11 and B +1, T3 A +5 and B +1, end A +4 and B +1. T0, T2 and start gain nothing at any J. With these, E1013's window-B keys at J3 become 495 of 871 split (E1013: 493 of 870).
+
+**3. Window A's 41 T2 types new at J3, and a defect in E1013** [T, exact; `move_types_straddle_v1.py` (`57295f19`), `move_types_v6.py` (`0315b73b`), `move_types_labelface_v1.py` (`4e949d94`), each with `.out`].
+- 31 of the 41 carry a sign-0 label. Reading 1 is exactly 1, so sign 0 is correct for it. For any other reading sign 0 means the member is exactly an integer.
+- Of J2's 271,361 stored members, 145,745 have one reading of rank 2 to 7 at an exact integer and 1,198 have two or more (values 7, 15, 17 mostly). These are the start's zone edges `8c ± 1` and the window edge `8J + 1`: closed faces where the LP witness lies.
+- The labels change at integers and half-integers, and the cells straddle them: at J3, 994,474 of 1,878,060 cells have all six readings' boxes crossing a label boundary, and 30,184 have none (box level, an upper bound).
+- So a cell has more than one labelled type in general, and E1013 typed one point per cell. For T1, T2, T3, start and end, E1013's counts, and so its answer to (a), are counts over those points, not over the cells. T0 is a function of the word alone and its counts are of the cells.
+- A check of the point dependence at J1 (`move_types_v6.py`): moving each integer reading off by a factor `1 ± 10^-12`, keeping every variant that reproduces the word, changes T2 in window A from 269 to 261 and T3 from 426 to 404 (window B: T2 217 unchanged, T3 414 to 415). Of the 282 cells whose stored member could not be moved this way (`move_types_labelface_v1.py` (`4e949d94`), `move_types_labelface_v2.py` (`0dcbe95b`), `move_types_miss_forms_v1.out` (c)):
+  - 82 have no interior; at each member the tight closed rows have a shortest cycle of length 2: faces of item 2's kind.
+  - 200 have interior; at each member 1 to 4 other rows are nonzero but within `3e-11` of equality (steer), within reach of the nudge, which crosses one of them. So the stored member sits at a corner of near-tight rows, as the interior misses' witnesses do.
+- Reading the 41 by which reading moves was not done: on one point per cell it would read the point chosen.
+
+**4. Window B's keys with more than one next type** [T, exact on the members; `move_types_keys_v2.py` (`b556cdaf`), `_J1.out`, `_J3.out`; every window-B cell of J1 (7,855) and J3 (7,947) has a member, so every key is read].
+- The next move is decided at the stop `R'` = the exit of the key's setter. The key is refined by what the cascade reads at `R'`:
+
+| key | J1 keys, split | J3 keys, split |
+|---|---|---|
+| E1013's (T3 of move `k`, rank, reduced lap) | 802, 471 | 871, 495 |
+| + ranks of the readings in the way at `R'` | 2,019, 711 | 2,171, 732 |
+| + their (`ridx`, sign of `e`) | 2,803, 262 | 3,005, 270 |
+| + their ranks, labels and reduced laps together | 2,994, 263 | 3,211, 267 |
+| + the reading with the latest exit | 3,303, 0 | 3,524, 0 |
+
+- A split key is shown by two exact members, so the splits are facts about those points whatever point each cell contributed. What separates the remaining splits is the order of the exits among the readings in the way, which is E964's ratio comparison `(8a ∓ 1)/(8b + 1)`; the quotient labels and reduced laps do not carry it.
+
+**Rule 22.**
+- **The 2 new T3 types.** (i) A reduced lap change new at J3 for labels seen at J2. (ii) Forced by T3's definition: for a lifted setter the reduced lap is a rounded phase [P, item 1]. (iii) The same class as the window-B moves whose lifted setter's reduced reading is not in the way (822 at J3). **Understood.**
+- **Cells without a member, interior.** (i) Interior exists [T, the exact LP point]; the witness has 2 to 10 rows within `1e-9` of equality, 1 to 6 of them violated (J1 to J3; float, steer). (ii) A jittered point reproduces the word only if it lands on the correct side of every one of those rows at once; the 25 tries per scale did not, and the LP point does (every one) [T]. The jitter's chance at such a corner is not computed. (iii) The same corner for all, by the steer counts in (i). **Understood** as a sampling miss at a corner, not a property of the cell.
+- **Cells without a member, face.** (i) No interior near the witness. (ii) A cycle of tight closed rows fixes a ratio of readings [T at every face member; P for each cycle shown, as in cell 6570]. (iii) Shortest cycle of length 2 (two rows on one ratio) or 3 (a triangle), and no other, at J1, J2 and J3 [T, `move_types_miss_forms_v1.out` (a)]. **Understood.**
+- **The 282 J1 cells whose member could not be nudged.** (i) 82 are faces with a 2-cycle; 200 have interior and a member with 1 to 4 near-tight rows. (ii) The 82: as the faces above; the 200: the nudge crosses a near-tight row (item 3; rows within `3e-11`, float, steer). (iii) The same two mechanisms as item 2's faces and interior misses. **Understood.** The same check at J2 and J3 was not run.
+- **The 41 T2 types.** (i) 31 carry a sign-0 label. (ii) Not read: on one point per cell the type depends on the point (item 3). (iii) Not tested. Status: **not understood**, blocked by item 3's defect.
+- **The window-B splits.** (i) Keys equal through the readings in the way, their labels and reduced laps, with different next types. (ii) Forced by the exit order among the readings in the way [T: the last row splits none]. (iii) The same rule at every split: the cascade's latest exit. **Understood** as a description; whether the exit order is fixed by data constant on a cell is not tested.
+- E1005 to E1010's five items and E973's list: **not understood**, held by the owner's rulings (E1012, E1013).
+
+**Proposed, for the owner to rule on:** E1013's (a) for the labelled types has to be posed on the cells, not on one point each. Two ways:
+1. Split each cell by the label rows (each reading against the integers and half-integers) and type every piece with interior, by the same exact-row LP as item 2. The box counts put most J3 cells at 64 or more box pieces, so this is a large run.
+2. Pose (a) on types that are functions of the word (T0, and the word-level start and end), which item 2 has made complete on all three trees, and drop the quotient labels from the test.
+
+Existence step named (rule 1): none made. Existence at the AP is the owner's frame; this entry describes the cascade's moves.
+
+**Consequence (M7):** every cell of `terminals7_J{1,2,3}` now has an exact member; the cells the jitter could not reach are faces fixed by a cycle of closed cascade rows, or interiors it missed. E1013's labelled type counts are over one point per cell and do not answer (a) for the cells; T0's do. Nothing committed.
+
+## E1015 (2026-11-30): E967's move-type test posed on the cells of J1, as E1014 proposed. Each J1 word's region is split into canonical cells (each reading's lap position at each stop, its clear lap at the landing), and each move's labels into label pieces. Every piece found has an exact witness whose exact cascade gives the word: 881,526 witnesses, 0 pieces without one, 0 oracle disagreements. On the cells J1 has T2 411 (window A) and 331 (B), against 269 and 217 from one point per cell; T3 649 and 616 against 427 and 415; T0 10 and 16 in both. Every one-point type absent from the cells comes from 863 E1013 members outside the window (`r_7 > 9`) or from the empty word; **understood**. Cost: J1 7,809 s elapsed at about 6 cores; J2 and J3 measured on strides at 7.00 and 7.04 CPU-s per word [T, exact witnesses; the enumeration's completeness rests on a float LP (steer)]
+
+**Owner (2026-11-30):** *"Yes, run J1"*, on the proposal to split the cells by the labels, move by move, on J1 first.
+
+**Map:** goal G2 (rules file); place: the cascade's moves on the complete path trees (E967 item 3, E1013, E1014).
+
+**Record read (rule 13):** E1014 in full (its item 3 is the defect this entry addresses); E448 (the labels); `move_types_miss_v6.py` and `move_types_miss_v8.py` (the row construction and the exact projection, reused); `path_tree_par7.py` `expand2` (the tree's rows: for each competitor and lap, entry at or after the stop, or entry before it and an exit no later than the setter's).
+
+Objects as in E1013 and E1014. Two new ones:
+- **Canonical cell** of a word: fix, at every stop and for every reading other than the setter and the previous setter, its lap position `L` (`8L − 1 < R r_z ≤ 8L + 7`), and at the landing every reading's clear lap `c`. The rows (setter in the way, strict; each other reading at its position, with its exit no later than the setter's, strict when it is the larger reading; every reading clear at the landing, closed; order; window `r_7 ≤ 8J + 1`) say exactly that the cascade from `R = 1` has this word. So the word's region is the union of its canonical cells. A tree cell contains its member's canonical cell; it can span several when a reading that cannot beat the setter takes more than one position.
+- **Label piece:** on the line, `idx = n` on `[n − 1/2, n + 1/2)`, sign − on `[n − 1/2, n)`, 0 at `n`, + on `(n, n + 1/2)`. The reduced lap `m` of a setter at its stop `R = A/r_p` is fixed by two rows linear in `r_p`.
+
+**1. The run** [`experiments/n8/move_types_cells_v3.py` (SHA-256 begins `833a3ecf`), `move_types_cells_v3_J1.out`, `.pkl`; v1 `ee1f4fd7` and v2 `9848b7fc` superseded].
+- Canonical cells are found by depth-first search over the positions, stop by stop. Each node is kept iff the largest common slack of its strict rows, with the closed rows `≥ 0`, exceeds `1e-9` (HiGHS, float; steer). This keeps faces as well as full cells.
+- For each canonical cell and each target (the start, the end, each move `s → y`), the label pieces of `s` and `y` and the reduced-lap pieces are enumerated by the same test. A move's type uses only the readings of `s`, `y` and the setter before `s`.
+- Witness: the LP point maximising the common slack of all rows, made exact. When that slack is at most `1e-9`, the closed rows that are implicit equalities are imposed and the point is projected exactly onto them (as `move_types_miss_v8.py`). A witness is used only if its exact cascade gives the word. Every witness is typed by E1013's definitions (`move_types_v6.types_of`) and checked against `wall_window_index_v5`.
+- Versions: v1 maximised the strict rows' slack only, so its points sat on closed rows that are not forced and, made exact, fell on the wrong side: on the 63 trial words (one word in 200) it left 2,872 pieces without a witness (`move_types_cells_v1_J1_s200.out`) and missed 32 T1, 21 T2, 32 T3 and 7 end types that v3 finds. v2 fixed the witness. v3 trims the candidate ranges, tests each setter's single-reading pieces once per canonical cell, and does not witness a target type again within a word. v2 and v3 gave the same type sets on the 63 trial words, in both windows (`move_types_cells_cmp_v3.py` (`7279c33b`), `.out` (b)).
+- J1: 12,599 words (19,679 tree cells); canonical cells per word 1 to 42 (1 in 6,124 words); pieces witnessed per target 1 to 29; 50,634,414 LP calls; 4.95 CPU-s per word on average, 50.4 at most.
+- Window: a witness is in B iff its own landing `R* > 7`. E1013 put a whole cell in B iff its `R_lo > 7`. The comparisons below are given per window and with the windows merged.
+
+**2. Types on the cells against one point per cell (J1)** [T, exact witnesses; `move_types_cells_cmp_v1.py` (`bb29a12d`), `.out`].
+
+| type | cells A / B | one point A / B (E1013 + E1014) | merged: cells, one point, on cells only |
+|---|---|---|---|
+| T0 | 10 / 16 | 10 / 16 | 16, 16, 0 |
+| T1 | 612 / 603 | 398 / 406 | 812, 566, 285 |
+| T2 | 411 / 331 | 269 / 217 | 449, 302, 172 |
+| T3 | 649 / 616 | 427 / 415 | 850, 598, 298 |
+| start | 30 / 10 | 18 / 8 | 30, 18, 13 |
+| end | 307 / 58 | 180 / 46 | 365, 226, 148 |
+
+- T0 agrees exactly. It is a function of the word, so this is a check of the run.
+- Sign-0 labels on the cells (T2): A has 206 types with none, 26 with sign 0 only at residue 1, and 179 with sign 0 at another residue; B has 181, 20 and 130. A sign 0 at a residue other than 1 is a witness with a reading of rank 2 to 7 exactly on an integer: an arrangement of the window, on a face of measure zero.
+
+**3. The one-point types absent from the cells** [T, exact; `move_types_cells_cmp_v2.py` (`b96b7ec8`), `.out`].
+- Merged, 39 T1, 25 T2, 46 T3, 1 start and 9 end types of the one-point sets are not on the cells. Every labelled one (39, 25, 46 and 8 of 8) has a setter at residue 1 with sign +, which at J1 is a reading in `(9, 19/2)` (`move_types_cells_cmp_v3.out` (a)); the other two are `none`.
+- 863 of the 19,679 J1 members E1013 and E1014 typed have `r_7 > 9`, outside the window (by at most about `7.4e-7`, steer). The jitter that made them (`cell_members7_v1.py` for the stored members, `move_types_v5.py` `exact_member`, lines 72 to 82) accepts a point when its cascade gives the word, and the acceptance test contains no window row: `cell_members7_v1.py` lines 17 to 18 test only the order and that `outcome(rho)['path']` equals the cell's path, and `outcome` (`outcome_classes_v2.py`) has no window row; `move_types_v5.py` lines 78 to 81 test only the order and the word. Of the 18,452 stored J1 members (`cell_members7_J1.pkl`), 863 have `r_7 > 9`. (`move_types_v5.py` names the window only in its docstring, and reads `wall_window_index_v5.py` only for the oracle; `move_types_cells_cmp_v3.out` (c).) Of the absent types, the only one that also comes from a member inside the window is the start and end type `none`; every other one comes only from the 863.
+- `none` is the type of the empty word (2 J1 tree cells, landing at `R = 1`). The cell run takes targets only from words with a move, so it does not witness the empty word.
+
+**4. Cost** [T for the runs; extrapolations steer; `move_types_cells_v3_J2_s2000.out`, `move_types_cells_v3_J3_s10000.out`, `move_types_cells_count_v1.py` (`d2dc98fe`), `.out`, `move_types_cells_v3_J1.progress`].
+- J1: 7,809 s elapsed; the workers had about 6.2 cores (40,555 CPU-s in 6,535 s), with the load average 58 to 123 from other sessions' jobs.
+- Per-word means measured on strides: J2 7.00 s (71 words), J3 7.04 s (68 words). All words: J2 140,727 (about 985,000 CPU-s), J3 670,641 (about 4.7 million).
+- Words that can land above 7 (some tree cell with `R_hi > 7`): 4,447, 4,516 and 4,523 for J = 1, 2, 3. At the stride means, about 31,600 CPU-s for J2 and 31,800 for J3; these words' own mean is not measured. A witness landing above 7 has a word with some tree cell of `R_hi > 7` provided the tree's `R_hi` bounds its cells' landings; `R_hi` is the tree's float LP bound, so the restriction to these words is steer.
+
+**Rule 22.**
+- **One-point types absent from the cells.** (i) A setter at residue 1 with sign +, or the type `none`. (ii) Forced by 863 E1013 members outside the window, made by jitter code whose acceptance test has no window row (item 3: `cell_members7_v1.py` lines 17 to 18, `move_types_v5.py` lines 78 to 81), and by the cell run taking targets only from words with a move [T, item 3]. (iii) Two mechanisms, each with its artifact. **Understood.**
+- **The 41 T2 types (E1014).** Still **not understood**: they are one-point types at J3, and J3 has not been run on the cells.
+- E1005 to E1010's five items and E973's list: **not understood**, held by the owner's rulings (E1012, E1013).
+
+**Proposed, for the owner to rule on:** E967's (a) asks whether the types stop growing from J1 to J2 to J3. On the cells this needs J2 and J3.
+1. Run J2 and J3 on the cells for the words that can land above 7 (4,516 and 4,523), which poses (a) on the cells past the gate. At the stride means that is about 31,600 and 31,800 CPU-s, a few hours each at today's load. The run will checkpoint each word and write its progress (the practice recorded 2026-11-30).
+2. Window A on the cells would need all words, about 985,000 CPU-s (J2) and 4.7 million (J3).
+
+Existence step named (rule 1): none made. Existence at the AP is the owner's frame; this entry describes the cascade's moves.
+
+**Consequence (M7):** on J1 the cells carry more labelled types than one point per cell found (T2 449 against 302 merged), and none fewer once E1013's 863 out-of-window members and the empty word are accounted for. E1013's labelled counts are therefore not the cells' counts, at J1 for certain. Whether the cells' types stop growing past the gate needs J2 and J3 on the cells. Nothing committed.
+
+## E1016 (2026-11-30): E1015's Proposed 1 run: E967's move-type test on the cells of J2 and J3, for the words that can land above 7. Past the gate, T2 on the cells is 331, 362 and 362 at J = 1, 2, 3: nothing new at J3. T3 is 616, 659 and 663; T1 603, 685 and 715; T0 16, 21 and 25; start 10, 14 and 18; end 58, 61 and 61. Every type new at J3 (T0 4, T1 30, T3 4, start 4) is carried only by the 7 run words that are in neither lower tree. Every witness of those 7 has `r_7 > 17`, and reading 7 is at one end of every move that carries a new type. The label part of every new T1 and T3 type is already a T2 type at J1 or J2, so what is new at J3 is the lap entry only; **understood**. E1014's 41: 9 are on J1's cells in window A; the other 32 each have an exact in-window witness at J3, and whether they are new at J3 needs window A at J2 [T, exact witnesses; the enumeration's completeness and the word filter rest on float LP bounds (steer)]
+
+**Owner (2026-11-30):** *"Yes, run them"*, on E1015's ask to run J2 and J3 on the cells past the gate.
+
+**Map:** goal G2 (rules file); place: the cascade's moves on the complete path trees (E967 item 3, E1013 to E1015).
+
+**Record read (rule 13):** E1013 (the one-point sets and E967's (a)), E1014 item 3 (the 41), E1015 in full; `move_types_cells_v3.py` (reused unchanged for the cells, the witnesses and the typing); `move_types_v5.py` lines 72 to 82 (the J3 jitter, reused with the window row added); the long-run practice of 2026-11-30.
+
+**1. The runs** [`move_types_cells_v4.py` (SHA-256 begins `425a5205`), launcher `move_types_cells_v4_run_J23.sh` (`6a0cc3d0`); `move_types_cells_v4_J{2,3}.out`, `.err`, `.progress`, `_ckpt.pkl`, `_s1.pkl`, `_boxes.pkl`].
+- v4 is v3 with: ONLYB (only the words with some tree cell of `R_hi > 7`; `R_hi` is the tree's float bound, so the word set is steer); each finished word saved to a checkpoint keyed by word (temp file, then `os.replace`), and skipped on restart; done/total and an ETA written to a progress file; the empty word given a witness; the per-word boxes built in a separate process, so the run never holds the tree; the workers started only after the boxes are cut down to the run's words.
+- Checks before the run [`move_types_cells_checks_v1.py` (`3dafa3fe`), `.out` (a), (b)]: on a J1 smoke (45 words), a run killed at 23 words and resumed gave the same per-word results (cells, pieces, failures, witnesses) for all 45 words as an uninterrupted run. The empty word on J1: 2 canonical cells, 0 failures, 2 witnesses, landing `R = 1`, start and end `none`. A J3 smoke (46 words) before and after the box change gave the same type counts (`move_types_cells_v4_J3_smoke.out`, `_smoke2.out`); the run's peak memory footprint went from 7,266,833,976 to 2,572,601,600 bytes (`.err`).
+- J2: 4,516 words (8,104 tree cells), 1,735 s, 192,332 witnesses. J3: 4,523 words (8,111 tree cells), 1,750 s, 192,562 witnesses. Both: 0 pieces without a witness, 0 oracle disagreements; 2.68 and 2.69 CPU-s per word (E1015's stride estimate was 7.00 and 7.04 over all words).
+
+**2. Window B on the cells, J1 to J3** [T, exact witnesses; `move_types_cells_cmp_v4.py` (`cc46326c`), `.out` (a), (b)]. J1 is E1015's run over all words; a witness is in B iff its own landing `R* > 7`.
+
+| type | J1 | J2 | J3 | new at J2 | new at J3 |
+|---|---|---|---|---|---|
+| T0 | 16 | 21 | 25 | 5 | 4 |
+| T1 | 603 | 685 | 715 | 82 | 30 |
+| T2 | 331 | 362 | 362 | 31 | 0 |
+| T3 | 616 | 659 | 663 | 43 | 4 |
+| start | 10 | 14 | 18 | 4 | 4 |
+| end | 58 | 61 | 61 | 3 | 0 |
+
+- Against one point per cell (E1013 + E1014), window B, at each J: every one-point type is on the cells except one `end` type, `(2, 2, 2, 1, 2)`; the cells add 114, 124, 124 (T2) and 201, 210, 212 (T3).
+- That `end` type is in E1014's window-B set and in neither of E1013's sets, at each J [`move_types_cells_checks_v1.out` (c)]. Among E1014's face members it comes from one per J (cells 19,498, 275,594, 1,546,544; equalities EDGE 1 and END 2), whose exact landing is `R* = 7` [`move_types_cells_endgate_v1.py` (`d6416fbc`), `.out`]. E1014 put it in B because the tree's float `R_lo` is 7.000000000000001; the cells put `R* = 7` in A, and the type is on the cells in window A, not B, at J1, J2 and J3 [`move_types_cells_checks_v1.out` (c)].
+
+**3. The types new past the gate** [T, exact; `move_types_cells_cmp_v5.py` (`136e7ea4`), `move_types_cells_cmp_v6.py` (`bf75ebbc`), each with `.out`].
+- J3: the 42 new types (T0 4, T1 30, T3 4, start 4) are carried by 7 words. These are exactly the words of the J3 run that are in neither the J1 nor the J2 tree. At every witness of the 7 words (landing above 7), `r_7 > 17`.
+- Every move carrying a new T0, T1 or T3 type has reading 7 as the setter before or after it (setter pairs (4,7), (5,7), (6,7), (7,2), (7,3), (7,5), (7,6)). Every new start type is reading 7 at lap 3, and at all 230 of its witnesses `23 < r_7 < 25`.
+- The label part (the first five entries) of all 28 distinct new T1 label parts and all 4 new T3 label parts is a T2 type already at J1 or J2. The label (residue, sign) of each of the 4 new start types, (7, 1), (8, −1), (8, 0) and (8, 1), is already a start label at J1 or J2 [`move_types_cells_checks_v1.out` (d)]. T0 has no labels; the new T0 lap changes are 12, 15, −14 and −8.
+- J2, for comparison: the new types are carried by 63 words, none in the J1 tree, all witnesses `r_7 > 9`; at J2 T2 does gain 31 label types.
+
+**4. E1014's 41 window-A T2 types** [T for the cells; `move_types_cells_cmp_v4.out` (c), `move_types_cells_41_filter_v1.py` (`29d34067`), `move_types_cells_41_j3_v1.py` (`58c7e178`), `.out` and `_all.out`].
+- 9 of the 41 are on J1's cells in window A (E1015's run, all J1 words), so on the cells they are not new at J3. 8 more are on J1's cells in window B only.
+- For the other 32, window A on J2's cells is needed, and this run covered only the words that can land above 7. A word can carry a T2 type only if it has a move of that direction whose two setters' boxes meet the two label pieces; by that condition (float boxes, steer), 79,992 of J2's 140,727 words can carry one of the 32, about 216,000 CPU-s at this run's mean (steer).
+- J3 presence: J3's one-point members were never stored (`move_types_v5.py` regenerates them), and the jitter has no window row. `move_types_cells_41_j3_v1.py` (`58c7e178`) reruns that jitter on the J3 tree cells whose words pass the condition above, in random order, accepting a point only if `r_7 <= 25` as well. By cell 750,285 of 1,464,618, every one of the 32 has an exact witness in window A (own landing `R* <= 7`), with its cell, word and point in `move_types_cells_41_j3_v1_all.out`. In the same cells, 69,766 jitter points gave the cell's word with `r_7 > 25`, outside the window, so E1013's J3 jitter met the window gap of E1015 item 3 as well.
+
+**Rule 22.**
+- **The types new at J3 past the gate.** (i) Reading 7 is at one end of every move that carries one, and every new start is reading 7 at lap 3; the label part is always old (T1, T3 and start; T0 has none). (ii) Forced by the window: the 7 words occur in neither lower tree and every witness has `r_7 > 17`; a start at reading 7, lap 3 needs `|r_7 − 24| < 1` at `R = 1`, which only J3's window `r_7 ≤ 25` allows [T, item 3; tree completeness float (steer)]. (iii) One mechanism: the larger range of reading 7 gives it laps, lap changes and reduced laps that the smaller window does not reach. **Understood.**
+- **The one-point `end` type not in window B on the cells.** (i) Its member lands exactly at `R* = 7`. (ii) Forced by the float `R_lo` above 7 in E1014's window rule, against `R* > 7` in the cells' rule (item 2). (iii) One mechanism at all three J. **Understood.**
+- **E1014's 41.** 9 understood: on J1's cells in window A, so not new at J3 on the cells (item 4). The other 32 are at J3 in window A and not on J1's cells there; **not understood** until window A on J2's cells is run.
+- E1005 to E1010's five items and E973's list: **not understood**, held by the owner's rulings (E1012, E1013).
+
+**Proposed, for the owner to rule on:** run J2 on the cells in window A for the 79,992 words that can carry one of the 32 (about 216,000 CPU-s, about 10 hours at 6 cores, steer; these words' own cost is not measured). That settles each of the 32: on J2's cells, or new at J3 on the cells.
+
+Existence step named (rule 1): none made. Existence at the AP is the owner's frame; this entry describes the cascade's moves.
+
+**Consequence (M7):** past the gate, on the cells, the labels without the lap (T2) gain 31 types from J1 to J2 and none from J2 to J3. The labelled types that still grow at J3 (T1, T3, start, and T0) grow only in the lap entry (their labels are all at J1 or J2) and only through reading 7's larger range. Nothing committed.
+
+## E1017 (2026-12-01): E1016's Proposed: window A on J2's cells for the 32 of E1014's 41 T2 types not on J1's cells. 24 of the 32 are on J2's cells in window A. 8 are on neither J1's nor J2's cells in window A, and each has an exact in-window witness at J3 (E1016), so on the cells these 8 are new at J3. At each of the 8 witnesses the move carrying the type uses a reading above 17 (8 of 8, exact), which J2's window (`r_7 ≤ 17`) does not allow. That each of the 8 needs J3's window follows from its absence at J2 (float search); that every move carrying it needs a reading above 17 is shown at one witness per type only, so the 8 are **understood** at the level of the window and **not understood** at the level of the move. All 41 are now placed: 9 on J1's cells, 24 on J2's, 8 new at J3. The run was switched after 2 h 25 min to a targeted, safeguarded search (v6), after the owner's ruling below [T, exact witnesses; the enumeration, the word filter and the absence of the 8 rest on float LP bounds (steer)]
+
+**Owner (2026-12-01):** *"Yes, run it"*, on E1016's Proposed. Later: *"90mins so far, I don't like 8 hour runs without safeguards in place"*.
+
+**Map:** goal G2 (rules file); place: the cascade's moves on the complete path trees (E967 item 3, E1013 to E1016).
+
+**Record read (rule 13):** E1014 item 3 and E1016 item 4 (the 41, the word filter, the J3 witnesses); `move_types_cells_v4.py` (reused as v5); the long-run practice of 2026-11-30.
+
+**1. The full typing, then the switch** [`move_types_cells_v5.py` (SHA-256 begins `d85a3378`), `move_types_cells_41_words_v1.py` (`a042b670`), `move_types_cells_v5_run_J2A.sh` (`73ccbed8`); `move_types_cells_v5_J2_A.progress`, `_ckpt.pkl`; smoke `move_types_cells_v5_J2_smoke.out`].
+- v5 is v4 with a word list (`WORDS`): the 79,992 J2 words that pass E1016's necessary condition for one of the 32 (`move_types_cells_41_words_J2.pkl`).
+- Smoke (200 words): 9.08 CPU-s per word, against E1016's estimate of 2.7; 0 failures, 0 oracle disagreements. The progress file's ETA for the full list after 30 minutes was 1,316 minutes, about 22 hours (steer).
+- The run typed 6,611 words in full (06:35 to 09:00, one restart onto the 42,494 words still able to carry an open type, `move_types_cells_41_shrink_v1.py` (`7468cda4`), `_r1.out`, `_r2.out`). 24 of the 32 were on J2's cells in window A by checkpoint word 1,825 (`_r1.out`), and still 24 at 6,059 (`_r2.out`) and at the final 6,611 (`move_types_cells_41_shrink_v1_final.out`, which also gives 37,799 words still able to carry one of the 8: the number v6 searched).
+
+**2. v6: targeted search with safeguards** [`move_types_cells_v6.py` (`04f7c3ba`), `move_types_cells_v6_run_J2A.sh` (`99041c8b`); `move_types_cells_v6_J2_A.status`, `.out`, `.err`, `_ckpt.pkl`].
+- A T2 type depends only on the labels of the two setters of one move, so per canonical cell v6 tries only the moves of the target's direction and only the label pieces with the residue and sign an open target needs, with the window-A row `7 r_pe − A_e ≥ 0` (landing `R* ≤ 7`). The canonical cells, label pieces, LP test and exact witness are v5's. A witness counts only if its exact cascade gives the word, it lands at `R* ≤ 7`, and `types_of` gives it the target type; the oracle is checked on it. A word stops when its open targets are found; a word is submitted only if it passes the necessary condition for a target still open.
+- Safeguards: per-word checkpoint; a status file rewritten every minute (done, queued, rate, ETA, load, minutes since a word finished, failures, oracle disagreements, worker errors, each target found with its witness or open); worker exceptions caught and recorded, stop at 20; stop when every target is found; a STOP file for a clean stop; `caffeinate -w`; a session watch on the status file for a found type, 10 minutes without a finished word, any error, and the end.
+- Validation: (a) on v5's 200 smoke words with all 32 targets, v6 finds the same 16 types as v5's full typing (`move_types_cells_v6_J2_val.out`; the comparison `move_types_cells_v6_val_cmp_v1.py` (`1cded029`), `.out`); (b) on 1,000 words of v5's checkpoint, where v5 found none of the 8 still open, v6 finds none (836 searched, 164 dropped by the condition; `_val8_1.out`, `_val8_2.out`); (c) that run was stopped by the STOP file after 84 words and resumed to the end without loss.
+- Run: 37,799 words searched, 35,582 dropped by the condition, 6,611 skipped as typed by v5 (together the 79,992); 1,467 s; 0.25 CPU-s per word; 0 exact-witness failures, 0 oracle disagreements, 0 worker errors; 0 of the 8 found.
+
+**3. The 41, placed** [T for the witnesses; `move_types_cells_cmp_v4.out` (c), `move_types_cells_41_shrink_v1_r2.out`, `move_types_cells_v6_J2_A.status`, `move_types_cells_41_j3_v1_all.out`].
+- 9 on J1's cells in window A (E1016).
+- 24 on J2's cells in window A, each with its exact witness in `move_types_cells_41_shrink_v1_r2.out`.
+- 8 on neither: `('faster', 1, 0, 1, 1)`, `('faster', 1, 1, 2, −1)`, `('faster', 2, −1, 2, −1)`, `('faster', 2, −1, 2, 1)`, `('faster', 7, 0, 6, 1)`, `('faster', 7, 0, 7, 0)`, `('slower', 3, −1, 1, 0)`, `('slower', 6, −1, 7, 0)`. Each has an exact in-window witness at J3.
+
+**4. The 8 at J3** [T, exact; `move_types_cells_41_eight_v1.py` (`3071c7e7`), `.out`]. At each J3 witness, the move carrying the type has its larger reading above 17 (8 of 8). Seven have a nearest integer of 18 to 23; in `('faster', 1, 0, 1, 1)` the reading's nearest integer is 17 with sign +, so it lies in `(17, 35/2)`. Landings are 1.80 to 2.73 (steer).
+
+**Rule 22.**
+- **The 8 types new at J3 in window A.** (i) At its J3 witness, the move carrying each has a reading above 17. (ii) Every arrangement with `r_7 ≤ 17` lies in J2's window, and none of the 8 is on J1's or J2's cells in window A, so every in-window instance of each has `r_7 > 17` [items 2 and 3; the absence rests on the float enumeration and filter (steer)]. What forces the carrying move itself to use a reading above 17 is not derived: it is observed at one J3 witness per type (item 4). (iii) At the level of the window, one mechanism for all 8, the one E1016 found past the gate: J3's wider window. The difference from past the gate is that here the residue and sign labels themselves are new, not only the lap. **Understood at the level of the window; not understood at the level of the move** (whether every carrying move uses a reading above 17, and why the same residues and signs at readings below 17 do not give these types).
+- E1005 to E1010's five items and E973's list: **not understood**, held by the owner's rulings (E1012, E1013).
+
+**Proposed, for the owner to rule on:** the move-level question for the 8 (rule 22 above) is the next open item; the test would be every J3 instance of each, which needs window A on J3's cells for the words that can carry them. E967's (a) on the cells: past the gate, T2 stops growing at J3 (E1016); in window A, T2 gains at least these 8 at J3. The full window-A count at J2 and J3 would need every word (E1015 item 4).
+
+Existence step named (rule 1): none made. Existence at the AP is the owner's frame; this entry describes the cascade's moves.
+
+**Consequence (M7):** E1014's 41 are placed: 33 of the 41 one-point types new at J3 occur at J1 or J2 on the cells; 8 are new at J3 on the cells, each carried at its witness by a reading above 17. So in window A the quotient labels do not stop growing at J3, while past the gate they do (E1016). Nothing committed.
+
+## E1018 (2026-12-01): E1017's Proposed: the move-level question for the 8 window-A T2 types new at J3. Posed as a search for a counterexample: a J3 point in window A whose move carrying one of the 8 has both readings at most 17. Over all 130,395 J3 words that could hold one (float filter), none was found: 0 of 8, with 0 exact-witness failures, 0 oracle disagreements and 0 worker errors. So in these words every move carrying one of the 8 has a reading above 17 [T for the validations; the absence rests on the float LP enumeration and the float word filter (steer)]. What forces it is not derived from the cascade's rows, so the 8 remain **not understood** at the level of the move (rule 22 (ii) missing)
+
+**Owner (2026-12-01):** *"Yes, run it"*, on E1017's ask to run J3 below the gate for the 8 types with the same safeguards.
+
+**Map:** goal G2 (rules file); place: the cascade's moves on the complete path trees (E967 item 3, E1013 to E1017).
+
+**Record read (rule 13):** E1017 in full (the 8, rule 22, the Proposed); `move_types_cells_v6.py` (reused as v7); the long-run memory as revised 2026-12-01.
+
+**1. v7** [`move_types_cells_v7.py` (SHA-256 begins `e7126a65`), launcher `move_types_cells_v7_run_J3cap.sh` (`5733ced0`)].
+- v7 is v6 with `CAP`: when set, both readings of the carrying move are held at most `CAP` by closed rows `CAP − r_j ≥ 0` (reading 1 = 1 needs none), in the label pieces and in the pair test, and an exact witness is rejected if either reading exceeds `CAP`. The word filter also asks that both setters' boxes reach down to `CAP`. With `CAP = 17`, a find is a J3 window-A point carrying the type with both move readings at most 17; none found means, in these words, every carrying move has a reading above 17.
+- Word list [`move_types_cells_eight_words_v1.py` (`fb819b8a`), `.out`]: of J3's 670,641 words, 366,615 pass E1016's necessary condition for one of the 8, and 130,395 of these also have both setters' boxes reaching down to 17 (float boxes, steer).
+
+**2. Validation before the run** [`move_types_cells_v7_J3_valA.out`, `move_types_cells_v7_J2_valB.out`, `move_types_cells_v7_J3_smoke.out`, `.err`].
+- Uncapped, on the 8 J3 witness words of E1016: all 8 types found (0 failures, 0 oracle disagreements).
+- `CAP = 17` on the 200 J2 test words with the 32 targets (at J2 every reading is at most 17, so the cap should change nothing): the same 16 types as v6 uncapped (132 words searched, 68 dropped by the condition; `move_types_cells_v7_val_cmp_v1.py` (`0e634efd`), `.out`).
+- Smoke, 500 J3 words with `CAP = 17`: 0.45 CPU-s per word, 0 errors, peak memory footprint 2,573,732,096 bytes.
+
+**3. The run** [`move_types_cells_v7_J3_cap.status`, `.out`, `.err`, `_ckpt.pkl`]. 130,395 words searched, none dropped; 7,156 s (1 h 59 min); 0.42 CPU-s per word; 0 exact-witness failures, 0 oracle disagreements, 0 worker errors; 0 of the 8 found. Safeguards as E1017 (status file each minute, checkpoint, error stop, STOP file, `caffeinate -w`, a session watch re-armed each 30 minutes).
+
+**Rule 22.**
+- **The 8 types new at J3 in window A, at the level of the move.** (i) Every move carrying one of the 8 has a reading above 17: at one witness per type exactly (E1017 item 4), and in all 130,395 J3 words that could hold a counterexample by exhaustion (item 3). (ii) What forces it is **missing**: the exhaustion is a zero count over a float-filtered word set (steer), which shows that no counterexample was found, not what forces the reading above 17. (iii) Not tested until (ii) is in hand. Status: **not understood**; the next step is (ii), read from the cascade's rows (Proposed).
+- E1005 to E1010's five items and E973's list: **not understood**, held by the owner's rulings (E1012, E1013).
+
+**Proposed, for the owner to rule on:** derive the reason for one of the 8 from the cascade's rows (the move's exit and entry rows with the two readings' label pieces), starting with `('faster', 7, 0, 7, 0)`, where both readings are integers of residue 7 (below 17 only the pair 7 and 15 is possible). That is a reading of rows, not a run.
+
+Existence step named (rule 1): none made. Existence at the AP is the owner's frame; this entry describes the cascade's moves.
+
+**Consequence (M7):** the 8 window-A T2 types new at J3 are carried only by moves with a reading above 17, in every J3 word that could carry them with both readings at most 17 (float, steer). The quotient's residue and sign labels at readings above 17 therefore give moves that the same labels below 17 do not. Nothing committed.
+
+## E1019 (2026-12-01): E1018's Proposed: the rows for `('faster', 7, 0, 7, 0)` below 17. Both readings of the carrying move are integers of residue 7, so at most 17 the move is speed 7 to speed 15. Window A forces speed 7 to set lap 5 and speed 15 lap 11, at `R1 = 41/7` [T, exact]. In J2's tree exactly 9 words have that move with both boxes reaching the two speeds, and J3's tree has the same 9 (float boxes, steer). In all 9, the reading that would be 7 is the first setter, at lap 1 from `R = 1`, whose row `r_s − 7 > 0` excludes 7 exactly: speed 7 sits at `7 = 8·1 − 1` at `R = 1`, on the edge of lap 1, and the first setter must be strictly inside. One mechanism in all 9; **understood** for these 9 words. That only words beginning with that reading as the first setter carry the move is read from the trees on float boxes (steer), not derived from the rows, so for the type as a whole this remains **not understood** (rule 22 (ii) partly missing)
+
+**Owner (2026-12-01):** *"Yes, read them"*, on E1018's Proposed.
+
+**Map:** goal G2 (rules file); place: the cascade's moves on the complete path trees (E967 item 3, E1013 to E1018).
+
+**Record read (rule 13):** E1018 in full; `move_types_cells_v5.py` (`base_rows`, `canon_cells`, `ok`, reused by exec of its head); the J2 and J3 tree boxes `move_types_cells_v4_J{2,3}_boxes.pkl`.
+
+**Script** [`move_types_eight_rows_v1.py` (SHA-256 begins `1300911d`), `.out` (`178cc243`)].
+
+**1. The move's rows** [T, exact; `.out` line 1 for `a = 0..20`; the congruence below for all `a`].
+- Speed 7 leaves lap `a` at `R1 = (8a+1)/7`. Speed 15 is in the way there with lap `b` iff `|15(8a+1)/7 − 8b| < 1`, i.e. `|120a + 15 − 56b| < 7`. Since `120a + 15 ≡ 8(a+2) − 1 (mod 56)`, this holds iff `8(a + 2 − 7k) ∈ (−6, 8)` for some integer `k`, i.e. `a ≡ 5 (mod 7)`.
+- Window A needs `R1 ≤ 7`, so `8a + 1 ≤ 49`, `a ≤ 6`; hence `a = 5`, `R1 = 41/7`, and `15 · 41/7 = 615/7` gives `b = 11`.
+
+**2. The words** [float boxes, steer; `.out` lines 2 and 12]. In J2's tree, 9 words have consecutive setters `(s, 5), (y, 11)` with `y > s`, the box of `s` containing 7 and the box of `y` containing 15. J3's tree has the same 9 words. In all 9, `y` is reading 7 (the largest); `s` is reading 5 in 6 words and reading 6 in 3; the move is the 17th, 18th or 19th.
+
+**3. What the rows force** [`.out`; the LP is float (steer), the final row is exact].
+- In none of the 9 words, at either `J`, does a canonical cell admit `r_s = 7` with `r_y = 15`.
+- Every one of the 9 words begins with `(s, 1)`: the reading that must be 7 is the first setter, at lap 1 from `R = 1`. Its base row (`base_rows`, `move_types_cells_v5.py` line 90, with the previous setter reading 1, `A = 1`, `a = 1`) is the strict row `r_s − 7 > 0`.
+- A deletion filter on the word's base rows with `r_s = 7` leaves that row alone, in all 9 words at both `J`. With `r_s = 7` it reads `0 > 0`, false exactly.
+- So speed 7 cannot be this reading. At `R = 1` speed 7 is at `7 = 8·1 − 1`, the edge of lap 1, not strictly inside it, and the first setter's row is strict. Its range `(7, 9)` touches 7 only at the open end, which is why its float box reaches 7 at all.
+
+**Rule 22.**
+- **`('faster', 7, 0, 7, 0)` below 17.** (i) The move must be speed 7 at lap 5 to speed 15 at lap 11 with `R1 = 41/7` [T, item 1]; the only tree words with that move are 9, and in each the speed-7 reading is the first setter (item 2, float boxes, steer). (ii) Forced by the first setter's strict row `r_s − 7 > 0` at `R = 1`, which speed 7, on the edge at `R = 1`, violates exactly (item 3). (iii) The same mechanism in all 9 words at both `J`. **Understood** for these 9 words. For the type as a whole, **not understood**: why every word with this move starts with that reading at lap 1 is read from the trees on float boxes (steer), not derived from the rows. That is the next step (Proposed).
+- The other 7 of the 8 types new at J3 in window A: **not understood** at the level of the move (E1018).
+- E1005 to E1010's five items and E973's list: **not understood**, held by the owner's rulings (E1012, E1013).
+
+**Proposed, for the owner to rule on:** (1) the remainder for this type: derive from the rows why, below 17, speed 7 setting lap 5 directly before speed 15 sets lap 11 needs the speed-7 reading to be the first setter. (2) Then read the rows in the same way for `('faster', 7, 0, 6, 1)`, which shares the speed-7 setter. Both are readings of rows, not runs.
+
+Existence step named (rule 1): none made. Existence at the AP is the owner's frame; this entry describes the cascade's moves.
+
+**Consequence (M7):** for `('faster', 7, 0, 7, 0)`, the speed above 17 of E1018 is explained in the trees by the cascade's start: below 17 the move needs speed 7 at lap 5, and in every tree word with that move the speed-7 reading is the first setter (the word set rests on float boxes, steer), which an integer of residue 7 cannot be, since at `R = 1` it sits on a zone edge [T, exact]. Why only such words carry the move is not derived. Nothing committed.
+
+## E1020 (2026-12-01): E1019's Proposed (1), taken through the cascade. First, a drift, stopped and recorded: the first attempt replaced the cascade with a covering question (can zones chain from 1 past 39/7, ignoring the setter rule), untagged, and tested that search with witness points; nothing from it is used. Then, through the cascade: all 9 words of E1019 contain the hand-over from speed 15's reading on lap 6 to speed 7's reading on lap 3, whose row at exactly 7 and 15 reads `49·7 − 23·15 = −2 < 0`: speed 15 leaves lap 6 at `49/15`, before speed 7 enters lap 3 at `23/7` [T, exact]. With the other readings of each word's exact point, the cascade at 7 and 15 lands at `49/15` (6 words, speed 7 = reading 5) or at 1 (3 words, speed 7 = reading 6) [T, exact]. One mechanism for the 9 words; **understood** for them. This corrects E1019: in the 6 words with speed 7 as reading 5, the cascade does not stop at the start but at `49/15`. That no word outside the 9 carries the move still rests on the trees' float boxes (steer), so for the type as a whole it is **not understood**
+
+**Owner (2026-12-01):** *"Yes, derive it"*, on E1019's Proposed (1). Then: *"Witnesses?  Have we drifted away from the framework?"*. Then *"Yes, do that"*, on the reply's proposal to perturb the 9 words through the cascade and log the drift here.
+
+**Map:** goal G2 (rules file); place: the cascade's moves on the complete path trees (E967 item 3, E1013 to E1019).
+
+**Record read (rule 13):** E1019 in full; `RULES_n8_v5.md` (rules 6, 7, 8, 12, 14, 22); the memory on the cascade as the oracle (the place test; perturb through the cascade); `move_types_cells_v5.py` (`base_rows`, `canon_cells`, `exact_point`), `move_types_v1.py` (`cascadeR`).
+
+**1. The drift** [scripts on disk, not used for any result: `move_types_seven15_chain_v1.py`, `_v2.py`, `move_types_seven15_chain_ctl_v1.py` to `_v3.py`, `exact_lp_v1.py`, with their `.out` files].
+- To derive why the move needs speed 7 as first setter, I posed a weaker question: can chains of zones from `R = 1` reach past `39/7` with readings 7 and 15 fixed, ignoring which reading sets each move. That is a covering statement (rule 6), used without the rule 7(b) tag, and a proxy for the cascade (rule 8): it drops the setter rule.
+- I then tested that search with firing controls, one built on an exact witness of a tree word. v1 had the minimality row's coefficients swapped, which the controls caught; v2 was stopped before it finished.
+- One fact from that work comes from the base rows alone and stands: when speed 7 is reading 6 and speed 15 reading 7, readings 2 to 5 lie below 7, and at `R = 1` both 7 and 15 sit on a zone edge (`7 = 8 − 1`, `15 = 16 − 1`), so no reading is in the way and the cascade lands at 1.
+
+**2. Perturbation through the cascade** [`move_types_seven15_perturb_v1.py` (SHA-256 begins `c896c14d`), `.out` (`36b64724`); exact Fractions; crossing values printed as decimals (steer)].
+- For each of the 9 words: an exact point (cascade reproduces the word); then the speed-7 reading is lowered towards 7 with the others fixed, and each change of the word is located.
+- In all 9 the word is cut short before the speed-7 reading reaches 7: the cascade lands at the 10th, 11th or 14th stop, at values about 7.035 to 7.055 (steer). In the 6 words with speed 7 as reading 5 and in the 3 with it as reading 6, the stop where the word is cut at about 7.035 to 7.040 is the hand-over `(7, 6) → (s, 3)`; in 3 of the 6, a stop where reading 5 sets lap 4 is cut first, at about 7.043 to 7.055 (steer).
+- In words 1 and 2 the word also changes, without being cut, at stop 6 as the speed-7 reading drops further: at about 7.0375 and 7.0160 (steer), `(5, 2)` there is replaced by `(7, 4)`.
+- At the speed-7 reading exactly 7 (speed 15's reading left at its value just below 15) the start changes: in the 6 words the first setter becomes reading 6 (it lies in `(7, 9)` at these points) and the cascade lands at `49/r_7`, the exit of reading 7's lap 6 (about 3.267, steer; e.g. `27584547717644288/8443276906886757 = 49/r_7` exactly); in the 3 words it lands at 1.
+
+**3. The hand-over, exact** [`move_types_seven15_handover_v1.py` (`5a9b2b7c`), `.out` (`628bbfe2`)].
+- All 9 words contain, exactly once, consecutive setters `(y, 6), (s, 3)`, where y is reading 7 (speed near 15) and s the speed-7 reading. Its base row (`move_types_cells_v5.py` line 90, previous setter y, `A = 49`, lap 3) is `49 r_s − 23 r_y > 0`.
+- At `r_s = 7`, `r_y = 15`: `343 − 345 = −2`. Speed 15 leaves lap 6 at `R = 49/15`; there speed 7 is at `343/15`, which is `17/15` below 24, so `2/15` short of its lap-3 zone; speed 15 is at 49, on the edge just left.
+- The cascade at 7 and 15 with each word's other readings: lands at exactly `49/15` in the 6 words with speed 7 as reading 5 (every reading's offset from the nearest multiple of 8 is at least 1 in absolute value there, printed exactly), and at 1 in the 3 words with speed 7 as reading 6.
+
+**Correction to E1019.** E1019's row `r_s − 7 > 0` does exclude `r_s = 7` in every one of the 9 words, but it is not where the cascade stops. With the speed-7 reading at 7, the 6 words with it as reading 5 start instead with reading 6 as first setter and stop at the exit of reading 7's lap 6: at `49/r_7` with speed 15's reading at its point value (item 2), and at exactly `49/15` with it at 15 (item 3), the hand-over in both cases. E1019's Consequence ("explained ... by the cascade's start") is replaced by item 3 for those 6 words; for the 3 words with speed 7 as reading 6, the cascade does stop at the start, at 1.
+
+**Rule 22.**
+- **`('faster', 7, 0, 7, 0)` below 17, the 9 words.** (i) Each contains the hand-over from speed 15's reading on lap 6 to speed 7's on lap 3 (item 3). (ii) Forced: at 7 and 15 that hand-over's row is `−2 < 0`, exact; the cascade itself lands at `49/15`, or at 1 where no reading lies in `(7, 9)` (items 1 and 3). (iii) One mechanism for all 9 words, the hand-over row; where the cascade stops differs only by whether a reading lies in `(7, 9)` to set at the start. **Understood** for the 9 words.
+- **The type as a whole.** That only these 9 words carry the move below 17 rests on the trees' float boxes (steer); the perturbation used one exact point per word. **Not understood**; next step (Proposed).
+- The other 7 of the 8 types new at J3 in window A: **not understood** at the level of the move (E1018).
+- E1005 to E1010's five items and E973's list: **not understood**, held by the owner's rulings (E1012, E1013).
+
+**Proposed, for the owner to rule on:** through the cascade, at readings exactly 7 and 15, take an exact point of every J2 tree word whose readings can be set to 7 and 15 without breaking their order, and read where each cascade lands and which hand-over or start stops it. That tests whether every route below 17 stops at the hand-over from speed 15's lap 6 or at the start.
+
+Existence step named (rule 1): none made. Existence at the AP is the owner's frame; this entry describes the cascade's moves.
+
+**Consequence (M7):** for `('faster', 7, 0, 7, 0)` below 17, the 9 tree words fail at speeds 7 and 15 at a single place: speed 15 leaves its lap 6 at `49/15` and speed 7 enters its lap 3 only at `23/7`, since `343 < 345`; the cascade lands there, or at 1 when no reading lies in `(7, 9)`. Nothing committed.
+## E1021 (2026-12-02, ZCode session): the campaign reconciled to ACTUAL_REMAINING_WORK_v3 — the owner's overview corrects the drift: G1/G2 (the displacement explanation) governs; the formal-route consumers discharge after; the NStar correction narrows what NStar6/7 closes [owner document ACTUAL_REMAINING_WORK_v3.md; recovered route verified in-repo]
+
+**The reframe, mapped onto this campaign's active queue:**
+
+**(1) G1 — "explain what the cascade does and why" — IS the map6 work, now the top priority.** The owner's frame (AP isolation; deviation moves it; only neighbours bind) is exactly description_v2's D1-D4; the 59 new folded facts are the mechanism catalogue G1 asks for. Next: MECHANISM_MAP_v6 + compile-diff after the owner reads description_v2 (experiments/n8/map6/description_v2.md, bcf24d31).
+
+**(2) The NStar correction (v3: "completing NStar6 trees alone does not close the comparable residual through that lemma/body") — verified against our own structure.** `tailFast_of_nstar` consumes NStarAtMostOne for the FAST-TOP sector only. Our `nStarK_six_full` (cc889f5b) closes that sector's clearance statement; the comparable residual (the E854 core: ρ₆ > 17 with 8/ρ₆ + 2/ρ₅ > 1/6) rides the dispatch's OTHER slots (`nearLinePlane` = the named new-math slot; `closeResidue` = the umbrella). No queue item is invalidated; the queue's honest labelling is corrected: NStar6/7 is necessary-not-sufficient for the tail residual.
+
+**(3) A SECOND consumer route exists, recovered and in-repo**: `reports/n8_retrospective_2026_12_01/recovered_source/Fresh/GlobalTailAssembly.lean` — `classical_tail_obligations_suffice : <five-reading near-kernel> → <six-reading near-kernel> → <capped comparable g4 ≤ B ∧ g6 ≤ 27B> → LonelyRunnerEight`, via `tail_clear_or_nearKernel_or_capped` + the exact rank-four dispatch. v3's near-kernel packets are this route's exact unpaid inputs. It and our band_tail6 route are both valid consumers; v3: explain mechanisms first, then discharge the chosen route.
+
+**(4) The tranche route's named omissions are OUR known open items, confirmed at v3's scope**: the [25,29] partition omission = the whole-population reconciliation (our covering is data-side rule 7(b); the unreconciled remainder is the tranche's real residue); partial [41,43] = our pass B (in flight); the 234 plane domains + 4,194 residual roots credited at their exact scopes. The R-sub-Grand restructure (this session) serves exactly the "[41,43]-style bulk must be incremental" requirement v3's framing implies.
+
+**(5) Queue reorder under v3:** P1 = MECHANISM_MAP_v6 + compile-diff (G1's deliverable; description_v2 awaits the owner's read). P2 = the comparable residual: the near-kernel packet definitions (NearKernelType N₅/N₆ E₅/E₆'s exact forms from the recovered file) as the concrete investigation place; NStar6/7 continues as the fast-top sector's closure. P3 = consumer discharge continues detached (R sub-Grands, cap51, [41,43] pass B) — support work per v3, not new gaps. The fine/C₃ workers stay paused unless the owner wants the M4 population drained.
+
+**(6) Numbering:** continuing past both predecessor sessions: E1021 onward. (The log carries duplicate E-numbers from the two colliding sessions; see map6/NOTES.md.)
