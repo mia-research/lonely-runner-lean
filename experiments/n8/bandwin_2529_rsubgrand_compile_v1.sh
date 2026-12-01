@@ -37,7 +37,9 @@ for S in $(seq 0 $((NSUB - 1))); do
     echo "SUB $S: SKIP (already gated OK)" >> "$QLOG"
     continue
   fi
-  while [ "$(jobs -r | wc -l | tr -d ' ')" -ge "$CONC" ]; do sleep 15; done
+  # pool throttle: count RUNNING sub-Grand lean processes (pgrep-based --
+  # `jobs` inside a command substitution does NOT see the script's job table)
+  while [ "$(pgrep -f "lean Fresh/BandWin2529RSub_" | wc -l | tr -d ' ')" -ge "$CONC" ]; do sleep 15; done
   echo "SUB $S: LAUNCH $(date)" >> "$QLOG"
   (
     SRC="Fresh/BandWin2529RSub_$S.lean"
