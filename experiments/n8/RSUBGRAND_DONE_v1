@@ -1,0 +1,9 @@
+RESISTER SUB-GRAND TRANCHE COMPLETE Wed Dec  2 08:21:29 AEST 2026
+11 sub-Grands Fresh/BandWin2529RSub_{0..10}.olean + top Fresh/BandWin2529RGrand2.olean,
+all gated standard-three [propext, Classical.choice, Quot.sound], 0 errors, 0 sorry.
+Sub compile times (s): 0:108 1:102 2:105 3:99 4:117 5:112 6:106 7:101 8:111 9:106 10:131
+Top Grand2: 726s, axsets=3.
+Queue: bandwin_2529_rsubgrand_compile_v1.sh (CONC=2, pgrep-pool, self-resume).
+Attempts 1-3 aborted in-minutes (runner bugs found-and-fixed: jobs-in-substitution
+invisibility, launch-count race, gcovR docstring parse) — zero gates affected.
+Monolith BandWin2529RGrand.lean stays on disk uncompiled/untouched.
