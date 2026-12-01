@@ -60,6 +60,9 @@ for S in $(seq 0 $((NSUB - 1))); do
       head -30 "$LOG" >> "$QLOG"
     fi
   ) &
+  # settle: let the subshell exec lean BEFORE the next iteration's pgrep
+  # throttle check, else the count lags and one extra sub launches
+  sleep 5
 done
 wait
 echo "RSUB QUEUE SUBS DRAINED $(date)" >> "$QLOG"
