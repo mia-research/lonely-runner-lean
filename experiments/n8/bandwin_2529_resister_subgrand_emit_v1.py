@@ -197,7 +197,7 @@ def emit_sub(S, chunks, nch, nsub):
     L.append('')
     for c in cs:
         ids = [p['id'] for p in chunks[c]]
-        L.append('/-- Mirror of chunk %d\'s inlined piece disjunction -/' % c)
+        L.append('/-- Mirror of chunk %d\'s inlined piece disjunction' % c)
         L.append('(the chunk-cover antecedent form of')
         L.append('`Fresh.BandWin2529R_%d.wchunk_R%d_total`). -/' % (c, c))
         L.append('def gcovR_%d (g : Fin 7 → ℝ) : Prop := %s' % (c, disj(ids)))
@@ -347,6 +347,9 @@ def emit_probe(chunks):
     L.append('')
     for c in cs:
         ids = [p['id'] for p in chunks[c]]
+        L.append('/-- Mirror of chunk %d\'s inlined piece disjunction' % c)
+        L.append('(the chunk-cover antecedent form of')
+        L.append('`Fresh.BandWin2529R_%d.wchunk_R%d_total`). -/' % (c, c))
         L.append('def gcovR_%d (g : Fin 7 → ℝ) : Prop := %s' % (c, disj(ids)))
         L.append('')
     L.append('abbrev subcov_probe (g : Fin 7 → ℝ) : Prop := %s' % (
