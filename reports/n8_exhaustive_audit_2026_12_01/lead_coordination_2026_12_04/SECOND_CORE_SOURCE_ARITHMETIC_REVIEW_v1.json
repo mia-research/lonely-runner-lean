@@ -1,0 +1,16 @@
+{
+  "scope": "source_arithmetic_only_no_Lean_or_new_cases",
+  "errata_sha256": "3d69787ae19941825035285ceec33c8017672ee93fd589e1195511246cbd9a3b",
+  "root_review": "passed",
+  "independent_reviewer": "/root/verifier_independent_review",
+  "independent_review": "passed",
+  "corrections": [
+    "R17/7 reading18 clearance13/28",
+    "R17/7 reading1 excess5/28",
+    "R137/q reading7 clearance range[9/64,169/1080)"
+  ],
+  "effect": "Existing six/seven-move split and setter sequence remain unchanged under corrected inequalities.",
+  "full_tail_proved": false,
+  "kernel_credit_added": false,
+  "original_worker_files_changed": false
+}

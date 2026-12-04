@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-04T14:35:40.692352+00:00",
+  "updated_at_utc": "2026-12-04T19:20:07.113235+00:00",
   "objective": "Prove n=8 via the owner\u2019s AP/grid forced-displacement framework: G1 explain the actual cascade and G2 exhaustive finite mechanisms modulo d_min,d_max,scale, followed by unconditional physical per-subject Lean assembly. Tail-first is priority within this goal, not a replacement for it.",
   "post_compaction_review_2026_12_02": {
     "read_in_full": [
@@ -1683,6 +1683,22 @@
       "universal_tail_complete": false,
       "global_n8_complete": false,
       "four_item_programme_complete": false
+    },
+    "native_commensurability_check_2026_12_05": {
+      "status": "DEPENDENCY_CHECK_RUNNING_CANDIDATE_NOT_KERNEL_CHECKED",
+      "exec_session_id": 62313,
+      "observed_at_utc": "2026-12-04T19:19:57.727762+00:00",
+      "actual_process": "3435       04:27   3:55.15  65.7 3697760 /Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean /Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSecFiveNativeK1LargeN.lean -o /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSecFiveNativeK1LargeN.olean",
+      "accepted_common_unchanged": "IntegratedNativeResultsV49",
+      "candidate": "native_mechanism_phase_2026_12_02/TailNativeCommensurabilityReductionV1.lean",
+      "candidate_sha256": "17ba7c1963af4219e813ea4dc36b12f053957489e408b3d14a936b276d54f551",
+      "scoped_checker": "native_mechanism_phase_2026_12_02/check_native_module_order_overlay_v5.py",
+      "scoped_checker_sha256": "202360c3536f747001231c57bd857390b7c7319079e04f3a0e5a447474cd35fb",
+      "source_arithmetic_errata": "lead_coordination_2026_12_04/SECOND_CORE_SOURCE_ARITHMETIC_ERRATA_v1.txt",
+      "source_arithmetic_review": "lead_coordination_2026_12_04/SECOND_CORE_SOURCE_ARITHMETIC_REVIEW_v1.json",
+      "new_kernel_credit": false,
+      "full_tail_proved": false,
+      "handover": "lead_coordination_2026_12_04/LEAD_HANDOVER_NATIVE_COMMENSURABILITY_PENDING_v4.txt"
     }
   },
   "historical_runs": {

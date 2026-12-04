@@ -1,0 +1,18 @@
+SECOND-CORE SOURCE ARITHMETIC ERRATA (prose only)
+
+Scope: §2 of zcode_tail_worker_v2_second_core/SECOND_CORE_1_4_5_6_7_18_q_v2.md. Exact arithmetic and existing exact-check artifacts show three prose value/bound errors. The source mechanism and setters are unchanged.
+
+1. At R = 17/7, reading 18 has phase 18*17/56 = 153/28. Its nearest integer is 5, so its distance is 153/28 - 5 = 13/28, not 3/28. It is clear since 13/28 > 1/8.
+
+2. At R = 17/7, reading 1 has phase 17/56. Its excess over 1/8 is 17/56 - 7/56 = 10/56 = 5/28, not 1/56. It is clear since 17/56 > 1/8.
+
+3. For R = 137/q, reading 7 has phase 959/(8q), which decreases with q. Its distance from 2 over 945/17 < q <= 56 therefore ranges from 9/64 (at q = 56) up to, but not including, 1183/7560 = 169/1080 (the limit as q approaches 945/17 from above). Thus the prose claim “at least 1183/7560 (at q = 945/17)” has the direction/end-point wrong; the true minimum is 9/64 > 1/8, so reading 7 is clear throughout. At q = 945/17 the bound is only the excluded-endpoint limit for this branch.
+
+Mechanism check: the move to R = 17/7 remains set by reading 7 (its opening at R = 9/4 is 17/7; at 17/7 it is on the 1/8 boundary and clear). At q <= 945/17 the cascade fixes at 17/7; at q > 945/17, q sets the next opening R = 137/q, where q is on the boundary and clear and the six fixed readings remain clear by the corrected bound. So the six-/seven-move split, setters, and fixed instants stated in the source are unaffected.
+
+Source check: second_core_exact_v1.py uses exact st.distance(d, r) < Fraction(1,8) in predicted_inway; it does not use the mistaken prose values/bound. SECOND_CORE_checks_v1.json records all_ok=true for the 11 existing q checks, including q = 945/17 and 945017/17000 just above it. No cases were rerun or added.
+
+SHA-256 references:
+- zcode_tail_worker_v2_second_core/SECOND_CORE_1_4_5_6_7_18_q_v2.md: 4043f983c550b719a1b7a4f053ed8369bc9af70c5216fc726fd44e8df1fbe753
+- zcode_tail_worker_v2_second_core/second_core_exact_v1.py: ffa7cb4d1bd1e38f69a42ef919f2148b82c6fc1bbd1c031ac5522da9d254878c
+- zcode_tail_worker_v2_second_core/SECOND_CORE_checks_v1.json: 2ce0429f233bcb26bbddfecd1c9c19ef1fd7d0a2847079afba42dc1ef5c26a01

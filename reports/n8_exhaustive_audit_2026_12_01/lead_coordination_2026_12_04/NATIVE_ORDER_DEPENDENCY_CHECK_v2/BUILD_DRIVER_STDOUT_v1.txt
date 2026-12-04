@@ -1,0 +1,26 @@
+START Fresh.Nv_SteppingN
+PASS Fresh.Nv_SteppingN 1de7b8a1b391c78efa9350f63ca6c4683d0a1d254af26fc1fd2ad6dfc4721653
+START Fresh.Nv_ManyDirectionsN
+PASS Fresh.Nv_ManyDirectionsN 68967c9d879a1f4c1564c528e1a53b56743a908b70fc3283f0f145c9267b17c0
+START Fresh.Nv_RealRowsN
+PASS Fresh.Nv_RealRowsN 8ca6a03de71200c84ff5e37eec47dcd25f346450679d9b486704dfc91de60403
+START Fresh.Nv_ExactMergeN
+PASS Fresh.Nv_ExactMergeN 6408972be5e9edc4f09fb71fb2b0b545e6cb5fa4dceeb1fc174ad31700ae7b26
+START Fresh.Nv_RealTransferN
+PASS Fresh.Nv_RealTransferN 4ada8f417191da8d4b5a5600095fe8dde0d5c0624f1a758e8c4b5f880089d73b
+START Fresh.Nv_RealFiveN
+PASS Fresh.Nv_RealFiveN 4c647a35b925668666db1eea64202947120b9ed91e9adb94df449e77412808e6
+START Fresh.Nv_MergeFiveN
+PASS Fresh.Nv_MergeFiveN c4fedfc944b9b354d685b5d06ce643ee8fdf4e6f6e6d485144bc0314b0318549
+START Fresh.Nv_MergeSixN
+PASS Fresh.Nv_MergeSixN 3ce6374f5c1fbe919d003e35697fdf9a1b51fde16752fc04da63b83c7aa2869f
+START Fresh.Nv_OrderSixSecFiveN
+PASS Fresh.Nv_OrderSixSecFiveN 53a5ec8203956edc8dd531b98fce222c964a0d8a1f9e655c7a18f65d3cb5b0b7
+START Fresh.Nv_OrderSixPropElevenEN
+Traceback (most recent call last):
+  File "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v2/prepare_native_order_check_v3.py", line 341, in <module>
+    do_build(args.reviewed_plan_sha)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v2/prepare_native_order_check_v3.py", line 284, in do_build
+    raise RuntimeError(f"first compile failure: {module}; code={code}; log={log}")
+RuntimeError: first compile failure: Fresh.Nv_OrderSixPropElevenEN; code=timeout; log=/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v2/isolated_logs/Fresh_Nv_OrderSixPropElevenEN.log

@@ -1,0 +1,3 @@
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixRestN.lean:372:62: warning: unused variable `hE`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

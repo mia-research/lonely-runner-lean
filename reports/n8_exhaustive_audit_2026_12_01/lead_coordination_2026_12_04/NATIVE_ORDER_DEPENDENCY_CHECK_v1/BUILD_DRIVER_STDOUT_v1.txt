@@ -1,0 +1,8 @@
+START Fresh.Nv_SteppingN
+Traceback (most recent call last):
+  File "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v1/prepare_native_order_check_v2.py", line 312, in <module>
+    do_build(args.reviewed_plan_sha)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v1/prepare_native_order_check_v2.py", line 259, in do_build
+    raise RuntimeError(f"first compile failure: {module}; code={code}; log={log}")
+RuntimeError: first compile failure: Fresh.Nv_SteppingN; code=1; log=/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v1/isolated_logs/Fresh_Nv_SteppingN.log

@@ -1,0 +1,12 @@
+{
+  "kind": "module",
+  "declarations": [
+    {
+      "name": "N8Review.TailNativeCommensurabilityReductionV1.positive_clear_or_native_commensurate",
+      "private": false,
+      "line": 25,
+      "form": "theorem"
+    }
+  ],
+  "source_census_notes": []
+}

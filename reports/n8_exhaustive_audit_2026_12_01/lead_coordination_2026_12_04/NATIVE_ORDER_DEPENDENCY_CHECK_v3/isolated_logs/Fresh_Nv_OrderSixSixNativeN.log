@@ -1,0 +1,664 @@
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:240:89: warning: unused variable `hD`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:901:74: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:901:141: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:902:74: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:902:141: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:904:74: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:904:141: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:907:99: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:908:99: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:912:74: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:912:141: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:914:74: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:914:141: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:916:74: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:916:141: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:918:99: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:920:99: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:924:74: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:924:141: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:925:74: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:925:141: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:926:74: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:926:141: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:927:74: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:927:141: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:928:74: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:928:141: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:929:99: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:930:99: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:931:99: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:932:99: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:933:99: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:934:99: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:937:74: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:937:141: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:941:99: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:943:99: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:947:99: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:950:74: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:950:141: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:951:74: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:951:141: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:952:74: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:952:141: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:953:74: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:953:141: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:954:74: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:954:141: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:955:74: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:955:141: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:956:99: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:957:99: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:958:99: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:959:99: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:960:99: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:961:99: warning: This simp argument is unused:
+  hUv
+
+Hint: Omit it from the simp argument list.
+  simp only [hQv,̵ ̵h̵U̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:901:161: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:902:161: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:904:161: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:912:161: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:914:161: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:916:161: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:924:161: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:925:161: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:926:161: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:927:161: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:928:161: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:937:161: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:950:161: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:951:161: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:952:161: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:953:161: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:954:161: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:955:161: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:901:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:902:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:904:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:907:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:907:182: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:908:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:908:182: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:912:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:914:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:916:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:918:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:918:182: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:920:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:920:182: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:924:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:925:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:926:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:927:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:928:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:929:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:929:182: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:930:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:930:182: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:931:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:931:182: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:932:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:932:182: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:933:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:933:182: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:934:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:934:182: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:937:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:941:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:941:182: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:943:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:943:182: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:947:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:947:182: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:950:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:951:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:952:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:953:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:954:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:955:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:956:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:956:182: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:957:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:957:182: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:958:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:958:182: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:959:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:959:182: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:960:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:960:182: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:961:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:961:182: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:901:161: warning: 'nlinarith [hMm, hM0]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:902:161: warning: 'nlinarith [hMm, hM0]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:904:161: warning: 'nlinarith [hMm, hM0]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:912:161: warning: 'nlinarith [hMm, hM0]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:914:161: warning: 'nlinarith [hMm, hM0]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:916:161: warning: 'nlinarith [hMm, hM0]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:924:161: warning: 'nlinarith [hMm, hM0]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:925:161: warning: 'nlinarith [hMm, hM0]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:926:161: warning: 'nlinarith [hMm, hM0]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:927:161: warning: 'nlinarith [hMm, hM0]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:928:161: warning: 'nlinarith [hMm, hM0]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:937:161: warning: 'nlinarith [hMm, hM0]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:950:161: warning: 'nlinarith [hMm, hM0]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:951:161: warning: 'nlinarith [hMm, hM0]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:952:161: warning: 'nlinarith [hMm, hM0]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:953:161: warning: 'nlinarith [hMm, hM0]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:954:161: warning: 'nlinarith [hMm, hM0]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean:955:161: warning: 'nlinarith [hMm, hM0]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

@@ -1,0 +1,6 @@
+{
+  "driver_sha256": "e97e13d6fea08025b40e2e9fbcc814400b49543a25d9cdf5cee8ace2438e710e",
+  "root_reviewed": true,
+  "scope": "dependencies_only",
+  "timeout_per_remaining_module": 1200
+}

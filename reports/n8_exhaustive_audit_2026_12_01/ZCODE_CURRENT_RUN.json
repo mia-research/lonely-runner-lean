@@ -17,7 +17,7 @@
   "execution_handle": "Codex chat 01a240a8-e94a-7ec3-95a4-d12cfdfc1af6",
   "mode": "Tail-first active-chat workflow; tail-supporting parallel tasks; fallback item only at a genuine dependency bottleneck; no schedule.",
   "wakeup_mechanism": "Subagent notifications and awaited external process receipts during active chat; no scheduled wakeup or guaranteed continuation after yielding.",
-  "last_runtime_observation": "One bounded Q80 fixed-core feasibility process terminalUNSAT with one solver check, no timeout and unchanged source helper; independent reviews complete. Native inventory reports ZCode running but getApp timed out after60s and reset tool kernel; no worker/task terminal state inferred. No currently running solver or Claude consultation from these deliveries.",
+  "last_runtime_observation": "Actual root exec62313 live with one monitored Lean process; 15 new native dependencies passed, 76 checked old outputs reused, aggregate support and target check pending. Previously timed-out K2 passed unchanged. Fresh ZCode inventory running, but getApp again timed out60s: current task/token readiness unknown; no reset/restart or bonus claim.",
   "frontier": {
     "common_import": "IntegratedNativeResultsV49",
     "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV49.check_v4.json",
@@ -37,8 +37,8 @@
       "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
       "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
     },
-    "next": "Full actual pin/order/seven-strict-guard/noBand arbitrary-time forcing or valid whole-domain emptiness remains owed. Stop Q80 fixed-core feasibility at its one UNSAT result: no adjacent-core query/sweep, duplicate global consultation, unused local helper or theorem promotion. Retain V49 physical normalization/transport, all paid mechanisms and full four-item programme. Further proof work needs genuinely new full-family native input; the fixed-core diagnostic supplies no such witness. Native ZCode task/Start Plan availability remains unknown after one fresh60sAXtimeout; optional window restore question remains pending, no task reset.",
-    "state": "Common49 remains checkedfrontier. Onepreviouslyuntraced E2K2record143159 explained bysame24then7mechanism, certificate-positionproxy separated, physical/gridendpointjoin supplied. Universal comparable-tail witness/residualapplicability and programmeitems2-4 remain open. No new theorem promoted.",
+    "next": "Monitor the SAME root exec62313 through terminal with one compiler, preserving all verified outputs; no wall-time inference of proof failure. After actual support receipt passes, root checks the frozen candidate via scoped checker_v5 and exact source/axiom evaluator, independent review, then necessary paid physical consumer composition. All-time failure alone forces the commensurate branch; noBand alone does not. Unrestricted integer denominator and full-domain forced displacement remain owed. No extra case formalization, broad sweep/cap49/audit restart or closed universal consultation refill.",
+    "state": "V49 remains accepted. Whole-family pinned monotone positive-clearance-or-commensurate candidate has independent source/frame review only; native dependency checking in flight. Three second-core prose arithmetic errors corrected and independently source-reviewed; exact setter/move split unchanged. Full comparable-tail/G1/G2 and programme items2-4 remain open.",
     "step_2_displacement_question": {
       "worker": "claude",
       "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
@@ -257,7 +257,9 @@
       "handover": "lead_coordination_2026_12_04/LEAD_HANDOVER_Q80_FEASIBILITY_UNSAT_v2.txt"
     }
   },
-  "running_run_ids": [],
+  "running_run_ids": [
+    "native_order_dependency_check_v4"
+  ],
   "ready_packet_ids": [],
   "paused": [
     "Root50 leading-return corollaries (brief audited, held)",
@@ -289,9 +291,9 @@
       "record_snapshot": "ZCODE_CURRENT_RUN_BEFORE_ZCODE_codex_lead_handoff_2026_12_04.json"
     }
   ],
-  "generation": 33,
-  "published_at_utc": "2026-12-04T17:24:38.727686+00:00",
-  "published_by_tag": "codex_q80_single_feasibility_v1",
+  "generation": 34,
+  "published_at_utc": "2026-12-04T19:20:07.113235+00:00",
+  "published_by_tag": "native_commensurability_runtime",
   "generation_history": [
     {
       "generation": 1,
@@ -457,9 +459,30 @@
       "generation": 33,
       "at_utc": "2026-12-04T17:24:38.727686+00:00",
       "tag": "codex_q80_single_feasibility_v1"
+    },
+    {
+      "generation": 34,
+      "at_utc": "2026-12-04T19:20:07.113235+00:00",
+      "tag": "native_commensurability_runtime"
     }
   ],
-  "running_runs": [],
+  "running_runs": [
+    {
+      "run_id": "native_order_dependency_check_v4",
+      "status": "running",
+      "scope": "targeted read-only-source native-order dependency check; no target proof credit",
+      "exec_session_id": 62313,
+      "observed_at_utc": "2026-12-04T19:19:57.727762+00:00",
+      "actual_process": "3435       04:27   3:55.15  65.7 3697760 /Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean /Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSecFiveNativeK1LargeN.lean -o /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSecFiveNativeK1LargeN.olean",
+      "driver": "lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/prepare_native_order_check_v6.py",
+      "driver_sha256": "42d9a038d12d307cc51344e7e95eec190e0aae8d488ea37ca451cb9f17ee2b5e",
+      "new_modules_passed": 15,
+      "new_modules_total": 22,
+      "old_checked_modules_reused": 76,
+      "parallel_Lean_allowed": false,
+      "aggregate_receipt_pending": true
+    }
+  ],
   "schema_notes": [
     "running_run_ids is a list of run ids (strings). The details of each run sit in running_runs, one object per id."
   ],

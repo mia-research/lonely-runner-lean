@@ -1,0 +1,17 @@
+{
+  "kind": "native_order_dependency_module_v2",
+  "status": "passed",
+  "module": "Fresh.Nv_MergeFiveN",
+  "source_path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_MergeFiveN.lean",
+  "source_sha256": "87afb7ebc6f17a8ca292c4ee10b6e5beaa13659cf4655712d2dc069b89f66324",
+  "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v2/isolated_build/Fresh/Nv_MergeFiveN.olean",
+  "output_sha256": "c4fedfc944b9b354d685b5d06ce643ee8fdf4e6f6e6d485144bc0314b0318549",
+  "dependency_output_hashes": {
+    "Fresh.Nv_RealFiveN": "4c647a35b925668666db1eea64202947120b9ed91e9adb94df449e77412808e6"
+  },
+  "log_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v2/isolated_logs/Fresh_Nv_MergeFiveN.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exit_code": 0,
+  "elapsed_seconds": 2.094668041972909,
+  "timeout_seconds": 180
+}

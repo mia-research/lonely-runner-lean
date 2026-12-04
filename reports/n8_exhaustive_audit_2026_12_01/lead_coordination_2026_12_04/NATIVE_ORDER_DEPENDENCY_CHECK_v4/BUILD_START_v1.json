@@ -1,0 +1,7 @@
+{
+  "driver_sha256": "42d9a038d12d307cc51344e7e95eec190e0aae8d488ea37ca451cb9f17ee2b5e",
+  "root_reviewed": true,
+  "scope": "dependencies_only",
+  "per_module_wall_timeout": null,
+  "single_compiler_active_monitoring": true
+}
