@@ -1,0 +1,11 @@
+{
+  "pid": 89159,
+  "started_epoch": 1796403133.15232,
+  "model_alias": "sonnet",
+  "effort": "high",
+  "tools": [],
+  "mcp_servers": {},
+  "safe_mode": true,
+  "session_persistence": false,
+  "brief_sha256": "778efa4b23a5f2acc1eeda1787d14ae5f7f40faccc63c4b1da37c8746f5ede87"
+}

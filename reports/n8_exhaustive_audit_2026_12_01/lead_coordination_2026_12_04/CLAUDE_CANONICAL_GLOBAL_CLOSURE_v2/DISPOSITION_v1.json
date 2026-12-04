@@ -1,0 +1,32 @@
+{
+  "scope": "Tail item1/full four-item programme; one bounded source-grounded global closure consultation; no new Lean or universal result",
+  "terminal": {
+    "exit_code": 0,
+    "timed_out": false,
+    "elapsed_seconds": 60.36,
+    "stdout_bytes": 6160,
+    "stderr_bytes": 0,
+    "type": "result",
+    "subtype": "success",
+    "is_error": false,
+    "num_turns": 1,
+    "duration_ms": 58954,
+    "model": null
+  },
+  "model_ids": [
+    "claude-sonnet-5-5"
+  ],
+  "brief_sha256": "778efa4b23a5f2acc1eeda1787d14ae5f7f40faccc63c4b1da37c8746f5ede87",
+  "raw_sha256": "bd234c235301605132a3bdd8c5b8fe2da9ff599aecc04d583170e409c4b1f853",
+  "outcome": "NONE: neither lower-cost Sol nor Claude found a full-family arbitrary-time lonely witness or whole-domain emptiness proof.",
+  "reasoned_only": "Claude independently checked the actual maximum-opening predecessor-interval constraint and arbitrary same-reader lap-return identity; these are reasoned bookkeeping facts, not newly kernel-checked or global existence claims. No helper formalized.",
+  "unresolved": "Derive from actual maxima, seven strict numeric guards and noBand a later lower-six clear cell not wholly inside a single q-bad interval, or another complete global forcing implication; first-two-band q-label constraints were not propagated to arbitrary later labels.",
+  "root_corrections": [
+    "Raw response first displays a reversed reciprocal inequality then immediately corrects it; only q<7g5 => 2/(7g5)<2/q is valid.",
+    "The lack of a derived later-label constraint is not a proved logical nonimplication; no in-domain counterexample was supplied.",
+    "A common phase period is not supplied by the full real-domain premises; this does not assert that every tuple is incommensurate."
+  ],
+  "guard_curation": "Curator incorrectly suggested replacing the final three strict guards by weak inequalities; root rejected that change using recovered GlobalTailAssembly.lean:58-66, curator retracted; both briefs retain all seven strict numeric guards and allow reading/maximizer ties. V2 adds the historical definition only, not its unverified reduction proof.",
+  "process_decision": "No refill of this consultation and no formalization of its local bookkeeping without genuinely new full-family input/consumer; process oversight KEEP stop.",
+  "frontier": "IntegratedNativeResultsV49 unchanged; no tail completion; active full objective retained"
+}
