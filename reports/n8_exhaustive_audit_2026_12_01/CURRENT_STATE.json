@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-04T03:48:47.759339+00:00",
+  "updated_at_utc": "2026-12-04T07:46:13.546280+00:00",
   "objective": "Advance n8 Actual Remaining Work toward unconditional physical Lean proof through owner AP/grid/native cascade framework",
   "post_compaction_review_2026_12_02": {
     "read_in_full": [
@@ -1433,7 +1433,7 @@
       "zcode_subagents": "available; none running; used for the independent reviews of the packets"
     },
     "owed_gates": {
-      "rules_auditor_claude_agent": "OWED: Claude rules-auditor re-check of owner reports v5, v6, v7 and of the briefs ClaudeAfterXCaseTree v2 and CodexComparableTailTarget v2, which the substitute auditor checked while Claude was at its limit. The Claude agent is available again (first answer at 13:41 AEST): it audited the three briefs launched now, and the report v9."
+      "rules_auditor_claude_agent": "OWED: re-check of owner reports v5, v6, v7 and of two substitute-audited briefs. Owner reports v8 and v11 were audited by the Claude agent: v11 has two rule-21 items, both the run sheet, put to the owner."
     },
     "wave_2": {
       "afterx_case_tree": "ZCode subagent drafting ClaudeTailAfterXFastReturnDec4CasesV1 on ZCodeBriefClaudeAfterXCaseTree2026_12_04_v2.txt (rules-auditor: Breaches NONE before the limit); scratch D/claude_scratch_2026_12_04",
@@ -1542,8 +1542,14 @@
         "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
         "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
       },
-      "next": "Collect the three running packets at their completion notifications: root reads each FINAL, kernel-checks the Lean module serially, sends it to an independent correctness and frame review, confirms findings against quoted lines, integrates. Nothing launches on target 3, S_iso, until a displacement-form statement exists.",
-      "state": "step 1 delivered and promoted; targets 1 and 2 with codex; the core with Claude as a displacement question; nothing accepted"
+      "next": "Collect the V4 review and codex tooling round 2 at their notifications. Credit V4 only on APPROVE with root confirmation. Then the core: the comparable conditions are unused by everything paid, and the AP or grid reference of a comparable tuple is not identified. The owner's method (pattern, then rule, then mechanism) calls for the cascade's own landings on comparable arrangements; whether existing saved landing records may be analysed, and whether new exact cascade runs are permitted, is put to the owner.",
+      "state": "targets 1 and 2 kernel-clean, review running; the core has no statement",
+      "step_2_displacement_question": {
+        "worker": "claude",
+        "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
+        "state": "delivered, PARTIAL",
+        "result": "reference NOT FOUND; no displacement-form statement supported; the paid handover theorems do not use the comparable conditions"
+      }
     },
     "owner_steering_2026_12_04_after_1318_aest": {
       "when": "2026-12-04, after 13:18 AEST, root session; exact time not recorded",
@@ -1577,8 +1583,11 @@
       "generation 3 (updater v3, tag common44_w01_fix): the misspelled key dropped, the wind-down block scoped. A corrective fragment built from generation 1 was refused by the generation check while the live record stood at generation 2."
     ],
     "publication_notes_2026_12_04_addendum": [
-      "generation 4 (tag launches_1350): the three running packets and the promoted note were published, with running_run_ids holding objects instead of ids. The publisher then failed at rendering the run sheet, after the files were in place, so the sheet stayed at generation 3. Root's error: the fragment broke the record's schema.",
-      "generation 5 (tag launches_1350_fix): running_run_ids is a list of ids again; the details are in running_runs; the sheet is regenerated. The rule-13 scope question is withdrawn (OWNER_FRAMEWORK_ANCHOR_v1.txt answers it)."
+      "generation 6 (tag resume_1745): three packets collected (one Lean module kernel-clean, two notes), two workers launched after the usage limit, commit 7c6bcf52 recorded."
+    ],
+    "commits_2026_12_04": [
+      "aed2a367",
+      "7c6bcf52"
     ]
   },
   "historical_runs": {

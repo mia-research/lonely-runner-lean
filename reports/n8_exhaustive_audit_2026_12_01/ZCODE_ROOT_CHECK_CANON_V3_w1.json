@@ -1,0 +1,15 @@
+{
+ "created_utc": "2026-12-04T03:55:08Z",
+ "runner": "zcode_check_modules_2026_12_04_v1.py",
+ "runner_sha256": "d628637b81244eb18a15ff7d5c380779a92276e12a3f3a14fbe106557c36092c",
+ "timeout_seconds": 180,
+ "results": {
+  "ZCodeTailCanonicalHandoversDec4V3": {
+   "source_sha256": "c5674367328843f111ccb0a979beaa1c3c2a3b705d009852929fe4e1a607ef4f",
+   "source_unchanged": true,
+   "status": "CHECKER_ABORTED",
+   "returncode": 1,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/check_native_module_v1.py\", line 51, in <module>\n    validate_imports(src)\n    ~~~~~~~~~~~~~~~~^^^^^\n  File \"/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/check_native_module_v1.py\", line 49, in validate_imports\n    validate(module)\n    ~~~~~~~~^^^^^^^^\n  File \"/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/check_native_module_v1.py\", line 40, in validate\n    r=json.loads(record.read_text())\n                 ~~~~~~~~~~~~~~~~^^\n  File \"/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/and.check_v1.json'\n"
+  }
+ }
+}

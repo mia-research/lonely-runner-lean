@@ -11,7 +11,7 @@
   "execution_handle": "ZCode session sess_72321b82-ec74-4ae8-a910-290085ae2cca",
   "mode": "active; the concentration item only (the comparable tail). Other strands are paused and do not refill without owner direction.",
   "wakeup_mechanism": "Background-task completion notifications in the ZCode root session (subagents, codex exec, claude -p). No scheduler and no periodic automation. Last receipt: codex exec codex_tail_target_v1, rc 0, 2026-12-04T03:20:39Z.",
-  "last_runtime_observation": "2026-12-04 about 13:50 AEST: three workers launched (codex exec twice, claude -p once) after their briefs passed the Claude rules-auditor; no completion receipt yet. Generation 5 corrects the shape of running_run_ids.",
+  "last_runtime_observation": "2026-12-04 17:45 AEST: ZCodeTailCanonicalHandoversDec4V4 kernel PASS; a ZCode usage limit had stopped the root session at about 13:55 AEST and the owner reset it at about 17:45 AEST; two workers launched after the reset; no completion receipt yet.",
   "frontier": {
     "common_import": "IntegratedNativeResultsV44",
     "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV44.check_v1.json",
@@ -33,13 +33,18 @@
       "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
       "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
     },
-    "next": "Collect the three running packets at their completion notifications: root reads each FINAL, kernel-checks the Lean module serially, sends it to an independent correctness and frame review, confirms findings against quoted lines, integrates. Nothing launches on target 3, S_iso, until a displacement-form statement exists.",
-    "state": "step 1 delivered and promoted; targets 1 and 2 with codex; the core with Claude as a displacement question; nothing accepted"
+    "next": "Collect the V4 review and codex tooling round 2 at their notifications. Credit V4 only on APPROVE with root confirmation. Then the core: the comparable conditions are unused by everything paid, and the AP or grid reference of a comparable tuple is not identified. The owner's method (pattern, then rule, then mechanism) calls for the cascade's own landings on comparable arrangements; whether existing saved landing records may be analysed, and whether new exact cascade runs are permitted, is put to the owner.",
+    "state": "targets 1 and 2 kernel-clean, review running; the core has no statement",
+    "step_2_displacement_question": {
+      "worker": "claude",
+      "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
+      "state": "delivered, PARTIAL",
+      "result": "reference NOT FOUND; no displacement-form statement supported; the paid handover theorems do not use the comparable conditions"
+    }
   },
   "running_run_ids": [
-    "codex_tools_v1",
-    "codex_canon_v1",
-    "claude_tail_forcing_v1"
+    "review_canon_v4",
+    "codex_tools2_v1"
   ],
   "ready_packet_ids": [],
   "paused": [
@@ -53,7 +58,9 @@
     "owner report v8: gate status is in the .RULES_AUDIT.txt file beside the report"
   ],
   "owner_decisions_pending": [
-    "cap-49 gate: whether to run checkRoots 49 42 = true by native_decide (a certifier run; the theorem would depend on Lean.ofReduceBool)"
+    "cap-49 gate: whether to run checkRoots 49 42 = true by native_decide (a certifier run; the theorem would depend on Lean.ofReduceBool)",
+    "rule 21: whether the run record and the generated run sheet stay (adopted from the Codex audit before a ruling; snapshots can restore the two ledgers)",
+    "the comparable tail: whether to analyse the existing saved cascade landing records for comparable tuples (no new run), and whether new exact cascade runs on comparable tuples are permitted"
   ],
   "worker_availability": {
     "claude": "available again; first audit answer at 13:41 AEST on 2026-12-04; one worker run launched (claude_tail_forcing_v1)",
@@ -66,9 +73,9 @@
       "state": "paused; wound down 2026-12-04. Its record: COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt and the historical_runs blocks of the two ledgers. Not actionable."
     }
   ],
-  "generation": 5,
-  "published_at_utc": "2026-12-04T03:48:47.759339+00:00",
-  "published_by_tag": "launches_1350_fix",
+  "generation": 6,
+  "published_at_utc": "2026-12-04T07:46:13.546280+00:00",
+  "published_by_tag": "resume_1745",
   "generation_history": [
     {
       "generation": 1,
@@ -94,35 +101,66 @@
       "generation": 5,
       "at_utc": "2026-12-04T03:48:47.759339+00:00",
       "tag": "launches_1350_fix"
+    },
+    {
+      "generation": 6,
+      "at_utc": "2026-12-04T07:46:13.546280+00:00",
+      "tag": "resume_1745"
     }
   ],
   "running_runs": [
     {
-      "id": "codex_tools_v1",
+      "id": "review_canon_v4",
+      "provider": "ZCode Agent subagent, fresh context",
+      "brief": "native_mechanism_phase_2026_12_02/ZCodeBriefReviewCanonicalHandoversV4_2026_12_04_v1.txt",
+      "output": "native_mechanism_phase_2026_12_02/ZCodeReviewCanonicalHandoversV4_2026_12_04_v1.md",
+      "deliverable": "independent correctness and frame review of ZCodeTailCanonicalHandoversDec4V4",
+      "antecedent_discharged": "none; the gate before credit"
+    },
+    {
+      "id": "codex_tools2_v1",
       "provider": "codex exec",
-      "brief": "native_mechanism_phase_2026_12_02/ZCodeBriefCodexToolingVerdictFixtures2026_12_04_v1.txt",
-      "task_dir": "native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04",
-      "deliverable": "verdict evaluator, offline fixtures, read-only replay, fixture runs for the consistency check (W05)",
+      "brief": "native_mechanism_phase_2026_12_02/ZCodeBriefCodexToolingRound2_2026_12_04_v1.txt",
+      "task_dir": "native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04",
+      "deliverable": "evaluator v2 with module and common_import manifests, replay under v2, pre-flight lint for the import keyword, consistency fixture runner exit status",
       "antecedent_discharged": "acceptance verdicts read the same way every time; none mathematical"
-    },
-    {
-      "id": "codex_canon_v1",
-      "provider": "codex exec",
-      "brief": "native_mechanism_phase_2026_12_02/ZCodeBriefCodexTailCanonicalHandovers2026_12_04_v3.txt",
-      "task_dir": "native_mechanism_phase_2026_12_02/zcode_scratch_codex_tail_2026_12_04",
-      "deliverable": "ZCodeTailCanonicalHandoversDec4V1.lean: comparable tail targets 1 and 2",
-      "antecedent_discharged": "the paid first handovers occur along the canonical cascade sequence (cascadeSeq ds (1/8) n)"
-    },
-    {
-      "id": "claude_tail_forcing_v1",
-      "provider": "claude -p",
-      "brief": "native_mechanism_phase_2026_12_02/ZCodeBriefClaudeTailForcingNote2026_12_04_v3.txt",
-      "task_dir": "native_mechanism_phase_2026_12_04/claude_scratch_2026_12_04",
-      "deliverable": "ZCodeComparableTailForcingNote2026_12_04_v1.md: the displacement of the isolation on the comparable family, rule 1 frame",
-      "antecedent_discharged": "none yet; a note that either supplies a displacement-form statement or says none is supported"
     }
   ],
   "schema_notes": [
     "running_run_ids is a list of run ids (strings). The details of each run sit in running_runs, one object per id."
+  ],
+  "completed_runs_2026_12_04": [
+    {
+      "id": "codex_canon_v1",
+      "receipt": "rc 0, 2026-12-04T03:52:15Z",
+      "delivered": "ZCodeTailCanonicalHandoversDec4V2.lean and its record; both targets proved from the paid statements",
+      "root_disposition": "V2: the canonical checker aborted before compiling because a header comment line began with the import keyword (ZCODE_ROOT_CHECK_CANON_V2_w1.json). V3 (root): the same fault in the root's own note; aborted (ZCODE_ROOT_CHECK_CANON_V3_w1.json). V4 (root, header only, code identical to V2): kernel PASS, exit 0, 3 axiom prints (ZCODE_ROOT_CHECK_CANON_V4_w1.json). Independent review running.",
+      "grade": "[L] kernel-clean; not yet credited"
+    },
+    {
+      "id": "claude_tail_forcing_v1",
+      "receipt": "rc 0, 2026-12-04T03:52:25Z",
+      "delivered": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md, PARTIAL by its own statement",
+      "content": "The AP or grid reference of a comparable tuple: NOT FOUND (the grid view through d_min is not an IsGrid arrangement and carries no isolation instant; deviation_survives and the small-deviation AP theorem do not apply). No displacement-form statement is supported (section 3). Rule-22 triple NOT UNDERSTOOD (section 4). Observed: none of the four paid theorems uses the five comparisons, aboveBand or sixthLarge; every framework lemma that concludes something about landing takes a lonely instant as a hypothesis.",
+      "grade": "[OWED] a worker's analysis, not reviewed by root beyond its FINAL message",
+      "sha256": "0f522d8aefbe0c2127e8137fecfbbb16cff4fcaaa124a21999e4d851b7b5d46b"
+    },
+    {
+      "id": "codex_tools_v1",
+      "receipt": "rc 0, 2026-12-04T03:53:24Z",
+      "delivered": "zcode_scratch_codex_tools_2026_12_04/: zcode_verdict_eval_2026_12_04_v1.py, 19 offline fixtures, replay over 260 check records, consistency fixture runs",
+      "root_disposition": "Re-run by root: verdict fixtures 19 of 19 matched; consistency cases A, B, C matched in a copy of the directory. The replay's 11 disagreements: four are the root runner's v1 parsing failure (evaluator PASS), seven are FAIL by the manifest rule of round 1 (definition and abbreviation prints, and imported prints in common-import files, are outside a theorem-and-lemma manifest). Not adopted until the manifest rule is fixed: codex round 2 running.",
+      "grade": "[L] tool tests; not an acceptance gate yet"
+    }
+  ],
+  "usage_limit_events_2026_12_04": [
+    {
+      "when": "about 11:20 AEST",
+      "effect": "six subagents stopped before writing output; resumed by message after the owner's reset"
+    },
+    {
+      "when": "about 13:55 AEST",
+      "effect": "root session stopped after writing two briefs; nothing lost; resumed 17:45 AEST"
+    }
   ]
 }

@@ -1,0 +1,20 @@
+Rules: 1, 6, 7, 8, 9, 13, 15, 16, 18, 22.
+BRIEF — independent review — ZCodeTailCanonicalHandoversDec4V4.lean, correctness and framework frame — 2026-12-04 v1
+
+You are a fresh-context reviewer. Review only: no repair, no existing file modified, no lean, lake, checker script or language server. You read, you search, and you write one file: your review.
+
+Read first, in full: D/ZCodeWorkerContract2026_12_04_v2.txt and the three frame files it names. Paths are relative to /Users/trentpalelei/Desktop/Math Ex. D = reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02.
+Subject: D/ZCodeTailCanonicalHandoversDec4V4.lean, with its check record D/ZCodeTailCanonicalHandoversDec4V4.check_v1.json and its log D/ZCodeTailCanonicalHandoversDec4V4.check_v1.log.
+Where it came from: codex delivered V2 with its record D/ZCodeTailCanonicalHandoversDec4V2.record_v1.json. A header comment line of V2 began with the Lean import keyword, and the canonical checker read it as an import, so two checks aborted before compiling. V4 is codex's source with header lines reworded by the root. Root's comparison on 2026-12-04, by Python, of both files from the line `namespace N8Review.ZCodeTailCanonicalHandoversDec4V1` to the end: identical.
+The task it answers: D/ZCodeBriefCodexTailCanonicalHandovers2026_12_04_v3.txt, which asks for targets 1 and 2 of section 5 of D/ZCodeComparableTailTarget2026_12_04_v1.md.
+
+Answer each, quoting file and line.
+ 1. Does each theorem state its target at the scope the paid theorem supports, with nothing dropped and nothing stronger claimed? Compare each conclusion clause with the paid theorem's conclusion: `normalized_tail_third_handover` in D/TailThirdHandoverV2.lean and `second_window_forced_three_handovers` in D/ZCodeTailKAnchorAfterDec4V3.lean.
+ 2. Is every move either an explicit IsMove premise kept as supplied, or derived through the paid criterion over ACTIVE readers only (contract rule 8)? Is any move selected from an opening identity?
+ 3. The seven comparable guards are hypotheses the proofs do not use. Is that disclosed in the header, and does it make any statement look narrower or wider than it is?
+ 4. `canonical_three_edges`: is each use of `isMove_unique` and `cascadeSeq_isMove` at the lemma's exact hypotheses?
+ 5. Banned shapes (contract rules 7, 9 and 13): show your searches and say what they returned.
+ 6. Declarations against print lines: is every theorem and private helper printed, with axioms within {propext, Classical.choice, Quot.sound}?
+
+The first line of your review is exactly one of: APPROVE-EXACT-SCOPE, APPROVE-WITH-NOTES, REJECT. Then a findings table: id, file:line, severity (BLOCK, MAJOR, MINOR), verbatim quote, why. Then the hashes you reviewed, from `shasum -a 256`.
+Write the review to D/ZCodeReviewCanonicalHandoversV4_2026_12_04_v1.md and nothing else. FINAL means delivered, not accepted.

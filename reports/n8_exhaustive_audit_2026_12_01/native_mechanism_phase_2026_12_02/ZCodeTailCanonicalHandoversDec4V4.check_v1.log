@@ -1,0 +1,9 @@
+'_private.ZCodeTailCanonicalHandoversDec4V4.0.N8Review.ZCodeTailCanonicalHandoversDec4V1.canonical_three_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailCanonicalHandoversDec4V1.canonical_initial_three_handovers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailCanonicalHandoversDec4V1.canonical_anchor_three_handovers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

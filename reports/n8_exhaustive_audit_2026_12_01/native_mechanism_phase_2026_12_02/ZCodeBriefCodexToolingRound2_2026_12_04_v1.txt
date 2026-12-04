@@ -1,0 +1,21 @@
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.
+BRIEF — codex — tooling, round 2: evaluator manifest rules, a pre-flight lint, a runner's exit status — 2026-12-04 v1
+
+First read in full: D/ZCodeWorkerContract2026_12_04_v2.txt. Paths are relative to /Users/trentpalelei/Desktop/Math Ex. D = reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02. R = reports/n8_exhaustive_audit_2026_12_01.
+This is a tooling task with no mathematics and no Lean proof content. Contract rules 3 and 4 hold: no lean, lake, checker script or language server; no generator or certifier run; nothing written outside your task directory.
+
+Your round-1 directory is a read-only input now: D/zcode_scratch_codex_tools_2026_12_04/ (your delivery TOOLING_DELIVERY_2026_12_04_v1.txt, the evaluator, the runners and their results). Your task directory, which you create: D/zcode_scratch_codex_tools2_2026_12_04/
+The root re-ran round 1 on 2026-12-04. `run_verdict_fixtures_2026_12_04_v1.py`: 19 of 19 matched. The three consistency cases matched when the directory was copied elsewhere and run from there.
+
+ROUND-2 DELIVERABLES
+ 1. Evaluator v2, `zcode_verdict_eval_2026_12_04_v2.py`, with two manifest kinds named in the manifest JSON.
+    Kind "module": the declarations of the file itself, in every declaration form that can be printed (theorem, lemma, def, noncomputable def, abbrev, instance), private ones marked. A print of a name declared in the file is expected, whatever its form.
+    Kind "common_import": a file with no declarations of its own. The manifest lists the imported names the file prints, each with its source module. A printed name outside the list is FAIL.
+    Every other verdict rule as in round 1. The round-1 fixtures must still match under v2; say so with the runner's output.
+ 2. A replay under v2 over every *.check_v1.json in D, with the manifest kind taken from the file: a file whose only non-comment content is import lines and print commands is kind "common_import". Output the disagreement table against the root runner's recorded status (R/ZCODE_ROOT_CHECK_*.json), as in round 1. Read-only on D and R.
+ 3. A pre-flight lint, `zcode_preflight_lint_2026_12_04_v1.py`. Over a Lean source, it reports every line that begins with the Lean import keyword and is not an import of a module that exists as D/<name>.lean or LonelyRunnerFresh/Fresh/<name>.lean. Reason: the canonical checker D/check_native_module_v1.py reads every such line as an import. On 2026-12-04 a header comment line that began with that word aborted two checks before compiling; the runner records R/ZCODE_ROOT_CHECK_CANON_V2_w1.json and R/ZCODE_ROOT_CHECK_CANON_V3_w1.json hold the tracebacks, which end with
+    FileNotFoundError: [Errno 2] No such file or directory: '.../native_mechanism_phase_2026_12_02/this.check_v1.json'
+    Run the lint over every *.lean in D and list the hits. It does not modify the canonical checker or any other existing file.
+ 4. The exit status of `run_consistency_fixtures_2026_12_04_v1.py`. In the root's re-run all three cases matched and the process still exited 1. Find the cause. In a v2 of that runner, the exit status is 0 exactly when every case matches; show it.
+
+FINAL as in round 1: the file list; the fixture and replay tables with expected against actual; the lint hits; anything not delivered marked PARTIAL with what is missing (contract rule 10).
