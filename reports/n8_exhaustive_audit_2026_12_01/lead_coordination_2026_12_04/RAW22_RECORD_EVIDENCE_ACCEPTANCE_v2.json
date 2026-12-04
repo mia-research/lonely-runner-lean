@@ -1,0 +1,25 @@
+{
+  "status": "accepted_bounded_raw_record_evidence",
+  "ARW_item": 1,
+  "proof_frontier": "IntegratedNativeResultsV46_unchanged",
+  "source_files": {
+    "RAW22_NATIVE_EXCEPTION_VALIDATION_v2.txt": "f7decab842a24544e52cd80581d1cc2cf8c479b6f728d47a2e9793616db40c82",
+    "RAW22_NATIVE_EXCEPTION_VALIDATION_v2.json": "2ac6d9816703509cd7bc63977cc872af5b90c7edc421652ae025827f348fd619",
+    "RAW22_NATIVE_EXCEPTION_VALIDATION_v1.txt": "69408839a20919eb33fa7099959f1bb0fb0f5ca67278dcfb9f89b84149d0d041",
+    "RAW22_NATIVE_EXCEPTION_VALIDATION_v1.json": "a42a5b0f00edb78387eec53a2ac0defb6e3c05cd0f4c041705afa26285c8c340",
+    "verifier_repair_v3/verifier_v3.py": "ba0df2984b688e4a4e836a6d1948c4742abf12ea8eadfdafd5404b28048c6a47"
+  },
+  "claims": [
+    "22 archived rows bind to their exact original primary indices/tuples",
+    "all22 archived traces and first window minima validate under independent exact predicates",
+    "all22 R0 length misses confirmed at their actual inputs",
+    "20 initial fixed points and2distinct forced continuation chains identified",
+    "concrete complete-grid references identified; p19/coreA needs two reading changes"
+  ],
+  "limits": [
+    "does not establish these22exhaust allR0misses in the wholebox",
+    "does not prove universal comparable-tail or G1/G2 closure",
+    "grid reference and continuous-family derivations are source work; Lean/physical consumer joins still need their actual checks"
+  ],
+  "note": "v2 also hash-binds the prior identity/trace receipt consumed by the v2 R0 comparison supplement."
+}

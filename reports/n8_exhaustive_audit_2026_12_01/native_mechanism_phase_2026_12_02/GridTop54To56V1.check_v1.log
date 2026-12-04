@@ -1,0 +1,447 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:28:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.decidableEq', which is 'noncomputable'
+'N8Review.GridTop54To56.gridTopOffset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopSpeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopReadings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopIndex54' depends on axioms: [propext]
+'N8Review.GridTop54To56.gridTopOffset_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:54:43: error: linarith failed to find a contradiction
+case «1».h
+q : ℝ
+hq : 54 ≤ q
+a✝ :
+  Fin.cases 0
+      (fun j =>
+        match ↑j with
+        | 0 => 1
+        | 1 => 3
+        | 2 => 4
+        | 3 => 5
+        | 4 => 7
+        | 5 => 18
+        | 6 => q
+        | x => 0)
+      1 <
+    0
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:54:43: error: linarith failed to find a contradiction
+case «2».h
+q : ℝ
+hq : 54 ≤ q
+a✝ :
+  Fin.cases 0
+      (fun j =>
+        match ↑j with
+        | 0 => 1
+        | 1 => 3
+        | 2 => 4
+        | 3 => 5
+        | 4 => 7
+        | 5 => 18
+        | 6 => q
+        | x => 0)
+      2 <
+    0
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:54:43: error: linarith failed to find a contradiction
+case «3».h
+q : ℝ
+hq : 54 ≤ q
+a✝ :
+  Fin.cases 0
+      (fun j =>
+        match ↑j with
+        | 0 => 1
+        | 1 => 3
+        | 2 => 4
+        | 3 => 5
+        | 4 => 7
+        | 5 => 18
+        | 6 => q
+        | x => 0)
+      3 <
+    0
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:54:43: error: linarith failed to find a contradiction
+case «4».h
+q : ℝ
+hq : 54 ≤ q
+a✝ :
+  Fin.cases 0
+      (fun j =>
+        match ↑j with
+        | 0 => 1
+        | 1 => 3
+        | 2 => 4
+        | 3 => 5
+        | 4 => 7
+        | 5 => 18
+        | 6 => q
+        | x => 0)
+      4 <
+    0
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:54:43: error: linarith failed to find a contradiction
+case «5».h
+q : ℝ
+hq : 54 ≤ q
+a✝ :
+  Fin.cases 0
+      (fun j =>
+        match ↑j with
+        | 0 => 1
+        | 1 => 3
+        | 2 => 4
+        | 3 => 5
+        | 4 => 7
+        | 5 => 18
+        | 6 => q
+        | x => 0)
+      5 <
+    0
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:54:43: error: linarith failed to find a contradiction
+case «6».h
+q : ℝ
+hq : 54 ≤ q
+a✝ :
+  Fin.cases 0
+      (fun j =>
+        match ↑j with
+        | 0 => 1
+        | 1 => 3
+        | 2 => 4
+        | 3 => 5
+        | 4 => 7
+        | 5 => 18
+        | 6 => q
+        | x => 0)
+      6 <
+    0
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:54:43: error: linarith failed to find a contradiction
+case «7».h
+q : ℝ
+hq : 54 ≤ q
+a✝ :
+  Fin.cases 0
+      (fun j =>
+        match ↑j with
+        | 0 => 1
+        | 1 => 3
+        | 2 => 4
+        | 3 => 5
+        | 4 => 7
+        | 5 => 18
+        | 6 => q
+        | x => 0)
+      7 <
+    0
+⊢ False
+failed
+'N8Review.GridTop54To56.gridTopOffset_nonneg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:61:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:58:8: error: (kernel) declaration has metavariables 'N8Review.GridTop54To56.gridTopOffset_injective'
+'N8Review.GridTop54To56.gridTopOffset_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ gridTopOffset_injective]
+'N8Review.GridTop54To56.gridTopArrangement' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound,
+ gridTopOffset_injective]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:82:27: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.18 = ?m.18
+but is expected to have type
+  Set.EqOn ?m.14 ?m.15 ↑?m.16
+in the application
+  Finset.image_congr rfl
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:83:8: error: No goals to be solved
+'N8Review.GridTop54To56.gridTopDisparities' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:97:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  disparitySet (gridTopSpeed ?m.14 q) 0
+in the target expression
+  IsDmin (gridTopSpeed a q) 0 1
+
+a q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+⊢ IsDmin (gridTopSpeed a q) 0 1
+'N8Review.GridTop54To56.gridTopDmin' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:122:34: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:120:8: error: (kernel) declaration has metavariables 'N8Review.GridTop54To56.gridTop54CompleteResidues'
+'N8Review.GridTop54To56.gridTop54CompleteResidues' depends on axioms: [propext, gridTop54CompleteResidues]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:128:84: error: unsolved goals
+case «1»
+a : ℝ
+ha : 0 < a
+⊢ Fin.cases 0
+      (fun j =>
+        match ↑j with
+        | 0 => 1
+        | 1 => 3
+        | 2 => 4
+        | 3 => 5
+        | 4 => 7
+        | 5 => 18
+        | 6 => 54
+        | x => 0)
+      1 =
+    ↑(Fin.cases 0
+        (fun j =>
+          match ↑j with
+          | 0 => 1
+          | 1 => 3
+          | 2 => 4
+          | 3 => 5
+          | 4 => 7
+          | 5 => 18
+          | 6 => 54
+          | x => 0)
+        1)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:132:2: error: Type mismatch
+  gridGlobalIsolation (gridTopSpeed a 54) 1 a gridTopIndex54
+    (Mathlib.Meta.NormNum.isNat_lt_true (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero)
+      (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_one) (Eq.refl false))
+    gridTop54CompleteResidues hgrid 1
+    (Tactic.NormNum.isInt_isCoprime
+      (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.isNat_ofNat ℤ (Eq.refl 1)))
+      (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.isNat_ofNat ℤ (Eq.refl 8)))
+      (Int.isCoprime_iff_gcd_eq_one.mpr
+        (Tactic.NormNum.int_gcd_helper (Int.natAbs_natCast 1) (Int.natAbs_natCast 8) (Nat.gcd_one_left 8))))
+has type
+  GloballyIsolatedAt (gridTopSpeed a 54) (↑1 / (8 * 1))
+but is expected to have type
+  GloballyIsolatedAt (gridTopSpeed a 54) (1 / 8)
+'N8Review.GridTop54To56.gridTop54GlobalIsolation' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_clear_start_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_clear_start_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:162:10: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+case h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 55
+⊢ (∀ d ∈ gridTopReadings q, ¬InWay d (1 / 8)) ∧ 1 / 8 = 1 / 8
+'N8Review.GridTop54To56.gridTop_start_fixed' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:178:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'
+'N8Review.GridTop54To56.gridTopB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopB_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:189:48: warning: unused variable `hqhi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.GridTop54To56.gridTopB_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:203:32: error: linarith failed to find a contradiction
+case «1».h1.h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨1, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨1, ⋯⟩ ≠ 5
+a✝ : gridTopOffset q ((fun i => i) ⟨1, ⋯⟩) * gridTopB q < ↑0 + 1 / 8
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:203:32: error: linarith failed to find a contradiction
+case «1».h2.h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨1, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨1, ⋯⟩ ≠ 5
+a✝ : ↑0 + 7 / 8 < gridTopOffset q ((fun i => i) ⟨1, ⋯⟩) * gridTopB q
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:204:32: error: linarith failed to find a contradiction
+case «2».h1.h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨2, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨2, ⋯⟩ ≠ 5
+a✝ : gridTopOffset q ((fun i => i) ⟨2, ⋯⟩) * gridTopB q < ↑0 + 1 / 8
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:204:32: error: linarith failed to find a contradiction
+case «2».h2.h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨2, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨2, ⋯⟩ ≠ 5
+a✝ : ↑0 + 7 / 8 < gridTopOffset q ((fun i => i) ⟨2, ⋯⟩) * gridTopB q
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:205:32: error: linarith failed to find a contradiction
+case «3».h1.h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨3, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨3, ⋯⟩ ≠ 5
+a✝ : gridTopOffset q ((fun i => i) ⟨3, ⋯⟩) * gridTopB q < ↑0 + 1 / 8
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:205:32: error: linarith failed to find a contradiction
+case «3».h2.h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨3, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨3, ⋯⟩ ≠ 5
+a✝ : ↑0 + 7 / 8 < gridTopOffset q ((fun i => i) ⟨3, ⋯⟩) * gridTopB q
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:206:32: error: linarith failed to find a contradiction
+case «4».h1.h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨4, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨4, ⋯⟩ ≠ 5
+a✝ : gridTopOffset q ((fun i => i) ⟨4, ⋯⟩) * gridTopB q < ↑0 + 1 / 8
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:206:32: error: linarith failed to find a contradiction
+case «4».h2.h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨4, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨4, ⋯⟩ ≠ 5
+a✝ : ↑0 + 7 / 8 < gridTopOffset q ((fun i => i) ⟨4, ⋯⟩) * gridTopB q
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:208:32: error: linarith failed to find a contradiction
+case «6».h1.h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨6, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨6, ⋯⟩ ≠ 5
+a✝ : gridTopOffset q ((fun i => i) ⟨6, ⋯⟩) * gridTopB q < ↑2 + 1 / 8
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:208:32: error: linarith failed to find a contradiction
+case «6».h2.h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨6, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨6, ⋯⟩ ≠ 5
+a✝ : ↑2 + 7 / 8 < gridTopOffset q ((fun i => i) ⟨6, ⋯⟩) * gridTopB q
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:212:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  gridTopOffset q 7
+in the target expression
+  1 / 8 ≤ distInt (gridTopOffset q ((fun i => i) ⟨7, ⋯⟩) * gridTopB q)
+
+case «7»
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨7, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨7, ⋯⟩ ≠ 5
+hqB : q * gridTopB q = 57 / 8
+⊢ 1 / 8 ≤ distInt (gridTopOffset q ((fun i => i) ⟨7, ⋯⟩) * gridTopB q)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V1.lean:212:8: error: maximum number of errors (100; from option `maxErrors`) reached, exiting

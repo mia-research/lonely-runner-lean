@@ -1,0 +1,23 @@
+Rules: 1, 5, 7, 8, 9, 13, 15, 16, 18, 22.
+
+# GridTop54To56 V1 — bounded source review
+
+Source hashes:
+- `GridTop54To56V1.lean`: `6932611268199ec2d0840e54e9560cb89176f28afaac5761f2e7942a160992bb`
+- `GridTop54To56_SCOPE_v1.txt`: `1ec70fa3eed1f1bb51ca995e5f788b04f4ba106bb08e950d9257da7d888c1a26`
+
+## Scope that is mathematically supported
+
+The definitions at Lean lines 14–29 parameterize the physical speeds `a+(0,1,3,4,5,7,18,q)` and their nonzero disparity set. For `a>0` and `54≤q≤56`, the offsets are nonnegative and pairwise distinct (53–76), so speeds are positive and pairwise distinct; the disparity-set equality and `d_min=1` follow at 79–118. This is the subject-zero physical family only.
+
+The cascade split is exact at `q=55`: the top reader phase at `t=1/8` is `q/8`; it is clear through q=55, including equality distance `1/8`, and active for q>55. Lines 150–176 prove the fixed branch. In the moving branch, q is the unique active reader and forces `B=57/(8q)` (217–280); at B, 7 is active, opens at `9/56`, and all other readings including q are clear there (196–215, 288–310). At `C=9/56`, 18 is active with opening `25/144`; q is clear for `q≤497/9`, and active above that threshold but its opening `73/(8q)` is strictly earlier than `25/144` (312–401). These are the exact max comparisons required by `IsMove`, not merely candidate endpoints. The endpoint is fixed at `25/144` (405–445), and the assembled application gives all four actual edges including the fixed step for q>55 (520–564). No arbitrary tie case is silently collapsed; the maximum is 18, with q’s opening strictly earlier whenever q is active at C.
+
+`gridTopPhysicalStartIsolation` applies only q≤55; `gridTopPhysicalEndIsolation` and positive-time `Isolation` apply throughout [54,56] (481–499). q=54 supplies a checked complete residue grid and `GloballyIsolatedAt` at t=1/8 (120–135), matching the earlier concrete grid reference. The end witness gives normalized R=8t=25/18 in the saved first window. Under `ComparableTailFirstMovesV1.lean` lines 14–16 this is a `SavedBandClearPoint`, so this slice does not satisfy the noBand premise. The scope note is accurate that this is a consumer-domain exclusion, not tail closure.
+
+## Defect blocking source acceptance
+
+There is a false interval application in `gridTop_clear_C_except18`, line 322. At i=7 the specialized offset is 54, and the product is `54*(9/56)=243/28`, which lies in `[8+1/8, 8+7/8]`, not `[1/8,7/8]`. `clear_of_window 0` therefore cannot establish the goal (indeed its upper premise is false); the applicable window index is 8. This lemma feeds the q-reader clearance case in `gridTop_C_step` lines 389–400. The underlying clearance claim is true, but this proof term is invalid as written. Separately, the root reports the V1 compiler run failed before line 212 with up to 100 errors (including Fin.cases reduction, noncomputable, IsMove conjunction, and IsDmin unfolding issues). Thus no accepted module exists for this slice. I did not run a compiler or audit the replacement proof syntax.
+
+## Unpaid joins
+
+This does not establish isolation for other subjects, other speed families, or every physical arrangement; does not derive entry into this q-slice; and does not prove a universal forced-displacement, global move bound, or n=8 result. The broader tail and full AP/grid G1/G2 goal and all four work items remain open. Review is limited to this source slice; no ledger or proof file was changed.

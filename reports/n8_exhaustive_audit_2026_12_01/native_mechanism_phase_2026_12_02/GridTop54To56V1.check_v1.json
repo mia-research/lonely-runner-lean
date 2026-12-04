@@ -1,0 +1,103 @@
+{
+  "exit_code": 1,
+  "elapsed_seconds": 72.61454112495994,
+  "source_sha256": "6932611268199ec2d0840e54e9560cb89176f28afaac5761f2e7942a160992bb",
+  "output_sha256": null,
+  "log_sha256": "3c5ddce518d6ff2cb7ee29fb07d6c15ac30ba7cf62180e74c5e9841666c1a4ea",
+  "axiom_rows": [
+    [
+      "N8Review.GridTop54To56.gridTopOffset",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.GridTop54To56.gridTopSpeed",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.GridTop54To56.gridTopReadings",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.GridTop54To56.gridTopIndex54",
+      "propext"
+    ],
+    [
+      "N8Review.GridTop54To56.gridTopOffset_zero",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.GridTop54To56.gridTopOffset_nonneg",
+      "propext, sorryAx, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.GridTop54To56.gridTopOffset_injective",
+      "propext,\n Classical.choice,\n Quot.sound,\n gridTopOffset_injective"
+    ],
+    [
+      "N8Review.GridTop54To56.gridTopArrangement",
+      "propext,\n sorryAx,\n Classical.choice,\n Quot.sound,\n gridTopOffset_injective"
+    ],
+    [
+      "N8Review.GridTop54To56.gridTopDisparities",
+      "propext, sorryAx, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.GridTop54To56.gridTopDmin",
+      "propext, sorryAx, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.GridTop54To56.gridTop54CompleteResidues",
+      "propext, gridTop54CompleteResidues"
+    ],
+    [
+      "N8Review.GridTop54To56.gridTop54GlobalIsolation",
+      "propext, sorryAx, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.GridTop54To56.gridTop_clear_start_prefix",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.GridTop54To56.gridTop_clear_start_q",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.GridTop54To56.gridTop_start_fixed",
+      "propext, sorryAx, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.GridTop54To56.gridTopB",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.GridTop54To56.gridTopB_lower",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.GridTop54To56.gridTopB_upper",
+      "propext, Classical.choice, Quot.sound"
+    ]
+  ],
+  "canonical_dependencies": {
+    "Fresh.Framework": {
+      "source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "output_sha256": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf"
+    },
+    "Fresh.Cascade": {
+      "source_sha256": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+      "output_sha256": "465b6a9f2bfe3afee9aaa999eec51357b3c279b8b43eeea0daf6419640100435"
+    },
+    "Fresh.Localisation": {
+      "source_sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "output_sha256": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0"
+    },
+    "Fresh.Grid": {
+      "source_sha256": "e3f71619f3414782e6634b9a6887fa2170d9b71120776d416fbc4008f5673ddb",
+      "output_sha256": "dad79351766ef2136d9f5f2c1e991e693fcb44bdcc930263452efbd82394cf3b"
+    }
+  },
+  "report_dependencies": {},
+  "compiler_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+  "canonical_manifest_unchanged": true,
+  "trust_boundary": "Checked local sources/output hashes; external pinned package/toolchain artifacts trusted."
+}

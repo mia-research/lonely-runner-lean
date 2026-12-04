@@ -1,0 +1,44 @@
+Rules: 1,6,7,8,9,13,15,18,22.
+
+# Grid 54 to 56: source-level application candidate v2
+
+**Status: source-only candidate for independent review; not an accepted theorem.** Exact rational hand derivation only. No source theorem, experiment, trajectory, Lean build, or compiler was run. This is a single-subject application of existing deformation laws, not a new generic law.
+
+## Family and paid grid reference
+
+Let `P={1,3,4,5,7,18}` and `D=P∪{q}`, with `54≤q≤56`. Take physical speeds `{a}∪{a+d : d∈D}`, subject speed `a>0`. All are positive and pairwise distinct; the subject's seven absolute physical differences are exactly `D`, so `d_min=1` and the cascade starts at `t=1/8`. Write `R=8t` to report phases and openings.
+
+At `q=54`, the eight speed indices are `0,1,3,4,5,7,18,54`, whose residues modulo 8 are all distinct. They form a complete-residue index map; `Grid.gridGlobalIsolation` (`Fresh/Grid.lean:348`) with grid step 1 and grid-time numerator 1 gives global isolation at `t=1/8`. This is the paid complete-residue grid anchor, not an unpaid reference. For `q>54`, only the subject-a cascade is analyzed here; the other subjects' post-deformation isolation is outside this case.
+
+## Exact phase faces (all seven readings)
+
+A reading `d` is clear when `dR mod 8∈[1,7]` and is in the way when its phase is strictly within `1/8` of an integer. Endpoints are clear because `InWay` is strict.
+
+| State | d=1 | d=3 | d=4 | d=5 | d=7 | d=18 | d=q |
+|---|---|---|---|---|---|---|---|
+| `R=1` | clear, residue 1 | clear, 3 | clear, 4 | clear, 5 | clear, 7 | clear, residue 2 | clear for `54≤q≤55`; active for `55<q≤56` |
+| `B=57/q`, `55<q≤56` | clear, `B∈[57/56,57/55)` | clear, `3B∈[171/56,171/55)` | clear, `4B∈[57/14,228/55)` | clear, `5B∈[285/56,57/11)` | active, `7B∈[57/8,399/55)⊂(7,9)` | clear, `18B∈[513/28,1026/55)⊂[17,23]` | clear boundary, `qB=57` |
+| `R=9/7` | clear, `9/7` | clear, `27/7` | clear, `36/7` | clear, `45/7` | clear boundary, `7R=9` | active, `18R=162/7∈(23,25)` | clear for `q≤497/9`; active for `q>497/9`, since `qR∈[486/7,504/7]` |
+| `R=25/18` | clear, `25/18` | clear, `25/6` | clear, `50/9` | clear, `125/18` | clear, `175/18=8+31/18` | clear boundary, `25` | clear: `qR∈[75,700/9]`, hence `qR−72∈[3,52/9]⊂[1,7]` |
+
+For the prefix P, the `d=7` way interval is `(1,9/7)` and the `d=18` way interval is `(23/18,25/18)`. They overlap since `23/18<9/7`; hence P is in the way at every `1<R<25/18`, while it is clear at both endpoints.
+
+## Candidate result and actual cascade chain
+
+The endpoint `R=1` is clear for q through 55 (q-residue in [6,7]); for `55<q≤56`, q is active. Reading 1 is active at every `0<R<1`, so there is no earlier clear point. Since P has no clear point on `(1,25/18)`, the first clear point for the inserted family is `1` when `q≤55`, and `25/18` when `q>55`.
+
+Use `S_P(R)=8·step(P,R/8)` and `S_D(R)=8·step(insert q P,R/8)`. Substituting physical time `t=R/8` into the paid `insert_step` law and multiplying by 8 gives `S_D(R)=max(S_P(R),L_q(R))`; this is only a coordinate rewrite of that law. Define its R-scaled label opening
+`L_q(R)=(8·label(qR/8)+1)/q`, where `label(x)=ceil(x−7/8)` (`NativeEntryLabels.label`) and `FastestCaptureRetention.opening(s,K)=(K+1/8)/s`. This is the scaled `labelledOpening` from `NativeOneReaderDeformation`; it is not `nextOpening` for a clear reader. The source theorem `clear_opening_le` says its label opening is at most the current instant when the reader is clear. In contrast, `nextOpening` is the actual next-opening formula; at q=55,R=1 it is `57/55>1`, while `L_q(1)=49/55<1`. Never call a clear reader's label null.
+
+- If `54≤q≤55`, `step_P(1)=1`; `label(q/8)=6`, so `L_q(1)=49/q<1`. By `insert_step`, the inserted cascade fixes at R=1. The closed q=55 face is clear.
+- If `55<q≤56`, `label(q/8)=7` at R=1, so `L_q(1)=57/q>1` and the first move is `B=57/q`. At B, `label(qB/8)=7` and `L_q(B)=57/q=B`; `clear_opening_le` applies with equality. The only active prefix reader is 7; `label(7B/8)=1`, and its actual and labelled opening is `9/7`. Thus `insert_step` gives `B→9/7`.
+- At R=9/7, P's only active reader is 18, with opening `25/18`. For `q≤497/9`, q is clear with `label(9q/56)=8` and `L_q=65/q≤65/54<9/7`. At the closed boundary q=`497/9`, `qR=71` and q remains clear. For `q>497/9`, q is active with `label(9q/56)=9` and `L_q=73/q<25/18`: indeed `q>497/9>1314/25`. Thus `insert_step` gives `9/7→25/18` on both sides of the face.
+- At `25/18`, every reading is clear, so the cascade fixes there. This exact chain is `1→57/q→9/7→25/18` for `55<q≤56`; at q=56 the terminal phase bound is closed. It is a family-specific chain, not a universal move budget.
+
+## Proposed lemma signature (not executable)
+
+For `v : Fin 8→ℝ`, subject `k`, and `a,q : ℝ`, assume `IsArrangement v`, `v k=a`, `a>0`, `54≤q≤56`, every other speed exceeds `a`, and `disparitySet v k = {1,3,4,5,7,18,q}`. Let `T₀=1/8`, `Tₙ₊₁=step (disparitySet v k) Tₙ`. Candidate conclusion:
+
+`(q≤55 ∧ T₁=1/8) ∨ (55<q≤56 ∧ T₁=57/(8q) ∧ T₂=9/56 ∧ T₃=25/144 ∧ T₄=25/144)`.
+
+For each q, take the q=54 arrangement as v and the q arrangement as w, keeping the other seven speeds fixed while changing the runner at offset q. `NativeOneReaderDeformation.physical_deformation_step` (`Fresh/NativeOneReaderDeformation.lean:179–182`) applies with `hw : IsArrangement w`, `a≠k`, and `∀i≠a, w i=v i`; the six frozen disparity readings are P. `insert_step` (`:64–65`) is its finite-reading instance. `physical_deformation_move_iff` (`:184–190`) applies at a supplied target B when `(label(reading w k a*U)+1/8)≤reading w k a*B`; it does not assert that a target is visited. `clear_opening_le` (`:14–16`) handles clear readers, including equality at the B face. The exact source definitions are `NativeEntryLabels.label` (`Fresh/NativeEntryLabels.lean:10`), `FastestCaptureRetention.opening` (`Fresh/FastestCaptureRetention.lean:9`), and `labelledOpening` (`Fresh/NativeOneReaderDeformation.lean:11–15`). This physical join keeps all runners moving and all original speeds positive/distinct. It proves neither the other subjects after deformation, global isolation away from q=54, the comparable-tail survivor, nor the four-item n=8 completion. The candidate remains source-only and unchecked in Lean.

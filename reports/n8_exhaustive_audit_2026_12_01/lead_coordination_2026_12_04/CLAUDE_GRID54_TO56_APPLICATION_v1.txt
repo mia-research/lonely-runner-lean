@@ -1,0 +1,87 @@
+Rules: 1,6,7,8,9,13,15,18,22 checked. This is a source-only hand derivation with nothing run, so it is `[DERIVED — by hand, not machine-checked]`. The rules-auditor gate for this reply is owed, and I did not run it.
+
+**Setup.** Write P = {1,3,4,5,7,18} and R = 8t. A reader d is clear at R iff dR mod 8 ∈ [1,7]. It is active iff dR ∈ (8k−1, 8k+1), and then it stays active until dR = 8k+1.
+
+**Phase faces of P.** These are the clear intervals in R:
+
+| d | clear set |
+|---|---|
+| 1 | [1,7]; active on (0,1) |
+| 3 | [1/3,7/3] |
+| 4 | [1/4,7/4] |
+| 5 | [1/5,7/5] |
+| 7 | active on (1,9/7); clear on [9/7,15/7] |
+| 18 | clear on [17/18,23/18]; active on (23/18,25/18); clear on [25/18,31/18] |
+
+Since 23/18 < 9/7 (161/126 < 162/126), the two active windows overlap. So P is active on all of (1,25/18) and clear at R=1 and R=25/18.
+
+**Lemma A (first landing, all q ∈ [54,56]).**
+- For q ∈ [54,55], R* = 1.
+- For q ∈ (55,56], R* = 25/18.
+
+Proof:
+1. Reader 1 is active on (0,1), so there is no clear point below 1.
+2. Clear(P ∪ {q}) ⊆ Clear(P). On [1,25/18] that leaves only R = 1 and R = 25/18.
+3. At R = 1 the top reader has qR = q. It is active iff q ∈ (55,57), which for q ≤ 56 means q > 55. At q = 55 it is a tie, so inactive, and R = 1 is clear. The other windows (k=6, k=8) are not met by q ∈ [54,56].
+4. At R = 25/18, qR ∈ [75, 77.78], so qR mod 8 ∈ [3, 5.78] ⊂ [1,7]. This is clear. Exactly, 25/18 is clear for q ∈ [1314/25, 1422/25] (qR ∈ [73,79]).
+
+The step-chain argument gives the same result. Each step(R) is a lower bound on the next clear point, because the maximising reader stays active on [R, its opening). A chain ending in a clear point is therefore the first landing. ∎
+
+The physical time is t* = 1/8 for q ≤ 55 and t* = 25/144 for q > 55.
+
+**Chain for 55 < q ≤ 56, entry by entry.** The prefix step is step_P and the label is the labelled opening of q.
+
+1. **R = 1.**
+   - step_P(1) = 1 (fixed), since P is clear there.
+   - q is active with dR = q ∈ (55,56], so k = ceil((q−1)/8) = 7 and the label is 57/q ∈ [57/56, 57/55).
+   - max = 57/q. This is a displacing move.
+2. **R = 57/q.** Here R ∈ [57/56, 57/55) ⊂ (1, 23/18].
+   - Readers 1,3,4,5 are clear. Reader 18 is clear because R ≤ 23/18.
+   - Reader 7 has 7R = 399/q ∈ [7.125, 7.26), which is active, with opening 9/7. This does not depend on q.
+   - Reader q has qR = 57 = 8·7+1, a tie, so inactive. Its label is null.
+   - step = 9/7, and the label does not contribute (unchanged move).
+3. **R = 9/7.**
+   - Reader 18 is active (18R = 162/7 ∈ (23,25)), with opening k=3, giving 25/18. All other P readers are clear. Reader 7 is a tie at 7R = 9, and reader 1 has R/8 = 9/56 > 7/56.
+   - Reader q has qR = 9q/7 ∈ (70.71, 72]. It is active iff 9q/7 > 71, that is q > 497/9. Then its opening is 73/q (since (9q/7−1)/8 ∈ (8.75, 8.875], k = 9).
+   - 73/q < 25/18 iff q > 1314/25. Since 497/9 > 1314/25 (12425 > 11826), the label is below 25/18 and does not displace. Over (497/9, 56] it lies in [73/56, 657/497), and 657·18 = 11826 < 25·497 = 12425.
+   - step = 25/18 in both sub-cases.
+4. **R = 25/18.** Fixed, by Lemma A step 4.
+
+**Ties.** The strict inequality (dist < 1/8) makes each of these inactive:
+- q = 55 at R = 1.
+- q = 497/9 at R = 9/7. The set of active readers changes here from {18} to {18,q}, but max = 25/18 on both sides, so the move is unaffected.
+- qR = 57 at R = 57/q, for all q.
+- Reader 1 at R = 1.
+- Reader 7 at R = 1 and R = 9/7.
+- Reader 18 at R = 23/18 and R = 25/18.
+
+Counting any of these as active would change no max. All values are positive, and q > 0 in every opening denominator.
+
+**Uniform instant.** R = 25/18 is clear for every q ∈ [1314/25, 1422/25] ⊃ [54,56]. So subject a is lonely at t = 25/144 along the whole path from the grid reference q = 54 to the study tuple q = 56. The first landing jumps from 1 to 25/18 at q = 55⁺.
+
+**Scope separation.**
+- At q = 54 the subject-a landing is R = 1 (t = 1/8), not 25/18.
+- At q = 56 the landing is 25/18, which matches the study trace.
+- Neither value is global isolation. The complete residue set {0,…,7} at q = 54 requires every subject to be isolated. This derivation covers only the subject at speed a, whose readings are all positive. The other seven subjects have different reading sets, including negative differences, and are unpaid.
+
+**Reuse.**
+- `OneMoverAll.s1_all_landing` does not apply. The reference (1,3,4,5,7,18,54) is not the physical AP c+i with one speed moved.
+- `NativeOneReaderDeformation.insert_step` applies directly, with ds = P and s = q: step(insert q P) U = max(step P U, labelled q U).
+- The face rules give the following instances at U = 1, 57/q, 9/7, 25/18:
+  - fixed prefix at 1 and 25/18;
+  - displacing_move at 1;
+  - unchanged_move_iff at 57/q and 9/7, with the condition label ≤ step_P. The label is null at 57/q and at 9/7 for q ≤ 497/9, and 73/q < 25/18 at 9/7 for q > 497/9.
+
+**Proposed lemma signatures (not executable).**
+- `P_active_face : ∀ R, 1<R → R<25/18 → ∃ d ∈ P, Active d R`, with `Clear_P 1` and `Clear_P (25/18)`.
+- `q_clear_one : 54≤q → q≤56 → (Clear q 1 ↔ q≤55)`.
+- `q_clear_2518 : 1314/25≤q → q≤1422/25 → Clear q (25/18)`.
+- `first_landing_family : 54≤q → q≤56 → FirstClear (insert q P) (if q≤55 then 1 else 25/18)`.
+- `trace_chain : 55<q → q≤56 → step (insert q P) 1 = 57/q ∧ step (insert q P) (57/q) = 9/7 ∧ step (insert q P) (9/7) = 25/18`.
+
+The derivation uses only the paid generic laws, the phase faces, and the 18-versus-q comparison at 9/7.
+
+**Unpaid.**
+- Subjects other than a, and global isolation at either endpoint.
+- Any a-dependence beyond a > 0 (none arises, since only differences enter).
+- Any claim about survivors of the no-Band families, or a global 3-move bound. This derivation proves neither.

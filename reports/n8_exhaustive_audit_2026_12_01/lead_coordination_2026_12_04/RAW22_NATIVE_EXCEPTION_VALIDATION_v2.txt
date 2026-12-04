@@ -1,0 +1,11 @@
+Rules: 1, 8, 13, 14, 15, 18, 22.
+
+# Raw 22 R0 threshold supplement
+
+Using the accepted `verifier_v3.py` exact closed-interval helper, I recomputed each of the two five-reading cores only: `(1,3,4,5,7)` and `(1,4,5,6,7)`. For every archived `(p,q)` record I took the maximum component length of that core’s exact clear set and compared it to `2/p + 4/q`, with the R0 requirement being strict `maximum > threshold`. All 22 satisfy `maximum ≤ threshold`; there were no unexpected hits. Each maximum is `5/28` (16 components in each five-reading core). Exact thresholds and signed differences for each source index are in `RAW22_NATIVE_EXCEPTION_VALIDATION_v2.json`.
+
+The source archive SHA-256 is `da77f4ed2e61718a6abe0e782690071aafa9b416fe7d4e1045dc80b7f37707a0`; original A primary SHA-256 is `02eacec459d54c7d4ec1f061149d3a75c3d99182ae7170220d8022f07440a4b5`. Same-index tuple/denominator/readings binding for all 22 was independently checked in v1; this supplement keeps that scope and adds only the exact core threshold comparison. No population or trajectory was generated.
+
+Mechanism comparison: both exceptional `q=56,p=18` rows share the same entry: at `R=1`, 56 is the sole active reader and opens to `57/56`; then 7 opens to `9/7`. Their continuation differs because the second core contains 6. In core `(1,3,4,5,7,18)`, at `9/7` the active readers 18 and 56 have openings `25/18` and `73/56`, so 18 forces `25/18`. In core `(1,4,5,6,7,18)`, 6 is also active and opens to `3/2`, which exceeds 18’s `25/18` and 56’s `73/56`; 6 forces `3/2`. Thus the cases share the initial grid loss and first two openings but have different forced continuations. This describes these two verified records, not a universal mechanism classification.
+
+The result is only for the 22 archived records. It does not establish that they exhaust all R0 misses in the delivered box or any larger box. No Lean/proof claim is made; ARW1, the full AP/grid G1/G2 n=8 goal, and all four outstanding items remain open.

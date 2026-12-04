@@ -1,0 +1,19 @@
+Rules: 1, 8, 13, 14, 15, 18, 22.
+
+# Raw 22 miss records — bounded exact validation
+
+## Identity, minimum, and trace result
+
+I checked all 22 records in `zcode_tail_worker_v1/superseded_v2_wrong_first_target_derivation/PATTERN_Rc_misses_A_v2.json` against the original `comparable_family_study_2026_12_04/run_v1/A_tuples_v1.tsv.gz` by **same index**, then checked `h`, denominator, and normalized `g`. All 22 match. The archive SHA-256 is `da77f4ed2e61718a6abe0e782690071aafa9b416fe7d4e1045dc80b7f37707a0`; original primary SHA-256 is `02eacec459d54c7d4ec1f061149d3a75c3d99182ae7170220d8022f07440a4b5`.
+
+For each row, the exact closed-window interval helper from accepted `verifier_repair_v3/verifier_v3.py` gave a nonempty clear set whose exact first point equals both the source row’s `smallest_R` and archived `R_star`. Adapted existing trace records passed v3 `verify_trace`: all 22 outcomes are `window_landing`, with 20 zero-edge fixed records and two checked nontrivial traces. The seven indices also present in the original selected cascade file were compared directly with those records; all seven cascades/fixes agree. No cascade was generated. Per-record bindings, grid residues, and outcomes are in `RAW22_NATIVE_EXCEPTION_VALIDATION_v1.json`.
+
+## Feature groups and actual forced chains
+
+The 22 have two six-reading cores: `(1,3,4,5,7,18)` with top `q=52…59` (8 records), and `(1,4,5,6,7,18)` with `q=52…59` (8), plus corresponding `p=19`, `q=52…54` groups (3 each). At `R=1`, all six core readings are clear. For `q≠56`, the top is clear too, so 20 records fix at `R_star=1`. For either `q=56` record, the top is the sole active reader and opens at `57/56`; the first subsequent opening is reading 7 at `9/7`. The two traces then differ: core `(1,3,4,5,7,18)` has `18` and `56` active at `9/7`, and the maximum is `18→25/18`, then fixed. Core `(1,4,5,6,7,18)` also has `6` active at `9/7`; its maximum is `6→3/2`, followed by `5→9/5`, `4→9/4`, `7→17/7`, `56→137/56`, then fixed. These are two distinct checked chains; no broad mechanism law is inferred.
+
+## Concrete complete-grid references
+
+Direct residues modulo 8 give complete references for these rows. For the `p=18` first core, replace top `q` by `54`, obtaining residues `(1,3,4,5,7,2,6)`. For the `p=18` second core, replace top `q` by `51`, obtaining `(1,4,5,6,7,2,3)`. For `p=19` in the first core, a complete reference uses the two changes `19→18` and `q→54`; residues again are `(1,3,4,5,7,2,6)`. The direction is material: keeping `19` and merely changing the top cannot make a complete residue set because 19 duplicates residue 3. For `p=19` in the second core, replace top `q` by `50`, giving `(1,4,5,6,7,3,2)`. Each list is exactly residues 1 through 7, hence directly clear at `R=1` by phase distance. These are concrete reference tuples, not new cascade runs or physical-runner joins.
+
+This validates only the 22 archived raw records. It does **not** show these are all `R0` misses in the delivered box, does not address a full-box population or larger shells, and does not import or establish a Lean theorem. ARW1 remains open; the full AP/grid forced-displacement G1/G2 n=8 objective and all four outstanding work items remain open.
