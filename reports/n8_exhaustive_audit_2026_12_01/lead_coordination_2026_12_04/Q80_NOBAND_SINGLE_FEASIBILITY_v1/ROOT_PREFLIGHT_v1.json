@@ -1,0 +1,13 @@
+{
+  "script_sha256": "162eab643330f401bab951e6c97f8fb37e78e3c384d3de1ef3bb43022da43d68",
+  "source_study_sha256": "455f3abba41bb1e52e610ee1df6a22bbaa1e2a86961e29622727a80f7535c772",
+  "static_check_calls": 1,
+  "boundary_fixtures": {
+    "overlap_covers_closed_interval": true,
+    "mere_touch_does_not_cover": true,
+    "isolated_boundary_survives_touch": true,
+    "isolated_boundary_can_be_strictly_covered": true
+  },
+  "solver_query_not_yet_run": true,
+  "claim": "[PROVISIONAL: covering] boundary fixtures support only the exact interval-membership encoder"
+}

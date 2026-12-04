@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/Q80_NOBAND_SINGLE_FEASIBILITY_v1/single_feasibility_v1.py", line 150, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/Q80_NOBAND_SINGLE_FEASIBILITY_v1/single_feasibility_v1.py", line 98, in main
+    raise RuntimeError("Use the isolated Python recorded in ENVIRONMENT_v1.json")
+RuntimeError: Use the isolated Python recorded in ENVIRONMENT_v1.json

@@ -17,7 +17,7 @@
   "execution_handle": "Codex chat 01a240a8-e94a-7ec3-95a4-d12cfdfc1af6",
   "mode": "Tail-first active-chat workflow; tail-supporting parallel tasks; fallback item only at a genuine dependency bottleneck; no schedule.",
   "wakeup_mechanism": "Subagent notifications and awaited external process receipts during active chat; no scheduled wakeup or guaranteed continuation after yielding.",
-  "last_runtime_observation": "Root corrected Coding Plan health probe terminal with HTTP429; bounded lower-cost mathematical delivery and independent exact-source reviews completed. Native ZCode desktop task runtime remains unknown, not terminal by observation timeout. No new external math job dispatched.",
+  "last_runtime_observation": "One bounded Q80 fixed-core feasibility process terminalUNSAT with one solver check, no timeout and unchanged source helper; independent reviews complete. Native inventory reports ZCode running but getApp timed out after60s and reset tool kernel; no worker/task terminal state inferred. No currently running solver or Claude consultation from these deliveries.",
   "frontier": {
     "common_import": "IntegratedNativeResultsV49",
     "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV49.check_v4.json",
@@ -37,7 +37,7 @@
       "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
       "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
     },
-    "next": "Derive actual canonical/noBand full-domain forcing or valid whole-domain emptiness. Do not infer global convergence from local conjugate/first-loss transport: the reviewed guarded diagnostic escapes while the canonical cascade clears early. Do not formalize unused real-incoming interfaces or repeat generic continuous AP transport, case replays or broad sweeps. Native window restore remains optional/pending; corrected Coding Plan API probe returned429 and that route is stopped. Retain all paid V49 results and full four-item programme.",
+    "next": "Full actual pin/order/seven-strict-guard/noBand arbitrary-time forcing or valid whole-domain emptiness remains owed. Stop Q80 fixed-core feasibility at its one UNSAT result: no adjacent-core query/sweep, duplicate global consultation, unused local helper or theorem promotion. Retain V49 physical normalization/transport, all paid mechanisms and full four-item programme. Further proof work needs genuinely new full-family native input; the fixed-core diagnostic supplies no such witness. Native ZCode task/Start Plan availability remains unknown after one fresh60sAXtimeout; optional window restore question remains pending, no task reset.",
     "state": "Common49 remains checkedfrontier. Onepreviouslyuntraced E2K2record143159 explained bysame24then7mechanism, certificate-positionproxy separated, physical/gridendpointjoin supplied. Universal comparable-tail witness/residualapplicability and programmeitems2-4 remain open. No new theorem promoted.",
     "step_2_displacement_question": {
       "worker": "claude",
@@ -140,7 +140,8 @@
         "source_sha256": "3bd4729e7768d8f602e4a5db757d89867b7375eedcacd558231521e91234d842",
         "acceptance": "lead_coordination_2026_12_04/E3_P26_Q136_SOURCE_EVIDENCE_ACCEPTANCE_v1.json"
       },
-      "receipt_rules_audit": "lead_coordination_2026_12_04/ZCODE_TAIL_WORKER_RECEIPT_v3.RULES_AUDIT.txt"
+      "receipt_rules_audit": "lead_coordination_2026_12_04/ZCODE_TAIL_WORKER_RECEIPT_v3.RULES_AUDIT.txt",
+      "e1_followup": "Read-only triage found no new mechanism: old E1 continuations are already explained by first-coreV47 and second-corev2 source; the latter has6beats18at9/7 andqreturnthreshold945/17. Historical v4 generic-max-rule explanation remains insufficient, but no new E1 replay/source theorem is needed."
     },
     "second_core_native_application": {
       "source": "lead_coordination_2026_12_04/zcode_tail_worker_v2_second_core/SECOND_CORE_1_4_5_6_7_18_q_v1.md",
@@ -237,6 +238,23 @@
       "ap_components": "lead_coordination_2026_12_04/AP_INCIDENT_COMPONENT_OBSTRUCTION_v2.txt",
       "reflection_escape": "lead_coordination_2026_12_04/L/GUARDED_REFLECTION_RELAY_ESCAPE_DIAGNOSIS_v1.txt",
       "limits": "The guarded reflection family fails noBand throughout and its canonical cascade clears in zero/one move; no actual residual counterexample or universal noBand reflection obstruction."
+    },
+    "q80_fixed_core_feasibility": {
+      "state": "closed: one exact encoded QF_LRA query UNSAT; diagnostic only, not Lean/full-tail result",
+      "scope": "17<p<42, 51<q<189, q<7p; equivalent to all seven original strict guards on this fixed core",
+      "fixed_core": [
+        "1",
+        "3",
+        "4",
+        "5",
+        "7",
+        "p",
+        "q"
+      ],
+      "receipt": "lead_coordination_2026_12_04/Q80_NOBAND_SINGLE_FEASIBILITY_v1/ROOT_DISPOSITION_v1.json",
+      "result": "lead_coordination_2026_12_04/Q80_NOBAND_SINGLE_FEASIBILITY_v1/RESULT_v2.json",
+      "stop": "No adjacent-core series, broader sweep or partial-helper formalization follows.",
+      "handover": "lead_coordination_2026_12_04/LEAD_HANDOVER_Q80_FEASIBILITY_UNSAT_v2.txt"
     }
   },
   "running_run_ids": [],
@@ -271,9 +289,9 @@
       "record_snapshot": "ZCODE_CURRENT_RUN_BEFORE_ZCODE_codex_lead_handoff_2026_12_04.json"
     }
   ],
-  "generation": 32,
-  "published_at_utc": "2026-12-04T16:40:20.697019+00:00",
-  "published_by_tag": "codex_tail_route_diagnostics_v1",
+  "generation": 33,
+  "published_at_utc": "2026-12-04T17:24:38.727686+00:00",
+  "published_by_tag": "codex_q80_single_feasibility_v1",
   "generation_history": [
     {
       "generation": 1,
@@ -434,6 +452,11 @@
       "generation": 32,
       "at_utc": "2026-12-04T16:40:20.697019+00:00",
       "tag": "codex_tail_route_diagnostics_v1"
+    },
+    {
+      "generation": 33,
+      "at_utc": "2026-12-04T17:24:38.727686+00:00",
+      "tag": "codex_q80_single_feasibility_v1"
     }
   ],
   "running_runs": [],

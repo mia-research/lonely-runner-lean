@@ -1,0 +1,6 @@
+{
+  "reason": "macOS /var and /private/var are the same environment; v1 rejected the path before importing z3 or constructing a query",
+  "solver_checks_in_failed_v1_execution": 0,
+  "repair": "v2 checks resolved venv prefix rather than lexical executable path; mathematical encoding unchanged; versioned query/result filenames changed",
+  "v2_sha256": "0aa1a5f5e445fc7b72e4a5a2736fdf21ffd856abfcf9b0769f48f81de4c2a64b"
+}

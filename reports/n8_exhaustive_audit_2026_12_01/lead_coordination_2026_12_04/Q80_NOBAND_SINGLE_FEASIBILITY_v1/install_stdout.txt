@@ -1,0 +1,6 @@
+Collecting z3-solver
+  Downloading z3_solver-5.4.2.0-py3-none-macosx_13_0_arm64.whl.metadata (777 bytes)
+Downloading z3_solver-5.4.2.0-py3-none-macosx_13_0_arm64.whl (45.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.9/45.9 MB 2.9 MB/s  0:00:15
+Installing collected packages: z3-solver
+Successfully installed z3-solver-5.4.2.0

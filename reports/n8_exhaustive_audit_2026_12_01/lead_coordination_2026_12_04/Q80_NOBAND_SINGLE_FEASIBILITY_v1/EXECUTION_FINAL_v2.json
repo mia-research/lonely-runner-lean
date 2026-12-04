@@ -1,0 +1,9 @@
+{
+  "exit_code": 0,
+  "operational_process_timeout": false,
+  "elapsed_seconds": 32.383,
+  "helper_unchanged": true,
+  "result_status": "unsat",
+  "check_count": 1,
+  "result_helper_matches_preflight": true
+}

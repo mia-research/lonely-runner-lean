@@ -1,0 +1,5 @@
+{
+  "python": "/var/folders/_q/kdt84jg952d9njzjblvvn0_00000gn/T/n8-q80-exact-solver-pxz5q2p0/bin/python",
+  "purpose": "isolated official z3-solver package for one exact fixed-core existential query",
+  "registry": "https://pypi.org/simple"
+}

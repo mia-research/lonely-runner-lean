@@ -1,0 +1,1 @@
+unsat | /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/Q80_NOBAND_SINGLE_FEASIBILITY_v1/RESULT_v2.json
