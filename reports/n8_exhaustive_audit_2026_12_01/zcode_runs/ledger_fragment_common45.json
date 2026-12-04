@@ -1,0 +1,444 @@
+{
+ "expected_generation": 6,
+ "ZCODE_CURRENT_RUN": {
+  "scope": "n=8 Lonely Runner programme: the report-only native mechanism workflow under reports/n8_exhaustive_audit_2026_12_01/ and its native_mechanism_phase_2026_12_02/ directory. Active proof data, the canonical audit manifest and SQLite are outside this scope.",
+  "controller_id": "zcode_root",
+  "controller_epoch": "zcode_root_2026_12_04",
+  "owner_authorization_ref": [
+   "owner message, 2026-12-04 (root session): control handed to ZCode root, allocating work to codex, claude and subagents",
+   "owner message, 2026-12-04 about 12:57 AEST: codex released; commit as we go; concentrate on one item (CURRENT_STATE.zcode_root_2026_12_04.owner_instructions_2026_12_04_1257_aest)",
+   "owner message, 2026-12-04 after 13:18 AEST: no stationary runner; no references to proofs known not to extend to 8 runners (contract v2 rules 9 and 13)"
+  ],
+  "execution_provider": "ZCode root session. Workers: ZCode Agent subagents, codex exec, claude -p. The root is the only Lean checker, promoter and publisher.",
+  "execution_handle": "ZCode session sess_72321b82-ec74-4ae8-a910-290085ae2cca",
+  "mode": "active; the concentration item only (the comparable tail). Other strands are paused and do not refill without owner direction.",
+  "wakeup_mechanism": "Background-task completion notifications in the ZCode root session (subagents, codex exec, claude -p). No scheduler and no periodic automation. Last receipt: codex exec codex_tail_target_v1, rc 0, 2026-12-04T03:20:39Z.",
+  "last_runtime_observation": "2026-12-04 about 18:05 AEST: review_canon_v4 returned APPROVE-WITH-NOTES (0 BLOCK, 0 MAJOR, 3 MINOR), confirmed by root; IntegratedNativeResultsV45 kernel PASS (exit 0, 2 axiom prints).",
+  "frontier": {
+   "common_import": "IntegratedNativeResultsV45",
+   "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV45.check_v1.json",
+   "verification_record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V45_VERIFICATION_2026_12_04_v1.json",
+   "modules": [
+    "ZCodeTailCanonicalHandoversDec4V4"
+   ],
+   "goal_complete": false,
+   "G1_G2": "G1 and G2 are both open globally"
+  },
+  "active_item": {
+   "item": "Comparable tail: the content of TailBelow17 after the paid separations. The one item the owner asked to concentrate on.",
+   "step_1_definition_of_done": {
+    "worker": "codex",
+    "note": "native_mechanism_phase_2026_12_02/zcode_scratch_codex_tail_2026_12_04/ZCodeComparableTailTarget2026_12_04_v1.md",
+    "note_sha256": "e06b3cbace578043559095f38d579376011b03ddc1d073f43fa3a55efea91731",
+    "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
+    "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
+   },
+   "next": "Collect codex tooling round 2 at its notification; review and adopt, or send back. Then the core of the comparable tail, on the owner's three decisions (cascade study in exact rationals; rule 21; cap-49 gate). Read Claude's displacement note in full and confirm or correct it against quoted lines.",
+   "state": "targets 1 and 2 credited; the core has no statement",
+   "step_2_displacement_question": {
+    "worker": "claude",
+    "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
+    "state": "delivered, PARTIAL",
+    "result": "reference NOT FOUND; no displacement-form statement supported; the paid handover theorems do not use the comparable conditions"
+   },
+   "step_3_targets_1_2": {
+    "state": "[L] credited at exact scope in IntegratedNativeResultsV45",
+    "owed": "a later version of target 2 carrying the six inequalities the paid theorem proves (9/8 < V1 < 11/8, V1 < V2 < 13/8, V2 < V3 < 15/8)"
+   }
+  },
+  "running_run_ids": [
+   "codex_tools2_v1"
+  ],
+  "ready_packet_ids": [],
+  "paused": [
+   "Root50 leading-return corollaries (brief audited, held)",
+   "AfterX case tree (subagent stopped at the usage limit; not resumed)",
+   "closed-domain mechanism classification (not resumed)",
+   "band and tranche residue (other sessions' pipelines)"
+  ],
+  "review_gate_ids": [
+   "OWED: Claude rules-auditor re-check of owner reports v5, v6, v7 and of two substitute-audited briefs. Owner reports v8, v11, v13 audited by the Claude agent; the open item is rule 21 on the run sheet, put to the owner."
+  ],
+  "owner_decisions_pending": [
+   "cap-49 gate: whether to run checkRoots 49 42 = true by native_decide (a certifier run; the theorem would depend on Lean.ofReduceBool)",
+   "rule 21: whether the run record and the generated run sheet stay (adopted from the Codex audit before a ruling; snapshots can restore the two ledgers)",
+   "the comparable tail: whether to analyse the existing saved cascade landing records for comparable tuples (no new run), and whether new exact cascade runs on comparable tuples are permitted"
+  ],
+  "worker_availability": {
+   "claude": "available again; first audit answer at 13:41 AEST on 2026-12-04; one worker run launched (claude_tail_forcing_v1)",
+   "codex": "available; two runs in flight (codex_tools_v1, codex_canon_v1); earlier run codex_tail_target_v1 completed at 13:20 AEST with rc 0",
+   "zcode_subagents": "available; none running; used for the independent reviews of the packets"
+  },
+  "historical_controllers": [
+   {
+    "controller": "codex_root (Codex Goal, CASCADE_GOAL_DRAFT_v2)",
+    "state": "paused; wound down 2026-12-04. Its record: COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt and the historical_runs blocks of the two ledgers. Not actionable."
+   }
+  ],
+  "generation": 6,
+  "published_at_utc": "2026-12-04T07:46:13.546280+00:00",
+  "published_by_tag": "resume_1745",
+  "generation_history": [
+   {
+    "generation": 1,
+    "at_utc": "2026-12-04T03:36:27.532362+00:00",
+    "tag": "common44_w01"
+   },
+   {
+    "generation": 2,
+    "at_utc": "2026-12-04T03:37:51.864388+00:00",
+    "tag": "refusal_fixture"
+   },
+   {
+    "generation": 3,
+    "at_utc": "2026-12-04T03:38:28.853952+00:00",
+    "tag": "common44_w01_fix"
+   },
+   {
+    "generation": 4,
+    "at_utc": "2026-12-04T03:48:14.356003+00:00",
+    "tag": "launches_1350"
+   },
+   {
+    "generation": 5,
+    "at_utc": "2026-12-04T03:48:47.759339+00:00",
+    "tag": "launches_1350_fix"
+   },
+   {
+    "generation": 6,
+    "at_utc": "2026-12-04T07:46:13.546280+00:00",
+    "tag": "resume_1745"
+   }
+  ],
+  "running_runs": [
+   {
+    "id": "codex_tools2_v1",
+    "provider": "codex exec",
+    "brief": "native_mechanism_phase_2026_12_02/ZCodeBriefCodexToolingRound2_2026_12_04_v1.txt",
+    "task_dir": "native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04",
+    "deliverable": "evaluator v2 with module and common_import manifests, replay under v2, pre-flight lint for the import keyword, consistency fixture runner exit status",
+    "antecedent_discharged": "acceptance verdicts read the same way every time; none mathematical"
+   }
+  ],
+  "schema_notes": [
+   "running_run_ids is a list of run ids (strings). The details of each run sit in running_runs, one object per id."
+  ],
+  "completed_runs_2026_12_04": [
+   {
+    "id": "codex_canon_v1",
+    "receipt": "rc 0, 2026-12-04T03:52:15Z",
+    "delivered": "ZCodeTailCanonicalHandoversDec4V2.lean and its record; both targets proved from the paid statements",
+    "root_disposition": "V2: the canonical checker aborted before compiling because a header comment line began with the import keyword (ZCODE_ROOT_CHECK_CANON_V2_w1.json). V3 (root): the same fault in the root's own note; aborted (ZCODE_ROOT_CHECK_CANON_V3_w1.json). V4 (root, header only, code identical to V2): kernel PASS, exit 0, 3 axiom prints (ZCODE_ROOT_CHECK_CANON_V4_w1.json). Independent review running.",
+    "grade": "[L] kernel-clean; not yet credited"
+   },
+   {
+    "id": "claude_tail_forcing_v1",
+    "receipt": "rc 0, 2026-12-04T03:52:25Z",
+    "delivered": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md, PARTIAL by its own statement",
+    "content": "The AP or grid reference of a comparable tuple: NOT FOUND (the grid view through d_min is not an IsGrid arrangement and carries no isolation instant; deviation_survives and the small-deviation AP theorem do not apply). No displacement-form statement is supported (section 3). Rule-22 triple NOT UNDERSTOOD (section 4). Observed: none of the four paid theorems uses the five comparisons, aboveBand or sixthLarge; every framework lemma that concludes something about landing takes a lonely instant as a hypothesis.",
+    "grade": "[OWED] a worker's analysis, not reviewed by root beyond its FINAL message",
+    "sha256": "0f522d8aefbe0c2127e8137fecfbbb16cff4fcaaa124a21999e4d851b7b5d46b"
+   },
+   {
+    "id": "codex_tools_v1",
+    "receipt": "rc 0, 2026-12-04T03:53:24Z",
+    "delivered": "zcode_scratch_codex_tools_2026_12_04/: zcode_verdict_eval_2026_12_04_v1.py, 19 offline fixtures, replay over 260 check records, consistency fixture runs",
+    "root_disposition": "Re-run by root: verdict fixtures 19 of 19 matched; consistency cases A, B, C matched in a copy of the directory. The replay's 11 disagreements: four are the root runner's v1 parsing failure (evaluator PASS), seven are FAIL by the manifest rule of round 1 (definition and abbreviation prints, and imported prints in common-import files, are outside a theorem-and-lemma manifest). Not adopted until the manifest rule is fixed: codex round 2 running.",
+    "grade": "[L] tool tests; not an acceptance gate yet"
+   },
+   {
+    "id": "review_canon_v4",
+    "receipt": "ZCode subagent, finished about 18:00 AEST",
+    "delivered": "ZCodeReviewCanonicalHandoversV4_2026_12_04_v1.md",
+    "verdict": "APPROVE-WITH-NOTES, 0 BLOCK, 0 MAJOR, 3 MINOR",
+    "root_disposition": "all three notes confirmed against quoted lines; module credited at exact scope in IntegratedNativeResultsV45"
+   }
+  ],
+  "usage_limit_events_2026_12_04": [
+   {
+    "when": "about 11:20 AEST",
+    "effect": "six subagents stopped before writing output; resumed by message after the owner's reset"
+   },
+   {
+    "when": "about 13:55 AEST",
+    "effect": "root session stopped after writing two briefs; nothing lost; resumed 17:45 AEST"
+   }
+  ]
+ },
+ "CURRENT_STATE": {
+  "status": "active_zcode_root_common45_integrated",
+  "native_mechanism_phase": {
+   "client_date": "2026-12-02",
+   "directory": "native_mechanism_phase_2026_12_02",
+   "h1_worker": "/root/h1_handover_mechanism",
+   "h1_scope": "Reviewed physical complete-grid path for least-speed subject, arbitrary positive base and scale, on existing hull. Endpoint disparity transfer is separate from interior-subject path construction.",
+   "band2529_worker": "/root/band2529_repair_mechanism",
+   "band2529_completed_report": "native_mechanism_phase_2026_12_02/band2529_parent_cascade_v2.md",
+   "band2529_next": "Wholeparents0 and48 are paid. Match other residual domains to paid mechanism families; do not reopen the checked slow-core extension or infer proof-gap counts from omissions.",
+   "root_evidence": "Parent phases and reachability independently reviewed; h1 path corrected namespace/full intervals; accepted V4 isolated proof and axiom transcript checked. Failed V1\u2013V3 drafts preserved and not credited.",
+   "compiler_ownership": "Root sole serial proof compiler; canonical audit stopped unchanged",
+   "h1_path_report": "native_mechanism_phase_2026_12_02/h1_physical_grid_bridge_v2.md",
+   "h1_clearance_lean": "native_mechanism_phase_2026_12_02/H1HullClearanceV4.lean",
+   "h1_clearance_acceptance": "native_mechanism_phase_2026_12_02/H1HullClearanceV4.check_v1.json",
+   "h1_clearance_status": "H1HullClearanceV4 and H1Caps234JoinV2 accepted;234 exact closed boxes connect to physical per-subject isolation/CascadeFixes under explicit arrangement,d_min,image equality. Existing universal band/schema membership remains separate; no first-landing claim.",
+   "band2529_result": "The same saved parent now has a fully Lean-checked actual cascade theorem. This does not repair all emitted25\u201329geometry or settle other omitted parents.",
+   "independent_review": "native_mechanism_phase_2026_12_02/native_mechanism_independent_review_v2.md; completed, scoped final synthesis approved; root reviewed all final artifacts and accepted Lean axiom transcript.",
+   "worker_status": "All current math/review workers terminal; Claude successful FINAL; ZCode final/idle observed. No active compiler.",
+   "roi_followup": {
+    "objective": "Formalize the already reviewed parent actual handovers and connect checked h1 endpoint clearance to physical per-subject Isolation/CascadeFixes.",
+    "parent_worker": "Completed; Parent2529CascadeCompositionV1.lean and scope note.",
+    "h1_worker": "Completed; H1Caps234JoinV2.lean and exact literal provenance V2.",
+    "independent_reviewer": "Completed; ROI_INTEGRATION_REVIEW_v1.md.",
+    "compiler_owner": "root only; serial report-only checks via check_native_module_v1.py; canonical imports and accepted report imports hash-validated",
+    "scope": "No new population/sweep, no active proof/generator edits or commits; exact original domains; no global proof closure claim.",
+    "dependency_boundary": "Fresh.Framework/Cascade/Localisation checked; BandNoCarve/FilterAssembly not yet in canonical checked closure. Prefer checked physical Cascade interface; source-level band consumer findings remain distinct.",
+    "accepted_modules": [
+     "H1PhysicalAdapterV2",
+     "H1Caps234JoinV2",
+     "H1Caps234AxiomsV1",
+     "Parent2529CascadeV3",
+     "Parent2529StartV1",
+     "Parent2529TerminalV1",
+     "Parent2529PhasesV1",
+     "Parent2529MovesV1",
+     "Parent2529AHLandingV2",
+     "Parent2529CascadeChainsV1",
+     "Parent2529CascadeCompositionV1"
+    ],
+    "h1_result": "For all234 exact saved closed boxes, accepted literal-to-Hull and physical per-subject isolation/CascadeFixes theorem under explicit ordinary arrangement,d_min and normalized image equality. Finite data count/IDs/bounds are kernel-proved without axioms. No global membership or existing h2941 schema join claimed.",
+    "h1_provenance": "h1_caps234_literal_provenance_v2.json; source SHA8a7c037b7fa104925d6cee1f0c10ae3b7d81f7ca874104e4924749ca5fa1d7ad; root and independent reviewer both compared all234 ordered IDs/D/n/closedlohi.",
+    "parent_result": "Parent2529CascadeCompositionV1.parent2529_cascade_fixes accepted with only Parent g hypothesis; concrete native start/E/F/A-H/G handovers and all closed-boundary cases discharged; standard three axioms only.",
+    "active_compiler": null,
+    "next": [
+     "Credit these scoped applications as paid; do not reopen the234box applicability or this saved parent mechanism.",
+     "Connect paid rules to other remaining native admissible families using existing reductions; chosen band consumers still need their actual domain/schema joins.",
+     "No new global time, move-budget, finiteness or cap obligations inferred."
+    ],
+    "failed_drafts_not_accepted": [
+     "H1PhysicalAdapterV1",
+     "H1Caps234JoinV1",
+     "Parent2529CascadeV2",
+     "Parent2529CascadeBranchesV1",
+     "Parent2529AHLandingV1 (source-only/uncompiled)"
+    ],
+    "status": "Complete; root and independent reviewer accepted scoped results; no active compiler or worker.",
+    "independent_review": "native_mechanism_phase_2026_12_02/ROI_INTEGRATION_REVIEW_v1.md; scoped final synthesis approved.",
+    "root_verification": "native_mechanism_phase_2026_12_02/ROI_INTEGRATION_VERIFICATION_v1.json;12 accepted modules including original H1HullClearanceV4 checked against current source/output/log hashes and standard axiom rows; all234 source identities/closed boxes independently matched."
+   },
+   "next_two": {
+    "governing": "ACTUAL_REMAINING_WORK_v4.md; integrates checked advancements while preserving v3 G1/G2 interpretation.",
+    "A": "ComparableTailFirstMovesV1 + ComparableTailApplicationV1 accepted: explicit pin/order/noBand force two consecutive actual maximal-opening handovers, distinct first and second setters, exact local bounds, and a further blocker. No supplied hcore/near-kernel/entry profile. Later outsider/recovery application remains owed. Physical return laws remain conditional on explicit lift.",
+    "B": "[PROVISIONAL: covering] Full75897 fixed parents classified against saved resister union:6761 covered closed sorted parents,69136 have genuine admissible open omissions;1,380,920 symbolic cells retained. Entire classification independently reproduced by root active-box-mask algorithm; no isolation-failure or proof-gap count inferred.",
+    "partition_repair": "Band2529ExactSplitV1 accepted exit0,6 printed footprints standard3; corrected independent-bit children use old W, not reset1; pure report-only Python implementation. Does not repair saved data.",
+    "workers": {
+     "A": "/root/h1_handover_mechanism",
+     "B": "/root/band2529_repair_mechanism",
+     "review": "/root/audit_continue_luna"
+    },
+    "compiler": "root sole owner; all checks complete; no active compiler; canonical audit remains stopped unchanged",
+    "scope": "No new arrangement population, certifier/generator runs, active source edits, canonical ledger changes or commits.",
+    "status": "complete_scoped_results_accepted_independently_reviewed",
+    "A_report": "comparable_tail_handover_v5.md; final review clarifies separate pin/order hypotheses; earlier routing/algebra drafts not authoritative.",
+    "B_report": "band2529_population_domain_disposition_v3.md; machine-readable full domain result band2529_population_domain_subtraction_v4.json",
+    "B_known_alternative": "Parent0=(2,2,3,5,7,25) fully paid by Parent2529CascadeCompositionV1 despite4 omitted sorted cells in stored union. Other residual cascade mechanisms NOT UNDERSTOOD pending matches to paid laws.",
+    "accepted_modules": [
+     "Band2529ExactSplitV1",
+     "Band2529SplitDomainV1",
+     "ComparableTailFirstMovesV1",
+     "ComparableTailApplicationV1"
+    ],
+    "acceptance": "next_two_acceptance_verification_v2.json:4modules,12exported footprints standard3; allsource/output/log hashes verified; exact geometry inputs+compressed outputs verified.",
+    "B_independent": "band2529_sorted_domain_independent_verification_v2.json; all75897 exact statuses match separate memoized active-mask decision.",
+    "next": [
+     "Use actual first two max-selected handovers to derive a paid native recovery profile, including newly entering readers and actual outsider comparisons; do not reopen paid downstream branches.",
+     "Match exact saved-domain residuals to paid cascade mechanisms (root0 already done), keeping symbolic admissibility and ties explicit; no new population until rule22 mechanism work.",
+     "Corrected split and full-child assembly are paid report-only lemmas; no saved geometry is retroactively repaired and no active generator is changed."
+    ],
+    "B_main_independent": "band2529_main_interiors_independent_v1.json:2538531 unitcells enumerated across19534 mainpieces;0 positive root intersections",
+    "independent_review": "NEXT_TWO_INDEPENDENT_REVIEW_v3.md (v2 accepted scoped conclusions; v3 corrects first-old-denominator-unit wording only)",
+    "workers_status": "All three workers completed; no active compiler; canonical audit remains stopped",
+    "independent_review_sha256": "0bda5093c44713080c184999140efe44ac6dc250881d9949d23835cee2d49c29",
+    "governing_at_dispatch": "ACTUAL_REMAINING_WORK_v3.md; paid reductions and downstream profile proofs retained"
+   },
+   "tail_continuation": {
+    "objective": "From paid initial two actual tail moves, force an outsider or resolve the narrow repeated-first-setter branch using existing capture/retention algebra.",
+    "governing": "ACTUAL_REMAINING_WORK_v4.md G1/G2; no new population or global budget.",
+    "accepted": "TailThirdHandoverV2: finite-set third actual maximum; initiallycapturedsecond\u21923b<c+firstclear; repeatedfirst\u2192slowfreshsecond exactlatephase19/24<cT\u2212K\u22647/8; nophysical liftneeded.",
+    "failed_drafts": "TailThirdHandoverV1 and TailPairReturnResolutionV1-V3 failed tactics/parser/cast, preserved and uncredited.",
+    "inflight": null,
+    "workers": {
+     "return_mechanism": "/root/h1_handover_mechanism completed algebra",
+     "outsider_applicability": "/root/band2529_repair_mechanism completed exactguard report;maxface does notsupplylaterlabeladvance margin",
+     "review": "/root/audit_continue_luna active"
+    },
+    "limits": "No source/generator/ledger changes; no new samples/sweeps; paid generic laws/profile branches retained. Finite-set proof applies directly, physical paid return theorem remains separate corroboration.",
+    "next": "Superseded by both_fronts: returned outsider activeatC branch now retains processedtriple+anchor; fresh-at-C branch has necessary8f<3c<b ifslowc returns, but recovery/profile applicability remains open.",
+    "accepted_pair_resolution": "Actual third setter is different fromb,c ORactualmaxbreturn clearsb,c,anchor1atD<37/56 andforcesactualfourthdifferentfromb,c,1. Sameinitialpair does notsustain this branch.",
+    "status": "complete scoped batch; three public application theorems accepted,8helper/application footprints standard3; common import accepted; independent review complete",
+    "accepted_modules": [
+     "TailThirdHandoverV2",
+     "TailPairReturnResolutionV4"
+    ],
+    "common_import": "IntegratedNativeResultsV2.check_v1.json; previous integrated results and continuation coexist, no new assembly theorem",
+    "workers_status": "All3workers completed; no active compiler or audit writer",
+    "review": "TAIL_CONTINUATION_REVIEW_v1.md",
+    "verification": "TAIL_CONTINUATION_VERIFICATION_v1.json",
+    "outsider_report": "tail_two_move_outsider_face_v1.md: maxcontrolslabelatB, laterclearanceface requireslabeladvance margin; directcohort/highprofile premises not automatic.",
+    "evidence_sha256": {
+     "TailThirdHandoverV2.check_v1.json": "a859f9106204589b18ebf21975e21c8f3e0d295e5669a72e78dc647f0bd19818",
+     "TailPairReturnResolutionV4.check_v1.json": "fbabceb311b41db010aff2807bc4deca9ba0cc72623baeaa21c8c79c3f7ed3ed",
+     "IntegratedNativeResultsV2.check_v1.json": "ed34cd2c01aa6732f0ddda3eed1fdd5b16d97d7e08dc16afde5500fe63db2857",
+     "TAIL_CONTINUATION_VERIFICATION_v1.json": "3215ae495222bee328adb8855aab72acadca6de30b5fd289b392bc3b8cb1e8db",
+     "TAIL_CONTINUATION_REVIEW_v1.md": "050ee0178f2767807f089e166ba5e62a7b3994149f141d196187fc003216e45d",
+     "tail_two_move_outsider_face_v1.md": "24262adb9ae95cfe5390430c46b3d5c1f7d4d89b4fa3f993eb0699b6e1b2d596"
+    }
+   },
+   "both_fronts": {
+    "priority": "new reader first; fixed residual-to-paid-mechanism match second, both explicitly requested",
+    "A": "TailNewReaderInteractionV3 acceptedexit0 std3. Returned-factiveC branch resolvesb,c,f,anchor andforcesnextmax. Slowc returnatE forcesfreshfC with8f<3c<b; wholefreshCbranchunclosed.",
+    "B": "Parent2529BoundedClearV2 +SlowCore2529ExtensionV3 acceptedexit0 std3. Allslowreadingsin[1,4] withsamefastcore haveboundedclearpoint thenCFixesviaexisting[PROVISIONAL:countingtool]. WholeParent48=(2,3,3,5,7,25) paid,2residualcellsexactlymatched.",
+    "compiler": "All root checks completed; no active proof compiler or audit writer",
+    "review": "BOTH_FRONTS_REVIEW_v2.md authoritative; v1 historical",
+    "limits": "No newpopulation/vector/cascade/certifier/generatorrun; canonical audit stopped; oldgenericreductions/mechanismspaid.",
+    "B_scope": "Pin g0=1; slow g1..3\u2208[1,4]; fastg4[5,6],g5[7,8],g6[25,26]. Verified clearpoint+CascadeFixes via existing tagged counting bridge; does not assert a first setter word.",
+    "accepted_modules": [
+     "TailNewReaderInteractionV3",
+     "Parent2529BoundedClearV2",
+     "SlowCore2529ExtensionV3"
+    ],
+    "verification": "BOTH_FRONTS_VERIFICATION_v1.json passedbothmodule/input/outputhashes androot48all2residualrecords.",
+    "status": "complete scoped batch; both requested advances accepted and independently reviewed",
+    "workers_status": "All3 workers completed",
+    "common_import": "IntegratedNativeResultsV3.check_v1.json exit0; five result probes standard3",
+    "current_unknowns": "Tail fresh-at-C outsider/profile applicability and subsequent outside reader remain open; other fixed residual domains require family matches. These are not counts of new types or independent proof gaps.",
+    "provenance": "Exact wholeParent48=(2,3,3,5,7,25) and2storedresidualcells checked against hashed fixed data. Parents0/48 are current known full matches in this task.",
+    "failed_or_uncompiled_excluded": [
+     "TailNewReaderInteractionV1-V2 failed",
+     "Parent2529BoundedClearV1 failed missing namespace",
+     "SlowCore2529ExtensionV1 uncompiled worker draft",
+     "SlowCore2529ExtensionV2 failed reference-coordinate reduction"
+    ],
+    "evidence_sha256": {
+     "TailNewReaderInteractionV3.check_v1.json": "cea885a7f6b650e4bd63af388da71ea71941b1b6c86ac3302e028b04070c3466",
+     "Parent2529BoundedClearV2.check_v1.json": "03e64e2300e2fabe20c48fc8c422ece1c7847a5e0376d9b639f006016e83d6f6",
+     "SlowCore2529ExtensionV3.check_v1.json": "ff10acb5fd9c63d19492ee621893a8323b3d1f562465111f07d7109f39f97931",
+     "IntegratedNativeResultsV3.check_v1.json": "fe6a8f78e35981f014d41d953d6ea7ee52c3b732c2dff33251f29fe68207c5ad",
+     "BOTH_FRONTS_VERIFICATION_v1.json": "8c5a94b167a4e1ea01f63af3a87d99530af6a5ff229733e538244961eb760fc0",
+     "BOTH_FRONTS_REVIEW_v2.md": "d589e08c1b085306e0fa55898ba92cb96358965f83ec45684551a02fae47a6c6"
+    }
+   },
+   "known_fixed_residual_matches_current": {
+    "0": "Parent2529CascadeCompositionV1 fullactualcascade;4storedresidualcells",
+    "48": "SlowCore2529ExtensionV3 fullsortedParent48CFixes;2storedresidualcells;clearpointbridge, notfirstwordidentity",
+    "2": "Whole closed Root2Domain native CascadeFixes plus explicit physical normalization/rescaling and all7 saved residual cells; Common35 verified, universal membership remains separate.",
+    "1": "Whole closed Root1Domain plus all6 saved residual cells and explicit physical consumer; Commons26-28. Universal membership remains separate."
+   },
+   "current_common_import": "IntegratedNativeResultsV45.check_v1.json",
+   "live_state_authority": "ZCODE_CURRENT_RUN.json. The other fields of this object are the Codex-rooted controller's record at wind-down."
+  },
+  "zcode_root_2026_12_04": {
+   "publication_notes_2026_12_04_addendum": [
+    "generation 7 (tag common45): ZCodeTailCanonicalHandoversDec4V4 credited at exact scope; frontier IntegratedNativeResultsV45."
+   ],
+   "frontier": {
+    "common_import": "IntegratedNativeResultsV45",
+    "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV45.check_v1.json",
+    "verification_record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V45_VERIFICATION_2026_12_04_v1.json",
+    "modules": [
+     "ZCodeTailCanonicalHandoversDec4V4"
+    ],
+    "goal_complete": false,
+    "G1_G2": "G1 and G2 are both open globally"
+   },
+   "integration_v45": {
+    "common_import": "IntegratedNativeResultsV45",
+    "verification_record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V45_VERIFICATION_2026_12_04_v1.json",
+    "runner_record": "ZCODE_ROOT_CHECK_COMMON45_w1.json",
+    "modules": [
+     "ZCodeTailCanonicalHandoversDec4V4"
+    ],
+    "exit_code": 0,
+    "axiom_prints": 2
+   },
+   "concentration_item_2026_12_04": {
+    "item": "Comparable tail: the content of TailBelow17 after the paid separations. The one item the owner asked to concentrate on.",
+    "step_1_definition_of_done": {
+     "worker": "codex",
+     "note": "native_mechanism_phase_2026_12_02/zcode_scratch_codex_tail_2026_12_04/ZCodeComparableTailTarget2026_12_04_v1.md",
+     "note_sha256": "e06b3cbace578043559095f38d579376011b03ddc1d073f43fa3a55efea91731",
+     "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
+     "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
+    },
+    "next": "Collect codex tooling round 2 at its notification; review and adopt, or send back. Then the core of the comparable tail, on the owner's three decisions (cascade study in exact rationals; rule 21; cap-49 gate). Read Claude's displacement note in full and confirm or correct it against quoted lines.",
+    "state": "targets 1 and 2 credited; the core has no statement",
+    "step_2_displacement_question": {
+     "worker": "claude",
+     "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
+     "state": "delivered, PARTIAL",
+     "result": "reference NOT FOUND; no displacement-form statement supported; the paid handover theorems do not use the comparable conditions"
+    },
+    "step_3_targets_1_2": {
+     "state": "[L] credited at exact scope in IntegratedNativeResultsV45",
+     "owed": "a later version of target 2 carrying the six inequalities the paid theorem proves (9/8 < V1 < 11/8, V1 < V2 < 13/8, V2 < V3 < 15/8)"
+    }
+   },
+   "owed_gates": {
+    "rules_auditor_claude_agent": "OWED: Claude rules-auditor re-check of owner reports v5, v6, v7 and of two substitute-audited briefs. Owner reports v8, v11, v13 audited by the Claude agent; the open item is rule 21 on the run sheet, put to the owner."
+   }
+  }
+ },
+ "ACTIVE_WORKFLOW": {
+  "status": "active_zcode_root_common45_integrated",
+  "latest_check_delta": "Common45 integrated: canonical handovers V4 (codex source V2, header-only root revisions), comparable tail targets 1 and 2 at the canonical cascade indices, review APPROVE-WITH-NOTES confirmed.",
+  "zcode_root_2026_12_04": {
+   "publication_notes_2026_12_04_addendum": [
+    "generation 7 (tag common45): ZCodeTailCanonicalHandoversDec4V4 credited at exact scope; frontier IntegratedNativeResultsV45."
+   ],
+   "frontier": {
+    "common_import": "IntegratedNativeResultsV45",
+    "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV45.check_v1.json",
+    "verification_record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V45_VERIFICATION_2026_12_04_v1.json",
+    "modules": [
+     "ZCodeTailCanonicalHandoversDec4V4"
+    ],
+    "goal_complete": false,
+    "G1_G2": "G1 and G2 are both open globally"
+   },
+   "integration_v45": {
+    "common_import": "IntegratedNativeResultsV45",
+    "verification_record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V45_VERIFICATION_2026_12_04_v1.json",
+    "runner_record": "ZCODE_ROOT_CHECK_COMMON45_w1.json",
+    "modules": [
+     "ZCodeTailCanonicalHandoversDec4V4"
+    ],
+    "exit_code": 0,
+    "axiom_prints": 2
+   },
+   "concentration_item_2026_12_04": {
+    "item": "Comparable tail: the content of TailBelow17 after the paid separations. The one item the owner asked to concentrate on.",
+    "step_1_definition_of_done": {
+     "worker": "codex",
+     "note": "native_mechanism_phase_2026_12_02/zcode_scratch_codex_tail_2026_12_04/ZCodeComparableTailTarget2026_12_04_v1.md",
+     "note_sha256": "e06b3cbace578043559095f38d579376011b03ddc1d073f43fa3a55efea91731",
+     "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
+     "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
+    },
+    "next": "Collect codex tooling round 2 at its notification; review and adopt, or send back. Then the core of the comparable tail, on the owner's three decisions (cascade study in exact rationals; rule 21; cap-49 gate). Read Claude's displacement note in full and confirm or correct it against quoted lines.",
+    "state": "targets 1 and 2 credited; the core has no statement",
+    "step_2_displacement_question": {
+     "worker": "claude",
+     "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
+     "state": "delivered, PARTIAL",
+     "result": "reference NOT FOUND; no displacement-form statement supported; the paid handover theorems do not use the comparable conditions"
+    },
+    "step_3_targets_1_2": {
+     "state": "[L] credited at exact scope in IntegratedNativeResultsV45",
+     "owed": "a later version of target 2 carrying the six inequalities the paid theorem proves (9/8 < V1 < 11/8, V1 < V2 < 13/8, V2 < V3 < 15/8)"
+    }
+   },
+   "owed_gates": {
+    "rules_auditor_claude_agent": "OWED: Claude rules-auditor re-check of owner reports v5, v6, v7 and of two substitute-audited briefs. Owner reports v8, v11, v13 audited by the Claude agent; the open item is rule 21 on the run sheet, put to the owner."
+   }
+  }
+ }
+}

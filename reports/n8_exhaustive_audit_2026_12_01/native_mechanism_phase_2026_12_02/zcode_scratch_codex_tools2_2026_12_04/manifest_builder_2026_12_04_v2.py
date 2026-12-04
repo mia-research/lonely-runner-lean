@@ -1,0 +1,57 @@
+"""Offline source manifests. No Lean elaboration or check execution.
+
+The census handles ordinary line-based declaration heads, namespaces, sections,
+and modifiers in this corpus. Unsupported heads raise rather than disappear.
+Generated auxiliaries/structure fields are not independent explicit declarations.
+Anonymous instance inference is deliberately bounded; see evaluator census.
+"""
+from pathlib import Path
+import re
+from zcode_verdict_eval_2026_12_04_v2 import source_manifest, mask_comments_strings
+
+IMPORT = re.compile(r'^import\s+([\w.]+(?:\s+[\w.]+)*)\s*$')
+PRINT_COMMAND = re.compile(r'^#print\s+axioms\s+([\w.\u0080-\uffff]+)\s*$')
+
+
+def source_path(module, directory, fresh_root):
+    candidates = [Path(directory)/(module+'.lean'), Path(fresh_root)/(module.replace('.', '/')+'.lean')]
+    return next((p for p in candidates if p.is_file()), None)
+
+
+def imports(source):
+    return [name for line in mask_comments_strings(Path(source).read_text()).splitlines()
+            if (m := IMPORT.fullmatch(line.strip())) for name in m[1].split()]
+
+
+def build_manifest(source, directory, fresh_root):
+    source = Path(source)
+    lines = [s for line in mask_comments_strings(source.read_text()).splitlines() if (s := line.strip())]
+    common = all(IMPORT.fullmatch(s) or PRINT_COMMAND.fullmatch(s) for s in lines)
+    if not common:
+        return source_manifest(source)
+    names = list(dict.fromkeys(m[1] for s in lines if (m := PRINT_COMMAND.fullmatch(s))))
+    # Follow source import edges, never log names or the recorded axiom rows.
+    closure, pending = {}, imports(source)
+    while pending:
+        mod = pending.pop()
+        if mod in closure: continue
+        path = source_path(mod, directory, fresh_root)
+        closure[mod] = path
+        if path: pending.extend(imports(path))
+    declarations = []
+    for name in names:
+        candidates = []
+        for mod, path in closure.items():
+            if path is None: continue
+            # Only census potential defining sources. Imported libraries may
+            # contain syntax outside this deliberately bounded text census.
+            raw = mask_comments_strings(path.read_text())
+            short = name.rsplit('.', 1)[-1]
+            if not re.search(r'\b(?:theorem|lemma|def|abbrev|instance|structure|inductive|class|opaque|axiom)\s+'+re.escape(short)+r'(?=\s|[:({\[])', raw): continue
+            for d in source_manifest(path)['declarations']:
+                if d['name'] == name and not d['private']:
+                    candidates.append(mod)
+        if len(candidates) != 1:
+            raise ValueError(f'{source.name}: printed imported name {name} has {len(candidates)} defining sources in import closure: {candidates}')
+        declarations.append({'name': name, 'private': False, 'source_module': candidates[0]})
+    return {'kind': 'common_import', 'declarations': declarations, 'imports': imports(source), 'source_census_notes': []}

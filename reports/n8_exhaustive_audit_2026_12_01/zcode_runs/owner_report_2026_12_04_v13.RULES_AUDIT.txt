@@ -1,0 +1,6 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 21 | "I adopted two things from the Codex audit before you ruled on whether the audit is useful: a single run record, and a generated one-page run sheet." | No new proof-scaffolding or architecture documents.
+
+Existence step named: n/a (no existence claim)

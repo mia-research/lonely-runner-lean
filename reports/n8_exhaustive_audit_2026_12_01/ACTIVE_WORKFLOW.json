@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "active_chat",
-  "updated_at_utc": "2026-12-04T07:46:13.546280+00:00",
+  "updated_at_utc": "2026-12-04T07:54:11.853594+00:00",
   "objective": "Keep advancing the n=8 Actual Remaining Work list towards a Lean proof of n=8 through the owner cascade/framework, explaining forced individual displacement.",
   "controller": "zcode_root",
   "governing": [
@@ -2010,7 +2010,7 @@
       "new_research_jobs": false
     }
   ],
-  "status": "active_zcode_root_common44_integrated",
+  "status": "active_zcode_root_common45_integrated",
   "resume_sequence": [
     "Authority: reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json; run zcode_consistency_check_2026_12_04_v1.py before acting.",
     "Work the concentration item only (the comparable tail). Paused strands do not refill without owner direction.",
@@ -2069,7 +2069,7 @@
     "g1_g2_separately_audited": true
   },
   "latest_handoff": "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt",
-  "latest_check_delta": "Common44 integrated: fresh-y pair V4 and AnchorAfter V3. Nothing is left unintegrated from the handover queue. Concentration item: the codex definition-of-done note is delivered in scratch; its core is marked NOT UNDERSTOOD.",
+  "latest_check_delta": "Common45 integrated: canonical handovers V4 (codex source V2, header-only root revisions), comparable tail targets 1 and 2 at the canonical cascade indices, review APPROVE-WITH-NOTES confirmed.",
   "external_worker_poll_policy": "Active for zcode_root. codex exec and claude -p runs carry a run tag under zcode_runs/ with a stdout log, a FINAL file and a meta file. The FINAL is read at the completion notification before any disposition. A usage-limit answer is unavailable, not failed.",
   "suspended_resume_queue": [],
   "conversation_completeness_review": {
@@ -2255,7 +2255,7 @@
       "zcode_subagents": "available; none running; used for the independent reviews of the packets"
     },
     "owed_gates": {
-      "rules_auditor_claude_agent": "OWED: re-check of owner reports v5, v6, v7 and of two substitute-audited briefs. Owner reports v8 and v11 were audited by the Claude agent: v11 has two rule-21 items, both the run sheet, put to the owner."
+      "rules_auditor_claude_agent": "OWED: Claude rules-auditor re-check of owner reports v5, v6, v7 and of two substitute-audited briefs. Owner reports v8, v11, v13 audited by the Claude agent; the open item is rule 21 on the run sheet, put to the owner."
     },
     "wave_2": {
       "afterx_case_tree": "ZCode subagent drafting ClaudeTailAfterXFastReturnDec4CasesV1 on ZCodeBriefClaudeAfterXCaseTree2026_12_04_v2.txt (rules-auditor: Breaches NONE before the limit); scratch D/claude_scratch_2026_12_04",
@@ -2281,9 +2281,15 @@
       "not_claimed": "no universal arrangement membership, no global budget, no n=8 assembly; G1 and G2 open"
     },
     "frontier": {
-      "last_integrated_common_import": "IntegratedNativeResultsV44",
+      "last_integrated_common_import": "IntegratedNativeResultsV45",
       "goal_complete": false,
-      "G1_G2": "both open globally"
+      "G1_G2": "both open globally",
+      "common_import": "IntegratedNativeResultsV45",
+      "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV45.check_v1.json",
+      "verification_record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V45_VERIFICATION_2026_12_04_v1.json",
+      "modules": [
+        "ZCodeTailCanonicalHandoversDec4V4"
+      ]
     },
     "usage_limit_event_2026_12_04": {
       "time_aest": "2026-12-04 about 11:20",
@@ -2369,13 +2375,17 @@
         "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
         "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
       },
-      "next": "Collect the V4 review and codex tooling round 2 at their notifications. Credit V4 only on APPROVE with root confirmation. Then the core: the comparable conditions are unused by everything paid, and the AP or grid reference of a comparable tuple is not identified. The owner's method (pattern, then rule, then mechanism) calls for the cascade's own landings on comparable arrangements; whether existing saved landing records may be analysed, and whether new exact cascade runs are permitted, is put to the owner.",
-      "state": "targets 1 and 2 kernel-clean, review running; the core has no statement",
+      "next": "Collect codex tooling round 2 at its notification; review and adopt, or send back. Then the core of the comparable tail, on the owner's three decisions (cascade study in exact rationals; rule 21; cap-49 gate). Read Claude's displacement note in full and confirm or correct it against quoted lines.",
+      "state": "targets 1 and 2 credited; the core has no statement",
       "step_2_displacement_question": {
         "worker": "claude",
         "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
         "state": "delivered, PARTIAL",
         "result": "reference NOT FOUND; no displacement-form statement supported; the paid handover theorems do not use the comparable conditions"
+      },
+      "step_3_targets_1_2": {
+        "state": "[L] credited at exact scope in IntegratedNativeResultsV45",
+        "owed": "a later version of target 2 carrying the six inequalities the paid theorem proves (9/8 < V1 < 11/8, V1 < V2 < 13/8, V2 < V3 < 15/8)"
       }
     },
     "owner_steering_2026_12_04_after_1318_aest": {
@@ -2410,12 +2420,22 @@
       "generation 3 (updater v3, tag common44_w01_fix): the misspelled key dropped, the wind-down block scoped. A corrective fragment built from generation 1 was refused by the generation check while the live record stood at generation 2."
     ],
     "publication_notes_2026_12_04_addendum": [
-      "generation 6 (tag resume_1745): three packets collected (one Lean module kernel-clean, two notes), two workers launched after the usage limit, commit 7c6bcf52 recorded."
+      "generation 8 (tag common45_fix): the ledgers' compatibility field frontier.last_integrated_common_import set to IntegratedNativeResultsV45. In generation 7 the root merged the run record's frontier keys, which are named differently, so the old value V44 survived there; the consistency check refused generation 7."
     ],
     "commits_2026_12_04": [
       "aed2a367",
       "7c6bcf52"
-    ]
+    ],
+    "integration_v45": {
+      "common_import": "IntegratedNativeResultsV45",
+      "verification_record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V45_VERIFICATION_2026_12_04_v1.json",
+      "runner_record": "ZCODE_ROOT_CHECK_COMMON45_w1.json",
+      "modules": [
+        "ZCodeTailCanonicalHandoversDec4V4"
+      ],
+      "exit_code": 0,
+      "axiom_prints": 2
+    }
   },
   "suspended_resume_queue_disposition": {
     "TailFSelectedPremiseDischargeDec4V5": "Common42",

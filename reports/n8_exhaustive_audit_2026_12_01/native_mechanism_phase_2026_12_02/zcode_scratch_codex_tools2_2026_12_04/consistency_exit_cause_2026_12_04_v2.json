@@ -1,0 +1,28 @@
+{
+  "exception": "FileExistsError",
+  "error": "[Errno 17] File exists: '/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/consistency_exit_reproduction_2026_12_04_v1/consistency_fixture_results_2026_12_04_v1.json'",
+  "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/consistency_exit_reproduction_2026_12_04_v1/consistency_fixture_results_2026_12_04_v1.json",
+  "cases": [
+    {
+      "case": "A",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "matched": true
+    },
+    {
+      "case": "B",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "matched": true
+    },
+    {
+      "case": "C",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "matched": true
+    }
+  ],
+  "input_hashes_unchanged": true,
+  "existing_output_unchanged": true,
+  "explanation": "All fixture matches are computed before the exclusive output open; FileExistsError prevents reaching the return statement."
+}

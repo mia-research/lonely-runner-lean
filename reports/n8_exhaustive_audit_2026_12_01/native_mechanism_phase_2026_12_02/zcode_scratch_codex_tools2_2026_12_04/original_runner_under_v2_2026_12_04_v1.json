@@ -1,0 +1,478 @@
+{
+  "exit_code": 0,
+  "result": {
+    "matched": 19,
+    "total": 19,
+    "results": [
+      {
+        "case": "one_line",
+        "expected": "PASS",
+        "actual": "PASS",
+        "matched": true,
+        "result": {
+          "verdict": "PASS",
+          "compiler_outcome": "SUCCESS",
+          "compiler_exit_code": 0,
+          "failure_reasons": [],
+          "evaluator_errors": [],
+          "private_declarations": [],
+          "printed_declarations": [
+            {
+              "printed_name": "A.p",
+              "manifest_name": "A.p",
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ]
+            }
+          ],
+          "manifest_kind": "module"
+        }
+      },
+      {
+        "case": "multi_line",
+        "expected": "PASS",
+        "actual": "PASS",
+        "matched": true,
+        "result": {
+          "verdict": "PASS",
+          "compiler_outcome": "SUCCESS",
+          "compiler_exit_code": 0,
+          "failure_reasons": [],
+          "evaluator_errors": [],
+          "private_declarations": [],
+          "printed_declarations": [
+            {
+              "printed_name": "A.p",
+              "manifest_name": "A.p",
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ]
+            }
+          ],
+          "manifest_kind": "module"
+        }
+      },
+      {
+        "case": "axiom_free",
+        "expected": "PASS",
+        "actual": "PASS",
+        "matched": true,
+        "result": {
+          "verdict": "PASS",
+          "compiler_outcome": "SUCCESS",
+          "compiler_exit_code": 0,
+          "failure_reasons": [],
+          "evaluator_errors": [],
+          "private_declarations": [],
+          "printed_declarations": [
+            {
+              "printed_name": "A.p",
+              "manifest_name": "A.p",
+              "axioms": []
+            }
+          ],
+          "manifest_kind": "module"
+        }
+      },
+      {
+        "case": "private_same_file",
+        "expected": "PASS",
+        "actual": "PASS",
+        "matched": true,
+        "result": {
+          "verdict": "PASS",
+          "compiler_outcome": "SUCCESS",
+          "compiler_exit_code": 0,
+          "failure_reasons": [],
+          "evaluator_errors": [],
+          "private_declarations": [
+            {
+              "name": "A.p",
+              "same_defining_file": true,
+              "printed": true,
+              "note": "Private names cannot be checked from another file; only exact same-file prints are usable."
+            }
+          ],
+          "printed_declarations": [
+            {
+              "printed_name": "_private.Fixture.0.A.p",
+              "manifest_name": "A.p",
+              "axioms": [
+                "propext"
+              ]
+            }
+          ],
+          "manifest_kind": "module"
+        }
+      },
+      {
+        "case": "private_external",
+        "expected": "EVALUATOR_ERROR",
+        "actual": "EVALUATOR_ERROR",
+        "matched": true,
+        "result": {
+          "verdict": "EVALUATOR_ERROR",
+          "compiler_outcome": "SUCCESS",
+          "compiler_exit_code": 0,
+          "failure_reasons": [],
+          "evaluator_errors": [
+            "private declaration A.p cannot be checked from another file"
+          ],
+          "private_declarations": [
+            {
+              "name": "A.p",
+              "same_defining_file": false,
+              "printed": false,
+              "note": "Private names cannot be checked from another file; only exact same-file prints are usable."
+            }
+          ],
+          "printed_declarations": [],
+          "manifest_kind": "module"
+        }
+      },
+      {
+        "case": "namespace_collision",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "matched": true,
+        "result": {
+          "verdict": "FAIL",
+          "compiler_outcome": "SUCCESS",
+          "compiler_exit_code": 0,
+          "failure_reasons": [
+            "expected declaration has no print line: B.p"
+          ],
+          "evaluator_errors": [],
+          "private_declarations": [],
+          "printed_declarations": [
+            {
+              "printed_name": "A.p",
+              "manifest_name": "A.p",
+              "axioms": []
+            }
+          ],
+          "manifest_kind": "module"
+        }
+      },
+      {
+        "case": "missing_print",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "matched": true,
+        "result": {
+          "verdict": "FAIL",
+          "compiler_outcome": "SUCCESS",
+          "compiler_exit_code": 0,
+          "failure_reasons": [
+            "expected declaration has no print line: A.p"
+          ],
+          "evaluator_errors": [],
+          "private_declarations": [],
+          "printed_declarations": [],
+          "manifest_kind": "module"
+        }
+      },
+      {
+        "case": "timeout",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "matched": true,
+        "result": {
+          "verdict": "FAIL",
+          "compiler_outcome": "TIMEOUT",
+          "compiler_exit_code": "timeout",
+          "failure_reasons": [
+            "timeout"
+          ],
+          "evaluator_errors": [],
+          "private_declarations": [],
+          "printed_declarations": [
+            {
+              "printed_name": "A.p",
+              "manifest_name": "A.p",
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ]
+            }
+          ],
+          "manifest_kind": "module"
+        }
+      },
+      {
+        "case": "sorry_ax",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "matched": true,
+        "result": {
+          "verdict": "FAIL",
+          "compiler_outcome": "SUCCESS",
+          "compiler_exit_code": 0,
+          "failure_reasons": [
+            "sorryAx anywhere in log",
+            "nonstandard axioms for A.p: sorryAx"
+          ],
+          "evaluator_errors": [],
+          "private_declarations": [],
+          "printed_declarations": [
+            {
+              "printed_name": "A.p",
+              "manifest_name": "A.p",
+              "axioms": [
+                "propext",
+                "sorryAx"
+              ]
+            }
+          ],
+          "manifest_kind": "module"
+        }
+      },
+      {
+        "case": "other_axiom",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "matched": true,
+        "result": {
+          "verdict": "FAIL",
+          "compiler_outcome": "SUCCESS",
+          "compiler_exit_code": 0,
+          "failure_reasons": [
+            "nonstandard axioms for A.p: customAxiom"
+          ],
+          "evaluator_errors": [],
+          "private_declarations": [],
+          "printed_declarations": [
+            {
+              "printed_name": "A.p",
+              "manifest_name": "A.p",
+              "axioms": [
+                "customAxiom",
+                "propext"
+              ]
+            }
+          ],
+          "manifest_kind": "module"
+        }
+      },
+      {
+        "case": "source_changed",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "matched": true,
+        "result": {
+          "verdict": "FAIL",
+          "compiler_outcome": "SUCCESS",
+          "compiler_exit_code": 0,
+          "failure_reasons": [
+            "source_sha256 mismatch: Fixture.lean"
+          ],
+          "evaluator_errors": [],
+          "private_declarations": [],
+          "printed_declarations": [
+            {
+              "printed_name": "A.p",
+              "manifest_name": "A.p",
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ]
+            }
+          ],
+          "manifest_kind": "module"
+        }
+      },
+      {
+        "case": "nonzero_without_error",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "matched": true,
+        "result": {
+          "verdict": "FAIL",
+          "compiler_outcome": "NONZERO_EXIT",
+          "compiler_exit_code": 7,
+          "failure_reasons": [
+            "nonzero exit code: 7"
+          ],
+          "evaluator_errors": [],
+          "private_declarations": [],
+          "printed_declarations": [
+            {
+              "printed_name": "A.p",
+              "manifest_name": "A.p",
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ]
+            }
+          ],
+          "manifest_kind": "module"
+        }
+      },
+      {
+        "case": "malformed_record",
+        "expected": "EVALUATOR_ERROR",
+        "actual": "EVALUATOR_ERROR",
+        "matched": true,
+        "result": {
+          "verdict": "EVALUATOR_ERROR",
+          "compiler_outcome": "UNKNOWN",
+          "compiler_exit_code": null,
+          "failure_reasons": [],
+          "evaluator_errors": [
+            "JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+          ],
+          "private_declarations": [],
+          "printed_declarations": []
+        }
+      },
+      {
+        "case": "unexpected_print",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "matched": true,
+        "result": {
+          "verdict": "FAIL",
+          "compiler_outcome": "SUCCESS",
+          "compiler_exit_code": 0,
+          "failure_reasons": [
+            "printed name not in manifest: B.p",
+            "expected declaration has no print line: A.p"
+          ],
+          "evaluator_errors": [],
+          "private_declarations": [],
+          "printed_declarations": [
+            {
+              "printed_name": "B.p",
+              "manifest_name": "B.p",
+              "axioms": []
+            }
+          ],
+          "manifest_kind": "module"
+        }
+      },
+      {
+        "case": "log_changed",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "matched": true,
+        "result": {
+          "verdict": "FAIL",
+          "compiler_outcome": "SUCCESS",
+          "compiler_exit_code": 0,
+          "failure_reasons": [
+            "log_sha256 mismatch: Fixture.check_v1.log"
+          ],
+          "evaluator_errors": [],
+          "private_declarations": [],
+          "printed_declarations": [
+            {
+              "printed_name": "A.p",
+              "manifest_name": "A.p",
+              "axioms": []
+            }
+          ],
+          "manifest_kind": "module"
+        }
+      },
+      {
+        "case": "output_changed",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "matched": true,
+        "result": {
+          "verdict": "FAIL",
+          "compiler_outcome": "SUCCESS",
+          "compiler_exit_code": 0,
+          "failure_reasons": [
+            "output_sha256 mismatch: Fixture.olean"
+          ],
+          "evaluator_errors": [],
+          "private_declarations": [],
+          "printed_declarations": [
+            {
+              "printed_name": "A.p",
+              "manifest_name": "A.p",
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ]
+            }
+          ],
+          "manifest_kind": "module"
+        }
+      },
+      {
+        "case": "missing_log",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "matched": true,
+        "result": {
+          "verdict": "FAIL",
+          "compiler_outcome": "SUCCESS",
+          "compiler_exit_code": 0,
+          "failure_reasons": [
+            "missing log: Fixture.check_v1.log",
+            "expected declaration has no print line: A.p"
+          ],
+          "evaluator_errors": [],
+          "private_declarations": [],
+          "printed_declarations": [],
+          "manifest_kind": "module"
+        }
+      },
+      {
+        "case": "truncated_print",
+        "expected": "EVALUATOR_ERROR",
+        "actual": "EVALUATOR_ERROR",
+        "matched": true,
+        "result": {
+          "verdict": "EVALUATOR_ERROR",
+          "compiler_outcome": "SUCCESS",
+          "compiler_exit_code": 0,
+          "failure_reasons": [
+            "expected declaration has no print line: A.p"
+          ],
+          "evaluator_errors": [
+            "malformed/truncated axiom print in log"
+          ],
+          "private_declarations": [],
+          "printed_declarations": [],
+          "manifest_kind": "module"
+        }
+      },
+      {
+        "case": "sorry_in_diagnostic",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "matched": true,
+        "result": {
+          "verdict": "FAIL",
+          "compiler_outcome": "SUCCESS",
+          "compiler_exit_code": 0,
+          "failure_reasons": [
+            "sorryAx anywhere in log"
+          ],
+          "evaluator_errors": [],
+          "private_declarations": [],
+          "printed_declarations": [
+            {
+              "printed_name": "A.p",
+              "manifest_name": "A.p",
+              "axioms": []
+            }
+          ],
+          "manifest_kind": "module"
+        }
+      }
+    ]
+  },
+  "stderr": ""
+}

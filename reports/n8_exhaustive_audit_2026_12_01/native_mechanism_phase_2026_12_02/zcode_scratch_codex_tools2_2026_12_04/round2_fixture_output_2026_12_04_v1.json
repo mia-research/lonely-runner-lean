@@ -1,0 +1,517 @@
+{
+  "matched": 18,
+  "total": 18,
+  "results": [
+    {
+      "case": "all_forms",
+      "expected": "PASS",
+      "actual": "PASS",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "matched": true,
+      "result": {
+        "verdict": "PASS",
+        "compiler_outcome": "SUCCESS",
+        "compiler_exit_code": 0,
+        "failure_reasons": [],
+        "evaluator_errors": [],
+        "private_declarations": [
+          {
+            "name": "Forms.pd",
+            "same_defining_file": true,
+            "printed": true,
+            "note": "Private names cannot be checked from another file; only exact same-file prints are usable."
+          },
+          {
+            "name": "Forms.pa",
+            "same_defining_file": true,
+            "printed": true,
+            "note": "Private names cannot be checked from another file; only exact same-file prints are usable."
+          },
+          {
+            "name": "Forms.pi",
+            "same_defining_file": true,
+            "printed": true,
+            "note": "Private names cannot be checked from another file; only exact same-file prints are usable."
+          }
+        ],
+        "printed_declarations": [
+          {
+            "printed_name": "Forms.t",
+            "manifest_name": "Forms.t",
+            "axioms": []
+          },
+          {
+            "printed_name": "Forms.l",
+            "manifest_name": "Forms.l",
+            "axioms": []
+          },
+          {
+            "printed_name": "Forms.d",
+            "manifest_name": "Forms.d",
+            "axioms": []
+          },
+          {
+            "printed_name": "Forms.nd",
+            "manifest_name": "Forms.nd",
+            "axioms": []
+          },
+          {
+            "printed_name": "Forms.a",
+            "manifest_name": "Forms.a",
+            "axioms": []
+          },
+          {
+            "printed_name": "Forms.named",
+            "manifest_name": "Forms.named",
+            "axioms": []
+          },
+          {
+            "printed_name": "_private.Fixture.0.Forms.pd",
+            "manifest_name": "Forms.pd",
+            "axioms": []
+          },
+          {
+            "printed_name": "_private.Fixture.0.Forms.pa",
+            "manifest_name": "Forms.pa",
+            "axioms": []
+          },
+          {
+            "printed_name": "_private.Fixture.0.Forms.pi",
+            "manifest_name": "Forms.pi",
+            "axioms": []
+          }
+        ],
+        "manifest_kind": "module"
+      }
+    },
+    {
+      "case": "missing_def",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "matched": true,
+      "result": {
+        "verdict": "FAIL",
+        "compiler_outcome": "SUCCESS",
+        "compiler_exit_code": 0,
+        "failure_reasons": [
+          "expected declaration has no print line: Forms.d"
+        ],
+        "evaluator_errors": [],
+        "private_declarations": [
+          {
+            "name": "Forms.pd",
+            "same_defining_file": true,
+            "printed": true,
+            "note": "Private names cannot be checked from another file; only exact same-file prints are usable."
+          },
+          {
+            "name": "Forms.pa",
+            "same_defining_file": true,
+            "printed": true,
+            "note": "Private names cannot be checked from another file; only exact same-file prints are usable."
+          },
+          {
+            "name": "Forms.pi",
+            "same_defining_file": true,
+            "printed": true,
+            "note": "Private names cannot be checked from another file; only exact same-file prints are usable."
+          }
+        ],
+        "printed_declarations": [
+          {
+            "printed_name": "Forms.t",
+            "manifest_name": "Forms.t",
+            "axioms": []
+          },
+          {
+            "printed_name": "Forms.l",
+            "manifest_name": "Forms.l",
+            "axioms": []
+          },
+          {
+            "printed_name": "Forms.nd",
+            "manifest_name": "Forms.nd",
+            "axioms": []
+          },
+          {
+            "printed_name": "Forms.a",
+            "manifest_name": "Forms.a",
+            "axioms": []
+          },
+          {
+            "printed_name": "Forms.named",
+            "manifest_name": "Forms.named",
+            "axioms": []
+          },
+          {
+            "printed_name": "_private.Fixture.0.Forms.pd",
+            "manifest_name": "Forms.pd",
+            "axioms": []
+          },
+          {
+            "printed_name": "_private.Fixture.0.Forms.pa",
+            "manifest_name": "Forms.pa",
+            "axioms": []
+          },
+          {
+            "printed_name": "_private.Fixture.0.Forms.pi",
+            "manifest_name": "Forms.pi",
+            "axioms": []
+          }
+        ],
+        "manifest_kind": "module"
+      }
+    },
+    {
+      "case": "missing_abbrev",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "matched": true,
+      "result": {
+        "verdict": "FAIL",
+        "compiler_outcome": "SUCCESS",
+        "compiler_exit_code": 0,
+        "failure_reasons": [
+          "expected declaration has no print line: Forms.a"
+        ],
+        "evaluator_errors": [],
+        "private_declarations": [
+          {
+            "name": "Forms.pd",
+            "same_defining_file": true,
+            "printed": true,
+            "note": "Private names cannot be checked from another file; only exact same-file prints are usable."
+          },
+          {
+            "name": "Forms.pa",
+            "same_defining_file": true,
+            "printed": true,
+            "note": "Private names cannot be checked from another file; only exact same-file prints are usable."
+          },
+          {
+            "name": "Forms.pi",
+            "same_defining_file": true,
+            "printed": true,
+            "note": "Private names cannot be checked from another file; only exact same-file prints are usable."
+          }
+        ],
+        "printed_declarations": [
+          {
+            "printed_name": "Forms.t",
+            "manifest_name": "Forms.t",
+            "axioms": []
+          },
+          {
+            "printed_name": "Forms.l",
+            "manifest_name": "Forms.l",
+            "axioms": []
+          },
+          {
+            "printed_name": "Forms.d",
+            "manifest_name": "Forms.d",
+            "axioms": []
+          },
+          {
+            "printed_name": "Forms.nd",
+            "manifest_name": "Forms.nd",
+            "axioms": []
+          },
+          {
+            "printed_name": "Forms.named",
+            "manifest_name": "Forms.named",
+            "axioms": []
+          },
+          {
+            "printed_name": "_private.Fixture.0.Forms.pd",
+            "manifest_name": "Forms.pd",
+            "axioms": []
+          },
+          {
+            "printed_name": "_private.Fixture.0.Forms.pa",
+            "manifest_name": "Forms.pa",
+            "axioms": []
+          },
+          {
+            "printed_name": "_private.Fixture.0.Forms.pi",
+            "manifest_name": "Forms.pi",
+            "axioms": []
+          }
+        ],
+        "manifest_kind": "module"
+      }
+    },
+    {
+      "case": "missing_instance",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "matched": true,
+      "result": {
+        "verdict": "FAIL",
+        "compiler_outcome": "SUCCESS",
+        "compiler_exit_code": 0,
+        "failure_reasons": [
+          "expected declaration has no print line: Forms.named"
+        ],
+        "evaluator_errors": [],
+        "private_declarations": [
+          {
+            "name": "Forms.pd",
+            "same_defining_file": true,
+            "printed": true,
+            "note": "Private names cannot be checked from another file; only exact same-file prints are usable."
+          },
+          {
+            "name": "Forms.pa",
+            "same_defining_file": true,
+            "printed": true,
+            "note": "Private names cannot be checked from another file; only exact same-file prints are usable."
+          },
+          {
+            "name": "Forms.pi",
+            "same_defining_file": true,
+            "printed": true,
+            "note": "Private names cannot be checked from another file; only exact same-file prints are usable."
+          }
+        ],
+        "printed_declarations": [
+          {
+            "printed_name": "Forms.t",
+            "manifest_name": "Forms.t",
+            "axioms": []
+          },
+          {
+            "printed_name": "Forms.l",
+            "manifest_name": "Forms.l",
+            "axioms": []
+          },
+          {
+            "printed_name": "Forms.d",
+            "manifest_name": "Forms.d",
+            "axioms": []
+          },
+          {
+            "printed_name": "Forms.nd",
+            "manifest_name": "Forms.nd",
+            "axioms": []
+          },
+          {
+            "printed_name": "Forms.a",
+            "manifest_name": "Forms.a",
+            "axioms": []
+          },
+          {
+            "printed_name": "_private.Fixture.0.Forms.pd",
+            "manifest_name": "Forms.pd",
+            "axioms": []
+          },
+          {
+            "printed_name": "_private.Fixture.0.Forms.pa",
+            "manifest_name": "Forms.pa",
+            "axioms": []
+          },
+          {
+            "printed_name": "_private.Fixture.0.Forms.pi",
+            "manifest_name": "Forms.pi",
+            "axioms": []
+          }
+        ],
+        "manifest_kind": "module"
+      }
+    },
+    {
+      "case": "common_listed",
+      "expected": "PASS",
+      "actual": "PASS",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "matched": true,
+      "result": {
+        "verdict": "PASS",
+        "compiler_outcome": "SUCCESS",
+        "compiler_exit_code": 0,
+        "failure_reasons": [],
+        "evaluator_errors": [],
+        "private_declarations": [],
+        "printed_declarations": [
+          {
+            "printed_name": "Imported.p",
+            "manifest_name": "Imported.p",
+            "axioms": []
+          }
+        ],
+        "manifest_kind": "common_import"
+      }
+    },
+    {
+      "case": "common_unlisted",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "matched": true,
+      "result": {
+        "verdict": "FAIL",
+        "compiler_outcome": "SUCCESS",
+        "compiler_exit_code": 0,
+        "failure_reasons": [
+          "printed name not in manifest: Other.unlisted"
+        ],
+        "evaluator_errors": [],
+        "private_declarations": [],
+        "printed_declarations": [
+          {
+            "printed_name": "Imported.p",
+            "manifest_name": "Imported.p",
+            "axioms": []
+          },
+          {
+            "printed_name": "Other.unlisted",
+            "manifest_name": "Other.unlisted",
+            "axioms": []
+          }
+        ],
+        "manifest_kind": "common_import"
+      }
+    },
+    {
+      "case": "common_missing",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "matched": true,
+      "result": {
+        "verdict": "FAIL",
+        "compiler_outcome": "SUCCESS",
+        "compiler_exit_code": 0,
+        "failure_reasons": [
+          "expected declaration has no print line: Imported.p"
+        ],
+        "evaluator_errors": [],
+        "private_declarations": [],
+        "printed_declarations": [],
+        "manifest_kind": "common_import"
+      }
+    },
+    {
+      "case": "common_no_source_module",
+      "expected": "EVALUATOR_ERROR",
+      "actual": "EVALUATOR_ERROR",
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "matched": true,
+      "result": {
+        "verdict": "EVALUATOR_ERROR",
+        "compiler_outcome": "SUCCESS",
+        "compiler_exit_code": 0,
+        "failure_reasons": [],
+        "evaluator_errors": [
+          "ValueError: common_import entry needs source_module and must be public"
+        ],
+        "private_declarations": [],
+        "printed_declarations": [],
+        "manifest_kind": "common_import"
+      }
+    },
+    {
+      "case": "unknown_kind",
+      "expected": "EVALUATOR_ERROR",
+      "actual": "EVALUATOR_ERROR",
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "matched": true,
+      "result": {
+        "verdict": "EVALUATOR_ERROR",
+        "compiler_outcome": "SUCCESS",
+        "compiler_exit_code": 0,
+        "failure_reasons": [],
+        "evaluator_errors": [
+          "ValueError: unknown manifest kind: other"
+        ],
+        "private_declarations": [],
+        "printed_declarations": []
+      }
+    },
+    {
+      "case": "all_forms_source_census",
+      "expected": [
+        "Forms.t",
+        "Forms.l",
+        "Forms.d",
+        "Forms.nd",
+        "Forms.a",
+        "Forms.named",
+        "Forms.pd",
+        "Forms.pa",
+        "Forms.pi"
+      ],
+      "actual": [
+        "Forms.t",
+        "Forms.l",
+        "Forms.d",
+        "Forms.nd",
+        "Forms.a",
+        "Forms.named",
+        "Forms.pd",
+        "Forms.pa",
+        "Forms.pi"
+      ],
+      "matched": true
+    },
+    {
+      "case": "exit_truth_table_000",
+      "expected": 1,
+      "actual": 1,
+      "matched": true
+    },
+    {
+      "case": "exit_truth_table_001",
+      "expected": 1,
+      "actual": 1,
+      "matched": true
+    },
+    {
+      "case": "exit_truth_table_010",
+      "expected": 1,
+      "actual": 1,
+      "matched": true
+    },
+    {
+      "case": "exit_truth_table_011",
+      "expected": 1,
+      "actual": 1,
+      "matched": true
+    },
+    {
+      "case": "exit_truth_table_100",
+      "expected": 1,
+      "actual": 1,
+      "matched": true
+    },
+    {
+      "case": "exit_truth_table_101",
+      "expected": 1,
+      "actual": 1,
+      "matched": true
+    },
+    {
+      "case": "exit_truth_table_110",
+      "expected": 1,
+      "actual": 1,
+      "matched": true
+    },
+    {
+      "case": "exit_truth_table_111",
+      "expected": 0,
+      "actual": 0,
+      "matched": true
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 16 | "Commits `7c6bcf52` and `d92b8f75`. Nothing is pushed." | Rule 16 lift: "nothing is committed unless the owner asks". The draft shows commits next to Lean modules (`ZCodeTailCanonicalHandoversDec4V4.lean`, the kernel checks) and does not say the owner asked for them.
+- Rule 21 | "I adopted two things from the Codex audit before you ruled on whether the audit is useful: a single run record, and a generated one-page run sheet." | "No new proof-scaffolding or architecture documents". These are new coordination documents, adopted without an owner ruling.
+
+Existence step named: n/a (no existence claim)

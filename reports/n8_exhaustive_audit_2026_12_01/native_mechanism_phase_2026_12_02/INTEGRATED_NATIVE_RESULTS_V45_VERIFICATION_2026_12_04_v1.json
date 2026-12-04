@@ -1,0 +1,51 @@
+{
+ "record": "INTEGRATED_NATIVE_RESULTS_V45_VERIFICATION_2026_12_04_v1",
+ "created_utc": "2026-12-04T07:53:43.384329+00:00",
+ "controller": "zcode_root",
+ "common_import": "IntegratedNativeResultsV45",
+ "imports": "IntegratedNativeResultsV44 plus the module below. No other new dependency.",
+ "check": {
+  "exit_code": 0,
+  "axiom_prints": 2,
+  "axioms_within_standard": true,
+  "source_sha256": "1ecfc3deb5678764a094b8c5ab0cb55149c1cfacb7fc776e5423a3b629448742",
+  "check_record_sha256": "6d8d4113495e01da520d62371c78c1f7f2a16b785b8f87485cb99f74b03ff94e",
+  "runner_record": "ZCODE_ROOT_CHECK_COMMON45_w1.json"
+ },
+ "modules": [
+  {
+   "module": "ZCodeTailCanonicalHandoversDec4V4",
+   "build": {
+    "status": "checked",
+    "exit_code": 0,
+    "check_record": "ZCodeTailCanonicalHandoversDec4V4.check_v1.json",
+    "check_record_sha256": "cadb5fac025a249d54a6d8477fa36cfcf7f85bd3e3a34c4b57deb770de5088c7",
+    "axiom_prints": 3,
+    "source_matches_disk": true
+   },
+   "correctness_review": {
+    "file": "ZCodeReviewCanonicalHandoversV4_2026_12_04_v1.md",
+    "sha256": "58cb2404e82d0732916dd0548a94c21000b07b3f2d23ee3719ff0ec7e6ab451a",
+    "verdict": "APPROVE-WITH-NOTES",
+    "block": 0,
+    "major": 0,
+    "minor": 3
+   },
+   "frame_review": {
+    "file": "ZCodeReviewCanonicalHandoversV4_2026_12_04_v1.md",
+    "sha256": "58cb2404e82d0732916dd0548a94c21000b07b3f2d23ee3719ff0ec7e6ab451a",
+    "verdict": "APPROVE-WITH-NOTES",
+    "note": "one review file covers correctness and framework frame"
+   },
+   "integration": "IntegratedNativeResultsV45",
+   "provenance": "codex source V2 (ZCodeTailCanonicalHandoversDec4V2.record_v1.json). V2 and V3 aborted before compiling: a header comment line began with the import keyword. V4 is V2 with header lines reworded; the root compared both files from the namespace line to the end: identical.",
+   "root_confirmed_notes": [
+    "F1 (MINOR, confirmed): the paid second_window_forced_three_handovers states 9/8 < V1 < 11/8, V1 < V2 < 13/8, V2 < V3 < 15/8 (ZCodeTailKAnchorAfterDec4V3.lean:314-316); canonical_anchor_three_handovers states none of them. The delivered statement is what the brief and the note's row 2 asked for and claims nothing stronger; the six inequalities are owed to a later version.",
+    "F2 (MINOR, confirmed): the seven comparable conditions are hypotheses the proofs do not use (V4 lines 53-56 and 89-92); disclosed in the header.",
+    "F3 (MINOR, confirmed): the namespace is N8Review.ZCodeTailCanonicalHandoversDec4V1 while the file is V4; the V1 draft is never imported."
+   ]
+  }
+ ],
+ "scope": "Coexistence of a scoped result at its recorded premises. Not an unconditional universal assembly. G1 and G2 remain open.",
+ "not_yet_integrated": []
+}

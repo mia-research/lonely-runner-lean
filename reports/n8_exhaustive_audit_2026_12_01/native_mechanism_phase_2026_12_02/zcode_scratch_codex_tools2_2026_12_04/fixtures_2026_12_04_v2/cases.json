@@ -1,0 +1,38 @@
+[
+  {
+    "case": "all_forms",
+    "expected": "PASS"
+  },
+  {
+    "case": "missing_def",
+    "expected": "FAIL"
+  },
+  {
+    "case": "missing_abbrev",
+    "expected": "FAIL"
+  },
+  {
+    "case": "missing_instance",
+    "expected": "FAIL"
+  },
+  {
+    "case": "common_listed",
+    "expected": "PASS"
+  },
+  {
+    "case": "common_unlisted",
+    "expected": "FAIL"
+  },
+  {
+    "case": "common_missing",
+    "expected": "FAIL"
+  },
+  {
+    "case": "common_no_source_module",
+    "expected": "EVALUATOR_ERROR"
+  },
+  {
+    "case": "unknown_kind",
+    "expected": "EVALUATOR_ERROR"
+  }
+]

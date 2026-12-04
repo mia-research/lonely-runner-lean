@@ -1,0 +1,9 @@
+{
+  "kind": "common_import",
+  "declarations": [
+    {
+      "name": "Imported.p",
+      "private": false
+    }
+  ]
+}

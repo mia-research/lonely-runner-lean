@@ -1,0 +1,33 @@
+Rules: 1, 2, 6, 7, 8, 9, 13, 15, 16, 17, 18, 19, 20, 21, 22.
+
+**Where it stands**
+- [L] Every module of the handover's 13-name suspended queue is in Common42, Common43 or Common44, each with a kernel check and an independent review.
+- [L] The first comparable-tail theorems, by codex, are kernel-clean and in independent review. Not credited yet.
+- The core of the tail has no statement. Two worker notes today say why.
+
+**Your three points**
+- Delegation. Right. Since your warning I had been building tooling by hand, and that is the workers' job. I now do only the single-writer steps (kernel check, promotion, ledger publication, commit, confirming reviews) and I talk to you. Nothing is reduced for its cost (rule 17): three packets ran in parallel this afternoon and two more are running.
+- Stationary runner, proofs from fewer runners. [L] A name search over the 163 files Common44 imports finds no fewer-runner, lower-order or literature name. It has five hits for "stationary", each the prohibition or the note that reader 1 is a reading. That is a test by name. It is not a reading of every proof; the frame reviews are that check. The fence is contract v2, rules 9 and 13. Your framework anchor already answered my question about scope, so I withdrew it.
+- The Codex goal text and the structural audit. Useful. The audit's first two findings were defects in my own work: two live states that disagreed, and a contract clause that forbade what your framework itself does. Both are fixed. The audit is about coordination. Adopting all ten findings would not have moved the mathematics.
+
+**What the packets found on the comparable tail**
+- [L] Kernel-clean, not yet credited: the first three handovers lie on the canonical cascade sequence, and three more follow any anchor at 9/8. The displacement step is the cascade's actual step, `step` and `isMove_step` (`Fresh/Cascade.lean:266` and `:268`).
+- [L] Those two theorems carry the seven comparable conditions as hypotheses the proofs never use (`ZCodeTailCanonicalHandoversDec4V4.lean:48` to `51`: `(_aboveBand : 51 < g 6) (_sixthLarge : 17 < g 5) (_threeComparable : g 4 < (25/3 : ℝ) * g 3)` and four more). They hold for every pin/order/noBand input.
+- [OWED] Codex's note: no smaller forcing statement was identified in the sources it read. Its honest specification is that some lonely instant exists, at some time. I have not confirmed that by my own search.
+- [OWED] Claude's note, read by me only in its final message so far: in your rule-1 frame, the AP or grid arrangement that a comparable tuple deviates from is not identified, and every framework lemma about landing takes the lonely instant as a hypothesis while none produces one.
+- What matters in those two notes: the comparable conditions, the defining features of the tail family, are unused by what is paid. The work has been about every input alike.
+- [PROVISIONAL: covering] Codex's reading, which I have not re-derived: your canonical consumer asks for a landing in the first two windows, which is stronger than the existence of an isolation. Your anchor says the conjecture needs only an isolation.
+
+**My errors today.** Each is corrected, and byte snapshots precede every change.
+- A misspelled ledger key, caught by the consistency check on its first run.
+- A fragment meant as a refusal test, which I ran against the live record. It published.
+- A schema break that left the run sheet one generation behind.
+- A fixture harness whose negative cases never ran. I reported them as if they had, then corrected it.
+- Two header-only versions of codex's module, because I removed one word instead of the keyword that was making the checker abort.
+
+**Three decisions for you**
+1. The tail. Your method is pattern, then rule, then mechanism. The pattern step needs the cascade's own landings on comparable tuples. The Codex goal text forbids new cascade runs. My recommendation: one bounded study of the comparable family in exact rationals, with outputs in the report tree and proof data untouched. Say whether that is allowed.
+2. Rule 21. I adopted two things from the Codex audit before you ruled on whether the audit is useful: a single run record, and a generated one-page run sheet. The auditor reads rule 21 as covering them. If you strike the sheet, I remove it and stop generating it.
+3. The cap-49 gate. Unchanged. It is a certifier run that rests on a cap, and I have not run it.
+
+**Running now:** the review of codex's module, and codex's second tooling round. Commits `7c6bcf52` and `d92b8f75`. Nothing is pushed.
