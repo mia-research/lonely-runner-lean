@@ -1,0 +1,5 @@
+'N8Review.TailNativeCommensurabilityReductionV1.positive_clear_or_native_commensurate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailNativeCommensurabilityReductionV1.check_v4.json

@@ -1,0 +1,1026 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 29.26953895902261,
+  "source_sha256": "6133d67316339f502614d45d98301108e90794e1e9e4d4f678ef0ad6b08b302e",
+  "output_sha256": "c3a42114bf794dba651faef06e9e982a5957e50f1787c68314457e7f179ede33",
+  "log_sha256": "0d5f01ffda006919efbae13e1fcd6ee8058de5469f6e53ecd053ea6f6bd5f4d5",
+  "axiom_rows": [
+    [
+      "N8Review.TailNativeCommensurabilityPhysicalV1.physical_isolation_or_native_commensurability",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ]
+  ],
+  "canonical_dependencies": {
+    "Fresh.Framework": {
+      "module": "Fresh.Framework",
+      "source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "output_sha256": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Framework.olean"
+    },
+    "Fresh.DistIntFract": {
+      "module": "Fresh.DistIntFract",
+      "source_sha256": "276c63715d79dd8ec56b7efcdaccc83d28e873d7d17165444a704c6e17cd27f0",
+      "output_sha256": "07f79f62970e49e6b30b0868a1522cef00e3b4f2a02d4aa03cf886ef057c5bac",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/DistIntFract.olean"
+    },
+    "Fresh.Nv_Defs": {
+      "module": "Fresh.Nv_Defs",
+      "source_sha256": "be99c20433a71d5eb683f99a1d7a539a4c131aa1795250ecd2ad9b57776d77ea",
+      "output_sha256": "ddf8b88de879d84bbd467b0a3d1d4dff6e04bad18bfabb0ea5e0defdef12a10e",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Defs.olean"
+    },
+    "Fresh.Nv_Parts": {
+      "module": "Fresh.Nv_Parts",
+      "source_sha256": "174fc8ced653118d9f0107c98a780fa8a1791cf55a45ea73c1e48492dc86e8b8",
+      "output_sha256": "523cd46507703398deaf2bc8c75c980b986ec791b591f318b32fe96a5983023a",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Parts.olean"
+    },
+    "Fresh.Nv_LemmaPass": {
+      "module": "Fresh.Nv_LemmaPass",
+      "source_sha256": "9db04c378f16832f81462ee191efa3e4dbcb275fa102cfae368a08c0169083cc",
+      "output_sha256": "d30009ef5e56c6597b1dd1e9d7dca5aa2b64c5af91712749831b7e0708fbd12a",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_LemmaPass.olean"
+    },
+    "Fresh.Nv_Reference": {
+      "module": "Fresh.Nv_Reference",
+      "source_sha256": "ba729175deacc3bd7188d1116753705933ba7b4cd6f580d8a475d81ed6b5a6c3",
+      "output_sha256": "1c1043b93f153724ddec238b76f3827063cd60e939484bc2191e1150c9b8877b",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Reference.olean"
+    },
+    "Fresh.Nv_Gaps": {
+      "module": "Fresh.Nv_Gaps",
+      "source_sha256": "12cc30754fe96a439042083384d69071e5091db84060e5d209d4772059a574d8",
+      "output_sha256": "149ac0e5bd36e827adc47fe6cc0a95e1f17ae2f1cf8505ed9e0a4214aaa0679d",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Gaps.olean"
+    },
+    "Fresh.Nv_Sorted": {
+      "module": "Fresh.Nv_Sorted",
+      "source_sha256": "2dc5dc2badc5e12136e8f73b361442530f894b40e9d48650f6cfde23a080d526",
+      "output_sha256": "a366b580aae1b51344a80ba0e78b9fbc018e5eb6a773985847deb4c8262c1811",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Sorted.olean"
+    },
+    "Fresh.Nv_Grid": {
+      "module": "Fresh.Nv_Grid",
+      "source_sha256": "af0f51b52ffd6c9f3e74c65c25b015ee39cf3f080ded61ba4e2f23643cd7b1db",
+      "output_sha256": "54245ff08c76691982f415f1fa6336cc023f317cd60d1c7e4165b5953b374ba1",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Grid.olean"
+    },
+    "Fresh.Nv_Integrality": {
+      "module": "Fresh.Nv_Integrality",
+      "source_sha256": "290ffa527321800db30da1722012c8774e23a45b7569b2f64e16af6d3a9c5c8b",
+      "output_sha256": "f23279a60e99b1dca1aa589ecbad6418e26796db4b2b7caaa44c549a3f65d1fd",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Integrality.olean"
+    },
+    "Fresh.Nv_Band": {
+      "module": "Fresh.Nv_Band",
+      "source_sha256": "0ebc83039e7d94581ba7e00c2e29aab825921021794c80a8bdefda324c3a1dd6",
+      "output_sha256": "4b00e2ec7470c8129566f175f87011010fe7ec625bbcf6d2988b651c7e80785b",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Band.olean"
+    },
+    "Fresh.Nv_Iteration": {
+      "module": "Fresh.Nv_Iteration",
+      "source_sha256": "78bb41062c9127e2ae014afacd87cb753ab794bf024757acf11cdba50c9e1728",
+      "output_sha256": "1f2f7124f74833041453125d72a87464d3e9ce62b797f73d6d40704b8647c452",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Iteration.olean"
+    },
+    "Fresh.Nv_Flanks": {
+      "module": "Fresh.Nv_Flanks",
+      "source_sha256": "d21fc00fe7f9f5f71c5e417cc68dc2cfa88effa540949416b2ca17cb525b63b7",
+      "output_sha256": "883f6b7c2f7eb8364cba46d4e21c025c2bd5b7712646fc5e737fd9d2d618b51a",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Flanks.olean"
+    },
+    "Fresh.Nv_Arrangement": {
+      "module": "Fresh.Nv_Arrangement",
+      "source_sha256": "ffc73dd354de6a315fb343d8af824a68d03338983cd1e780b6576d1a1400f02a",
+      "output_sha256": "3130bae7fc88f5adc89c35d14a1663f8dc149a15d67e22bfbe7ef80b87595bfe",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Arrangement.olean"
+    },
+    "Fresh.Nv_SmallOrders": {
+      "module": "Fresh.Nv_SmallOrders",
+      "source_sha256": "4b52e500be47bf33ca9d42020045095da5d2785a6937fc06be6fcd377ca3d17b",
+      "output_sha256": "47044852af49a7b73f7a2ae0a0e2fc3a98fe481062d631956415bb56dd53662d",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_SmallOrders.olean"
+    },
+    "Fresh.Nv_FourDifferences": {
+      "module": "Fresh.Nv_FourDifferences",
+      "source_sha256": "22cb0cd5208ed753e36d274c09d793b5af90027a196c15093038e40e1303ae28",
+      "output_sha256": "1afa136614ed41230a5c5e574d7b35c238b469419fa591ef30c9a21ec436bf37",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_FourDifferences.olean"
+    },
+    "Fresh.Nv_Target": {
+      "module": "Fresh.Nv_Target",
+      "source_sha256": "8647e89c817f3351596de286fbb508d32e89d591811adbf20d78e1d4bd8f7f1a",
+      "output_sha256": "1c356fe95babb51c3c8fe33bdb72f6af1a6a40070242119900094e25728546dd",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Target.olean"
+    },
+    "Fresh.Nv_Doors": {
+      "module": "Fresh.Nv_Doors",
+      "source_sha256": "c27e02dd9c099333db13456057f6fb5e9eb8945cc234fd6f0830a7987f09baca",
+      "output_sha256": "216e78005bfc16eb71fc260e8391ce90b7922c8e8d90370a8cd8b68634cd60e4",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Doors.olean"
+    },
+    "Fresh.Nv_DoorsN": {
+      "module": "Fresh.Nv_DoorsN",
+      "source_sha256": "ccb8b052eb090d5327ba707eda0850d17173d377e2befbd7fcfeff63bd56af7c",
+      "output_sha256": "3ba70b3b3ff48c3a2b9523836e9dd1af60ab619fad4fd901545b2f6fc72f341f",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_DoorsN.olean"
+    },
+    "Fresh.Nv_FlankFiniteN": {
+      "module": "Fresh.Nv_FlankFiniteN",
+      "source_sha256": "14e7337e1466b1bc47b15b975e3fa96f4b205b8cadb88156324a194f5f27aacc",
+      "output_sha256": "aaf091acbd6c685e428905122b874bded13f614fd846cf37592faabcc4afb0f3",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_FlankFiniteN.olean"
+    },
+    "Fresh.Nv_ResonanceN": {
+      "module": "Fresh.Nv_ResonanceN",
+      "source_sha256": "21491fcae6144745ceef925cccd37624e692c2372f1df8d67661b42b6e3c51ee",
+      "output_sha256": "a24c16d9e318f412caf30289acba1d80b4930a165cc5dfe3758ab9b9b0c990ff",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_ResonanceN.olean"
+    },
+    "Fresh.Nv_ShiftedTotientN": {
+      "module": "Fresh.Nv_ShiftedTotientN",
+      "source_sha256": "1edeae0941b317adff76d74988f6ec9bb4f34a2b7e83a4b8643ade7e3bad355f",
+      "output_sha256": "8266f006c02f19cb06e0ebcff466c24845f4650c0b702f82e0ef4c3fec5712c9",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_ShiftedTotientN.olean"
+    },
+    "Fresh.Nv_VersionB": {
+      "module": "Fresh.Nv_VersionB",
+      "source_sha256": "49e13885e87a6809ec10ef36af98a74ec00e4135dab06bcd4e17b5fbe7209e15",
+      "output_sha256": "2f3b92bba4d662dcd6ed9263d4f01ffdc655127843ba48dea06ee27ad1f8aa11",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_VersionB.olean"
+    },
+    "Fresh.Nv_OrdersThreeFourN": {
+      "module": "Fresh.Nv_OrdersThreeFourN",
+      "source_sha256": "35996c2572dcdeab6b9681d8ec3cb01dfba317d5fe4538c68d0bcc5f33f5bde2",
+      "output_sha256": "2dab0673ce1c47d0ac7ab80e74e466f0ec499e06569d005a58b243804b1c53bc",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrdersThreeFourN.olean"
+    },
+    "Fresh.Nv_FastRunnerN": {
+      "module": "Fresh.Nv_FastRunnerN",
+      "source_sha256": "58233c2ec7000203286d6724d721cb97ccd4e073b2ff69bc097cedf5224eeb6b",
+      "output_sha256": "18bb63bec1600ee02671ce0ee0205f5e727ae33f09fbb3d4a505db867a74c1da",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_FastRunnerN.olean"
+    },
+    "Fresh.Nv_WindowN": {
+      "module": "Fresh.Nv_WindowN",
+      "source_sha256": "95c5a49d1d148dfd8ef434ed8a31b895cfd0848f95a79a3bfbce411508d567ff",
+      "output_sha256": "369158cc9d160b07a0fc99a7d5f7864e402f437521798bf0d847e354ab9080e1",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_WindowN.olean"
+    },
+    "Fresh.Nv_SelfSimilarN": {
+      "module": "Fresh.Nv_SelfSimilarN",
+      "source_sha256": "2e8461d088a73f00100a2b0bd796b80b205813d7f9aabd2dcbcc18844e65d2d3",
+      "output_sha256": "24b313517972bf878f185ea000cc6515076a3e42f1997fd6554dc4babdfb888f",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_SelfSimilarN.olean"
+    },
+    "Fresh.Nv_DescentN": {
+      "module": "Fresh.Nv_DescentN",
+      "source_sha256": "2d84e4fa5dec4b26cbd4998e33dadbafd85e54b60b0b776dec8005917c8265ab",
+      "output_sha256": "7e74b6ca2825f412cce74eafff9898e398b6bd694dd4a4eefbc5f9c40862a7fe",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_DescentN.olean"
+    },
+    "Fresh.Nv_DescentMultiN": {
+      "module": "Fresh.Nv_DescentMultiN",
+      "source_sha256": "73ae6f43f51ab89f515882409c263b0045035939bdd35eeec37af7f75a7d026a",
+      "output_sha256": "d713c93c5714d3bc5ad7240af2cf5f37b1dd0c0a10a468035f89b57b0e64a38c",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_DescentMultiN.olean"
+    },
+    "Fresh.Nv_OrderFiveN": {
+      "module": "Fresh.Nv_OrderFiveN",
+      "source_sha256": "a6314ca82531130a8b96a06f368014b76dc4418e8d7f3f88d8a6ec50fed74e17",
+      "output_sha256": "cdcb1b218cd3a8a245bd84336c6c926d3413c215a1af1f7cbb3ca6618c97d659",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderFiveN.olean"
+    },
+    "Fresh.Nv_OrderFiveResidualN": {
+      "module": "Fresh.Nv_OrderFiveResidualN",
+      "source_sha256": "92c07731ba0f97d1ecfe6d3c7b99a30b1c399616f73af4decd107f8a32582b17",
+      "output_sha256": "080dec410f0252cef5934687cb5d31f772062e294cca69be2216038e23af10d5",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderFiveResidualN.olean"
+    },
+    "Fresh.Nv_TwoGroupsN": {
+      "module": "Fresh.Nv_TwoGroupsN",
+      "source_sha256": "ec8523501a2315ddecadc656ea797e58170ee8227d42e9b149db4f5ef7b33f48",
+      "output_sha256": "19fafc0be95071d01db009baa5f0a2dd130d0b8ddb57066ffa51ef9cb954197c",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_TwoGroupsN.olean"
+    },
+    "Fresh.Nv_RankTwoN": {
+      "module": "Fresh.Nv_RankTwoN",
+      "source_sha256": "758118151ed05a06820baa70f1710a5df4a5aab0f64a8e48103c5e5932d53052",
+      "output_sha256": "1dac18e7dbdd1db2df190f6d2c56b4319f9923611f432a28e8349fddad6b25c9",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_RankTwoN.olean"
+    },
+    "Fresh.Nv_SteppingN": {
+      "module": "Fresh.Nv_SteppingN",
+      "source_sha256": "f7d80d59755d8fe3abbe7e1a97fbd73ea7fe4714297953677c4bcc317a446b55",
+      "output_sha256": "1de7b8a1b391c78efa9350f63ca6c4683d0a1d254af26fc1fd2ad6dfc4721653",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_SteppingN.olean"
+    },
+    "Fresh.Nv_ManyDirectionsN": {
+      "module": "Fresh.Nv_ManyDirectionsN",
+      "source_sha256": "621bdb25a11f369459a3c82b52c9ee2d970074411ca1ab042321937395c9dc89",
+      "output_sha256": "68967c9d879a1f4c1564c528e1a53b56743a908b70fc3283f0f145c9267b17c0",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_ManyDirectionsN.olean"
+    },
+    "Fresh.Nv_RealRowsN": {
+      "module": "Fresh.Nv_RealRowsN",
+      "source_sha256": "dc7e0844a20fc151a04f3786c77075d2395e68b35d7d819003c3c95a103e1f30",
+      "output_sha256": "8ca6a03de71200c84ff5e37eec47dcd25f346450679d9b486704dfc91de60403",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_RealRowsN.olean"
+    },
+    "Fresh.Nv_ExactMergeN": {
+      "module": "Fresh.Nv_ExactMergeN",
+      "source_sha256": "8a118fc544eadd768729b188641bea4f12173da619adb630221d46acef11be31",
+      "output_sha256": "6408972be5e9edc4f09fb71fb2b0b545e6cb5fa4dceeb1fc174ad31700ae7b26",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_ExactMergeN.olean"
+    },
+    "Fresh.Nv_RealTransferN": {
+      "module": "Fresh.Nv_RealTransferN",
+      "source_sha256": "bc1fd88e07f77a6ea860dcefd2f5946ff121d51d58e3f17c43c82287e0028380",
+      "output_sha256": "4ada8f417191da8d4b5a5600095fe8dde0d5c0624f1a758e8c4b5f880089d73b",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_RealTransferN.olean"
+    },
+    "Fresh.Nv_RealFiveN": {
+      "module": "Fresh.Nv_RealFiveN",
+      "source_sha256": "6bcaa11fb5d8b37f34a2700c23213f8f42bb9f5129f00421cc2db3919ec80f98",
+      "output_sha256": "4c647a35b925668666db1eea64202947120b9ed91e9adb94df449e77412808e6",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_RealFiveN.olean"
+    },
+    "Fresh.Nv_MergeFiveN": {
+      "module": "Fresh.Nv_MergeFiveN",
+      "source_sha256": "87afb7ebc6f17a8ca292c4ee10b6e5beaa13659cf4655712d2dc069b89f66324",
+      "output_sha256": "c4fedfc944b9b354d685b5d06ce643ee8fdf4e6f6e6d485144bc0314b0318549",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_MergeFiveN.olean"
+    },
+    "Fresh.Nv_MergeSixN": {
+      "module": "Fresh.Nv_MergeSixN",
+      "source_sha256": "d52ab4f13069053f7bf33ae984c595cdf9980659de6b7055ca0ee8684a7e9a62",
+      "output_sha256": "3ce6374f5c1fbe919d003e35697fdf9a1b51fde16752fc04da63b83c7aa2869f",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_MergeSixN.olean"
+    },
+    "Fresh.Nv_DivisibleFlankN": {
+      "module": "Fresh.Nv_DivisibleFlankN",
+      "source_sha256": "d447f5467d943c1a1f42fc8e4cec5c4631236a1bb7aae8cace45893bb5aedfa4",
+      "output_sha256": "ab074425df06502ff6bab289119ef8060967da34ea8ef633d879799d7c27191a",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_DivisibleFlankN.olean"
+    },
+    "Fresh.Nv_OverlapFlankN": {
+      "module": "Fresh.Nv_OverlapFlankN",
+      "source_sha256": "8ce8d2438966d9b3e52dad157388e268e04861828ba10143393942d1e6583a32",
+      "output_sha256": "481dad49c63612b7166a0106ef86db0c72fe8fd2fad1a58abafbd141aa53f333",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OverlapFlankN.olean"
+    },
+    "Fresh.Nv_NamedFlankN": {
+      "module": "Fresh.Nv_NamedFlankN",
+      "source_sha256": "9eacca7d6597c810f798834c1c39f48e71fdd8d0e411ab5b01ddc316cbabc559",
+      "output_sha256": "a9defa04be8b8b5639dd196109c1e40479fec800d722b520d2dc7c744bdb88b8",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_NamedFlankN.olean"
+    },
+    "Fresh.Nv_OrderSixN": {
+      "module": "Fresh.Nv_OrderSixN",
+      "source_sha256": "b4dfc3aa4a628412383312abfa6c2c4931b2d124427c456bd408fc5353fa83fb",
+      "output_sha256": "cc1681e253572ffcbeadf119f0667056aa9ea213b779d749f2622a97656c6809",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixN.olean"
+    },
+    "Fresh.Nv_GlobalIsolationTwoN": {
+      "module": "Fresh.Nv_GlobalIsolationTwoN",
+      "source_sha256": "92f421fb05e7b29bb91bb242f2e8ac713aa5fac347bcb416e0ccc198fe55a44b",
+      "output_sha256": "1029b304e0a5cd9771671f3d38cf80b1fd8de6556b8feb00f7bb06d8f3fce73d",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_GlobalIsolationTwoN.olean"
+    },
+    "Fresh.Nv_WindowTwoN": {
+      "module": "Fresh.Nv_WindowTwoN",
+      "source_sha256": "c0d899bc9b86a7d91a04f4292e842a963c9bf8788a13119532d5bc11ca00b0f8",
+      "output_sha256": "00f8e23565eba68315bd4d75769509e18da77a1a52ff3175103ce923620c22a5",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_WindowTwoN.olean"
+    },
+    "Fresh.Nv_Together": {
+      "module": "Fresh.Nv_Together",
+      "source_sha256": "2cc8a5b3e5a766b82d45f23e46a64b48db6e437743e0608435b5d8fd4152a65b",
+      "output_sha256": "f67706940b0aaca9dff5f0a6ade121f72386e3111efc750b917113ef1fb5642e",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Together.olean"
+    },
+    "Fresh.Nv_MergeN": {
+      "module": "Fresh.Nv_MergeN",
+      "source_sha256": "ad2951c0bdf87cbd2986266b119643c7b2701c54623f978820278bce09a65104",
+      "output_sha256": "69078d394207f8bf978f32d57078c59ad3fa2f38d63ed7ed90e2e815ef5411ab",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_MergeN.olean"
+    },
+    "Fresh.Nv_MirrorN": {
+      "module": "Fresh.Nv_MirrorN",
+      "source_sha256": "1a6ed3bbdcb6aa02462d969668ac2d16b4ab9cfe151137e8832158325d00219f",
+      "output_sha256": "b80bc5325535ab60b172f29cd8585be3314428fd235c1b0b75a227d0f9583f22",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_MirrorN.olean"
+    },
+    "Fresh.Nv_OrderSixEightN": {
+      "module": "Fresh.Nv_OrderSixEightN",
+      "source_sha256": "bea06fb1f96835280ff62190466d6d590bb6329c4f3aa384916242bd7721d322",
+      "output_sha256": "a47bd496852295de61df37652a489043ea467b080c78e713716f650f1913c84a",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixEightN.olean"
+    },
+    "Fresh.Nv_OrderSixSecSevenNativeN": {
+      "module": "Fresh.Nv_OrderSixSecSevenNativeN",
+      "source_sha256": "c4d5b600eb1b7a4d0a6486e431badc0b48af0a9b384a961f629d8cc35014bc1a",
+      "output_sha256": "56a3300a153006895a22741363f24b7314616a9016ddb1be982cf021dcf41d90",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixSecSevenNativeN.olean"
+    },
+    "Fresh.Nv_OrderSixEightNativeN": {
+      "module": "Fresh.Nv_OrderSixEightNativeN",
+      "source_sha256": "ae9ae993289e6814b82b6898a7b59e21bfcd29b4161019ac0552a83a75f41030",
+      "output_sha256": "922018a3de4f20674814616311f12f2747fbd9b83150ffecb24d6aa4dbb17aa0",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixEightNativeN.olean"
+    },
+    "Fresh.Nv_OrderSixSecSevenN": {
+      "module": "Fresh.Nv_OrderSixSecSevenN",
+      "source_sha256": "fdf04c89ff2cf92eb52a7b9b422c31d24ef6a1584e7ab49d654982aa6b6c5971",
+      "output_sha256": "c3a20e650374b9666b29478123c21399e9c2110ec2e7eefcab6c41bb5bc3c901",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixSecSevenN.olean"
+    },
+    "Fresh.Nv_NamedWindowSixN": {
+      "module": "Fresh.Nv_NamedWindowSixN",
+      "source_sha256": "9483067c7f93632233aacd79af7449cd7fe8a95d3887fd559842fd491e571b83",
+      "output_sha256": "02d51a0e76fadd5eda5f250155afb5a86f95ac01e7ef048eccd965dc135fd3c2",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_NamedWindowSixN.olean"
+    },
+    "Fresh.Nv_OrderSixSecSevenCasesN": {
+      "module": "Fresh.Nv_OrderSixSecSevenCasesN",
+      "source_sha256": "0d1c0d1f0bc54493264025bb517fcfddb76a8faecc388afcc8d48716cdb03b01",
+      "output_sha256": "2cf21b536ffe72dd3c2885ffc745e8142b4dcf4a130def302b4037035f4fe1ae",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixSecSevenCasesN.olean"
+    },
+    "Fresh.Nv_OrderSixFiveLayerN": {
+      "module": "Fresh.Nv_OrderSixFiveLayerN",
+      "source_sha256": "7de0bcfbe0d9706ab9fe66e4acedca034b78d36f13e2834e3bb67461169883d2",
+      "output_sha256": "014a498bfc0cbc20281d80bd20e868bc6d3719da089b811bc98e0c01fe1ec445",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixFiveLayerN.olean"
+    },
+    "Fresh.Nv_OrderSixPropElevenN": {
+      "module": "Fresh.Nv_OrderSixPropElevenN",
+      "source_sha256": "e162308a3d44a89853654d41e45a7aee20a4569928186ba9e08657f33a940def",
+      "output_sha256": "1be9bdd364b2b00cf86fdded17371b971629d4b6bd241cda09e7412d3e0ea86f",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixPropElevenN.olean"
+    },
+    "Fresh.Nv_OrderSixSecFiveN": {
+      "module": "Fresh.Nv_OrderSixSecFiveN",
+      "source_sha256": "58c54bfbc8f6cd22fcb93cbd570830fd3e36c4833fbfc2d1ad1e5840a93e1b58",
+      "output_sha256": "53a5ec8203956edc8dd531b98fce222c964a0d8a1f9e655c7a18f65d3cb5b0b7",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSecFiveN.olean"
+    },
+    "Fresh.Nv_OrderSixPropElevenEN": {
+      "module": "Fresh.Nv_OrderSixPropElevenEN",
+      "source_sha256": "9d95ee9153a4f5fb88a5ceac05bffdafcd4a4577ca326420e19729fc17e574a6",
+      "output_sha256": "d5562a26c724d40e2e415e9efd9dd960ccc8a76272d3b5390f49a05313f005d8",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixPropElevenEN.olean"
+    },
+    "Fresh.Nv_OrderSixSecFiveEN": {
+      "module": "Fresh.Nv_OrderSixSecFiveEN",
+      "source_sha256": "86e37a7d6372428316c0989f1c65a9a0a89b8b5b1fbc5096a23f5a1a0e4275e2",
+      "output_sha256": "b47c69ad5cfae6c32edc39faa78a29d59acf783a6fa6b267c218b55a9b5b9538",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSecFiveEN.olean"
+    },
+    "Fresh.Nv_OrderSixSixN": {
+      "module": "Fresh.Nv_OrderSixSixN",
+      "source_sha256": "8754707be6f71e95de6c13133f6b4e6dd7a6f70e13a3388b2aae8139ecafc93f",
+      "output_sha256": "4cdf61ff3f22ccffdda6f250a5cbc859c408b7c71b783615c4b4933dfff616d7",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixSixN.olean"
+    },
+    "Fresh.Nv_OrderSixSixNativeN": {
+      "module": "Fresh.Nv_OrderSixSixNativeN",
+      "source_sha256": "ee20fd746c8e71acd909d8fef771deff7b1f82d0d65f95410e72d18ca5610be1",
+      "output_sha256": "d84a8a83a2957c62196183b9c74f90de4352bdaff8937fa5db5ebb0e5e7124e1",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSixNativeN.olean"
+    },
+    "Fresh.Nv_OrderSixSixRestN": {
+      "module": "Fresh.Nv_OrderSixSixRestN",
+      "source_sha256": "ebd98d572fe518017d26bc575dc5737696b09e8ae27c727e5f052e08e81f1a4b",
+      "output_sha256": "198d2a103542ef0b988dbdcadf5130cc3db4757b33b74d90471760443d261473",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSixRestN.olean"
+    },
+    "Fresh.Nv_OrderSixSecFiveNativeK1LargeN": {
+      "module": "Fresh.Nv_OrderSixSecFiveNativeK1LargeN",
+      "source_sha256": "ebc7577fb2990d3d3022ac386b94c02b571352b743849de48ad20996e972b14b",
+      "output_sha256": "c7af395b70876a06ddf6111305048c7e352e63ef3ac1aae7b86412df1c45af15",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSecFiveNativeK1LargeN.olean"
+    },
+    "Fresh.Nv_OrderSixSecFiveNativeK2N": {
+      "module": "Fresh.Nv_OrderSixSecFiveNativeK2N",
+      "source_sha256": "1ec8c30d97e3e83287770673074a6fe4e6d8acd355d931ccd73e8da775aa3859",
+      "output_sha256": "7ea8df197699e9c4cf3813ab1594fc2509c851a426ba1e5fa432385ed6b07566",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSecFiveNativeK2N.olean"
+    },
+    "Fresh.Nv_OrderSixSecFiveNativeK1SmallN": {
+      "module": "Fresh.Nv_OrderSixSecFiveNativeK1SmallN",
+      "source_sha256": "a1d4207ab3c647712c8fdd0200ba0933fc9ca8f185ad22e29ba399f0bcd600a8",
+      "output_sha256": "454801e5de942328e8e5065bbda09ce80f114307708e9624659b3cf2206aa853",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSecFiveNativeK1SmallN.olean"
+    },
+    "Fresh.Nv_OrderSixSecFiveNativeK1MidN": {
+      "module": "Fresh.Nv_OrderSixSecFiveNativeK1MidN",
+      "source_sha256": "51e2b0633fdc6d827e08e21d0c990fb2d7af9bf249ec76b2f5615269ed2b203d",
+      "output_sha256": "802b079f86b9f4fa1e49cbc11ae95821d5de590ad31be3e940c7bafb719897f2",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSecFiveNativeK1MidN.olean"
+    },
+    "Fresh.Nv_OrderSixSecFiveNativeN": {
+      "module": "Fresh.Nv_OrderSixSecFiveNativeN",
+      "source_sha256": "4f4951cff5a214e091e3a1382a3e6b262f178f7612363dd74ea1e148ff5508df",
+      "output_sha256": "6df3ceff93fefbaa72ac9b951ffbe194a02289406b84fe80d38a2f48f5cbd642",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSecFiveNativeN.olean"
+    },
+    "Fresh.Nv_OrderSixWholeN": {
+      "module": "Fresh.Nv_OrderSixWholeN",
+      "source_sha256": "f283715cfc7db0d60a4359b10629e98ba0604a583f272c8d67aa0470fa608ed8",
+      "output_sha256": "1d943e90aafd33628ee3987e875c14a0547688d78292ed98f59583d341fd6708",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixWholeN.olean"
+    },
+    "Fresh.Nv_RealSixN": {
+      "module": "Fresh.Nv_RealSixN",
+      "source_sha256": "8d14a5214c7ad027876155a2a370d694d0091cfbf4423ece94481e790b42c193",
+      "output_sha256": "bf37d8d74438bbe20c5a5c5032c9bcdebb2ba720a9a991f42c16cf914892f2d4",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_RealSixN.olean"
+    },
+    "Fresh.Nv_OrderSevenTotientN": {
+      "module": "Fresh.Nv_OrderSevenTotientN",
+      "source_sha256": "edd1d80fef103dd7b81d5eb353e11a7eafe1b222a0e3b8638bcc926fea9afb8b",
+      "output_sha256": "a54f854812cc82f1ec5fffce0c7b7f9b7ed8f33d8783bf47a1b3b72ce7773a61",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenTotientN.olean"
+    },
+    "Fresh.Nv_OrderSevenS5cN": {
+      "module": "Fresh.Nv_OrderSevenS5cN",
+      "source_sha256": "426816ebe0dd177023f265d590da1079a0ce3950141256e31f33c23b5a3f45f3",
+      "output_sha256": "4a1bcc9e9c4a3570464251880eb9578ac5c8ea0464e66aa04223550dc6246b47",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS5cN.olean"
+    },
+    "Fresh.Nv_OrderSevenDefsN": {
+      "module": "Fresh.Nv_OrderSevenDefsN",
+      "source_sha256": "ef11f5f5da46098ece8966668aaeb6aa44717d32a668c3971439725998d936a1",
+      "output_sha256": "68ebc1fcba71ed1d08a7d13e243f5e89c789aa9cc07c008a72850a33d3b182ab",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenDefsN.olean"
+    },
+    "Fresh.Nv_OrderSevenFilterN": {
+      "module": "Fresh.Nv_OrderSevenFilterN",
+      "source_sha256": "90ae315231e392887cbad53de3f0ae7db37f900103bf9ea93aacef4dc8f1c7ee",
+      "output_sha256": "4e5fc869c0cdb6af2088770202f5193b39de72b6d97938ee7f219364dfb7cc90",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenFilterN.olean"
+    },
+    "Fresh.Nv_OrderSevenA4N": {
+      "module": "Fresh.Nv_OrderSevenA4N",
+      "source_sha256": "2e8178e03182d8657c97c92ad785b237591f29b858848e366b4f1d43c60e72de",
+      "output_sha256": "0091983a93de462825a55a083acdeec9904b2d1eb3db4871a72230ff153b0cfc",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenA4N.olean"
+    },
+    "Fresh.Nv_OrderSevenS5N": {
+      "module": "Fresh.Nv_OrderSevenS5N",
+      "source_sha256": "167d0e4666c53bd1b3dc7664233096a9187c9221da37c3bc3ed9f9dbfa000d4b",
+      "output_sha256": "826cf86038fc2c631869247af854e791f5e153b336c6559c0b9da7bd0a080d03",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS5N.olean"
+    },
+    "Fresh.Nv_OrderSevenS5bN": {
+      "module": "Fresh.Nv_OrderSevenS5bN",
+      "source_sha256": "0591150581e73e6bf8adbbdad9f85334f2cbf50f12b466161396eb63437c4d31",
+      "output_sha256": "5b7f7660e4b98da644f5ebf851dfab86e5457364f4253807fc703bfc6edd6336",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS5bN.olean"
+    },
+    "Fresh.Nv_OrderSevenLemmasN": {
+      "module": "Fresh.Nv_OrderSevenLemmasN",
+      "source_sha256": "0771e73a488cbee79be3e3b309c356e8f972d5c075113dcfef2e506f9dea783f",
+      "output_sha256": "1c90990009e102e624dbdf3030086bbde512924ff01deb7c4e380cff729a9307",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenLemmasN.olean"
+    },
+    "Fresh.Nv_OrderSevenL79N": {
+      "module": "Fresh.Nv_OrderSevenL79N",
+      "source_sha256": "42a89c5e488c56886c24c97421368df3fdb0f42114a180f618e8f48a2c76f190",
+      "output_sha256": "ce961f47c13b5e03bf99f685164f263f1be4eccafbb058d9339f02ece2e6c105",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenL79N.olean"
+    },
+    "Fresh.Nv_OrderSevenL1012N": {
+      "module": "Fresh.Nv_OrderSevenL1012N",
+      "source_sha256": "c253085759b3d6fd58eaa6ef05b9f093d735831a6b71fe7f8ce9bbd7906d9f65",
+      "output_sha256": "ae0f0b4e72221dfaf6da761f5d334aaf0d4e04a919bb56a37e950f4090f777c1",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenL1012N.olean"
+    },
+    "Fresh.Nv_OrderSevenC61N": {
+      "module": "Fresh.Nv_OrderSevenC61N",
+      "source_sha256": "68ee1a52620604161c7b93a42951d2e08aa2819f9b82107b7133f63493a301cb",
+      "output_sha256": "7c4fe94c331dc26b21ace782591a1f58f2b42d29b705fe12ebacd5b32a2db2ff",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenC61N.olean"
+    },
+    "Fresh.Nv_OrderSevenC66N": {
+      "module": "Fresh.Nv_OrderSevenC66N",
+      "source_sha256": "bb08777a98f8aaee159b4ceb1bb7f096bd921e61bfe7b57fcfed704d511b3d56",
+      "output_sha256": "58f2243bc6c4acc018337b3e38604473156644a6779ca8acfa0f9d419ce5c184",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenC66N.olean"
+    },
+    "Fresh.Nv_OrderSevenA5ZeroN": {
+      "module": "Fresh.Nv_OrderSevenA5ZeroN",
+      "source_sha256": "ac6d8c9ff557f3b188164747f8250b99abd5a15807640fd662a41fec50e2c56b",
+      "output_sha256": "e729bc947e073ca8bcf18834a0adb7014a5e3c9cef3a92d311abbbe34c0e2216",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenA5ZeroN.olean"
+    },
+    "Fresh.Nv_OrderSevenA5N": {
+      "module": "Fresh.Nv_OrderSevenA5N",
+      "source_sha256": "713b6a26c8b739b84ac801b65a373d658a0ace12656f579b65844dfb0bb97c81",
+      "output_sha256": "d3602307c6eacbe33daf9b6f51e44456fc1ca7124896970671ada375975112b2",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenA5N.olean"
+    },
+    "Fresh.Nv_OrderSevenS7M1N": {
+      "module": "Fresh.Nv_OrderSevenS7M1N",
+      "source_sha256": "b262627724c9298ac95a44ab9f6ee7ec714e8121540a0cb3f07141dd19f42ea1",
+      "output_sha256": "e91a6c71316ca4e3da256051ea8fe9bf07da9d8a324fbb27da75b2e777ba8dec",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS7M1N.olean"
+    },
+    "Fresh.Nv_OrderSevenS7Stage2N": {
+      "module": "Fresh.Nv_OrderSevenS7Stage2N",
+      "source_sha256": "12a71f7443546d1d92c1a1280ea775d9a3b6947ffc37b96e49fb4fe3951aafbe",
+      "output_sha256": "699f170c1ecc5483c918d50a62c578e686d85cc7c9f796aff104ef4a339cb626",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS7Stage2N.olean"
+    },
+    "Fresh.Nv_OrderSevenS7Exc63N": {
+      "module": "Fresh.Nv_OrderSevenS7Exc63N",
+      "source_sha256": "6dab0093e5c6f24bec6895eeb8e0a2edcb395b8e3cffeee4fd47c6fb41fe2553",
+      "output_sha256": "c685f6cad16be10016c64465b0774567fa3c0c14ac66c0708c2e8e39008e4c28",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS7Exc63N.olean"
+    },
+    "Fresh.Nv_OrderSevenS7Stage2AllN": {
+      "module": "Fresh.Nv_OrderSevenS7Stage2AllN",
+      "source_sha256": "c476904718dd2ece93748198485e4cb75af8cbe6bc26c7ca26c43bc65d5a89cb",
+      "output_sha256": "80b2529be1e45c48380b72aa994005ba82994537a2f36ceb6c7d665bbfdc6e06",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS7Stage2AllN.olean"
+    },
+    "Fresh.Nv_OrderSevenS7Stage2OddN": {
+      "module": "Fresh.Nv_OrderSevenS7Stage2OddN",
+      "source_sha256": "7525e32fdd59eb375bf49c83f4f952a375eb06681780208059c90184bc2e3ac9",
+      "output_sha256": "fd43a712fd5e11fdfe208494e4c81ba4c96de8c68b1aec999efc7f045c600746",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS7Stage2OddN.olean"
+    },
+    "Fresh.Nv_OrderSevenS7SmallN": {
+      "module": "Fresh.Nv_OrderSevenS7SmallN",
+      "source_sha256": "71ab2a8afe315ca463db1477e8c482e658a2a24266ae0daac12fdba02aa07f4c",
+      "output_sha256": "b4c2c2dbb80958bdda082a9751b260ddd355cbb45ebd4526d082242abf9094f0",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS7SmallN.olean"
+    },
+    "Fresh.Nv_OrderSevenS7BridgeN": {
+      "module": "Fresh.Nv_OrderSevenS7BridgeN",
+      "source_sha256": "40a6ce8437c17b20f75119e46ebaaab6b23b5181d7ab308511d9715f0d2b1453",
+      "output_sha256": "660ef325d0f8fa89d660839e0814f9068263031028a6636a744434d1576f789d",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS7BridgeN.olean"
+    },
+    "Fresh.Nv_OrderSevenS7WireN": {
+      "module": "Fresh.Nv_OrderSevenS7WireN",
+      "source_sha256": "cd1b51cfe22cb4d5318eb75de1d1300dc4af362aa8d87ef486a562a1ba33732c",
+      "output_sha256": "81b5dbfae896ca0031fcf33b1e9c91f67103ddc2ec1c64854cb58f22c15d437a",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS7WireN.olean"
+    },
+    "Fresh.Nv_OrderSevenReductionN": {
+      "module": "Fresh.Nv_OrderSevenReductionN",
+      "source_sha256": "4e5a6530deb7babf2a463214f2c188c66d6984681b41d74d3ef037c66c961581",
+      "output_sha256": "bc1cd728d6bfc5e145dfa85628cbe3acd6fef4cca49197c2d21a9e6684b49ec9",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenReductionN.olean"
+    },
+    "Fresh.Nv_RationalN": {
+      "module": "Fresh.Nv_RationalN",
+      "source_sha256": "1e1bbaf38e35ebd59fd8ae76f8c2e349d547b47ad48e170b688ac4b4cb5db1b5",
+      "output_sha256": "5333fd9ed5da205ec07285160e462363ae0653d68569c606edb5c0fa6d82a845",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_RationalN.olean"
+    },
+    "Fresh.Nv_OrderSixSevenN": {
+      "module": "Fresh.Nv_OrderSixSevenN",
+      "source_sha256": "424f901f2145f176449e8c6c5fab74e4adacb256ca4af9620477c73f431a9d7e",
+      "output_sha256": "038c6ef884842f71c308ae350bd73fd04c09028c7733b5a1dee152d0382d867c",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixSevenN.olean"
+    },
+    "Fresh.Nv_OrderSevenN": {
+      "module": "Fresh.Nv_OrderSevenN",
+      "source_sha256": "028befb5070a75e2fe6548f6913ce44b059c955e217086b17d4b8afdcc12547f",
+      "output_sha256": "2490c395b3b63a1f544575dee419f72eb30c219d43236266493f6f63004f9b15",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenN.olean"
+    },
+    "Fresh.Nv_RealSevenN": {
+      "module": "Fresh.Nv_RealSevenN",
+      "source_sha256": "ccde9ba5aa1cba3b04ff8c211dcca0de2648c1c164fe5b5fc4a273f610e09c69",
+      "output_sha256": "6066a48f60dc2f3830bfcd82403c280e45b02ab7101b5dba9929796fe2b9554a",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_RealSevenN.olean"
+    },
+    "Fresh.Cascade": {
+      "module": "Fresh.Cascade",
+      "source_sha256": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+      "output_sha256": "465b6a9f2bfe3afee9aaa999eec51357b3c279b8b43eeea0daf6419640100435",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Cascade.olean"
+    },
+    "Fresh.Localisation": {
+      "module": "Fresh.Localisation",
+      "source_sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "output_sha256": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0",
+      "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Localisation.olean"
+    }
+  },
+  "report_dependencies": {
+    "TailNativeCommensurabilityReductionV1": {
+      "source_sha256": "17ba7c1963af4219e813ea4dc36b12f053957489e408b3d14a936b276d54f551",
+      "output_sha256": "f183bf65d6383fbd948de50c757c70aa9aae35dcc66e39cdf2ace83492184eab",
+      "record_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailNativeCommensurabilityReductionV1.check_v4.json",
+      "record_sha256": "26d2171816c27481fda82c1add516fc2d2ecbc76d8f50f380911dc4fd531bd2b"
+    },
+    "TailPhysicalNormalizationV2": {
+      "source_sha256": "ddd315ec8d7935141c34e39141e389bec2792bf6286b9a2cedfe9034560c95f0",
+      "output_sha256": "fd48f494a1f3e6d16daee95bcb56a1bee1cd446a0ad2fb039f704bd69310ea3d",
+      "record_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailPhysicalNormalizationV2.check_v4.json",
+      "record_sha256": "c1fad448397c27dcb597771f32ebda1a78d9444cd48631a6511802fee43e7d79"
+    },
+    "Parent2529CascadeV3": {
+      "source_sha256": "2ba26e14423290afb7d22a1e5cc5f18e903e8ad4a3e40adb6e8d5ace51e2bd03",
+      "output_sha256": "b34f97fc83b9c80efd57419fefaf349eff3a4484f5c88db7fe16e6b32aaf0880",
+      "record_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeV3.check_v1.json",
+      "record_sha256": "9dda5d0c6ef9ef991ded26cb9e4215218a2ec5e8e73b33064a84d22f54375aaf"
+    },
+    "Parent2529CascadeChainsV1": {
+      "source_sha256": "4f94e0029424dc7ebf1fd0ca41d76b7993a47067d1107dc0812938d6e70baed3",
+      "output_sha256": "2de193a2ff04c67a673aa73470693efa98670f48006d37a58da90b0d2f8cf763",
+      "record_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeChainsV1.check_v1.json",
+      "record_sha256": "7d93b3881c25fb9449b3ba028cbefa2ab848b6ca210bfa626304ee1bd861c9e2"
+    },
+    "Parent2529StartV1": {
+      "source_sha256": "7e7730ad619adb41ce31f132f78568ba7828102f4a739a276c7c7f0e69a6e376",
+      "output_sha256": "50b3d3e5e2f72cba19f76ad69d38a44f62e020a8e3b913e60baedfc48913ba49",
+      "record_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529StartV1.check_v1.json",
+      "record_sha256": "3b0c58ac01de1eb320ad178053c42cb0a7b77169b8ef8f4de2ffb6616b789402"
+    },
+    "Parent2529PhasesV1": {
+      "source_sha256": "44432e8470577c5a338846c46e6f9319c23375718a1078b5bd388a42788af721",
+      "output_sha256": "84ed03009f46ae0db771bc6c624bad448053749b9040b3fa74ca752d04028786",
+      "record_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529PhasesV1.check_v1.json",
+      "record_sha256": "60a3423dad04532a99ded05dff677933068f3f0b29466e6fa9e1ac8b1c12a855"
+    },
+    "Parent2529MovesV1": {
+      "source_sha256": "23220d83500b8c1dbe1fa2895505af59d2ebb000a56d514eff398aa222b47b9d",
+      "output_sha256": "9cdef8080149079fccf4e35709d77828b6847a82f2f1638e67e06188a2fadf7c",
+      "record_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529MovesV1.check_v1.json",
+      "record_sha256": "2b7444f8e770a3d4d075ca36f5bcc49f6e50e2c5a12a9c7efefcb82aeb872625"
+    },
+    "Parent2529TerminalV1": {
+      "source_sha256": "2adcd7e989bc1310426c02fa4a95daa4661a02af6790eeeb97e9b3fadae6e646",
+      "output_sha256": "cd878e46d9087ba315b48ed11302456fa6cd507e4bffdacf3a13d45060e4de6f",
+      "record_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529TerminalV1.check_v1.json",
+      "record_sha256": "b6e281d34018d0500407f4c72d443e6208d0695e70a858bec26b3e5d3a41b54f"
+    },
+    "Parent2529AHLandingV2": {
+      "source_sha256": "48b46fabff8ca652ea33f74bf6f98e5b6500e32b3ba606a8d053af234a68cb37",
+      "output_sha256": "39373b28fcb7296b9c26fee3732153768a2f50c8e6014c91d13f517bac0e8647",
+      "record_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529AHLandingV2.check_v1.json",
+      "record_sha256": "3e5efe6dd902730a262caf69fb452253f0443f74d0a79162a95c52dd9d8e9187"
+    },
+    "Parent2529CascadeCompositionV1": {
+      "source_sha256": "10617b94c762fa5cd34de34395eab0c69768dad545719d6ddd20376acbf181f9",
+      "output_sha256": "9dcf5074527386171cdb7e9af8870ee3d591018809a881c5da9cf466f0c21923",
+      "record_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeCompositionV1.check_v1.json",
+      "record_sha256": "48a51e2dbbc4366fcf5d6871050d2f37c1cf270d4d0d151dd164951a43073ca9"
+    },
+    "Root1EndpointSlowTransferV4": {
+      "source_sha256": "f6e1fbddccfbfdb9a6fcd2f55c10d1cd77fd1db773478337c4cd7a9bb94c091f",
+      "output_sha256": "aee2d4410958c54c29e4e279a44496ac2e71d19aa838ad909f7bdddbc16dca1d",
+      "record_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV4.check_v1.json",
+      "record_sha256": "871fb48de7f7ab93605c0d7dbfba8026e3afed7997c88233e309780e3b861f9f"
+    },
+    "Root1PhysicalTransportDec4V1": {
+      "source_sha256": "d2df38225fbbe760e415ea0277b5ce1fb56e2073103df00c3a2d2db412639933",
+      "output_sha256": "6f0c1b2eafeed3710cebd5783dcddea2141772a0e5f2c2f0848937322614d06b",
+      "record_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1PhysicalTransportDec4V1.check_v1.json",
+      "record_sha256": "29edc614c25e5c79f644ee805336063bf8205c51333f61bdc0e63908f465ca23"
+    }
+  },
+  "canonical_fresh_actual_paths": {
+    "Fresh.Framework": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Framework.olean",
+    "Fresh.DistIntFract": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/DistIntFract.olean",
+    "Fresh.Nv_Defs": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Defs.olean",
+    "Fresh.Nv_Parts": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Parts.olean",
+    "Fresh.Nv_LemmaPass": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_LemmaPass.olean",
+    "Fresh.Nv_Reference": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Reference.olean",
+    "Fresh.Nv_Gaps": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Gaps.olean",
+    "Fresh.Nv_Sorted": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Sorted.olean",
+    "Fresh.Nv_Grid": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Grid.olean",
+    "Fresh.Nv_Integrality": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Integrality.olean",
+    "Fresh.Nv_Band": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Band.olean",
+    "Fresh.Nv_Iteration": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Iteration.olean",
+    "Fresh.Nv_Flanks": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Flanks.olean",
+    "Fresh.Nv_Arrangement": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Arrangement.olean",
+    "Fresh.Nv_SmallOrders": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_SmallOrders.olean",
+    "Fresh.Nv_FourDifferences": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_FourDifferences.olean",
+    "Fresh.Nv_Target": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Target.olean",
+    "Fresh.Nv_Doors": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Doors.olean",
+    "Fresh.Nv_DoorsN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_DoorsN.olean",
+    "Fresh.Nv_FlankFiniteN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_FlankFiniteN.olean",
+    "Fresh.Nv_ResonanceN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_ResonanceN.olean",
+    "Fresh.Nv_ShiftedTotientN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_ShiftedTotientN.olean",
+    "Fresh.Nv_VersionB": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_VersionB.olean",
+    "Fresh.Nv_OrdersThreeFourN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrdersThreeFourN.olean",
+    "Fresh.Nv_FastRunnerN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_FastRunnerN.olean",
+    "Fresh.Nv_WindowN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_WindowN.olean",
+    "Fresh.Nv_SelfSimilarN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_SelfSimilarN.olean",
+    "Fresh.Nv_DescentN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_DescentN.olean",
+    "Fresh.Nv_DescentMultiN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_DescentMultiN.olean",
+    "Fresh.Nv_OrderFiveN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderFiveN.olean",
+    "Fresh.Nv_OrderFiveResidualN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderFiveResidualN.olean",
+    "Fresh.Nv_TwoGroupsN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_TwoGroupsN.olean",
+    "Fresh.Nv_RankTwoN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_RankTwoN.olean",
+    "Fresh.Nv_SteppingN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_SteppingN.olean",
+    "Fresh.Nv_ManyDirectionsN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_ManyDirectionsN.olean",
+    "Fresh.Nv_RealRowsN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_RealRowsN.olean",
+    "Fresh.Nv_ExactMergeN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_ExactMergeN.olean",
+    "Fresh.Nv_RealTransferN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_RealTransferN.olean",
+    "Fresh.Nv_RealFiveN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_RealFiveN.olean",
+    "Fresh.Nv_MergeFiveN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_MergeFiveN.olean",
+    "Fresh.Nv_MergeSixN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_MergeSixN.olean",
+    "Fresh.Nv_DivisibleFlankN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_DivisibleFlankN.olean",
+    "Fresh.Nv_OverlapFlankN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OverlapFlankN.olean",
+    "Fresh.Nv_NamedFlankN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_NamedFlankN.olean",
+    "Fresh.Nv_OrderSixN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixN.olean",
+    "Fresh.Nv_GlobalIsolationTwoN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_GlobalIsolationTwoN.olean",
+    "Fresh.Nv_WindowTwoN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_WindowTwoN.olean",
+    "Fresh.Nv_Together": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Together.olean",
+    "Fresh.Nv_MergeN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_MergeN.olean",
+    "Fresh.Nv_MirrorN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_MirrorN.olean",
+    "Fresh.Nv_OrderSixEightN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixEightN.olean",
+    "Fresh.Nv_OrderSixSecSevenNativeN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixSecSevenNativeN.olean",
+    "Fresh.Nv_OrderSixEightNativeN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixEightNativeN.olean",
+    "Fresh.Nv_OrderSixSecSevenN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixSecSevenN.olean",
+    "Fresh.Nv_NamedWindowSixN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_NamedWindowSixN.olean",
+    "Fresh.Nv_OrderSixSecSevenCasesN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixSecSevenCasesN.olean",
+    "Fresh.Nv_OrderSixFiveLayerN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixFiveLayerN.olean",
+    "Fresh.Nv_OrderSixPropElevenN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixPropElevenN.olean",
+    "Fresh.Nv_OrderSixSecFiveN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSecFiveN.olean",
+    "Fresh.Nv_OrderSixPropElevenEN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixPropElevenEN.olean",
+    "Fresh.Nv_OrderSixSecFiveEN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSecFiveEN.olean",
+    "Fresh.Nv_OrderSixSixN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixSixN.olean",
+    "Fresh.Nv_OrderSixSixNativeN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSixNativeN.olean",
+    "Fresh.Nv_OrderSixSixRestN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSixRestN.olean",
+    "Fresh.Nv_OrderSixSecFiveNativeK1LargeN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSecFiveNativeK1LargeN.olean",
+    "Fresh.Nv_OrderSixSecFiveNativeK2N": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSecFiveNativeK2N.olean",
+    "Fresh.Nv_OrderSixSecFiveNativeK1SmallN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSecFiveNativeK1SmallN.olean",
+    "Fresh.Nv_OrderSixSecFiveNativeK1MidN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSecFiveNativeK1MidN.olean",
+    "Fresh.Nv_OrderSixSecFiveNativeN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSecFiveNativeN.olean",
+    "Fresh.Nv_OrderSixWholeN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixWholeN.olean",
+    "Fresh.Nv_RealSixN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_RealSixN.olean",
+    "Fresh.Nv_OrderSevenTotientN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenTotientN.olean",
+    "Fresh.Nv_OrderSevenS5cN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS5cN.olean",
+    "Fresh.Nv_OrderSevenDefsN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenDefsN.olean",
+    "Fresh.Nv_OrderSevenFilterN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenFilterN.olean",
+    "Fresh.Nv_OrderSevenA4N": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenA4N.olean",
+    "Fresh.Nv_OrderSevenS5N": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS5N.olean",
+    "Fresh.Nv_OrderSevenS5bN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS5bN.olean",
+    "Fresh.Nv_OrderSevenLemmasN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenLemmasN.olean",
+    "Fresh.Nv_OrderSevenL79N": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenL79N.olean",
+    "Fresh.Nv_OrderSevenL1012N": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenL1012N.olean",
+    "Fresh.Nv_OrderSevenC61N": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenC61N.olean",
+    "Fresh.Nv_OrderSevenC66N": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenC66N.olean",
+    "Fresh.Nv_OrderSevenA5ZeroN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenA5ZeroN.olean",
+    "Fresh.Nv_OrderSevenA5N": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenA5N.olean",
+    "Fresh.Nv_OrderSevenS7M1N": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS7M1N.olean",
+    "Fresh.Nv_OrderSevenS7Stage2N": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS7Stage2N.olean",
+    "Fresh.Nv_OrderSevenS7Exc63N": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS7Exc63N.olean",
+    "Fresh.Nv_OrderSevenS7Stage2AllN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS7Stage2AllN.olean",
+    "Fresh.Nv_OrderSevenS7Stage2OddN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS7Stage2OddN.olean",
+    "Fresh.Nv_OrderSevenS7SmallN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS7SmallN.olean",
+    "Fresh.Nv_OrderSevenS7BridgeN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS7BridgeN.olean",
+    "Fresh.Nv_OrderSevenS7WireN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenS7WireN.olean",
+    "Fresh.Nv_OrderSevenReductionN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenReductionN.olean",
+    "Fresh.Nv_RationalN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_RationalN.olean",
+    "Fresh.Nv_OrderSixSevenN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixSevenN.olean",
+    "Fresh.Nv_OrderSevenN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSevenN.olean",
+    "Fresh.Nv_RealSevenN": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_RealSevenN.olean",
+    "Fresh.Cascade": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Cascade.olean",
+    "Fresh.Localisation": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Localisation.olean"
+  },
+  "overlay_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailNativeCommensurabilityPhysicalV1.import_overlay_v2",
+  "overlay_symlink_hashes": {
+    "Fresh.Framework": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf",
+    "Fresh.DistIntFract": "07f79f62970e49e6b30b0868a1522cef00e3b4f2a02d4aa03cf886ef057c5bac",
+    "Fresh.Nv_Defs": "ddf8b88de879d84bbd467b0a3d1d4dff6e04bad18bfabb0ea5e0defdef12a10e",
+    "Fresh.Nv_Parts": "523cd46507703398deaf2bc8c75c980b986ec791b591f318b32fe96a5983023a",
+    "Fresh.Nv_LemmaPass": "d30009ef5e56c6597b1dd1e9d7dca5aa2b64c5af91712749831b7e0708fbd12a",
+    "Fresh.Nv_Reference": "1c1043b93f153724ddec238b76f3827063cd60e939484bc2191e1150c9b8877b",
+    "Fresh.Nv_Gaps": "149ac0e5bd36e827adc47fe6cc0a95e1f17ae2f1cf8505ed9e0a4214aaa0679d",
+    "Fresh.Nv_Sorted": "a366b580aae1b51344a80ba0e78b9fbc018e5eb6a773985847deb4c8262c1811",
+    "Fresh.Nv_Grid": "54245ff08c76691982f415f1fa6336cc023f317cd60d1c7e4165b5953b374ba1",
+    "Fresh.Nv_Integrality": "f23279a60e99b1dca1aa589ecbad6418e26796db4b2b7caaa44c549a3f65d1fd",
+    "Fresh.Nv_Band": "4b00e2ec7470c8129566f175f87011010fe7ec625bbcf6d2988b651c7e80785b",
+    "Fresh.Nv_Iteration": "1f2f7124f74833041453125d72a87464d3e9ce62b797f73d6d40704b8647c452",
+    "Fresh.Nv_Flanks": "883f6b7c2f7eb8364cba46d4e21c025c2bd5b7712646fc5e737fd9d2d618b51a",
+    "Fresh.Nv_Arrangement": "3130bae7fc88f5adc89c35d14a1663f8dc149a15d67e22bfbe7ef80b87595bfe",
+    "Fresh.Nv_SmallOrders": "47044852af49a7b73f7a2ae0a0e2fc3a98fe481062d631956415bb56dd53662d",
+    "Fresh.Nv_FourDifferences": "1afa136614ed41230a5c5e574d7b35c238b469419fa591ef30c9a21ec436bf37",
+    "Fresh.Nv_Target": "1c356fe95babb51c3c8fe33bdb72f6af1a6a40070242119900094e25728546dd",
+    "Fresh.Nv_Doors": "216e78005bfc16eb71fc260e8391ce90b7922c8e8d90370a8cd8b68634cd60e4",
+    "Fresh.Nv_DoorsN": "3ba70b3b3ff48c3a2b9523836e9dd1af60ab619fad4fd901545b2f6fc72f341f",
+    "Fresh.Nv_FlankFiniteN": "aaf091acbd6c685e428905122b874bded13f614fd846cf37592faabcc4afb0f3",
+    "Fresh.Nv_ResonanceN": "a24c16d9e318f412caf30289acba1d80b4930a165cc5dfe3758ab9b9b0c990ff",
+    "Fresh.Nv_ShiftedTotientN": "8266f006c02f19cb06e0ebcff466c24845f4650c0b702f82e0ef4c3fec5712c9",
+    "Fresh.Nv_VersionB": "2f3b92bba4d662dcd6ed9263d4f01ffdc655127843ba48dea06ee27ad1f8aa11",
+    "Fresh.Nv_OrdersThreeFourN": "2dab0673ce1c47d0ac7ab80e74e466f0ec499e06569d005a58b243804b1c53bc",
+    "Fresh.Nv_FastRunnerN": "18bb63bec1600ee02671ce0ee0205f5e727ae33f09fbb3d4a505db867a74c1da",
+    "Fresh.Nv_WindowN": "369158cc9d160b07a0fc99a7d5f7864e402f437521798bf0d847e354ab9080e1",
+    "Fresh.Nv_SelfSimilarN": "24b313517972bf878f185ea000cc6515076a3e42f1997fd6554dc4babdfb888f",
+    "Fresh.Nv_DescentN": "7e74b6ca2825f412cce74eafff9898e398b6bd694dd4a4eefbc5f9c40862a7fe",
+    "Fresh.Nv_DescentMultiN": "d713c93c5714d3bc5ad7240af2cf5f37b1dd0c0a10a468035f89b57b0e64a38c",
+    "Fresh.Nv_OrderFiveN": "cdcb1b218cd3a8a245bd84336c6c926d3413c215a1af1f7cbb3ca6618c97d659",
+    "Fresh.Nv_OrderFiveResidualN": "080dec410f0252cef5934687cb5d31f772062e294cca69be2216038e23af10d5",
+    "Fresh.Nv_TwoGroupsN": "19fafc0be95071d01db009baa5f0a2dd130d0b8ddb57066ffa51ef9cb954197c",
+    "Fresh.Nv_RankTwoN": "1dac18e7dbdd1db2df190f6d2c56b4319f9923611f432a28e8349fddad6b25c9",
+    "Fresh.Nv_SteppingN": "1de7b8a1b391c78efa9350f63ca6c4683d0a1d254af26fc1fd2ad6dfc4721653",
+    "Fresh.Nv_ManyDirectionsN": "68967c9d879a1f4c1564c528e1a53b56743a908b70fc3283f0f145c9267b17c0",
+    "Fresh.Nv_RealRowsN": "8ca6a03de71200c84ff5e37eec47dcd25f346450679d9b486704dfc91de60403",
+    "Fresh.Nv_ExactMergeN": "6408972be5e9edc4f09fb71fb2b0b545e6cb5fa4dceeb1fc174ad31700ae7b26",
+    "Fresh.Nv_RealTransferN": "4ada8f417191da8d4b5a5600095fe8dde0d5c0624f1a758e8c4b5f880089d73b",
+    "Fresh.Nv_RealFiveN": "4c647a35b925668666db1eea64202947120b9ed91e9adb94df449e77412808e6",
+    "Fresh.Nv_MergeFiveN": "c4fedfc944b9b354d685b5d06ce643ee8fdf4e6f6e6d485144bc0314b0318549",
+    "Fresh.Nv_MergeSixN": "3ce6374f5c1fbe919d003e35697fdf9a1b51fde16752fc04da63b83c7aa2869f",
+    "Fresh.Nv_DivisibleFlankN": "ab074425df06502ff6bab289119ef8060967da34ea8ef633d879799d7c27191a",
+    "Fresh.Nv_OverlapFlankN": "481dad49c63612b7166a0106ef86db0c72fe8fd2fad1a58abafbd141aa53f333",
+    "Fresh.Nv_NamedFlankN": "a9defa04be8b8b5639dd196109c1e40479fec800d722b520d2dc7c744bdb88b8",
+    "Fresh.Nv_OrderSixN": "cc1681e253572ffcbeadf119f0667056aa9ea213b779d749f2622a97656c6809",
+    "Fresh.Nv_GlobalIsolationTwoN": "1029b304e0a5cd9771671f3d38cf80b1fd8de6556b8feb00f7bb06d8f3fce73d",
+    "Fresh.Nv_WindowTwoN": "00f8e23565eba68315bd4d75769509e18da77a1a52ff3175103ce923620c22a5",
+    "Fresh.Nv_Together": "f67706940b0aaca9dff5f0a6ade121f72386e3111efc750b917113ef1fb5642e",
+    "Fresh.Nv_MergeN": "69078d394207f8bf978f32d57078c59ad3fa2f38d63ed7ed90e2e815ef5411ab",
+    "Fresh.Nv_MirrorN": "b80bc5325535ab60b172f29cd8585be3314428fd235c1b0b75a227d0f9583f22",
+    "Fresh.Nv_OrderSixEightN": "a47bd496852295de61df37652a489043ea467b080c78e713716f650f1913c84a",
+    "Fresh.Nv_OrderSixSecSevenNativeN": "56a3300a153006895a22741363f24b7314616a9016ddb1be982cf021dcf41d90",
+    "Fresh.Nv_OrderSixEightNativeN": "922018a3de4f20674814616311f12f2747fbd9b83150ffecb24d6aa4dbb17aa0",
+    "Fresh.Nv_OrderSixSecSevenN": "c3a20e650374b9666b29478123c21399e9c2110ec2e7eefcab6c41bb5bc3c901",
+    "Fresh.Nv_NamedWindowSixN": "02d51a0e76fadd5eda5f250155afb5a86f95ac01e7ef048eccd965dc135fd3c2",
+    "Fresh.Nv_OrderSixSecSevenCasesN": "2cf21b536ffe72dd3c2885ffc745e8142b4dcf4a130def302b4037035f4fe1ae",
+    "Fresh.Nv_OrderSixFiveLayerN": "014a498bfc0cbc20281d80bd20e868bc6d3719da089b811bc98e0c01fe1ec445",
+    "Fresh.Nv_OrderSixPropElevenN": "1be9bdd364b2b00cf86fdded17371b971629d4b6bd241cda09e7412d3e0ea86f",
+    "Fresh.Nv_OrderSixSecFiveN": "53a5ec8203956edc8dd531b98fce222c964a0d8a1f9e655c7a18f65d3cb5b0b7",
+    "Fresh.Nv_OrderSixPropElevenEN": "d5562a26c724d40e2e415e9efd9dd960ccc8a76272d3b5390f49a05313f005d8",
+    "Fresh.Nv_OrderSixSecFiveEN": "b47c69ad5cfae6c32edc39faa78a29d59acf783a6fa6b267c218b55a9b5b9538",
+    "Fresh.Nv_OrderSixSixN": "4cdf61ff3f22ccffdda6f250a5cbc859c408b7c71b783615c4b4933dfff616d7",
+    "Fresh.Nv_OrderSixSixNativeN": "d84a8a83a2957c62196183b9c74f90de4352bdaff8937fa5db5ebb0e5e7124e1",
+    "Fresh.Nv_OrderSixSixRestN": "198d2a103542ef0b988dbdcadf5130cc3db4757b33b74d90471760443d261473",
+    "Fresh.Nv_OrderSixSecFiveNativeK1LargeN": "c7af395b70876a06ddf6111305048c7e352e63ef3ac1aae7b86412df1c45af15",
+    "Fresh.Nv_OrderSixSecFiveNativeK2N": "7ea8df197699e9c4cf3813ab1594fc2509c851a426ba1e5fa432385ed6b07566",
+    "Fresh.Nv_OrderSixSecFiveNativeK1SmallN": "454801e5de942328e8e5065bbda09ce80f114307708e9624659b3cf2206aa853",
+    "Fresh.Nv_OrderSixSecFiveNativeK1MidN": "802b079f86b9f4fa1e49cbc11ae95821d5de590ad31be3e940c7bafb719897f2",
+    "Fresh.Nv_OrderSixSecFiveNativeN": "6df3ceff93fefbaa72ac9b951ffbe194a02289406b84fe80d38a2f48f5cbd642",
+    "Fresh.Nv_OrderSixWholeN": "1d943e90aafd33628ee3987e875c14a0547688d78292ed98f59583d341fd6708",
+    "Fresh.Nv_RealSixN": "bf37d8d74438bbe20c5a5c5032c9bcdebb2ba720a9a991f42c16cf914892f2d4",
+    "Fresh.Nv_OrderSevenTotientN": "a54f854812cc82f1ec5fffce0c7b7f9b7ed8f33d8783bf47a1b3b72ce7773a61",
+    "Fresh.Nv_OrderSevenS5cN": "4a1bcc9e9c4a3570464251880eb9578ac5c8ea0464e66aa04223550dc6246b47",
+    "Fresh.Nv_OrderSevenDefsN": "68ebc1fcba71ed1d08a7d13e243f5e89c789aa9cc07c008a72850a33d3b182ab",
+    "Fresh.Nv_OrderSevenFilterN": "4e5fc869c0cdb6af2088770202f5193b39de72b6d97938ee7f219364dfb7cc90",
+    "Fresh.Nv_OrderSevenA4N": "0091983a93de462825a55a083acdeec9904b2d1eb3db4871a72230ff153b0cfc",
+    "Fresh.Nv_OrderSevenS5N": "826cf86038fc2c631869247af854e791f5e153b336c6559c0b9da7bd0a080d03",
+    "Fresh.Nv_OrderSevenS5bN": "5b7f7660e4b98da644f5ebf851dfab86e5457364f4253807fc703bfc6edd6336",
+    "Fresh.Nv_OrderSevenLemmasN": "1c90990009e102e624dbdf3030086bbde512924ff01deb7c4e380cff729a9307",
+    "Fresh.Nv_OrderSevenL79N": "ce961f47c13b5e03bf99f685164f263f1be4eccafbb058d9339f02ece2e6c105",
+    "Fresh.Nv_OrderSevenL1012N": "ae0f0b4e72221dfaf6da761f5d334aaf0d4e04a919bb56a37e950f4090f777c1",
+    "Fresh.Nv_OrderSevenC61N": "7c4fe94c331dc26b21ace782591a1f58f2b42d29b705fe12ebacd5b32a2db2ff",
+    "Fresh.Nv_OrderSevenC66N": "58f2243bc6c4acc018337b3e38604473156644a6779ca8acfa0f9d419ce5c184",
+    "Fresh.Nv_OrderSevenA5ZeroN": "e729bc947e073ca8bcf18834a0adb7014a5e3c9cef3a92d311abbbe34c0e2216",
+    "Fresh.Nv_OrderSevenA5N": "d3602307c6eacbe33daf9b6f51e44456fc1ca7124896970671ada375975112b2",
+    "Fresh.Nv_OrderSevenS7M1N": "e91a6c71316ca4e3da256051ea8fe9bf07da9d8a324fbb27da75b2e777ba8dec",
+    "Fresh.Nv_OrderSevenS7Stage2N": "699f170c1ecc5483c918d50a62c578e686d85cc7c9f796aff104ef4a339cb626",
+    "Fresh.Nv_OrderSevenS7Exc63N": "c685f6cad16be10016c64465b0774567fa3c0c14ac66c0708c2e8e39008e4c28",
+    "Fresh.Nv_OrderSevenS7Stage2AllN": "80b2529be1e45c48380b72aa994005ba82994537a2f36ceb6c7d665bbfdc6e06",
+    "Fresh.Nv_OrderSevenS7Stage2OddN": "fd43a712fd5e11fdfe208494e4c81ba4c96de8c68b1aec999efc7f045c600746",
+    "Fresh.Nv_OrderSevenS7SmallN": "b4c2c2dbb80958bdda082a9751b260ddd355cbb45ebd4526d082242abf9094f0",
+    "Fresh.Nv_OrderSevenS7BridgeN": "660ef325d0f8fa89d660839e0814f9068263031028a6636a744434d1576f789d",
+    "Fresh.Nv_OrderSevenS7WireN": "81b5dbfae896ca0031fcf33b1e9c91f67103ddc2ec1c64854cb58f22c15d437a",
+    "Fresh.Nv_OrderSevenReductionN": "bc1cd728d6bfc5e145dfa85628cbe3acd6fef4cca49197c2d21a9e6684b49ec9",
+    "Fresh.Nv_RationalN": "5333fd9ed5da205ec07285160e462363ae0653d68569c606edb5c0fa6d82a845",
+    "Fresh.Nv_OrderSixSevenN": "038c6ef884842f71c308ae350bd73fd04c09028c7733b5a1dee152d0382d867c",
+    "Fresh.Nv_OrderSevenN": "2490c395b3b63a1f544575dee419f72eb30c219d43236266493f6f63004f9b15",
+    "Fresh.Nv_RealSevenN": "6066a48f60dc2f3830bfcd82403c280e45b02ab7101b5dba9929796fe2b9554a",
+    "Fresh.Cascade": "465b6a9f2bfe3afee9aaa999eec51357b3c279b8b43eeea0daf6419640100435",
+    "Fresh.Localisation": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0"
+  },
+  "support_receipt_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/NEWdependency_replay_v5.json",
+  "support_receipt_sha256": "a364c288fd69172aed1640fc4e23bfdfd97f4c400ec81a5625856cf840357fa5",
+  "support_plan_sha256": "a37a8c69e01b41967f3a5e22ca2b9be5408a5f65aabf4f5f74543d5946435082",
+  "support_plan_target_sha256": "17ba7c1963af4219e813ea4dc36b12f053957489e408b3d14a936b276d54f551",
+  "target_source_sha256": "6133d67316339f502614d45d98301108e90794e1e9e4d4f678ef0ad6b08b302e",
+  "canonical_manifest_unchanged": true,
+  "compiler_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+  "external_trust_boundary": {
+    "recorded_at_utc": "2026-12-01T06:44:44.157179+00:00",
+    "lean_version": "Lean (version 4.29.1, arm64-apple-darwin24.6.0, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)",
+    "lean_binary": "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+    "lean_binary_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+    "lake_manifest_sha256": "4e82765d31334ab5d2f20d9ccaa097ef0c4e1b3986b806aba3adaf37b11396d5",
+    "package_pins": {
+      "version": "1.1.0",
+      "packagesDir": ".lake/packages",
+      "packages": [
+        {
+          "url": "https://github.com/leanprover-community/mathlib4",
+          "type": "git",
+          "subDir": null,
+          "scope": "leanprover-community",
+          "rev": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+          "name": "mathlib",
+          "manifestFile": "lake-manifest.json",
+          "inputRev": "v4.29.1",
+          "inherited": false,
+          "configFile": "lakefile.lean"
+        },
+        {
+          "url": "https://github.com/leanprover-community/plausible",
+          "type": "git",
+          "subDir": null,
+          "scope": "leanprover-community",
+          "rev": "83e90935a17ca19ebe4b7893c7f7066e266f50d3",
+          "name": "plausible",
+          "manifestFile": "lake-manifest.json",
+          "inputRev": "main",
+          "inherited": true,
+          "configFile": "lakefile.toml"
+        },
+        {
+          "url": "https://github.com/leanprover-community/LeanSearchClient",
+          "type": "git",
+          "subDir": null,
+          "scope": "leanprover-community",
+          "rev": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+          "name": "LeanSearchClient",
+          "manifestFile": "lake-manifest.json",
+          "inputRev": "main",
+          "inherited": true,
+          "configFile": "lakefile.toml"
+        },
+        {
+          "url": "https://github.com/leanprover-community/import-graph",
+          "type": "git",
+          "subDir": null,
+          "scope": "leanprover-community",
+          "rev": "48d5698bc464786347c1b0d859b18f938420f060",
+          "name": "importGraph",
+          "manifestFile": "lake-manifest.json",
+          "inputRev": "main",
+          "inherited": true,
+          "configFile": "lakefile.toml"
+        },
+        {
+          "url": "https://github.com/leanprover-community/ProofWidgets4",
+          "type": "git",
+          "subDir": null,
+          "scope": "leanprover-community",
+          "rev": "4dd0959c44d1af0462bd604d0f87c5781307d709",
+          "name": "proofwidgets",
+          "manifestFile": "lake-manifest.json",
+          "inputRev": "v0.0.95+lean-v4.29.1",
+          "inherited": true,
+          "configFile": "lakefile.lean"
+        },
+        {
+          "url": "https://github.com/leanprover-community/aesop",
+          "type": "git",
+          "subDir": null,
+          "scope": "leanprover-community",
+          "rev": "7152850e7b216a0d409701617721b6e469d34bf6",
+          "name": "aesop",
+          "manifestFile": "lake-manifest.json",
+          "inputRev": "master",
+          "inherited": true,
+          "configFile": "lakefile.toml"
+        },
+        {
+          "url": "https://github.com/leanprover-community/quote4",
+          "type": "git",
+          "subDir": null,
+          "scope": "leanprover-community",
+          "rev": "707efb56d0696634e9e965523a1bbe9ac6ce141d",
+          "name": "Qq",
+          "manifestFile": "lake-manifest.json",
+          "inputRev": "master",
+          "inherited": true,
+          "configFile": "lakefile.toml"
+        },
+        {
+          "url": "https://github.com/leanprover-community/batteries",
+          "type": "git",
+          "subDir": null,
+          "scope": "leanprover-community",
+          "rev": "756e3321fd3b02a85ffda19fef789916223e578c",
+          "name": "batteries",
+          "manifestFile": "lake-manifest.json",
+          "inputRev": "main",
+          "inherited": true,
+          "configFile": "lakefile.toml"
+        },
+        {
+          "url": "https://github.com/leanprover/lean4-cli",
+          "type": "git",
+          "subDir": null,
+          "scope": "leanprover",
+          "rev": "7802da01beb530bf051ab657443f9cd9bc3e1a29",
+          "name": "Cli",
+          "manifestFile": "lake-manifest.json",
+          "inputRev": "v4.29.0",
+          "inherited": true,
+          "configFile": "lakefile.toml"
+        }
+      ],
+      "name": "LonelyRunner",
+      "lakeDir": ".lake"
+    },
+    "boundary": "External compiler/package build artifacts trusted, not independently rebuilt; pins do not prove every external olean matches source."
+  },
+  "trust_boundary": "Validated checked old-master Fresh artifacts plus passed dependency-only receipt; pinned external Lean/package artifacts trusted."
+}

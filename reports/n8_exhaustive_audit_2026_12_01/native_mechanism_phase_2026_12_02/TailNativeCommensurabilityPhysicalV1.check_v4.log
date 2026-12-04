@@ -1,0 +1,3 @@
+'N8Review.TailNativeCommensurabilityPhysicalV1.physical_isolation_or_native_commensurability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

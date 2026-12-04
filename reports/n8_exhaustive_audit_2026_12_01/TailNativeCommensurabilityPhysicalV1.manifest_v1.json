@@ -1,0 +1,12 @@
+{
+  "kind": "module",
+  "declarations": [
+    {
+      "name": "N8Review.TailNativeCommensurabilityPhysicalV1.physical_isolation_or_native_commensurability",
+      "private": false,
+      "line": 22,
+      "form": "theorem"
+    }
+  ],
+  "source_census_notes": []
+}

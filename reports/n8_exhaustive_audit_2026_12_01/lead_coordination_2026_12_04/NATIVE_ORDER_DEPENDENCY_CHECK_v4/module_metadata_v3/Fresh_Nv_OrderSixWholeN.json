@@ -1,0 +1,25 @@
+{
+  "kind": "native_order_dependency_module_v3",
+  "status": "passed",
+  "module": "Fresh.Nv_OrderSixWholeN",
+  "source_path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixWholeN.lean",
+  "source_sha256": "f283715cfc7db0d60a4359b10629e98ba0604a583f272c8d67aa0470fa608ed8",
+  "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixWholeN.olean",
+  "output_sha256": "1d943e90aafd33628ee3987e875c14a0547688d78292ed98f59583d341fd6708",
+  "dependency_output_hashes": {
+    "Fresh.Nv_OrderFiveResidualN": "080dec410f0252cef5934687cb5d31f772062e294cca69be2216038e23af10d5",
+    "Fresh.Nv_OrderSixEightNativeN": "922018a3de4f20674814616311f12f2747fbd9b83150ffecb24d6aa4dbb17aa0",
+    "Fresh.Nv_OrderSixSecFiveEN": "b47c69ad5cfae6c32edc39faa78a29d59acf783a6fa6b267c218b55a9b5b9538",
+    "Fresh.Nv_OrderSixSecFiveNativeN": "6df3ceff93fefbaa72ac9b951ffbe194a02289406b84fe80d38a2f48f5cbd642",
+    "Fresh.Nv_OrderSixSecSevenCasesN": "2cf21b536ffe72dd3c2885ffc745e8142b4dcf4a130def302b4037035f4fe1ae",
+    "Fresh.Nv_OrderSixSecSevenNativeN": "56a3300a153006895a22741363f24b7314616a9016ddb1be982cf021dcf41d90",
+    "Fresh.Nv_OrderSixSixN": "4cdf61ff3f22ccffdda6f250a5cbc859c408b7c71b783615c4b4933dfff616d7",
+    "Fresh.Nv_OrderSixSixRestN": "198d2a103542ef0b988dbdcadf5130cc3db4757b33b74d90471760443d261473"
+  },
+  "log_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_logs/Fresh_Nv_OrderSixWholeN.log",
+  "log_sha256": "464cc02be9c4a887b4897783da39d41c1c599ead28935fb9f517e133726eeae4",
+  "exit_code": 0,
+  "elapsed_seconds": 4.969944957992993,
+  "wall_timeout": "none",
+  "metadata_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/module_metadata_v3/Fresh_Nv_OrderSixWholeN.json"
+}

@@ -1,0 +1,11 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 41.075,
+  "brief_sha256": "f0d442e06b22d59a9054d3ea10c54832bf93e0b718aca6439a21a70b074a305c",
+  "stdout_sha256": "4425a66e57f559c4839206fc575456044577b639fc4aa5f88c93d1c4aa1eff86",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "is_error": false,
+  "num_turns": 1,
+  "result_type": "result",
+  "subtype": "success"
+}

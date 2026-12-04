@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-04T19:20:07.113235+00:00",
+  "updated_at_utc": "2026-12-04T20:24:19.942199+00:00",
   "objective": "Prove n=8 via the owner\u2019s AP/grid forced-displacement framework: G1 explain the actual cascade and G2 exhaustive finite mechanisms modulo d_min,d_max,scale, followed by unconditional physical per-subject Lean assembly. Tail-first is priority within this goal, not a replacement for it.",
   "post_compaction_review_2026_12_02": {
     "read_in_full": [
@@ -22,7 +22,7 @@
     "rules_review": "/root/h1_handover_mechanism approved the synthesis with scoped h1 and 25\u201329 wording.",
     "historical_status_boundaries_at_review": "Latest h1 v2 is an exact scoped landing derivation, not Lean acceptance or universal closure. The 25\u201329 parent report is partial; its claimed terminal tied-setter branch was flagged for an infeasibility correction. Existing audit jobs continue."
   },
-  "status": "active_codex_lead_common49_integrated",
+  "status": "stopped_codex_common50_zcode_takeover_ready",
   "native_mechanism_phase": {
     "client_date": "2026-12-02",
     "directory": "native_mechanism_phase_2026_12_02",
@@ -39,7 +39,7 @@
     "h1_clearance_status": "H1HullClearanceV4 and H1Caps234JoinV2 accepted;234 exact closed boxes connect to physical per-subject isolation/CascadeFixes under explicit arrangement,d_min,image equality. Existing universal band/schema membership remains separate; no first-landing claim.",
     "band2529_result": "The same saved parent now has a fully Lean-checked actual cascade theorem. This does not repair all emitted25\u201329geometry or settle other omitted parents.",
     "independent_review": "native_mechanism_phase_2026_12_02/native_mechanism_independent_review_v2.md; completed, scoped final synthesis approved; root reviewed all final artifacts and accepted Lean axiom transcript.",
-    "worker_status": "All current math/review workers terminal; Claude successful FINAL; ZCode final/idle observed. No active compiler.",
+    "worker_status": "Codex stopped by owner. All Codex workers, Lean and Claude jobs completed. ZCode owner-authorized successor; native task pickup pending. No new computation is running.",
     "roi_followup": {
       "objective": "Formalize the already reviewed parent actual handovers and connect checked h1 endpoint clearance to physical per-subject Isolation/CascadeFixes.",
       "parent_worker": "Completed; Parent2529CascadeCompositionV1.lean and scope note.",
@@ -189,16 +189,17 @@
       "2": "Whole closed Root2Domain native CascadeFixes plus explicit physical normalization/rescaling and all7 saved residual cells; Common35 verified, universal membership remains separate.",
       "1": "Whole closed Root1Domain plus all6 saved residual cells and explicit physical consumer; Commons26-28. Universal membership remains separate."
     },
-    "current_common_import": "IntegratedNativeResultsV49.check_v4.json",
+    "current_common_import": "IntegratedNativeResultsV50.check_v4.json",
     "live_state_authority": "ZCODE_CURRENT_RUN.json. The other fields of this object are the Codex-rooted controller's record at wind-down.",
     "current_tail_frontier": {
-      "common_acceptance": "lead_coordination_2026_12_04/COMMON49_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
+      "common_acceptance": "lead_coordination_2026_12_04/COMMON50_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
       "bridge_acceptance": "lead_coordination_2026_12_04/ANCHOR_CROSSING_BRIDGE_ACCEPTANCE_v1.json",
       "guard_disposition": "lead_coordination_2026_12_04/COMPARABLE_GUARD_FORCING_ROOT_DISPOSITION_v1.json",
-      "status": "Full-domain physical normalization and normalized crossing paid; universal witness and residual applicability open; no active compiler/worker.",
+      "status": "Full-domain normalization and native physical dichotomy paid; unbounded integer branch/full-tail forced displacement and residual applicability remain open; no active compiler.",
       "items2_4": "Remain open and unchanged.",
       "normalization_acceptance": "lead_coordination_2026_12_04/TAIL_PHYSICAL_NORMALIZATION_ACCEPTANCE_v1.json",
-      "second_attempt_disposition": "lead_coordination_2026_12_04/CLAUDE_FULL_FAMILY_ATTEMPT_V2_DISPOSITION_v1.json"
+      "second_attempt_disposition": "lead_coordination_2026_12_04/CLAUDE_FULL_FAMILY_ATTEMPT_V2_DISPOSITION_v1.json",
+      "native_commensurability_acceptance": "lead_coordination_2026_12_04/TAIL_NATIVE_COMMENSURABILITY_LEAF_ACCEPTANCE_v1.json"
     }
   },
   "controlling_scope": [
@@ -1231,14 +1232,16 @@
     "handover": "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt",
     "owner_instruction_2026_12_04": "Owner wound down the Codex-rooted workflow (near its token limit) and handed control to ZCode root, allocating work to codex, claude and subagents.",
     "frontier": {
-      "last_integrated_common_import": "IntegratedNativeResultsV49",
+      "last_integrated_common_import": "IntegratedNativeResultsV50",
       "goal_complete": false,
       "G1_G2": "G1 and G2 are both open globally",
-      "common_import": "IntegratedNativeResultsV49",
-      "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV49.check_v4.json",
-      "verification_record": "lead_coordination_2026_12_04/COMMON49_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
+      "common_import": "IntegratedNativeResultsV50",
+      "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV50.check_v4.json",
+      "verification_record": "lead_coordination_2026_12_04/COMMON50_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
       "modules": [
-        "TailPhysicalNormalizationV2"
+        "TailPhysicalNormalizationV2",
+        "TailNativeCommensurabilityReductionV1",
+        "TailNativeCommensurabilityPhysicalV1"
       ]
     },
     "independent_verification_of_handover_on_resumption": {
@@ -1685,20 +1688,61 @@
       "four_item_programme_complete": false
     },
     "native_commensurability_check_2026_12_05": {
-      "status": "DEPENDENCY_CHECK_RUNNING_CANDIDATE_NOT_KERNEL_CHECKED",
+      "status": "ACCEPTED_SCOPED_PHYSICAL_DICHOTOMY",
       "exec_session_id": 62313,
       "observed_at_utc": "2026-12-04T19:19:57.727762+00:00",
       "actual_process": "3435       04:27   3:55.15  65.7 3697760 /Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean /Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSecFiveNativeK1LargeN.lean -o /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSecFiveNativeK1LargeN.olean",
-      "accepted_common_unchanged": "IntegratedNativeResultsV49",
+      "accepted_common_unchanged": false,
       "candidate": "native_mechanism_phase_2026_12_02/TailNativeCommensurabilityReductionV1.lean",
       "candidate_sha256": "17ba7c1963af4219e813ea4dc36b12f053957489e408b3d14a936b276d54f551",
       "scoped_checker": "native_mechanism_phase_2026_12_02/check_native_module_order_overlay_v5.py",
       "scoped_checker_sha256": "202360c3536f747001231c57bd857390b7c7319079e04f3a0e5a447474cd35fb",
       "source_arithmetic_errata": "lead_coordination_2026_12_04/SECOND_CORE_SOURCE_ARITHMETIC_ERRATA_v1.txt",
       "source_arithmetic_review": "lead_coordination_2026_12_04/SECOND_CORE_SOURCE_ARITHMETIC_REVIEW_v1.json",
-      "new_kernel_credit": false,
+      "new_kernel_credit": true,
       "full_tail_proved": false,
-      "handover": "lead_coordination_2026_12_04/LEAD_HANDOVER_NATIVE_COMMENSURABILITY_PENDING_v4.txt"
+      "handover": "lead_coordination_2026_12_04/LEAD_HANDOVER_NATIVE_COMMENSURABILITY_PENDING_v4.txt",
+      "exec_terminal_exit_code": 0,
+      "leaf_exec_session_id": 61148,
+      "leaf_exec_terminal_exit_code": 0,
+      "support_receipt": "lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/NEWdependency_replay_v5.json",
+      "support_receipt_sha256": "a364c288fd69172aed1640fc4e23bfdfd97f4c400ec81a5625856cf840357fa5",
+      "new_modules_passed": 22,
+      "old_modules_reused": 76,
+      "leaf_verdict": "native_mechanism_phase_2026_12_02/TailNativeCommensurabilityReductionV1.verdict_v1.json",
+      "leaf_verdict_result": "PASS",
+      "independent_actual_artifact_review": "PASS: support/reduction/physical/common",
+      "physical_consumer": "TailNativeCommensurabilityPhysicalV1; exact actualsubject d_min image and positive time T/m",
+      "accepted_common": "IntegratedNativeResultsV50",
+      "scope_of_new_credit": "physical isolation OR unbounded integer-normalized disparity profile; not a full-tail witness"
+    },
+    "integration_v50": {
+      "acceptance": "lead_coordination_2026_12_04/COMMON50_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
+      "source_sha256": "27f101dfc13ac8da441b50bc9c6362de07437572e70dd6661b708ea3a461a34a",
+      "leaf_acceptance": "lead_coordination_2026_12_04/TAIL_NATIVE_COMMENSURABILITY_LEAF_ACCEPTANCE_v1.json",
+      "scoped_check": "PASS;5printed declarations;standard3axioms;101Fresh/172report closure",
+      "independent_actual_artifact_review": "PASS",
+      "retained": "V49 body/three prints and170prior report source/output/receipt hashes unchanged; all paid AP/grid/reduction/deformation/handover results retained",
+      "universal_tail_complete": false,
+      "integer_branch_proved": false,
+      "global_n8_complete": false,
+      "four_item_programme_complete": false
+    },
+    "owner_transfer_2026_12_05": {
+      "owner_instruction": "STOP Codex research; prepare transfer; ZCode is to take over",
+      "codex_goal_status": "paused",
+      "codex_execution_status": "stopped",
+      "successor": "ZCode owner-authorized lead, pickup pending",
+      "handover_document": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_TAKEOVER_2026_12_05_v1.txt",
+      "handover_sha256": "44b469b2048f91dc57c07ee803278a3f339935274e07205dec507884b73615b2",
+      "accepted_frontier": "IntegratedNativeResultsV50",
+      "tail_complete": false,
+      "global_n8_complete": false,
+      "all_codex_workers_complete": true,
+      "live_Lean_or_Claude_jobs": [],
+      "native_ZCode_task_started_by_Codex": false,
+      "proof_compiler_ownership": "ZCode lead on pickup; Codex no longer compiling",
+      "instruction_to_successor": "Read the handover, verify local accepted artifacts, then claim controller/epoch with the existing publisher before writing shared state. No further Codex permission needed."
     }
   },
   "historical_runs": {

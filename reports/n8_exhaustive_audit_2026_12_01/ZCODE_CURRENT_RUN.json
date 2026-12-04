@@ -13,17 +13,19 @@
     "Subsequent owner steering: use available ZCode weekly reset when low, claim free bonus-token offers encountered during normal work; supplied already-claimed100M allowance screenshot and Claude capacity.",
     "Owner correction in this chat: tail pursuit is item1of4 of Actual Remaining Work; preserve the overarching new framework and remaining items2-4; original framework reattached."
   ],
-  "execution_provider": "Codex lead with lower-cost Luna implementation/source analysis/independent reviewers; one isolated Claude Opus full-family attempt terminal. Native ZCode task state unavailable.",
-  "execution_handle": "Codex chat 01a240a8-e94a-7ec3-95a4-d12cfdfc1af6",
-  "mode": "Tail-first active-chat workflow; tail-supporting parallel tasks; fallback item only at a genuine dependency bottleneck; no schedule.",
-  "wakeup_mechanism": "Subagent notifications and awaited external process receipts during active chat; no scheduled wakeup or guaranteed continuation after yielding.",
-  "last_runtime_observation": "Actual root exec62313 live with one monitored Lean process; 15 new native dependencies passed, 76 checked old outputs reused, aggregate support and target check pending. Previously timed-out K2 passed unchanged. Fresh ZCode inventory running, but getApp again timed out60s: current task/token readiness unknown; no reset/restart or bonus claim.",
+  "execution_provider": "Codex stopped by owner; ZCode designated successor, no native task dispatched by Codex",
+  "execution_handle": "none active; Codex chat01a240a8-e94a-7ec3-95a4-d12cfdfc1af6 stopped; handover pending ZCode pickup",
+  "mode": "codex_stopped_owner_requested_zcode_takeover",
+  "wakeup_mechanism": "none for Codex: pursuit goal paused; no schedule or automatic resume",
+  "last_runtime_observation": "At owner STOP: all root compiler/Claude jobs terminal and all Codex subagents completed. Common50 remains accepted; full tail/open programme remain incomplete. Native ZCode reported idle by owner; Codex access timed out and no allowance task was dispatched.",
   "frontier": {
-    "common_import": "IntegratedNativeResultsV49",
-    "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV49.check_v4.json",
-    "verification_record": "lead_coordination_2026_12_04/COMMON49_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
+    "common_import": "IntegratedNativeResultsV50",
+    "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV50.check_v4.json",
+    "verification_record": "lead_coordination_2026_12_04/COMMON50_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
     "modules": [
-      "TailPhysicalNormalizationV2"
+      "TailPhysicalNormalizationV2",
+      "TailNativeCommensurabilityReductionV1",
+      "TailNativeCommensurabilityPhysicalV1"
     ],
     "goal_complete": false,
     "G1_G2": "G1 and G2 are both open globally"
@@ -37,8 +39,8 @@
       "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
       "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
     },
-    "next": "Monitor the SAME root exec62313 through terminal with one compiler, preserving all verified outputs; no wall-time inference of proof failure. After actual support receipt passes, root checks the frozen candidate via scoped checker_v5 and exact source/axiom evaluator, independent review, then necessary paid physical consumer composition. All-time failure alone forces the commensurate branch; noBand alone does not. Unrestricted integer denominator and full-domain forced displacement remain owed. No extra case formalization, broad sweep/cap49/audit restart or closed universal consultation refill.",
-    "state": "V49 remains accepted. Whole-family pinned monotone positive-clearance-or-commensurate candidate has independent source/frame review only; native dependency checking in flight. Three second-core prose arithmetic errors corrected and independently source-reviewed; exact setter/move split unchanged. Full comparable-tail/G1/G2 and programme items2-4 remain open.",
+    "next": "ZCode: read reports/n8_exhaustive_audit_2026_12_01/ZCODE_TAKEOVER_2026_12_05_v1.txt and claim successor controller/epoch before shared-state writes; take over the original tail-first programme. Codex must not resume research automatically.",
+    "state": "OWNER STOP: Codex research stopped and goal paused. Common50 physical dichotomy is checked, full comparable tail and global programme still open. Transfer document ready; ZCode is owner-authorized successor but native pickup is not falsely claimed.",
     "step_2_displacement_question": {
       "worker": "claude",
       "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
@@ -257,16 +259,15 @@
       "handover": "lead_coordination_2026_12_04/LEAD_HANDOVER_Q80_FEASIBILITY_UNSAT_v2.txt"
     }
   },
-  "running_run_ids": [
-    "native_order_dependency_check_v4"
-  ],
+  "running_run_ids": [],
   "ready_packet_ids": [],
   "paused": [
     "Root50 leading-return corollaries (brief audited, held)",
     "AfterX case tree (subagent stopped at the usage limit; not resumed)",
     "closed-domain mechanism classification (not resumed)",
     "band and tranche residue (other sessions' pipelines)",
-    "Canonical exhaustive replay Batch13 and cap49 gate: not restarted by lead setup"
+    "Canonical exhaustive replay Batch13 and cap49 gate: not restarted by lead setup",
+    "Owner2026-12-05 stopped Codex and paused its research goal; ZCode takeover document ready."
   ],
   "review_gate_ids": [
     "OWED: Claude rules-auditor re-check of owner reports v5, v6, v7 and of two substitute-audited briefs. Owner reports v8, v11, v13 audited by the Claude agent; the open item is rule 21 on the run sheet, put to the owner.",
@@ -291,9 +292,9 @@
       "record_snapshot": "ZCODE_CURRENT_RUN_BEFORE_ZCODE_codex_lead_handoff_2026_12_04.json"
     }
   ],
-  "generation": 34,
-  "published_at_utc": "2026-12-04T19:20:07.113235+00:00",
-  "published_by_tag": "native_commensurability_runtime",
+  "generation": 37,
+  "published_at_utc": "2026-12-04T20:24:19.942199+00:00",
+  "published_by_tag": "owner_zcode_takeover",
   "generation_history": [
     {
       "generation": 1,
@@ -464,25 +465,24 @@
       "generation": 34,
       "at_utc": "2026-12-04T19:20:07.113235+00:00",
       "tag": "native_commensurability_runtime"
-    }
-  ],
-  "running_runs": [
+    },
     {
-      "run_id": "native_order_dependency_check_v4",
-      "status": "running",
-      "scope": "targeted read-only-source native-order dependency check; no target proof credit",
-      "exec_session_id": 62313,
-      "observed_at_utc": "2026-12-04T19:19:57.727762+00:00",
-      "actual_process": "3435       04:27   3:55.15  65.7 3697760 /Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean /Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSecFiveNativeK1LargeN.lean -o /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/isolated_build/Fresh/Nv_OrderSixSecFiveNativeK1LargeN.olean",
-      "driver": "lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/prepare_native_order_check_v6.py",
-      "driver_sha256": "42d9a038d12d307cc51344e7e95eec190e0aae8d488ea37ca451cb9f17ee2b5e",
-      "new_modules_passed": 15,
-      "new_modules_total": 22,
-      "old_checked_modules_reused": 76,
-      "parallel_Lean_allowed": false,
-      "aggregate_receipt_pending": true
+      "generation": 35,
+      "at_utc": "2026-12-04T19:47:18.558744+00:00",
+      "tag": "native_commensurability_leaf_checked"
+    },
+    {
+      "generation": 36,
+      "at_utc": "2026-12-04T19:57:23.328253+00:00",
+      "tag": "common50_scoped_physical_dichotomy"
+    },
+    {
+      "generation": 37,
+      "at_utc": "2026-12-04T20:24:19.942199+00:00",
+      "tag": "owner_zcode_takeover"
     }
   ],
+  "running_runs": [],
   "schema_notes": [
     "running_run_ids is a list of run ids (strings). The details of each run sit in running_runs, one object per id."
   ],
@@ -733,5 +733,21 @@
     }
   ],
   "cli_readonly_recovery": "lead_coordination_2026_12_04/ZCODE_CLI_READONLY_RECOVERY_RECEIPT_v1.txt Later verified-trust Coding Plan API health probe returned HTTP429; no READY/exact quota/native availability inferred; route stopped. See lead_coordination_2026_12_04/ZCODE_CODING_PLAN_HEALTH_RESULT_v2.txt.",
-  "artifact_versioning_guard": "Create newversionedartifacts with exclusiveopen(x), deliverhashonce, allsubsequentsourcecorrectionsNEWversion. Independentreviewv1unit/guardtranscription+inplace-editsrejected; correctedexclusivev2accepted; earlierdraftbytesnotretained. Do notrerunfixed-outputone-caseproducer."
+  "artifact_versioning_guard": "Create newversionedartifacts with exclusiveopen(x), deliverhashonce, allsubsequentsourcecorrectionsNEWversion. Independentreviewv1unit/guardtranscription+inplace-editsrejected; correctedexclusivev2accepted; earlierdraftbytesnotretained. Do notrerunfixed-outputone-caseproducer.",
+  "owner_handoff_2026_12_05": {
+    "owner_instruction": "STOP Codex research; prepare transfer; ZCode is to take over",
+    "codex_goal_status": "paused",
+    "codex_execution_status": "stopped",
+    "successor": "ZCode owner-authorized lead, pickup pending",
+    "handover_document": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_TAKEOVER_2026_12_05_v1.txt",
+    "handover_sha256": "44b469b2048f91dc57c07ee803278a3f339935274e07205dec507884b73615b2",
+    "accepted_frontier": "IntegratedNativeResultsV50",
+    "tail_complete": false,
+    "global_n8_complete": false,
+    "all_codex_workers_complete": true,
+    "live_Lean_or_Claude_jobs": [],
+    "native_ZCode_task_started_by_Codex": false,
+    "proof_compiler_ownership": "ZCode lead on pickup; Codex no longer compiling",
+    "instruction_to_successor": "Read the handover, verify local accepted artifacts, then claim controller/epoch with the existing publisher before writing shared state. No further Codex permission needed."
+  }
 }

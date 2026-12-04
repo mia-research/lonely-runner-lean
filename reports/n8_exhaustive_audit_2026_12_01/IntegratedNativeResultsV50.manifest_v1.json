@@ -1,0 +1,37 @@
+{
+  "kind": "common_import",
+  "declarations": [
+    {
+      "name": "N8Review.TailPhysicalNormalizationV2.dmin_pos",
+      "private": false,
+      "source_module": "TailPhysicalNormalizationV2",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.TailPhysicalNormalizationV2.normalized_representative",
+      "private": false,
+      "source_module": "TailPhysicalNormalizationV2",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.TailPhysicalNormalizationV2.exists_normalized_representative",
+      "private": false,
+      "source_module": "TailPhysicalNormalizationV2",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.TailNativeCommensurabilityReductionV1.positive_clear_or_native_commensurate",
+      "private": false,
+      "source_module": "TailNativeCommensurabilityReductionV1",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.TailNativeCommensurabilityPhysicalV1.physical_isolation_or_native_commensurability",
+      "private": false,
+      "source_module": "TailNativeCommensurabilityPhysicalV1",
+      "source_module_in_import_closure": true
+    }
+  ],
+  "imports": [],
+  "source_census_notes": []
+}

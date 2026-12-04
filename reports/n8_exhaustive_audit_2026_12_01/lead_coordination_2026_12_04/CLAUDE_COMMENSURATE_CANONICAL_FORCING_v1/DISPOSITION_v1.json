@@ -1,0 +1,40 @@
+{
+  "kind": "bounded_commensurate_consult_output_review",
+  "disposition": "NONE",
+  "consult_source": "stdout.json",
+  "consult_source_sha256": "4425a66e57f559c4839206fc575456044577b639fc4aa5f88c93d1c4aa1eff86",
+  "review_scope": "Output review only. No new proof consultation, population, Lean run, or formalization.",
+  "proof_status": {
+    "full_family_forcing_or_witness_or_emptiness": "not established",
+    "periodic_catalogue_to_cycle": "reported as a conditional reduction; counting/provisional support only, not a Lean proof",
+    "in_domain_counterexample": "none established",
+    "kernel_credit_from_consult": "none"
+  },
+  "verified_corrections": [
+    {
+      "issue": "Duplicate coordinates in the integer profile",
+      "consult_claim": "Dropping duplicates leaves the same shortfall for transferring a six-reader 1/7-clear point.",
+      "correction": "If any of the seven h_i slots repeat, W = image h has cardinality at most six. The existing paid order-seven ExistenceAtN 7 theorem supplies one positive u with every w in W at distance at least 1/7 from an integer. Every slot h_i is in W, so all seven slots are simultaneously 1/8-clear (indeed 1/7-clear). With g_i = h_i/D, choose normalized T = D*u; then g_i*T = h_i*u, and physical time T/m is positive.",
+      "scope_caveat": "This rules out an all-time no-clear witness-failure branch when h has duplicates. It does not by itself refute a noBand hypothesis restricting only the first two reader-0 bumps: the clear witness could occur in a later bump when D > 2."
+    },
+    {
+      "issue": "Goal quantifier for a reader-0 bump",
+      "consult_claim": "A reader-0 bump must avoid all other bad intervals.",
+      "correction": "The target is existence of one point inside a reader-0 clear bump that is clear for all readers. It does not require the entire bump interval to avoid every other reader bad interval."
+    },
+    {
+      "issue": "Guard comparison and six-to-seven transfer",
+      "consult_claim": "h_6 < 7*h_5 strictly forbids transfer from a six-reader clear point to all seven readers.",
+      "correction": "The inequality makes the uniform available shift 1/(56*h_5) smaller than the worst-case half-width 1/(8*h_6). This blocks that generic worst-case shift guarantee; it does not prove that an actual six-reader clear point cannot transfer or that no clear point exists."
+    }
+  ],
+  "other_actual_errors_found": "No additional errors identified in this bounded review.",
+  "provenance_notes": [
+    "The physical disjunction is the checked V50 consumer result; it gives isolation or an exact positive integer profile, not closure of the profile branch.",
+    "The duplicate-coordinate deduction uses an existing paid at-most-six-reading 1/7 clearance theorem; it is an implication for the duplicate case, not a full-family result."
+  ],
+  "actions_taken": [
+    "Read the recorded consult output and evaluated the stated quantifier/guard corrections.",
+    "Recorded this disposition only."
+  ]
+}

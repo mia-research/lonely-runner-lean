@@ -1,0 +1,3 @@
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSecFiveNativeK1SmallN.lean:116:53: warning: unused variable `h12`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

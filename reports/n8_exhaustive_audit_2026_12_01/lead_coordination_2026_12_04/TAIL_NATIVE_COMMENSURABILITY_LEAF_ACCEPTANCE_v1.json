@@ -1,0 +1,73 @@
+{
+  "grade": "L: checked physical dichotomy only",
+  "accepted_for_common_integration": true,
+  "support_receipt": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v4/NEWdependency_replay_v5.json",
+  "support_receipt_sha256": "a364c288fd69172aed1640fc4e23bfdfd97f4c400ec81a5625856cf840357fa5",
+  "support_scope": "DEPENDENCIES_ONLY;22new+76checkedold;14priorpartialpassesretained",
+  "support_target_compiled": false,
+  "modules": {
+    "TailNativeCommensurabilityReductionV1": {
+      "source_path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailNativeCommensurabilityReductionV1.lean",
+      "source_sha256": "17ba7c1963af4219e813ea4dc36b12f053957489e408b3d14a936b276d54f551",
+      "record_path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailNativeCommensurabilityReductionV1.check_v4.json",
+      "record_sha256": "26d2171816c27481fda82c1add516fc2d2ecbc76d8f50f380911dc4fd531bd2b",
+      "log_sha256": "4dfe455897290e607ee740af68f71901e6d9047cb8762a7c0bebec76a21de7da",
+      "output_sha256": "f183bf65d6383fbd948de50c757c70aa9aae35dcc66e39cdf2ace83492184eab",
+      "verdict_path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailNativeCommensurabilityReductionV1.verdict_v1.json",
+      "verdict_sha256": "b0bc0daaa19f52e73844ec38c404d0f00a453c2ad466343714d41e525717f91e",
+      "manifest_path": "reports/n8_exhaustive_audit_2026_12_01/TailNativeCommensurabilityReductionV1.manifest_v1.json",
+      "manifest_sha256": "59a348183f9d98a686743b8c765afe4a431cb72bd2431ee41dbb4152646b4d38",
+      "declarations": [
+        {
+          "printed_name": "N8Review.TailNativeCommensurabilityReductionV1.positive_clear_or_native_commensurate",
+          "manifest_name": "N8Review.TailNativeCommensurabilityReductionV1.positive_clear_or_native_commensurate",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "compiler_exit_code": 0,
+      "kernel_and_evaluator": "PASS"
+    },
+    "TailNativeCommensurabilityPhysicalV1": {
+      "source_path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailNativeCommensurabilityPhysicalV1.lean",
+      "source_sha256": "6133d67316339f502614d45d98301108e90794e1e9e4d4f678ef0ad6b08b302e",
+      "record_path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailNativeCommensurabilityPhysicalV1.check_v4.json",
+      "record_sha256": "b452a0e4e20403a7594df3400e6cedee1529511b35c2de1d1ca194d8f6a38d28",
+      "log_sha256": "0d5f01ffda006919efbae13e1fcd6ee8058de5469f6e53ecd053ea6f6bd5f4d5",
+      "output_sha256": "c3a42114bf794dba651faef06e9e982a5957e50f1787c68314457e7f179ede33",
+      "verdict_path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailNativeCommensurabilityPhysicalV1.verdict_v1.json",
+      "verdict_sha256": "7080f345c42e367380b33c5b0c5d6992015f71bbad68b084ca36e8e0dd5fe07f",
+      "manifest_path": "reports/n8_exhaustive_audit_2026_12_01/TailNativeCommensurabilityPhysicalV1.manifest_v1.json",
+      "manifest_sha256": "fe71952dc44f35e2c15b27fd3326b4b812ddb38bf4c8d76465dfe4bcfb34234d",
+      "declarations": [
+        {
+          "printed_name": "N8Review.TailNativeCommensurabilityPhysicalV1.physical_isolation_or_native_commensurability",
+          "manifest_name": "N8Review.TailNativeCommensurabilityPhysicalV1.physical_isolation_or_native_commensurability",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "compiler_exit_code": 0,
+      "kernel_and_evaluator": "PASS"
+    }
+  },
+  "root_review": "PASS on exact source, outputs, manifest/census, standard axioms, physical d_min/image/T-over-m transport",
+  "independent_reviewer": "/root/verifier_independent_review",
+  "independent_actual_artifact_review": "PASS:98supportsource/output/importedgeevidence;physical100Freshbindings;bothsources/receipts/axioms/quantifiers/physicaljoins",
+  "scope_limits": [
+    "noBand alone does not force the commensurate branch",
+    "D is unrestricted positive natural; repeated disparity slots allowed",
+    "integer profile concerns normalized disparities, not physical speeds",
+    "neither canonical forced displacement nor globalG1/G2 is proved"
+  ],
+  "integer_branch_proved": false,
+  "full_tail_proved": false,
+  "full_n8_proved": false,
+  "canonical_source_manifest_SQLite_changed": false
+}

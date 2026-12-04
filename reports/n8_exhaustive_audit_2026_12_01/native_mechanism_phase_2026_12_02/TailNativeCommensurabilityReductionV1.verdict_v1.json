@@ -1,0 +1,20 @@
+{
+  "verdict": "PASS",
+  "compiler_outcome": "SUCCESS",
+  "compiler_exit_code": 0,
+  "failure_reasons": [],
+  "evaluator_errors": [],
+  "private_declarations": [],
+  "printed_declarations": [
+    {
+      "printed_name": "N8Review.TailNativeCommensurabilityReductionV1.positive_clear_or_native_commensurate",
+      "manifest_name": "N8Review.TailNativeCommensurabilityReductionV1.positive_clear_or_native_commensurate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "manifest_kind": "module"
+}

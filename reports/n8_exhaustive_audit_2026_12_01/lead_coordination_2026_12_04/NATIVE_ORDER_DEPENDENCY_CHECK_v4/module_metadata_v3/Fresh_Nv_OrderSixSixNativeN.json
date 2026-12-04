@@ -1,0 +1,17 @@
+{
+  "kind": "native_order_dependency_module_v3",
+  "status": "passed",
+  "module": "Fresh.Nv_OrderSixSixNativeN",
+  "source_path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixSixNativeN.lean",
+  "source_sha256": "ee20fd746c8e71acd909d8fef771deff7b1f82d0d65f95410e72d18ca5610be1",
+  "output_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v3/isolated_build/Fresh/Nv_OrderSixSixNativeN.olean",
+  "output_sha256": "d84a8a83a2957c62196183b9c74f90de4352bdaff8937fa5db5ebb0e5e7124e1",
+  "dependency_output_hashes": {
+    "Fresh.Nv_OrderSixEightNativeN": "922018a3de4f20674814616311f12f2747fbd9b83150ffecb24d6aa4dbb17aa0"
+  },
+  "log_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/NATIVE_ORDER_DEPENDENCY_CHECK_v3/isolated_logs/Fresh_Nv_OrderSixSixNativeN.log",
+  "log_sha256": "ba9450e1c0a177e15e9505a38cfedf6902259fdae4e5b17f3d7c18565ada3d3d",
+  "exit_code": 0,
+  "elapsed_seconds": 237.575250666996,
+  "timeout_seconds": 1200
+}
