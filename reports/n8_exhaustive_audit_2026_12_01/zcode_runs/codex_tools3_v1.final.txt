@@ -1,0 +1,17 @@
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.
+
+Delivered all four items. No deliverables marked PARTIAL.
+
+Files: [evaluator v3](zcode_verdict_eval_2026_12_04_v3.py), [builder CLI v5](manifest_builder_2026_12_04_v5.py), [full file list](FILE_LIST_2026_12_04_v1.txt), [delivery report](TOOLING_DELIVERY_2026_12_04_v1.txt).
+
+| Check | Expected | Actual |
+|---|---:|---:|
+| Earlier fixtures | 37 matched | 37 matched |
+| New hardening fixtures | 11 matched | 11 matched |
+| Builder checks | 8 matched | 8 matched |
+| Consistency fixtures | 3 matched | 3 matched |
+| Shared round-2 replay verdicts | 262 unchanged | 262 unchanged |
+
+Replay: **264 records — 122 PASS, 142 FAIL, 0 EVALUATOR_ERROR**. Input hashes unchanged. [Fixture table](fixture_table_2026_12_04_v3.txt) · [Replay expected/actual table](replay_expected_actual_2026_12_04_v3.txt).
+
+Round-1 originals remain unchanged; local manifests add explicit kind. The failed fixture-runner draft is retained; use [runner v4](run_tooling_fixtures_2026_12_04_v4.py). No compiler, generator or certifier ran.

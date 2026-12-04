@@ -1,0 +1,70 @@
+{
+ "record": "ZCODE_TOOLING_ADOPTION_2026_12_04_v1",
+ "created_utc": "2026-12-04T10:28:53.478912+00:00",
+ "controller": "zcode_root",
+ "adopted": {
+  "zcode_verdict_eval_2026_12_04_v3.py": {
+   "sha256": "5da12f671e7eafcdfa7d1e8d84e7e891b3f3de02c83b35f8d0ec1aab22ef6910",
+   "path": "reports/n8_exhaustive_audit_2026_12_01/zcode_verdict_eval_2026_12_04_v3.py"
+  },
+  "manifest_builder_2026_12_04_v5.py": {
+   "sha256": "8e77be48cd765608adc2e5a2087ccb91c6e4184ac96408ac2bb7f0ff7efdc70b",
+   "path": "reports/n8_exhaustive_audit_2026_12_01/manifest_builder_2026_12_04_v5.py"
+  },
+  "zcode_preflight_lint_2026_12_04_v1.py": {
+   "sha256": "bfab268a31d3dfbde4181516ee5b4f9559c3f5e4bf35a41a7c799f5cc81c6255",
+   "path": "reports/n8_exhaustive_audit_2026_12_01/zcode_preflight_lint_2026_12_04_v1.py"
+  }
+ },
+ "sources": {
+  "zcode_verdict_eval_2026_12_04_v3.py": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools3_2026_12_04/zcode_verdict_eval_2026_12_04_v3.py",
+  "manifest_builder_2026_12_04_v5.py": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools3_2026_12_04/manifest_builder_2026_12_04_v5.py",
+  "zcode_preflight_lint_2026_12_04_v1.py": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/zcode_preflight_lint_2026_12_04_v1.py"
+ },
+ "procedure_from_now": "For each new Lean module: the pre-flight lint; the canonical checker, launched by zcode_check_modules_2026_12_04_v1.py, whose PASS/FAIL label is no longer the verdict; a manifest from the builder (--source M.lean --output, a new file beside the builder); the evaluator (--record --log --source --manifest). The evaluator's verdict is the verdict of record. The independent correctness and frame review and the root's confirmation of its notes are unchanged gates.",
+ "root_verification_2026_12_04": {
+  "fixtures": "run_tooling_fixtures_2026_12_04_v4.py, in a copy holding scripts and fixtures only, through a symlinked workspace layout: matched 56 of 56, exit 0",
+  "probes": [
+   {
+    "probe": "control: a credited module's record, log, source and compiled output, unaltered, under a new name",
+    "result": "PASS"
+   },
+   {
+    "probe": "the same with a line './Probe.lean:48:9: error: synthetic error for the probe' appended and the record's log hash updated",
+    "result": "FAIL; reason: compiler error diagnostic at log line 4"
+   },
+   {
+    "probe": "the same with 'error (Lean.Parser.unknownIdent):'",
+    "result": "FAIL, same reason form"
+   },
+   {
+    "probe": "manifest without kind",
+    "result": "EVALUATOR_ERROR, exit 2"
+   },
+   {
+    "probe": "manifest with kind banana",
+    "result": "EVALUATOR_ERROR, exit 2"
+   }
+  ],
+  "real_records": [
+   {
+    "module": "ZCodeTailAnchorWindowDec4V1",
+    "result": "PASS"
+   },
+   {
+    "module": "IntegratedNativeResultsV46",
+    "result": "PASS, kind common_import"
+   },
+   {
+    "module": "ZCodeTailKAnchorAfterDec4V1",
+    "result": "FAIL, a retained failed version"
+   }
+  ],
+  "root_probe_errors_corrected": [
+   "the first probe copy lacked the compiled output, so the control failed for a missing olean; redone with it",
+   "a flat copy lacked run_consistency_fixtures_2026_12_04_v2.py and the layout the runner resolves by depth; given both",
+   "a later copy held files the runner creates exclusively; pruned to scripts and fixtures"
+  ]
+ },
+ "independent_review_behind_it": "native_mechanism_phase_2026_12_02/ZCodeReviewCodexToolingRound2_2026_12_04_v1.md, on round 2; round 3 changed two behaviours, verified by the root's probes above"
+}

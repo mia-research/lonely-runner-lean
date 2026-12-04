@@ -1,0 +1,1495 @@
+{
+  "v2_v3_same_current_inputs": {
+    "compared": 264,
+    "verdict_differences": [],
+    "rows_with_added_error_reasons": 95,
+    "added_error_reasons": [
+      {
+        "module": "ClaudeRoot1RollingDec3V2SelectV1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1RollingDec3V2SelectV1.lean:41:26: error: Ambiguous term",
+          "compiler error diagnostic at log line 7: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1RollingDec3V2SelectV1.lean:41:15: error: Tactic `rcases` failed: `x\u271d : ?m.71` is not an inductive datatype",
+          "compiler error diagnostic at log line 8: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1RollingDec3V2SelectV1.lean:46:24: error: Ambiguous term",
+          "compiler error diagnostic at log line 14: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1RollingDec3V2SelectV1.lean:46:13: error: Tactic `rcases` failed: `x\u271d : ?m.79` is not an inductive datatype",
+          "compiler error diagnostic at log line 15: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1RollingDec3V2SelectV1.lean:57:26: error: Ambiguous term",
+          "compiler error diagnostic at log line 21: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1RollingDec3V2SelectV1.lean:57:15: error: Tactic `rcases` failed: `x\u271d : ?m.133` is not an inductive datatype"
+        ]
+      },
+      {
+        "module": "ClaudeTailFreshYDec4CoreV1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeTailFreshYDec4CoreV1.lean:152:40: error: linarith failed to find a contradiction"
+        ]
+      },
+      {
+        "module": "ClaudeTailFreshYLowDec4CoreV1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeTailFreshYLowDec4CoreV1.lean:193:40: error: linarith failed to find a contradiction"
+        ]
+      },
+      {
+        "module": "ClaudeTailFreshYRecaptureDec4CoreV1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeTailFreshYRecaptureDec4CoreV1.lean:112:15: error: unexpected token ':='; expected term",
+          "compiler error diagnostic at log line 2: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeTailFreshYRecaptureDec4CoreV1.lean:248:40: error: linarith failed to find a contradiction"
+        ]
+      },
+      {
+        "module": "ClaudeTailKFReturnDec4CoreV1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeTailKFReturnDec4CoreV1.lean:196:47: error: (deterministic) timeout at `\u00abMathlib.Tactic.Linarith.SimplexAlgorithm.Gauss.getTableauImp\u00bb`, maximum number of heartbeats (800000) has been reached",
+          "compiler error diagnostic at log line 6: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeTailKFReturnDec4CoreV1.lean:66:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (800000) has been reached"
+        ]
+      },
+      {
+        "module": "H1Caps234JoinV1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1Caps234JoinV1.lean:277:59: error: maximum recursion depth has been reached",
+          "compiler error diagnostic at log line 4: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1Caps234JoinV1.lean:279:94: error: maximum recursion depth has been reached",
+          "compiler error diagnostic at log line 7: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1Caps234JoinV1.lean:281:79: error: failed to synthesize"
+        ]
+      },
+      {
+        "module": "H1HullClearanceV1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:29:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 22: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:29:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 43: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:29:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 64: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:29:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 85: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:29:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 106: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:32:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 128: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:32:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 150: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:32:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 172: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:32:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 194: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:32:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 216: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:33:64: error: No goals to be solved",
+          "compiler error diagnostic at log line 217: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:45:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 238: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:45:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 259: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:45:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 280: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:45:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 301: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:45:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 322: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:48:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 344: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:48:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 366: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:48:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 388: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:48:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 410: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:48:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 432: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:49:64: error: No goals to be solved"
+        ]
+      },
+      {
+        "module": "H1HullClearanceV2",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV2.lean:29:52: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 22: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV2.lean:29:52: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 43: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV2.lean:29:52: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 64: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV2.lean:29:52: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 85: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV2.lean:29:52: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 106: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV2.lean:32:52: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 128: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV2.lean:32:52: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 150: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV2.lean:32:52: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 172: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV2.lean:32:52: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 194: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV2.lean:32:52: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 216: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV2.lean:45:52: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 237: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV2.lean:45:52: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 258: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV2.lean:45:52: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 279: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV2.lean:45:52: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 300: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV2.lean:45:52: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 321: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV2.lean:48:52: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 343: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV2.lean:48:52: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 365: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV2.lean:48:52: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 387: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV2.lean:48:52: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 409: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV2.lean:48:52: error: linarith failed to find a contradiction"
+        ]
+      },
+      {
+        "module": "H1HullClearanceV3",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:30:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 5: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:32:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 9: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:34:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 13: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:36:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 17: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:38:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 21: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:40:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 25: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:42:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 29: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:47:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 33: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:49:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 37: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:51:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 41: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:53:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 45: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:55:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 49: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:57:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 53: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:59:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 57: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:74:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 61: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:76:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 65: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:78:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 69: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:80:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 73: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:82:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 77: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:84:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 81: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:86:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 85: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:91:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 89: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:93:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 93: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:95:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 97: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:97:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 101: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:99:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 105: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:101:6: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 109: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:103:6: error: 'change' tactic failed, pattern"
+        ]
+      },
+      {
+        "module": "H1PhysicalAdapterV1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1PhysicalAdapterV1.lean:35:76: error: No goals to be solved",
+          "compiler error diagnostic at log line 2: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1PhysicalAdapterV1.lean:37:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern"
+        ]
+      },
+      {
+        "module": "IntegratedNativeResultsV20",
+        "added_reasons": [
+          "compiler error diagnostic at log line 4: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/IntegratedNativeResultsV20.lean:8:14: error(lean.unknownIdentifier): Unknown constant `N8Review.TailKFreshReaderRollingDec3V4.actual_history_fresh_returns_separate_from_x`"
+        ]
+      },
+      {
+        "module": "Parent2529BoundedClearV1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529BoundedClearV1.lean:66:13: error(lean.unknownIdentifier): Unknown identifier `F_step_fixed`",
+          "compiler error diagnostic at log line 2: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529BoundedClearV1.lean:67:50: error(lean.unknownIdentifier): Unknown identifier `E_step_fixed`"
+        ]
+      },
+      {
+        "module": "Parent2529CascadeBranchesV1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:16:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'",
+          "compiler error diagnostic at log line 2: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:17:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'",
+          "compiler error diagnostic at log line 3: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:18:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'",
+          "compiler error diagnostic at log line 4: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:19:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'",
+          "compiler error diagnostic at log line 5: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:20:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'",
+          "compiler error diagnostic at log line 6: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:48:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 31: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:54:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 56: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:57:29: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 64: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:72:14: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 90: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:76:14: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 116: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:97:16: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 141: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:101:16: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 166: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:112:16: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 191: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:116:16: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 216: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:164:14: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 230: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:164:30: error: failed to prove positivity/nonnegativity/nonzeroness",
+          "compiler error diagnostic at log line 231: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:168:14: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 245: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:168:30: error: failed to prove positivity/nonnegativity/nonzeroness",
+          "compiler error diagnostic at log line 246: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:172:31: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 254: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:185:60: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 267: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:201:2: error: Type mismatch"
+        ]
+      },
+      {
+        "module": "Parent2529CascadeV2",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeV2.lean:27:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.decidableEq', which is 'noncomputable'"
+        ]
+      },
+      {
+        "module": "Root1Cell0RollingDec3V1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1Cell0RollingDec3V1.lean:25:4: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 10: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1Cell0RollingDec3V1.lean:36:2: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 18: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1Cell0RollingDec3V1.lean:55:37: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 26: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1Cell0RollingDec3V1.lean:58:4: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 36: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1Cell0RollingDec3V1.lean:80:44: error(lean.unknownIdentifier): Unknown identifier `hc`",
+          "compiler error diagnostic at log line 37: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1Cell0RollingDec3V1.lean:77:74: error: unsolved goals"
+        ]
+      },
+      {
+        "module": "Root1EndpointSlowTransferV1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:46:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 25: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:47:20: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 47: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:47:20: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 69: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:48:20: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 91: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:48:20: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 113: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:49:20: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 135: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:49:20: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 157: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:43:58: error: unsolved goals",
+          "compiler error diagnostic at log line 200: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:86:6: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 218: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:88:4: error: Tactic `apply` failed: could not unify the conclusion of `clear_of_product_window hdlo hRlo`",
+          "compiler error diagnostic at log line 240: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:96:4: error: Tactic `apply` failed: could not unify the conclusion of `clear_of_product_window hdlo hRlo`",
+          "compiler error diagnostic at log line 262: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:102:4: error: Tactic `apply` failed: could not unify the conclusion of `clear_of_product_window hdlo hRlo`",
+          "compiler error diagnostic at log line 284: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:108:4: error: Tactic `apply` failed: could not unify the conclusion of `clear_of_product_window hdlo hRlo`"
+        ]
+      },
+      {
+        "module": "Root1EndpointSlowTransferV2",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:42:2: error: unsolved goals",
+          "compiler error diagnostic at log line 20: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:43:2: error: unsolved goals",
+          "compiler error diagnostic at log line 39: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:44:2: error: unsolved goals",
+          "compiler error diagnostic at log line 58: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:45:2: error: unsolved goals",
+          "compiler error diagnostic at log line 77: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:46:2: error: unsolved goals",
+          "compiler error diagnostic at log line 105: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:159:55: error(lean.unknownIdentifier): Unknown identifier `hp`",
+          "compiler error diagnostic at log line 106: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:162:30: error(lean.unknownIdentifier): Unknown identifier `hp`",
+          "compiler error diagnostic at log line 107: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:164:43: error(lean.unknownIdentifier): Unknown identifier `hp`",
+          "compiler error diagnostic at log line 108: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:170:25: error(lean.unknownIdentifier): Unknown identifier `hp`",
+          "compiler error diagnostic at log line 109: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:171:56: error(lean.unknownIdentifier): Unknown identifier `hp`",
+          "compiler error diagnostic at log line 110: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:189:4: error: unsolved goals",
+          "compiler error diagnostic at log line 139: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:190:4: error: unsolved goals",
+          "compiler error diagnostic at log line 168: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:191:4: error: unsolved goals",
+          "compiler error diagnostic at log line 197: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:197:4: error: Type mismatch"
+        ]
+      },
+      {
+        "module": "Root1EndpointSlowTransferV3",
+        "added_reasons": [
+          "compiler error diagnostic at log line 10: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV3.lean:238:48: error: unsolved goals",
+          "compiler error diagnostic at log line 24: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV3.lean:241:30: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 33: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV3.lean:272:4: error: No goals to be solved"
+        ]
+      },
+      {
+        "module": "Root1LowG4RollingDec3V2",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1LowG4RollingDec3V2.lean:19:20: error: unsolved goals",
+          "compiler error diagnostic at log line 8: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1LowG4RollingDec3V2.lean:21:11: error: unexpected token '|'; expected command"
+        ]
+      },
+      {
+        "module": "Root1NativeAnchorsDec4V2",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1NativeAnchorsDec4V2.lean:42:31: error: Invalid projection: Projection operates on structure-like types with fields. The expression",
+          "compiler error diagnostic at log line 7: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1NativeAnchorsDec4V2.lean:102:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 36: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1NativeAnchorsDec4V2.lean:187:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 62: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1NativeAnchorsDec4V2.lean:219:23: error(lean.unknownIdentifier): Unknown identifier `YEntry`"
+        ]
+      },
+      {
+        "module": "Root1ResidualJoinDec3ExtendedV1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1ResidualJoinDec3ExtendedV1.lean:17:9: error: Function expected at",
+          "compiler error diagnostic at log line 10: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1ResidualJoinDec3ExtendedV1.lean:17:24: error: Function expected at",
+          "compiler error diagnostic at log line 19: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1ResidualJoinDec3ExtendedV1.lean:18:18: error: Function expected at"
+        ]
+      },
+      {
+        "module": "Root1ResidualJoinDec3V2",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1ResidualJoinDec3V2.lean:80:18: error: Function expected at",
+          "compiler error diagnostic at log line 10: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1ResidualJoinDec3V2.lean:87:42: error: Function expected at",
+          "compiler error diagnostic at log line 19: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1ResidualJoinDec3V2.lean:103:50: error: Function expected at",
+          "compiler error diagnostic at log line 28: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1ResidualJoinDec3V2.lean:121:33: error: Function expected at"
+        ]
+      },
+      {
+        "module": "Root1UClosureDec4V2",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1UClosureDec4V2.lean:76:23: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 9: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1UClosureDec4V2.lean:80:23: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 17: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1UClosureDec4V2.lean:146:11: error(lean.unknownIdentifier): Unknown identifier `rn_Z_move_to_Y`",
+          "compiler error diagnostic at log line 18: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1UClosureDec4V2.lean:149:33: error(lean.unknownIdentifier): Unknown identifier `rn_Z_step_fixed`",
+          "compiler error diagnostic at log line 19: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1UClosureDec4V2.lean:157:11: error(lean.unknownIdentifier): Unknown identifier `rn_W_move_to_Y`",
+          "compiler error diagnostic at log line 20: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1UClosureDec4V2.lean:161:33: error(lean.unknownIdentifier): Unknown identifier `rn_W_step_fixed`"
+        ]
+      },
+      {
+        "module": "Root1USlowLandingRollingDec3V1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V1.lean:23:10: error: Function expected at",
+          "compiler error diagnostic at log line 10: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V1.lean:34:10: error: Function expected at",
+          "compiler error diagnostic at log line 19: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V1.lean:45:42: error: Function expected at",
+          "compiler error diagnostic at log line 28: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V1.lean:58:10: error: Function expected at",
+          "compiler error diagnostic at log line 37: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V1.lean:85:10: error: Function expected at",
+          "compiler error diagnostic at log line 46: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V1.lean:85:31: error: Function expected at",
+          "compiler error diagnostic at log line 55: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V1.lean:95:15: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 63: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V1.lean:110:10: error: Function expected at",
+          "compiler error diagnostic at log line 72: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V1.lean:110:31: error: Function expected at",
+          "compiler error diagnostic at log line 81: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V1.lean:114:48: error: unsolved goals"
+        ]
+      },
+      {
+        "module": "Root1USlowLandingRollingDec3V2",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V2.lean:24:10: error: Function expected at",
+          "compiler error diagnostic at log line 10: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V2.lean:35:10: error: Function expected at",
+          "compiler error diagnostic at log line 19: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V2.lean:46:42: error: Function expected at",
+          "compiler error diagnostic at log line 28: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V2.lean:59:10: error: Function expected at",
+          "compiler error diagnostic at log line 37: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V2.lean:86:10: error: Function expected at",
+          "compiler error diagnostic at log line 46: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V2.lean:113:10: error: Function expected at",
+          "compiler error diagnostic at log line 55: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V2.lean:117:48: error: unsolved goals"
+        ]
+      },
+      {
+        "module": "Root1USlowLandingRollingDec3V4",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V4.lean:30:32: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 27: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V4.lean:41:32: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 53: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V4.lean:68:32: error: linarith failed to find a contradiction"
+        ]
+      },
+      {
+        "module": "Root1USlowV2RollingDec4V2",
+        "added_reasons": [
+          "compiler error diagnostic at log line 4: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowV2RollingDec4V2.lean:49:20: error: Type mismatch"
+        ]
+      },
+      {
+        "module": "Root1USlowV2RollingDec4V6",
+        "added_reasons": [
+          "compiler error diagnostic at log line 4: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowV2RollingDec4V6.lean:49:20: error: Type mismatch"
+        ]
+      },
+      {
+        "module": "Root1USlowV2RollingDec4V8",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowV2RollingDec4V8.lean:19:4: error(lean.unknownIdentifier): Unknown identifier `Fresh.Cascade.IsMove`",
+          "compiler error diagnostic at log line 2: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowV2RollingDec4V8.lean:22:6: error(lean.unknownIdentifier): Unknown identifier `Fresh.Cascade.IsMove`",
+          "compiler error diagnostic at log line 3: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowV2RollingDec4V8.lean:27:27: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 11: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowV2RollingDec4V8.lean:23:32: error: unsolved goals"
+        ]
+      },
+      {
+        "module": "Root2NativeSeedRouteDec4V19",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V19.lean:31:44: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 29: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V19.lean:121:31: error: linarith failed to find a contradiction"
+        ]
+      },
+      {
+        "module": "Root2NativeSeedRouteDec4V23",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V23.lean:113:58: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 9: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V23.lean:117:36: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 26: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V23.lean:117:62: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 43: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V23.lean:144:38: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 63: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V23.lean:144:64: error: linarith failed to find a contradiction"
+        ]
+      },
+      {
+        "module": "Root2NativeSeedRouteDec4V3",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V3.lean:29:33: error(lean.unknownIdentifier): Unknown identifier `hp`",
+          "compiler error diagnostic at log line 2: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V3.lean:51:33: error(lean.unknownIdentifier): Unknown identifier `hp`",
+          "compiler error diagnostic at log line 3: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V3.lean:69:11: error(lean.unknownIdentifier): Unknown identifier `hp`",
+          "compiler error diagnostic at log line 4: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V3.lean:69:19: error: Tactic `rcases` failed: `x\u271d : ?m.153` is not an inductive datatype",
+          "compiler error diagnostic at log line 5: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V3.lean:70:33: error(lean.unknownIdentifier): Unknown identifier `hp`",
+          "compiler error diagnostic at log line 6: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V3.lean:136:14: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 25: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V3.lean:142:14: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 47: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V3.lean:162:18: error(lean.invalidField): Invalid field notation: Type of",
+          "compiler error diagnostic at log line 2504: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V3.lean:162:24: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 2512: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V3.lean:163:16: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern"
+        ]
+      },
+      {
+        "module": "Root2NativeSeedRouteDec4V5",
+        "added_reasons": [
+          "compiler error diagnostic at log line 4: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V5.lean:149:36: error: Application type mismatch: The argument"
+        ]
+      },
+      {
+        "module": "Root2NativeSeedRouteDec4V9",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V9.lean:26:33: error: Type mismatch",
+          "compiler error diagnostic at log line 10: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V9.lean:197:12: error(lean.unknownIdentifier): Unknown identifier `i`"
+        ]
+      },
+      {
+        "module": "Root2PhysicalConsumerDec4V1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2PhysicalConsumerDec4V1.lean:22:10: error: Function expected at"
+        ]
+      },
+      {
+        "module": "Root50BPhaseWindowsDec4V10",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BPhaseWindowsDec4V10.lean:182:38: error: unexpected token '/--'; expected ')', ',' or ':'",
+          "compiler error diagnostic at log line 2: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BPhaseWindowsDec4V10.lean:136:49: error: Type mismatch",
+          "compiler error diagnostic at log line 8: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BPhaseWindowsDec4V10.lean:160:35: error: Invalid `\u27e8...\u27e9` notation: The expected type"
+        ]
+      },
+      {
+        "module": "Root50BPhaseWindowsDec4V11",
+        "added_reasons": [
+          "compiler error diagnostic at log line 16: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BPhaseWindowsDec4V11.lean:168:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 47: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BPhaseWindowsDec4V11.lean:173:7: error(lean.synthInstanceFailed): failed to synthesize instance of type class"
+        ]
+      },
+      {
+        "module": "Root50BSelectorDec4V1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BSelectorDec4V1.lean:28:10: error(lean.unknownIdentifier): Unknown identifier `ratio_clear`",
+          "compiler error diagnostic at log line 2: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BSelectorDec4V1.lean:31:10: error(lean.unknownIdentifier): Unknown identifier `ratio_clear`",
+          "compiler error diagnostic at log line 3: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BSelectorDec4V1.lean:33:10: error(lean.unknownIdentifier): Unknown identifier `ratio_clear`",
+          "compiler error diagnostic at log line 4: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BSelectorDec4V1.lean:82:2: error: No goals to be solved"
+        ]
+      },
+      {
+        "module": "Root50BSelectorDec4V2",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BSelectorDec4V2.lean:11:5: error: unknown namespace `N8Review.Parent2529Phases`",
+          "compiler error diagnostic at log line 2: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BSelectorDec4V2.lean:29:10: error(lean.unknownIdentifier): Unknown identifier `ratio_clear`",
+          "compiler error diagnostic at log line 3: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BSelectorDec4V2.lean:32:10: error(lean.unknownIdentifier): Unknown identifier `ratio_clear`",
+          "compiler error diagnostic at log line 4: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BSelectorDec4V2.lean:34:10: error(lean.unknownIdentifier): Unknown identifier `ratio_clear`",
+          "compiler error diagnostic at log line 12: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BSelectorDec4V2.lean:89:0: error: Invalid name after `end`: Expected `N8Review.Root50BSelectorDec4V1`, but found `N8Review.Root50BSelectorDec4V2`"
+        ]
+      },
+      {
+        "module": "Root50BSelectorDec4V3",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BSelectorDec4V3.lean:32:2: error: unsolved goals"
+        ]
+      },
+      {
+        "module": "Root50BSelectorDec4V4",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BSelectorDec4V4.lean:35:6: error: linarith failed to find a contradiction"
+        ]
+      },
+      {
+        "module": "Root50XActualSelectorDec4V10",
+        "added_reasons": [
+          "compiler error diagnostic at log line 13: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V10.lean:113:49: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 34: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V10.lean:124:49: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 55: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V10.lean:135:49: error: linarith failed to find a contradiction"
+        ]
+      },
+      {
+        "module": "Root50XActualSelectorDec4V9",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V9.lean:39:2: error: unsolved goals",
+          "compiler error diagnostic at log line 29: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V9.lean:72:33: error(lean.unknownIdentifier): Unknown identifier `hp`",
+          "compiler error diagnostic at log line 30: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V9.lean:90:33: error(lean.unknownIdentifier): Unknown identifier `hp`",
+          "compiler error diagnostic at log line 31: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V9.lean:110:59: error: Type mismatch",
+          "compiler error diagnostic at log line 37: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V9.lean:174:12: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 65: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V9.lean:197:12: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 93: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V9.lean:215:12: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 114: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V9.lean:224:12: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 136: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V9.lean:205:4: error: unsolved goals",
+          "compiler error diagnostic at log line 188: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V9.lean:246:0: error: Invalid name after `end`: Expected `N8Review.Root50XActualSelectorDec4V2`, but found `N8Review.Root50XActualSelectorDec4V9`"
+        ]
+      },
+      {
+        "module": "SlowCore2529ExtensionV2",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/SlowCore2529ExtensionV2.lean:26:9: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 9: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/SlowCore2529ExtensionV2.lean:26:13: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 17: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/SlowCore2529ExtensionV2.lean:26:17: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 25: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/SlowCore2529ExtensionV2.lean:26:21: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 33: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/SlowCore2529ExtensionV2.lean:26:25: error: Application type mismatch: The argument"
+        ]
+      },
+      {
+        "module": "TailFSelectedFreshFAfterCAdapterDec4V2",
+        "added_reasons": [
+          "compiler error diagnostic at log line 28: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedFreshFAfterCAdapterDec4V2.lean:80:9: error(lean.unknownIdentifier): Unknown identifier `hguards`"
+        ]
+      },
+      {
+        "module": "TailFSelectedPremiseDischargeDec4V3",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedPremiseDischargeDec4V3.lean:41:46: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 9: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedPremiseDischargeDec4V3.lean:50:27: error: Function expected at",
+          "compiler error diagnostic at log line 18: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedPremiseDischargeDec4V3.lean:105:15: error(lean.unknownIdentifier): Unknown identifier `returned_second_excludes_first`",
+          "compiler error diagnostic at log line 19: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedPremiseDischargeDec4V3.lean:89:84: error: unsolved goals"
+        ]
+      },
+      {
+        "module": "TailFSelectedPremiseDischargeDec4V4",
+        "added_reasons": [
+          "compiler error diagnostic at log line 4: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedPremiseDischargeDec4V4.lean:139:63: error: Application type mismatch: The argument"
+        ]
+      },
+      {
+        "module": "TailFSelectedRecaptureAdapterDec4V2",
+        "added_reasons": [
+          "compiler error diagnostic at log line 4: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedRecaptureAdapterDec4V2.lean:109:73: error: Application type mismatch: The argument"
+        ]
+      },
+      {
+        "module": "TailFreshClearAtESelectorDec3V3",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V3.lean:45:38: error: unexpected token ')'; expected term",
+          "compiler error diagnostic at log line 2: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V3.lean:118:32: error(lean.unknownIdentifier): Unknown identifier `clear_from_opening`",
+          "compiler error diagnostic at log line 3: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V3.lean:152:36: error(lean.unknownIdentifier): Unknown identifier `clear_from_opening`",
+          "compiler error diagnostic at log line 4: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V3.lean:181:40: error(lean.unknownIdentifier): Unknown identifier `clear_from_opening`",
+          "compiler error diagnostic at log line 5: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V3.lean:192:40: error(lean.unknownIdentifier): Unknown identifier `clear_from_opening`",
+          "compiler error diagnostic at log line 12: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V3.lean:233:14: error(lean.unknownIdentifier): Unknown constant `clear_from_opening`"
+        ]
+      },
+      {
+        "module": "TailFreshClearJoinDec3V3",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearJoinDec3V3.lean:68:36: error: Type mismatch: After simplification, term"
+        ]
+      },
+      {
+        "module": "TailFreshOutsiderRollingDec3V3",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderRollingDec3V3.lean:100:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 44: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderRollingDec3V3.lean:106:29: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 52: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderRollingDec3V3.lean:153:13: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 60: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderRollingDec3V3.lean:153:22: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 68: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderRollingDec3V3.lean:153:24: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 76: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderRollingDec3V3.lean:153:27: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 84: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderRollingDec3V3.lean:150:8: error: Invalid `\u27e8...\u27e9` notation: The expected type",
+          "compiler error diagnostic at log line 89: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderRollingDec3V3.lean:150:42: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 142: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderRollingDec3V3.lean:151:18: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 195: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderRollingDec3V3.lean:152:7: error: Type mismatch: After simplification, term"
+        ]
+      },
+      {
+        "module": "TailFreshOutsiderYActiveMNAdapterDec4V5",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNAdapterDec4V5.lean:41:27: error: Function expected at",
+          "compiler error diagnostic at log line 10: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNAdapterDec4V5.lean:71:19: error(lean.unknownIdentifier): Unknown identifier `z`",
+          "compiler error diagnostic at log line 11: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNAdapterDec4V5.lean:72:12: error(lean.unknownIdentifier): Unknown identifier `z`",
+          "compiler error diagnostic at log line 12: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNAdapterDec4V5.lean:82:24: error(lean.unknownIdentifier): Unknown identifier `z`"
+        ]
+      },
+      {
+        "module": "TailFreshOutsiderYActiveMNDec4V4",
+        "added_reasons": [
+          "compiler error diagnostic at log line 7: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:101:67: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 15: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:129:55: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 23: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:129:42: error: unsolved goals",
+          "compiler error diagnostic at log line 84: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:129:32: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 92: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:160:55: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 100: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:160:42: error: unsolved goals",
+          "compiler error diagnostic at log line 174: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:160:32: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 182: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:164:55: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 190: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:164:42: error: unsolved goals",
+          "compiler error diagnostic at log line 265: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:164:32: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 273: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:168:55: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 281: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:168:42: error: unsolved goals",
+          "compiler error diagnostic at log line 357: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:168:32: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 365: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:211:6: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 459: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:218:34: error: Type mismatch"
+        ]
+      },
+      {
+        "module": "TailFreshOutsiderYActiveMNDec4V5",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V5.lean:102:73: error: Application type mismatch: The argument"
+        ]
+      },
+      {
+        "module": "TailFreshOutsiderYActiveMNRawJoinDec4V6",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNRawJoinDec4V6.lean:92:18: error: Application type mismatch: The argument"
+        ]
+      },
+      {
+        "module": "TailFreshOutsiderYClearMActiveNDec4V3",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYClearMActiveNDec4V3.lean:46:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 15: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYClearMActiveNDec4V3.lean:49:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 28: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYClearMActiveNDec4V3.lean:206:16: error(lean.unknownIdentifier): Unknown identifier `actual_K_max_compares_active_readers`",
+          "compiler error diagnostic at log line 29: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYClearMActiveNDec4V3.lean:94:45: error: unsolved goals"
+        ]
+      },
+      {
+        "module": "TailFreshSlowReturnContinuationV1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV1.lean:58:29: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 40: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV1.lean:59:45: error(lean.invalidField): Invalid field `le`: The environment does not contain `Real.le.le`, so it is not possible to project the field `le` from an expression",
+          "compiler error diagnostic at log line 43: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV1.lean:80:38: error: Application type mismatch: The argument"
+        ]
+      },
+      {
+        "module": "TailFreshSlowReturnContinuationV3",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV3.lean:18:37: error: Type mismatch",
+          "compiler error diagnostic at log line 7: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV3.lean:59:37: error: unexpected token ':='; expected term"
+        ]
+      },
+      {
+        "module": "TailFreshSlowReturnContinuationV4",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV4.lean:68:4: error(lean.unknownIdentifier): Unknown identifier `normalized_tail_forced_two_handovers`",
+          "compiler error diagnostic at log line 2: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV4.lean:67:9: error: Tactic `rcases` failed: `x\u271d : ?m.453` is not an inductive datatype"
+        ]
+      },
+      {
+        "module": "TailFreshSlowReturnContinuationV5",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV5.lean:80:4: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 10: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV5.lean:79:32: error: Application type mismatch: The argument"
+        ]
+      },
+      {
+        "module": "TailFreshSlowReturnContinuationV6",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV6.lean:77:23: error: Type mismatch: After simplification, term",
+          "compiler error diagnostic at log line 7: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV6.lean:78:23: error: Type mismatch: After simplification, term",
+          "compiler error diagnostic at log line 13: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV6.lean:79:23: error: Type mismatch: After simplification, term",
+          "compiler error diagnostic at log line 19: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV6.lean:87:4: error: Application type mismatch: The argument"
+        ]
+      },
+      {
+        "module": "TailFreshSlowReturnResolutionV10",
+        "added_reasons": [
+          "compiler error diagnostic at log line 10: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV10.lean:180:12: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 71: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV10.lean:186:105: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 79: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV10.lean:188:61: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached",
+          "compiler error diagnostic at log line 84: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV10.lean:193:6: error: (deterministic) timeout at `\u00abtactic execution\u00bb`, maximum number of heartbeats (200000) has been reached",
+          "compiler error diagnostic at log line 89: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV10.lean:144:2: error: (deterministic) timeout at `\u00abtactic execution\u00bb`, maximum number of heartbeats (200000) has been reached",
+          "compiler error diagnostic at log line 94: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV10.lean:100:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached"
+        ]
+      },
+      {
+        "module": "TailFreshSlowReturnResolutionV11",
+        "added_reasons": [
+          "compiler error diagnostic at log line 10: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV11.lean:206:27: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern"
+        ]
+      },
+      {
+        "module": "TailFreshSlowReturnResolutionV7",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV7.lean:18:13: error: unexpected token ')'; expected term",
+          "compiler error diagnostic at log line 2: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV7.lean:65:41: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached",
+          "compiler error diagnostic at log line 7: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV7.lean:51:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached",
+          "compiler error diagnostic at log line 12: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV7.lean:116:41: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached",
+          "compiler error diagnostic at log line 17: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV7.lean:99:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached",
+          "compiler error diagnostic at log line 25: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV7.lean:207:14: error(lean.unknownIdentifier): Unknown constant `clear_after_own_exit`"
+        ]
+      },
+      {
+        "module": "TailFreshSlowReturnResolutionV9",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV9.lean:82:67: error: No goals to be solved",
+          "compiler error diagnostic at log line 2: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV9.lean:87:52: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 10: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV9.lean:95:20: error: Type mismatch",
+          "compiler error diagnostic at log line 16: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV9.lean:127:67: error: No goals to be solved",
+          "compiler error diagnostic at log line 17: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV9.lean:132:52: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 25: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV9.lean:140:18: error: Type mismatch",
+          "compiler error diagnostic at log line 31: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV9.lean:164:65: error: No goals to be solved",
+          "compiler error diagnostic at log line 32: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV9.lean:171:52: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 40: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV9.lean:177:72: error: No goals to be solved",
+          "compiler error diagnostic at log line 41: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV9.lean:178:72: error: No goals to be solved",
+          "compiler error diagnostic at log line 42: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV9.lean:180:12: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+          "compiler error diagnostic at log line 103: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV9.lean:186:57: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 111: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV9.lean:190:58: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached",
+          "compiler error diagnostic at log line 116: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV9.lean:193:6: error: (deterministic) timeout at `\u00abtactic execution\u00bb`, maximum number of heartbeats (200000) has been reached",
+          "compiler error diagnostic at log line 121: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV9.lean:144:2: error: (deterministic) timeout at `\u00abtactic execution\u00bb`, maximum number of heartbeats (200000) has been reached",
+          "compiler error diagnostic at log line 126: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV9.lean:100:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached"
+        ]
+      },
+      {
+        "module": "TailKCSelectedDec4V3",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V3.lean:90:16: error: don't know how to synthesize implicit argument `b`",
+          "compiler error diagnostic at log line 46: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V3.lean:66:41: error: unsolved goals"
+        ]
+      },
+      {
+        "module": "TailKCSelectedDec4V4",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V4.lean:103:45: error: Invalid argument: Variable `M` is not a proposition or let-declaration",
+          "compiler error diagnostic at log line 2: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V4.lean:103:38: error: `dsimp` made no progress",
+          "compiler error diagnostic at log line 3: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V4.lean:105:36: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 11: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V4.lean:112:36: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 19: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V4.lean:145:8: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (800000) has been reached",
+          "compiler error diagnostic at log line 24: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V4.lean:148:4: error: (deterministic) timeout at `\u00abtactic execution\u00bb`, maximum number of heartbeats (800000) has been reached",
+          "compiler error diagnostic at log line 29: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V4.lean:41:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (800000) has been reached"
+        ]
+      },
+      {
+        "module": "TailKCSelectedDec4V5",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V5.lean:145:49: error: Tactic `simp` failed with a nested error:",
+          "compiler error diagnostic at log line 7: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V5.lean:147:8: error: (deterministic) timeout at `\u00abtactic execution\u00bb`, maximum number of heartbeats (800000) has been reached",
+          "compiler error diagnostic at log line 12: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V5.lean:150:4: error: (deterministic) timeout at `\u00abtactic execution\u00bb`, maximum number of heartbeats (800000) has been reached",
+          "compiler error diagnostic at log line 17: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V5.lean:41:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (800000) has been reached"
+        ]
+      },
+      {
+        "module": "TailKCSelectedDec4V6",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V6.lean:162:6: error: Tactic `simp` failed with a nested error:",
+          "compiler error diagnostic at log line 7: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V6.lean:172:4: error: (deterministic) timeout at `\u00abtactic execution\u00bb`, maximum number of heartbeats (800000) has been reached",
+          "compiler error diagnostic at log line 12: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V6.lean:41:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (800000) has been reached"
+        ]
+      },
+      {
+        "module": "TailKCSelectedDec4V7",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V7.lean:162:6: error: Tactic `simp` failed with a nested error:",
+          "compiler error diagnostic at log line 7: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V7.lean:96:2: error: unsolved goals",
+          "compiler error diagnostic at log line 124: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V7.lean:66:41: error: unsolved goals",
+          "compiler error diagnostic at log line 209: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V7.lean:162:17: error: unexpected identifier; expected command"
+        ]
+      },
+      {
+        "module": "TailKCSelectedDec4V8",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V8.lean:169:56: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (800000) has been reached",
+          "compiler error diagnostic at log line 6: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V8.lean:182:4: error: (deterministic) timeout at `\u00abtactic execution\u00bb`, maximum number of heartbeats (800000) has been reached",
+          "compiler error diagnostic at log line 11: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V8.lean:47:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (800000) has been reached"
+        ]
+      },
+      {
+        "module": "TailKCSelectedDec4V9",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V9.lean:176:8: error: Tactic `simp` failed with a nested error:",
+          "compiler error diagnostic at log line 7: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V9.lean:178:6: error: (deterministic) timeout at `\u00abtactic execution\u00bb`, maximum number of heartbeats (800000) has been reached",
+          "compiler error diagnostic at log line 12: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V9.lean:185:4: error: (deterministic) timeout at `\u00abtactic execution\u00bb`, maximum number of heartbeats (800000) has been reached",
+          "compiler error diagnostic at log line 17: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V9.lean:47:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (800000) has been reached"
+        ]
+      },
+      {
+        "module": "TailKCSelectedRawPrefixJoinDec4V5",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedRawPrefixJoinDec4V5.lean:84:18: error(lean.unknownIdentifier): Unknown identifier `actual_prefix_fresh_pair_K_join`",
+          "compiler error diagnostic at log line 2: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedRawPrefixJoinDec4V5.lean:72:56: error: unsolved goals"
+        ]
+      },
+      {
+        "module": "TailKFSelectedClearLDec4V2",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V2.lean:75:9: error: unexpected token ':='; expected ')', ',' or ':'"
+        ]
+      },
+      {
+        "module": "TailKFSelectedClearLDec4V3",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V3.lean:81:19: error(lean.unknownIdentifier): Unknown identifier `actual_HJK_endpoint_bound`",
+          "compiler error diagnostic at log line 2: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V3.lean:75:13: error: unsolved goals"
+        ]
+      },
+      {
+        "module": "TailKFSelectedClearLDec4V4",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V4.lean:133:47: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 60: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V4.lean:157:38: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 68: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V4.lean:186:51: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (800000) has been reached",
+          "compiler error diagnostic at log line 73: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V4.lean:196:6: error: (deterministic) timeout at `\u00abtactic execution\u00bb`, maximum number of heartbeats (800000) has been reached",
+          "compiler error diagnostic at log line 78: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V4.lean:125:2: error: (deterministic) timeout at `\u00abtactic execution\u00bb`, maximum number of heartbeats (800000) has been reached",
+          "compiler error diagnostic at log line 83: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V4.lean:48:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (800000) has been reached"
+        ]
+      },
+      {
+        "module": "TailKFSelectedClearLDec4V6",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V6.lean:95:48: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 9: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V6.lean:206:53: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 17: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V6.lean:212:10: error: Tactic `simp` failed with a nested error:",
+          "compiler error diagnostic at log line 23: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V6.lean:214:8: error: (deterministic) timeout at `\u00abtactic execution\u00bb`, maximum number of heartbeats (800000) has been reached",
+          "compiler error diagnostic at log line 28: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V6.lean:217:6: error: (deterministic) timeout at `\u00abtactic execution\u00bb`, maximum number of heartbeats (800000) has been reached",
+          "compiler error diagnostic at log line 33: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V6.lean:132:2: error: (deterministic) timeout at `\u00abtactic execution\u00bb`, maximum number of heartbeats (800000) has been reached",
+          "compiler error diagnostic at log line 38: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V6.lean:54:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (800000) has been reached"
+        ]
+      },
+      {
+        "module": "TailKFreshReaderRollingDec3JoinV4",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3JoinV4.lean:27:27: error: Function expected at",
+          "compiler error diagnostic at log line 10: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3JoinV4.lean:90:27: error: Application type mismatch: The argument"
+        ]
+      },
+      {
+        "module": "TailKFreshReaderRollingDec3JoinV5",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3JoinV5.lean:89:4: error: Type mismatch"
+        ]
+      },
+      {
+        "module": "TailKFreshReaderRollingDec3V7",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3V7.lean:98:51: error: Invalid projection: Projection operates on structure-like types with fields. The expression",
+          "compiler error diagnostic at log line 6: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3V7.lean:112:53: error: Invalid projection: Projection operates on structure-like types with fields. The expression"
+        ]
+      },
+      {
+        "module": "TailNewReaderInteractionV1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailNewReaderInteractionV1.lean:100:39: error: unexpected token ':='; expected term"
+        ]
+      },
+      {
+        "module": "TailNewReaderInteractionV2",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailNewReaderInteractionV2.lean:110:74: error: linarith failed to find a contradiction"
+        ]
+      },
+      {
+        "module": "TailOutsiderDec3EntryV5",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3EntryV5.lean:88:51: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 9: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3EntryV5.lean:89:51: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 17: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3EntryV5.lean:90:51: error: Application type mismatch: The argument"
+        ]
+      },
+      {
+        "module": "TailOutsiderDec3V1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3V1.lean:31:8: error(lean.unknownIdentifier): Unknown identifier `clear_of_window`",
+          "compiler error diagnostic at log line 2: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3V1.lean:32:2: error: No goals to be solved",
+          "compiler error diagnostic at log line 3: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3V1.lean:79:73: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 11: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3V1.lean:95:69: error: failed to prove positivity/nonnegativity/nonzeroness",
+          "compiler error diagnostic at log line 12: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3V1.lean:100:69: error: failed to prove positivity/nonnegativity/nonzeroness",
+          "compiler error diagnostic at log line 13: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3V1.lean:118:66: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 21: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3V1.lean:123:10: error(lean.unknownIdentifier): Unknown identifier `clear_of_window`",
+          "compiler error diagnostic at log line 22: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3V1.lean:124:4: error: No goals to be solved"
+        ]
+      },
+      {
+        "module": "TailOutsiderDec3V2",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3V2.lean:32:8: error(lean.unknownIdentifier): Unknown identifier `clear_of_window`",
+          "compiler error diagnostic at log line 2: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3V2.lean:33:2: error: No goals to be solved",
+          "compiler error diagnostic at log line 3: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3V2.lean:127:10: error(lean.unknownIdentifier): Unknown identifier `clear_of_window`",
+          "compiler error diagnostic at log line 4: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3V2.lean:128:4: error: No goals to be solved"
+        ]
+      },
+      {
+        "module": "TailPairReturnResolutionV1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailPairReturnResolutionV1.lean:59:25: error: unexpected token ':='; expected term"
+        ]
+      },
+      {
+        "module": "TailPairReturnResolutionV2",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailPairReturnResolutionV2.lean:59:25: error: unexpected token ':='; expected term"
+        ]
+      },
+      {
+        "module": "TailPairReturnResolutionV3",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailPairReturnResolutionV3.lean:98:11: error: Type mismatch"
+        ]
+      },
+      {
+        "module": "TailReturningBRollingDec3EntryV2",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3EntryV2.lean:47:35: error: unexpected token ')'; expected term",
+          "compiler error diagnostic at log line 8: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3EntryV2.lean:158:14: error(lean.unknownIdentifier): Unknown constant `actual_b_selector_at_J_continues_to_K`"
+        ]
+      },
+      {
+        "module": "TailReturningBRollingDec3EntryV4",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3EntryV4.lean:71:21: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 9: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3EntryV4.lean:109:83: error: No goals to be solved",
+          "compiler error diagnostic at log line 10: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3EntryV4.lean:109:28: error: unsolved goals"
+        ]
+      },
+      {
+        "module": "TailReturningBRollingDec3V2",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3V2.lean:14:5: error: unknown namespace `N8Review.TailThirdHandoverV2`",
+          "compiler error diagnostic at log line 2: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3V2.lean:47:28: error: Ambiguous term",
+          "compiler error diagnostic at log line 8: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3V2.lean:60:4: error(lean.unknownIdentifier): Unknown identifier `returned_second_excludes_first`",
+          "compiler error diagnostic at log line 9: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3V2.lean:75:43: error: Type mismatch",
+          "compiler error diagnostic at log line 15: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3V2.lean:92:4: error: linarith failed to find a contradiction"
+        ]
+      },
+      {
+        "module": "TailReturningBRollingDec3V3",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3V3.lean:46:6: error: No goals to be solved",
+          "compiler error diagnostic at log line 2: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3V3.lean:40:34: error: unsolved goals",
+          "compiler error diagnostic at log line 20: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3V3.lean:60:57: error: Application type mismatch: The argument"
+        ]
+      },
+      {
+        "module": "TailThirdHandoverV1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailThirdHandoverV1.lean:70:47: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 9: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailThirdHandoverV1.lean:74:2: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 13: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailThirdHandoverV1.lean:91:47: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 21: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailThirdHandoverV1.lean:96:4: error: 'change' tactic failed, pattern",
+          "compiler error diagnostic at log line 25: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailThirdHandoverV1.lean:104:33: error: Unexpected term `hphase.left`; expected single reference to variable",
+          "compiler error diagnostic at log line 26: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailThirdHandoverV1.lean:113:28: error: Ambiguous term"
+        ]
+      },
+      {
+        "module": "ZCodeTailKAnchorAfterDec4V1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 1: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKAnchorAfterDec4V1.lean:328:63: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 9: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKAnchorAfterDec4V1.lean:329:63: error: Application type mismatch: The argument",
+          "compiler error diagnostic at log line 17: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKAnchorAfterDec4V1.lean:331:62: error: Application type mismatch: The argument"
+        ]
+      },
+      {
+        "module": "ZCodeTailKOneActiveDec4CoreV1",
+        "added_reasons": [
+          "compiler error diagnostic at log line 7: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKOneActiveDec4CoreV1.lean:171:10: error: linarith failed to find a contradiction",
+          "compiler error diagnostic at log line 42: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKOneActiveDec4CoreV1.lean:176:10: error: linarith failed to find a contradiction"
+        ]
+      }
+    ]
+  },
+  "round2_saved_replay": {
+    "shared_rows": 262,
+    "changed_verdicts": [],
+    "new_records": [
+      "IntegratedNativeResultsV46",
+      "ZCodeTailAnchorWindowDec4V1"
+    ]
+  },
+  "fixture_original_copies": {
+    "count": 141,
+    "all_identical": true,
+    "checks": [
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/manifest_2026_12_04_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/truncated_print/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/truncated_print/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/truncated_print/expected_declarations.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/truncated_print/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/truncated_print/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/sorry_ax/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/sorry_ax/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/sorry_ax/expected_declarations.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/sorry_ax/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/sorry_ax/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/one_line/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/one_line/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/one_line/expected_declarations.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/one_line/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/one_line/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/malformed_record/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/malformed_record/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/malformed_record/expected_declarations.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/malformed_record/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/malformed_record/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/output_changed/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/output_changed/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/output_changed/expected_declarations.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/output_changed/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/output_changed/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/missing_print/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/missing_print/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/missing_print/expected_declarations.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/missing_print/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/missing_print/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/private_same_file/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/private_same_file/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/private_same_file/expected_declarations.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/private_same_file/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/private_same_file/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/timeout/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/timeout/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/timeout/expected_declarations.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/timeout/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/timeout/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/namespace_collision/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/namespace_collision/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/namespace_collision/expected_declarations.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/namespace_collision/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/namespace_collision/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/unexpected_print/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/unexpected_print/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/unexpected_print/expected_declarations.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/unexpected_print/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/unexpected_print/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/other_axiom/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/other_axiom/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/other_axiom/expected_declarations.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/other_axiom/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/other_axiom/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/private_external/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/private_external/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/private_external/expected_declarations.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/private_external/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/private_external/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/axiom_free/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/axiom_free/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/axiom_free/expected_declarations.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/axiom_free/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/axiom_free/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/source_changed/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/source_changed/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/source_changed/expected_declarations.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/source_changed/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/source_changed/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/missing_log/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/missing_log/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/missing_log/expected_declarations.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/missing_log/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/log_changed/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/log_changed/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/log_changed/expected_declarations.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/log_changed/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/log_changed/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/sorry_in_diagnostic/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/sorry_in_diagnostic/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/sorry_in_diagnostic/expected_declarations.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/sorry_in_diagnostic/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/sorry_in_diagnostic/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/multi_line/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/multi_line/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/multi_line/expected_declarations.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/multi_line/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/multi_line/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/nonzero_without_error/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/nonzero_without_error/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/nonzero_without_error/expected_declarations.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/nonzero_without_error/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools_2026_12_04/fixtures_2026_12_04_v1/nonzero_without_error/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/cases.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/missing_abbrev/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/missing_abbrev/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/missing_abbrev/manifest.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/missing_abbrev/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/missing_abbrev/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/common_no_source_module/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/common_no_source_module/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/common_no_source_module/manifest.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/common_no_source_module/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/common_no_source_module/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/unknown_kind/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/unknown_kind/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/unknown_kind/manifest.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/unknown_kind/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/unknown_kind/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/common_missing/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/common_missing/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/common_missing/manifest.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/common_missing/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/common_missing/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/missing_def/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/missing_def/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/missing_def/manifest.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/missing_def/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/missing_def/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/common_listed/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/common_listed/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/common_listed/manifest.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/common_listed/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/common_listed/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/common_unlisted/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/common_unlisted/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/common_unlisted/manifest.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/common_unlisted/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/common_unlisted/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/missing_instance/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/missing_instance/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/missing_instance/manifest.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/missing_instance/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/missing_instance/Fixture.check_v1.log",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/all_forms/Fixture.olean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/all_forms/Fixture.lean",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/all_forms/manifest.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/all_forms/Fixture.check_v1.json",
+        "identical": true
+      },
+      {
+        "file": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/fixtures_2026_12_04_v2/all_forms/Fixture.check_v1.log",
+        "identical": true
+      }
+    ]
+  }
+}

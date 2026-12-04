@@ -1,0 +1,133 @@
+{
+  "kind": "common_import",
+  "declarations": [
+    {
+      "name": "N8Review.TailFSelectedPremiseDischargeDec4V5.actual_prefix_f_selected_c_active_L_discharge_guards",
+      "private": false,
+      "source_module": "TailFSelectedPremiseDischargeDec4V5",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.TailFSelectedRecaptureAdapterDec4V3.actual_prefix_f_selected_c_recapture_discharge",
+      "private": false,
+      "source_module": "TailFSelectedRecaptureAdapterDec4V3",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.TailFSelectedFreshFAfterCAdapterDec4V3.actual_prefix_f_selected_fresh_f_consumer",
+      "private": false,
+      "source_module": "TailFSelectedFreshFAfterCAdapterDec4V3",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.f_clear_at_T",
+      "private": false,
+      "source_module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.old_reader_return_in_slow_step",
+      "private": false,
+      "source_module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.retained_with_budget",
+      "private": false,
+      "source_module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.selected_step_retains2",
+      "private": false,
+      "source_module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.selected_step_retains3",
+      "private": false,
+      "source_module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.actual_word_f_return_at_V",
+      "private": false,
+      "source_module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.c_selected_at_W",
+      "private": false,
+      "source_module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.b_after_c_step",
+      "private": false,
+      "source_module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.b_selected_at_W",
+      "private": false,
+      "source_module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.c_fresh_at_b_opening",
+      "private": false,
+      "source_module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.chain_c_then_b",
+      "private": false,
+      "source_module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.chain_b_then_c",
+      "private": false,
+      "source_module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.b_return_after_b_then_c",
+      "private": false,
+      "source_module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.ClaudeTailAfterXFastReturnDec4JoinV1.actual_word_after_x_f_return_join",
+      "private": false,
+      "source_module": "ClaudeTailAfterXFastReturnDec4JoinV1",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50BSelectorDec4V6.B_clear_0_2_3",
+      "private": false,
+      "source_module": "Root50BSelectorDec4V6",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50BSelectorDec4V6.B_actual_step_confined",
+      "private": false,
+      "source_module": "Root50BSelectorDec4V6",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50BSelectorDec4V6.B_after_Y",
+      "private": false,
+      "source_module": "Root50BSelectorDec4V6",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50BSelectorDec4V6.B_T_order_iff",
+      "private": false,
+      "source_module": "Root50BSelectorDec4V6",
+      "source_module_in_import_closure": true
+    }
+  ],
+  "imports": [],
+  "source_census_notes": []
+}

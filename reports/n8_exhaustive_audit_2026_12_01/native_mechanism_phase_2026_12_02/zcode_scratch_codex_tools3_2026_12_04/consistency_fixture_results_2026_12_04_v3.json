@@ -1,0 +1,198 @@
+{
+  "process_exit": 0,
+  "report": {
+    "tool": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/zcode_consistency_check_2026_12_04_v2.py",
+    "input_hashes_before": {
+      "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/ACTIVE_WORKFLOW.json": "5819b6f67748e0b23cb85dcd607508895d50ac5fc0dcee41b472ff789dc4de50",
+      "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/ACTIVE_WORKFLOW_BEFORE_ZCODE_common44_w01_2026_12_04.json": "5332aa455aa1d896248ce79d532cdde5c47109802c0bf6bd00246b974627767f",
+      "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/ACTIVE_WORKFLOW_BEFORE_ZCODE_common44_w01_fix_2026_12_04.json": "2cfa0d122a0f68dc69e65cbab9adc8288e88b09ebe66ed4b2df4994e74c4cd5d",
+      "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/CURRENT_STATE.json": "51444f1faf5fbe9917355fe06d0bf5cd7d1e8f6a286cc390906f0da7a23a4571",
+      "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/CURRENT_STATE_BEFORE_ZCODE_common44_w01_2026_12_04.json": "706d4e3455c70ba072082c64654bac8aad3229060cbf4cd2a36d803a350d5a87",
+      "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/CURRENT_STATE_BEFORE_ZCODE_refusal_fixture_2026_12_04.json": "49505e4b9ec345e2b9cced6ed3c437bff646634a6f8615a0f90e4ebb09b0522a",
+      "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json": "4214e063744971af44c2635a7aea0cf3bca66cb34065ef8d818f098858c46a9c",
+      "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN_BEFORE_ZCODE_refusal_fixture_2026_12_04.json": "52e081ca4708bdbf69fe2824edeb9d5c73687161fb5a2e6950e716e11bd196c4",
+      "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/zcode_consistency_check_2026_12_04_v2.py": "b7825d31e162edfcc73ccbd6049e3053dd66131a6c2459ce214057845db16d41"
+    },
+    "input_hashes_unchanged": true,
+    "cases": [
+      {
+        "case": "A",
+        "command": [
+          "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+          "-B",
+          "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/zcode_consistency_check_2026_12_04_v2.py",
+          "--overlay",
+          "ACTIVE_WORKFLOW=/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/ACTIVE_WORKFLOW_BEFORE_ZCODE_common44_w01_2026_12_04.json",
+          "--overlay",
+          "CURRENT_STATE=/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/CURRENT_STATE_BEFORE_ZCODE_common44_w01_2026_12_04.json",
+          "--overlay",
+          "ZCODE_CURRENT_RUN=NONE"
+        ],
+        "expected_exit": 1,
+        "actual_exit": 1,
+        "expected_reason_contains": "no authoritative run record",
+        "expected_failed_checks_include": [],
+        "matched": true,
+        "result": {
+          "consistent": false,
+          "reason": "no authoritative run record (ZCODE_CURRENT_RUN.json absent or overlaid with NONE)"
+        },
+        "stdout": "{\"consistent\": false, \"reason\": \"no authoritative run record (ZCODE_CURRENT_RUN.json absent or overlaid with NONE)\"}\n",
+        "stderr": ""
+      },
+      {
+        "case": "B",
+        "command": [
+          "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+          "-B",
+          "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/zcode_consistency_check_2026_12_04_v2.py",
+          "--overlay",
+          "ACTIVE_WORKFLOW=/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/ACTIVE_WORKFLOW_BEFORE_ZCODE_common44_w01_fix_2026_12_04.json",
+          "--overlay",
+          "CURRENT_STATE=/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/CURRENT_STATE_BEFORE_ZCODE_refusal_fixture_2026_12_04.json",
+          "--overlay",
+          "ZCODE_CURRENT_RUN=/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN_BEFORE_ZCODE_refusal_fixture_2026_12_04.json"
+        ],
+        "expected_exit": 1,
+        "actual_exit": 1,
+        "expected_reason_contains": null,
+        "expected_failed_checks_include": [
+          "winddown_block_scoped",
+          "no_misspelled_winddown_key"
+        ],
+        "matched": true,
+        "result": {
+          "consistent": false,
+          "generation": 1,
+          "failed_checks": [
+            "winddown_block_scoped",
+            "no_misspelled_winddown_key"
+          ],
+          "checks": {
+            "one_active_controller": {
+              "ok": true,
+              "seen": {
+                "run_record": "zcode_root",
+                "active_workflow": "zcode_root",
+                "current_state": "zcode_root"
+              }
+            },
+            "one_accepted_frontier": {
+              "ok": true,
+              "frontier": {
+                "run_record": "IntegratedNativeResultsV44",
+                "current_state.native_mechanism_phase": "IntegratedNativeResultsV44",
+                "current_state.zcode_root": "IntegratedNativeResultsV44",
+                "active_workflow.zcode_root": "IntegratedNativeResultsV44"
+              },
+              "statuses": {
+                "active_workflow": "active_zcode_root_common44_integrated",
+                "current_state": "active_zcode_root_common44_integrated"
+              },
+              "status_tag_expected": "common44"
+            },
+            "no_live_wait_instruction": {
+              "ok": true,
+              "stale_phrases": {}
+            },
+            "winddown_block_scoped": {
+              "ok": false,
+              "applies_to": null,
+              "superseded_for_new_work_by": null
+            },
+            "no_misspelled_winddown_key": {
+              "ok": false,
+              "keys": [
+                "windown_2026_12_04"
+              ]
+            },
+            "no_obsolete_actionable_task": {
+              "ok": true,
+              "suspended_queue_length": 0,
+              "rows_with_obsolete_status": []
+            },
+            "ledgers_point_at_run_record": {
+              "ok": true,
+              "pointers": {
+                "active_workflow": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json",
+                "current_state": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json"
+              }
+            }
+          }
+        },
+        "stdout": "{\n \"consistent\": false,\n \"generation\": 1,\n \"failed_checks\": [\n  \"winddown_block_scoped\",\n  \"no_misspelled_winddown_key\"\n ],\n \"checks\": {\n  \"one_active_controller\": {\n   \"ok\": true,\n   \"seen\": {\n    \"run_record\": \"zcode_root\",\n    \"active_workflow\": \"zcode_root\",\n    \"current_state\": \"zcode_root\"\n   }\n  },\n  \"one_accepted_frontier\": {\n   \"ok\": true,\n   \"frontier\": {\n    \"run_record\": \"IntegratedNativeResultsV44\",\n    \"current_state.native_mechanism_phase\": \"IntegratedNativeResultsV44\",\n    \"current_state.zcode_root\": \"IntegratedNativeResultsV44\",\n    \"active_workflow.zcode_root\": \"IntegratedNativeResultsV44\"\n   },\n   \"statuses\": {\n    \"active_workflow\": \"active_zcode_root_common44_integrated\",\n    \"current_state\": \"active_zcode_root_common44_integrated\"\n   },\n   \"status_tag_expected\": \"common44\"\n  },\n  \"no_live_wait_instruction\": {\n   \"ok\": true,\n   \"stale_phrases\": {}\n  },\n  \"winddown_block_scoped\": {\n   \"ok\": false,\n   \"applies_to\": null,\n   \"superseded_for_new_work_by\": null\n  },\n  \"no_misspelled_winddown_key\": {\n   \"ok\": false,\n   \"keys\": [\n    \"windown_2026_12_04\"\n   ]\n  },\n  \"no_obsolete_actionable_task\": {\n   \"ok\": true,\n   \"suspended_queue_length\": 0,\n   \"rows_with_obsolete_status\": []\n  },\n  \"ledgers_point_at_run_record\": {\n   \"ok\": true,\n   \"pointers\": {\n    \"active_workflow\": \"reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json\",\n    \"current_state\": \"reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json\"\n   }\n  }\n }\n}\n",
+        "stderr": ""
+      },
+      {
+        "case": "C",
+        "command": [
+          "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+          "-B",
+          "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/zcode_consistency_check_2026_12_04_v2.py"
+        ],
+        "expected_exit": 0,
+        "actual_exit": 0,
+        "expected_reason_contains": null,
+        "expected_failed_checks_include": [],
+        "matched": true,
+        "result": {
+          "consistent": true,
+          "generation": 11,
+          "failed_checks": [],
+          "checks": {
+            "one_active_controller": {
+              "ok": true,
+              "seen": {
+                "run_record": "zcode_root",
+                "active_workflow": "zcode_root",
+                "current_state": "zcode_root"
+              }
+            },
+            "one_accepted_frontier": {
+              "ok": true,
+              "frontier": {
+                "run_record": "IntegratedNativeResultsV46",
+                "current_state.native_mechanism_phase": "IntegratedNativeResultsV46",
+                "current_state.zcode_root": "IntegratedNativeResultsV46",
+                "active_workflow.zcode_root": "IntegratedNativeResultsV46"
+              },
+              "statuses": {
+                "active_workflow": "active_zcode_root_common46_integrated",
+                "current_state": "active_zcode_root_common46_integrated"
+              },
+              "status_tag_expected": "common46"
+            },
+            "no_live_wait_instruction": {
+              "ok": true,
+              "stale_phrases": {}
+            },
+            "winddown_block_scoped": {
+              "ok": true,
+              "applies_to": "the Codex-rooted controller, wound down on 2026-12-04",
+              "superseded_for_new_work_by": "zcode_root"
+            },
+            "no_misspelled_winddown_key": {
+              "ok": true,
+              "keys": []
+            },
+            "no_obsolete_actionable_task": {
+              "ok": true,
+              "suspended_queue_length": 0,
+              "rows_with_obsolete_status": []
+            },
+            "ledgers_point_at_run_record": {
+              "ok": true,
+              "pointers": {
+                "active_workflow": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json",
+                "current_state": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json"
+              }
+            }
+          }
+        },
+        "stdout": "{\n \"consistent\": true,\n \"generation\": 11,\n \"failed_checks\": [],\n \"checks\": {\n  \"one_active_controller\": {\n   \"ok\": true,\n   \"seen\": {\n    \"run_record\": \"zcode_root\",\n    \"active_workflow\": \"zcode_root\",\n    \"current_state\": \"zcode_root\"\n   }\n  },\n  \"one_accepted_frontier\": {\n   \"ok\": true,\n   \"frontier\": {\n    \"run_record\": \"IntegratedNativeResultsV46\",\n    \"current_state.native_mechanism_phase\": \"IntegratedNativeResultsV46\",\n    \"current_state.zcode_root\": \"IntegratedNativeResultsV46\",\n    \"active_workflow.zcode_root\": \"IntegratedNativeResultsV46\"\n   },\n   \"statuses\": {\n    \"active_workflow\": \"active_zcode_root_common46_integrated\",\n    \"current_state\": \"active_zcode_root_common46_integrated\"\n   },\n   \"status_tag_expected\": \"common46\"\n  },\n  \"no_live_wait_instruction\": {\n   \"ok\": true,\n   \"stale_phrases\": {}\n  },\n  \"winddown_block_scoped\": {\n   \"ok\": true,\n   \"applies_to\": \"the Codex-rooted controller, wound down on 2026-12-04\",\n   \"superseded_for_new_work_by\": \"zcode_root\"\n  },\n  \"no_misspelled_winddown_key\": {\n   \"ok\": true,\n   \"keys\": []\n  },\n  \"no_obsolete_actionable_task\": {\n   \"ok\": true,\n   \"suspended_queue_length\": 0,\n   \"rows_with_obsolete_status\": []\n  },\n  \"ledgers_point_at_run_record\": {\n   \"ok\": true,\n   \"pointers\": {\n    \"active_workflow\": \"reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json\",\n    \"current_state\": \"reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json\"\n   }\n  }\n }\n}\n",
+        "stderr": ""
+      }
+    ]
+  },
+  "stderr": ""
+}

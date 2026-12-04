@@ -1,0 +1,6 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 1 | "That clear point is taken in the first two windows (the window bound)." | The draft says a clear point exists, and the only support it gives is a window ceiling (the window bound). It does not name which step of the displacement frame in rules 1-4 it uses. The [PROVISIONAL: covering] tag covers the covering form. It does not name an existence step.
+
+Existence step named: none (the clear point in the first two windows rests on the window bound alone)

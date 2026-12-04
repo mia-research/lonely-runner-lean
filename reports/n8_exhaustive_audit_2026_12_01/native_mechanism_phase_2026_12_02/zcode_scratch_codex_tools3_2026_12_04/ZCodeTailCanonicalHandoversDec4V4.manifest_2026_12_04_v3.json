@@ -1,0 +1,24 @@
+{
+  "kind": "module",
+  "declarations": [
+    {
+      "name": "N8Review.ZCodeTailCanonicalHandoversDec4V1.canonical_three_edges",
+      "private": true,
+      "line": 30,
+      "form": "theorem"
+    },
+    {
+      "name": "N8Review.ZCodeTailCanonicalHandoversDec4V1.canonical_initial_three_handovers",
+      "private": false,
+      "line": 51,
+      "form": "theorem"
+    },
+    {
+      "name": "N8Review.ZCodeTailCanonicalHandoversDec4V1.canonical_anchor_three_handovers",
+      "private": false,
+      "line": 87,
+      "form": "theorem"
+    }
+  ],
+  "source_census_notes": []
+}

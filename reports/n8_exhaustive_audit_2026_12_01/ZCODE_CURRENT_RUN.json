@@ -11,7 +11,7 @@
   "execution_handle": "ZCode session sess_72321b82-ec74-4ae8-a910-290085ae2cca",
   "mode": "active; the concentration item only (the comparable tail). Other strands are paused and do not refill without owner direction.",
   "wakeup_mechanism": "Background-task completion notifications in the ZCode root session (subagents, codex exec, claude -p). No scheduler and no periodic automation. Last receipt: codex exec codex_tail_target_v1, rc 0, 2026-12-04T03:20:39Z.",
-  "last_runtime_observation": "2026-12-04 about 19:05 AEST: record search and tooling review collected; lint adopted; codex tooling round 3 launched; no completion receipt yet.",
+  "last_runtime_observation": "2026-12-04 about 19:25 AEST: evaluator v3 and builder v5 verified by the root and adopted; no worker running.",
   "frontier": {
     "common_import": "IntegratedNativeResultsV46",
     "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV46.check_v1.json",
@@ -31,8 +31,8 @@
       "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
       "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
     },
-    "next": "Collect codex tooling round 3 at its notification and verify it with the reviewer's probes. Everything else waits on the owner: the tail target, the rule-22 artifact for the comparable family, rule 21, the cap-49 gate.",
-    "state": "targets 1 and 2 and the six anchor inequalities credited; the core has no statement; the family's rule-22 triple has (ii) and (iii) NOT UNDERSTOOD and no artifact; put to the owner",
+    "next": "Everything mathematical now waits on the owner: the rule-22 artifact for the comparable family (a script that executes the cascade, which ACTIVE_WORKFLOW.json:69 forbids), the tail target, rule 21, the cap-49 gate. No worker is running.",
+    "state": "targets 1 and 2 and the six anchor inequalities credited (Common46); the core has no statement; the family's rule-22 triple has (ii) and (iii) NOT UNDERSTOOD and no artifact; put to the owner",
     "step_2_displacement_question": {
       "worker": "claude",
       "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
@@ -61,9 +61,7 @@
       "artifact": "none in the record searched; it would be a script that executes the cascade, which ACTIVE_WORKFLOW.json:69 forbids"
     }
   },
-  "running_run_ids": [
-    "codex_tools3_v1"
-  ],
+  "running_run_ids": [],
   "ready_packet_ids": [],
   "paused": [
     "Root50 leading-return corollaries (brief audited, held)",
@@ -91,9 +89,9 @@
       "state": "paused; wound down 2026-12-04. Its record: COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt and the historical_runs blocks of the two ledgers. Not actionable."
     }
   ],
-  "generation": 11,
-  "published_at_utc": "2026-12-04T08:20:38.900751+00:00",
-  "published_by_tag": "record_search",
+  "generation": 12,
+  "published_at_utc": "2026-12-04T10:29:56.487274+00:00",
+  "published_by_tag": "tooling_adopted",
   "generation_history": [
     {
       "generation": 1,
@@ -149,18 +147,14 @@
       "generation": 11,
       "at_utc": "2026-12-04T08:20:38.900751+00:00",
       "tag": "record_search"
-    }
-  ],
-  "running_runs": [
+    },
     {
-      "id": "codex_tools3_v1",
-      "provider": "codex exec",
-      "brief": "native_mechanism_phase_2026_12_02/ZCodeBriefCodexToolingRound3_2026_12_04_v1.txt",
-      "task_dir": "native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools3_2026_12_04",
-      "deliverable": "evaluator v3 (an error line at exit 0 is FAIL; a manifest without a kind is EVALUATOR_ERROR), fixtures, manifest builder command line, replay",
-      "antecedent_discharged": "acceptance verdicts read the same way every time; none mathematical"
+      "generation": 12,
+      "at_utc": "2026-12-04T10:29:56.487274+00:00",
+      "tag": "tooling_adopted"
     }
   ],
+  "running_runs": [],
   "schema_notes": [
     "running_run_ids is a list of run ids (strings). The details of each run sit in running_runs, one object per id."
   ],
@@ -229,6 +223,12 @@
       "delivered": "native_mechanism_phase_2026_12_02/ZCodeReviewCodexToolingRound2_2026_12_04_v1.md",
       "verdict": "APPROVE-WITH-NOTES, 0 BLOCK, 0 MAJOR, 4 MINOR",
       "root_disposition": "all four notes confirmed at the quoted lines. The lint is adopted as it stands (copy at the record root, same hash). The evaluator v2 and the manifest builder are not adopted: F1 (an error line at exit 0 passes) and F4 (a manifest without a kind is silently a module) go to codex round 3; the root verifies that round with the reviewer's probes."
+    },
+    {
+      "id": "codex_tools3_v1",
+      "receipt": "rc 0, 2026-12-04T08:40:28Z",
+      "delivered": "native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools3_2026_12_04/: evaluator v3, manifest builder v5 with a command line, 11 hardening fixtures, replay",
+      "root_disposition": "verified by the root's own probes and a clean-copy run of all 56 fixtures; evaluator v3 and builder v5 adopted; hashes in ZCODE_TOOLING_ADOPTION_2026_12_04_v1.json"
     }
   ],
   "usage_limit_events_2026_12_04": [
@@ -242,15 +242,12 @@
     }
   ],
   "adopted_tooling": {
-    "zcode_preflight_lint_2026_12_04_v1.py": {
-      "sha256": "bfab268a31d3dfbde4181516ee5b4f9559c3f5e4bf35a41a7c799f5cc81c6255",
-      "source": "native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/zcode_preflight_lint_2026_12_04_v1.py",
-      "review": "native_mechanism_phase_2026_12_02/ZCodeReviewCodexToolingRound2_2026_12_04_v1.md",
-      "use": "run over every new Lean source before the canonical checker; it reads only"
-    },
-    "not_adopted": [
-      "zcode_verdict_eval_2026_12_04_v2.py (F1, F4)",
-      "manifest_builder_2026_12_04_v4.py (command line owed)"
-    ]
+    "record": "ZCODE_TOOLING_ADOPTION_2026_12_04_v1.json",
+    "scripts": [
+      "zcode_verdict_eval_2026_12_04_v3.py",
+      "manifest_builder_2026_12_04_v5.py",
+      "zcode_preflight_lint_2026_12_04_v1.py"
+    ],
+    "verdict_of_record": "zcode_verdict_eval_2026_12_04_v3.py over the canonical checker's output, with a manifest from manifest_builder_2026_12_04_v5.py"
   }
 }

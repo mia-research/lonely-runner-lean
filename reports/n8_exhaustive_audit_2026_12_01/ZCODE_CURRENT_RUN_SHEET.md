@@ -1,16 +1,16 @@
 # Current run sheet, n=8 report workflow
-Generated from `ZCODE_CURRENT_RUN.json`, generation 11, published 2026-12-04T08:20:38.900751+00:00 by tag `record_search`. Do not edit; regenerate from the record.
+Generated from `ZCODE_CURRENT_RUN.json`, generation 12, published 2026-12-04T10:29:56.487274+00:00 by tag `tooling_adopted`. Do not edit; regenerate from the record.
 
 - Scope: n=8 Lonely Runner programme: the report-only native mechanism workflow under reports/n8_exhaustive_audit_2026_12_01/ and its native_mechanism_phase_2026_12_02/ directory. Active proof data, the canonical audit manifest and SQLite are outside this scope.
 - Controller: `zcode_root`, epoch `zcode_root_2026_12_04` (ZCode root session. Workers: ZCode Agent subagents, codex exec, claude -p. The root is the only Lean checker, promoter and publisher.).
 - Owner authority: owner message, 2026-12-04 (root session): control handed to ZCode root, allocating work to codex, claude and subagents | owner message, 2026-12-04 about 12:57 AEST: codex released; commit as we go; concentrate on one item (CURRENT_STATE.zcode_root_2026_12_04.owner_instructions_2026_12_04_1257_aest) | owner message, 2026-12-04 after 13:18 AEST: no stationary runner; no references to proofs known not to extend to 8 runners (contract v2 rules 9 and 13)
 - Mode: active; the concentration item only (the comparable tail). Other strands are paused and do not refill without owner direction.
 - Wakeups: Background-task completion notifications in the ZCode root session (subagents, codex exec, claude -p). No scheduler and no periodic automation. Last receipt: codex exec codex_tail_target_v1, rc 0, 2026-12-04T03:20:39Z.
-- Last runtime observation: 2026-12-04 about 19:05 AEST: record search and tooling review collected; lint adopted; codex tooling round 3 launched; no completion receipt yet.
+- Last runtime observation: 2026-12-04 about 19:25 AEST: evaluator v3 and builder v5 verified by the root and adopted; no worker running.
 - Frontier: `IntegratedNativeResultsV46`, record `native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V46_VERIFICATION_2026_12_04_v1.json`. Goal complete: False. G1 and G2 are both open globally.
-- Active item: Comparable tail: the content of TailBelow17 after the paid separations. The one item the owner asked to concentrate on. State: targets 1 and 2 and the six anchor inequalities credited; the core has no statement; the family's rule-22 triple has (ii) and (iii) NOT UNDERSTOOD and no artifact; put to the owner
-- Next: Collect codex tooling round 3 at its notification and verify it with the reviewer's probes. Everything else waits on the owner: the tail target, the rule-22 artifact for the comparable family, rule 21, the cap-49 gate.
-- Running: codex_tools3_v1
+- Active item: Comparable tail: the content of TailBelow17 after the paid separations. The one item the owner asked to concentrate on. State: targets 1 and 2 and the six anchor inequalities credited (Common46); the core has no statement; the family's rule-22 triple has (ii) and (iii) NOT UNDERSTOOD and no artifact; put to the owner
+- Next: Everything mathematical now waits on the owner: the rule-22 artifact for the comparable family (a script that executes the cascade, which ACTIVE_WORKFLOW.json:69 forbids), the tail target, rule 21, the cap-49 gate. No worker is running.
+- Running: none
 - Ready packets: none
 - Paused (no refill without owner direction): Root50 leading-return corollaries (brief audited, held), AfterX case tree (subagent stopped at the usage limit; not resumed), closed-domain mechanism classification (not resumed), band and tranche residue (other sessions' pipelines)
 - Owed gates: OWED: Claude rules-auditor re-check of owner reports v5, v6, v7 and of two substitute-audited briefs. Owner reports v8, v11, v13 audited by the Claude agent; the open item is rule 21 on the run sheet, put to the owner.

@@ -1,0 +1,24 @@
+{
+  "kind": "module",
+  "declarations": [
+    {
+      "name": "N8Review.TailFreshOutsiderYClearMActiveNRawJoinDec4V4.AtPResult",
+      "private": true,
+      "line": 22,
+      "form": "abbrev"
+    },
+    {
+      "name": "N8Review.TailFreshOutsiderYClearMActiveNRawJoinDec4V4.FreshAtNOutcome",
+      "private": true,
+      "line": 29,
+      "form": "abbrev"
+    },
+    {
+      "name": "N8Review.TailFreshOutsiderYClearMActiveNRawJoinDec4V4.actual_prefix_fresh_y_clear_M_active_N",
+      "private": false,
+      "line": 46,
+      "form": "theorem"
+    }
+  ],
+  "source_census_notes": []
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "active_chat",
-  "updated_at_utc": "2026-12-04T08:20:38.900751+00:00",
+  "updated_at_utc": "2026-12-04T10:29:56.487274+00:00",
   "objective": "Keep advancing the n=8 Actual Remaining Work list towards a Lean proof of n=8 through the owner cascade/framework, explaining forced individual displacement.",
   "controller": "zcode_root",
   "governing": [
@@ -2375,8 +2375,8 @@
         "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
         "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
       },
-      "next": "Collect codex tooling round 3 at its notification and verify it with the reviewer's probes. Everything else waits on the owner: the tail target, the rule-22 artifact for the comparable family, rule 21, the cap-49 gate.",
-      "state": "targets 1 and 2 and the six anchor inequalities credited; the core has no statement; the family's rule-22 triple has (ii) and (iii) NOT UNDERSTOOD and no artifact; put to the owner",
+      "next": "Everything mathematical now waits on the owner: the rule-22 artifact for the comparable family (a script that executes the cascade, which ACTIVE_WORKFLOW.json:69 forbids), the tail target, rule 21, the cap-49 gate. No worker is running.",
+      "state": "targets 1 and 2 and the six anchor inequalities credited (Common46); the core has no statement; the family's rule-22 triple has (ii) and (iii) NOT UNDERSTOOD and no artifact; put to the owner",
       "step_2_displacement_question": {
         "worker": "claude",
         "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
@@ -2437,7 +2437,7 @@
       "generation 3 (updater v3, tag common44_w01_fix): the misspelled key dropped, the wind-down block scoped. A corrective fragment built from generation 1 was refused by the generation check while the live record stood at generation 2."
     ],
     "publication_notes_2026_12_04_addendum": [
-      "generation 11 (tag record_search): record search and tooling review collected; lint adopted; evaluator v2 held for round 3; the comparable family's rule-22 triple recorded."
+      "generation 12 (tag tooling_adopted): codex tooling round 3 verified by root probes and adopted; no worker running."
     ],
     "commits_2026_12_04": [
       "aed2a367",
@@ -2466,6 +2466,15 @@
       ],
       "exit_code": 0,
       "axiom_prints": 1
+    },
+    "adopted_tooling": {
+      "record": "ZCODE_TOOLING_ADOPTION_2026_12_04_v1.json",
+      "scripts": [
+        "zcode_verdict_eval_2026_12_04_v3.py",
+        "manifest_builder_2026_12_04_v5.py",
+        "zcode_preflight_lint_2026_12_04_v1.py"
+      ],
+      "verdict_of_record": "zcode_verdict_eval_2026_12_04_v3.py over the canonical checker's output, with a manifest from manifest_builder_2026_12_04_v5.py"
     }
   },
   "suspended_resume_queue_disposition": {

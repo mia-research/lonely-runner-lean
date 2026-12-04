@@ -1,0 +1,6 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 13 | "Rule 22 asks for a script or a derivation as the artifact, and the record searched holds none for this family." | a claim about what exists in the record, with no search shown at this step and no [OWED] tag here
+
+Existence step named: n/a (no existence claim)

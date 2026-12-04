@@ -1,0 +1,193 @@
+{
+  "kind": "common_import",
+  "declarations": [
+    {
+      "name": "N8Review.Root50XActualSelectorDec4V11.x3_after_A_bounds",
+      "private": false,
+      "source_module": "Root50XActualSelectorDec4V11",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50XActualSelectorDec4V11.X_clear_except_2_5_6",
+      "private": false,
+      "source_module": "Root50XActualSelectorDec4V11",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50XActualSelectorDec4V11.X2_clear_if_not_band",
+      "private": false,
+      "source_module": "Root50XActualSelectorDec4V11",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50XActualSelectorDec4V11.X2_band_of_way",
+      "private": false,
+      "source_module": "Root50XActualSelectorDec4V11",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50XActualSelectorDec4V11.X5_clear_if_not_band",
+      "private": false,
+      "source_module": "Root50XActualSelectorDec4V11",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50XActualSelectorDec4V11.X5_band_of_way",
+      "private": false,
+      "source_module": "Root50XActualSelectorDec4V11",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50XActualSelectorDec4V11.Z_clear_if_not_band",
+      "private": false,
+      "source_module": "Root50XActualSelectorDec4V11",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50XActualSelectorDec4V11.Z_band_of_way",
+      "private": false,
+      "source_module": "Root50XActualSelectorDec4V11",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50XActualSelectorDec4V11.X2_phase",
+      "private": false,
+      "source_module": "Root50XActualSelectorDec4V11",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50XActualSelectorDec4V11.X5_phase",
+      "private": false,
+      "source_module": "Root50XActualSelectorDec4V11",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50XActualSelectorDec4V11.Z_phase",
+      "private": false,
+      "source_module": "Root50XActualSelectorDec4V11",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50XActualSelectorDec4V11.B_after_Y",
+      "private": false,
+      "source_module": "Root50XActualSelectorDec4V11",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50XActualSelectorDec4V11.T_after_Y",
+      "private": false,
+      "source_module": "Root50XActualSelectorDec4V11",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50XActualSelectorDec4V11.B_later_than_T_when_X2_X5",
+      "private": false,
+      "source_module": "Root50XActualSelectorDec4V11",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50XActualSelectorDec4V11.X_actual_step_cases",
+      "private": false,
+      "source_module": "Root50XActualSelectorDec4V11",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50BPhaseWindowsDec4V12.B1_clear_if_not_band",
+      "private": false,
+      "source_module": "Root50BPhaseWindowsDec4V12",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50BPhaseWindowsDec4V12.B1_band_of_way",
+      "private": false,
+      "source_module": "Root50BPhaseWindowsDec4V12",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50BPhaseWindowsDec4V12.B4_clear_if_not_band",
+      "private": false,
+      "source_module": "Root50BPhaseWindowsDec4V12",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50BPhaseWindowsDec4V12.B4_band_of_way",
+      "private": false,
+      "source_module": "Root50BPhaseWindowsDec4V12",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50BPhaseWindowsDec4V12.B5_clear_if_not_bands",
+      "private": false,
+      "source_module": "Root50BPhaseWindowsDec4V12",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50BPhaseWindowsDec4V12.B5_band_of_way",
+      "private": false,
+      "source_module": "Root50BPhaseWindowsDec4V12",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50BPhaseWindowsDec4V12.B6_clear_if_not_bands",
+      "private": false,
+      "source_module": "Root50BPhaseWindowsDec4V12",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50BPhaseWindowsDec4V12.B6_band_of_way",
+      "private": false,
+      "source_module": "Root50BPhaseWindowsDec4V12",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50BPhaseWindowsDec4V12.B_phase_of_active",
+      "private": false,
+      "source_module": "Root50BPhaseWindowsDec4V12",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.Root50BPhaseWindowsDec4V12.B_actual_maximum_phase",
+      "private": false,
+      "source_module": "Root50BPhaseWindowsDec4V12",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.slow_entry_after_fast_step",
+      "private": false,
+      "source_module": "ClaudeTailNativeRecaptureMapDec4CoreV1",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.retained_through_step",
+      "private": false,
+      "source_module": "ClaudeTailNativeRecaptureMapDec4CoreV1",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.fresh_x_entry_at_T",
+      "private": false,
+      "source_module": "ClaudeTailNativeRecaptureMapDec4CoreV1",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.fresh_x_selected_at_T",
+      "private": false,
+      "source_module": "ClaudeTailNativeRecaptureMapDec4CoreV1",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.actual_word_fresh_x",
+      "private": false,
+      "source_module": "ClaudeTailNativeRecaptureMapDec4CoreV1",
+      "source_module_in_import_closure": true
+    },
+    {
+      "name": "N8Review.ClaudeTailNativeRecaptureMapDec4JoinV1.actual_word_fresh_x_join",
+      "private": false,
+      "source_module": "ClaudeTailNativeRecaptureMapDec4JoinV1",
+      "source_module_in_import_closure": true
+    }
+  ],
+  "imports": [],
+  "source_census_notes": []
+}

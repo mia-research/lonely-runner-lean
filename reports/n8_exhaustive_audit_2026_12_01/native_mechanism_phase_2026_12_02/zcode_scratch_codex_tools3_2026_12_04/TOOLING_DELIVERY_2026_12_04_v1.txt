@@ -1,0 +1,87 @@
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.
+TOOLING ROUND 3 DELIVERY — 2026-12-04 v1
+
+Delivered, not accepted. No mathematics or proof-acceptance claim. No Lean, lake,
+language server, compiler checker, generator or certifier was run. Writes were
+confined to this task directory; no input or prior deliverable was edited.
+
+DELIVERABLES
+1. zcode_verdict_eval_2026_12_04_v3.py: only executable changes from v2 are
+mandatory explicit kind and a compiler-error diagnostic scan. It recognizes
+': error:', ': error (identifier):', and the root runner's ': error(identifier):'.
+Reasons retain the diagnostic text and log line. Compiler outcome remains the
+recorded outcome; exit 0 can coexist with verdict FAIL. Evaluator-error precedence
+is unchanged. Invalid kind (including absent, null, list, object) is never defaulted.
+2. fixtures_2026_12_04_v3/: 11 hardening/control cases, all API/CLI checked.
+fixtures_round1_2026_12_04_v3/: original 19 cases copied unchanged, with separately
+named expected_declarations_v3.json files adding only kind=module. Original
+expectations, sources, records, outputs and logs are unchanged. Direct use of the
+original kind-less manifests under v3 is intentionally EVALUATOR_ERROR; the local
+schema migration is necessary to test their original verdict expectations.
+fixtures_round2_2026_12_04_v3/: unchanged copies, 9 API/CLI cases plus source census
+and 8 consistency exit combinations. Separate original consistency A/B/C suite
+was also rerun read-only; its live-root read limitation F2 remains unchanged.
+3. manifest_builder_2026_12_04_v5.py: docstring documents
+python3 -B manifest_builder_2026_12_04_v5.py --source <file.lean> --output <manifest.json>
+Output must be a new file inside this task directory. Kind logic is unchanged
+from round 2. Its bounded-census failure policy and lack of syntax validation
+are documented. Six real-source CLI manifests match API results exactly;
+unsupported declaration and exclusive-output checks also matched expectations.
+4. replay_verdict_records_2026_12_04_v5.py: replay of every direct D/*.check_v1.json
+at enumeration, 264 records. Source/log/output/import-source and root-summary
+hashes unchanged across replay. All 262 shared round-2 rows retain their verdicts.
+New rows are IntegratedNativeResultsV46 and ZCodeTailAnchorWindowDec4V1 (both PASS).
+V2 and v3 on all 264 identical current inputs/manifests agree on every verdict;
+95 already-failing rows gain explicit compiler-error reasons (433 diagnostics).
+
+EXPECTED AGAINST ACTUAL
+suite                                  expected       actual
+round-1 migrated-schema cases          19 matched     19 matched
+round-2 tooling cases                  18 matched     18 matched
+v3 hardening/control cases             11 matched     11 matched
+builder CLI/API and failure checks      8 matched      8 matched
+separate consistency cases              3 matched      3 matched
+current-input v2/v3 replay agreement   264 matched    264 matched
+shared saved round-2 replay            262 unchanged  262 unchanged
+replay PASS / FAIL / EVALUATOR_ERROR    122 / 142 / 0  122 / 142 / 0
+
+See fixture_table_2026_12_04_v3.txt for every fixture expected/actual row;
+fixture_results_2026_12_04_v3.json for API/CLI exit codes, reasons and print rows;
+consistency_fixture_results_2026_12_04_v3.json for A/B/C expected/actual exits
+(A=1, B=1, C=0) and unchanged input hashes;
+replay_expected_actual_2026_12_04_v3.txt for all 264 expected/actual replay rows;
+replay_table_2026_12_04_v5.txt for all verdict reasons and root-status differences;
+replay_results_2026_12_04_v5.json for full structured rows;
+replay_source_manifests_2026_12_04_v5.json for source-derived manifests;
+replay_input_hashes_2026_12_04_v5.json for replay input hashes;
+regression_comparison_2026_12_04_v3.json for comparison and fixture-copy evidence.
+
+EXCEPTIONS / HISTORICAL DISAGREEMENTS
+Three queue-v1 SKIPPED entries (AfterXFastReturn Core/Join and NativeRecaptureMap
+Join) now have genuine PASS check records. Feature: scheduling status predates
+later records; forcing evidence: later record hashes and required prints match.
+Different mechanism: scheduling status versus artifact evaluation.
+NativeRecaptureMap Core has a historical root FAIL but evaluator PASS. Feature:
+root stored comma-containing multiline standard lists as nonstandard. Splitting
+those lists yields only permitted axioms, with hashes and prints matching. Same
+print/axiom evaluation mechanism; historical root tokenization differed.
+TailOutsiderDec3V3 has source hash mismatch. Feature: retained source bytes do not
+match the record hash; recomputed SHA forces FAIL under unchanged integrity rules.
+Same hash-validation mechanism as synthetic source_changed. Historical cause of
+the changed bytes is NOT UNDERSTOOD; this task does not establish that cause.
+Synthetic hardening failures are forced by matching diagnostics despite matching
+hashes/clean prints, or invalid explicit kind schema. They exercise the two new
+rules, while warning/prose controls use the same clean-record validation path.
+
+RETAINED FAILED DRAFT
+run_tooling_fixtures_2026_12_04_v3.py has a SyntaxError (unclosed parenthesis).
+It is retained unchanged. run_tooling_fixtures_2026_12_04_v4.py fixes it in a new
+file and produced the passing results. Use v4. This is a runner drafting failure,
+not an evaluator result. The draft executed no body and produced no reports.
+
+FILE LIST
+FILE_LIST_2026_12_04_v1.txt lists every delivered file, including fixture leaves,
+retained draft, six CLI manifests and this report. task_file_hashes_2026_12_04_v1.json
+hashes every file except that hash inventory itself. No requested deliverable is
+PARTIAL. Historical provenance of the one retained source/hash mismatch remains
+NOT UNDERSTOOD as explicitly scoped above.
