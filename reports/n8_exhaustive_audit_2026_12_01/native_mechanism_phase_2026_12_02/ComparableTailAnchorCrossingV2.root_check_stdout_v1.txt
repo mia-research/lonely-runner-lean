@@ -1,0 +1,46 @@
+'_private.ComparableTailAnchorCrossingV2.0.N8Review.ComparableTailAnchorCrossingV2.move_mem_openings_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ComparableTailAnchorCrossingV2.step_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.ComparableTailAnchorCrossingV2.0.N8Review.ComparableTailAnchorCrossingV2.cascadeSeq_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ComparableTailAnchorCrossingV2.0.N8Review.ComparableTailAnchorCrossingV2.no_lonely_before_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV2.lean:171:22: error: unsolved goals
+ds : Finset ℝ
+hpos : ∀ d ∈ ds, 0 < d
+hno : ∀ (T : ℝ), 1 / 8 ≤ T → T < 9 / 8 → ¬LonelyAt ds T
+seq : ℕ → ℝ := cascadeSeq ds (1 / 8)
+hmv : ∀ (n : ℕ), IsMove ds (seq n) (seq (n + 1))
+hstart : ∀ (n : ℕ), 1 / 8 ≤ seq n
+hhit : ∃ n, 9 / 8 ≤ seq n
+hn : Nat.find hhit = 0
+hhitn : 9 / 8 ≤ cascadeSeq ds (1 / 8) (Nat.find ⋯)
+⊢ False
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV2.lean:180:15: error: Type mismatch: After simplification, term
+  hbelow
+ has type
+  seq m < 9 / 8
+but is expected to have type
+  cascadeSeq ds 8⁻¹ m < 9 / 8
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV2.lean:180:43: error: Type mismatch: After simplification, term
+  hhitn
+ has type
+  9 / 8 ≤ seq (m + 1)
+but is expected to have type
+  9 / 8 ≤ cascadeSeq ds 8⁻¹ (m + 1)
+'_private.ComparableTailAnchorCrossingV2.0.N8Review.ComparableTailAnchorCrossingV2.first_crossing_of_no_lonely' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'_private.ComparableTailAnchorCrossingV2.0.N8Review.ComparableTailAnchorCrossingV2.moving_step_gap_lt_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ComparableTailAnchorCrossingV2.whole_family_first_anchor_crossing' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV2.check_v4.json

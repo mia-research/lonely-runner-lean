@@ -1,0 +1,105 @@
+{
+  "verdict": "PASS",
+  "compiler_outcome": "SUCCESS",
+  "compiler_exit_code": 0,
+  "failure_reasons": [],
+  "evaluator_errors": [],
+  "private_declarations": [
+    {
+      "name": "N8Review.ComparableTailAnchorCrossingV4.move_mem_openings_bounded",
+      "same_defining_file": true,
+      "printed": true,
+      "note": "Private names cannot be checked from another file; only exact same-file prints are usable."
+    },
+    {
+      "name": "N8Review.ComparableTailAnchorCrossingV4.cascadeSeq_succ",
+      "same_defining_file": true,
+      "printed": true,
+      "note": "Private names cannot be checked from another file; only exact same-file prints are usable."
+    },
+    {
+      "name": "N8Review.ComparableTailAnchorCrossingV4.no_lonely_before_anchor",
+      "same_defining_file": true,
+      "printed": true,
+      "note": "Private names cannot be checked from another file; only exact same-file prints are usable."
+    },
+    {
+      "name": "N8Review.ComparableTailAnchorCrossingV4.first_crossing_of_no_lonely",
+      "same_defining_file": true,
+      "printed": true,
+      "note": "Private names cannot be checked from another file; only exact same-file prints are usable."
+    },
+    {
+      "name": "N8Review.ComparableTailAnchorCrossingV4.moving_step_gap_lt_quarter",
+      "same_defining_file": true,
+      "printed": true,
+      "note": "Private names cannot be checked from another file; only exact same-file prints are usable."
+    }
+  ],
+  "printed_declarations": [
+    {
+      "printed_name": "_private.ComparableTailAnchorCrossingV4.0.N8Review.ComparableTailAnchorCrossingV4.move_mem_openings_bounded",
+      "manifest_name": "N8Review.ComparableTailAnchorCrossingV4.move_mem_openings_bounded",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.ComparableTailAnchorCrossingV4.step_monotone",
+      "manifest_name": "N8Review.ComparableTailAnchorCrossingV4.step_monotone",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "_private.ComparableTailAnchorCrossingV4.0.N8Review.ComparableTailAnchorCrossingV4.cascadeSeq_succ",
+      "manifest_name": "N8Review.ComparableTailAnchorCrossingV4.cascadeSeq_succ",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "_private.ComparableTailAnchorCrossingV4.0.N8Review.ComparableTailAnchorCrossingV4.no_lonely_before_anchor",
+      "manifest_name": "N8Review.ComparableTailAnchorCrossingV4.no_lonely_before_anchor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "_private.ComparableTailAnchorCrossingV4.0.N8Review.ComparableTailAnchorCrossingV4.first_crossing_of_no_lonely",
+      "manifest_name": "N8Review.ComparableTailAnchorCrossingV4.first_crossing_of_no_lonely",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "_private.ComparableTailAnchorCrossingV4.0.N8Review.ComparableTailAnchorCrossingV4.moving_step_gap_lt_quarter",
+      "manifest_name": "N8Review.ComparableTailAnchorCrossingV4.moving_step_gap_lt_quarter",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.ComparableTailAnchorCrossingV4.whole_family_first_anchor_crossing",
+      "manifest_name": "N8Review.ComparableTailAnchorCrossingV4.whole_family_first_anchor_crossing",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "manifest_kind": "module"
+}

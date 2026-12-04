@@ -1,0 +1,18 @@
+# ComparableTailAnchorCrossingV2: independent source review
+
+Lean source SHA-256: `8e8e56b8ab6913203d80f468fad5472c04e10855c4ce3d1faee4a9da2d46a874`.
+Scope note SHA-256: `f8146cb965b5f4179d8ab643e2a861da5bfd34031f109e0938e1c4ff3cfb48e8`.
+
+## Delta and source-level verdict
+
+Compared with V1, V2 repairs the rejected step-monotonicity interval direction and several first-crossing elaboration points. Source-level review finds the revised mathematical argument coherent at its stated scope. In particular, V2's monotonicity contradiction (lines 66–72) now starts with the OLD setter's activity `hw` at time `s`, propagates it to the NEW endpoint `nextOpening d t` using `s≤t<nextOpening d t<nextOpening d s`, then contradicts clearance at the NEW reader endpoint. This has the correct orientation; it does not rely on the reversed inequality flagged in V1. The earlier case split (55–65) handles a fixed old state, an old step already passed by `t`, and the remaining active-setter case. For a later actual step, the maximizing witness gives its opening at most the selected later step (73–80); ties are allowed.
+
+The bounded-opening lemma (19–45) uses an actual moving `IsMove` and `t'≤B`, with positivity and the setter's active phase. It derives the integer opening index `k≥0` and `k≤ceil(dB)`, and does not import/use the existing lonely-endpoint membership theorem. In the first-crossing contradiction, each actual state is below 9/8, actual moves therefore stay in the finite opening set, and a no-lonely hypothesis makes the sequence strictly increasing (120–168). `Nat.find` minimality is used on the least hit index; the code excludes index zero, recovers its predecessor by `Nat.exists_eq_succ_of_ne_zero`, and applies `Nat.find_min` at that predecessor (169–180). This recovers `Q<9/8≤F(Q)` with the correct adjacent indices.
+
+The final interleaving indices are consistent: `Y_j=F^j(9/8)` and `X_j=F^(j+1)(Q)` (252–265); crossing gives `Y₀≤X₀`, and monotonicity gives `X₀≤Y₁` and the induction `Y_j≤X_j≤Y_(j+1)` (285–308). The original canonical states at indices `n+1,n+2,n+3` are exactly `X₀,X₁,X₂` (309–324), so the imported shifted-orbit bounds give strict upper bounds 11/8, 13/8, 15/8 and preserve the original actual `IsMove` edges (325–342). The auxiliary orbit uses the same normalized step function and `ds`, from absolute normalized time 9/8; no clock, arrangement, phase, or physical reset is asserted (252–255 and scope note).
+
+## Claim level and remaining scope
+
+**Mathematical plan:** coherent for this bridge. **Source proof:** reviewed for the corrected interval and indexing; I found no further substantive source-level defect. **Kernel acceptance:** not assessed here; root's V2 compiler/evaluator result remains controlling, and no theorem credit is assigned before it passes.
+
+The theorem assumptions remain only pin, monotone order, and noBand (205–218), with ties allowed through `IsMove`'s maximal-`≤` condition. The finite-opening contradiction is explicitly marked provisional counting tool and establishes only this bounded first crossing, not a global move/time cap. The result does not produce a lonely point, prove isolation, or complete the tail. It also supplies no physical normalization join: positive distinct speeds, subject, positive `d_min`, normalized image equality, and rescaling remain outstanding for a physical application. The full arbitrary-time witness goal remains open.

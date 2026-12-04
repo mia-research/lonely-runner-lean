@@ -1,0 +1,36 @@
+Rules: 1, 7, 8, 9, 13, 15, 17, 18, 22.
+
+# Curator receipt and review — comparable guard forcing
+
+## Process receipt
+
+One bounded Claude Opus CLI consultation completed successfully (exit status 0). Live process/session handle while running: 23064. Invocation used `-p --model opus --effort high --tools '' --no-session-persistence --output-format text --restricted --strict-mcp-config --mcp-config /tmp/claude-empty-mcp-n8.json`; the temporary MCP config was `{ "mcpServers": {} }`. The complete frozen prompt was passed on stdin. No Lean/LSP/compiler, tool actions, populations, cascades, or source edits occurred.
+
+Prompt: `COMPARABLE_GUARD_FORCING_BRIEF_v1.txt`, SHA-256 `117e5eba9de8605f6a5d787a7e39d15650244e43725a1cf20badd5f35a5f1e05`.
+The prompt embeds the full rules file (SHA-256 `62cd5b6cf837ea422f9eb9fd68f4a4b44ba8577340d70b81e4a2d3c77af62c27`) and full exact-source bundle (SHA-256 `47233de9ca0ced816f20ebf9d8942a5ebd7911cd2546398904350faecdabcfde`, matching ROOT_VERIFICATION), as well as the reconciliation and bounded Q80 acceptance note.
+Raw response preserved unchanged in `COMPARABLE_GUARD_FORCING_BRIEF_v1.raw.txt`, SHA-256 `40f11dd9ac619f8649fc2fb17ccdd5f1296a1e4738a6fad10c9b1d677c62ebc5`.
+
+## Mathematical review
+
+**Overall grade: useful unverified candidate plus a relevant failed first-order covering inequality; not a family-wide proof or emptiness result.** The response correctly says its full-domain task failed and the closed subdomain is only candidate/unverified. It does not claim formal checking. Its note that it could not satisfy rule 13's full-record read is candid; the curator supplied exact required source text in the prompt, so no outside source-reading is credited to Opus.
+
+The subdomain `g3 < 714/685` argument is algebraically coherent on inspection:
+
+- For `A_d={t: distInt(dt)<1/8}`, the period is `1/d`, with blocked measure `1/(4d)` per full period. For an interval of length `L`, splitting into full periods and a remainder gives `μ(A_d∩I) ≤ L/4 + 3/(16d)`. The maximum remainder excess is `3/(16d)`.
+- On `W1=[1/8,7/8]`, the anchor blocks none. For `1<d≤9/7`, only the `k=1` interval meets `W1`, and its intersection length is `(7/8)(1−1/d)`. Monotonicity places `g1,g2≤g3` here.
+- `g5<6g4` and `g5>17` imply `g4>17/6`; also `g6>51`. Thus `1/g4+1/g5+1/g6<22/51`. The three fast readings' combined blocked measure is at most `9/16+(3/16)(22/51)=525/816`. Under `g3<714/685<9/7`, the first three nonanchor readings contribute less than `3(29/816)=87/816`. Sum is strictly below `612/816=3/4`. The tagged covering conclusion yields a point clear for all readings, contradicting noBand.
+- The stated tags identify the measure/counting estimate as `[PROVISIONAL: counting tool]` and the union measure argument as `[PROVISIONAL: covering]`, with the claimed conclusions named.
+
+This is worth independent exact review before any adoption, but this receipt does not prove it. The answer's main failed first-order approach is specifically refuted by its exact tuple `g=(1,4,4,4,5,24,56)`: it meets all listed guards, while the sum of the four blocked measures for `4,5,24,56` on `W1` is `61/80>3/4`. Its exhibited clear point `t=15/112` checks directly, so this tuple is not a noBand counterexample; the response correctly uses it only to show the proposed intermediate inequality is not available from the guards. The noted disjoint `A_2,A_3` example also correctly cautions against asserting overlap uniformly from speed ordering alone.
+
+The rule-22 accounting for this tuple is explicit (feature, clear witness, and different overlap mechanism). It remains an illustration of the failed inequality, not a family exception requiring proof of the target.
+
+## Claims not accepted
+
+- The g3 subdomain emptiness is not formalized or independently certified; treat as a candidate derivation only.
+- The failed inequality establishes failure of this first-order measure route, not impossibility of another use of the guards or a proof that noBand implies the target.
+- No full-domain arbitrary-time LonelyAt theorem or full-domain emptiness was produced. The region `g3≥714/685` remains open.
+- No physical arrangement, subject, d_min, image, or time-rescaling join was supplied; none is concluded.
+- No q80 recapture argument is extended to a universal or finite cap.
+
+No theorem promotion, canonical data, audit manifest, or SQLite was touched.

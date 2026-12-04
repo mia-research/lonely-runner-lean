@@ -1,0 +1,29 @@
+{
+  "verdict": "PASS",
+  "compiler_outcome": "SUCCESS",
+  "compiler_exit_code": 0,
+  "failure_reasons": [],
+  "evaluator_errors": [],
+  "private_declarations": [],
+  "printed_declarations": [
+    {
+      "printed_name": "N8Review.ComparableTailAnchorCrossingV4.step_monotone",
+      "manifest_name": "N8Review.ComparableTailAnchorCrossingV4.step_monotone",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.ComparableTailAnchorCrossingV4.whole_family_first_anchor_crossing",
+      "manifest_name": "N8Review.ComparableTailAnchorCrossingV4.whole_family_first_anchor_crossing",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "manifest_kind": "common_import"
+}

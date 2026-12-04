@@ -1,0 +1,9 @@
+Rules: 1,7,8,9,13,15,16,17,18,22.
+
+Candidate scope: `native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV4.lean` is a whole normalized pin/order/noBand applicability bridge. It proves no lonely instant on [1/8,9/8), obtains a first actual canonical crossing Q<9/8≤F(Q), proves Q>7/8, and compares X_j=F^(j+1)(Q) with Y_j=F^j(9/8) using monotonicity of the same step map. The checked shifted anchor handovers then bound the next three original canonical states by 11/8, 13/8, and 15/8, preserving their actual IsMove edges.
+
+The auxiliary Y orbit starts the same normalized step map at absolute normalized time 9/8; it does not reset the physical clock, initial positions, phases, arrangement, or subject. The bridge concerns the original canonical cascade. It does not claim that the original cascade visits 9/8 and it does not conclude a lonely point.
+
+The local finite-opening argument is tagged [PROVISIONAL: counting tool] and supports only the bounded first-crossing claim from the finite set of possible openings up to 9/8. It is not a global move/time cap or eventual-isolation argument. The remaining gap is after the bounded comparison: derive the arbitrary-time lonely witness on the whole family. No physical normalization join is proved; an unconditional physical application still needs the actual positive distinct arrangement, subject, positive d_min, normalized image equality, and rescaling.
+
+Reuse is at the cited exact checked statements: `Fresh.Cascade` actual move/opening facts; report-local first/second noBand adapters; `ZCodeTailKAnchorAfterDec4V3.second_window_forced_three_handovers`; and its imported checked `own_opening_phase`. No NativeOneReaderDeformation import, extra family guard, supplied endpoint, or selected-trace premise is used. Root owns checking and any mathematical acceptance; this is a staged candidate, not an accepted theorem.

@@ -1,0 +1,35 @@
+'_private.ComparableTailAnchorCrossingV3.0.N8Review.ComparableTailAnchorCrossingV3.move_mem_openings_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ComparableTailAnchorCrossingV3.step_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.ComparableTailAnchorCrossingV3.0.N8Review.ComparableTailAnchorCrossingV3.cascadeSeq_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ComparableTailAnchorCrossingV3.0.N8Review.ComparableTailAnchorCrossingV3.no_lonely_before_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV3.lean:175:36: error: Type mismatch: After simplification, term
+  hhitn
+ has type
+  9 / 8 ≤ seq (Nat.find hhit)
+but is expected to have type
+  False
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV3.lean:176:47: error: Application type mismatch: The argument
+  hbad
+has type
+  (9 : ℕ) / 8 ≤ 1 / 8
+but is expected to have type
+  (9 : ℝ) / 8 ≤ 1 / 8
+in the application
+  ?m.498 hbad
+'_private.ComparableTailAnchorCrossingV3.0.N8Review.ComparableTailAnchorCrossingV3.first_crossing_of_no_lonely' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'_private.ComparableTailAnchorCrossingV3.0.N8Review.ComparableTailAnchorCrossingV3.moving_step_gap_lt_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ComparableTailAnchorCrossingV3.whole_family_first_anchor_crossing' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

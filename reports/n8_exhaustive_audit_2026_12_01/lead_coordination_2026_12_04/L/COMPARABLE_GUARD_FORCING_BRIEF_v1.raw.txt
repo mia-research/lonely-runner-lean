@@ -1,0 +1,72 @@
+Rules: 1, 7, 8, 9, 13, 15, 17, 18, 22.
+
+**Status: FAILED for the full domain.** Inside it, one sub-domain closes by hand: the residual with `g 3 < 714/685` is empty. That closure is candidate/unverified, with no Lean and no formal check. I worked text-only from the pasted material; rule 13's full-record read was not possible here.
+
+## 1. Closed sub-domain: `g3 < 714/685` is empty (candidate)
+
+**Blocked sets.** For a reading `d > 0`, let `A_d = {t : distInt(d·t) < 1/8} = ⋃_k ((k−1/8)/d, (k+1/8)/d)`. Let `W1 = [1/8, 7/8]`.
+
+**Step 1 (per-reader bound).** [PROVISIONAL: counting tool — claim: "an equally spaced blocked pattern of density 1/4 meets an interval of length L in measure ≤ L/4 + 3/(16d)".]
+- `A_d` has period `p = 1/d`, and each period holds exactly `p/4` of blocked length.
+- Write `L = m·p + r` with `0 ≤ r < p`. Then `μ(A_d ∩ I) ≤ m·p/4 + min(r, p/4) ≤ L/4 + 3p/16`.
+- The maximum of `min(r, p/4) − r/4` is at `r = p/4`.
+- With `L = 3/4`: `μ(A_d ∩ W1) ≤ 3/16 + 3/(16d)`.
+
+**Step 2 (anchor and slow readers).**
+- For `d = 1`, `A_1 ∩ W1 = ∅`, since `distInt(t) = min(t, 1−t) ≥ 1/8` on `W1`.
+- For `1 < d ≤ 9/7`, only `k = 1` meets `W1`. So `μ(A_d ∩ W1) = (7/8)(1 − 1/d)`, which increases with `d`.
+  - The `k = 0` interval ends at `1/(8d) < 1/8`.
+  - The `k = 2` interval starts at `15/(8d) ≥ 105/72 > 7/8`.
+
+**Step 3 (guards used).**
+- `g5 < 6·g4` and `g5 > 17` give `g4 > 17/6`.
+- So `1/g4 + 1/g5 + 1/g6 < 6/17 + 1/17 + 1/51 = 22/51`.
+- Readings 4–6 then contribute less than `9/16 + (3/16)(22/51) = 525/816`.
+- If `g3 < 714/685` (which is below `9/7`), then each of `g1 ≤ g2 ≤ g3` contributes at most `(7/8)(29/714) = 29/816`. Three of them give at most `87/816`.
+
+**Step 4 (cannot cover).** [PROVISIONAL: covering — claim: "the readings cannot cover W1 when g3 < 714/685".]
+- Total blocked length is strictly less than `612/816 = 3/4 = |W1|`. Ties only merge sets, so summing still gives an upper bound.
+- So some `t ∈ W1` lies in no `A_{g_i}`.
+- At that `t`, `R = 8t ∈ [1, 7]` is a `SavedBandClearPoint`, which contradicts noBand.
+
+Because this sub-domain is empty, no lonely witness and no physical join are needed for it.
+
+## 2. Failed derivation for `g3 ≥ 714/685`
+
+**The unpaid inequality.** The first-order covering step `S1 := Σ_{d ∈ ds∖{1}} μ(A_d ∩ W1) < 3/4` is not implied by the guards.
+
+**Why the guards don't help.**
+- The upper guards bound slow readings below only weakly: `g4 > g6/27 > 17/9`, `g5 > 51/7`, and `g3 > 3·g4/25`. All are weaker than the bounds already used, or vacuous.
+- Upper bounds on speeds only increase the `3/(16d)` terms.
+- Once four readings sit away from 1, Step 1's density term alone is `4·(3/16) = 3/4`. First order cannot close.
+- Closing would need Bonferroni-type overlap lower bounds, `S2 − S3 > S1 − 3/4`. Overlap is arithmetic: it depends on near-rational relations between readings. No guard supplies a lower bound on it.
+  - Example: `A_2 ∩ A_3 ∩ W1 = ∅` (`(7/16, 9/16)` versus `(7/24, 9/24) ∪ (15/24, 17/24)`), and `g3 = 2`, `g4 = 3` is allowed by the guards.
+- The factor-3 relations from the handovers (`3b < c`, `3c < b`) are strict size relations between selected readers, so they also force no overlap.
+- Adding `W2` does not help. For integer readings, `A_d ∩ W2` is a translate of `A_d ∩ W1`, so both sides double.
+
+**Exact evidence: the tuple `g = (1, 4, 4, 4, 5, 24, 56)`.**
+- It satisfies every guard: `5 < 100/3`, `24 < 30`, `56 < 168`, `56 < 135`, `56 < 300`, `56 > 51`, `24 > 17`.
+- Its blocked lengths in `W1`, by exact interval counts with endpoints `(8k ± 1)/(8d)`:
+  - `A_4`: `6/32 = 3/16`
+  - `A_5`: `8/40 = 1/5`
+  - `A_24`: `36/192 = 3/16`
+  - `A_56`: `84/448 = 3/16`
+- So `S1 = 61/80 > 3/4`, and the first-order step fails.
+
+**Rule 22 accounting for this outlier.**
+- **(i) Feature:** four non-anchor readings, each of density about 3/16 to 1/5 in `W1`.
+- **(ii) What forces its witness:** it is not a noBand family. At `t = 15/112` (`R = 15/14`) every reading is exactly clear:
+  - anchor: `15/112 ≥ 14/112`
+  - `4t = 15/28`
+  - `5t = 75/112`, at distance `37/112`
+  - `24t = 3 + 3/14`
+  - `56t = 15/2`
+  
+  The clear point exists because `24 = 6·4` and `56 = 14·4` put pieces of `A_24` and `A_56` inside `A_4`. Those pieces have lengths `1/32` and `18/448`, which brings the union below `3/4`.
+- **(iii) Mechanism:** it is a different mechanism from §1. §1 closes by density deficit; this tuple escapes only through overlap. A full proof must therefore pay overlap lower bounds, and the guards do not supply them.
+
+## 3. Remaining obligation
+
+For `g3 ≥ 714/685`, an exact lower bound on pairwise overlaps of the blocked sets on `W1 ∪ W2` (minus triple terms) is still needed. It would have to come from arithmetic forced by noBand-covering itself, not from the upper guards.
+
+Background only, not used as a step and unverified here: an 8-runner lonely-runner proof, computer-assisted, was announced in 2025. If it is correct, no residual family lacks a lonely time, so a counterexample search is futile and the gap is a proof gap.

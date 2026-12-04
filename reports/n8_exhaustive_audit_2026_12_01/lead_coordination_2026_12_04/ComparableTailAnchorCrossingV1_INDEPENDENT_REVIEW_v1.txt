@@ -1,0 +1,20 @@
+# ComparableTailAnchorCrossingV1: independent source review
+
+Reviewed source SHA-256: `49295398dd002aba50e7dcecf53f4561db482fc7c084ab5a051064aa2606006f`.
+Reviewed scope SHA-256: `52dca828d6ad720e4cb5a1fa8398df22c415c69623a6a06799befe46d242bfe9`.
+
+## Verdict at source level
+
+The stated bridge is accurately scoped and its central crossing/interleaving argument is source-plausible. I found no hypothesis that supplies a lonely endpoint, a move count, or a visit to 9/8. The theorem `whole_family_first_anchor_crossing` (Lean lines 196–209) assumes only `pin`, `Monotone g`, and `¬SavedBandClearPoint g`. `hmin` and positivity are derived from pin/order at 211–217; `no_lonely_before_anchor` derives the no-lonely interval at 84–108 using first-window noBand exclusion and the pinned reader. The finite opening argument at 113–169 then yields a first actual canonical crossing. The strict step gap at 173–189 establishes `Q>7/8` at 225–237.
+
+## Mechanism and indexing check
+
+The local `move_mem_openings_bounded` (19–44) uses an actual moving `IsMove`, its `InWay` witness, positivity, and the actual bound `t'≤B`; it derives the nonnegative integer index and upper index bound. It does not apply the paid `isMove_mem_openings`, whose premise is a supplied lonely endpoint. In `first_crossing_of_no_lonely`, all actual states are bounded by 9/8 under the contradiction hypothesis; hence each actual target is within the finite opening set (136–146). Strict increase follows from absence of lonely states (147–154), and the contradiction is only that infinitely many distinct states cannot lie in this finite set (155–159). Both finite-counting uses are explicitly tagged provisional at 112 and 155; this is a local first-crossing tool, not a global budget or eventual-isolation argument.
+
+The proved `step_monotone` (52–74) handles both branches: if the old step is already at or before the later start, `le_of_isMove` suffices; otherwise its old setter remains active through the later time, its later opening cannot precede the old endpoint, and the later maximizing move is at least that opening. This accommodates ties via the maximizing `≤` relation. The orbit indexing is consistent: `Y j=F^j(9/8)` and `X j=F^(j+1)(Q)` (245–255), so `Y₀≤X₀≤Y₁`; induction gives `Y_j≤X_j≤Y_(j+1)` (276–299). The original canonical states at indices `n+1,n+2,n+3` are exactly `X₀,X₁,X₂` (300–315), and therefore are bounded by `Y₁<11/8`, `Y₂<13/8`, `Y₃<15/8` (316–333). The shifted comparison uses the same `ds` and normalized step at absolute time 9/8; it is not a physical reset (scope note; source comment 243–246).
+
+The imported `second_window_forced_three_handovers` has actual `IsMove` conclusions and exact interval bounds in its statement (ZCodeTailKAnchorAfterDec4V3.lean 304–323); its construction selects actual maximizing steps (324–363). The current module imports that checked source only (line 1), and proves monotonicity and the bounded membership extension locally. I saw no NativeOneReaderDeformation or generic deformation-law import in this file.
+
+## Exact limit
+
+This establishes a whole-family actual crossing and bounds three subsequent original-cascade states, with actual `IsMove` edges for the crossing and the next two edges. It does not prove any of those states is lonely, nor what happens after the state below 15/8. It gives no physical normalization/join: positive distinct speeds, subject choice, positive `d_min`, normalized image equality, and rescaling remain to be supplied for an unconditional physical application. The universal arbitrary-time witness and full tail remain open. This is source review only; root's kernel/evaluator check is pending, so I assign no theorem credit or completion status.

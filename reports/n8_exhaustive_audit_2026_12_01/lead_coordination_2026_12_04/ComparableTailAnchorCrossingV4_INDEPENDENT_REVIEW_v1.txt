@@ -1,0 +1,10 @@
+# ComparableTailAnchorCrossingV4: exact delta review
+
+Lean source SHA-256: `ca9a8c32f87494e320e05c6b318a0153bed96373a9850a94d50b6a36602c8ee3`.
+Scope SHA-256: `a19a0b2695af67e2bf279352d7b59ea531f7730427d3c44cc1fc277232b20880`.
+
+Reviewed the frozen V4 delta against the source-reviewed V3. The only proof-body change is the zero-index contradiction in `first_crossing_of_no_lonely` (V4 lines 171–176), plus namespace renaming. From `hn : n=0` and local `n := Nat.find hhit`, `hnfind` correctly derives `Nat.find hhit=0`; unfolding `n` and `seq` and reducing `cascadeSeq … 0` turns the already-proved `hhitn` into the explicitly typed impossible inequality `(9/8 : ℝ)≤1/8`. The exact Real annotation and `norm_num` contradiction are appropriate. This preserves the V3 predecessor/minimality recovery at 177–182, already reviewed: Nat.find minimality excludes a hit at `m`, with `n=m+1`, giving adjacent canonical states below/at-or-above 9/8.
+
+The `whole_family_first_anchor_crossing` theorem statement and pin/order/noBand hypotheses are unchanged from V3 (V4 lines 207–220, modulo namespace). Accordingly, the previous V2 source-level review of the corrected step monotonicity, bounded opening membership, and same-time interleaving applies unchanged. The mathematical plan remains the bounded applicability bridge only. This exact V4 source review finds no defect in the narrow delta.
+
+**Mathematical plan:** coherent at stated scope. **Source proof:** reviewed at this delta and prior deltas. **Kernel acceptance:** root CPU/evaluator check is live and has not been run by me; no theorem credit until it passes. No lonely point, physical normalization join, or universal tail completion is established or claimed.

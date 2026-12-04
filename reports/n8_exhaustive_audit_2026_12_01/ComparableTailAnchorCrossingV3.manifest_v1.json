@@ -1,0 +1,48 @@
+{
+  "kind": "module",
+  "declarations": [
+    {
+      "name": "N8Review.ComparableTailAnchorCrossingV3.move_mem_openings_bounded",
+      "private": true,
+      "line": 19,
+      "form": "theorem"
+    },
+    {
+      "name": "N8Review.ComparableTailAnchorCrossingV3.step_monotone",
+      "private": false,
+      "line": 53,
+      "form": "theorem"
+    },
+    {
+      "name": "N8Review.ComparableTailAnchorCrossingV3.cascadeSeq_succ",
+      "private": true,
+      "line": 84,
+      "form": "theorem"
+    },
+    {
+      "name": "N8Review.ComparableTailAnchorCrossingV3.no_lonely_before_anchor",
+      "private": true,
+      "line": 90,
+      "form": "theorem"
+    },
+    {
+      "name": "N8Review.ComparableTailAnchorCrossingV3.first_crossing_of_no_lonely",
+      "private": true,
+      "line": 120,
+      "form": "theorem"
+    },
+    {
+      "name": "N8Review.ComparableTailAnchorCrossingV3.moving_step_gap_lt_quarter",
+      "private": true,
+      "line": 186,
+      "form": "theorem"
+    },
+    {
+      "name": "N8Review.ComparableTailAnchorCrossingV3.whole_family_first_anchor_crossing",
+      "private": false,
+      "line": 207,
+      "form": "theorem"
+    }
+  ],
+  "source_census_notes": []
+}

@@ -1,0 +1,10 @@
+# ComparableTailAnchorCrossingV3: exact delta review
+
+Lean source SHA-256: `ac17c8947a5c2503a9c2c0b077f2d030f229614390404894f4168f7687f530e7`.
+Scope SHA-256: `426ee5f2b131903158aa1d1ba7dd57613526e076f36b8ff1806e4b364d1a4401`.
+
+Compared V3 against the reviewed V2 source. The substantive delta is limited to the first-crossing proof's zero-index contradiction and predecessor/minimality recovery (V3 lines 169–182), plus namespace renaming. The main theorem statement and its pin/order/noBand hypotheses are unchanged (V3 lines 207–220); the repaired V2 step-monotonicity and same-time interleaving proof are unchanged. The previously reviewed source-level assessment therefore carries over, subject to this delta and to root's pending kernel/evaluator check.
+
+The index recovery is coherent: `n` is `Nat.find hhit`, so `hhitn` gives the hit at `n` (169–170). The explicit `hzero` reduces the zero state to 1/8, contradicting the hit threshold (171–176). `Nat.exists_eq_succ_of_ne_zero` writes `n=m+1`; `m< Nat.find hhit` then follows by arithmetic, and `Nat.find_min` gives that `m` is not a hit (177–181). Thus `seq m<9/8≤seq(m+1)`, and `[seq,hm]` unfolds the local sequence and identifies those adjacent states with canonical indices `m,m+1` (182). No supplied lonely endpoint or trajectory index is introduced.
+
+**Mathematical plan:** unchanged and coherent at the stated bounded bridge scope. **Source proof:** V2 review plus this exact index delta finds no source-level defect. **Kernel acceptance:** pending root's V3 check; this review is not compiler evidence and gives no theorem credit. No lonely point, physical normalization join, or universal tail completion is claimed; the arbitrary-time witness remains open.

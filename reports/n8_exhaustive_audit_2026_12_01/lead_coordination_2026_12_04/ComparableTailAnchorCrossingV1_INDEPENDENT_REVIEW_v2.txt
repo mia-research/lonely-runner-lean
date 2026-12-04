@@ -1,0 +1,15 @@
+# ComparableTailAnchorCrossingV1 review clarification (v2)
+
+Preserves v1; this is the correction to its overbroad source-level verdict.
+
+Reviewed Lean source SHA-256: `49295398dd002aba50e7dcecf53f4561db482fc7c084ab5a051064aa2606006f`.
+Scope note SHA-256: `52dca828d6ad720e4cb5a1fa8398df22c415c69623a6a06799befe46d242bfe9`.
+Root check receipt: `ComparableTailAnchorCrossingV1.check_v4.json`, exit code 1, elapsed 27.62s; source hash matches the reviewed source. The diagnostic log is `ComparableTailAnchorCrossingV1.check_v4.log`.
+
+## Correction
+
+The mathematical plan and theorem scope remain as described in v1, but v1's wording “no source-level defect” and “locally proved” was too strong. The key local proof `step_monotone` is rejected at source line 67: its `hlt` has type `nextOpening d t < nextOpening d s`, while `inWay_until_opening` expects the reverse strict interval. More fundamentally, the attempted contradiction uses activity at the later start and the old exit in the wrong direction. A repair must propagate the OLD active witness `hw : InWay d s` from `s` to the NEW exit `nextOpening d t`, using `s ≤ t < nextOpening d t < nextOpening d s`; then contradict `not_inWay_at_nextOpening` for the NEW exit. This is the relevant interval-direction correction, not just a cast/type repair.
+
+The same failed check also reports ordinary elaboration/type errors elsewhere (including the bounded-opening membership construction and first-crossing/nat-find details). These need repair and reevaluation, but are distinct from the monotonicity interval flaw. The failed receipt reports `sorryAx` in declarations and an invalid recursive axiom row for `moving_step_gap_lt_quarter`; these are failure artifacts, not acceptable proof evidence. Do not treat the source statements as established.
+
+The mathematical argument still has a plausible target: finite bounded openings can yield a first crossing, and a correctly proved monotone `step` would give `Y_j ≤ X_j ≤ Y_(j+1)` for `Y_j=F^j(9/8)` and `X_j=F^(j+1)(Q)`. Exact-version follow-up must inspect the repaired step monotonicity interval direction and the first-crossing minimality/index argument, not only theorem statement and scope. The current v1 compilation failure means neither this bridge nor its three-state bounds receive theorem credit. No physical normalization join, lonely point, or tail completion is established here; root retains kernel/evaluator authority.

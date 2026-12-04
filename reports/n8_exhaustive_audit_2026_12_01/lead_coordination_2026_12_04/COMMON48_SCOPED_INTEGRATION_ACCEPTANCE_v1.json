@@ -1,0 +1,22 @@
+{
+  "status": "accepted_scoped_common_import",
+  "accepted_by": "codex_lead",
+  "frontier": "IntegratedNativeResultsV48",
+  "previous_frontier": "IntegratedNativeResultsV47",
+  "source_sha256": "461db398bf513c91b2e74114e5c991e87c2295a5893de320e69216b7885c888c",
+  "output_sha256": "492c2b7331a11f987a0aef0c3c7e00c7fb4ee40e4fa5122537ff85f8af1c5b19",
+  "check_record": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/IntegratedNativeResultsV48.check_v4.json",
+  "check_record_sha256": "be00bf13f93f67b8b641254ddd28fbff635b0bd4fd88a67877118a2313a782e7",
+  "verdict": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/IntegratedNativeResultsV48.verdict_v1.json",
+  "verdict_sha256": "8abc0324863c9371b0dfa4bd14138892362f9a6da69b1c48ef1e8cb6a8bf81c8",
+  "common_import_prints": 2,
+  "checked_report_dependencies": 168,
+  "checked_canonical_dependencies": 4,
+  "new_math_acceptance": "lead_coordination_2026_12_04/ANCHOR_CROSSING_BRIDGE_ACCEPTANCE_v1.json",
+  "new_math_scope": "Normalized whole-family actual anchor crossing and three-state interleaving bridge only; [PROVISIONAL: counting tool] supports local bounded crossing. No arbitrary-time lonely witness.",
+  "retained_paid_results": "V47 recursively imported, source/output/dependency hashes revalidated; no prior paid theorem narrowed or replaced.",
+  "canonical_audit_manifest_unchanged": true,
+  "universal_tail_complete": false,
+  "global_n8_complete": false,
+  "four_item_programme_complete": false
+}

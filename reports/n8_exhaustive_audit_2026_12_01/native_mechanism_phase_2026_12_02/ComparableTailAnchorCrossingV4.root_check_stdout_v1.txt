@@ -1,0 +1,21 @@
+'_private.ComparableTailAnchorCrossingV4.0.N8Review.ComparableTailAnchorCrossingV4.move_mem_openings_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ComparableTailAnchorCrossingV4.step_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.ComparableTailAnchorCrossingV4.0.N8Review.ComparableTailAnchorCrossingV4.cascadeSeq_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ComparableTailAnchorCrossingV4.0.N8Review.ComparableTailAnchorCrossingV4.no_lonely_before_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ComparableTailAnchorCrossingV4.0.N8Review.ComparableTailAnchorCrossingV4.first_crossing_of_no_lonely' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ComparableTailAnchorCrossingV4.0.N8Review.ComparableTailAnchorCrossingV4.moving_step_gap_lt_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ComparableTailAnchorCrossingV4.whole_family_first_anchor_crossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV4.check_v4.json

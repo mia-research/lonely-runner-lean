@@ -1,0 +1,24 @@
+{
+  "status": "reviewed_full_family_route_failed_no_proof_credit",
+  "raw": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/L/COMPARABLE_GUARD_FORCING_BRIEF_v1.raw.txt",
+  "raw_sha256": "40f11dd9ac619f8649fc2fb17ccdd5f1296a1e4738a6fad10c9b1d677c62ebc5",
+  "independent_review": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/COMPARABLE_GUARD_FORCING_INDEPENDENT_REVIEW_v1.txt",
+  "independent_review_sha256": "2d916b428e870af222be2e8fb2a4b6743871771141f08bafca1951abae20e70f",
+  "candidate": "[PROVISIONAL: covering] On the strict subdomain g3<714/685 only, the reviewed measure algebra suggests noBand emptiness; unformalized and not promoted. Do not pursue another narrow-case formalization.",
+  "route_failure": "Guard-only first-order bad-set sum deficit fails at image tuple (1,4,4,4,5,24,56): distinct bad lengths total61/80>3/4. This tuple fails noBand, so is not a counterexample to the actual tail implication.",
+  "rule22": {
+    "feature": "Repeated image readings; first-order lengths overcount overlap. Numerical guards alone do not give the proposed sum deficit.",
+    "forcing": "At R1 only24 and56 active, exits25/24>57/56. Actual unique setter24 lands at R25/24; phases25/192,25/48,125/192,25/8,175/24 are all closed clear.",
+    "same_or_different": "Actual one-step maximal-opening clearance; no new mandatory overlap mechanism or new residual survivor established."
+  },
+  "physical_scope": "The seven-entry tuple is image padding, not a list of seven distinct physical speeds. Its same disparity image is realizable by subject a>4 with other positive distinct speeds a-4,a-1,a+1,a+4,a+5,a+24,a+56. No general physical join is proved.",
+  "rejected": [
+    "Factor3 numerical separation does not imply global bad-set disjointness: A2 and A8 overlap at t1/2.",
+    "Integer window periodicity cannot be used for arbitrary real readings.",
+    "Overlap bounds are one method-specific repair, not a mandatory theorem obligation.",
+    "No external classical n8 claim receives credit."
+  ],
+  "next": "Use actual comparability guards and paid displacement mechanisms for a full-family arbitrary-time witness; stop prefix extension and narrow-case accumulation.",
+  "new_population_authorized": false,
+  "tail_complete": false
+}

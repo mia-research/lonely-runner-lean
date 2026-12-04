@@ -1,0 +1,1617 @@
+Rules: 1, 7, 8, 9, 13, 15, 17, 18, 22.
+
+You are making ONE bounded mathematical consultation as a text-only outside reasoner under Codex lead. Everything needed is pasted below. Do not use tools, shell, filesystem, browser, compiler, Lean/LSP, populations, or cascades. Do not claim to have read anything else. Return one concise mathematical candidate or one precise failed derivation.
+
+Goal: Find a full-domain arbitrary-time lonely-witness proof for every exact real family g:Fin 7→R satisfying g(0)=1, Monotone g (ties allowed), no SavedBandClearPoint, g(6)>51, g(5)>17, g(4)<(25/3)g(3), g(5)<6g(4), g(6)<7g(5), g(6)<27g(4), g(6)<75g(3); or prove full-domain emptiness from these hypotheses. SavedBandClearPoint means EXISTS R in the closed [1,7] or [9,15] with all distInt(g_i*R/8)>=1/8. Need every step justified from real hypotheses. No supplied moves or clear point, no stronger TailBelow17/near-kernel/cap49 premise, no fixed window target, no global move/time/word cap, no imported classical lower-order proof, and no new prefix-extension series. Positive distinct physical speeds are relevant to a physical conclusion; normalized absolute disparities may tie and have no stationary-runner convention. A physical conclusion must explicitly join an actual subject, d_min>0, normalized image, and time rescaling.
+
+Look to use the strict upper guards (especially g4<(25/3)g3, g5<6g4, g6<7g5, g6<27g4, g6<75g3) together with the paid old-active factor-3 / fresh-entry / fast-recapture splits. Repeated recaptures are allowed: q=80 is one bounded example only, not a finite extrapolation. Existing crossing/interleaving bridge is one actual anchor-crossing/interleaving bridge, not assumed universally paid; do not duplicate it. Common47 is only a q=54..56 physical case, not universal. Previous source-blind M-family and duplicate56 purported noBand examples were disproved; do not reuse them.
+
+If no valid candidate, provide ONE precise failed derivation using the guards. Name the invalid or unpaid inequality and explain with evidence why it does not close. Do not say merely “premises do not imply”, and do not invent a fresh conditional interface. Preserve uncertainty honestly. Any counting/covering argument must include the exact [PROVISIONAL: counting tool] or [PROVISIONAL: covering] tag required by the rules and name its claim; no global proof-by-budget.
+
+REQUIRED RESPONSE FORMAT: a candidate proof with all quantified steps, or one failed-derivation note with exact algebra/guard use, obstruction, and evidence. State clearly whether this is proved, candidate/unverified, or failed. Do not claim formal checking.
+
+=== FULL RULES, VERBATIM ===
+# Order 8 working rules (v5, 2026-11-01). Supersedes v4 (kept unchanged); adds rule 22, otherwise identical to v4. Read before EVERY reply on n=8.
+
+Source: each rule cites owner messages by id in `docs/n8/OWNER_INSTRUCTIONS_EXTRACT_v1.md` (101 owner messages, 2026-10-02 03:44Z to 2026-10-04 05:34Z; verbatim, script-checked). Earlier sessions (before E290) were not read. A rule marked **[mine]** has no owner message behind it in that range and is unconfirmed; the owner strikes or keeps it.
+
+Every n=8 reply opens with `Rules:` and the rule numbers the step touches. Every draft reply, subagent brief and log entry goes to `rules-auditor` before it is sent.
+
+## The two goals (M051, M055, M056, M080, M086, M088, M092)
+G1. Understand the cascade: map what it does and why, in the framework's own objects, for any arrangement. Not a proxy.
+G2. Catalogue arrangements by outcome (how the cascade finds the isolation) to show a finite set, with d_min and d_max taking care of the continuous values (M060) and scale taken care of by the AP/grid (M075).
+Order of work: pattern, then rule, then mechanism, then proof; each step matters (M060, M061, M089). Staying on the mapping when asked to map; no jumping to another topic (M039).
+
+## Existence frame (M000, M002, M005, M018, M036, M038)
+1. Existence of the isolation is already proved at the AP/grid. The cascade converts any arrangement into an AP/grid arrangement plus a deviation (M036). Changing a speed away from the AP/grid does not destroy the isolation; it **displaces** it, and the cascade shows where and why (M005, M018, M038). What is to be shown is that this displacement is forced.
+2. Isolation is individual per runner: a runner needs the others at distance at least 1/8; if its two neighbours are known, the other six lie anywhere in the other 6/8 of the circle (M001, M002).
+3. Freezing some runners and moving the others does not change the isolation point of the frozen ones (M037).
+4. Two runners can never be at the same speed: however close, the faster separates from the other every revolution; this is the structure that rules out a limit with no isolation, and it is already proved in Lean elsewhere (M005).
+5. **No runner is ever stationary or at speed 0** (M015, M016).
+6. Banned as imported: other frameworks' obligations such as density or coverage (M051, M009). Before using any step ask whether the cascade needs it or whether it is being imported (M009, M020). A missing step the cascade itself does not have is not a gap.
+7. The window-floor idea: if the cascade does not need the floor, the floor idea is wrong (M091). Banned as the SHAPE of an existence argument unless tagged as below: supply against demand, termination or move budgets, caps, a uniform formula, any bound with slack the AP does not have. **Relaxed 2026-10-05 (owner: "relax rule 7 for the moment and see if you can extend the work to a lean proof"):** (a) a counting step used as a TOOL (pigeonhole, residue counts, equally spaced points against an arc) needs the tag **[PROVISIONAL: counting tool]** at the step; (b) a covering or complement statement ("the flanks cannot all be shadowed", "the windows cannot all be covered", window lengths against zone widths) is permitted as a proof form and a Lean target, provided every such step carries **[PROVISIONAL: covering]** at the step with the claim it supports named. Untagged uses are breaches. Provisional means the owner may withdraw the relaxation and the steps resting on it. Window floors that the data refute (E359, E387) stay diagnostics and are not offered as lemmas.
+
+## Method
+8. Check proxy versus cascade whenever stuck, and before every new test (M043, M077, M088). A finite union of polyhedral cells is a proxy until tested through the cascade; exceptions are understood, not ignored (M045).
+9. What the cascade does that is not understood is the next test; "what it doesn't show" is the next target (M040). Keep testing until no arrangement change is unknown to you (M040).
+10. Test new arrangements, not restatements: d_min handles transitions, the AP/grid handles scale (M075). Log what looks like a different arrangement but is not (M044). Look for outcomes that are d_min/d_max at another scale, or repeats (M064, M071).
+11. Arrangements are suggested by the cascade's results, not by my theory; if the theory and the results disagree, the theory is adjusted (M062, M043). Hold ideas loosely (M045).
+12. Search clever, not dumb (M062); jitter, perturb, permute to explain (M066, M067).
+13. Look at the full record before acting: all of `docs/n8` and the Lean library, not a sample and not the later entries only (M006-M008, M053, M082). Check for something to reuse before rebuilding (M028). Memory and the prompts above are read, not skipped (M053).
+14. Full data sets, not half sets (M054). The cascade is deterministic: nothing is random (M049).
+15. No floating point, no slack presented as fact (M063). **[mine, with E337]** exact Fractions or "undecided"; floats steer only.
+
+22. **Every exception, counterexample and outlier is understood before the work moves on** (owner 2026-11-01, verbatim: *"How about we make it a standing rule that we alway understand why the exceptions, counter examples and outliers"*; after E718 to E732 each stopped at "PARTIAL: n instances" with their exceptions parked under "Not done"). For each one, give, with a script or derivation as the artifact: (i) the feature that sets it apart; (ii) what forces its witness, or its failure; (iii) whether it is the same mechanism as the rest or a different one. If any of the three is missing, the item is marked **not understood**, and it becomes the next step (rule 9) before any new run, sweep or population is proposed. A "Not done" line may not hold an exception that has not been through (i) to (iii). A count or rate of exceptions is not an understanding of them.
+
+## Lean (M003, M004, M022, M023, M024, M026)
+16. Lean is paused here (M026; owner E222 in the log: not until the map is complete). When Lean is in use: reuse existing proofs; add nothing wrongly conceived (M003); Lean needs correctness, not a picture of what it "looks like" (M022, M023); reason through the code (M024). **Lifted for new files 2026-10-05 (owner: "see if you can extend the work to a lean proof"):** new Lean files in the tree are allowed; existing Lean files, the other session's uncommitted edits and the foreign gate stay untouched; every new theorem is checked with `#print axioms`; nothing is committed unless the owner asks.
+
+## Conduct
+17. Efficiency of tokens is not a concern; tokens are plentiful; do the work properly and keep running autonomously with subagents (M008, M042, M046, M047, M056, M059, M072).
+18. Do not claim what is not done: "full mechanism" and similar words on a partial result are banned (M094; log E379). **[mine]** grade claims [P] [L] [T n/N] [TREE] [OBS] [OWED].
+19. Consolidated documents are brief, one line per finding in the form "E355 found x and y", not explanatory (M081).
+20. Hand-overs before context compaction are written (M048); this file and the extract are the first things read after one.
+21. **[mine]** No new proof-scaffolding or architecture documents; no unrequested "one thing to think about"; never overwrite a versioned file; Lean files and the foreign gate untouched; subagent output and system notifications are not the owner.
+
+=== VERIFIED EXACT SOURCE BUNDLE, VERBATIM ===
+# Exact source bundle for whole-tail reconciliation
+
+Verbatim Lean excerpts from frozen sources. Proof snippets are included where they carry the actual-max/passage argument; source hashes and exact line ranges identify each excerpt. This bundle is source context, not a new Lean check receipt.
+
+## Framework definitions; `LonelyRunnerFresh/Fresh/Framework.lean`, SHA-256 092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33
+
+```lean
+/-- Runner at disparity `d` is in the way at `t`: it is within `1/8` of a whole lap of the subject. -/
+-- STANDING: DEFINITION
+def InWay (d t : ℝ) : Prop := distInt (d * t) < 1 / 8
+
+/-- The next opening of runner `d` after `t`: the instant at which it stands at exactly `1/8` past a lap line. -/
+noncomputable def nextOpening (d t : ℝ) : ℝ := (((⌈d * t - 1 / 8⌉ : ℤ) : ℝ) + 1 / 8) / d
+
+/-- One cascade move: go to the largest next opening among the runners in the way; fix `t` if none is in the way. -/
+-- STANDING: DEFINITION
+def IsMove (ds : Finset ℝ) (t t' : ℝ) : Prop :=
+  ((∀ d ∈ ds, ¬ InWay d t) ∧ t' = t) ∨
+  (∃ d ∈ ds, InWay d t ∧ t' = nextOpening d t ∧ ∀ d' ∈ ds, InWay d' t → nextOpening d' t ≤ t')
+
+/-- The cascade from `t₀` reaches a fixed point. -/
+-- STANDING: DEFINITION
+def CascadeFixes (ds : Finset ℝ) (t₀ : ℝ) : Prop :=
+  ∃ seq : ℕ → ℝ, seq 0 = t₀ ∧ (∀ n, IsMove ds (seq n) (seq (n + 1))) ∧ ∃ N, seq (N + 1) = seq N
+
+```
+
+## Cascade openings, actual steps, and finite-openings theorem; `LonelyRunnerFresh/Fresh/Cascade.lean`, SHA-256 12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f
+
+```lean
+/-- In the way means within `1/8` of a whole lap `k` (the nearest integer). -/
+theorem exists_near_int {d t : ℝ} (h : InWay d t) : ∃ k : ℤ, |d * t - k| < 1 / 8 :=
+  ⟨round (d * t), h⟩
+
+#print axioms exists_near_int
+
+/-- Within `1/8` of the lap `k`, the next opening is `(k + 1/8)/d`. -/
+theorem nextOpening_eq {d t : ℝ} {k : ℤ} (hk : |d * t - k| < 1 / 8) :
+    nextOpening d t = ((k : ℝ) + 1 / 8) / d := by
+  unfold nextOpening
+  have hc : ⌈d * t - 1 / 8⌉ = k := by
+    rw [Int.ceil_eq_iff]
+    have := abs_lt.mp hk
+    constructor <;> linarith
+  rw [hc]
+
+#print axioms nextOpening_eq
+
+/-- **A runner in the way stays in the way until its next opening**: every instant of `[t, nextOpening d t)` has it
+within `1/8` of the same lap. -/
+theorem inWay_until_opening {d t s : ℝ} (hd : 0 < d) (h : InWay d t) (hts : t ≤ s)
+    (hs : s < nextOpening d t) : InWay d s := by
+  obtain ⟨k, hk⟩ := exists_near_int h
+  rw [nextOpening_eq hk, lt_div_iff₀ hd] at hs
+  have h1 := abs_lt.mp hk
+  have hds : d * t ≤ d * s := mul_le_mul_of_nonneg_left hts hd.le
+  unfold InWay
+  refine lt_of_le_of_lt (distInt_le (d * s) k) ?_
+  rw [abs_lt]
+  constructor <;> nlinarith
+
+#print axioms inWay_until_opening
+
+/-- The subject is lonely at `s` for the disparities `ds`: every runner at distance at least `1/8` (closed). -/
+-- STANDING: DEFINITION
+def LonelyAt (ds : Finset ℝ) (s : ℝ) : Prop := ∀ d ∈ ds, (1 / 8 : ℝ) ≤ distInt (d * s)
+
+theorem not_inWay_iff {d t : ℝ} : ¬ InWay d t ↔ (1 / 8 : ℝ) ≤ distInt (d * t) := not_lt
+
+#print axioms not_inWay_iff
+
+theorem isMove_le_of_lonely {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d) {t t' s : ℝ}
+    (hl : LonelyAt ds s) (hts : t ≤ s) (hm : IsMove ds t t') : t' ≤ s := by
+  rcases hm with ⟨_, rfl⟩ | ⟨d, hd, hw, rfl, _⟩
+  · exact hts
+  · exact nextOpening_le_of_lonely hpos hl hts hd hw
+
+#print axioms isMove_le_of_lonely
+
+theorem isMove_self_iff {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d) {t : ℝ} :
+    IsMove ds t t ↔ LonelyAt ds t := by
+  constructor
+  · rintro (⟨h, _⟩ | ⟨d, hd, hw, he, _⟩)
+    · exact fun d hd => not_inWay_iff.mp (h d hd)
+    · exact absurd he (ne_of_lt (lt_nextOpening (hpos d hd) hw))
+  · intro hl
+    exact Or.inl ⟨fun d hd => not_inWay_iff.mpr (hl d hd), rfl⟩
+
+#print axioms isMove_self_iff
+
+/-- **The cascade is deterministic**: the move from `t` is unique (rule 14, the cascade is not random). -/
+theorem isMove_unique {ds : Finset ℝ} {t t₁ t₂ : ℝ} (h₁ : IsMove ds t t₁) (h₂ : IsMove ds t t₂) : t₁ = t₂ := by
+  rcases h₁ with ⟨hn₁, rfl⟩ | ⟨d₁, hd₁, hw₁, he₁, hmax₁⟩ <;>
+    rcases h₂ with ⟨hn₂, rfl⟩ | ⟨d₂, hd₂, hw₂, he₂, hmax₂⟩
+  · rfl
+  · exact absurd hw₂ (hn₁ d₂ hd₂)
+  · exact absurd hw₁ (hn₂ d₁ hd₁)
+  · apply le_antisymm
+    · rw [he₁]; exact hmax₂ d₁ hd₁ hw₁
+    · rw [he₂]; exact hmax₁ d₂ hd₂ hw₂
+
+#print axioms isMove_unique
+
+/-- **The move always exists**: if nobody is in the way, fix; otherwise the largest next opening over the (finite,
+nonempty) set of runners in the way. -/
+theorem exists_isMove (ds : Finset ℝ) (t : ℝ) : ∃ t', IsMove ds t t' := by
+  by_cases h : ∃ d ∈ ds, InWay d t
+  · have hne : (ds.filter (fun d => InWay d t)).Nonempty := by
+      obtain ⟨d, hd, hw⟩ := h
+      exact ⟨d, Finset.mem_filter.mpr ⟨hd, hw⟩⟩
+    obtain ⟨d, hdF, hmax⟩ := (ds.filter (fun d => InWay d t)).exists_max_image (fun d => nextOpening d t) hne
+    rw [Finset.mem_filter] at hdF
+    exact ⟨nextOpening d t, Or.inr ⟨d, hdF.1, hdF.2, rfl,
+      fun d' hd' hw' => hmax d' (Finset.mem_filter.mpr ⟨hd', hw'⟩)⟩⟩
+  · push Not at h
+    exact ⟨t, Or.inl ⟨h, rfl⟩⟩
+
+#print axioms exists_isMove
+
+/-- The move as a function (its value is unique by `isMove_unique`). -/
+noncomputable def step (ds : Finset ℝ) (t : ℝ) : ℝ := Classical.choose (exists_isMove ds t)
+
+theorem isMove_step (ds : Finset ℝ) (t : ℝ) : IsMove ds t (step ds t) :=
+  Classical.choose_spec (exists_isMove ds t)
+
+/-- The openings of the runners of `ds` at laps `0 … ⌈d·s⌉`: a finite set. -/
+noncomputable def openingsUpTo (ds : Finset ℝ) (s : ℝ) : Finset ℝ :=
+  ds.biUnion (fun d => (Finset.Icc (0 : ℤ) ⌈d * s⌉).image (fun k : ℤ => ((k : ℝ) + 1 / 8) / d))
+
+/-- A move from a positive `t ≤ s` (with `s` lonely) either fixes `t` or lands on one of the openings up to `s`.
+(Provenance: the inductive step of `MomentIterationN.iterate_mem_openings`.) -/
+theorem isMove_mem_openings {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d) {t t' s : ℝ} (ht : 0 < t)
+    (hl : LonelyAt ds s) (hts : t ≤ s) (hm : IsMove ds t t') : t' = t ∨ t' ∈ openingsUpTo ds s := by
+  have hle := isMove_le_of_lonely hpos hl hts hm
+  rcases hm with ⟨_, rfl⟩ | ⟨d, hd, hw, rfl, _⟩
+  · exact Or.inl rfl
+  · right
+    have hdpos := hpos d hd
+    have hgt := lt_nextOpening hdpos hw
+    obtain ⟨k, hk⟩ := exists_near_int hw
+    rw [nextOpening_eq hk] at hle hgt ⊢
+    have hk_up : (k : ℝ) ≤ d * s := by
+      rw [div_le_iff₀ hdpos] at hle
+      linarith
+    have hk_lo : (0 : ℝ) < (k : ℝ) + 1 / 8 := by
+      have : 0 < ((k : ℝ) + 1 / 8) / d := lt_trans ht hgt
+      exact (div_pos_iff_of_pos_right hdpos).mp this
+    have hk0 : (0 : ℤ) ≤ k := by
+      by_contra hc
+      push Not at hc
+      have : (k : ℝ) ≤ -1 := by exact_mod_cast (show k ≤ -1 by omega)
+      linarith
+    have hkc : k ≤ ⌈d * s⌉ := by
+      have := Int.le_ceil (d * s)
+      exact_mod_cast le_trans hk_up this
+    exact Finset.mem_biUnion.mpr ⟨d, hd, Finset.mem_image.mpr ⟨k, Finset.mem_Icc.mpr ⟨hk0, hkc⟩, rfl⟩⟩
+
+#print axioms isMove_mem_openings
+
+/-- **A lonely instant forces the cascade to fix.**  From a positive `t₀ ≤ s`, with `s` lonely, the cascade sequence
+reaches a fixed point.
+
+The argument: every term is `≤ s` (no overshoot), a term that is not fixed is strictly passed (`lt_of_isMove_of_ne`),
+and every term lies in the finite set `insert t₀ (openingsUpTo ds s)`.
+[PROVISIONAL: counting tool] the last step (an injective map from `ℕ` into a finite set is impossible) supports the
+claim "the sequence cannot move forever below `s`".
+(Provenance: `MomentIterationN.exists_fixed_of_lonely`.) -/
+theorem exists_fixed_of_lonely {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d) {t₀ s : ℝ} (ht₀ : 0 < t₀)
+    (hl : LonelyAt ds s) (h0 : t₀ ≤ s) :
+    ∃ N, cascadeSeq ds t₀ (N + 1) = cascadeSeq ds t₀ N := by
+  set seq := cascadeSeq ds t₀ with hseq
+  have hmv : ∀ n, IsMove ds (seq n) (seq (n + 1)) := cascadeSeq_isMove ds t₀
+  have hle : ∀ n, seq n ≤ s := seq_le_of_lonely hpos hl h0 hmv
+  have hge : ∀ n, t₀ ≤ seq n := start_le_seq hpos hmv
+  have hmem : ∀ n, seq n ∈ insert t₀ (openingsUpTo ds s) := by
+    intro n
+    induction n with
+    | zero => exact Finset.mem_insert_self _ _
+    | succ n ih =>
+      rcases isMove_mem_openings hpos (lt_of_lt_of_le ht₀ (hge n)) hl (hle n) (hmv n) with h | h
+      · rw [h]; exact ih
+      · exact Finset.mem_insert_of_mem h
+  by_contra hne
+  push Not at hne
+  have hsm : StrictMono seq :=
+    strictMono_nat_of_lt_succ (fun n => lt_of_isMove_of_ne hpos (hmv n) (hne n))
+  -- [PROVISIONAL: counting tool] supporting "the sequence cannot move forever below s".
+  have hinf : (↑(insert t₀ (openingsUpTo ds s)) : Set ℝ).Infinite :=
+    Set.infinite_of_injective_forall_mem hsm.injective (fun n => Finset.mem_coe.mpr (hmem n))
+  exact hinf (Finset.finite_toSet _)
+
+#print axioms exists_fixed_of_lonely
+
+theorem fixed_is_first_isolation {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d) {m : ℝ} (hm : m ∈ ds)
+    {seq : ℕ → ℝ} (h0 : seq 0 = 1 / (8 * m)) (hmv : ∀ n, IsMove ds (seq n) (seq (n + 1)))
+    {N : ℕ} (hN : seq (N + 1) = seq N) :
+    LonelyAt ds (seq N) ∧ ∀ s, 0 < s → LonelyAt ds s → seq N ≤ s := by
+  refine ⟨?_, fun s hs hl => ?_⟩
+  · have h := hmv N
+    rw [hN] at h
+    exact (isMove_self_iff hpos).mp h
+  · exact seq_le_of_lonely hpos hl (h0 ▸ bound_le_of_lonely hm (hpos m hm) hl hs) hmv N
+
+#print axioms fixed_is_first_isolation
+
+```
+
+## Report-local noBand relation and forced two-handovers statement; `ComparableTailFirstMovesV1.lean`, SHA-256 d2c6be5199109469ce285d7f77a6ea2a0eede64e2663a5172b8758fc400c7293
+
+```lean
+noncomputable def NoFirstClear (ds : Finset ℝ) : Prop :=
+  ∀ R : ℝ, 1 ≤ R → R ≤ 7 → ¬ LonelyAt ds (R/8)
+
+/-- Exact source shape of BandNoCarve.BandClearPoint, kept report-local to
+avoid importing its unchecked historical assembly closure. -/
+noncomputable def SavedBandClearPoint (g : Fin 7 → ℝ) : Prop :=
+  ∃ R : ℝ, 1 ≤ R ∧ R ≤ 15 ∧ (R ≤ 7 ∨ 9 ≤ R) ∧
+    ∀ i, (1/8 : ℝ) ≤ distInt (g i * (R/8))
+
+theorem saved_noBand_supplies_first_clear_exclusion (g : Fin 7 → ℝ)
+    (h : ¬ SavedBandClearPoint g) :
+    NoFirstClear (Finset.univ.image g) := by
+  intro R hlo hhi hc
+  apply h
+  refine ⟨R,hlo,by linarith,Or.inl hhi,?_⟩
+  intro i
+  exact hc (g i) (Finset.mem_image.mpr ⟨i,Finset.mem_univ _,rfl⟩)
+
+theorem forced_two_actual_handovers {ds : Finset ℝ}
+    (hmin : ∀ d ∈ ds, 1 ≤ d) (hn : NoFirstClear ds) :
+    ∃ b ∈ ds, ∃ c ∈ ds,
+      let B := nextOpening b (1/8)
+      let C := nextOpening c B
+      b ≠ c ∧ InWay b (1/8) ∧ InWay c B ∧
+      IsMove ds (1/8) B ∧ IsMove ds B C ∧
+      1/8 < B ∧ B < 9/56 ∧ B < C ∧ C < 23/56 ∧
+      ¬ InWay b B ∧ ¬ InWay c C ∧ ∃ e ∈ ds, e ≠ c ∧ InWay e C := by
+
+```
+
+## Checked first two handovers; source SHA baca2e3e5b44d586b5033a98cdd67829614693ce59482bc87b8b68e06104762e; check receipt SHA 381f79d6bd99f5e32022261c09ed6a8300e362f079a3ab30fce8dfb730205041
+
+```lean
+theorem normalized_tail_forced_two_handovers (g : Fin 7 → ℝ)
+    (pin : g 0 = 1) (ordered : Monotone g) (noBand : ¬ SavedBandClearPoint g) :
+    ∃ b ∈ Finset.univ.image g, ∃ c ∈ Finset.univ.image g,
+      let B := nextOpening b (1/8)
+      let C := nextOpening c B
+      b ≠ c ∧ InWay b (1/8) ∧ InWay c B ∧
+      IsMove (Finset.univ.image g) (1/8) B ∧
+      IsMove (Finset.univ.image g) B C ∧
+      1/8 < B ∧ B < 9/56 ∧ B < C ∧ C < 23/56 ∧
+      ¬ InWay b B ∧ ¬ InWay c C ∧
+      ∃ e ∈ Finset.univ.image g, e ≠ c ∧ InWay e C := by
+  apply forced_two_actual_handovers
+  · intro d hd
+    obtain ⟨i,_,rfl⟩ := Finset.mem_image.mp hd
+    have h := ordered (Fin.zero_le i)
+    simpa only [pin] using h
+  · exact saved_noBand_supplies_first_clear_exclusion g noBand
+
+#print axioms normalized_tail_forced_two_handovers
+
+```
+
+## Checked third handover; source SHA 11381f148dde5ad936d970ff148219e7ec03e8289562fc1b0ebe6544aa0cab2e; check receipt SHA a859f9106204589b18ebf21975e21c8f3e0d295e5669a72e78dc647f0bd19818
+
+```lean
+theorem normalized_tail_third_handover (g : Fin 7 → ℝ)
+    (pin : g 0=1) (ordered : Monotone g) (noBand : ¬ SavedBandClearPoint g) :
+    ∃ b∈Finset.univ.image g, ∃ c∈Finset.univ.image g, ∃ e∈Finset.univ.image g,
+      let ds := Finset.univ.image g
+      let B := nextOpening b (1/8)
+      let C := nextOpening c B
+      b≠c ∧ InWay b (1/8) ∧ InWay c B ∧ InWay e C ∧
+      IsMove ds (1/8) B ∧ IsMove ds B C ∧ IsMove ds C (nextOpening e C) ∧
+      e≠c ∧
+      (InWay c (1/8) → 3*b<c ∧ ¬ InWay b C ∧ e≠b) ∧
+      ((e≠b ∧ e≠c) ∨ (e=b ∧ 3*c<b ∧ ¬ InWay c (1/8) ∧
+        ∃ K : ℤ, (K : ℝ)+19/24<c*(1/8) ∧ c*(1/8)≤(K : ℝ)+7/8 ∧
+          |c*B-((K : ℝ)+1)|<1/8)) := by
+
+  obtain ⟨b,hb,c,hc,hbc,hwb,hwc,hm1,hm2,hTB,hB,hBC,hC,hnb,hnc,j,hj,hjc,hwj⟩ :=
+    normalized_tail_forced_two_handovers g pin ordered noBand
+  let B := nextOpening b (1/8)
+  let C := nextOpening c B
+  obtain ⟨e,he,hwe,hm3⟩ : ∃ e∈ds, InWay e C ∧ IsMove ds C (nextOpening e C) := by
+    rcases isMove_step ds C with h | ⟨e,he,hwe,heq,hmax⟩
+    · exact (h.1 j hj hwj).elim
+    · refine ⟨e,he,hwe,Or.inr ⟨e,he,hwe,rfl,?_⟩⟩
+      simpa only [heq] using hmax
+  have hec : e≠c := by intro h; subst e; exact hnc hwe
+  have hreturned : InWay c (1/8) → 3*b<c ∧ ¬ InWay b C ∧ e≠b := by
+    intro hwcT
+    have hh := returned_second_excludes_first (hpos b hb) (hpos c hc) hc hwb hwcT hm1 hwc
+    refine ⟨hh.1,hh.2,?_⟩
+    intro heq; subst e; exact hh.2 hwe
+  refine ⟨b,hb,c,hc,e,he,hbc,hwb,hwc,hwe,hm1,hm2,hm3,hec,hreturned,?_⟩
+  by_cases heb : e=b
+  · right
+    have hwbC : InWay b C := heb ▸ hwe
+    obtain ⟨hs,hfresh,K,hlo,hhi,hcap⟩ := repeated_first_late_fresh
+      (hpos b hb) (hpos c hc) hc hwb hm1 hwc hwbC
+    exact ⟨heb,hs,hfresh,K,hlo,hhi,hcap⟩
+  · exact Or.inl ⟨heb,hec⟩
+
+```
+
+## Checked shifted anchor module; source SHA f809911f4190a100a41788e6352be130f5c0e1dd77539c37d3eab71926a34f62; check receipt SHA 514a5820bb61e6e73d5991ce9ee2ba48998e1c4cdd7b90533a6bd41b6066c5e5
+
+```lean
+/-- Exclusion of lonely instants on the second anchor window `[9/8, 15/8]`,
+supplied directly by `¬SavedBandClearPoint g`. -/
+def NoSecondClear (ds : Finset ℝ) : Prop :=
+  ∀ R : ℝ, 9 ≤ R → R ≤ 15 → ¬LonelyAt ds (R / 8)
+
+/-- `¬SavedBandClearPoint g` supplies `NoSecondClear` on `Finset.univ.image g`,
+mirroring `saved_noBand_supplies_first_clear_exclusion`. -/
+theorem saved_noBand_supplies_second_clear_exclusion (g : Fin 7 → ℝ)
+    (h : ¬SavedBandClearPoint g) :
+    NoSecondClear (Finset.univ.image g) := by
+  intro R hlo hhi hc
+  apply h
+  refine ⟨R, by linarith only [hlo], hhi, Or.inr hlo, ?_⟩
+  intro i
+  exact hc (g i) (Finset.mem_image.mpr ⟨i, Finset.mem_univ _, rfl⟩)
+
+/-- The anchor reader `1` is clear at its own opening instant `9 / 8`
+(scaled phase `1 + 1 / 8` sits on the closed clear-window edge). -/
+theorem one_clear_at_nine_eighths : ¬InWay (1 : ℝ) ((9 : ℝ) / 8) := by
+  apply not_inWay_iff.mpr
+  apply clear_of_window (1 : ℤ)
+  · norm_num
+  · norm_num
+
+/-- Uniform anchor own-opening mechanism at every integer label `k`: on the
+open window `(k - 1/8, k + 1/8)` the anchor is active and its next opening is
+exactly `k + 1/8`. Label `k = 1` is `9/8`; label `k = 2` is `17/8`. -/
+theorem anchor_label_window {t : ℝ} {k : ℤ}
+    (hlo : (k : ℝ) - 1 / 8 < t) (hhi : t < (k : ℝ) + 1 / 8) :
+    InWay (1 : ℝ) t ∧ nextOpening (1 : ℝ) t = (k : ℝ) + 1 / 8 := by
+  have hnear : |(1 : ℝ) * t - (k : ℝ)| < 1 / 8 := by
+    rw [abs_lt]
+    constructor <;> linarith only [hlo, hhi]
+  have hw : InWay (1 : ℝ) t :=
+    lt_of_le_of_lt (Fresh.Cascade.distInt_le ((1 : ℝ) * t) k) hnear
+  have hop : nextOpening (1 : ℝ) t = (k : ℝ) + 1 / 8 := by
+    rw [nextOpening_eq hnear, div_one]
+  exact ⟨hw, hop⟩
+
+/-- Under `NoSecondClear ds`, any instant `P in [9/8, 15/8]` has an actual
+active maximum-selected reader. -/
+theorem actual_step_at_no_second_clear {ds : Finset ℝ}
+    (hno2 : NoSecondClear ds) {P : ℝ}
+    (hlo : (9 : ℝ) / 8 ≤ P) (hhi : P ≤ (15 : ℝ) / 8) :
+    ∃ q ∈ ds, InWay q P ∧ IsMove ds P (nextOpening q P) := by
+  have hnot : ¬LonelyAt ds P := by
+    have hh := hno2 (8 * P) (by linarith only [hlo]) (by linarith only [hhi])
+    simpa only [mul_div_cancel_left₀ _ (by norm_num : (8 : ℝ) ≠ 0)] using hh
+  rcases step_or_lonely ds P with hl | hstep
+  · exact (hnot hl).elim
+  · exact hstep
+
+theorem second_window_forced_three_handovers
+    {ds : Finset ℝ} (hno2 : NoSecondClear ds)
+    (hmin : ∀ u ∈ ds, (1 : ℝ) ≤ u) :
+    ∃ v1 ∈ ds, ∃ v2 ∈ ds, ∃ v3 ∈ ds,
+      let V1 := nextOpening v1 ((9 : ℝ) / 8)
+      let V2 := nextOpening v2 V1
+      let V3 := nextOpening v3 V2
+      v1 ≠ 1 ∧ v2 ≠ 1 ∧ v3 ≠ 1 ∧ v1 ≠ v2 ∧ v3 ≠ v2 ∧
+      InWay v1 ((9 : ℝ) / 8) ∧ InWay v2 V1 ∧ InWay v3 V2 ∧
+      IsMove ds ((9 : ℝ) / 8) V1 ∧ IsMove ds V1 V2 ∧ IsMove ds V2 V3 ∧
+      (9 : ℝ) / 8 < V1 ∧ V1 < (11 : ℝ) / 8 ∧
+      V1 < V2 ∧ V2 < (13 : ℝ) / 8 ∧
+      V2 < V3 ∧ V3 < (15 : ℝ) / 8 ∧
+      ¬InWay (1 : ℝ) V1 ∧ ¬InWay (1 : ℝ) V2 ∧ ¬InWay (1 : ℝ) V3 ∧
+      (InWay v2 ((9 : ℝ) / 8) → 3 * v1 < v2 ∧ ¬InWay v1 V2 ∧ v3 ≠ v1) ∧
+      ((v3 ≠ v1 ∧ v3 ≠ v2) ∨
+       (v3 = v1 ∧ 3 * v2 < v1 ∧ ¬InWay v2 ((9 : ℝ) / 8) ∧
+        ∃ K : ℤ, (K : ℝ) + 19 / 24 < v2 * ((9 : ℝ) / 8) ∧
+          v2 * ((9 : ℝ) / 8) ≤ (K : ℝ) + 7 / 8 ∧
+          |v2 * V1 - ((K : ℝ) + 1)| < 1 / 8)) := by
+
+theorem anchor_return_normalized_second_window_continuation
+    (g : Fin 7 → ℝ) (pin : g 0 = 1) (ordered : Monotone g)
+    (noBand : ¬SavedBandClearPoint g)
+    {b c K Q : ℝ} (hb19 : 19 < b) (hc19 : 19 / 3 < c)
+    (hKlo : 1 / 8 < K) (hKP : K ≤ Q)
+    (hQ78 : 7 / 8 < Q) (hQhi : Q < 2357 / 2508)
+    (hw1Q : InWay (1 : ℝ) Q) (hmQ : IsMove (Finset.univ.image g) Q ((9 : ℝ) / 8)) :
+    let ds := Finset.univ.image g
+    nextOpening (1 : ℝ) Q = (9 : ℝ) / 8 ∧
+    ¬InWay (1 : ℝ) ((9 : ℝ) / 8) ∧
+    (1 : ℝ) < c * ((9 : ℝ) / 8 - Q) ∧
+    (3 : ℝ) < b * ((9 : ℝ) / 8 - Q) ∧
+    ∃ v1 ∈ ds, ∃ v2 ∈ ds, ∃ v3 ∈ ds,
+      let V1 := nextOpening v1 ((9 : ℝ) / 8)
+      let V2 := nextOpening v2 V1
+      let V3 := nextOpening v3 V2
+      v1 ≠ 1 ∧ v2 ≠ 1 ∧ v3 ≠ 1 ∧ v1 ≠ v2 ∧ v3 ≠ v2 ∧
+      InWay v1 ((9 : ℝ) / 8) ∧ InWay v2 V1 ∧ InWay v3 V2 ∧
+      IsMove ds ((9 : ℝ) / 8) V1 ∧ IsMove ds V1 V2 ∧ IsMove ds V2 V3 ∧
+      (9 : ℝ) / 8 < V1 ∧ V1 < (11 : ℝ) / 8 ∧
+      V1 < V2 ∧ V2 < (13 : ℝ) / 8 ∧
+      V2 < V3 ∧ V3 < (15 : ℝ) / 8 ∧
+      ¬InWay (1 : ℝ) V1 ∧ ¬InWay (1 : ℝ) V2 ∧ ¬InWay (1 : ℝ) V3 ∧
+      (InWay v2 ((9 : ℝ) / 8) → 3 * v1 < v2 ∧ ¬InWay v1 V2 ∧ v3 ≠ v1) ∧
+      ((v3 ≠ v1 ∧ v3 ≠ v2) ∨
+       (v3 = v1 ∧ 3 * v2 < v1 ∧ ¬InWay v2 ((9 : ℝ) / 8) ∧
+        ∃ K0 : ℤ, (K0 : ℝ) + 19 / 24 < v2 * ((9 : ℝ) / 8) ∧
+          v2 * ((9 : ℝ) / 8) ≤ (K0 : ℝ) + 7 / 8 ∧
+          |v2 * V1 - ((K0 : ℝ) + 1)| < 1 / 8)) := by
+  have hmin : ∀ u ∈ Finset.univ.image g, (1 : ℝ) ≤ u := by
+    intro u hu
+    obtain ⟨i, _, rfl⟩ := Finset.mem_image.mp hu
+    simpa only [pin] using ordered (Fin.zero_le i)
+  have hno2 := saved_noBand_supplies_second_clear_exclusion g noBand
+  have hbase := anchor_return_continues_after_leaves hb19 hc19 hmin
+    hKlo hKP hQ78 hQhi hw1Q hmQ
+  rcases hbase with ⟨_, _, _, _, _, _, _, hopen, hcl, _, hcLap, hbLap, _⟩
+  have h3 := second_window_forced_three_handovers hno2 hmin
+  exact ⟨hopen, hcl, hcLap, hbLap, h3⟩
+
+```
+
+## Checked tail-state-free actual-step alternative; source SHA f7f969d4e471eddeb46fd5a0aacb66a6183fe4eb57d86d6349a48e98084c58ef; check receipt SHA 6099070ac6c39d069dabeca2a0c0955e12d700235d38b9831c2a010d7d1f2873
+
+```lean
+/-- Tail-state-free step alternative at any instant `P`: either `P` is lonely
+(`LonelyAt ds P`), or some active reader achieves the actual maximum move. -/
+theorem step_or_lonely (ds : Finset ℝ) (P : ℝ) :
+    LonelyAt ds P ∨ ∃ q ∈ ds, InWay q P ∧ IsMove ds P (nextOpening q P) := by
+  by_cases h : ∃ j ∈ ds, InWay j P
+  · obtain ⟨j, hj, hwj⟩ := h
+    rcases isMove_step ds P with hfix | ⟨q, hq, hwq, heq, hmax⟩
+    · exact (hfix.1 j hj hwj).elim
+    · exact Or.inr ⟨q, hq, hwq, Or.inr ⟨q, hq, hwq, rfl, by simpa only [heq] using hmax⟩⟩
+  · left
+    intro d hd
+    exact not_inWay_iff.mp (fun hw => h ⟨d, hd, hw⟩)
+
+```
+
+## Checked A1/A2/A3 actual-resolution branch; source SHA 1bf7bc8467a1e6c17342e91672f8390ed17d3162e658d785ee3478de8d758748; check receipt SHA 1c27202e0a5f91257329946a721dadec5c29354d2ad73c4cc10f4f428c8d136e
+
+```lean
+/-- A genuine outsider selected at an actual instant `Q` (without requiring
+`Q < 7 / 8`). -/
+def GenuineOutsiderAtAny (ds : Finset ℝ) (b c f x Q u : ℝ) : Prop :=
+  u ∈ ds ∧ InWay u Q ∧ IsMove ds Q (nextOpening u Q) ∧
+  u ≠ 1 ∧ u ≠ b ∧ u ≠ c ∧ u ≠ f ∧ u ≠ x
+
+/-- Exact actual return of anchor `1` on `(7 / 8, 9 / 8)`, moving to `9 / 8`. -/
+def AnchorReturnAt (ds : Finset ℝ) (Q : ℝ) : Prop :=
+  7 / 8 < Q ∧ Q < 9 / 8 ∧ InWay 1 Q ∧ IsMove ds Q (9 / 8)
+
+/-- Exact short left-edge sliver when a reader clear at `U` freshly enters at `V`. -/
+def FreshEntryFace (s U V : ℝ) : Prop :=
+  ∃ n : ℤ, (n : ℝ) - 1 / 8 - s * (V - U) < s * U ∧
+    s * U ≤ (n : ℝ) - 1 / 8 ∧ |s * V - (n : ℝ)| < 1 / 8
+
+/-- Tail-state-free beyond-first-window outcome at `Q`: positive isolation
+(`LonelyAt`), genuine outsider outside `{1, b, c, f, x}`, or actual anchor-`1`
+return to `9 / 8`. -/
+def BeyondW1ResolvedAt (ds : Finset ℝ) (b c f x Q : ℝ) : Prop :=
+  LonelyAt ds Q ∨
+  (∃ u : ℝ, GenuineOutsiderAtAny ds b c f x Q u) ∨
+  AnchorReturnAt ds Q
+
+/-- Strictly inside `(7 / 8, 9 / 8)`, anchor `1` is active around integer `1`
+and its exact next opening is `9 / 8`. -/
+theorem anchor_one_inWay_and_nextOpening {Q : ℝ}
+    (hlo : 7 / 8 < Q) (hhi : Q < 9 / 8) :
+    InWay 1 Q ∧ nextOpening 1 Q = 9 / 8 := by
+  have hnear : |(1 : ℝ) * Q - ((1 : ℤ) : ℝ)| < 1 / 8 := by
+    rw [abs_lt]
+    push_cast
+    constructor <;> linarith only [hlo, hhi]
+  have hw : InWay 1 Q :=
+    lt_of_le_of_lt (Fresh.Cascade.distInt_le ((1 : ℝ) * Q) (1 : ℤ)) hnear
+  have hopen : nextOpening 1 Q = 9 / 8 := by
+    rw [nextOpening_eq hnear]
+    norm_num
+  exact ⟨hw, hopen⟩
+
+/-- When `1 ∈ ds` and `7 / 8 < Q < 9 / 8`, no active reader whose next opening
+lies strictly before `9 / 8` can win the actual maximum at `Q`. -/
+theorem anchor_one_excludes_fast_selector {ds : Finset ℝ} {s Q : ℝ}
+    (h1mem : (1 : ℝ) ∈ ds) (hQlo : 7 / 8 < Q) (hQhi : Q < 9 / 8)
+    (hm : IsMove ds Q (nextOpening s Q)) (hlt : nextOpening s Q < 9 / 8) :
+    False := by
+  obtain ⟨hw1, hopen1⟩ := anchor_one_inWay_and_nextOpening hQlo hQhi
+  have hmax : nextOpening 1 Q ≤ nextOpening s Q := actual_max_opening hm h1mem hw1
+  rw [hopen1] at hmax
+  linarith only [hmax, hlt]
+
+/-- Whenever `{b, c, f, x}` are all clear at `Q ∈ (1 / 8, 9 / 8)`, `Q` is
+lonely, selects a genuine outsider outside `{1, b, c, f, x}`, or triggers
+anchor `1`'s actual return `IsMove ds Q (9 / 8)`. -/
+theorem resolve_four_clear_beyond_w1 {ds : Finset ℝ} {b c f x Q : ℝ}
+    (hQlo : 1 / 8 < Q) (hQhi : Q < 9 / 8)
+    (hbQ : ¬InWay b Q) (hcQ : ¬InWay c Q) (hfQ : ¬InWay f Q) (hxQ : ¬InWay x Q) :
+    BeyondW1ResolvedAt ds b c f x Q := by
+  rcases step_or_lonely ds Q with hl | ⟨u, hu, hwu, hmu⟩
+  · exact Or.inl hl
+  · have hub : u ≠ b := by intro he; subst u; exact hbQ hwu
+    have huc : u ≠ c := by intro he; subst u; exact hcQ hwu
+    have huf : u ≠ f := by intro he; subst u; exact hfQ hwu
+    have hux : u ≠ x := by intro he; subst u; exact hxQ hwu
+    by_cases hu1 : u = 1
+    · subst u
+      have hQgt : 7 / 8 < Q := by
+        by_contra hle
+        exact one_clear_of_closed_first_window (by linarith only [hQlo])
+          (le_of_not_gt hle) hwu
+      obtain ⟨_, hopen1⟩ := anchor_one_inWay_and_nextOpening hQgt hQhi
+      have hm98 : IsMove ds Q (9 / 8) := by simpa only [hopen1] using hmu
+      exact Or.inr (Or.inr ⟨hQgt, hQhi, hwu, hm98⟩)
+    · exact Or.inr (Or.inl ⟨u, hu, hwu, hmu, hu1, hub, huc, huf, hux⟩)
+
+theorem leaf_A3_resolves_beyond_w1
+    {ds : Finset ℝ}
+    {b c f x J P' t : ℝ} {Nf Nx : ℤ}
+    (hb : 0 < b) (hc : 0 < c) (hf : 0 < f) (hx : 0 < x)
+    (hb19 : 19 < b) (hc19 : 19 / 3 < c)
+    (hcb : 3 * c < b) (hfc : 7 * f < 3 * c) (hxb : 3 * x < b) (hcx : 7 * x < 3 * c)
+    (hJP' : J < P') (hP'lo : 1 / 8 < P') (hP'hi : P' < 548 / 627)
+    (hfP' : f * P' = (Nf : ℝ) + 1 / 8) (hxJ : x * J = (Nx : ℝ) + 1 / 8)
+    (hxJP' : x * (P' - J) < 100 / 231)
+    (hwt : InWay t P')
+    (htbc : t = b ∨ t = c) :
+    ∃ Q : ℝ, P' < Q ∧ 1 / 8 < Q ∧ Q < 2357 / 2508 ∧
+      BeyondW1ResolvedAt ds b c f x Q := by
+
+```
+
+## Native entry label; source SHA 8945648d96b4b1dc973f94f2ca8b7ed4df32316cd88ead3a472252f6523c74b3
+
+```lean
+noncomputable def label (x : ℝ) : ℤ := ⌈x-7/8⌉
+
+noncomputable def advance (s Q P : ℝ) : ℕ := (label (s*P)-label (s*Q)).toNat
+
+theorem entry_interval (s Q : ℝ) (K : ℤ) :
+    EntryWindow s Q K ↔ (K : ℝ)-1/8 < s*Q ∧ s*Q ≤ (K : ℝ)+7/8 := by
+  constructor
+  · intro he
+    rcases he with hret|hcap
+    all_goals constructor <;> linarith
+  · intro he
+    by_cases hl : (K : ℝ)+1/8 ≤ s*Q
+    · exact Or.inl ⟨hl,he.2⟩
+    · exact Or.inr ⟨he.1,lt_of_not_ge hl⟩
+
+theorem entry_iff_label (s Q : ℝ) (K : ℤ) : EntryWindow s Q K ↔ label (s*Q)=K := by
+  rw [entry_interval]
+  unfold label
+  rw [Int.ceil_eq_iff]
+  constructor
+  · intro he
+    constructor <;> linarith only [he.1,he.2]
+  · intro he
+    constructor <;> linarith only [he.1,he.2]
+
+theorem label_entry (s Q : ℝ) : EntryWindow s Q (label (s*Q)) :=
+  (entry_iff_label s Q _).2 rfl
+
+```
+
+## One-reader insertion/deformation and conditional label monotonicity; source SHA d4a2fe528a093eba0976937b5065bbaff94d9b0b4fa17d0c6901ff82a5d83a0c
+
+```lean
+noncomputable def labelledOpening (s U : ℝ) : ℝ :=
+  Fresh.FastestCaptureRetention.opening s (label (s*U))
+
+theorem clear_opening_le (s U : ℝ) (hs : 0<s) (hw : ¬InWay s U) :
+    labelledOpening s U  ≤  U := by
+  have hh := le_of_not_gt (fun h=>(hw ((inWay_iff_lower_not_passed s U).2 h)))
+  dsimp [labelledOpening,Fresh.FastestCaptureRetention.opening]
+  apply (div_le_iff₀ hs).2
+  nlinarith only [hh]
+
+theorem captured_opening (s U : ℝ) (hw : InWay s U) :
+    nextOpening s U=labelledOpening s U := next_at_label s U hw
+
+
+theorem insert_step {ds : Finset ℝ} (hpos : ∀ d∈ds,0<d) (s U : ℝ) (hs : 0<s) :
+    step (insert s ds) U=max (step ds U) (labelledOpening s U) := by
+  exact isMove_unique (isMove_step _ _) (insert_move hpos s U _ hs (isMove_step ds U))
+
+theorem unchanged_move_iff {ds : Finset ℝ} (hpos : ∀ d∈ds,0<d) (s U B : ℝ)
+    (hs : 0<s) (hm : IsMove ds U B) :
+    IsMove (insert s ds) U B  ↔  (label (s*U) : ℝ)+1/8  ≤  s*B := by
+  have hfull := insert_move hpos s U B hs hm
+  have ho : labelledOpening s U ≤ B  ↔  (label (s*U) : ℝ)+1/8 ≤ s*B := by
+    dsimp [labelledOpening,Fresh.FastestCaptureRetention.opening]
+    rw [div_le_iff₀ hs,mul_comm B s]
+  constructor
+  · intro hh
+    have he := isMove_unique hfull hh
+    exact ho.1 (he ▸ le_max_right B (labelledOpening s U))
+  · intro hh
+    simpa only [max_eq_left (ho.2 hh)] using hfull
+
+theorem displacing_move {ds : Finset ℝ} (hpos : ∀ d∈ds,0<d) (s U B : ℝ)
+    (hs : 0<s) (hm : IsMove ds U B)
+    (hface : s*B<(label (s*U) : ℝ)+1/8) :
+    B<labelledOpening s U ∧ IsMove (insert s ds) U (labelledOpening s U) := by
+  have hlt : B<labelledOpening s U := by
+    dsimp [labelledOpening,Fresh.FastestCaptureRetention.opening]
+    apply (lt_div_iff₀ hs).2
+    simpa only [mul_comm] using hface
+  exact ⟨hlt,by simpa only [max_eq_right hlt.le] using insert_move hpos s U B hs hm⟩
+
+theorem move_passes_entry_opening {ds : Finset ℝ} (hpos : ∀ d∈ds,0<d) (U B s : ℝ)
+    (hm : IsMove ds U B) (hs : s∈ds) :
+    (label (s*U) : ℝ)+1/8 ≤ s*B := by
+  have hsp := hpos s hs
+  by_cases hw : InWay s U
+  · have hn : nextOpening s U ≤ B := by
+      rcases hm with hf|⟨d,hd,hwd,hB,hmax⟩
+      · exact (hf.1 s hs hw).elim
+      · exact hmax s hs hw
+    rw [captured_opening s U hw] at hn
+    dsimp [labelledOpening,Fresh.FastestCaptureRetention.opening] at hn
+    have hh := (div_le_iff₀ hsp).1 hn
+    simpa only [mul_comm] using hh
+  · have hn := clear_opening_le s U hsp hw
+    have hle := le_trans hn (le_of_isMove hpos hm)
+    dsimp [labelledOpening,Fresh.FastestCaptureRetention.opening] at hle
+    have hh := (div_le_iff₀ hsp).1 hle
+    simpa only [mul_comm] using hh
+
+theorem union_move_iff {ds added : Finset ℝ} (hpos : ∀ d∈ds,0<d)
+    (hadded : ∀ s∈added,0<s) (U B : ℝ) (hm : IsMove ds U B) :
+    IsMove (ds∪added) U B ↔ ∀ s∈added,(label (s*U) : ℝ)+1/8 ≤ s*B := by
+  have hboth : ∀ s∈ds∪added,0<s := by
+
+theorem physical_step {v : Fin 8 → ℝ} (hv : IsArrangement v) (k a : Fin 8) (ha : a≠k) (U : ℝ) :
+    step (disparitySet v k) U=max (step (others v k a) U) (labelledOpening (reading v k a) U) := by
+  rw [←insert_others v k a ha]
+  exact insert_step (others_pos hv k a) _ U (disparitySet_pos hv k _ (mem_disparitySet.mpr ⟨a,ha,rfl⟩))
+
+theorem same_others {v w : Fin 8 → ℝ} (k a : Fin 8) (ha : a≠k)
+    (he : ∀ i : Fin 8,i≠a → w i=v i) : others w k a=others v k a := by
+  have hk := he k ha.symm
+  unfold others
+  apply Finset.image_congr
+  intro i hi
+  have hia := (Finset.mem_erase.mp hi).1
+  simp only [reading,he i hia,hk]
+
+theorem physical_deformation_step {v w : Fin 8 → ℝ} (hw : IsArrangement w) (k a : Fin 8)
+    (ha : a≠k) (he : ∀ i : Fin 8,i≠a → w i=v i) (U : ℝ) :
+    step (disparitySet w k) U=max (step (others v k a) U) (labelledOpening (reading w k a) U) := by
+  rw [physical_step hw k a ha U,same_others k a ha he]
+
+theorem physical_deformation_move_iff {v w : Fin 8 → ℝ} (hw : IsArrangement w) (k a : Fin 8)
+    (ha : a≠k) (he : ∀ i : Fin 8,i≠a → w i=v i) (U B : ℝ)
+    (hm : IsMove (others v k a) U B) :
+    IsMove (disparitySet w k) U B ↔
+      (label (reading w k a*U) : ℝ)+1/8 ≤ reading w k a*B := by
+  have hp := disparitySet_pos hw k _ (mem_disparitySet.mpr ⟨a,ha,rfl⟩)
+  have hothers := others_pos hw k a
+  rw [same_others k a ha he] at hothers
+  rw [←insert_others w k a ha,same_others k a ha he]
+  exact unchanged_move_iff hothers _ U B hp hm
+
+theorem same_label_monotone {ds : Finset ℝ} (hpos : ∀ d∈ds,0<d) (s t U : ℝ)
+    (hs : 0<s) (hst : s ≤ t) (hlabel : label (s*U)=label (t*U))
+    (hN : 0 ≤ (label (s*U) : ℝ)+1/8) :
+    step (insert t ds) U ≤ step (insert s ds) U := by
+  have ht : 0<t := lt_of_lt_of_le hs hst
+  rw [insert_step hpos t U ht,insert_step hpos s U hs]
+  apply max_le_max le_rfl
+  dsimp [labelledOpening,Fresh.FastestCaptureRetention.opening]
+  rw [←hlabel]
+  exact div_le_div_of_nonneg_left hN hs hst
+
+theorem positive_entry_label (s U : ℝ) (hs : 0<s) (hU : 0<U) :
+    0 ≤ label (s*U) := by
+  have hb := ((entry_interval s U _).1 (label_entry s U)).2
+  have hpos := mul_pos hs hU
+  by_contra hn
+  have hN : label (s*U) ≤ -1 := by omega
+  have hR : (label (s*U) : ℝ) ≤ -1 := by exact_mod_cast hN
+  linarith only [hb,hpos,hR]
+
+theorem positive_same_label_monotone {ds : Finset ℝ} (hpos : ∀ d∈ds,0<d) (s t U : ℝ)
+    (hs : 0<s) (hst : s ≤ t) (hU : 0<U) (hlabel : label (s*U)=label (t*U)) :
+    step (insert t ds) U ≤ step (insert s ds) U := by
+  have hN : (0 : ℝ) ≤ (label (s*U) : ℝ) := by exact_mod_cast positive_entry_label s U hs hU
+  exact same_label_monotone hpos s t U hs hst hlabel (by linarith only [hN])
+
+```
+
+## Relative step upper-bound characterization; source SHA a3a49562bd20d7834767815987eccf0444ff0a4cb1cec9d861129bd8d0049af9
+
+```lean
+/-- The exact native maximum is characterized by its upper bounds,
+including the origin when all readings are clear. -/
+theorem step_le_iff {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d) (T B : ℝ) :
+    step ds T ≤ B ↔ T ≤ B ∧ ∀ d ∈ ds, labelledOpening d T ≤ B := by
+  induction ds using Finset.induction_on with
+  | empty =>
+    have h : step (∅ : Finset ℝ) T = T := by
+      apply isMove_unique (isMove_step _ _)
+      exact Or.inl ⟨by simp, rfl⟩
+    simp [h]
+  | @insert d ds hmem ih =>
+    have hd : 0 < d := hpos d (Finset.mem_insert_self _ _)
+    have hp : ∀ r ∈ ds, 0 < r := fun r hr => hpos r (Finset.mem_insert_of_mem hr)
+    rw [insert_step hp d T hd, max_le_iff, ih hp]
+    constructor
+    · rintro ⟨⟨hT, hrest⟩, hnew⟩
+      refine ⟨hT, ?_⟩
+      intro r hr
+      rcases Finset.mem_insert.mp hr with rfl | hr
+      · exact hnew
+      · exact hrest r hr
+    · rintro ⟨hT, hall⟩
+      exact ⟨⟨hT, fun r hr => hall r (Finset.mem_insert_of_mem hr)⟩,
+        hall d (Finset.mem_insert_self _ _)⟩
+
+/-- The absolute lap cancels in the entry test at a named opening.
+The ceiling is taken on the relative phase, including closed faces. -/
+theorem relative_opening {a d T : ℝ} (k : ℤ)
+    (hT : a * T = (k : ℝ) + 1 / 8) :
+    labelledOpening d T =
+      (a * T + (label (1 / 8 + (d - a) * T) : ℝ)) / d := by
+  have hr := NativePhaseCycleJumpProof.relative_phase (d := d) k hT
+  unfold labelledOpening FastestCaptureRetention.opening
+  rw [hr, label_add_int, hT]
+  push_cast
+  congr 1
+  ring
+
+/-- For any positive readings, relative entry labels determine all
+upper bounds on the next native step from a named exit. -/
+theorem named_step_le_iff {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d)
+    {a T B : ℝ} (k : ℤ) (hT : a * T = (k : ℝ) + 1 / 8) :
+    step ds T ≤ B ↔ T ≤ B ∧
+      ∀ d ∈ ds, (a * T + (label (1 / 8 + (d - a) * T) : ℝ)) / d ≤ B := by
+  rw [step_le_iff hpos]
+  simp only [relative_opening k hT]
+
+#print axioms step_le_iff
+#print axioms relative_opening
+#print axioms named_step_le_iff
+
+```
+
+## Fresh-start landing equivalence; source SHA 1847ef182524187f8556a26d576483eb15278040ef4d95ddf58be57338ea6b9e
+
+```lean
+/-- **The cascade from `t₀ > 0` lands iff a lonely instant at or after `t₀` exists** [L; the existence direction
+rests on `exists_fixed_of_lonely`, [PROVISIONAL: counting tool] there]. -/
+theorem lands_iff_from {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d) {t₀ : ℝ} (ht₀ : 0 < t₀) :
+    CascadeFixes ds t₀ ↔ ∃ s, t₀ ≤ s ∧ LonelyAt ds s := by
+  constructor
+  · rintro ⟨seq, h0, hmv, N, hN⟩
+    obtain ⟨hl, hge, -⟩ := landing_first_from hpos hmv hN
+    exact ⟨seq N, h0 ▸ hge, hl⟩
+  · rintro ⟨s, hs, hl⟩
+    obtain ⟨N, hN⟩ := exists_fixed_of_lonely hpos ht₀ hl hs
+    exact ⟨cascadeSeq ds t₀, cascadeSeq_zero _ _, cascadeSeq_isMove _ _, N, hN⟩
+
+#print axioms lands_iff_from
+
+```
+
+=== PRIMARY SOURCE RECONCILIATION v2, VERBATIM ===
+Rules: 1, 7, 8, 9, 13, 15, 17, 18, 22.
+
+# Whole-tail primary-source reconciliation
+
+## Input and target
+
+Reviewed frozen brief, raw consultation, curator receipt, and curated note: brief SHA-256 `a8b9f78b8187c2e931d59563e12661dbe7f33a9f68dcf42cd2daa1310ba0ea48`; raw `df3195227e62276170eb1274b060a5e0b21c1f9bc38427c7cea20448c528f245`; receipt `51a3bdc2f8ee2336737d860ad306c683efa8f26d3b5e36cab2e63f2209923d29`; curated note `d4292401ec198b8a28e4194db7cf6c738e17ffbe3fe69ff772b829171a8c54c9`. Receipt accurately says Opus had no source access; raw answer is not independent evidence. I independently read the cited source text and existing receipts; no Lean run.
+
+The residual remains exactly: `g 0=1`; `Monotone g` (ties allowed); `¬SavedBandClearPoint g`; `51<g 6`; `17<g 5`; `g 4<(25/3)g 3`; `g 5<6g 4`; `g 6<7g 5`; `g 6<27g 4`; `g 6<75g 3`. `SavedBandClearPoint` uses closed bounds `1≤R≤15` and `(R≤7 ∨ 9≤R)`, all readings clear at `R/8`. The target is an arbitrary positive lonely time. No proof or counterexample to the target has been found here; the proper status is “no family-wide derivation produced,” not “the premises do not imply the target.”
+
+## Raw consultation corrections
+
+The proposed unbounded family is not a residual/noBand example. For every real `M≥7`, let `n=ceil M`, `g=(1,8M,8M+1,…,8M+5)`, and `R=(n+1/8)/M`. Then `1<R≤1+9/(8M)≤65/56<6/5<7`. The anchor phase `R/8` lies in `[1/8,7/8]`. For `j=0,…,5`,
+`(8M+j)R/8 = n+1/8+jR/8 ∈ [n+1/8,n+7/8]`,
+so this is a saved first-window clear point. Thus `¬SavedBandClearPoint` is false for every member of that proposed family. The raw claim that `8MR/8=MR` is integral for every real R is false; the exact construction above resolves the family directly. This supplies no upper bound for the actual residual family.
+
+The raw repeated tuple `(1,56,56,56,56,56,56)` also fails noBand: at `R=57/56`, the anchor phase is `57/448∈[1/8,7/8]` and every repeated-56 phase is `57/8=7+1/8`, all closed-clear. Its image `{1,56}` is not itself a seven-difference set for an eight-distinct-speed arrangement, but it is not a residual counterexample either. Do not add a multiplicity/strict-order premise to the normalized target or infer a strict strength comparison from encoding multiplicities; physical joining is by the disparity-set image.
+
+The raw generic claim “cascade lands in a window iff that window contains a lonely point” is false. For AP speeds with indices `0,…,7`, `gridGlobalIsolation` gives global isolation at `t=1/8` and `t=9/8` (numerators 1 and 9 are units mod 8); from `d_min=1` the cascade starts fixed at `1/8` and never visits `9/8`. This AP is not a noBand example. A fresh cascade started at `9/8` is a legitimate route to an arbitrary-time witness if it later fixes; it is separate from continuation of the original trajectory. `PinnedContinuation.lands_iff_from` (`Fresh/PinnedContinuation.lean:41–51`) records the equivalence with a lonely instant at/after its start, but cannot supply that lonely instant.
+
+## Paid results and actual crossing scope
+
+The checked report receipts for `ComparableTailApplicationV1`, `TailThirdHandoverV2`, `ZCodeTailKAnchorAfterDec4V3`, and `ZCodeTailKOneActiveBeyondW1Dec4V1` all report exit 0 and source hashes matching the files (receipt hashes and source hashes are in `EXACT_SOURCE_BUNDLE_v1.txt`). Their conclusions are narrower than the raw consultation suggests:
+
+- `normalized_tail_forced_two_handovers` (ComparableTailApplicationV1.lean:9–25) gives actual first-window `IsMove` handovers `1/8→B→C`, exact bounds and an active outsider at C. `normalized_tail_third_handover` (TailThirdHandoverV2.lean:135–178) gives a third actual max-selected move and a setter split. Neither proves loneliness.
+- `NoSecondClear` (ZCodeTailKAnchorAfterDec4V3.lean:50–64) is correctly transferred from noBand on the closed second window. `second_window_forced_three_handovers` (304–323) starts at exactly `9/8`, forces three actual moves below `15/8`, and no fixed point. `anchor_return_normalized_second_window_continuation` (455–493) additionally assumes a specific actual `Q→9/8`, anchor activity, and numeric/history conditions. The first three handovers do not prove those hypotheses or finish the cascade.
+- Closest paid actual crossing fact: for any actual state `Q∈(7/8,9/8)`, anchor `1` is active and opens at `9/8`; `anchor_one_excludes_fast_selector` (ZCodeTailKOneActiveBeyondW1Dec4V1.lean:57–80) uses the actual `IsMove` maximum to rule out a selected opening strictly below `9/8`. It preserves equality/ties: the actual target can equal or exceed `9/8`. In its A1/A2/A3 branches, `leaf_A1/2/3_resolves_beyond_w1` give `LonelyAt`, a genuine outsider with an actual move, or an actual anchor return (lines 232–294). This is a checked branch result, not a universal decomposition of every family trajectory; an outsider opening may still be before, at, or beyond the anchor.
+
+A source-level route to the *first* actual crossing/skip is plausible without assuming exact visit to `9/8`, but is not a currently paid declaration. Under the residual pin/order, every reader is ≥1. If the original cascade remained ≤`7/8` forever without fixing, its strict moving states would be drawn from finitely many opening instants in that bounded interval; finite-opening counting contradicts an infinite strict sequence. This needs a source-derived generalization of `isMove_mem_openings` (Fresh/Cascade.lean:310–336): use an actual `IsMove ds t t'` and `t'≤s` to place each moving target in the finite `openingsUpTo ds s`. The existing theorem instead assumes `LonelyAt ds s`, which cannot be silently supplied at `s=7/8` because noBand excludes it. Mark the finite-opening step `[PROVISIONAL: counting tool]`. With that obligation explicit, either a first-window fixed point (noBand excludes it), or a first state `Q∈(7/8,9/8)` occurs; if Q is lonely, the goal is met. Otherwise the actual step at Q is ≥`9/8` by the anchor/max fact, and is `<Q+1/4<11/8` because a selected active reader d≥1 advances by `<1/(4d)`. This is an exact local crossing-or-skip observation, with weak lower endpoint and tied maxima retained, not a paid theorem or proof of a whole-family anchor return.
+
+A further uncompiled source-level bridge could compare this skipped landing with a fresh cascade from `A=9/8`. Let `F=step ds`, `Y_n=F^n(A)`, and (correctly indexing the actual states *after* the crossing move) `X_n=F^{n+1}(Q)`, so `X_0=F(Q)`. `step ds` appears monotone from the paid `inWay_until_opening`, actual `IsMove` maximum and `nextOpening_eq` lemmas; no global `Monotone (step ds)` declaration was found (only conditional `same_label_monotone`, and upper-bound characterization `NativeRelativeAnchorStep.step_le_iff`). The anchor forces `A≤X_0`; since `Q<A`, monotonicity gives `X_0=F(Q)≤F(A)=Y_1`. Iterating monotonicity yields `Y_n≤X_n≤Y_{n+1}` for `n=0,1,2`. The shifted theorem's actual moves give `Y_1<11/8`, `Y_2<13/8`, `Y_3<15/8`; hence `X_0<11/8`, `X_1<13/8`, `X_2<15/8`. These actual states lie in the closed noBand window and are nonlonely, so their next actual moves are forced. This would remove any need for the original trajectory to land exactly on A, but the step-monotonicity/interleaving proof is a derivation candidate, not a checked theorem. It still supplies no lonely point: after `X_2`, the next target may leave `[9/8,15/8]`, and no universal continuation to loneliness is paid.
+
+## Genuine gap and physical boundary
+
+The open obligation is an arbitrary-time lonely witness over the full residual family (or a proved intermediate with a sufficient path). NoBand denies clear points only on the two closed windows; it neither makes the second-window cascade terminate nor controls all later exits. Generic `exists_fixed_of_lonely` is conditional on a lonely point already supplied. The allowed deformation laws are local at a supplied actual step and do not select a universal winning deformation. The exact q∈[54,56] physical acceptance and q=80 selected trace remain bounded evidence only. A physical conclusion still needs a positive pairwise-distinct arrangement, subject, positive `d_min`, equality of its normalized disparity image with this `ds`, and time rescaling; these joins are not supplied by the normalized statements. Full AP/grid G1/G2 and all remaining ARW work remain open. No theorem promotion, source edits, Lean run, population, or cascade run was made.
+
+=== BOUNDED Q80 ACCEPTANCE NOTE, VERBATIM ===
+{
+  "status": "accepted_bounded_source_mechanism_evidence_only",
+  "accepted_by": "codex_lead",
+  "ARW_item": 1,
+  "artifacts_sha256": {
+    "Q80_NATIVE_MECHANISM_v4.txt": "aabfbbbfca682ca849896c1c01a746a21b2342cedbc772cfb4ece275ab093e90",
+    "Q80_FIRST_RECAPTURE_TRANSITION_v2.txt": "41f872829e514260337346c03b0cb5c51dc3150fd9bb16e589b6a3303e3b9d40",
+    "Q80_CORRECTED_SOURCE_REVIEW_v1.txt": "5e57d34e5e6117c660bbda15881ed944495c0c967ef2bd26ab6b0f885817b6b7",
+    "Q80_NATIVE_INDEPENDENT_REVIEW_v1.txt": "b0da51c8df5fe061f4d282848b7ade280498d56230ab2cfc556d79d99994f04e",
+    "Q80_FIRST_RECAPTURE_INDEPENDENT_REVIEW_v1.txt": "84b80b30c83b0faba3af85dd44c1257084e338b57469fed18fab5e9d90d3ebdb",
+    "NEWQ80_CORRECTED_RULES_AUDIT_v1.txt": "e41faffdd37d1681e3e98fc25c9d29bd100aaac82313620b232c639b211e8cfa",
+    "Q80_VERIFIER_V3_EXISTING_STUDY_RECEIPT.json": "78d2f7996e16256cc2393614091b8d511941d8fe45c942824e39433523716dd5"
+  },
+  "root_delta_check": "v4 differs from independently math-reviewed v3 by exactly the rules-auditor closed-clear-cell correction; all other text identical",
+  "scope": [
+    "Existing q80 selected A trace221847, thirteen forced moves, positive physical realization a+(0,1,3,4,5,7,18,q),a>0",
+    "Same actual thirteen-setter sequence and clearance classification for1998/25<q<5202/65; closed-clear endpoint behavior preserved",
+    "First recapture threshold1422/25 and eight forced moves for1422/25<q<57, equality fixesat25/18, q57initialclear",
+    "Fast-reader initialcapture and three subsequent recaptures explainq80pattern; active losing readers and strict-boundaryclearance distinguished"
+  ],
+  "not_credited": [
+    "No Lean/kernel acceptance",
+    "No full real/unbounded comparable residual witness or emptiness theorem",
+    "No universal move/time/word cap or G2 finite exhaustive classification",
+    "No physical theorem for all subjects/arrangements",
+    "No completion of ARW1 or fullfour-item programme"
+  ],
+  "proof_frontier_advanced": false,
+  "canonical_frontier": "IntegratedNativeResultsV46"
+}
+
+=== EXACT BUNDLE ROOT VERIFICATION, VERBATIM ===
+{
+  "bundle_sha256": "47233de9ca0ced816f20ebf9d8942a5ebd7911cd2546398904350faecdabcfde",
+  "status": "every nonblank excerpt line matches the cited source hash in original source order; omitted gaps allowed",
+  "sections": [
+    {
+      "section": "Framework definitions; `LonelyRunnerFresh/Fresh/Framework.lean`, SHA-256 092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "source": "LonelyRunnerFresh/Fresh/Framework.lean",
+      "source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "nonblank_source_lines": [
+        119,
+        120,
+        121,
+        123,
+        124,
+        126,
+        127,
+        128,
+        129,
+        130,
+        132,
+        133,
+        134,
+        135
+      ]
+    },
+    {
+      "section": "Cascade openings, actual steps, and finite-openings theorem; `LonelyRunnerFresh/Fresh/Cascade.lean`, SHA-256 12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+      "source": "LonelyRunnerFresh/Fresh/Cascade.lean",
+      "source_sha256": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+      "nonblank_source_lines": [
+        93,
+        94,
+        95,
+        97,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        109,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        151,
+        155,
+        156,
+        157,
+        159,
+        161,
+        191,
+        192,
+        193,
+        194,
+        195,
+        197,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        234,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        247,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        266,
+        268,
+        269,
+        304,
+        305,
+        306,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325,
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        332,
+        333,
+        334,
+        336,
+        338,
+        339,
+        341,
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362,
+        363,
+        364,
+        365,
+        366,
+        367,
+        368,
+        370,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423,
+        425
+      ]
+    },
+    {
+      "section": "Report-local noBand relation and forced two-handovers statement; `ComparableTailFirstMovesV1.lean`, SHA-256 d2c6be5199109469ce285d7f77a6ea2a0eede64e2663a5172b8758fc400c7293",
+      "source": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailFirstMovesV1.lean",
+      "source_sha256": "d2c6be5199109469ce285d7f77a6ea2a0eede64e2663a5172b8758fc400c7293",
+      "nonblank_source_lines": [
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "section": "Checked first two handovers; source SHA baca2e3e5b44d586b5033a98cdd67829614693ce59482bc87b8b68e06104762e; check receipt SHA 381f79d6bd99f5e32022261c09ed6a8300e362f079a3ab30fce8dfb730205041",
+      "source": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailApplicationV1.lean",
+      "source_sha256": "baca2e3e5b44d586b5033a98cdd67829614693ce59482bc87b8b68e06104762e",
+      "nonblank_source_lines": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        27
+      ]
+    },
+    {
+      "section": "Checked third handover; source SHA 11381f148dde5ad936d970ff148219e7ec03e8289562fc1b0ebe6544aa0cab2e; check receipt SHA a859f9106204589b18ebf21975e21c8f3e0d295e5669a72e78dc647f0bd19818",
+      "source": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailThirdHandoverV2.lean",
+      "source_sha256": "11381f148dde5ad936d970ff148219e7ec03e8289562fc1b0ebe6544aa0cab2e",
+      "nonblank_source_lines": [
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178
+      ]
+    },
+    {
+      "section": "Checked shifted anchor module; source SHA f809911f4190a100a41788e6352be130f5c0e1dd77539c37d3eab71926a34f62; check receipt SHA 514a5820bb61e6e73d5991ce9ee2ba48998e1c4cdd7b90533a6bd41b6066c5e5",
+      "source": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKAnchorAfterDec4V3.lean",
+      "source_sha256": "f809911f4190a100a41788e6352be130f5c0e1dd77539c37d3eab71926a34f62",
+      "nonblank_source_lines": [
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        455,
+        456,
+        457,
+        458,
+        459,
+        460,
+        461,
+        462,
+        463,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        470,
+        471,
+        472,
+        473,
+        474,
+        475,
+        476,
+        477,
+        478,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484,
+        485,
+        486,
+        487,
+        488,
+        489,
+        490,
+        491,
+        492,
+        493
+      ]
+    },
+    {
+      "section": "Checked tail-state-free actual-step alternative; source SHA f7f969d4e471eddeb46fd5a0aacb66a6183fe4eb57d86d6349a48e98084c58ef; check receipt SHA 6099070ac6c39d069dabeca2a0c0955e12d700235d38b9831c2a010d7d1f2873",
+      "source": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKOneActiveDec4CoreV2.lean",
+      "source_sha256": "f7f969d4e471eddeb46fd5a0aacb66a6183fe4eb57d86d6349a48e98084c58ef",
+      "nonblank_source_lines": [
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149
+      ]
+    },
+    {
+      "section": "Checked A1/A2/A3 actual-resolution branch; source SHA 1bf7bc8467a1e6c17342e91672f8390ed17d3162e658d785ee3478de8d758748; check receipt SHA 1c27202e0a5f91257329946a721dadec5c29354d2ad73c4cc10f4f428c8d136e",
+      "source": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKOneActiveBeyondW1Dec4V1.lean",
+      "source_sha256": "1bf7bc8467a1e6c17342e91672f8390ed17d3162e658d785ee3478de8d758748",
+      "nonblank_source_lines": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30,
+        32,
+        33,
+        34,
+        35,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294
+      ]
+    },
+    {
+      "section": "Native entry label; source SHA 8945648d96b4b1dc973f94f2ca8b7ed4df32316cd88ead3a472252f6523c74b3",
+      "source": "LonelyRunnerFresh/Fresh/NativeEntryLabels.lean",
+      "source_sha256": "8945648d96b4b1dc973f94f2ca8b7ed4df32316cd88ead3a472252f6523c74b3",
+      "nonblank_source_lines": [
+        10,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        35,
+        36
+      ]
+    },
+    {
+      "section": "One-reader insertion/deformation and conditional label monotonicity; source SHA d4a2fe528a093eba0976937b5065bbaff94d9b0b4fa17d0c6901ff82a5d83a0c",
+      "source": "LonelyRunnerFresh/Fresh/NativeOneReaderDeformation.lean",
+      "source_sha256": "d4a2fe528a093eba0976937b5065bbaff94d9b0b4fa17d0c6901ff82a5d83a0c",
+      "nonblank_source_lines": [
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        64,
+        65,
+        66,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        111,
+        112,
+        113,
+        114,
+        165,
+        166,
+        167,
+        168,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        179,
+        180,
+        181,
+        182,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        215,
+        216,
+        217,
+        218,
+        219
+      ]
+    },
+    {
+      "section": "Relative step upper-bound characterization; source SHA a3a49562bd20d7834767815987eccf0444ff0a4cb1cec9d861129bd8d0049af9",
+      "source": "LonelyRunnerFresh/Fresh/NativeRelativeAnchorStep.lean",
+      "source_sha256": "a3a49562bd20d7834767815987eccf0444ff0a4cb1cec9d861129bd8d0049af9",
+      "nonblank_source_lines": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        56,
+        57,
+        58
+      ]
+    },
+    {
+      "section": "Fresh-start landing equivalence; source SHA 1847ef182524187f8556a26d576483eb15278040ef4d95ddf58be57338ea6b9e",
+      "source": "LonelyRunnerFresh/Fresh/PinnedContinuation.lean",
+      "source_sha256": "1847ef182524187f8556a26d576483eb15278040ef4d95ddf58be57338ea6b9e",
+      "nonblank_source_lines": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53
+      ]
+    }
+  ]
+}
+
+
+ASSERTION: the complete byte-for-byte contents of EXACT_SOURCE_BUNDLE_v1.txt and docs/n8/RULES_n8_v5.md are embedded above. Bundle root verification is pasted for provenance; do not access external files.

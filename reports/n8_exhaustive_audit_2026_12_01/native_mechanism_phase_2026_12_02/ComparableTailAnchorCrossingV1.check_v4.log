@@ -1,0 +1,123 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV1.lean:44:6: error: Application type mismatch: The argument
+  Finset.mem_image.mpr (Exists.intro k ⟨Finset.mem_Icc.mpr ⟨hk0, hkc⟩, rfl⟩)
+has type
+  ?m.316 k ∈ Finset.image ?m.316 (Finset.Icc 0 ⌈d * B⌉)
+but is expected to have type
+  ?m.306 ∈ ?m.304 d
+in the application
+  ⟨hd, Finset.mem_image.mpr (Exists.intro k ⟨Finset.mem_Icc.mpr ⟨hk0, hkc⟩, rfl⟩)⟩
+'_private.ComparableTailAnchorCrossingV1.0.N8Review.ComparableTailAnchorCrossingV1.move_mem_openings_bounded' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV1.lean:57:28: error: Application type mismatch: The argument
+  isMove_step ds t
+has type
+  IsMove ds t (step ds t)
+but is expected to have type
+  IsMove ds s (step ds t)
+in the application
+  le_of_isMove hpos (isMove_step ds t)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV1.lean:67:79: error: Application type mismatch: The argument
+  hlt
+has type
+  nextOpening d t < nextOpening d s
+but is expected to have type
+  nextOpening d s < nextOpening d t
+in the application
+  inWay_until_opening (hpos d hd) hwt (le_of_lt htsOpen) hlt
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV1.lean:71:17: error: Function expected at
+  hno
+but this term has type
+  (∀ d ∈ ds, ¬InWay d t) ∧ step ds t = t
+
+Note: Expected a function because this term is being applied to the argument
+  d
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV1.lean:73:10: error: Type mismatch
+  hmax' d hd hwt
+has type
+  nextOpening d t ≤ step ds t
+but is expected to have type
+  nextOpening d t ≤ nextOpening e t
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV1.lean:74:31: error: Application type mismatch: The argument
+  hstep
+has type
+  step ds s = nextOpening d s
+but is expected to have type
+  step ds s ≤ nextOpening d s
+in the application
+  le_trans hstep
+'N8Review.ComparableTailAnchorCrossingV1.step_monotone' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'_private.ComparableTailAnchorCrossingV1.0.N8Review.ComparableTailAnchorCrossingV1.cascadeSeq_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV1.lean:105:64: error: Application type mismatch: The argument
+  hphase
+has type
+  |1 * T - 1| < 1 / 8
+but is expected to have type
+  |1 * T - ↑1| < 1 / 8
+in the application
+  lt_of_le_of_lt (distInt_le (1 * T) 1) hphase
+'_private.ComparableTailAnchorCrossingV1.0.N8Review.ComparableTailAnchorCrossingV1.no_lonely_before_anchor' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV1.lean:139:13: error: unsolved goals
+case zero
+ds : Finset ℝ
+hpos : ∀ d ∈ ds, 0 < d
+hno : ∀ (T : ℝ), 1 / 8 ≤ T → T < 9 / 8 → ¬LonelyAt ds T
+seq : ℕ → ℝ := cascadeSeq ds (1 / 8)
+hmv : ∀ (n : ℕ), IsMove ds (seq n) (seq (n + 1))
+hstart : ∀ (n : ℕ), 1 / 8 ≤ seq n
+hnever : ¬∃ n, 9 / 8 ≤ seq n
+hbelow : ∀ (n : ℕ), seq n < 9 / 8
+hnotlonely : ∀ (n : ℕ), ¬LonelyAt ds (seq n)
+⊢ cascadeSeq ds 8⁻¹ 0 = 8⁻¹ ∨ cascadeSeq ds 8⁻¹ 0 ∈ openingsUpTo ds (9 / 8)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV1.lean:141:53: error: Application type mismatch: The argument
+  hstart n
+has type
+  1 / 8 ≤ seq n
+but is expected to have type
+  0 < seq n
+in the application
+  move_mem_openings_bounded hpos (hstart n)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV1.lean:165:4: error: Type mismatch: After simplification, term
+  hhitn
+ has type
+  9 / 8 ≤ cascadeSeq ds 8⁻¹ (Nat.find ⋯)
+but is expected to have type
+  False
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV1.lean:167:52: error: Application type mismatch: The argument
+  Nat.lt_succ_self m
+has type
+  m < m.succ
+but is expected to have type
+  9 / 8 ≤ seq ?m.399
+in the application
+  Nat.find_min' hhit (Nat.lt_succ_self m)
+'_private.ComparableTailAnchorCrossingV1.0.N8Review.ComparableTailAnchorCrossingV1.first_crossing_of_no_lonely' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV1.lean:186:6: error: Type mismatch
+  mul_le_mul_of_nonneg_right (hmin d hd) hdiff
+has type
+  1 * (step ds T - T) ≤ d * (step ds T - T)
+but is expected to have type
+  step ds T - T ≤ d * (step ds T - T)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV1.lean:173:16: error: (kernel) invalid projection
+  hgap.1
+'_private.ComparableTailAnchorCrossingV1.0.N8Review.ComparableTailAnchorCrossingV1.moving_step_gap_lt_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ moving_step_gap_lt_quarter]
+'N8Review.ComparableTailAnchorCrossingV1.whole_family_first_anchor_crossing' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound,
+ moving_step_gap_lt_quarter]

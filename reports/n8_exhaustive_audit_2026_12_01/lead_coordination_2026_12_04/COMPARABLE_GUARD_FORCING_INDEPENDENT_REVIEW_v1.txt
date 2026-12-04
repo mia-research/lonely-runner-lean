@@ -1,0 +1,22 @@
+# Comparable guard-forcing consultation: independent bounded review
+
+Raw consultation SHA-256: `40f11dd9ac619f8649fc2fb17ccdd5f1296a1e4738a6fad10c9b1d677c62ebc5`.
+Curator receipt SHA-256: `792141faaf26e384f536dbb4fdce9dcbf55cce6f3b5265f110e482f5ec0b26dd`.
+
+## Candidate subdomain `g3 < 714/685`
+
+The measure algebra in the raw response checks out as a candidate, with the stated provisional status retained. For period `p=1/d`, a blocked set has measure `p/4` per period. An interval of length `L=mp+r`, `0≤r<p`, has blocked measure at most `mp/4+min(r,p/4)≤L/4+3p/16`; the largest remainder excess is `3p/16`. On `W1=[1/8,7/8]`, the pinned reading blocks no point (including endpoints, since blockage is strict). For `1<d≤9/7`, only the `k=1` blocked interval meets W1, with length `(7/8)(1−1/d)`; the adjacent `k=0,2` intervals do not reach W1.
+
+The guards give `g4>17/6`, `g5>17`, `g6>51`, hence `1/g4+1/g5+1/g6<22/51`. Applying the periodic estimate to these three readings bounds their total blocked measure by `3/4·1/4 + (3/16)(22/51)=525/816`. For each of `g1,g2,g3`, monotonicity and `g3<714/685<9/7` give at most `(7/8)(1−685/714)=29/816`; together at most `87/816`. The combined upper bound is strictly `<612/816=3/4=|W1|`, so a covering/measure lemma would yield a point in W1 clear for all image readings, contradicting noBand. The derivation is coherent but remains an unformalized candidate using its stated provisional counting/covering steps. I do not promote it or prove a narrower theorem here.
+
+## Failed first-order inequality and the exact tuple
+
+The tuple `(1,4,4,4,5,24,56)` satisfies the listed numerical guards, but the distinct image values after the anchor are `4,5,24,56`. Their W1 blocked lengths are respectively `3/16,1/5,3/16,3/16`, totaling `61/80>3/4`; this refutes the proposed guard-only inequality that their first-order blocked-measure sum is `<|W1|`. It does not refute noBand-implies-target: the tuple fails noBand.
+
+At normalized `R=1` (time `t=1/8`), only readings 24 and 56 are active among these image values; the pinned 1 and readings 4 and 5 are clear. Their openings in R-time are `25/24` and `57/56`, respectively, so 24 is the unique later maximum. At `R=25/24`, the phases for indices with distinct readings 1,4,5,24,56 are `25/192,25/48,125/192,25/8,175/24`; each has distance to an integer at least 1/8. Thus this is an actual single forced step to a clear state, with the 24 phase exactly on a clear boundary. This tuple has repeated disparity values and is not itself a seven-distinct-speed physical arrangement. No physical join is asserted. As a distinct numerical example, it does not establish a separate mandatory overlap mechanism.
+
+## Scope corrections and remaining obstruction
+
+The raw claim that `3b<c` implies no overlap is false as a global set statement: `A_2` and `A_8` overlap at `t=1/2`, where both phases are integers. A factor-3 relation can prove pointwise clearance at specific later states; it cannot be promoted to disjointness over an entire interval. Likewise, first/second-window periodic duplication applies to integer readings, not arbitrary real target readings. The recommendation to pay overlap bounds is a method-specific route for repairing that failed measure argument, not a necessary obligation in the n8 theorem. The tuple proves only that the proposed first-order inequality is unavailable from the guards alone.
+
+**Accepted:** exact arithmetic and scope of this bounded counterexample; coherent but provisional subdomain candidate. **Not accepted:** formal emptiness of that subdomain, full-domain noBand resolution, or any universal mechanism/overlap claim. The full arbitrary-time lonely witness and physical normalization/application remain open. No Lean, cascade, or population was run for this review.

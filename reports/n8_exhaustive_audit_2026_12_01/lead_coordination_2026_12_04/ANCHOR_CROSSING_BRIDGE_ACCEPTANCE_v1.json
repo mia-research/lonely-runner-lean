@@ -1,0 +1,32 @@
+{
+  "status": "accepted_normalized_applicability_bridge_only",
+  "accepted_by": "codex_lead",
+  "ARW_item": 1,
+  "source": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV4.lean",
+  "source_sha256": "ca9a8c32f87494e320e05c6b318a0153bed96373a9850a94d50b6a36602c8ee3",
+  "output_sha256": "4de349918d9fd517b06c224cb648bd14d0f637dd4f04b94b4a38222b4ffacb89",
+  "check_record": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV4.check_v4.json",
+  "check_record_sha256": "614ed8fb5e6fc8d845a44dada2b996f334836b11956221e26cddbff27b09a3d8",
+  "verdict": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV4.verdict_v1.json",
+  "verdict_sha256": "3bc7409ea3531d23c6b2480cba5f2d7134355d61cb9851b9cab03e5396035dc4",
+  "independent_review": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/ComparableTailAnchorCrossingV4_INDEPENDENT_REVIEW_v1.txt",
+  "independent_review_sha256": "0815694083e5a704cd87049d243f5d3e5072a06dc09d0e6956b5c78c9e3f1fcd",
+  "explicit_declaration_prints": 7,
+  "domain": "Every normalized g:Fin7\u2192Real with g0=1, Monotone g allowing ties, and no SavedBandClearPoint. Hence applicable to the actual residual without extra numerical hypotheses.",
+  "checked_result": "Positive-reader step is monotone in absolute starting time. The original canonical cascade from1/8 has an indexn with7/8<Tn<9/8<=T(n+1), actual three IsMove edges, and T(n+1)<11/8,T(n+2)<13/8,T(n+3)<15/8. It need not visit9/8.",
+  "mechanism": "An earlier active reader persists until its own exit, so comparison cannot move backward. A locally bounded nonfixing sequence would inject infinitely many strict states into finitely many openings. The actual crossing continuation interleaves with the same-map orbit started at absolute9/8.",
+  "framework_method": {
+    "tag": "[PROVISIONAL: counting tool]",
+    "supported_claim": "Local bounded first crossing only; not global eventual isolation or a uniform move/time/word budget."
+  },
+  "limits": [
+    "No arbitrary-time lonely witness or full-domain emptiness",
+    "No physical arrangement/subject/d_min/image/rescaling theorem beyond the normalized bridge",
+    "No chosen full tail consumer discharged",
+    "No exhaustive G2 catalogue or global n8 result",
+    "Stop after this one bridge; no prefix-extension series"
+  ],
+  "frontier_before_common_import": "IntegratedNativeResultsV47",
+  "pending_common_import": "IntegratedNativeResultsV48",
+  "tail_complete": false
+}
