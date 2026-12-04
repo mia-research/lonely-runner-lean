@@ -1,0 +1,22 @@
+Rules: 1,7,8,9,13,17,18,22.
+
+# One proposed whole-trajectory invariant and the failed maintenance step
+
+**Candidate invariant (not proved):** assign each reading its first sorted index, `rank(d)=min{i | g i=d}`. In the repeated-first local return word
+
+`B=O_b(T), C=O_c(B), D=O_b(C), E=O_f(D)`,
+
+if `c` returns in-way at E, the checked `TailNewReaderInteractionV3.slow_return_requires_fresh_slower` gives `8f<3c` and `¬InWay f C`; hence `f<c` and `rank(f)<rank(c)` (strictness handles tied coordinates). The lemma itself does **not** assert D→E is the actual selected edge; its actual-word wrapper separately requires that `IsMove` premise. Conditional on that edge, this is a finite descent on this particular return episode. It suggests a protected-reader ledger: each slow-reader return in this exact actual block would use a lower-ranked reading; after finitely many nested blocks, either loneliness or another branch must occur.
+
+**Exact attempted extension and obstruction:** `ClaudeTailNativeRecaptureMapDec4CoreV1.retained_with_budget` carries a reader s from its own phase `s*A₀=K+1/8` through an actual selected step A→B only with cumulative slack
+
+`G = s*(A-A₀)`, `G + ρ/4 ≤ 3/4`, `s≤ρ*q`, and `q*(B-A)<1/4`.
+
+At the next step, the available derivation updates `G` by adding the actual intervening phase travel; the paid lemma does not reset `A₀` merely because s was clear at one prior state. No theorem from the seven fixed-coordinate guards bounds this running sum for arbitrary actual selector words. Moreover the paid return lemma requires the exact b,c,b,f history and `3c<b`; `selected_step_retains2/3` also require supplied own phases and cumulative-slack hypotheses. The noBand premise says only that no point in the two specified windows clears every reader; it does not furnish those histories, reset phases, or bound G. Thus the local rank decrease does not establish that every prolonged nonlonely orbit factors into finitely many such decreases. This is the precise missing implication; I do not infer a deadline, uniform budget, or eventual descent.
+
+**Exact word checks (tests of unconditional maintenance only):** Both recorded tuples satisfy pin/order and all seven numeric guards, but both fail noBand, so neither refutes the actual residual implication.
+
+- Q80, `g=(1,3,4,5,7,18,80)`: the saved setter word is `80,7,18,80,5,4,7,3,80,5,7,18,80`, ending clear at `R=289/80`. At `R=113/80`, reading 80 has phase `80R/8=113/8`, a closed-clear boundary; the actual next step is the 5-opening to `R=9/5`, where its phase is 18 (in-way). Its accumulated phase travel is `18−113/8=31/8`; a one-step protected-clear argument cannot persist this reader. The band-clear endpoint `289/80∈[1,7]` is why this is only an unconditional countercheck.
+- E3, `g=(1,4,5,6,7,26,136)`: setter word `136,7,6,5,4,7,26` ends clear at `R=5/2`. Reading 26 is clear at `R=9/4`, phase `117/16`, but is active and selected at `R=17/7`, phase `221/28` (distance `3/28<1/8`). The intervening actual 7-step advances its phase by `65/112`; this crosses its available clear-phase margin. Again `R=5/2` violates noBand.
+
+Sources: checked V49 closure includes the cited paid modules; exact local signatures are in `TailNewReaderInteractionV3.lean:53–71`, `ClaudeTailNativeRecaptureMapDec4CoreV1.lean:134–143,193–226`, and `ClaudeTailAfterXFastReturnDec4CoreV1.lean:139–226`. The two exact words and phases are source-recorded in `Q80_NATIVE_MECHANISM_v4.txt` and `E3_P26_Q136_NATIVE_MECHANISM_v3.txt`; independent review `COMPARABLE_GUARD_FORCING_OPUS_MATH_REVIEW_v1.txt` confirms their clear endpoints and warns that the local retention law cannot be promoted across intervening moves. This attempt yields no family-wide witness and no counterexample in noBand.

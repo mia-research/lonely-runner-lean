@@ -1,0 +1,14 @@
+{
+  "status": "reviewed_failed_global_invariant_attempt_no_proof_credit",
+  "attempt": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/COMPARABLE_TAIL_RETURN_RANK_INVARIANT_ATTEMPT_v2.txt",
+  "attempt_sha256": "1dddeab83e9ce12a6e5e229aa4172fd66846d746404b110ab9dcf83fae12744a",
+  "independent_review": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/COMPARABLE_TAIL_RETURN_RANK_INVARIANT_INDEPENDENT_REVIEW_v1.txt",
+  "independent_review_sha256": "1339ff2e04634cbca70d0866ae4655f0d53f96cd1f8676a0c4bc23fa14875621",
+  "valid_local_fact": "The exact paid adjacent b,c,b,f slow-return law forces f<c and hence strict first-index rank decrease for those two values. Its freshness says only clear at one earlier state.",
+  "unproved_extension": "No derivation makes these local charges a well-founded whole-trajectory descent; nonlocal returns, locally fresh reuse and cumulative phase need actual arguments. This is a route-specific gap, not an added owner obligation.",
+  "new_structural_diagnosis": "Q80 and E3 complete recorded setter words contain no adjacent ABA triples; their nonlocal returns cannot be credited as direct instances of this exact local law. They do not exclude an eventual-ABA claim about a hypothetical infinite noBand history.",
+  "exact_nonlocal_return": "In E3, reader7 own openingR9/7 hasphase9/8. After setters6,5,4, its phase atR9/4 is63/32 (active). The last4step advances7 by63/160 fromphase63/40 atR9/5, exceeding remainingclearance3/10. Reader26 atR17/7 is its first selection, not a processed-reader return.",
+  "example_scope": "Both examples satisfy numerical guards and fail noBand at their clear endpoints. They refute unconditional preservation of all cleared readers only; they do not refute the residual witness implication or the unproved rank route.",
+  "scope": "No new Lean module, prefix, conditional interface, narrow-family proof, population or consultation. V49 remains accepted frontier.",
+  "tail_complete": false
+}

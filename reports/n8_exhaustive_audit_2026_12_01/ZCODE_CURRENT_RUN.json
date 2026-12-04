@@ -17,7 +17,7 @@
   "execution_handle": "Codex chat 01a240a8-e94a-7ec3-95a4-d12cfdfc1af6",
   "mode": "Tail-first active-chat workflow; tail-supporting parallel tasks; fallback item only at a genuine dependency bottleneck; no schedule.",
   "wakeup_mechanism": "Subagent notifications and awaited external process receipts during active chat; no scheduled wakeup or guaranteed continuation after yielding.",
-  "last_runtime_observation": "Common49 root serialcheck/evaluator PASS3prints,170report+4canonical dependencies. Full-domain physical normalizerV2 accepted after independent math/delta review. Claude77302 terminalexit0, no fullproof; rawlocalgap corrected using paid retention. All mathematical workers/compiler terminal; no new population. ZCode inventoryrunning but taskwindow timedout, runtimeunknown.",
+  "last_runtime_observation": "Common49/gen29 proof frontier unchanged and checked. Bounded Luna global-rank attempt and independent review terminal: only exactlocalrankdrop is paid; whole-trajectory maintenance not proved. No compiler/externalconsultation/newpopulation. ZCode appgetApp45sec observation timedout again; taskruntimeunknown, notterminal/stopped.",
   "frontier": {
     "common_import": "IntegratedNativeResultsV49",
     "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV49.check_v4.json",
@@ -37,7 +37,7 @@
       "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
       "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
     },
-    "next": "Target the entire actual comparable residual arbitrary-time witness (or valid whole-domain emptiness), using actual seven guards/noBand and paid displacement/retention mechanisms. Immediatepostrecapture retention/slow-entry split is now source-understood; do not formalize another prefix, add unpaid branchpremises, chase a narrow subset or refill failedconsultation. Same-ds absolute-timeY witness suffices withoutXselectortransport. Normalization image/pin/orderconstruction is paid; actual residual applicability and final chosen-consumer application remain separately owed.",
+    "next": "Prove a whole-family arbitrary-time lonely witness or valid full-domain emptiness using actual pin/order/seven guards/noBand. The adjacent-return rank route has no established globalmaintenance: account for nonlocal returns and cumulative phase/reuse if using it, or find another valid full-family forcing mechanism. Do not add these method-specific demands as owner hypotheses, formalize another finiteprefix, claim localfreshnessgloballynew, chase a narrow subset, refill the failedconsultation or run new populations. Preserve paid normalization/transport and all4programmeitems.",
     "state": "Common49 integrated: full-domain physical dmin/sorted-tuple/pin/order/image normalization now paid; V48 crossing and exact q54..56physicalcase retained. Claude one full-family attempt found no witness; its proposed localcasec obstruction repaired by existingretention, leaving globalbranchclosure open. Universal tail and programmeitems2-4 remain open.",
     "step_2_displacement_question": {
       "worker": "claude",
@@ -211,6 +211,11 @@
       "paid": "Positive actualdmin; sortedseven-opponent normalizedtuple; pin1; monotoneincludingties; exact normalizedphysicaldisparityimage.",
       "reusable_consumer": "Root1PhysicalTransportDec4V1.physical_lonely_of_normalized plus checked isolatedAt_iff_lonelyAt atphysicaltimes/m.",
       "owed": "Residualseven guards/noBand applicability, normalizedfull-familywitness and finalconsumerapplication."
+    },
+    "return_rank_attempt": {
+      "status": "failed_global_maintenance_unproved; corrected_localfacts_and_scope_reviewed",
+      "disposition": "lead_coordination_2026_12_04/RETURN_RANK_ATTEMPT_DISPOSITION_v1.json",
+      "new_diagnosis": "Known completeQ80/E3words show nonlocal returns withoutadjacentABA, and localfreshnesspermitsreaderreuse. Strictlocalrankcharges cannot be counted as globaldescent without an actual phase/nonreuse proof."
     }
   },
   "running_run_ids": [],
@@ -245,9 +250,9 @@
       "record_snapshot": "ZCODE_CURRENT_RUN_BEFORE_ZCODE_codex_lead_handoff_2026_12_04.json"
     }
   ],
-  "generation": 29,
-  "published_at_utc": "2026-12-04T14:35:40.692352+00:00",
-  "published_by_tag": "codex_common49_w15",
+  "generation": 30,
+  "published_at_utc": "2026-12-04T14:51:44.278421+00:00",
+  "published_by_tag": "codex_return_rank_w16",
   "generation_history": [
     {
       "generation": 1,
@@ -393,6 +398,11 @@
       "generation": 29,
       "at_utc": "2026-12-04T14:35:40.692352+00:00",
       "tag": "codex_common49_w15"
+    },
+    {
+      "generation": 30,
+      "at_utc": "2026-12-04T14:51:44.278421+00:00",
+      "tag": "codex_return_rank_w16"
     }
   ],
   "running_runs": [],
@@ -531,6 +541,11 @@
       "id": "codex_physical_normalizer_v2",
       "state": "accepted_full_domain_normalization_only",
       "acceptance": "lead_coordination_2026_12_04/TAIL_PHYSICAL_NORMALIZATION_ACCEPTANCE_v1.json"
+    },
+    {
+      "id": "luna_whole_trajectory_return_rank_attempt_v2",
+      "state": "terminal_unproved_global_invariant_corrected_source_diagnosis",
+      "acceptance": "lead_coordination_2026_12_04/RETURN_RANK_ATTEMPT_DISPOSITION_v1.json"
     }
   ],
   "usage_limit_events_2026_12_04": [

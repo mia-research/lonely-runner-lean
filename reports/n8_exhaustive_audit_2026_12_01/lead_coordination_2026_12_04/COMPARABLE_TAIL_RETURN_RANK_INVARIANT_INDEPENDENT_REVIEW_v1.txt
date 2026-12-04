@@ -1,0 +1,26 @@
+# Independent review: return-rank invariant attempt v2
+
+Reviewed attempt SHA-256: `1dddeab83e9ce12a6e5e229aa4172fd66846d746404b110ab9dcf83fae12744a`.
+Historical v1 attempt SHA-256: `a17011f9eeeee87ebf975833b52ff14a33364ad8b8970a0c16b9e02c8049fdfd`.
+
+## Source and local rank claim
+
+The v2 source correction is right: `retained_with_budget` is in `ClaudeTailAfterXFastReturnDec4CoreV1.lean:139–146`; `selected_step_retains2/3` are at 150–223. The related but separate `retained_through_step` is in `ClaudeTailNativeRecaptureMapDec4CoreV1.lean:136–143`.
+
+The exact local statement `TailNewReaderInteractionV3.slow_return_requires_fresh_slower` at lines 53–62 does yield `8*f<3*c` and `¬InWay f C`, conditional on its listed phase/activation data and its actual `IsMove` premise `C→O_b(C)` at line 57. Therefore `f<c`; for monotone sorted coordinates, the first-index rank satisfies `rank(f)<rank(c)`, including tied coordinates. The conclusion only says f is clear at the one earlier state C; it does not mean the value was globally unused. No automatic accumulated rank decrease across later returns follows.
+
+The full existing setter words are Q80 `80,7,18,80,5,4,7,3,80,5,7,18,80` and E3 `136,7,6,5,4,7,26`. Neither contains an adjacent ABA triple. Thus the paid local lemma does not directly cover their nonlocal recaptures, and the examples cannot establish that arbitrary noBand histories factor into those adjacent blocks. They also do not refute such a proposed invariant: both are finite traces outside noBand.
+
+## Exact example scope
+
+Q80's table records the 80 return after setters 7 and 18; at `R=113/80`, phase 113/8 is clear, and after the actual 5-opening to `R=9/5`, 80's phase is 18 and active (Q80 v4 lines 15–21). The terminal `R=289/80` is clear for every reading and lies in `[1,7]` (lines 37–39), so noBand fails. The comparison `5<80` is consistent with a lower-rank direction but is not an adjacent ABA instantiation.
+
+E3's endpoint `R=5/2` is clear for all listed readings, including exact clear boundaries for 6 and 26 (E3 v3 lines 26–28); it lies in `[1,7]`, so noBand fails. Reading 26 is clear at `R=9/4` (phase `117/16`) and active/selected for the first time at `R=17/7` (phase `221/28`, distance `3/28`; lines 20–26). This is not a processed-reader return. The genuine processed return is reading 7: its own opening at `R=9/7` gives phase `9/8`; after setters 6,5,4 it is active at `R=9/4` with phase `63/32`. Its phase at `R=9/5` is `63/40`; the actual 4-step advances it by `63/160`, beyond the remaining clear margin `3/10`. This return is nonlocal (`7,6,5,4,7`), not adjacent ABA. `7<26` is consistent with lower-rank ordering but is not evidence that the local return lemma applies to that 26 event.
+
+Both tuples meet pin/order and all seven numerical guards but fail noBand at the stated clear endpoints. They are not residual counterexamples and cannot refute the whole-rank mechanism.
+
+## Grade and next target
+
+The candidate is **not proved**; the exact unresolved maintenance point is accurately identified after correcting the source citation. `retained_with_budget` requires a cumulative phase slack `G+ρ/4≤3/4` from a specified own-phase anchor; it does not reset at each one-state clearance. The cited examples show why unconditional clearance cannot simply be carried across arbitrary actual steps, but do not refute a rank mechanism in the noBand family. The response's “no theorem from the seven guards” should be read as “no supplied derivation here establishes that running-sum bound,” not as logical nonimplication or an exhaustive rejection of every paid law.
+
+For this proposed rank route, a useful next target is a whole-history nonlocal-return/phase-maintenance bridge: show how actual histories produce the exact return data or another rank-paying block, control reuse of locally fresh readings, and maintain the cumulative phase premise. That is a method-specific research target, not an added owner-theorem obligation. The actual owner goal remains an arbitrary-time `LonelyAt` witness for the full pin/order/noBand/guarded family, or valid full-domain emptiness. No new prefix theorem, proof credit, witness, or tail completion follows here.

@@ -1,0 +1,22 @@
+Rules: 1,7,8,9,13,17,18,22.
+
+# One proposed whole-trajectory invariant and the failed maintenance step
+
+**Candidate invariant (not proved):** assign each reading its first sorted index, `rank(d)=min{i | g i=d}`. In the exact repeated-first local return word
+
+`B=O_b(T), C=O_c(B), D=O_b(C), E=O_f(D)`,
+
+if `c` returns in-way at E, the checked `TailNewReaderInteractionV3.slow_return_requires_fresh_slower` gives `8f<3c` and `¬InWay f C`; hence `f<c` and `rank(f)<rank(c)` (strictness handles tied coordinates). The lemma itself does **not** assert D→E is the actual selected edge; its actual-word wrapper separately requires that `IsMove` premise. Conditional on that edge, this is a strict rank charge for this particular return episode. It is not yet a global descent: “fresh” here means clear at C, not globally unused, and the theorem does not establish non-reuse of f or that every later return decomposes into these adjacent ABA blocks.
+
+**Exact attempted extension and obstruction:** `ClaudeTailAfterXFastReturnDec4CoreV1.retained_with_budget` carries a reader s from its own phase `s*A₀=K+1/8` through an actual selected step A→B only with cumulative slack
+
+`G = s*(A-A₀)`, `G + ρ/4 ≤ 3/4`, `s≤ρ*q`, and `q*(B-A)<1/4`.
+
+At the next step, the available derivation updates `G` by adding the actual intervening phase travel; the paid lemma does not reset `A₀` merely because s was clear at one prior state. No theorem from the seven fixed-coordinate guards bounds this running sum for arbitrary actual selector words. Moreover the paid return lemma requires the exact b,c,b,f history and `3c<b`; `selected_step_retains2/3` also require supplied own phases and cumulative-slack hypotheses. The noBand premise says only that no point in the two specified windows clears every reader; it does not furnish those histories, reset phases, or bound G. Thus the local rank decrease does not establish that every prolonged nonlonely orbit factors into finitely many such decreases. This is the precise missing implication; I do not infer a deadline, uniform budget, or eventual descent.
+
+**Exact whole-word comparison:** Both recorded tuples satisfy pin/order and all seven numeric guards, but both fail noBand. Their full setter words contain no adjacent `b,c,b` block, so they do not instantiate the paid ABA-return lemma and do not refute a claim that an infinite actual noBand history must eventually contain such a block.
+
+- Q80, `g=(1,3,4,5,7,18,80)`: the saved setter word is `80,7,18,80,5,4,7,3,80,5,7,18,80`, ending clear at `R=289/80`. At `R=113/80`, reading 80 has phase `80R/8=113/8`, a closed-clear boundary; the actual next step is the 5-opening to `R=9/5`, where its phase is 18 (in-way). Its phase travel is `18−113/8=31/8`, so clearance is not monotone. This is only a countercheck to unconditional all-clear protection; the band-clear endpoint `289/80∈[1,7]` excludes it from noBand.
+- E3, `g=(1,4,5,6,7,26,136)`: setter word `136,7,6,5,4,7,26` ends clear at `R=5/2`. Reading 26 is clear at `R=9/4`, phase `117/16`, but is active and selected at `R=17/7`, phase `221/28` (distance `3/28<1/8`). The intervening actual 7-step advances its phase by `65/112`; this crosses its available clear-phase margin, after the lower trigger `7<26`. This is only a countercheck to unconditional all-clear protection. Again `R=5/2` violates noBand.
+
+Sources: checked V49 closure includes the cited paid modules; exact local signatures are in `TailNewReaderInteractionV3.lean:53–71`, `ClaudeTailNativeRecaptureMapDec4CoreV1.lean:136–143` (`retained_through_step`) and `ClaudeTailAfterXFastReturnDec4CoreV1.lean:139–226` (`retained_with_budget`, `selected_step_retains2/3`). The two exact words and phases are source-recorded in `Q80_NATIVE_MECHANISM_v4.txt` and `E3_P26_Q136_NATIVE_MECHANISM_v3.txt`; independent review `COMPARABLE_GUARD_FORCING_OPUS_MATH_REVIEW_v1.txt` confirms their clear endpoints and warns that local retention cannot be promoted across intervening moves. The useful structural gap is now precise: derive an all-return bridge that (i) tracks exact cumulative phase across nonlocal returns, (ii) proves when/how an arbitrary history yields an adjacent ABA block, and (iii) controls reuse of locally fresh readings. The source words do not refute that bridge on the noBand family. This attempt yields no family-wide witness or in-domain counterexample.
