@@ -1,0 +1,8 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 15 | "lines: 30088 | largest baseline speed over all records: 16.0 | largest baseline reading: 15.0" | decimals stated as fact. The clause requires exact Fractions or "undecided".
+- Rule 13 | "The saved cascade data and the band pipeline reach readings of 49 to 51. The comparable tail lives above 51, and the record searched holds no cascade run there." | a claim about what the record holds with no search shown. Earlier in the draft this rests on the worker's report and is marked [OWED]; here it is stated as fact.
+- Rule 13 | "it cannot be taken from existing data" | a claim about the whole record. It rests on the worker's search, and no search is shown.
+- Rule 13 | "The record forbids new runs only through the wind-down constraint of 2026-12-04 and the Codex goal text" | a claim about the whole record with no search shown.
+Existence step named: n/a (no existence claim)

@@ -1,0 +1,7 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 22 | "The reviewer also confirmed that the four rows where codex's evaluator disagrees with my runner are my runner's errors." | rows that disagree are mentioned without (i) the feature that sets them apart or (iii) same or different mechanism, each with a named script or derivation, and they are not marked "not understood"
+- Rule 22 | "Allow one bounded cascade study of the regime above 51, in exact rationals." | proposes a new run while the item above is open
+
+Existence step named: n/a (no existence claim)

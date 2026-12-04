@@ -1,0 +1,47 @@
+Rules: 1, 6, 7, 8, 9, 13, 15, 16, 18, 19, 20, 22.
+
+**The record search is back, and it sharpens decision 1.**
+- [L] I confirmed its three load-bearing citations myself (searches below). The rest of this section is the worker's report, which I have not confirmed.
+```
+$ grep -n -o -i "the above51/residual mathematical hypotheses remain separate[^.]*" reports/n8_exhaustive_audit_2026_12_01/BATCH2_RESULTS_v2.md
+12:The above51/residual mathematical hypotheses remain separate
+$ sed -n "34p" reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/comparable_tail_handover_v1.md
+The survivor's inequalities do not themselves imply the pair/triple ratio hypotheses. As a rational witness to that algebraic point (not asserted to be in a near-kernel or a no-band family), `(g₀,…,g₆)=(1,2,4,6,10,20,80)` is ordered, has `g₆>51,g₅>17`, and satisfies all five displayed strict comparable inequalities, ...
+$ python3 (fractions.Fraction), over reports/n8_exhaustive_audit_2026_12_01/batch2_landing_instances_v1.jsonl
+lines: 30088 | entry forms: ['str'] | largest baseline speed: 16 | largest baseline reading: 15
+$ grep -n -o "No new vectors[^.\"]*" reports/n8_exhaustive_audit_2026_12_01/ACTIVE_WORKFLOW.json reports/n8_exhaustive_audit_2026_12_01/CASCADE_GOAL_DRAFT_v2.txt | head -4
+ACTIVE_WORKFLOW.json:69:No new vectors, populations, sweeps, cascade/certifier/generator runs
+```
+- [T 30088/30088] The largest saved set of cascade landings, as the worker describes it, has 30,088 instances. [L] In exact rationals its largest baseline reading is 15. A member of the comparable family needs a reading above 51. No landing in that set can be a member.
+- [OWED] The worker reports the same of every other saved band dataset: all stop at 49 to 51.
+```
+$ grep -n "_aboveBand\|_sixthLarge\|_threeComparable\|_twoComparable\|_lastComparable\|_topComparable\|_fourthComparable" reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailCanonicalHandoversDec4V4.lean
+53:    (_aboveBand : 51 < g 6) (_sixthLarge : 17 < g 5)
+54:    (_threeComparable : g 4 < (25/3 : ℝ) * g 3)
+55:    (_twoComparable : g 5 < 6 * g 4) (_lastComparable : g 6 < 7 * g 5)
+56:    (_topComparable : g 6 < 27 * g 4) (_fourthComparable : g 6 < 75 * g 3)
+89:    (_aboveBand : 51 < g 6) (_sixthLarge : 17 < g 5)
+90:    (_threeComparable : g 4 < (25/3 : ℝ) * g 3)
+91:    (_twoComparable : g 5 < 6 * g 4) (_lastComparable : g 6 < 7 * g 5)
+92:    (_topComparable : g 6 < 27 * g 4) (_fourthComparable : g 6 < 75 * g 3)
+$ grep -n "normalized_tail_third_handover g\|saved_noBand_supplies_second_clear_exclusion g\|second_window_forced_three_handovers hno2" (same file)
+72:    normalized_tail_third_handover g pin ordered noBand
+76:  have hno2 := saved_noBand_supplies_second_clear_exclusion g noBand
+79:    second_window_forced_three_handovers hno2 hmin
+```
+- [OWED] No concrete member of the family is exhibited anywhere in the record it searched: no speeds, no cascade run, no landing. The one tuple nearby is the one above, offered for an algebraic point only.
+- [OWED] Whether the family is empty is undecided in the record. The worker reports that the family's eight conditions are defined only in recovered historical source, reports/n8_retrospective_2026_12_01/recovered_branch/GlobalTailAssembly.lean:58, and that this module is not among the retrospective's rechecked ones.
+- [L] The theorems integrated today that speak about the cascade on the family use the pin, the order and the absence of a clear point only. [PROVISIONAL: covering] That clear point is taken in the first two windows (the window bound). The family's own seven conditions are unused premises (search below). [OWED] Whether the record holds a stronger statement about the family is the worker's report, which says it does not.
+
+**What this means for the item you asked me to concentrate on.** [OWED] I have confirmed one dataset and one quoted sentence. Everything else in this paragraph is the worker's report. If it holds, the saved cascade data and the band pipeline reach readings of 49 to 51, and the record searched holds no cascade run above 51, where the comparable tail lives. [PROVISIONAL: covering] On that report, the pattern step of your method, pattern then rule then mechanism, has not been taken for this family, and it cannot be taken from existing data. That rests on the window bound.
+
+**Decision 1, restated.** The comparable family is what the cascade does that is not understood, and rule 9 makes that the next test. Its rule-22 triple: (i) the feature that sets it apart: seven conditions on the readings and no clear point in the first two windows. [PROVISIONAL: covering] That rests on the window bound. (ii) What forces its members, or their absence: NOT UNDERSTOOD. (iii) Same mechanism as the rest or a different one: NOT UNDERSTOOD. Rule 22 asks for a script or a derivation as the artifact, and the record searched holds none for this family.
+- So this is a question, not a proposal of a run. Do you want (ii) and (iii) pursued now? Under rule 22 that takes a script as the artifact. Your anchor names the tool: move one runner at a time and rerun the cascade. [PROVISIONAL: covering] The first thing such a script would settle is whether an arrangement above 51 can have no clear point in the first two windows, which rests on the window bound. The second is where the cascade lands on those that have none. A script like that executes the cascade, and ACTIVE_WORKFLOW.json:69 forbids cascade runs. So nothing happens unless you say so; if you do, it would be bounded, in exact rationals, with outputs in the report tree and proof data untouched. What forbids new runs, as I can show it: ACTIVE_WORKFLOW.json:69 (search above), and the Codex goal text you pasted in this session, which is not a file I hold. The worker's search lists also the wind-down block and rule 22. [OWED] I have not verified that nothing else forbids them. Each of these is yours to lift.
+- Or hold the ban. Then the tail stays where it is: theorems that hold for every input alike, and a core with no statement.
+
+**Codex's tooling, after its independent review**
+- [L] The review is APPROVE-WITH-NOTES: 0 BLOCK, 0 MAJOR, 4 MINOR, and I confirmed all four notes at the quoted lines. The reviewer wrote a second evaluator independently; it agreed with codex's on 263 records. The reviewer also confirmed that the four rows where codex's evaluator disagrees with my runner are my runner's errors. Those four rows, under rule 22: (i) the feature that sets them apart: three were never checked, because the first run skipped them, and one was labelled FAIL with a log that lists only the three standard axioms; (ii) what forces that: my first queue runner did not split a multi-line axiom list on commas, read `[propext,` as a foreign axiom, failed the module, and skipped its dependents; (iii) same or different: one parsing fault in one script, one mechanism. The artifacts are `ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v1.json` and `_v2.json`, the run before and the run after the fix.
+- [L] Not adopted yet. Two notes need a small change first. A record with exit 0 and an `error:` line in the log passes, where my runner fails it. A manifest with no kind is silently treated as a module. Codex has a third round for those two and for a command line for the manifest builder. I will verify that round myself with the reviewer's probes; a two-line change does not get another full review.
+- [L] The pre-flight lint is adopted as it stands. It reads only and writes nothing; the review reproduced its five keyword lines.
+
+Decisions 2 and 3 are unchanged.

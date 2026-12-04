@@ -1,0 +1,6 @@
+Rules: 1, 6, 7, 8, 9, 13, 15, 16, 18, 19, 20, 22.
+
+**Update**
+- [L] The six-inequalities theorem, by codex, is credited at exact scope and integrated as Common46 (commit `e1e5285c`, on your instruction to commit as we go): kernel exit 0, 1 axiom print within the three standard axioms. The review was APPROVE-WITH-NOTES, and I confirmed both notes against the quoted lines and the source hash. Neither touches correctness: one is a literal 9/8 where the other clauses use T n, equivalent under the entry hypothesis; the other is the worker's "uncompiled" header, which the check record supersedes.
+- [L] The frontier is Common46, published as generation 10 of the run record; the consistency check passes on the first publication.
+- Nothing else is credited. Still running: the record search on whether a comparable arrangement with no clear point in the first two windows is known to exist, and the independent review of codex's tooling. The three decisions of my last reply are unchanged.

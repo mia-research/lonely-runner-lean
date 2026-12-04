@@ -1,0 +1,23 @@
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.
+BRIEF — codex — tooling, round 3: two hardening changes to the verdict evaluator v2, and a command line for the manifest builder — 2026-12-04 v1
+
+First read in full: D/ZCodeWorkerContract2026_12_04_v2.txt. Paths are relative to /Users/trentpalelei/Desktop/Math Ex. D = reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02. R = reports/n8_exhaustive_audit_2026_12_01.
+A tooling task with no mathematics and no Lean proof content. Contract rules 3 and 4 hold: no lean, lake, checker script or language server; no generator or certifier run; nothing written outside your task directory.
+Read-only inputs: your round-2 directory D/zcode_scratch_codex_tools2_2026_12_04/ and its independent review D/ZCodeReviewCodexToolingRound2_2026_12_04_v1.md, which is APPROVE-WITH-NOTES with four MINOR notes. Your task directory, which you create: D/zcode_scratch_codex_tools3_2026_12_04/
+
+The round-2 review, confirmed by the root at the quoted lines. Search run by the root on 2026-12-04:
+```
+$ sed -n "165p;151p" D/zcode_scratch_codex_tools2_2026_12_04/zcode_verdict_eval_2026_12_04_v2.py
+        if 'sorryAx' in text: fails.append('sorryAx anywhere in log')
+        kind = manifest.get('kind', 'module')
+```
+- Note F1. A record with exit code 0, matching hashes and clean prints, whose log contains an `error:` line, returns PASS. The root's own runner treats such a line as FAIL: R/zcode_check_modules_2026_12_04_v1.py, line 21, `ERROR_RE = re.compile(r": error(\([^)]*\))?:")`.
+- Note F4. A manifest without "kind" is silently treated as a module.
+
+DELIVERABLES
+ 1. Evaluator v3, `zcode_verdict_eval_2026_12_04_v3.py`. (a) An `error:` line in the log, in the form the compiler writes it (`: error:` or `: error (identifier):`), is FAIL with its reason, whatever the exit code. (b) A manifest without "kind", or with a kind other than "module" and "common_import", is EVALUATOR_ERROR, never a silent default. Nothing else changes.
+ 2. Fixtures for both, in a v3 fixture set; and the round-1 and round-2 fixtures re-run under v3 with their outputs. Every earlier expectation is unchanged.
+ 3. The manifest builder with a command line documented in its docstring: `--source <file.lean> --output <manifest.json>`, choosing the kind as in round 2; and a sentence in the docstring on what it does with a file that is neither kind cleanly.
+ 4. The replay under v3 over every *.check_v1.json in D, as in round 2. Read-only on D and on R.
+
+FINAL as before: the file list; the tables with expected against actual; anything not delivered marked PARTIAL with what is missing (contract rule 10).

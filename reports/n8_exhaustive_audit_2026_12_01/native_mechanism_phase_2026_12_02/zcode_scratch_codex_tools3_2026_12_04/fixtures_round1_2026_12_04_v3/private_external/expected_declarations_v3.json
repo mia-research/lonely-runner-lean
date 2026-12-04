@@ -1,0 +1,10 @@
+{
+  "declarations": [
+    {
+      "name": "A.p",
+      "private": true,
+      "defining_module": "Other"
+    }
+  ],
+  "kind": "module"
+}

@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-04T08:12:01.175036+00:00",
+  "updated_at_utc": "2026-12-04T08:20:38.900751+00:00",
   "objective": "Advance n8 Actual Remaining Work toward unconditional physical Lean proof through owner AP/grid/native cascade framework",
   "post_compaction_review_2026_12_02": {
     "read_in_full": [
@@ -1548,8 +1548,8 @@
         "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
         "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
       },
-      "next": "Collect the record search and the tooling review at their notifications. Adopt the evaluator only on APPROVE. Put the tail-premise question and the cascade study to the owner; no study before the record search returns.",
-      "state": "targets 1 and 2 and the six anchor inequalities credited; the core has no statement; a question about what the canonical tail premise asks is put to the owner",
+      "next": "Collect codex tooling round 3 at its notification and verify it with the reviewer's probes. Everything else waits on the owner: the tail target, the rule-22 artifact for the comparable family, rule 21, the cap-49 gate.",
+      "state": "targets 1 and 2 and the six anchor inequalities credited; the core has no statement; the family's rule-22 triple has (ii) and (iii) NOT UNDERSTOOD and no artifact; put to the owner",
       "step_2_displacement_question": {
         "worker": "claude",
         "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
@@ -1565,6 +1565,17 @@
         "root_reading": "[PROVISIONAL: covering] TailBelow17 says every disparity set with a reading above 49 times d_min has a lonely instant in the first two windows. For the comparable family, which has none there by definition, it says the family is empty: stronger than an isolation. ACTUAL_REMAINING_WORK_v3.md line 23 adds no fixed time window as a condition of n=8.",
         "owed": "[OWED] codex's reading that the separated results conclude a lonely instant at arbitrary time and not a landing in the first two windows, not verified by root. [OWED] whether a comparable arrangement with no clear point in the first two windows is known to exist: the record search is running.",
         "owner_decision": "which target the tail item has: the canonical premise as it stands (the family must be shown empty), or isolation at arbitrary time (a new terminal theorem in a new file)."
+      },
+      "record_search_2026_12_04": {
+        "file": "native_mechanism_phase_2026_12_02/RECORD_SEARCH_SURVIVOR_EXISTENCE_2026_12_04_v1.md",
+        "state": "delivered; three citations confirmed by root",
+        "consequence": "the record cannot settle whether the comparable family has a member; no saved cascade data reach readings above 51. The pattern step of the owner's method has not been taken for this family."
+      },
+      "rule_22_triple_comparable_family": {
+        "i": "seven conditions on the readings and no clear point in the first two windows [PROVISIONAL: covering]",
+        "ii": "NOT UNDERSTOOD",
+        "iii": "NOT UNDERSTOOD",
+        "artifact": "none in the record searched; it would be a script that executes the cascade, which ACTIVE_WORKFLOW.json:69 forbids"
       }
     },
     "owner_steering_2026_12_04_after_1318_aest": {
@@ -1599,13 +1610,15 @@
       "generation 3 (updater v3, tag common44_w01_fix): the misspelled key dropped, the wind-down block scoped. A corrective fragment built from generation 1 was refused by the generation check while the live record stood at generation 2."
     ],
     "publication_notes_2026_12_04_addendum": [
-      "generation 10 (tag common46): ZCodeTailAnchorWindowDec4V1 credited at exact scope; frontier IntegratedNativeResultsV46, set in the run record and in the ledgers' compatibility field together."
+      "generation 11 (tag record_search): record search and tooling review collected; lint adopted; evaluator v2 held for round 3; the comparable family's rule-22 triple recorded."
     ],
     "commits_2026_12_04": [
       "aed2a367",
       "7c6bcf52",
       "d92b8f75",
-      "a7370540"
+      "a7370540",
+      "247e41ba",
+      "e1e5285c"
     ],
     "integration_v45": {
       "common_import": "IntegratedNativeResultsV45",

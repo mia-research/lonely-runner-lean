@@ -11,7 +11,7 @@
   "execution_handle": "ZCode session sess_72321b82-ec74-4ae8-a910-290085ae2cca",
   "mode": "active; the concentration item only (the comparable tail). Other strands are paused and do not refill without owner direction.",
   "wakeup_mechanism": "Background-task completion notifications in the ZCode root session (subagents, codex exec, claude -p). No scheduler and no periodic automation. Last receipt: codex exec codex_tail_target_v1, rc 0, 2026-12-04T03:20:39Z.",
-  "last_runtime_observation": "2026-12-04 about 18:40 AEST: ZCodeTailAnchorWindowDec4V1 review APPROVE-WITH-NOTES confirmed; IntegratedNativeResultsV46 kernel PASS (exit 0, 1 axiom print).",
+  "last_runtime_observation": "2026-12-04 about 19:05 AEST: record search and tooling review collected; lint adopted; codex tooling round 3 launched; no completion receipt yet.",
   "frontier": {
     "common_import": "IntegratedNativeResultsV46",
     "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV46.check_v1.json",
@@ -31,8 +31,8 @@
       "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
       "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
     },
-    "next": "Collect the record search and the tooling review at their notifications. Adopt the evaluator only on APPROVE. Put the tail-premise question and the cascade study to the owner; no study before the record search returns.",
-    "state": "targets 1 and 2 and the six anchor inequalities credited; the core has no statement; a question about what the canonical tail premise asks is put to the owner",
+    "next": "Collect codex tooling round 3 at its notification and verify it with the reviewer's probes. Everything else waits on the owner: the tail target, the rule-22 artifact for the comparable family, rule 21, the cap-49 gate.",
+    "state": "targets 1 and 2 and the six anchor inequalities credited; the core has no statement; the family's rule-22 triple has (ii) and (iii) NOT UNDERSTOOD and no artifact; put to the owner",
     "step_2_displacement_question": {
       "worker": "claude",
       "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
@@ -48,11 +48,21 @@
       "root_reading": "[PROVISIONAL: covering] TailBelow17 says every disparity set with a reading above 49 times d_min has a lonely instant in the first two windows. For the comparable family, which has none there by definition, it says the family is empty: stronger than an isolation. ACTUAL_REMAINING_WORK_v3.md line 23 adds no fixed time window as a condition of n=8.",
       "owed": "[OWED] codex's reading that the separated results conclude a lonely instant at arbitrary time and not a landing in the first two windows, not verified by root. [OWED] whether a comparable arrangement with no clear point in the first two windows is known to exist: the record search is running.",
       "owner_decision": "which target the tail item has: the canonical premise as it stands (the family must be shown empty), or isolation at arbitrary time (a new terminal theorem in a new file)."
+    },
+    "record_search_2026_12_04": {
+      "file": "native_mechanism_phase_2026_12_02/RECORD_SEARCH_SURVIVOR_EXISTENCE_2026_12_04_v1.md",
+      "state": "delivered; three citations confirmed by root",
+      "consequence": "the record cannot settle whether the comparable family has a member; no saved cascade data reach readings above 51. The pattern step of the owner's method has not been taken for this family."
+    },
+    "rule_22_triple_comparable_family": {
+      "i": "seven conditions on the readings and no clear point in the first two windows [PROVISIONAL: covering]",
+      "ii": "NOT UNDERSTOOD",
+      "iii": "NOT UNDERSTOOD",
+      "artifact": "none in the record searched; it would be a script that executes the cascade, which ACTIVE_WORKFLOW.json:69 forbids"
     }
   },
   "running_run_ids": [
-    "record_search_survivor",
-    "review_codex_tooling2"
+    "codex_tools3_v1"
   ],
   "ready_packet_ids": [],
   "paused": [
@@ -65,9 +75,10 @@
     "OWED: Claude rules-auditor re-check of owner reports v5, v6, v7 and of two substitute-audited briefs. Owner reports v8, v11, v13 audited by the Claude agent; the open item is rule 21 on the run sheet, put to the owner."
   ],
   "owner_decisions_pending": [
-    "the tail: (a) which target, the canonical premise TailBelow17 as it stands or isolation at arbitrary time; (b) whether a bounded exact-rational cascade study of the comparable family is allowed, after the record search; [PROVISIONAL: covering] both rest on the window bound",
-    "rule 21: whether the run record and the generated run sheet stay (adopted from the Codex audit before a ruling; snapshots can restore the two ledgers)",
-    "cap-49 gate: whether to run checkRoots 49 42 = true by native_decide (a certifier run; the theorem would depend on Lean.ofReduceBool)"
+    "the comparable family (rule 22, (ii) and (iii) NOT UNDERSTOOD): whether to pursue them now with a script that executes the cascade, which ACTIVE_WORKFLOW.json:69 forbids; bounded, exact rationals, outputs in the report tree",
+    "the tail target: the canonical premise TailBelow17 as it stands, or isolation at arbitrary time",
+    "rule 21: whether the run record and the generated run sheet stay",
+    "cap-49 gate: whether to run checkRoots 49 42 = true by native_decide"
   ],
   "worker_availability": {
     "claude": "available again; first audit answer at 13:41 AEST on 2026-12-04; one worker run launched (claude_tail_forcing_v1)",
@@ -80,9 +91,9 @@
       "state": "paused; wound down 2026-12-04. Its record: COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt and the historical_runs blocks of the two ledgers. Not actionable."
     }
   ],
-  "generation": 10,
-  "published_at_utc": "2026-12-04T08:12:01.175036+00:00",
-  "published_by_tag": "common46",
+  "generation": 11,
+  "published_at_utc": "2026-12-04T08:20:38.900751+00:00",
+  "published_by_tag": "record_search",
   "generation_history": [
     {
       "generation": 1,
@@ -133,24 +144,21 @@
       "generation": 10,
       "at_utc": "2026-12-04T08:12:01.175036+00:00",
       "tag": "common46"
+    },
+    {
+      "generation": 11,
+      "at_utc": "2026-12-04T08:20:38.900751+00:00",
+      "tag": "record_search"
     }
   ],
   "running_runs": [
     {
-      "id": "record_search_survivor",
-      "provider": "ZCode Agent subagent, read-only",
-      "brief": "native_mechanism_phase_2026_12_02/ZCodeBriefRecordSearchSurvivor2026_12_04_v1.txt",
-      "output": "native_mechanism_phase_2026_12_02/RECORD_SEARCH_SURVIVOR_EXISTENCE_2026_12_04_v1.md",
-      "deliverable": "is a comparable arrangement with no clear point in the first two windows known to exist, per the existing record",
-      "antecedent_discharged": "the reuse lookup before any study of the comparable family is proposed"
-    },
-    {
-      "id": "review_codex_tooling2",
-      "provider": "ZCode Agent subagent, fresh context",
-      "brief": "native_mechanism_phase_2026_12_02/ZCodeBriefReviewCodexToolingRound2_2026_12_04_v1.txt",
-      "output": "native_mechanism_phase_2026_12_02/ZCodeReviewCodexToolingRound2_2026_12_04_v1.md",
-      "deliverable": "independent review of the verdict evaluator v2, manifest builder, pre-flight lint and consistency fixture runner v2",
-      "antecedent_discharged": "none; the gate before the evaluator replaces the short-name runner's verdicts"
+      "id": "codex_tools3_v1",
+      "provider": "codex exec",
+      "brief": "native_mechanism_phase_2026_12_02/ZCodeBriefCodexToolingRound3_2026_12_04_v1.txt",
+      "task_dir": "native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools3_2026_12_04",
+      "deliverable": "evaluator v3 (an error line at exit 0 is FAIL; a manifest without a kind is EVALUATOR_ERROR), fixtures, manifest builder command line, replay",
+      "antecedent_discharged": "acceptance verdicts read the same way every time; none mathematical"
     }
   ],
   "schema_notes": [
@@ -207,6 +215,20 @@
       "delivered": "ZCodeReviewAnchorWindowV1_2026_12_04_v1.md",
       "verdict": "APPROVE-WITH-NOTES, 0 BLOCK, 0 MAJOR, 2 MINOR",
       "root_disposition": "both notes confirmed against quoted lines and the source hash; module credited at exact scope in IntegratedNativeResultsV46"
+    },
+    {
+      "id": "record_search_survivor",
+      "receipt": "ZCode subagent, finished about 18:50 AEST",
+      "delivered": "native_mechanism_phase_2026_12_02/RECORD_SEARCH_SURVIVOR_EXISTENCE_2026_12_04_v1.md",
+      "result": "No concrete member of the comparable family is exhibited in the record searched (NOT FOUND). Whether the family is empty is undecided. The largest saved landing set cannot contain a member. The family's conditions are defined only in recovered historical source, reports/n8_retrospective_2026_12_01/recovered_branch/GlobalTailAssembly.lean:58, which the worker reports as not rechecked. New cascade runs are forbidden by ACTIVE_WORKFLOW.json:69, the Codex goal text, the wind-down block and rule 22; nothing permits them.",
+      "root_confirmation": "three citations confirmed: BATCH2_RESULTS_v2.md:12 ('The above51/residual mathematical hypotheses remain separate'); comparable_tail_handover_v1.md:34 (the tuple (1,2,4,6,10,20,80) is 'not asserted to be in a near-kernel or a no-band family'); batch2_landing_instances_v1.jsonl has 30,088 lines and largest baseline reading 15, in exact rationals. The rest is the worker's report, unconfirmed."
+    },
+    {
+      "id": "review_codex_tooling2",
+      "receipt": "ZCode subagent, finished about 18:55 AEST",
+      "delivered": "native_mechanism_phase_2026_12_02/ZCodeReviewCodexToolingRound2_2026_12_04_v1.md",
+      "verdict": "APPROVE-WITH-NOTES, 0 BLOCK, 0 MAJOR, 4 MINOR",
+      "root_disposition": "all four notes confirmed at the quoted lines. The lint is adopted as it stands (copy at the record root, same hash). The evaluator v2 and the manifest builder are not adopted: F1 (an error line at exit 0 passes) and F4 (a manifest without a kind is silently a module) go to codex round 3; the root verifies that round with the reviewer's probes."
     }
   ],
   "usage_limit_events_2026_12_04": [
@@ -218,5 +240,17 @@
       "when": "about 13:55 AEST",
       "effect": "root session stopped after writing two briefs; nothing lost; resumed 17:45 AEST"
     }
-  ]
+  ],
+  "adopted_tooling": {
+    "zcode_preflight_lint_2026_12_04_v1.py": {
+      "sha256": "bfab268a31d3dfbde4181516ee5b4f9559c3f5e4bf35a41a7c799f5cc81c6255",
+      "source": "native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/zcode_preflight_lint_2026_12_04_v1.py",
+      "review": "native_mechanism_phase_2026_12_02/ZCodeReviewCodexToolingRound2_2026_12_04_v1.md",
+      "use": "run over every new Lean source before the canonical checker; it reads only"
+    },
+    "not_adopted": [
+      "zcode_verdict_eval_2026_12_04_v2.py (F1, F4)",
+      "manifest_builder_2026_12_04_v4.py (command line owed)"
+    ]
+  }
 }

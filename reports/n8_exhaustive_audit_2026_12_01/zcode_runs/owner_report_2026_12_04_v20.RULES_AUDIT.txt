@@ -1,0 +1,6 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 13 | "[L] The strongest statements about the cascade on the family are the theorems integrated today." | A claim about what exists in Lean ("strongest" means no stronger statement exists in the library), with no search shown
+
+Existence step named: n/a (no existence claim)

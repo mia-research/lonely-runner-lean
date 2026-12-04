@@ -1,0 +1,10 @@
+{
+  "kind": "other",
+  "declarations": [
+    {
+      "name": "Imported.p",
+      "private": false,
+      "source_module": "ImportedModule"
+    }
+  ]
+}

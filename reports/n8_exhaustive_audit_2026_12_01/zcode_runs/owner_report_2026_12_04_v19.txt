@@ -1,0 +1,25 @@
+Rules: 1, 6, 7, 8, 9, 13, 15, 16, 18, 19, 20, 22.
+
+**The record search is back, and it sharpens decision 1.**
+- [L] I confirmed its three load-bearing citations myself (searches below). The rest of this section is the worker's report, which I have not confirmed.
+```
+$ grep -n -o -i "the above51/residual mathematical hypotheses remain separate[^.]*" reports/n8_exhaustive_audit_2026_12_01/BATCH2_RESULTS_v2.md
+12:The above51/residual mathematical hypotheses remain separate
+$ sed -n "34p" reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/comparable_tail_handover_v1.md
+The survivor's inequalities do not themselves imply the pair/triple ratio hypotheses. As a rational witness to that algebraic point (not asserted to be in a near-kernel or a no-band family), `(g₀,…,g₆)=(1,2,4,6,10,20,80)` is ordered, has `g₆>51,g₅>17`, and satisfies all five displayed strict comparable inequalities, ...
+$ python3, over reports/n8_exhaustive_audit_2026_12_01/batch2_landing_instances_v1.jsonl
+lines: 30088 | largest baseline speed over all records: 16.0 | largest baseline reading: 15.0
+```
+- [T 30088/30088] The largest saved set of cascade landings has 30,088 instances and largest baseline reading 15. A member of the comparable family needs a reading above 51. No saved landing in it can be a member.
+- [OWED] The worker reports the same of every other saved band dataset: all stop at 49 to 51.
+- [OWED] No concrete member of the family is exhibited anywhere in the record it searched: no speeds, no cascade run, no landing. The one tuple nearby is the one above, offered for an algebraic point only.
+- [OWED] Whether the family is empty is undecided in the record. The worker reports that the family's eight conditions are defined only in recovered historical source, reports/n8_retrospective_2026_12_01/recovered_branch/GlobalTailAssembly.lean:58, and that this module is not among the retrospective's rechecked ones.
+- [L] The strongest statements about the cascade on the family are the theorems integrated today. They use the pin, the order and the absence of a clear point only. [PROVISIONAL: covering] That clear point is taken in the first two windows (the window bound). The family's own seven conditions are unused premises.
+
+**What this means for the item you asked me to concentrate on.** [PROVISIONAL: covering] It rests on the window bound. The saved cascade data and the band pipeline reach readings of 49 to 51. The comparable tail lives above 51, and the record searched holds no cascade run there. The pattern step of your method, pattern then rule then mechanism, has not been taken for this family, and it cannot be taken from existing data.
+
+**Decision 1, restated**
+- Allow one bounded cascade study of the regime above 51, in exact rationals. Its first question: does any arrangement there have no clear point in the first two windows. [PROVISIONAL: covering] That question rests on the window bound. Its second: where the cascade lands on those that have none. Outputs in the report tree; proof data untouched. The record forbids new runs only through the wind-down constraint of 2026-12-04 and the Codex goal text, and both are yours to lift.
+- Or hold the ban. Then the tail stays where it is: theorems that hold for every input alike, and a core with no statement.
+
+Decisions 2 and 3 are unchanged.

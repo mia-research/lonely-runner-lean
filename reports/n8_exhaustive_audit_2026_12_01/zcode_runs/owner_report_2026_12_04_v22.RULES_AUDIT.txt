@@ -1,0 +1,8 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 22 | "So the request is for that artifact: one bounded cascade study of the regime above 51, in exact rationals." | proposes a new run while an item is open: the comparable family is marked "(ii) What forces its members, or their absence: NOT UNDERSTOOD. (iii) Same mechanism as the rest or a different one: NOT UNDERSTOOD."
+- Rule 13 | "[L] The theorems integrated today that speak about the cascade on the family use the pin, the order and the absence of a clear point only." | claim about what is in the Lean files with no search shown (none of the four searches shown covers `ZCodeTailCanonicalHandoversDec4V4.lean`)
+- Rule 13 | "The family's own seven conditions are unused premises (`ZCodeTailCanonicalHandoversDec4V4.lean:53` to `56`, hypotheses named with a leading underscore)." | claim about what is in the Lean files with no search shown
+
+Existence step named: n/a (no existence claim)

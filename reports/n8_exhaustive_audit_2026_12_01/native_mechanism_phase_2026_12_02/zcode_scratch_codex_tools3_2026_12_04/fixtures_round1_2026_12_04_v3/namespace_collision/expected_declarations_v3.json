@@ -1,0 +1,11 @@
+{
+  "declarations": [
+    {
+      "name": "A.p"
+    },
+    {
+      "name": "B.p"
+    }
+  ],
+  "kind": "module"
+}

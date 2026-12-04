@@ -1,0 +1,57 @@
+[
+  {
+    "case": "plain_error_exit0",
+    "expected": "FAIL",
+    "reason_contains": "compiler error diagnostic"
+  },
+  {
+    "case": "spaced_identifier_exit0",
+    "expected": "FAIL",
+    "reason_contains": "compiler error diagnostic"
+  },
+  {
+    "case": "compact_identifier_exit0",
+    "expected": "FAIL",
+    "reason_contains": "compiler error diagnostic"
+  },
+  {
+    "case": "plain_error_exit7",
+    "expected": "FAIL",
+    "reason_contains": "compiler error diagnostic"
+  },
+  {
+    "case": "warning_control",
+    "expected": "PASS",
+    "reason_contains": null
+  },
+  {
+    "case": "prose_control",
+    "expected": "PASS",
+    "reason_contains": null
+  },
+  {
+    "case": "missing_kind",
+    "expected": "EVALUATOR_ERROR",
+    "reason_contains": "manifest kind"
+  },
+  {
+    "case": "unknown_kind",
+    "expected": "EVALUATOR_ERROR",
+    "reason_contains": "manifest kind"
+  },
+  {
+    "case": "null_kind",
+    "expected": "EVALUATOR_ERROR",
+    "reason_contains": "manifest kind"
+  },
+  {
+    "case": "list_kind",
+    "expected": "EVALUATOR_ERROR",
+    "reason_contains": "manifest kind"
+  },
+  {
+    "case": "object_kind",
+    "expected": "EVALUATOR_ERROR",
+    "reason_contains": "manifest kind"
+  }
+]

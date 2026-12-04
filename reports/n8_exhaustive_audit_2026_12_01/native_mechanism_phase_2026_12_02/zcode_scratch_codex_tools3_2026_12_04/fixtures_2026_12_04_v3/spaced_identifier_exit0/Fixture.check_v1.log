@@ -1,0 +1,11 @@
+'Forms.t' does not depend on any axioms
+'Forms.l' does not depend on any axioms
+'Forms.d' does not depend on any axioms
+'Forms.nd' does not depend on any axioms
+'Forms.a' does not depend on any axioms
+'Forms.named' does not depend on any axioms
+'_private.Fixture.0.Forms.pd' does not depend on any axioms
+'_private.Fixture.0.Forms.pa' does not depend on any axioms
+'_private.Fixture.0.Forms.pi' does not depend on any axioms
+
+Fixture.lean:1:1: error (lean.unknownIdentifier): unknown identifier

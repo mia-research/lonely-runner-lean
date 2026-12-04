@@ -1,0 +1,41 @@
+{
+  "kind": null,
+  "declarations": [
+    {
+      "name": "Forms.t",
+      "private": false
+    },
+    {
+      "name": "Forms.l",
+      "private": false
+    },
+    {
+      "name": "Forms.d",
+      "private": false
+    },
+    {
+      "name": "Forms.nd",
+      "private": false
+    },
+    {
+      "name": "Forms.a",
+      "private": false
+    },
+    {
+      "name": "Forms.named",
+      "private": false
+    },
+    {
+      "name": "Forms.pd",
+      "private": true
+    },
+    {
+      "name": "Forms.pa",
+      "private": true
+    },
+    {
+      "name": "Forms.pi",
+      "private": true
+    }
+  ]
+}
