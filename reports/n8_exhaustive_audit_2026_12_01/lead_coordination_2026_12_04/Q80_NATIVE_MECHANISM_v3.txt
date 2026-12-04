@@ -1,0 +1,47 @@
+Rules: 1, 8, 9, 13, 15, 18, 22.
+
+[OBS] Framework objective: explain why admissible changes force displacement of the AP/grid isolation; ARW item 1 (tail displacement mechanism/applicability), not programme completion. This v2 corrects v1's opening distinction; v1 is preserved. The source record is A_cascades_v1.jsonl row index 221847, selected group `smallest_200`, with g=(1,3,4,5,7,18,80). `named_tuple_v1.json` is a different tuple (1,2,4,6,10,20,80).
+
+[OBS] Provenance: verifier_v3.py was run on the existing study directory only; it recomputed the already-recorded exact steps and bound the selected trace to its matching tuple. It passed all 589 selected A traces/1,107 recorded instants. This packet retains the machine receipt at verifier_repair_v3/run_v3/verifier_v3_results.json; it does not rerun a population or propose a new cascade. The checker checks the minimum clear point, not the full clear-set component data. Record validity is not proof acceptance.
+
+[P] Correct opening distinction in R=8t coordinates. For active d at R, the actual next-opening phase is
+H_d(R)=(8 ceil(dR/8 - 1/8)+1)/d,
+with strict activity `dist(dR/8,Z)<1/8`. Only active readers enter the cascade maximum. H_d(R)>R is not an activity test for all readers: a clear reader may have a later future opening. For all-reader comparison the labelled opening is
+L_d(R)=(8 ceil(dR/8 - 7/8)+1)/d;
+this is the native label opening and is ≤R when d is clear. On active readers L=H, so either expression gives the same opening; on clear readers L≤R while the actual future next opening may be later, and clear readers are omitted from the max. The next phase is the maximum of R and H_d(R) over active d; every active reader attaining the maximum is a setter.
+
+[OBS] Exact q=80 edge table. Each listed opening is H_d(R); unlisted readers are clear. The unique maximum is the named setter except where explicitly noted; exact equality between competing maxima would retain all tied setters.
+
+current R | active readers: (d -> H_d) | max / next R
+1 | 80 -> 81/80 | 81/80, setter 80
+81/80 | 7 -> 9/7 | 9/7, setter 7
+9/7 | 18 -> 25/18 | 25/18, setter 18
+25/18 | 80 -> 113/80 | 113/80, setter 80
+113/80 | 5 -> 9/5 | 9/5, setter 5
+9/5 | 4 -> 9/4; 18 -> 11/6; 80 -> 29/16 | 9/4, setter 4 only
+9/4 | 7 -> 17/7; 18 -> 41/18 | 17/7, setter 7 only
+17/7 | 3 -> 3 | 3, setter 3
+3 | 80 -> 241/80 | 241/80, setter 80
+241/80 | 5 -> 17/5 | 17/5, setter 5
+17/5 | 7 -> 25/7; 80 -> 273/80 | 25/7, setter 7 only
+25/7 | 18 -> 65/18 | 65/18, setter 18
+65/18 | 80 -> 289/80 | 289/80, setter 80
+
+Thus the record has thirteen moves, with terminal phase 289/80. At R=9/5 the q reader is active but loses to d=4; at 17/5 q is active but loses to d=7. These are not q handoffs.
+
+[P] Exact maximal open q-interval containing 80 on which this same 13-move setter word and the same strict/clear status at every listed state hold is
+1998/25 < q < 5202/65.
+
+Derivation of the binding boundaries: at R=25/18 q must be active to set 113/q, with its phase 25q/144 strictly in (111/8,113/8); this gives 1998/25<q<2034/25. At R=65/18 q must be active to set 289/q, with phase 65q/144 strictly in (287/8,289/8); this gives 5166/65<q<5202/65. Their intersection is the displayed interval. For the intervening q-reader activity, the exact phase cells are: R=1 requires 79<q<81; R=3 requires 239/3<q<241/3; R=17/5 requires 1355/17<q<1365/17; R=9/5 requires 715/9<q<725/9. Each contains the displayed interval. At R=9/7 q must be clear; the exact clear cell is 679/9<q<721/9, which contains the displayed interval. At R=81/q and 113/q q is clear at fixed phases 81/8 and 113/8 respectively, exactly 1/8 from an integer. At R=9/4,17/7,25/7 q is clear throughout (their phases are respectively 9q/32,17q/56,25q/56 and lie in the relevant closed clear bands). These exact conditions verify q's activity/clear status, not only its candidate label.
+
+The active-q openings on the four q-setter states are respectively 81/q, 113/q, 241/q, 289/q: their label indices are 10,14,30,36 across this interval. They outrank the current phase strictly: q<81, q<2034/25, q<241/3, q<5202/65 respectively. At R=9/5 q's active opening is 145/q <9/4; at R=17/5 it is 273/q <25/7. This proves q is not a hidden competing maximum at the two mixed-active rows. At the q-dependent landings, core statuses remain as required throughout the interval. At R=81/q, d=7 alone is active: 567/(8q) lies in (7/8,9/8); the other P phases lie in clear bands, including d=1 with 81/(8q)>1/8. At R=113/q, d=5 alone is active with 565/(8q)∈(7/8,9/8), while the remaining P readings lie in clear bands. At R=241/q, d=5 alone is active with 1205/(8q)∈(15/8,17/8); d=3 is clear because 723/(8q)>9/8 throughout q<5202/65<723/9, and the other core readings are in clear bands. At R=289/q all P are clear; the tight d=18 condition is 5202/(8q)≥65/8, equivalent to q≤5202/65. At q=80 the d=18 terminal phase is 2601/320, not 289/80. These bounds, with the fixed-R rows in the table, complete the core-reader status check.
+
+Endpoint/tie conditions: q=1998/25 makes the q phase at 25/18 exactly 111/8, a clear boundary, so q no longer moves and the chain terminates at 25/18; q=5202/65 makes its phase at 65/18 exactly 289/8, also clear, so the last q move disappears. Neither endpoint belongs to the 13-move interval. Internal competing max ties do not occur on this interval: the explicit inequalities above are strict, and the core table maxima are strict. At the terminal R=289/q, q phase is identically 289/8=36+1/8, a clear boundary. The tight closure reader is d=18: phase 5202/(8q), which is clear here exactly when q≤5202/65; the 13-move interval satisfies the stronger strict inequality. At q=80 its phase is 2601/320=8+41/320, only 1/320 beyond the strict in-way edge; the other core phases are 289/640, 867/640, 289/160, 1445/640 and 2023/640 for d=1,3,4,5,7 respectively. This exact closure check explains why 289/80 is a fixed phase.
+
+[OBS] Feature and mechanism (rule 22): within the interval, q first captures the cascade at R=1, then recaptures it three times (at R=25/18,3,65/18), while fixed-core readers 7,18,5,4,7,3,5,7,18 make the intervening handoffs; 4 and 7 also defeat q at mixed-active states. This is a repeated fast-reader recapture cycle under the same native maximum-next-opening rule. The shared local maximum rule is the common mechanism; repeated recapture is the exceptional pattern distinguishing this q=80 neighborhood from the q∈(55,56] source-only v2 core case, whose q handoff is followed by core 7 and 18 and then no q recapture at 25/18. Equal maxima are generally retained as multiple setters; none occurs in this q80 interval. Endpoint clear ties are strict-boundary facts, not setter ties.
+
+[OBS] Physical realization for each q in this interval: speeds a and a+d with d∈{1,3,4,5,7,18,q}, a>0, are positive and pairwise distinct. The normalized trace record itself is not a universal physical theorem, and zero disparity is not being used as a stationary runner.
+
+[OWED] The interval result is a source-level exact calculation for this one core and this one setter word, not a full tail-domain implication, not a global q cap/formula, and not completion of ARW item 1 or the AP/grid forced-displacement framework. No compiler/Lean run, canonical edit or proof acceptance is claimed. CLAUDE_GRID54_TO56_APPLICATION_v2 remains a reused source-only contrast, unaccepted.
+
+[OBS] Claude Sonnet medium provided a bounded exact-arithmetic/source review of this note; its corrections to the R=3 and R=17/5 q phase cells, the R=9/7 clear cell, the terminal d=18 phase, q-dependent core statuses, and initial-capture wording have been integrated. This review is not proof acceptance.

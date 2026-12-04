@@ -1,0 +1,5 @@
+# GridTop54To56 consumer join scope
+
+This staged adapter identifies V5's continuous difference family with the seven-coordinate input expected by the report-local `SavedBandClearPoint` predicate. It explicitly matches the two finite images and uses V5 endpoint clearance at `t=25/144` to supply witness `R=25/18` for every `54≤q≤56`, then rules out the negation of that predicate throughout this family slice.
+
+The result is a consumer-domain exclusion for this continuous slice, conditional on V5 being accepted. It does not prove a universal tail statement, TailBelow17 closure, a result for other subjects or speed families, or the full n=8 goal. This adapter is staged and has not been compiled.

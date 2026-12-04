@@ -1,0 +1,11 @@
+Rules: 1, 8, 9, 13, 15, 18, 22.
+
+# Q80 corrected source review
+
+Reviewed frozen sources:
+- `Q80_NATIVE_MECHANISM_v3.txt`, SHA-256 `745a0d7fe6f93801c2f59906e27fb7d064786ed8e9f8892ab25d506307b083f3`.
+- `Q80_FIRST_RECAPTURE_TRANSITION_v2.txt`, SHA-256 `41f872829e514260337346c03b0cb5c51dc3150fd9bb16e589b6a3303e3b9d40`.
+
+The delta resolves the prior blockers. In the recapture note, the R=9/7 q-clear/active bands are correctly split at 497/9 and 511/9; q is active-but-losing in the middle band, while the target interval q>1422/25 is in the clear band. At R=25/18, d=18 is correctly a 25/8=3+1/8 clear endpoint. The R=9/5 clearance bounds are explicit and cover the target interval. The threshold 1422/25 is the strict boundary where q changes from clear to active at that landing; equality clears. The stated eight handoffs on 1422/25<q<57 and immediate start-clear at q=57 are consistent.
+
+The q=80 note's corrected labelled-opening versus active-reader opening distinction and its q-dependent phase cells, including R=3 (239/3,241/3) and R=17/5 (1355/17,1365/17), are consistent with the displayed 13-edge setter word and its stated open interval. This confirms bounded source arithmetic/mechanism descriptions only. It is not Lean/kernel acceptance, a full tail-domain implication, or completion of ARW item 1, the AP/grid forced-displacement framework, or G1/G2. No compiler, population, or cascade run was performed for this review.

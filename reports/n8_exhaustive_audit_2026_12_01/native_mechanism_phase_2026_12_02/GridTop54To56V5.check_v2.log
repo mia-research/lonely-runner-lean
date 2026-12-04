@@ -1,0 +1,55 @@
+'N8Review.GridTop54To56.gridTopOffset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopSpeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopReadings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopIndex54' depends on axioms: [propext]
+'N8Review.GridTop54To56.gridTopOffset_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V5.lean:38:39: warning: This simp argument is unused:
+  Fin.cases
+
+Hint: Omit it from the simp argument list.
+  simp [gridTopOffset,̵ ̵F̵i̵n̵.̵c̵a̵s̵e̵s̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V5.lean:38:50: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'N8Review.GridTop54To56.gridTopOffset_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V5.lean:42:57: warning: unused variable `hqhi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V5.lean:45:55: warning: This simp argument is unused:
+  Fin.cases
+
+Hint: Omit it from the simp argument list.
+  simp [gridTopOffset,̵ ̵F̵i̵n̵.̵c̵a̵s̵e̵s̵] at hij ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V5.lean:46:4: warning: 'norm_num at hij ⊢' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'N8Review.GridTop54To56.gridTopOffset_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopArrangement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopDisparities' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V5.lean:80:47: warning: unused variable `hqhi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.GridTop54To56.gridTopDmin' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V5.lean:109:26: warning: This simp argument is unused:
+  Fin.cases
+
+Hint: Omit it from the simp argument list.
+  simp [gridTopIndex54,̵ ̵F̵i̵n̵.̵c̵a̵s̵e̵s̵] at hij ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V5.lean:109:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V5.lean:109:50: warning: 'norm_num at hij ⊢' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'N8Review.GridTop54To56.gridTop54CompleteResidues' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V5.lean:117:71: warning: This simp argument is unused:
+  Fin.cases
+
+Hint: Omit it from the simp argument list.
+  simp [gridTopSpeed, gridTopOffset, gridTopIndex54,̵ 

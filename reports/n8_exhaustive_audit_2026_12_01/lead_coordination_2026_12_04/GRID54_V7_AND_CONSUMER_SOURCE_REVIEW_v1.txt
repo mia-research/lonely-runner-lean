@@ -1,0 +1,13 @@
+Rules: 1, 5, 13, 15, 16, 18, 22.
+
+# GridTop54 V7 and ConsumerV4 — bounded delta review
+
+Frozen source hashes:
+- `native_mechanism_phase_2026_12_02/GridTop54To56V7.lean`: `7c0afca2b4f9cd8d10c35fb95d8b84d1b0757f88bc8cc3a9f8eaf7c4b62726a7`.
+- `native_mechanism_phase_2026_12_02/GridTop54To56ConsumerV4.lean`: `1a15a13c463e5be58097e97d212dd6c725bbc91787ac9f4ee427af60bd614047`.
+
+Against the previously reviewed V6/ConsumerV3, V7 changes only the final q-membership branch in `gridTop_C_step`: it retains the equality witness `hqd` and rewrites it into the `InWay` hypothesis and opening goal. This correctly keeps the parameter q available for its interval assumptions and the two q branches at `q≤497/9` and `497/9<q`. The five fixed readings and 18 setter cases are unchanged. This is the intended finite-set equality repair; no new mathematical defect found in the delta. All prior bounded V6 conclusions remain conditional on root compiler/evaluator acceptance.
+
+ConsumerV4 changes only its import from V6 to V7. Its saved-band clear-point statement and proof are otherwise identical: the explicit seven-reading family maps to V7's reading set and has the same clear point R=25/18 for 54≤q≤56. This remains a report-local bounded witness, not a general noBand theorem.
+
+Source review only; no Lean/compiler run. No universal tail, global move bound, or ARW/AP-grid G1/G2 completion follows. Root CPU/evaluator and dependency checks remain outstanding.

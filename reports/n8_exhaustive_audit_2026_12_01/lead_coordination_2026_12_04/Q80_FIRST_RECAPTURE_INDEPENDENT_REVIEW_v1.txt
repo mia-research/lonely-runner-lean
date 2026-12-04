@@ -1,0 +1,21 @@
+Rules: 1, 8, 9, 13, 15, 18, 22.
+
+# q80 first-recapture transition — bounded review
+
+Reviewed `Q80_FIRST_RECAPTURE_TRANSITION_v1.txt`, SHA-256 `6eada3911bd803ff3d0c58d60c66975cf71a470841989d0db92f0cb692d3f923`. No new cascade, population, or compiler run.
+
+## Exact mechanism that checks out, after listed corrections
+
+For `1422/25<q<57`, the proposed eight-edge word is arithmetically consistent: q sets `1→57/q`; 7 sets `57/q→9/7`; 18 sets `9/7→25/18`; q recaptures to `81/q`; 5,4,7,3 then force `9/5,9/4,17/7,3`. The displayed q openings are correctly based on actual active-reader `H_d`; unique maxima are strict. In particular at `9/4`, q is active but `129/q<17/7`, and at `9/5` q is clear while 4 strictly beats 18. The open threshold `1422/25` follows from `25q/144=79/8`; equality is clear, so the chain fixes at `25/18`. At q=57 the start phase is `57/8=7+1/8`, clear, so the cascade fixes at R=1. These are two distinct clear-boundary outcomes, not setter ties.
+
+## Corrections required in v1
+
+- **R=9/7 q activity is misclassified.** `9q/56` is clear when `q≤497/9` and when `q≥511/9`; it is active only for `497/9<q<511/9`. In that middle interval `H_q=73/q<25/18`, so 18 still uniquely sets the step. The recapture branch `q>1422/25` lies above `511/9`, hence q is indeed clear at `9/7` there; the eight-edge branch remains valid, but the claimed all-`(55,57)` q-clear assertion at line 10 is false. The earlier two edges also remain: at `57/q`, reader 7 is strictly active for `55<q<57` while d=1 is clear.
+- **At R=25/18, d=18 is not an integer phase.** Its phase is `25/8=3+1/8`, a closed-clear boundary. The other stated core clearances hold.
+- **The R=9/5 interval text is unfinished.** For the claimed recapture range, exact bounds are `6399/500 < 9q/40 < 513/40`, inside the closed clear band `[97/8,103/8]`. Equivalently, the full clear condition is `485/9≤q≤515/9`.
+
+The remaining recapture interval checks are consistent: at `R=81/q`, q is at its `81/8` clear boundary and 5 is active; at `9/4`, q-phase is `9q/32∈(15+7/8,16+1/8)` and `129/q<17/7`; at `17/7`, d=3 alone is active; at R=3 all are clear. Core d=18 at R=3 is `27/4=6+3/4`, clear; d=5 is `15/8`, clear boundary.
+
+## Scope
+
+The first-recapture pattern is a concrete forced continuation for this one family and interval. For every q∈(1422/25,57), terminal R=3 has all readings clear, providing a first-window witness; noBand-only survivor premises therefore do not apply to these examples. Positive distinct physical speeds follow for `a>0` since q>18. No later q region, global tail rule, or n=8 conclusion is established. This review is mathematical source checking only; no Lean/kernel credit is implied.

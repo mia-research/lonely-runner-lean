@@ -1,0 +1,5 @@
+# GridTop54To56 consumer join scope
+
+This staged adapter identifies the V3 continuous difference family with the seven-coordinate input expected by the report-local `SavedBandClearPoint` predicate. Using the V3 endpoint clearance at `t=25/144`, it supplies the witness `R=25/18` for every `54≤q≤56`, then rules out the negation of that predicate throughout this family slice.
+
+The result is an actual consumer-domain exclusion for this continuous slice under the V3 theorem. It does not prove a universal tail statement, TailBelow17 closure, a result for other subjects or speed families, or the full n=8 goal. This is a staged adapter and awaits the root-controlled V3 compile and review.

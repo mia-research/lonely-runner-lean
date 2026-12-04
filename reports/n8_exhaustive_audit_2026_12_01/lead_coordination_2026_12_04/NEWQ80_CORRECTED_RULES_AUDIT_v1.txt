@@ -1,0 +1,9 @@
+Rules: 1, 8, 9, 13, 15, 18, 22.
+
+# Q80 corrected notes: rules audit
+
+**Reviewed:** `Q80_NATIVE_MECHANISM_v3.txt` and `Q80_FIRST_RECAPTURE_TRANSITION_v2.txt`. This is a rules/frame audit, not independent mathematical acceptance.
+
+**CHANGE required:** Q80 v3 calls the exact clear cell at R=9/7 the open interval 679/9 < q < 721/9. Since InWay is strict, both phase endpoints 9q/56 = 97/8 and 103/8 are clear. State the exact clear cell as 679/9 ≤ q ≤ 721/9. The proposed 13-move interval lies strictly inside it, so this correction does not by itself change that interval; retain the precise endpoint behavior in the revised note.
+
+Otherwise, the notes stay within ARW item 1, use exact local q intervals and actual active-reader maxima, preserve strict/closed boundary distinctions, and disclaim global tail or theorem completion. Physical speeds a + offset with a > 0 are positive; offset zero is the subject's zero disparity, not a stationary physical runner. No new population, Lean run, global cap, or mathematical acceptance is authorized by this audit.

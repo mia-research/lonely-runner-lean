@@ -1,0 +1,31 @@
+Rules: 1, 8, 9, 13, 15, 18, 22.
+
+[OBS] Framework objective: explain why admissible changes force displacement of AP/grid isolation; ARW item 1, tail mechanism/applicability. This note is only the first recapture transition for the same core P=(1,3,4,5,7,18) in q∈(55,57). It reuses the source-only q=54..56 application in CLAUDE_GRID54_TO56_APPLICATION_v2 for the first three handoffs and its native deformation/label conventions. That source note is not a Lean-accepted theorem; this calculation does not promote it.
+
+[P] Use R=8t. A reader d is active exactly when dist(dR/8,Z)<1/8. For an active reader, its actual next opening is H_d(R)=(8 ceil(dR/8-1/8)+1)/d; only active readers enter the cascade max, and all tied maxima are setters. Clear readers' future H values are not compared as if they were active. The all-reader labelled opening instead uses ceil(dR/8-7/8), as in the native source.
+
+[P] Initial interval and first three handoffs, for every 55<q<57:
+- At R=1, P is clear and q is active since q/8∈(55/8,57/8), within 1/8 of 7. Its active next opening is 57/q (the ceiling index is 7); this exceeds 1. Thus 1→57/q, uniquely set by q.
+- At R=57/q, q phase is 57/8=7+1/8, a clear endpoint. The core reading 7 has phase 399/(8q)∈(7/8,399/440); throughout this interval it is strictly between 7/8 and 9/8, hence active, with H_7=9/7. Every other core reading is clear (d=1 has phase 57/(8q)>1/8, reaching 1/8 only at excluded q=57; d=3,4,5,18 are farther from an integer). Hence 57/q→9/7.
+- At R=9/7, q phase is 9q/56. It is clear for 55<q≤497/9 and 511/9≤q<57; it is active for 497/9<q<511/9. In that middle interval ceil(9q/56-1/8)=9, so H_q=73/q<25/18 because q>55>1314/25. Core d=18 is active with H_18=25/18; the other P readings are clear, including d=7 at phase 9/8. Thus d=18 uniquely sets 9/7→25/18 whether q is clear or active-but-losing.
+
+[P] The transition is decided at R=25/18. Core P is clear there: d=5 has phase 125/144, whose distance from 1 is 19/144>1/8; d=18 has phase 25/8=3+1/8, a clear endpoint; direct substitution gives all six phases at distance at least 1/8. The q phase is 25q/144. For 55<q≤1422/25 this lies in [9+1/8,9+7/8], so q is clear and the cascade fixes at 25/18. At q=1422/25 it is exactly 79/8=9+7/8: strict InWay excludes the endpoint. For 1422/25<q<57 it lies in (79/8,81/8), is active, and
+ceil(25q/144-1/8)=10,
+so H_q=81/q>25/18 (since q<57<1458/25). The first new handoff is therefore forced: 25/18→81/q. This derives the threshold 1422/25 from the strict phase boundary; it is not assumed.
+
+[P] Exact recapture continuation throughout 1422/25<q<57:
+- At R=81/q, q phase is the fixed clear endpoint 81/8=10+1/8. d=5 has phase 405/(8q)∈(135/152,1125/1264); this interval lies strictly inside (7/8,9/8), so d=5 is active with H_5=9/5. All other core readers are clear. Thus 81/q→9/5.
+- At R=9/5, active core readers are 4 and 18, with H_4=9/4 and H_18=11/6. q phase 9q/40 is clear because 12+1/8 < 9q/40 < 13-1/8 (equivalently 485/9<q<515/9; both contain (1422/25,57)). Other P readers are clear; d=5 is at clear boundary 9/8. Hence 9/5→9/4, set uniquely by 4.
+- At R=9/4, active readers are 7,18,q. Their openings are H_7=17/7, H_18=41/18 and H_q=129/q. The q phase 9q/32 lies strictly in (15+7/8,16+1/8) for this q interval, so q is active, but 129/q<17/7 because q>1422/25>903/17. Also 41/18<17/7. Thus the mixed-active handoff is uniquely set by 7: 9/4→17/7. (Ties would be retained if equality held; none does.)
+- At R=17/7, d=3 alone is active among all seven readings: its phase 51/56 lies in (7/8,9/8); q phase 17q/56 is clear since 17+1/8<17q/56<17+7/8 throughout the interval. The other core phases are clear by direct substitution. H_3=3.
+- At R=3, all seven readings are clear: in particular q phase 3q/8∈(21+1/8,21+7/8), and d=5 is exactly at clear endpoint 15/8. Therefore the cascade fixes at 3. The exact chain is 1→57/q→9/7→25/18→81/q→9/5→9/4→17/7→3, with eight moves and no earlier fix.
+
+[OBS] The other transition boundary is q=57, excluded from the interval: q phase at R=1 is 57/8=7+1/8, clear; P is also clear at R=1, so the cascade fixes immediately there. This is a distinct start boundary, not continuation of the first-recapture chain. At q=1422/25, by contrast, the earlier three handoffs occur and the cascade fixes at 25/18. These are strict-clear boundary outcomes, not setter ties.
+
+[OBS] Feature and forcing (rule 22): the first recapture is q becoming active again at the core's 25/18 landing after q was clear at 57/q and at 9/7 for q>1422/25 (which exceeds 511/9). For lower q, q may also be active but loses to d=18 at 9/7. The q opening 81/q advances the cascade to a 5-set opening, after which q participates again at 9/4 but loses to core 7. The same native max-next-opening rule governs each step; the distinguishing feature is re-entry of the q reader after an intervening clear landing, followed by a mixed-active defeat at 9/4. This is the first new handoff beyond the q≤56 source interval. It says nothing about later q regions such as q≈80.
+
+[OBS] For each q in the open interval, physical speeds a and a+d (d∈{1,3,4,5,7,18,q}) with a>0 are positive and pairwise distinct. The calculation uses no zero disparity/stationary runner.
+
+[OWED] This is exact source-level family arithmetic, not a Lean proof or a universal tail-domain implication. It covers only 55<q<57 and does not explain q≥57 or all remaining residual domains. No population, new cascade, compiler or shared ledger was run or changed.
+
+[OBS] Claude Sonnet medium provided a bounded exact-arithmetic/source review; its correction to q activity at R=9/7 has been integrated, including the clear/active/clear q bands and the active-but-losing opening 73/q. This review is not proof acceptance.

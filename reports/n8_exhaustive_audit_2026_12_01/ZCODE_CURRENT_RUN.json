@@ -17,19 +17,19 @@
   "execution_handle": "Codex chat 01a240a8-e94a-7ec3-95a4-d12cfdfc1af6",
   "mode": "Tail-first active-chat workflow; tail-supporting parallel tasks; fallback item only at a genuine dependency bottleneck; no schedule.",
   "wakeup_mechanism": "Subagent notifications and awaited external process receipts during active chat; no scheduled wakeup or guaranteed continuation after yielding.",
-  "last_runtime_observation": "Raw22 records independently validated and accepted at bounded evidence scope; corrected continuous q-family source draft delivered at exact CLAUDE-prefixed filename/hash. Low-cost writer now staging report-only GridTop54To56V1 Lean application; root compiler has not run it. Last native ZCode observation: v4 pattern repair running, next grid-reference question queued.",
+  "last_runtime_observation": "V47 and its two new component modules all passed root serial Lean/evaluator gates; no root Lean process is running. E2/E4 and E3 source receipts delivered. Whole-family mathematical review curator active; native ZCode runtime remains unknown after UI timeouts.",
   "frontier": {
-    "common_import": "IntegratedNativeResultsV46",
-    "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV46.check_v1.json",
-    "verification_record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V46_VERIFICATION_2026_12_04_v1.json",
+    "common_import": "IntegratedNativeResultsV47",
+    "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV47.check_v4.json",
+    "verification_record": "lead_coordination_2026_12_04/COMMON47_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
     "modules": [
-      "ZCodeTailAnchorWindowDec4V1"
+      "GridTop54To56ConsumerV4"
     ],
     "goal_complete": false,
     "G1_G2": "G1 and G2 are both open globally"
   },
   "active_item": {
-    "item": "ARW item1: tail displacement mechanism/application; items2-4 remain open under the overarching n8 framework goal.",
+    "item": "ARW item1: tail displacement mechanism/application. The physical q=54..56 slice and its SavedBandClearPoint consumer exclusion are accepted; universal tail remains open, as do items2-4 under the overarching n=8 framework goal.",
     "step_1_definition_of_done": {
       "worker": "codex",
       "note": "native_mechanism_phase_2026_12_02/zcode_scratch_codex_tail_2026_12_04/ZCodeComparableTailTarget2026_12_04_v1.md",
@@ -37,8 +37,8 @@
       "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
       "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
     },
-    "next": "CollectfrozenGridTop54To56V4, rootserialCPU/evaluator, thenchosenSavedBandClearPointconsumerjoinonlyaftercorepasses; exactversionindependentreview. CollectQ80V2exactparameterforcingandreview; no newpopulations. ZCodeUIunavailabletwotimeouts, runtimeunknown, workfromfrozendeliveredfileswithoutrestart.",
-    "state": "ARW1 open: V3firstfamilyLeanrunfailed; V4repair delegated usingClaude diagnostics, consumerjoincandidate staged. Secondcore source derivation delivered and independent review corrected3clearance errors; noLeanacceptance. Existingq80record13movechainvalidated; genericallreaderformula inworkerV1rejected, NEWV2parameterforcingderivation assigned. No proof-frontier advance beyondV46; all4programmeitems open.",
+    "next": "Collect the bounded Claude whole-comparable-tail source/mathematics review. Seek the actual family-wide forcing implication with exact quantifiers, ties and physical joins; do not substitute another example proof or conditional interface. No new population or broad sweep.",
+    "state": "Common47 exact continuous physical q54..56 case and SavedBandClearPoint exclusion are checked and integrated, retaining V46. Q80 recapture and p26/q136 seven-move explanations have only bounded source-evidence acceptance. E2/E4 proxy distinctions are documented; genuine untraced mechanisms and the full real comparable survivor implication remain open. All four programme items remain open.",
     "step_2_displacement_question": {
       "worker": "claude",
       "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
@@ -96,15 +96,30 @@
       "unaccepted_metadata_scope": "Not an independent recomputation of every clear length/component count; no universal real-family/noBand implication."
     },
     "native_grid_application": {
-      "source": "lead_coordination_2026_12_04/CLAUDE_GRID54_TO56_APPLICATION_v2.txt",
-      "source_sha256": "55dbdf72e37705fd4f938ee6314211b7267591c250cdd722c4cfe53a22c69039",
-      "state": "V1,V2,V3notaccepted. V3exit1/177.885s, canonicalmanifestunchanged, fullcheck_v2receiptcomplete(UTF8repairworks). V4repairdelegated; consumerV1stagedunaccepted.",
-      "domain": "g=(1,3,4,5,7,18,q),54<=q<=56; positive physical subjecta and explicit realization",
-      "source_boundary": "complete-residue q54 reference is paid; q<=55 fixed initial point, q>55 candidate actual three-edge continuation to25/18 in Rcoordinates; not universal move bound",
-      "failed_check": "native_mechanism_phase_2026_12_02/GridTop54To56V1.check_v1.json",
-      "independent_review": "lead_coordination_2026_12_04/GridTop54To56_INDEPENDENT_REVIEW_v2.txt",
-      "latest_failed_source": "native_mechanism_phase_2026_12_02/GridTop54To56V3.lean",
-      "latest_failed_check": "native_mechanism_phase_2026_12_02/GridTop54To56V3.check_v2.json"
+      "source": "native_mechanism_phase_2026_12_02/GridTop54To56V7.lean",
+      "source_sha256": "7c0afca2b4f9cd8d10c35fb95d8b84d1b0757f88bc8cc3a9f8eaf7c4b62726a7",
+      "consumer_source": "native_mechanism_phase_2026_12_02/GridTop54To56ConsumerV4.lean",
+      "consumer_source_sha256": "1a15a13c463e5be58097e97d212dd6c725bbc91787ac9f4ee427af60bd614047",
+      "state": "accepted_exact_continuous_case; common-import IntegratedNativeResultsV47 check/evaluator PASS and scoped acceptance recorded.",
+      "domain": "Actual positive physical speeds a+(0,1,3,4,5,7,18,q), a>0, 54<=q<=56, with subject index0 of speed a.",
+      "mechanism": "q<=55: start t=1/8 fixed, including q=55. 55<q<=56: actual moves 1/8 -> 57/(8q) -> 9/56 -> 25/144, then fixed. Endpoint subject isolation holds throughout the continuous slice.",
+      "consumer_join": "The seven normalized differences have SavedBandClearPoint at R=25/18; therefore the report-local noBand premise is impossible on this slice.",
+      "check_record": "native_mechanism_phase_2026_12_02/GridTop54To56V7.check_v2.json",
+      "verdict": "native_mechanism_phase_2026_12_02/GridTop54To56V7.verdict_v1.json",
+      "consumer_check_record": "native_mechanism_phase_2026_12_02/GridTop54To56ConsumerV4.check_v4.json",
+      "consumer_verdict": "native_mechanism_phase_2026_12_02/GridTop54To56ConsumerV4.verdict_v1.json",
+      "independent_review": "lead_coordination_2026_12_04/GRID54_V7_AND_CONSUMER_SOURCE_REVIEW_v1.txt",
+      "case_acceptance": "lead_coordination_2026_12_04/GRID54_CONTINUOUS_CASE_ACCEPTANCE_v1.json",
+      "common_import": "IntegratedNativeResultsV47",
+      "common_check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV47.check_v4.json",
+      "common_verdict": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV47.verdict_v1.json",
+      "common_acceptance": "lead_coordination_2026_12_04/COMMON47_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
+      "limits": [
+        "No arbitrary real comparable-tail witness or global survivor-domain proof.",
+        "Not TailBelow17 or cap49 completion.",
+        "Not all subjects or all positive distinct eight-speed arrangements.",
+        "Not completion of the full four-item programme; no universal move, time, or word cap."
+      ]
     },
     "raw22_record_receipt": "lead_coordination_2026_12_04/RAW22_RECORD_EVIDENCE_ACCEPTANCE_v2.json",
     "zcode_pattern_packet": {
@@ -112,10 +127,19 @@
       "receipt": "lead_coordination_2026_12_04/ZCODE_TAIL_WORKER_RECEIPT_v2.txt",
       "receipt_sha256": "a41d21c0d67b0c261deae9468a46b2cf3cf011f65168fc9e4701b25be54675f3",
       "hashes": "All11v2receiptlistedpacket+secondcoreartifacthashescheckedmatching. Claimedgeneration14isstale;actual21atcollection. LargerpopulationlistedOWEDnotauthorizednewrun; rootretainsno-new-populationconstraint.",
-      "exceptions": "E1 continuation current; E2blocked-reader, E3longtraces, E4edge-minima remain NOT UNDERSTOOD; no theorem promotion.",
+      "exceptions": "The two named E3 long trajectories are explained at exact bounded source scopes. E2 certificate-threshold mismatch is separated from genuinely untraced K2+ mechanisms. E4 selected minimum examples have different actual cascade mechanisms; the extremal ranking is enumeration-only. The full comparable survivor mechanism remains NOT UNDERSTOOD.",
       "ui_clarification": "V1 note/receipt written but native rules audit refused beforefinaldelivery: unclassified setter/blocker/component exceptions and untaggedcovering. ZCode producing NEWv2; existingv4hashes matched but aggregateclaims notaccepted. Queued rootfocusbrief delivered bySteer, secondcontinuouscore next.",
       "independent_review": "lead_coordination_2026_12_04/ZCODE_PATTERN_V4_INDEPENDENT_REVIEW_v1.txt",
-      "review_limits": "D4sample consistency notexactwholeintervaltest; capped3openingbin means3ormore; genericmaxrule doesnotexplain distinctE1continuations; aggregatenoteunaccepted."
+      "review_limits": "D4sample consistency notexactwholeintervaltest; capped3openingbin means3ormore; genericmaxrule doesnotexplain distinctE1continuations; aggregatenoteunaccepted.",
+      "e3_selected_trace": {
+        "state": "Accepted bounded selected-trace source explanation, including the independently checked complete-residue grid anchor; no Lean or universal-tail credit.",
+        "source": "lead_coordination_2026_12_04/E3_P26_Q136_NATIVE_MECHANISM_v3.txt",
+        "independent_review": "lead_coordination_2026_12_04/E3_P26_Q136_INDEPENDENT_REVIEW_v1.txt",
+        "source_binding": "Existing selected trace index 282151, g=(1,4,5,6,7,26,136), matched at the same index in the primary tuple row; seven recorded moves to R=5/2.",
+        "limits": "One existing selected trace only; no new population, no Lean/kernel acceptance, no family-wide mechanism or universal tail claim.",
+        "source_sha256": "3bd4729e7768d8f602e4a5db757d89867b7375eedcacd558231521e91234d842",
+        "acceptance": "lead_coordination_2026_12_04/E3_P26_Q136_SOURCE_EVIDENCE_ACCEPTANCE_v1.json"
+      }
     },
     "second_core_native_application": {
       "source": "lead_coordination_2026_12_04/zcode_tail_worker_v2_second_core/SECOND_CORE_1_4_5_6_7_18_q_v1.md",
@@ -125,16 +149,38 @@
       "limits": "Sourcev1draft3clearancearithmeticerrorscorrectedinreview, nomoduleaccepted. Offset0 meanszerodisparity, physicalspeeda>0; ownrulesauditstationaryobjectionoverreach, notpermissiontouseastationaryrunner."
     },
     "q80_existing_exception": {
-      "source": "lead_coordination_2026_12_04/Q80_NATIVE_MECHANISM_v1.txt",
-      "record": "existingAselectedtraceindex221847,g=(1,3,4,5,7,18,80),13moves",
-      "state": "V1trajectoryobservationsourcevalidatedbutgenericformulaREJECTED. NEWV2mustderiveexactparameterinterval/tiesandrecaptureforcing, notjustsame-max-rulelabel.",
-      "root_defect": "Allreaderlabelmustuseceil(x-7/8);ceil(x-1/8)isnextOpeningandcannotbeusedoverclearreadersinmax.",
+      "source": "lead_coordination_2026_12_04/Q80_NATIVE_MECHANISM_v4.txt",
+      "transition_source": "lead_coordination_2026_12_04/Q80_FIRST_RECAPTURE_TRANSITION_v2.txt",
+      "record": "Existing selected A trace index 221847, g=(1,3,4,5,7,18,80), with 13 actual moves.",
+      "state": "accepted_bounded_source_mechanism_evidence_only",
+      "source_review": "lead_coordination_2026_12_04/Q80_CORRECTED_SOURCE_REVIEW_v1.txt",
+      "independent_reviews": [
+        "lead_coordination_2026_12_04/Q80_NATIVE_INDEPENDENT_REVIEW_v1.txt",
+        "lead_coordination_2026_12_04/Q80_FIRST_RECAPTURE_INDEPENDENT_REVIEW_v1.txt"
+      ],
+      "existing_trace_receipt": "lead_coordination_2026_12_04/Q80_VERIFIER_V3_EXISTING_STUDY_RECEIPT.json",
+      "acceptance": "lead_coordination_2026_12_04/Q80_SOURCE_EVIDENCE_ACCEPTANCE_v1.json",
+      "scope": "The receipt credits the selected trace and exact local parameter/recapture branches only; it provides no Lean acceptance or universal tail implication.",
       "universal_tail_complete": false
+    },
+    "e3_p26_q136": {
+      "state": "Accepted bounded selected-trace source explanation, including the independently checked complete-residue grid anchor; no Lean or universal-tail credit.",
+      "source": "lead_coordination_2026_12_04/E3_P26_Q136_NATIVE_MECHANISM_v3.txt",
+      "independent_review": "lead_coordination_2026_12_04/E3_P26_Q136_INDEPENDENT_REVIEW_v1.txt",
+      "source_binding": "Existing selected trace index 282151, g=(1,4,5,6,7,26,136), matched at the same index in the primary tuple row; seven recorded moves to R=5/2.",
+      "limits": "One existing selected trace only; no new population, no Lean/kernel acceptance, no family-wide mechanism or universal tail claim.",
+      "source_sha256": "3bd4729e7768d8f602e4a5db757d89867b7375eedcacd558231521e91234d842",
+      "acceptance": "lead_coordination_2026_12_04/E3_P26_Q136_SOURCE_EVIDENCE_ACCEPTANCE_v1.json"
+    },
+    "e2_e4_reconciliation": {
+      "source": "lead_coordination_2026_12_04/E2_E4_PROXY_AND_CASCADE_RECONCILIATION_v1.txt",
+      "source_sha256": "81daab3e9240816022f295c7c2bd381340649e1fc4efc147864ca44b5bbb2f97",
+      "scope": "Read-only source/selected-record reconciliation. A minimum g=(1,3,4,5,7,24,58) fixes at9/7 in two moves inside a short S6 component; C minimum starts clear. Certificate selection and length ranking do not themselves describe forced handoffs.",
+      "limits": "Untraced K2+ mechanism claims and analytical ranking remain open; no new population or global proof."
     }
   },
   "running_run_ids": [
-    "zcode_tail_pattern_v4",
-    "codex_grid_top54to56_lean_v1"
+    "codex_whole_comparable_tail_review"
   ],
   "ready_packet_ids": [],
   "paused": [
@@ -146,8 +192,7 @@
   ],
   "review_gate_ids": [
     "OWED: Claude rules-auditor re-check of owner reports v5, v6, v7 and of two substitute-audited briefs. Owner reports v8, v11, v13 audited by the Claude agent; the open item is rule 21 on the run sheet, put to the owner.",
-    "Final ZCode pattern/exception artifacts pending delivery and independent review.",
-    "GridTop54To56 staged source: root kernel/axiom/hash check and independent correctness/frame review required before Lean credit."
+    "E3 p26/q136 selected-trace source explanation: explicit complete-residue grid-anchor supplement pending; E2/E4 and universal survivor mechanism unresolved."
   ],
   "owner_decisions_pending": [],
   "worker_availability": {
@@ -168,9 +213,9 @@
       "record_snapshot": "ZCODE_CURRENT_RUN_BEFORE_ZCODE_codex_lead_handoff_2026_12_04.json"
     }
   ],
-  "generation": 22,
-  "published_at_utc": "2026-12-04T12:25:52.351614+00:00",
-  "published_by_tag": "codex_tail_native_w6",
+  "generation": 24,
+  "published_at_utc": "2026-12-04T13:01:35.772724+00:00",
+  "published_by_tag": "codex_tail_whole_review",
   "generation_history": [
     {
       "generation": 1,
@@ -281,23 +326,24 @@
       "generation": 22,
       "at_utc": "2026-12-04T12:25:52.351614+00:00",
       "tag": "codex_tail_native_w6"
+    },
+    {
+      "generation": 23,
+      "at_utc": "2026-12-04T12:56:00.850733+00:00",
+      "tag": "codex_tail_common47"
+    },
+    {
+      "generation": 24,
+      "at_utc": "2026-12-04T13:01:35.772724+00:00",
+      "tag": "codex_tail_whole_review"
     }
   ],
   "running_runs": [
     {
-      "id": "zcode_tail_pattern_v4",
-      "provider": "native ZCode session",
-      "state": "working at last live UI observation; separate next grid-reference question queued",
-      "ARW_item": 1,
-      "outputs": "lead_coordination_2026_12_04/zcode_tail_worker_v1/"
-    },
-    {
-      "id": "codex_grid_top54to56_lean_v1",
-      "provider": "lower-cost Codex /root/remaining_work_reconciliation",
-      "state": "working; no compiler authority",
-      "ARW_item": 1,
-      "expected_output": "native_mechanism_phase_2026_12_02/GridTop54To56V1.lean",
-      "scope": "explicit continuous single-subject family application; not universal tail"
+      "id": "codex_whole_comparable_tail_review",
+      "provider": "Codex collaboration curator /root/remaining_work_reconciliation",
+      "state": "Source-context curation and bounded Claude Opus consultation requested; curator agent active. A Claude subprocess launch/handle has not yet been observed by root.",
+      "ARW_item": 1
     }
   ],
   "schema_notes": [
@@ -400,6 +446,14 @@
       "state": "independent_exact_record_source_check",
       "receipt": "lead_coordination_2026_12_04/GRID_REFERENCE_EXCEPTION_CHECK_v2.txt",
       "scope": "first original selected trace checked; second original selected trace absent; two example-specific physical grid references checked; no universal proof"
+    },
+    {
+      "id": "codex_grid_top54to56_lean_v1",
+      "receipt": "Root accepted exact continuous-case artifacts and integrated Common47; see scoped acceptance receipt.",
+      "delivered": "GridTop54To56V7.lean, GridTop54To56ConsumerV4.lean, and IntegratedNativeResultsV47.lean.",
+      "root_disposition": "Accepted only at exact continuous physical q=54..56 subject-zero case and local SavedBandClearPoint consumer scope; all universal limits remain explicit.",
+      "acceptance": "lead_coordination_2026_12_04/GRID54_CONTINUOUS_CASE_ACCEPTANCE_v1.json",
+      "common_acceptance": "lead_coordination_2026_12_04/COMMON47_SCOPED_INTEGRATION_ACCEPTANCE_v1.json"
     }
   ],
   "usage_limit_events_2026_12_04": [

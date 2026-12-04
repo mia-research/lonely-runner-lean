@@ -1,0 +1,11 @@
+'N8Review.GridTop54To56.gridTopArrangement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopDisparities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopDmin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop54GlobalIsolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopActualCascadeEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopPhysicalIsolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56Consumer.gridTopConsumerImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56Consumer.gridTopSavedBandClearPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56Consumer.no_saved_band_clear_is_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

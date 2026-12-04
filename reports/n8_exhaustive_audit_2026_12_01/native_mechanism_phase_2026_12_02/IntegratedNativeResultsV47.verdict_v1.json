@@ -1,0 +1,92 @@
+{
+  "verdict": "PASS",
+  "compiler_outcome": "SUCCESS",
+  "compiler_exit_code": 0,
+  "failure_reasons": [],
+  "evaluator_errors": [],
+  "private_declarations": [],
+  "printed_declarations": [
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopArrangement",
+      "manifest_name": "N8Review.GridTop54To56.gridTopArrangement",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopDisparities",
+      "manifest_name": "N8Review.GridTop54To56.gridTopDisparities",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopDmin",
+      "manifest_name": "N8Review.GridTop54To56.gridTopDmin",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop54GlobalIsolation",
+      "manifest_name": "N8Review.GridTop54To56.gridTop54GlobalIsolation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopActualCascadeEdges",
+      "manifest_name": "N8Review.GridTop54To56.gridTopActualCascadeEdges",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopPhysicalIsolation",
+      "manifest_name": "N8Review.GridTop54To56.gridTopPhysicalIsolation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56Consumer.gridTopConsumerImage",
+      "manifest_name": "N8Review.GridTop54To56Consumer.gridTopConsumerImage",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56Consumer.gridTopSavedBandClearPoint",
+      "manifest_name": "N8Review.GridTop54To56Consumer.gridTopSavedBandClearPoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56Consumer.no_saved_band_clear_is_impossible",
+      "manifest_name": "N8Review.GridTop54To56Consumer.no_saved_band_clear_is_impossible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "manifest_kind": "common_import"
+}

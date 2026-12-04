@@ -1,0 +1,30 @@
+{
+  "status": "accepted_bounded_source_mechanism_evidence_only",
+  "accepted_by": "codex_lead",
+  "ARW_item": 1,
+  "artifacts_sha256": {
+    "Q80_NATIVE_MECHANISM_v4.txt": "aabfbbbfca682ca849896c1c01a746a21b2342cedbc772cfb4ece275ab093e90",
+    "Q80_FIRST_RECAPTURE_TRANSITION_v2.txt": "41f872829e514260337346c03b0cb5c51dc3150fd9bb16e589b6a3303e3b9d40",
+    "Q80_CORRECTED_SOURCE_REVIEW_v1.txt": "5e57d34e5e6117c660bbda15881ed944495c0c967ef2bd26ab6b0f885817b6b7",
+    "Q80_NATIVE_INDEPENDENT_REVIEW_v1.txt": "b0da51c8df5fe061f4d282848b7ade280498d56230ab2cfc556d79d99994f04e",
+    "Q80_FIRST_RECAPTURE_INDEPENDENT_REVIEW_v1.txt": "84b80b30c83b0faba3af85dd44c1257084e338b57469fed18fab5e9d90d3ebdb",
+    "NEWQ80_CORRECTED_RULES_AUDIT_v1.txt": "e41faffdd37d1681e3e98fc25c9d29bd100aaac82313620b232c639b211e8cfa",
+    "Q80_VERIFIER_V3_EXISTING_STUDY_RECEIPT.json": "78d2f7996e16256cc2393614091b8d511941d8fe45c942824e39433523716dd5"
+  },
+  "root_delta_check": "v4 differs from independently math-reviewed v3 by exactly the rules-auditor closed-clear-cell correction; all other text identical",
+  "scope": [
+    "Existing q80 selected A trace221847, thirteen forced moves, positive physical realization a+(0,1,3,4,5,7,18,q),a>0",
+    "Same actual thirteen-setter sequence and clearance classification for1998/25<q<5202/65; closed-clear endpoint behavior preserved",
+    "First recapture threshold1422/25 and eight forced moves for1422/25<q<57, equality fixesat25/18, q57initialclear",
+    "Fast-reader initialcapture and three subsequent recaptures explainq80pattern; active losing readers and strict-boundaryclearance distinguished"
+  ],
+  "not_credited": [
+    "No Lean/kernel acceptance",
+    "No full real/unbounded comparable residual witness or emptiness theorem",
+    "No universal move/time/word cap or G2 finite exhaustive classification",
+    "No physical theorem for all subjects/arrangements",
+    "No completion of ARW1 or fullfour-item programme"
+  ],
+  "proof_frontier_advanced": false,
+  "canonical_frontier": "IntegratedNativeResultsV46"
+}

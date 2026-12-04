@@ -1,0 +1,22 @@
+{
+  "status": "accepted_scoped_common_import",
+  "accepted_by": "codex_lead",
+  "frontier": "IntegratedNativeResultsV47",
+  "previous_frontier": "IntegratedNativeResultsV46",
+  "source_sha256": "d0d78cf2916bc611ce3545c1fdccb37ed2b8e21f103eb14a37956ba0092760b1",
+  "output_sha256": "30ac320f975a875e27f193dad3a51801b02dd1688b4cad800738198b71c60e8f",
+  "check_record": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/IntegratedNativeResultsV47.check_v4.json",
+  "check_record_sha256": "cc3131f801c372c79c8204f2c14212aeb6ce900e75842bf650b0786a5ff84a86",
+  "verdict": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/IntegratedNativeResultsV47.verdict_v1.json",
+  "verdict_sha256": "4047da1b6e38365594eda703e4a672e3641dc35e2c4c5a7411ff2ea3670d8369",
+  "common_import_prints": 9,
+  "checked_report_dependencies": 166,
+  "checked_canonical_dependencies": 4,
+  "exact_new_case_acceptance": "lead_coordination_2026_12_04/GRID54_CONTINUOUS_CASE_ACCEPTANCE_v1.json",
+  "new_math_scope": "Only the continuous physical family a+(0,1,3,4,5,7,18,q),a>0,54<=q<=56, its actual cascade branches and SavedBandClearPoint consumer-domain exclusion.",
+  "retained_paid_results": "V46 recursively imported and source/output/dependency hashes revalidated; no prior paid theorem narrowed or replaced.",
+  "canonical_audit_manifest_unchanged": true,
+  "universal_tail_complete": false,
+  "global_n8_complete": false,
+  "four_item_programme_complete": false
+}

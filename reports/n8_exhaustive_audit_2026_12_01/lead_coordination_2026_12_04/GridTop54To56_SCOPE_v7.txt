@@ -1,0 +1,5 @@
+# GridTop54To56V7 scope note
+
+V7 preserves the continuous subject-zero family and conclusions of V6. Its sole mathematical-proof repair keeps `q` in the final finite-set membership branch of the C-step maximum proof; no hypotheses or claims change. The family remains `{1,3,4,5,7,18,q}`, `54≤q≤56`, physically realized by `a+(0,1,3,4,5,7,18,q)` for `a>0`.
+
+The endpoint is `t=25/144`, with normalized coordinate `R=25/18`. The separate consumer adapter is conditional on V7 being accepted. Neither module proves a universal TailBelow17 result, other subjects or speed families, or the complete n=8 statement. V7 is staged for root-controlled compilation and review, not accepted.

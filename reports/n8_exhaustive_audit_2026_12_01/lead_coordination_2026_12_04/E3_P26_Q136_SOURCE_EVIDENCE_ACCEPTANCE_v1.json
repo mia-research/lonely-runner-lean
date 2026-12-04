@@ -1,0 +1,21 @@
+{
+  "status": "accepted_bounded_selected_trace_source_explanation_only",
+  "accepted_by": "codex_lead",
+  "ARW_item": 1,
+  "source": "E3_P26_Q136_NATIVE_MECHANISM_v3.txt",
+  "source_sha256": "3bd4729e7768d8f602e4a5db757d89867b7375eedcacd558231521e91234d842",
+  "independent_trace_review": "E3_P26_Q136_INDEPENDENT_REVIEW_v1.txt",
+  "independent_trace_review_sha256": "063974c9c05e7e8be2319f41141a041a4d25202615978d0748d9de5e3256eea5",
+  "independent_anchor_delta_review": "E2_E4_PROXY_AND_CASCADE_RECONCILIATION_v1.txt",
+  "independent_anchor_delta_review_sha256": "81daab3e9240816022f295c7c2bd381340649e1fc4efc147864ca44b5bbb2f97",
+  "root_delta_check": "v3 only repairs the reviewed v2 source citations; complete residues and actual source hashes checked.",
+  "scope": "Original selected A trace282151, g=(1,4,5,6,7,26,136), seven singleton forced openings toR5/2; final setter26, top136 clear; positive physical realization and q_ref51 complete-residue reference.",
+  "limits": [
+    "Not Lean/kernel acceptance",
+    "Not a full parameter family or global tail implication",
+    "No universal finite word/move/time cap",
+    "No completion of ARW1 or global n8"
+  ],
+  "proof_frontier_advanced": false,
+  "canonical_frontier": "IntegratedNativeResultsV47"
+}

@@ -1,0 +1,19 @@
+Rules: 1, 5, 13, 15, 16, 18, 22.
+
+# GridTop54 V6 and consumer — bounded source review
+
+Frozen source hashes:
+- `native_mechanism_phase_2026_12_02/GridTop54To56V6.lean`: `5ca97f251c80c622e6c3e426aa206e5c48a6f366dd636735efbe9bc1b3df7377`.
+- `native_mechanism_phase_2026_12_02/GridTop54To56ConsumerV3.lean`: `032a5572b039e14981780af66412a080c5f4d4a2332f4c2f5271803cd841d207`.
+
+## V6 source-level finding
+
+Compared with the already reviewed V3 mathematics, the finite-reading-set treatment in V6 fixes the earlier C-step phase-window defect. At R=9/56, the fixed reading 54 has phase 243/28, which lies in the clear window [8+1/8,8+7/8]; the proof at lines 320–330 now uses window 8. The remaining fixed readings are individually cleared in that finite case split. The variable q is handled separately: q≤497/9 is clear in window 8, including equality; above that threshold it is active with opening 73/(8q), strictly before 25/144. Thus 18 remains the unique actual setter across both branches. No equality/tie is dropped.
+
+The physical construction states offsets (0,1,3,4,5,7,18,q), proves injectivity for 54≤q≤56, and maps subject-zero absolute disparities to the seven readings using nonnegativity for q≥54 (lines 16–76, 42–62). Since a>0 and all offsets are nonnegative, speeds are positive; injectivity makes them pairwise distinct. The statements explicitly retain a>0 and the closed q-range. d_min=1 is proved under that same range (lines 102–126). `gridTopActualCascadeEdges` and `gridTopCascadeApplication` (538–582) expose actual `IsMove` edges plus step equalities and the terminal self-step, not merely proposed endpoints. For q≤55 the first state is fixed; for 55<q≤56 the three handoffs and final fixed state are explicit. No hidden parameter hypothesis was found in these joins.
+
+## Consumer scope
+
+The consumer proves image equality between its seven-entry vector and V6's reading finset, then supplies R=25/18 (hence first-window R≤7) with every reading clear. This matches the report-local `SavedBandClearPoint` definition imported from `ComparableTailFirstMovesV1`; it is a concrete saved-band clear witness for each q∈[54,56], not a claim about unchecked historical assembly closure. It excludes the corresponding no-clear premise only on this bounded family.
+
+This is source review only. No Lean/compiler run was made; root compilation and evaluator/dependency acceptance remain required. The slice proves no universal tail, global budget, or ARW/AP-grid G1/G2 completion; noBand exclusion is bounded to this q-family.

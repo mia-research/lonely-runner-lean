@@ -1,0 +1,23 @@
+Rules: 1, 8, 9, 10, 13, 15, 18, 22.
+
+# q=80 native mechanism v2 — bounded review
+
+Reviewed `Q80_NATIVE_MECHANISM_v2.txt` (SHA-256 `f1c8ff1c78608d5adb260b65144ac212adac622ff39c9d6c522ec84dc873317b`) and `Q80_VERIFIER_V3_EXISTING_STUDY_RECEIPT.json` (SHA-256 `78d2f7996e16256cc2393614091b8d511941d8fe45c942824e39433523716dd5`). No cascade, population, 589-trace rerun, or compiler was run.
+
+## Exact local claims supported
+
+The 13-edge table for `(1,3,4,5,7,18,80)` is consistent with exact `InWay` and maximum openings. Each displayed active set and unique max checks arithmetically; the two mixed q-active rows are strict: at `9/5`, `145/80<11/6<9/4`; at `17/5`, `273/80<25/7`. The other q handoffs and core setters also match their stated openings. The pre-existing selected study record is A index 221847; the supplied verifier v3 receipt confirms exact same-index binding and verification of the existing selected A traces. This is trace validity evidence for that record, not a new computation.
+
+The open q-interval is correct for the same 13-move setter word: the active-q condition at `R=25/18` gives `(1998/25,2034/25)`, and at `R=65/18` gives `(5166/65,5202/65)`; intersection is `(1998/25,5202/65)`. The listed intervening q activity/clear conditions and max comparisons contain that interval. At the lower endpoint the phase at `25/18` is exactly `111/8` and q no longer sets; at the upper endpoint the phase at `65/18` is exactly `289/8` and the final q move disappears. These are clear boundary ties, not tied setters. No internal max tie is shown.
+
+For each q in that interval, terminal `R=289/q` is in the first window, q has phase `289/8`, and core reader 18 has phase `5202/(8q)∈(65/8,\,5202/(8·1998/25))`, hence clear. The other core phases remain in closed clear windows throughout this narrow q interval. Thus this family has a bounded `SavedBandClearPoint` witness; noBand-only survivor premises do not apply here. Physical speeds `a+(0,1,3,4,5,7,18,q)` are positive and pairwise distinct for `a>0` and this q interval.
+
+The feature is more specific than “the same max rule”: q wins at four steps, loses while active at two, and the fixed core forces the intervening handoffs. This is an exact local recapture pattern, not an explanation of a universal tail or a bound on move counts.
+
+## Corrections and limits
+
+Line 11 says “Do not substitute L for actual nextOpening of an active reader.” That warning is false: `NativeOneReaderDeformation.captured_opening` lines 21–22 states `InWay s U → nextOpening s U = labelledOpening s U`. The distinction is for clear readers: `clear_opening_le` lines 14–19 bounds L by the current instant, while their future H may be later. The table uses H, but the prose should correct this.
+
+The endpoint list at line 39 gives d=18 phase as `289/80`; the exact value is `18·289/(8·80)=5202/640=2601/320=8+41/320`. Its parenthetical has the correct value, but the list is contradictory. The R=9/7 q-clear interval contains the unfinished string `[679/9·?]`; exact bounds are `679/9 ≤ q ≤ 721/9`, and the claimed q interval lies strictly inside. Correct the unfinished expression.
+
+The supplied v2 note does not state or derive the separate first recapture threshold `1422/25`; that claim is not reviewed or credited here. The checked v2 result is one local setter-word interval only. No Lean/proof acceptance, global q rule, physical join beyond this explicit family, universal tail, or n=8 completion is established.

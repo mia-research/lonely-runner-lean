@@ -1,0 +1,25 @@
+Rules: 1, 8, 9, 13, 15, 17, 18, 22.
+
+# E2/E4 reconciliation and E3 grid-reference delta
+
+## Sources and scope
+
+Hashes reviewed: `PATTERN_v2.md` fe5ed138974e176cc2403acdf9131ba355bdd72a5c54ff46528d493dd1bbcdf5; `pattern_exact_v4.py` b3ff43c9d51b16c6957935067a1aeb11216615f48e49200cf1d439955d80dfe8; `PATTERN_summary_v4.json` a8e1e323bb0866ae56be07e475a0b10f61d23b33f55bd32880a8c8d0f46822aa; current independent pattern review 1c2a8f5f610a6aa0afca2643797d98eaaa8a3896126df41cd8ed88c5b6c963c4; derived row files `PATTERN_rows_A_v4.tsv.gz` 107a6d59c22148439f48aef8c391fe1dc250d65da86c446854e02e6a925b95e8 and `PATTERN_rows_C_v4.tsv.gz` bc5c34f74f216240a47c958624870df082111c249fb591b3340806368742cf91. Primary A tuples/cascades hashes: 02eacec459d54c7d4ec1f061149d3a75c3d99182ae7170220d8022f07440a4b5 / 1a833eebf3c157675d1b2585a1645f1dff9083a9698426346fa7063436267b5c. C: 3a5ef96a01eced11de0743f9796c13f82d78e1c5853e6b9ba965505fc83a4e6a / da8788473ee32b2b5fccd41fe7fb97972b267f90ba6cfd125df3f993d2485a19. This was read-only: no population, cascade, or verifier rerun.
+
+## E2 — early first-clear vs long-component certificate
+
+Grade: **mostly certificate-threshold/proxy mismatch; partial finite mechanism explanations; genuine untraced K2+ gap remains.** The script defines Rc/Rd via the first component exceeding a chosen length threshold, while R* is the first clear instant; its code separately checks whether R* lies in a short component and whether a later long component exists (`pattern_exact_v4.py`, lines 237–289). These are different geometric predicates, so “R* before first long component” alone is not evidence of a novel handoff mechanism.
+
+For Rd, this occurs in 208,305 A and 36,559 C rows; the extra Rc-later group is 195,088 A. In the no-long-at-R* classes, K0 cases are fixed at R=1 by `isMove_self_iff` and the grid-start criterion; K1 cases reach a lonely first target by the one-step D2 opening. Recorded K2+ traces show actual maximum-opening moves. But the sampled traces do not settle all K2+ rows: PATTERN_v2 explicitly leaves 7,096 A rows for Rd and 5,563 A rows for Rc untraced/unexplained; do not promote these to understood. The C Rd early group is exactly K0+K1; it has no K2+ residual. The paid deterministic maximum rule (`Fresh/Cascade.lean:225–269`) explains recorded steps, not the missing trajectories or the whole real noBand goal.
+
+Concrete bridge to E4's A minimum case: primary index 222374, g=(1,3,4,5,7,24,58), has R*=9/7 inside a short S6 component [9/7,31/24] of length 1/168, below 2/58=1/29; the first long component is later. Its existing selected trace fixes by 24: 1→25/24, then 7: 25/24→9/7, then clear. This is a genuine two-handoff explanation for this one early-R* case, not for untraced K2+ rows generally.
+
+## E4 — 200 smallest total clear lengths
+
+Grade: **selection/ranking edge with concrete recorded examples; why the order-statistic extremizers occur remains unexplained.** A's selected 200 all share slow prefix (3,4,5,7); C's split is (5,6,7,8):163, (3,5,7,8):27, (5,7,8,9):9, (3,5,7,9):1. This records what finite enumeration selected, not a general extremal mechanism. A minimum selected record is index 222374 above (clear length 482/3045, 16 components); its recorded two moves are actual forced handoffs. C minimum index 105620 has g=(1,5/2,3,7/2,4,39/2,62), clear length 5123/5642 and 22 components; its trace is already fixed at R=1 with zero moves. Thus the lowest-ranked lengths exhibit distinct start mechanisms (two-step K2+ versus K0), not a common hidden cascade. The finite reason these rows rank smallest remains enumeration-only and [NOT UNDERSTOOD]; no claim about all possible tuples follows.
+
+## E3 grid-reference paragraph delta
+
+Reviewed `E3_P26_Q136_NATIVE_MECHANISM_v2.txt`, SHA-256 1bc8583b6b0113569382da2c467968188f556843d7faf45375d0a46b21a220dd. The reference indices (0,1,4,5,6,7,26,51) have residues (0,1,4,5,6,7,2,3), a complete residue system mod 8. With speeds a+idx, a>0, d=1 and unit numerator 1, the paid `gridGlobalIsolation` theorem applies at t=1/8; replacing only 51 by 136 preserves the six fixed readings and creates the recorded q=136 active opening 1→137/136. The example-specific physical and trace join is sound. V2's stated source path/line for the grid theorem is incorrect; actual source is `LonelyRunnerFresh/Fresh/Grid.lean:348` (hash e3f71619f3414782e6634b9a6887fa2170d9b71120776d416fbc4008f5673ddb), using `CompleteResidues` at `LonelyRunnerFresh/Fresh/Framework.lean:74` (hash 092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33). This is a citation repair, not a mathematical defect.
+
+The evidence here remains finite and artifact-bound. No noBand survivor premise is established for all tuples; supplied clear points for delivered rows do not settle the broader real-domain goal. E2's untraced K2+ explanations and E4's extremal ranking derivation remain open; no theorem or universal-tail promotion is made.

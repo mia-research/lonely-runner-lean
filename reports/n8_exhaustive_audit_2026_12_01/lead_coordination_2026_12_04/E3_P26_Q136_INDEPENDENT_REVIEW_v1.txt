@@ -1,0 +1,20 @@
+Rules: 1, 8, 9, 13, 15, 18, 22.
+
+# E3 p26 q136 — bounded independent trace review
+
+Reviewed `E3_P26_Q136_NATIVE_MECHANISM_v1.txt`, SHA-256 `56f83d6944aad4b16a0708d5ddbe327aace562a7918dc7a1a30f888e280b51d4`. The cited primary hashes match: `A_cascades_v1.jsonl` `1a833eebf3c157675d1b2585a1645f1dff9083a9698426346fa7063436267b5c`; `A_tuples_v1.tsv.gz` `02eacec459d54c7d4ec1f061149d3a75c3d99182ae7170220d8022f07440a4b5`. I inspected only the existing selected row: cascade physical line 483, index 282151, group `every_997th`, g=(1,4,5,6,7,26,136), denominator 1; matching tuple row index 282151 has the same entries, denominator 1, and smallest_R=5/2. The saved trace records seven moves, fixed at 5/2, and no exceptions. I did not rerun the verifier or search other records.
+
+The exact actual-opening calculation checks at each recorded phase (R=8t):
+
+- R=1: only 136 active; H=137/136.
+- R=137/136: only 7 active; H=9/7.
+- R=9/7: only 6 active; H=3/2.
+- R=3/2: only 5 active; H=9/5.
+- R=9/5: only 4 active; H=9/4.
+- R=9/4: only 7 active; H=17/7.
+- R=17/7: only 26 active; its phase is 221/28=8−3/28, giving H=65/26=5/2.
+- R=5/2: no reader is active. In particular d=6 and d=26 are exactly at clear boundaries (15/8 and 65/8); all other listed phases are strictly clear.
+
+Thus each nonterminal maximum is unique, the seven recorded handoffs are actual forced moves under the native active-reader maximum, and the terminal phase is clear. The late setter differs from the reviewed p18 second-core family: that family can hand off from 17/7 via active q when q>945/17; here 18 is absent and the distinct reading 26 uniquely sets 5/2 while 136 is clear. This supports only a record-level comparison, not a general mechanism classification. For any a>0, speeds a and a+d for these distinct positive d realize this example with positive, pairwise-distinct speeds.
+
+No universal tail implication, global bound, all-trace claim, or Lean/kernel acceptance follows. This is bounded exact arithmetic/source evidence for one selected E3 record only.

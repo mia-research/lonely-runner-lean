@@ -1,0 +1,34 @@
+Rules: 1, 8, 9, 13, 15, 17, 18, 22.
+
+[OBS] Framework objective: explain why admissible speed changes force displacement of AP/grid isolation; ARW item 1 (tail displacement mechanism/applicability). This packet explains one existing selected E3 trace, not the full tail or four-item programme.
+
+[L] Paid grid reference using the same fixed six readings. Before replacing q, take physical speed indices (0,1,4,5,6,7,26,51), i.e. speeds a plus these indices with a>0. Their residues mod 8 are (0,1,4,5,6,7,2,3), a complete residue system. By `CompleteResidues` and the checked `gridGlobalIsolation` theorem (`LonelyRunnerFresh/Fresh/Framework.lean:74,95`, `LonelyRunnerFresh/Fresh/Grid.lean:348–359`), use grid step d=1, base v₀=a, and numerator 1 (coprime to 8) to obtain global isolation for this reference arrangement at t=1/8. The source theorem states isolation for every subject. Replacing only index 51 by 136 preserves the six fixed readings and yields the saved q=136 subject trace. At R=1 its q=136 reading is active and opens to 137/136, so this deformation leaves the reference instant for the subject; the actual saved chain then hands off through the readers listed below and is fixed at R=5/2 by the 26-reading exit. This is the exact grid anchor and one recorded deformation instance; it does not assert a universal one-mover deformation theorem. `Grid.lean` SHA-256 e3f71619f3414782e6634b9a6887fa2170d9b71120776d416fbc4008f5673ddb; `Framework.lean` SHA-256 092893c31215d45d238c8231d0c9a5b67dcbc53a9b90e4ab8036a0c36acf5d33.
+
+[OBS] Source binding: `comparable_family_study_2026_12_04/run_v1/A_cascades_v1.jsonl`, physical line 483, selected group `every_997th`, index 282151, stores h=[1,4,5,6,7,26,136], g=(1,4,5,6,7,26,136), denominator 1, seven moves, fixed phase R=5/2. The same index in `A_tuples_v1.tsv.gz` stores exactly (1,4,5,6,7,26,136), denominator 1, and smallest_R=5/2; hence the selected trace is bound to the matching primary tuple row. A_cascades source SHA-256: 1a833eebf3c157675d1b2585a1645f1dff9083a9698426346fa7063436267b5c. A_tuples SHA-256: 02eacec459d54c7d4ec1f061149d3a75c3d99182ae7170220d8022f07440a4b5.
+
+[T 1/1 saved record] The existing verifier_v3 receipt covers all selected A rows (589 traces, 1,107 instants), and its source binds selected trace tuples/readings by matching index. The trace row itself has checks a–d true and no recorded exceptions. Receipt: `verifier_repair_v3/run_v3/verifier_v3_results.json`, SHA-256 78d2f7996e16256cc2393614091b8d511941d8fe45c942824e39433523716dd5. Verifier source SHA-256: ba0df2984b688e4a4e836a6d1948c4742abf12ea8eadfdafd5404b28048c6a47. No verifier rerun, new population or cascade search was performed for this packet.
+
+[P] Use R=8t and exact actual opening for active d:
+H_d(R)=(8 ceil(dR/8−1/8)+1)/d,
+with activity exactly dist(dR/8,Z)<1/8. Only active readers enter the step maximum; all attaining the max are setters. Direct substitution at each already-recorded R gives:
+
+R=1: active {136}, H136=137/136; next R=137/136.
+R=137/136: active {7}, H7=9/7; next R=9/7.
+R=9/7: active {6}, H6=3/2; next R=3/2.
+R=3/2: active {5}, H5=9/5; next R=9/5.
+R=9/5: active {4}, H4=9/4; next R=9/4.
+R=9/4: active {7}, H7=17/7; next R=17/7.
+R=17/7: active {26}, H26=5/2; next R=5/2.
+R=5/2: active set empty; fixed.
+
+Each active set is a singleton, so there are no maximum-opening ties. Exact decisive phases/opening indices include: 136/8=17 at R=1 gives label/ceiling index 17 and opening 137/136; 7·137/(8·136)=959/1088 lies strictly inside the active band about 1, giving index 1 and 9/7; 6·(9/7)/8=27/28 is 1/28 from 1, giving index 1 and 3/2; 5·(3/2)/8=15/16 gives 9/5; 4·(9/5)/8=9/10 gives 9/4; 7·(9/4)/8=63/32 gives index 2 and 17/7; and 26·(17/7)/8=221/28=8−3/28 is strictly in-way, giving index 8 and H26=(8·8+1)/26=65/26=5/2. At each listed state all unlisted members of G have phase distance at least 1/8; no other reader competes.
+
+[P] The fixed endpoint R=5/2 is clear for every reading. Exact phases are: d=1:5/16; d=4:5/4; d=5:25/16; d=6:15/8; d=7:35/16; d=26:65/8; d=136:85/2. The d=6 and d=26 phases are exactly 1/8 from integers (strict InWay makes both clear); the other phases have distance >1/8. Thus the final d=26 opening lands at 5/2 and every reading is clear there. The phase equals t=R/8=5/16 in physical time.
+
+[OBS] Feature and forcing (rule 22): the initial q=136 reading sets the short first move 1→137/136; the core readers hand off successively through 9/7, 3/2, 9/5, 9/4 and 17/7. At 17/7 the distinct core reading 26 is re-entered in its strict in-way band near the integer phase 8 and uniquely forces the final opening 5/2. The tail reading 136 is clear at that penultimate phase (136·17/(56)=289/7, distance 2/7 from 41), so it does not set the last move.
+
+[OBS] Comparison with the reviewed second-core P18 family `(1,4,5,6,7,18,q)`, q≤56: the native max-next-opening rule is shared, and both chains reach the 17/7 phase after the same core handoffs from 9/7 onward. The last setter differs: in that family q can be active at 17/7 and, when q>945/17, sets 137/q; here disparity 18 is absent, q=136 is clear at 17/7, and core disparity 26 sets 5/2. The common mechanism is the local max rule; the exceptional feature is this record's late 26-reader opening and distinct terminal phase, not the P18 family's q-set final landing. These are not the same disparity family or same last-handoff mechanism instance.
+
+[OBS] Physical speeds `a` and `a+d` for d∈{1,4,5,6,7,26,136}, with a>0, realize these exact disparities; every speed is positive and pairwise distinct. No zero disparity or stationary runner is used.
+
+[OWED] This exact trace-level derivation establishes no family-wide tail implication, no global bound or classification, and no theorem acceptance. It is bounded evidence for this selected E3 item only. No compiler/Lean run or shared ledger/canonical edit was made.

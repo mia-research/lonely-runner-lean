@@ -1,0 +1,414 @@
+{
+  "verdict": "PASS",
+  "compiler_outcome": "SUCCESS",
+  "compiler_exit_code": 0,
+  "failure_reasons": [],
+  "evaluator_errors": [],
+  "private_declarations": [],
+  "printed_declarations": [
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopOffset",
+      "manifest_name": "N8Review.GridTop54To56.gridTopOffset",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopSpeed",
+      "manifest_name": "N8Review.GridTop54To56.gridTopSpeed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopReadings",
+      "manifest_name": "N8Review.GridTop54To56.gridTopReadings",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopIndex54",
+      "manifest_name": "N8Review.GridTop54To56.gridTopIndex54",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopOffset_zero",
+      "manifest_name": "N8Review.GridTop54To56.gridTopOffset_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopOffset_nonneg",
+      "manifest_name": "N8Review.GridTop54To56.gridTopOffset_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopOffset_injective",
+      "manifest_name": "N8Review.GridTop54To56.gridTopOffset_injective",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopArrangement",
+      "manifest_name": "N8Review.GridTop54To56.gridTopArrangement",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopDisparities",
+      "manifest_name": "N8Review.GridTop54To56.gridTopDisparities",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopReadings_explicit",
+      "manifest_name": "N8Review.GridTop54To56.gridTopReadings_explicit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopDmin",
+      "manifest_name": "N8Review.GridTop54To56.gridTopDmin",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop54CompleteResidues",
+      "manifest_name": "N8Review.GridTop54To56.gridTop54CompleteResidues",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop54GlobalIsolation",
+      "manifest_name": "N8Review.GridTop54To56.gridTop54GlobalIsolation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_clear_start_prefix",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_clear_start_prefix",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_clear_start_q",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_clear_start_q",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_start_fixed",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_start_fixed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopB",
+      "manifest_name": "N8Review.GridTop54To56.gridTopB",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopB_lower",
+      "manifest_name": "N8Review.GridTop54To56.gridTopB_lower",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopB_upper",
+      "manifest_name": "N8Review.GridTop54To56.gridTopB_upper",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_clear_B_except7",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_clear_B_except7",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_B_reader7_active",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_B_reader7_active",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_B_reader7_opening",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_B_reader7_opening",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_start_move",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_start_move",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_start_step",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_start_step",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_B_step",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_B_step",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_clear_C_except18",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_clear_C_except18",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_C_reader18_active",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_C_reader18_active",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_C_reader18_opening",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_C_reader18_opening",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_clear_C_q_low",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_clear_C_q_low",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_C_q_high_active",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_C_q_high_active",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_C_q_high_opening",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_C_q_high_opening",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_C_q_high_before_end",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_C_q_high_before_end",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_clear_C_prefix",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_clear_C_prefix",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_C_step",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_C_step",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_clear_end_prefix",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_clear_end_prefix",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_clear_end_q",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_clear_end_q",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_end_fixed",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_end_fixed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_start_lonely",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_start_lonely",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTop_end_lonely",
+      "manifest_name": "N8Review.GridTop54To56.gridTop_end_lonely",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopPhysicalStartIsolation",
+      "manifest_name": "N8Review.GridTop54To56.gridTopPhysicalStartIsolation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopPhysicalEndIsolation",
+      "manifest_name": "N8Review.GridTop54To56.gridTopPhysicalEndIsolation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopPhysicalIsolation",
+      "manifest_name": "N8Review.GridTop54To56.gridTopPhysicalIsolation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopFixedStartMove",
+      "manifest_name": "N8Review.GridTop54To56.gridTopFixedStartMove",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopActualCascadeEdges",
+      "manifest_name": "N8Review.GridTop54To56.gridTopActualCascadeEdges",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.GridTop54To56.gridTopCascadeApplication",
+      "manifest_name": "N8Review.GridTop54To56.gridTopCascadeApplication",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "manifest_kind": "module"
+}

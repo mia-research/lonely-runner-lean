@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-04T11:17:14.579548+00:00",
+  "updated_at_utc": "2026-12-04T12:56:00.850733+00:00",
   "objective": "Prove n=8 via the owner\u2019s AP/grid forced-displacement framework: G1 explain the actual cascade and G2 exhaustive finite mechanisms modulo d_min,d_max,scale, followed by unconditional physical per-subject Lean assembly. Tail-first is priority within this goal, not a replacement for it.",
   "post_compaction_review_2026_12_02": {
     "read_in_full": [
@@ -22,7 +22,7 @@
     "rules_review": "/root/h1_handover_mechanism approved the synthesis with scoped h1 and 25\u201329 wording.",
     "historical_status_boundaries_at_review": "Latest h1 v2 is an exact scoped landing derivation, not Lean acceptance or universal closure. The 25\u201329 parent report is partial; its claimed terminal tied-setter branch was flagged for an infeasibility correction. Existing audit jobs continue."
   },
-  "status": "active_codex_lead_common46_integrated",
+  "status": "active_codex_lead_common47_integrated",
   "native_mechanism_phase": {
     "client_date": "2026-12-02",
     "directory": "native_mechanism_phase_2026_12_02",
@@ -189,7 +189,7 @@
       "2": "Whole closed Root2Domain native CascadeFixes plus explicit physical normalization/rescaling and all7 saved residual cells; Common35 verified, universal membership remains separate.",
       "1": "Whole closed Root1Domain plus all6 saved residual cells and explicit physical consumer; Commons26-28. Universal membership remains separate."
     },
-    "current_common_import": "IntegratedNativeResultsV46.check_v1.json",
+    "current_common_import": "IntegratedNativeResultsV47.check_v4.json",
     "live_state_authority": "ZCODE_CURRENT_RUN.json. The other fields of this object are the Codex-rooted controller's record at wind-down."
   },
   "controlling_scope": [
@@ -1222,14 +1222,14 @@
     "handover": "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt",
     "owner_instruction_2026_12_04": "Owner wound down the Codex-rooted workflow (near its token limit) and handed control to ZCode root, allocating work to codex, claude and subagents.",
     "frontier": {
-      "last_integrated_common_import": "IntegratedNativeResultsV46",
+      "last_integrated_common_import": "IntegratedNativeResultsV47",
       "goal_complete": false,
       "G1_G2": "both open globally",
-      "common_import": "IntegratedNativeResultsV45",
-      "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV45.check_v1.json",
-      "verification_record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V45_VERIFICATION_2026_12_04_v1.json",
+      "common_import": "IntegratedNativeResultsV47",
+      "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV47.check_v4.json",
+      "verification_record": "lead_coordination_2026_12_04/COMMON47_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
       "modules": [
-        "ZCodeTailCanonicalHandoversDec4V4"
+        "GridTop54To56ConsumerV4"
       ]
     },
     "independent_verification_of_handover_on_resumption": {
@@ -1659,7 +1659,22 @@
       "verdict_of_record": "zcode_verdict_eval_2026_12_04_v3.py over the canonical checker's output, with a manifest from manifest_builder_2026_12_04_v5.py"
     },
     "owner_instructions_commits_2026_12_04_evening": "owner message, 2026-12-04 (evening): \"I don't think you need my input for a commit\". Standing instruction, in the root's reading: the root commits the record whenever it judges fit, without asking and without a per-commit request; this line is the request that RULES_n8_v5 rule 16 refers to. Pushing is not covered and stays unasked-for.",
-    "scope_note": "Historical ZCode controller receipts; accepted frontier remains V46. Current lead/goal/queue are in ZCODE_CURRENT_RUN.json."
+    "scope_note": "Historical ZCode controller receipts; accepted frontier remains V46. Current lead/goal/queue are in ZCODE_CURRENT_RUN.json.",
+    "integration_v47": {
+      "common_import": "IntegratedNativeResultsV47",
+      "verification_record": "lead_coordination_2026_12_04/COMMON47_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
+      "runner_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV47.check_v4.json",
+      "modules": [
+        "GridTop54To56ConsumerV4"
+      ],
+      "exit_code": 0,
+      "axiom_prints": 9,
+      "acceptance": "lead_coordination_2026_12_04/COMMON47_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
+      "exact_case_acceptance": "lead_coordination_2026_12_04/GRID54_CONTINUOUS_CASE_ACCEPTANCE_v1.json",
+      "universal_tail_complete": false,
+      "global_n8_complete": false,
+      "four_item_programme_complete": false
+    }
   },
   "historical_runs": {
     "codex_goal_winddown_2026_12_04": {

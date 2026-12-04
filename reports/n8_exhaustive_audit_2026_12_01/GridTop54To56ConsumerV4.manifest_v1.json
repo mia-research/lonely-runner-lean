@@ -1,0 +1,30 @@
+{
+  "kind": "module",
+  "declarations": [
+    {
+      "name": "N8Review.GridTop54To56Consumer.gridTopConsumerDifferences",
+      "private": false,
+      "line": 14,
+      "form": "def"
+    },
+    {
+      "name": "N8Review.GridTop54To56Consumer.gridTopConsumerImage",
+      "private": false,
+      "line": 18,
+      "form": "theorem"
+    },
+    {
+      "name": "N8Review.GridTop54To56Consumer.gridTopSavedBandClearPoint",
+      "private": false,
+      "line": 60,
+      "form": "theorem"
+    },
+    {
+      "name": "N8Review.GridTop54To56Consumer.no_saved_band_clear_is_impossible",
+      "private": false,
+      "line": 76,
+      "form": "theorem"
+    }
+  ],
+  "source_census_notes": []
+}

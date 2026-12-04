@@ -1,0 +1,5 @@
+# GridTop54To56V5 scope note
+
+V5 preserves V4's continuous family, physical-subject, cascade, and endpoint-isolation statements. Its sole source change is a local Lean elaboration budget setting on `gridTop_C_step`; it adds no mathematical premise or conclusion. The checked-reference pattern `set_option maxHeartbeats 0 in` is already used in existing report modules.
+
+The endpoint has `t=25/144`, hence normalized `R=25/18`. A separate staged consumer adapter attempts the report-local `SavedBandClearPoint` join for this continuous slice. Neither this module nor the adapter establishes universal TailBelow17 closure, other subjects or families, or the complete n=8 result. V5 awaits root-controlled compilation and review; it is not accepted.

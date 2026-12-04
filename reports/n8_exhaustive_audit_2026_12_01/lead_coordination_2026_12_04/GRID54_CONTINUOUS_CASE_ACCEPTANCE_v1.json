@@ -1,0 +1,43 @@
+{
+  "status": "accepted_exact_continuous_case",
+  "accepted_by": "codex_lead",
+  "ARW_item": 1,
+  "artifacts": {
+    "GridTop54To56V7": {
+      "source_sha256": "7c0afca2b4f9cd8d10c35fb95d8b84d1b0757f88bc8cc3a9f8eaf7c4b62726a7",
+      "output_sha256": "925ae312d398ac5235d003a0145206d8140e88271657428bc8716cf9fc406ea1",
+      "check_record": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V7.check_v2.json",
+      "check_record_sha256": "0479201be560de20c1a0fa930b9e583bd25d765a649cc9b11033c4756960e484",
+      "verdict": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V7.verdict_v1.json",
+      "verdict_sha256": "7465dd65ae03479cf2da1014ff30b10f1e315663e805ae3fedd3963d878903ff",
+      "declarations": 45
+    },
+    "GridTop54To56ConsumerV4": {
+      "source_sha256": "1a15a13c463e5be58097e97d212dd6c725bbc91787ac9f4ee427af60bd614047",
+      "output_sha256": "bfc5e5f52328e1247b5a16c73f5e40e6dc068b6bf5ae5318ed850d65eae580f0",
+      "check_record": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56ConsumerV4.check_v4.json",
+      "check_record_sha256": "d8db61becea27157f559b3f7e0302868cfd18e23e7d8799d5c91f685f8147d16",
+      "verdict": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56ConsumerV4.verdict_v1.json",
+      "verdict_sha256": "ac62ef8bab050056bc8af4019ffc9e2cdcbd97a21524ccbb6b002771af60822d",
+      "declarations": 4
+    }
+  },
+  "independent_review": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/GRID54_V7_AND_CONSUMER_SOURCE_REVIEW_v1.txt",
+  "independent_review_sha256": "e0cb1578cef7781f39d4a9e543364db9524d1107a35d8f531b12bbdf3d00ad9f",
+  "physical_scope": "Eight speeds a+(0,1,3,4,5,7,18,q), a>0 and 54<=q<=56; subject index0 has moving physical speeda, exact disparity image and d_min=1.",
+  "checked_mechanism": "q<=55 fixed at t=1/8. For55<q<=56 actual moves1/8 ->57/(8q) ->9/56 ->25/144, then fixed; complete-residue referenceq54 paid, opening maxima and closed-clear boundaries checked.",
+  "checked_physical_conclusion": "IsArrangement and Isolation for subject index0 on this entire continuous family; no supplied lonely point or moves are universal hypotheses.",
+  "checked_consumer": "The normalized seven-vector has SavedBandClearPoint atR25/18. Its noBand negation is impossible on this slice.",
+  "G1_contribution": "One actual grid-deformation displacement mechanism with losing active top reader at the third handoff and endpoint clearance.",
+  "G2_contribution": "One real parameter slice split atq55; no exhaustive classification of all comparable residuals.",
+  "limits": [
+    "Not arbitrary real comparable-tail witness or full-domain emptiness",
+    "Not TailBelow17/cap49 completion",
+    "Not isolation for all subjects of all arrangements",
+    "Not completion of the full four-item programme",
+    "No new global time,move or word cap"
+  ],
+  "frontier_before_common_import": "IntegratedNativeResultsV46",
+  "common_import_pending": "IntegratedNativeResultsV47",
+  "canonical_audit_manifest_and_SQLite_modified": false
+}
