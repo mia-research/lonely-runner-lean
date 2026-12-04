@@ -1,0 +1,49 @@
+{
+ "record": "INTEGRATED_NATIVE_RESULTS_V46_VERIFICATION_2026_12_04_v1",
+ "created_utc": "2026-12-04T08:12:01.089809+00:00",
+ "controller": "zcode_root",
+ "common_import": "IntegratedNativeResultsV46",
+ "imports": "IntegratedNativeResultsV45 plus the module below. No other new dependency.",
+ "check": {
+  "exit_code": 0,
+  "axiom_prints": 1,
+  "axioms_within_standard": true,
+  "source_sha256": "96aaef5ef8ad37d0151ae655158f2d7ae9a791020f6d78c7bea25579ee6a9582",
+  "check_record_sha256": "7a4311feeb1d1228670741894e734ace022a56fe56d6961390793693e210b407",
+  "runner_record": "ZCODE_ROOT_CHECK_COMMON46_w1.json"
+ },
+ "modules": [
+  {
+   "module": "ZCodeTailAnchorWindowDec4V1",
+   "build": {
+    "status": "checked",
+    "exit_code": 0,
+    "check_record": "ZCodeTailAnchorWindowDec4V1.check_v1.json",
+    "check_record_sha256": "6fc6c33505c23435d7734857db41eb2d25625da5e33608b7a8417cc1452c96eb",
+    "axiom_prints": 1,
+    "source_matches_disk": true
+   },
+   "correctness_review": {
+    "file": "ZCodeReviewAnchorWindowV1_2026_12_04_v1.md",
+    "sha256": "0db21bbad3d2aa2f4851369fe6b997214dcbd3ca62b6293e540c0c8b68e51728",
+    "verdict": "APPROVE-WITH-NOTES",
+    "block": 0,
+    "major": 0,
+    "minor": 2
+   },
+   "frame_review": {
+    "file": "ZCodeReviewAnchorWindowV1_2026_12_04_v1.md",
+    "sha256": "0db21bbad3d2aa2f4851369fe6b997214dcbd3ca62b6293e540c0c8b68e51728",
+    "verdict": "APPROVE-WITH-NOTES",
+    "note": "one review file covers correctness and framework frame"
+   },
+   "integration": "IntegratedNativeResultsV46",
+   "root_confirmed_notes": [
+    "F1 (MINOR, confirmed): the first inequality keeps the literal 9/8 (subject line 48: (9 : \u211d) / 8 < T (n+1)) where every other 9/8 of the paid conclusion is transported to T n. Equivalent under the entry hypothesis; the goal is closed by rw [entry, h1, h2, h3]. It is the form the brief prescribed.",
+    "F2 (MINOR, confirmed): the header line 4 reads PARTIAL, staged source, uncompiled by this worker; that is the worker's status at delivery. The check record and this record carry the current status."
+   ]
+  }
+ ],
+ "scope": "Coexistence of a scoped result at its recorded premises. Not an unconditional universal assembly. G1 and G2 remain open.",
+ "not_yet_integrated": []
+}

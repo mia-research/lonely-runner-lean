@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-04T08:03:10.082711+00:00",
+  "updated_at_utc": "2026-12-04T08:12:01.175036+00:00",
   "objective": "Advance n8 Actual Remaining Work toward unconditional physical Lean proof through owner AP/grid/native cascade framework",
   "post_compaction_review_2026_12_02": {
     "read_in_full": [
@@ -22,7 +22,7 @@
     "rules_review": "/root/h1_handover_mechanism approved the synthesis with scoped h1 and 25\u201329 wording.",
     "historical_status_boundaries_at_review": "Latest h1 v2 is an exact scoped landing derivation, not Lean acceptance or universal closure. The 25\u201329 parent report is partial; its claimed terminal tied-setter branch was flagged for an infeasibility correction. Existing audit jobs continue."
   },
-  "status": "active_zcode_root_common45_integrated",
+  "status": "active_zcode_root_common46_integrated",
   "native_mechanism_phase": {
     "client_date": "2026-12-02",
     "directory": "native_mechanism_phase_2026_12_02",
@@ -189,7 +189,7 @@
       "2": "Whole closed Root2Domain native CascadeFixes plus explicit physical normalization/rescaling and all7 saved residual cells; Common35 verified, universal membership remains separate.",
       "1": "Whole closed Root1Domain plus all6 saved residual cells and explicit physical consumer; Commons26-28. Universal membership remains separate."
     },
-    "current_common_import": "IntegratedNativeResultsV45.check_v1.json",
+    "current_common_import": "IntegratedNativeResultsV46.check_v1.json",
     "live_state_authority": "ZCODE_CURRENT_RUN.json. The other fields of this object are the Codex-rooted controller's record at wind-down."
   },
   "controlling_scope": [
@@ -1224,7 +1224,7 @@
     "handover": "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt",
     "owner_instruction_2026_12_04": "Owner wound down the Codex-rooted workflow (near its token limit) and handed control to ZCode root, allocating work to codex, claude and subagents.",
     "frontier": {
-      "last_integrated_common_import": "IntegratedNativeResultsV45",
+      "last_integrated_common_import": "IntegratedNativeResultsV46",
       "goal_complete": false,
       "G1_G2": "both open globally",
       "common_import": "IntegratedNativeResultsV45",
@@ -1548,8 +1548,8 @@
         "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
         "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
       },
-      "next": "Collect the record search, the tooling review and the six-inequalities review at their notifications. Credit ZCodeTailAnchorWindowDec4V1 only on APPROVE with root confirmation, then integrate as Common46. Adopt the evaluator only on APPROVE. Put the tail-premise question and the cascade study to the owner; no study before the record search returns.",
-      "state": "targets 1 and 2 credited; the six inequalities kernel-clean under review; the core has no statement; a question about what the canonical tail premise asks is put to the owner",
+      "next": "Collect the record search and the tooling review at their notifications. Adopt the evaluator only on APPROVE. Put the tail-premise question and the cascade study to the owner; no study before the record search returns.",
+      "state": "targets 1 and 2 and the six anchor inequalities credited; the core has no statement; a question about what the canonical tail premise asks is put to the owner",
       "step_2_displacement_question": {
         "worker": "claude",
         "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
@@ -1558,7 +1558,7 @@
       },
       "step_3_targets_1_2": {
         "state": "[L] credited at exact scope in IntegratedNativeResultsV45",
-        "owed": "resolved at the kernel by ZCodeTailAnchorWindowDec4V1 (review running)"
+        "owed": "none at this scope: the six inequalities are credited in IntegratedNativeResultsV46 (ZCodeTailAnchorWindowDec4V1)"
       },
       "tail_premise_question_2026_12_04": {
         "verified_statements": "[L] Cascade.lean:430 cascadeFixes_iff_isolation (isolation equals the cascade's fixing, no condition on where); :415 fixed_is_first_isolation (the fix is the first lonely instant); FilterSkeleton.lean:145 InWindow01 (the scaled instant lies in [1,7] or [9,15]); FilterAssembly.lean:1102 TailBelow17, consumed by BandAssembly6.lean:41 lonelyRunnerEight_of_band_tail6.",
@@ -1599,7 +1599,7 @@
       "generation 3 (updater v3, tag common44_w01_fix): the misspelled key dropped, the wind-down block scoped. A corrective fragment built from generation 1 was refused by the generation check while the live record stood at generation 2."
     ],
     "publication_notes_2026_12_04_addendum": [
-      "generation 9 (tag three_reviews): codex tooling round 2 and the six-inequalities module collected; three review or search packets running; the tail-premise question put to the owner."
+      "generation 10 (tag common46): ZCodeTailAnchorWindowDec4V1 credited at exact scope; frontier IntegratedNativeResultsV46, set in the run record and in the ledgers' compatibility field together."
     ],
     "commits_2026_12_04": [
       "aed2a367",
@@ -1616,6 +1616,16 @@
       ],
       "exit_code": 0,
       "axiom_prints": 2
+    },
+    "integration_v46": {
+      "common_import": "IntegratedNativeResultsV46",
+      "verification_record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V46_VERIFICATION_2026_12_04_v1.json",
+      "runner_record": "ZCODE_ROOT_CHECK_COMMON46_w1.json",
+      "modules": [
+        "ZCodeTailAnchorWindowDec4V1"
+      ],
+      "exit_code": 0,
+      "axiom_prints": 1
     }
   },
   "historical_runs": {

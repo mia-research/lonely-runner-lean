@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "active_chat",
-  "updated_at_utc": "2026-12-04T08:03:10.082711+00:00",
+  "updated_at_utc": "2026-12-04T08:12:01.175036+00:00",
   "objective": "Keep advancing the n=8 Actual Remaining Work list towards a Lean proof of n=8 through the owner cascade/framework, explaining forced individual displacement.",
   "controller": "zcode_root",
   "governing": [
@@ -2010,7 +2010,7 @@
       "new_research_jobs": false
     }
   ],
-  "status": "active_zcode_root_common45_integrated",
+  "status": "active_zcode_root_common46_integrated",
   "resume_sequence": [
     "Authority: reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json; run zcode_consistency_check_2026_12_04_v1.py before acting.",
     "Work the concentration item only (the comparable tail). Paused strands do not refill without owner direction.",
@@ -2069,7 +2069,7 @@
     "g1_g2_separately_audited": true
   },
   "latest_handoff": "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt",
-  "latest_check_delta": "Common45 integrated: canonical handovers V4 (codex source V2, header-only root revisions), comparable tail targets 1 and 2 at the canonical cascade indices, review APPROVE-WITH-NOTES confirmed.",
+  "latest_check_delta": "Common46 integrated: anchor window V4 (codex), target 2 with the six paid inequalities; review APPROVE-WITH-NOTES confirmed.",
   "external_worker_poll_policy": "Active for zcode_root. codex exec and claude -p runs carry a run tag under zcode_runs/ with a stdout log, a FINAL file and a meta file. The FINAL is read at the completion notification before any disposition. A usage-limit answer is unavailable, not failed.",
   "suspended_resume_queue": [],
   "conversation_completeness_review": {
@@ -2281,7 +2281,7 @@
       "not_claimed": "no universal arrangement membership, no global budget, no n=8 assembly; G1 and G2 open"
     },
     "frontier": {
-      "last_integrated_common_import": "IntegratedNativeResultsV45",
+      "last_integrated_common_import": "IntegratedNativeResultsV46",
       "goal_complete": false,
       "G1_G2": "both open globally",
       "common_import": "IntegratedNativeResultsV45",
@@ -2375,8 +2375,8 @@
         "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
         "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
       },
-      "next": "Collect the record search, the tooling review and the six-inequalities review at their notifications. Credit ZCodeTailAnchorWindowDec4V1 only on APPROVE with root confirmation, then integrate as Common46. Adopt the evaluator only on APPROVE. Put the tail-premise question and the cascade study to the owner; no study before the record search returns.",
-      "state": "targets 1 and 2 credited; the six inequalities kernel-clean under review; the core has no statement; a question about what the canonical tail premise asks is put to the owner",
+      "next": "Collect the record search and the tooling review at their notifications. Adopt the evaluator only on APPROVE. Put the tail-premise question and the cascade study to the owner; no study before the record search returns.",
+      "state": "targets 1 and 2 and the six anchor inequalities credited; the core has no statement; a question about what the canonical tail premise asks is put to the owner",
       "step_2_displacement_question": {
         "worker": "claude",
         "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
@@ -2385,7 +2385,7 @@
       },
       "step_3_targets_1_2": {
         "state": "[L] credited at exact scope in IntegratedNativeResultsV45",
-        "owed": "resolved at the kernel by ZCodeTailAnchorWindowDec4V1 (review running)"
+        "owed": "none at this scope: the six inequalities are credited in IntegratedNativeResultsV46 (ZCodeTailAnchorWindowDec4V1)"
       },
       "tail_premise_question_2026_12_04": {
         "verified_statements": "[L] Cascade.lean:430 cascadeFixes_iff_isolation (isolation equals the cascade's fixing, no condition on where); :415 fixed_is_first_isolation (the fix is the first lonely instant); FilterSkeleton.lean:145 InWindow01 (the scaled instant lies in [1,7] or [9,15]); FilterAssembly.lean:1102 TailBelow17, consumed by BandAssembly6.lean:41 lonelyRunnerEight_of_band_tail6.",
@@ -2426,7 +2426,7 @@
       "generation 3 (updater v3, tag common44_w01_fix): the misspelled key dropped, the wind-down block scoped. A corrective fragment built from generation 1 was refused by the generation check while the live record stood at generation 2."
     ],
     "publication_notes_2026_12_04_addendum": [
-      "generation 9 (tag three_reviews): codex tooling round 2 and the six-inequalities module collected; three review or search packets running; the tail-premise question put to the owner."
+      "generation 10 (tag common46): ZCodeTailAnchorWindowDec4V1 credited at exact scope; frontier IntegratedNativeResultsV46, set in the run record and in the ledgers' compatibility field together."
     ],
     "commits_2026_12_04": [
       "aed2a367",
@@ -2443,6 +2443,16 @@
       ],
       "exit_code": 0,
       "axiom_prints": 2
+    },
+    "integration_v46": {
+      "common_import": "IntegratedNativeResultsV46",
+      "verification_record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V46_VERIFICATION_2026_12_04_v1.json",
+      "runner_record": "ZCODE_ROOT_CHECK_COMMON46_w1.json",
+      "modules": [
+        "ZCodeTailAnchorWindowDec4V1"
+      ],
+      "exit_code": 0,
+      "axiom_prints": 1
     }
   },
   "suspended_resume_queue_disposition": {

@@ -1,16 +1,16 @@
 # Current run sheet, n=8 report workflow
-Generated from `ZCODE_CURRENT_RUN.json`, generation 9, published 2026-12-04T08:03:10.082711+00:00 by tag `three_reviews`. Do not edit; regenerate from the record.
+Generated from `ZCODE_CURRENT_RUN.json`, generation 10, published 2026-12-04T08:12:01.175036+00:00 by tag `common46`. Do not edit; regenerate from the record.
 
 - Scope: n=8 Lonely Runner programme: the report-only native mechanism workflow under reports/n8_exhaustive_audit_2026_12_01/ and its native_mechanism_phase_2026_12_02/ directory. Active proof data, the canonical audit manifest and SQLite are outside this scope.
 - Controller: `zcode_root`, epoch `zcode_root_2026_12_04` (ZCode root session. Workers: ZCode Agent subagents, codex exec, claude -p. The root is the only Lean checker, promoter and publisher.).
 - Owner authority: owner message, 2026-12-04 (root session): control handed to ZCode root, allocating work to codex, claude and subagents | owner message, 2026-12-04 about 12:57 AEST: codex released; commit as we go; concentrate on one item (CURRENT_STATE.zcode_root_2026_12_04.owner_instructions_2026_12_04_1257_aest) | owner message, 2026-12-04 after 13:18 AEST: no stationary runner; no references to proofs known not to extend to 8 runners (contract v2 rules 9 and 13)
 - Mode: active; the concentration item only (the comparable tail). Other strands are paused and do not refill without owner direction.
 - Wakeups: Background-task completion notifications in the ZCode root session (subagents, codex exec, claude -p). No scheduler and no periodic automation. Last receipt: codex exec codex_tail_target_v1, rc 0, 2026-12-04T03:20:39Z.
-- Last runtime observation: 2026-12-04 about 18:25 AEST: ZCodeTailAnchorWindowDec4V1 kernel PASS; three ZCode subagents launched (record search; tooling review; module review).
-- Frontier: `IntegratedNativeResultsV45`, record `native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V45_VERIFICATION_2026_12_04_v1.json`. Goal complete: False. G1 and G2 are both open globally.
-- Active item: Comparable tail: the content of TailBelow17 after the paid separations. The one item the owner asked to concentrate on. State: targets 1 and 2 credited; the six inequalities kernel-clean under review; the core has no statement; a question about what the canonical tail premise asks is put to the owner
-- Next: Collect the record search, the tooling review and the six-inequalities review at their notifications. Credit ZCodeTailAnchorWindowDec4V1 only on APPROVE with root confirmation, then integrate as Common46. Adopt the evaluator only on APPROVE. Put the tail-premise question and the cascade study to the owner; no study before the record search returns.
-- Running: record_search_survivor, review_codex_tooling2, review_anchorwin_v1
+- Last runtime observation: 2026-12-04 about 18:40 AEST: ZCodeTailAnchorWindowDec4V1 review APPROVE-WITH-NOTES confirmed; IntegratedNativeResultsV46 kernel PASS (exit 0, 1 axiom print).
+- Frontier: `IntegratedNativeResultsV46`, record `native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V46_VERIFICATION_2026_12_04_v1.json`. Goal complete: False. G1 and G2 are both open globally.
+- Active item: Comparable tail: the content of TailBelow17 after the paid separations. The one item the owner asked to concentrate on. State: targets 1 and 2 and the six anchor inequalities credited; the core has no statement; a question about what the canonical tail premise asks is put to the owner
+- Next: Collect the record search and the tooling review at their notifications. Adopt the evaluator only on APPROVE. Put the tail-premise question and the cascade study to the owner; no study before the record search returns.
+- Running: record_search_survivor, review_codex_tooling2
 - Ready packets: none
 - Paused (no refill without owner direction): Root50 leading-return corollaries (brief audited, held), AfterX case tree (subagent stopped at the usage limit; not resumed), closed-domain mechanism classification (not resumed), band and tranche residue (other sessions' pipelines)
 - Owed gates: OWED: Claude rules-auditor re-check of owner reports v5, v6, v7 and of two substitute-audited briefs. Owner reports v8, v11, v13 audited by the Claude agent; the open item is rule 21 on the run sheet, put to the owner.

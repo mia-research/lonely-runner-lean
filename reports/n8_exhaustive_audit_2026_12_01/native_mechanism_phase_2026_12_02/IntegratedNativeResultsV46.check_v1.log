@@ -1,0 +1,3 @@
+'N8Review.ZCodeTailAnchorWindowDec4V1.canonical_anchor_three_handovers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
