@@ -1,0 +1,771 @@
+# Exact source bundle for whole-tail reconciliation
+
+Verbatim Lean excerpts from frozen sources. Proof snippets are included where they carry the actual-max/passage argument; source hashes and exact line ranges identify each excerpt. This bundle is source context, not a new Lean check receipt.
+
+## Framework definitions; `LonelyRunnerFresh/Fresh/Framework.lean`, SHA-256 092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33
+
+```lean
+/-- Runner at disparity `d` is in the way at `t`: it is within `1/8` of a whole lap of the subject. -/
+-- STANDING: DEFINITION
+def InWay (d t : ℝ) : Prop := distInt (d * t) < 1 / 8
+
+/-- The next opening of runner `d` after `t`: the instant at which it stands at exactly `1/8` past a lap line. -/
+noncomputable def nextOpening (d t : ℝ) : ℝ := (((⌈d * t - 1 / 8⌉ : ℤ) : ℝ) + 1 / 8) / d
+
+/-- One cascade move: go to the largest next opening among the runners in the way; fix `t` if none is in the way. -/
+-- STANDING: DEFINITION
+def IsMove (ds : Finset ℝ) (t t' : ℝ) : Prop :=
+  ((∀ d ∈ ds, ¬ InWay d t) ∧ t' = t) ∨
+  (∃ d ∈ ds, InWay d t ∧ t' = nextOpening d t ∧ ∀ d' ∈ ds, InWay d' t → nextOpening d' t ≤ t')
+
+/-- The cascade from `t₀` reaches a fixed point. -/
+-- STANDING: DEFINITION
+def CascadeFixes (ds : Finset ℝ) (t₀ : ℝ) : Prop :=
+  ∃ seq : ℕ → ℝ, seq 0 = t₀ ∧ (∀ n, IsMove ds (seq n) (seq (n + 1))) ∧ ∃ N, seq (N + 1) = seq N
+
+```
+
+## Cascade openings, actual steps, and finite-openings theorem; `LonelyRunnerFresh/Fresh/Cascade.lean`, SHA-256 12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f
+
+```lean
+/-- In the way means within `1/8` of a whole lap `k` (the nearest integer). -/
+theorem exists_near_int {d t : ℝ} (h : InWay d t) : ∃ k : ℤ, |d * t - k| < 1 / 8 :=
+  ⟨round (d * t), h⟩
+
+#print axioms exists_near_int
+
+/-- Within `1/8` of the lap `k`, the next opening is `(k + 1/8)/d`. -/
+theorem nextOpening_eq {d t : ℝ} {k : ℤ} (hk : |d * t - k| < 1 / 8) :
+    nextOpening d t = ((k : ℝ) + 1 / 8) / d := by
+  unfold nextOpening
+  have hc : ⌈d * t - 1 / 8⌉ = k := by
+    rw [Int.ceil_eq_iff]
+    have := abs_lt.mp hk
+    constructor <;> linarith
+  rw [hc]
+
+#print axioms nextOpening_eq
+
+/-- **A runner in the way stays in the way until its next opening**: every instant of `[t, nextOpening d t)` has it
+within `1/8` of the same lap. -/
+theorem inWay_until_opening {d t s : ℝ} (hd : 0 < d) (h : InWay d t) (hts : t ≤ s)
+    (hs : s < nextOpening d t) : InWay d s := by
+  obtain ⟨k, hk⟩ := exists_near_int h
+  rw [nextOpening_eq hk, lt_div_iff₀ hd] at hs
+  have h1 := abs_lt.mp hk
+  have hds : d * t ≤ d * s := mul_le_mul_of_nonneg_left hts hd.le
+  unfold InWay
+  refine lt_of_le_of_lt (distInt_le (d * s) k) ?_
+  rw [abs_lt]
+  constructor <;> nlinarith
+
+#print axioms inWay_until_opening
+
+/-- The subject is lonely at `s` for the disparities `ds`: every runner at distance at least `1/8` (closed). -/
+-- STANDING: DEFINITION
+def LonelyAt (ds : Finset ℝ) (s : ℝ) : Prop := ∀ d ∈ ds, (1 / 8 : ℝ) ≤ distInt (d * s)
+
+theorem not_inWay_iff {d t : ℝ} : ¬ InWay d t ↔ (1 / 8 : ℝ) ≤ distInt (d * t) := not_lt
+
+#print axioms not_inWay_iff
+
+theorem isMove_le_of_lonely {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d) {t t' s : ℝ}
+    (hl : LonelyAt ds s) (hts : t ≤ s) (hm : IsMove ds t t') : t' ≤ s := by
+  rcases hm with ⟨_, rfl⟩ | ⟨d, hd, hw, rfl, _⟩
+  · exact hts
+  · exact nextOpening_le_of_lonely hpos hl hts hd hw
+
+#print axioms isMove_le_of_lonely
+
+theorem isMove_self_iff {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d) {t : ℝ} :
+    IsMove ds t t ↔ LonelyAt ds t := by
+  constructor
+  · rintro (⟨h, _⟩ | ⟨d, hd, hw, he, _⟩)
+    · exact fun d hd => not_inWay_iff.mp (h d hd)
+    · exact absurd he (ne_of_lt (lt_nextOpening (hpos d hd) hw))
+  · intro hl
+    exact Or.inl ⟨fun d hd => not_inWay_iff.mpr (hl d hd), rfl⟩
+
+#print axioms isMove_self_iff
+
+/-- **The cascade is deterministic**: the move from `t` is unique (rule 14, the cascade is not random). -/
+theorem isMove_unique {ds : Finset ℝ} {t t₁ t₂ : ℝ} (h₁ : IsMove ds t t₁) (h₂ : IsMove ds t t₂) : t₁ = t₂ := by
+  rcases h₁ with ⟨hn₁, rfl⟩ | ⟨d₁, hd₁, hw₁, he₁, hmax₁⟩ <;>
+    rcases h₂ with ⟨hn₂, rfl⟩ | ⟨d₂, hd₂, hw₂, he₂, hmax₂⟩
+  · rfl
+  · exact absurd hw₂ (hn₁ d₂ hd₂)
+  · exact absurd hw₁ (hn₂ d₁ hd₁)
+  · apply le_antisymm
+    · rw [he₁]; exact hmax₂ d₁ hd₁ hw₁
+    · rw [he₂]; exact hmax₁ d₂ hd₂ hw₂
+
+#print axioms isMove_unique
+
+/-- **The move always exists**: if nobody is in the way, fix; otherwise the largest next opening over the (finite,
+nonempty) set of runners in the way. -/
+theorem exists_isMove (ds : Finset ℝ) (t : ℝ) : ∃ t', IsMove ds t t' := by
+  by_cases h : ∃ d ∈ ds, InWay d t
+  · have hne : (ds.filter (fun d => InWay d t)).Nonempty := by
+      obtain ⟨d, hd, hw⟩ := h
+      exact ⟨d, Finset.mem_filter.mpr ⟨hd, hw⟩⟩
+    obtain ⟨d, hdF, hmax⟩ := (ds.filter (fun d => InWay d t)).exists_max_image (fun d => nextOpening d t) hne
+    rw [Finset.mem_filter] at hdF
+    exact ⟨nextOpening d t, Or.inr ⟨d, hdF.1, hdF.2, rfl,
+      fun d' hd' hw' => hmax d' (Finset.mem_filter.mpr ⟨hd', hw'⟩)⟩⟩
+  · push Not at h
+    exact ⟨t, Or.inl ⟨h, rfl⟩⟩
+
+#print axioms exists_isMove
+
+/-- The move as a function (its value is unique by `isMove_unique`). -/
+noncomputable def step (ds : Finset ℝ) (t : ℝ) : ℝ := Classical.choose (exists_isMove ds t)
+
+theorem isMove_step (ds : Finset ℝ) (t : ℝ) : IsMove ds t (step ds t) :=
+  Classical.choose_spec (exists_isMove ds t)
+
+/-- The openings of the runners of `ds` at laps `0 … ⌈d·s⌉`: a finite set. -/
+noncomputable def openingsUpTo (ds : Finset ℝ) (s : ℝ) : Finset ℝ :=
+  ds.biUnion (fun d => (Finset.Icc (0 : ℤ) ⌈d * s⌉).image (fun k : ℤ => ((k : ℝ) + 1 / 8) / d))
+
+/-- A move from a positive `t ≤ s` (with `s` lonely) either fixes `t` or lands on one of the openings up to `s`.
+(Provenance: the inductive step of `MomentIterationN.iterate_mem_openings`.) -/
+theorem isMove_mem_openings {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d) {t t' s : ℝ} (ht : 0 < t)
+    (hl : LonelyAt ds s) (hts : t ≤ s) (hm : IsMove ds t t') : t' = t ∨ t' ∈ openingsUpTo ds s := by
+  have hle := isMove_le_of_lonely hpos hl hts hm
+  rcases hm with ⟨_, rfl⟩ | ⟨d, hd, hw, rfl, _⟩
+  · exact Or.inl rfl
+  · right
+    have hdpos := hpos d hd
+    have hgt := lt_nextOpening hdpos hw
+    obtain ⟨k, hk⟩ := exists_near_int hw
+    rw [nextOpening_eq hk] at hle hgt ⊢
+    have hk_up : (k : ℝ) ≤ d * s := by
+      rw [div_le_iff₀ hdpos] at hle
+      linarith
+    have hk_lo : (0 : ℝ) < (k : ℝ) + 1 / 8 := by
+      have : 0 < ((k : ℝ) + 1 / 8) / d := lt_trans ht hgt
+      exact (div_pos_iff_of_pos_right hdpos).mp this
+    have hk0 : (0 : ℤ) ≤ k := by
+      by_contra hc
+      push Not at hc
+      have : (k : ℝ) ≤ -1 := by exact_mod_cast (show k ≤ -1 by omega)
+      linarith
+    have hkc : k ≤ ⌈d * s⌉ := by
+      have := Int.le_ceil (d * s)
+      exact_mod_cast le_trans hk_up this
+    exact Finset.mem_biUnion.mpr ⟨d, hd, Finset.mem_image.mpr ⟨k, Finset.mem_Icc.mpr ⟨hk0, hkc⟩, rfl⟩⟩
+
+#print axioms isMove_mem_openings
+
+/-- **A lonely instant forces the cascade to fix.**  From a positive `t₀ ≤ s`, with `s` lonely, the cascade sequence
+reaches a fixed point.
+
+The argument: every term is `≤ s` (no overshoot), a term that is not fixed is strictly passed (`lt_of_isMove_of_ne`),
+and every term lies in the finite set `insert t₀ (openingsUpTo ds s)`.
+[PROVISIONAL: counting tool] the last step (an injective map from `ℕ` into a finite set is impossible) supports the
+claim "the sequence cannot move forever below `s`".
+(Provenance: `MomentIterationN.exists_fixed_of_lonely`.) -/
+theorem exists_fixed_of_lonely {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d) {t₀ s : ℝ} (ht₀ : 0 < t₀)
+    (hl : LonelyAt ds s) (h0 : t₀ ≤ s) :
+    ∃ N, cascadeSeq ds t₀ (N + 1) = cascadeSeq ds t₀ N := by
+  set seq := cascadeSeq ds t₀ with hseq
+  have hmv : ∀ n, IsMove ds (seq n) (seq (n + 1)) := cascadeSeq_isMove ds t₀
+  have hle : ∀ n, seq n ≤ s := seq_le_of_lonely hpos hl h0 hmv
+  have hge : ∀ n, t₀ ≤ seq n := start_le_seq hpos hmv
+  have hmem : ∀ n, seq n ∈ insert t₀ (openingsUpTo ds s) := by
+    intro n
+    induction n with
+    | zero => exact Finset.mem_insert_self _ _
+    | succ n ih =>
+      rcases isMove_mem_openings hpos (lt_of_lt_of_le ht₀ (hge n)) hl (hle n) (hmv n) with h | h
+      · rw [h]; exact ih
+      · exact Finset.mem_insert_of_mem h
+  by_contra hne
+  push Not at hne
+  have hsm : StrictMono seq :=
+    strictMono_nat_of_lt_succ (fun n => lt_of_isMove_of_ne hpos (hmv n) (hne n))
+  -- [PROVISIONAL: counting tool] supporting "the sequence cannot move forever below s".
+  have hinf : (↑(insert t₀ (openingsUpTo ds s)) : Set ℝ).Infinite :=
+    Set.infinite_of_injective_forall_mem hsm.injective (fun n => Finset.mem_coe.mpr (hmem n))
+  exact hinf (Finset.finite_toSet _)
+
+#print axioms exists_fixed_of_lonely
+
+theorem fixed_is_first_isolation {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d) {m : ℝ} (hm : m ∈ ds)
+    {seq : ℕ → ℝ} (h0 : seq 0 = 1 / (8 * m)) (hmv : ∀ n, IsMove ds (seq n) (seq (n + 1)))
+    {N : ℕ} (hN : seq (N + 1) = seq N) :
+    LonelyAt ds (seq N) ∧ ∀ s, 0 < s → LonelyAt ds s → seq N ≤ s := by
+  refine ⟨?_, fun s hs hl => ?_⟩
+  · have h := hmv N
+    rw [hN] at h
+    exact (isMove_self_iff hpos).mp h
+  · exact seq_le_of_lonely hpos hl (h0 ▸ bound_le_of_lonely hm (hpos m hm) hl hs) hmv N
+
+#print axioms fixed_is_first_isolation
+
+```
+
+## Report-local noBand relation and forced two-handovers statement; `ComparableTailFirstMovesV1.lean`, SHA-256 d2c6be5199109469ce285d7f77a6ea2a0eede64e2663a5172b8758fc400c7293
+
+```lean
+noncomputable def NoFirstClear (ds : Finset ℝ) : Prop :=
+  ∀ R : ℝ, 1 ≤ R → R ≤ 7 → ¬ LonelyAt ds (R/8)
+
+/-- Exact source shape of BandNoCarve.BandClearPoint, kept report-local to
+avoid importing its unchecked historical assembly closure. -/
+noncomputable def SavedBandClearPoint (g : Fin 7 → ℝ) : Prop :=
+  ∃ R : ℝ, 1 ≤ R ∧ R ≤ 15 ∧ (R ≤ 7 ∨ 9 ≤ R) ∧
+    ∀ i, (1/8 : ℝ) ≤ distInt (g i * (R/8))
+
+theorem saved_noBand_supplies_first_clear_exclusion (g : Fin 7 → ℝ)
+    (h : ¬ SavedBandClearPoint g) :
+    NoFirstClear (Finset.univ.image g) := by
+  intro R hlo hhi hc
+  apply h
+  refine ⟨R,hlo,by linarith,Or.inl hhi,?_⟩
+  intro i
+  exact hc (g i) (Finset.mem_image.mpr ⟨i,Finset.mem_univ _,rfl⟩)
+
+theorem forced_two_actual_handovers {ds : Finset ℝ}
+    (hmin : ∀ d ∈ ds, 1 ≤ d) (hn : NoFirstClear ds) :
+    ∃ b ∈ ds, ∃ c ∈ ds,
+      let B := nextOpening b (1/8)
+      let C := nextOpening c B
+      b ≠ c ∧ InWay b (1/8) ∧ InWay c B ∧
+      IsMove ds (1/8) B ∧ IsMove ds B C ∧
+      1/8 < B ∧ B < 9/56 ∧ B < C ∧ C < 23/56 ∧
+      ¬ InWay b B ∧ ¬ InWay c C ∧ ∃ e ∈ ds, e ≠ c ∧ InWay e C := by
+
+```
+
+## Checked first two handovers; source SHA baca2e3e5b44d586b5033a98cdd67829614693ce59482bc87b8b68e06104762e; check receipt SHA 381f79d6bd99f5e32022261c09ed6a8300e362f079a3ab30fce8dfb730205041
+
+```lean
+theorem normalized_tail_forced_two_handovers (g : Fin 7 → ℝ)
+    (pin : g 0 = 1) (ordered : Monotone g) (noBand : ¬ SavedBandClearPoint g) :
+    ∃ b ∈ Finset.univ.image g, ∃ c ∈ Finset.univ.image g,
+      let B := nextOpening b (1/8)
+      let C := nextOpening c B
+      b ≠ c ∧ InWay b (1/8) ∧ InWay c B ∧
+      IsMove (Finset.univ.image g) (1/8) B ∧
+      IsMove (Finset.univ.image g) B C ∧
+      1/8 < B ∧ B < 9/56 ∧ B < C ∧ C < 23/56 ∧
+      ¬ InWay b B ∧ ¬ InWay c C ∧
+      ∃ e ∈ Finset.univ.image g, e ≠ c ∧ InWay e C := by
+  apply forced_two_actual_handovers
+  · intro d hd
+    obtain ⟨i,_,rfl⟩ := Finset.mem_image.mp hd
+    have h := ordered (Fin.zero_le i)
+    simpa only [pin] using h
+  · exact saved_noBand_supplies_first_clear_exclusion g noBand
+
+#print axioms normalized_tail_forced_two_handovers
+
+```
+
+## Checked third handover; source SHA 11381f148dde5ad936d970ff148219e7ec03e8289562fc1b0ebe6544aa0cab2e; check receipt SHA a859f9106204589b18ebf21975e21c8f3e0d295e5669a72e78dc647f0bd19818
+
+```lean
+theorem normalized_tail_third_handover (g : Fin 7 → ℝ)
+    (pin : g 0=1) (ordered : Monotone g) (noBand : ¬ SavedBandClearPoint g) :
+    ∃ b∈Finset.univ.image g, ∃ c∈Finset.univ.image g, ∃ e∈Finset.univ.image g,
+      let ds := Finset.univ.image g
+      let B := nextOpening b (1/8)
+      let C := nextOpening c B
+      b≠c ∧ InWay b (1/8) ∧ InWay c B ∧ InWay e C ∧
+      IsMove ds (1/8) B ∧ IsMove ds B C ∧ IsMove ds C (nextOpening e C) ∧
+      e≠c ∧
+      (InWay c (1/8) → 3*b<c ∧ ¬ InWay b C ∧ e≠b) ∧
+      ((e≠b ∧ e≠c) ∨ (e=b ∧ 3*c<b ∧ ¬ InWay c (1/8) ∧
+        ∃ K : ℤ, (K : ℝ)+19/24<c*(1/8) ∧ c*(1/8)≤(K : ℝ)+7/8 ∧
+          |c*B-((K : ℝ)+1)|<1/8)) := by
+
+  obtain ⟨b,hb,c,hc,hbc,hwb,hwc,hm1,hm2,hTB,hB,hBC,hC,hnb,hnc,j,hj,hjc,hwj⟩ :=
+    normalized_tail_forced_two_handovers g pin ordered noBand
+  let B := nextOpening b (1/8)
+  let C := nextOpening c B
+  obtain ⟨e,he,hwe,hm3⟩ : ∃ e∈ds, InWay e C ∧ IsMove ds C (nextOpening e C) := by
+    rcases isMove_step ds C with h | ⟨e,he,hwe,heq,hmax⟩
+    · exact (h.1 j hj hwj).elim
+    · refine ⟨e,he,hwe,Or.inr ⟨e,he,hwe,rfl,?_⟩⟩
+      simpa only [heq] using hmax
+  have hec : e≠c := by intro h; subst e; exact hnc hwe
+  have hreturned : InWay c (1/8) → 3*b<c ∧ ¬ InWay b C ∧ e≠b := by
+    intro hwcT
+    have hh := returned_second_excludes_first (hpos b hb) (hpos c hc) hc hwb hwcT hm1 hwc
+    refine ⟨hh.1,hh.2,?_⟩
+    intro heq; subst e; exact hh.2 hwe
+  refine ⟨b,hb,c,hc,e,he,hbc,hwb,hwc,hwe,hm1,hm2,hm3,hec,hreturned,?_⟩
+  by_cases heb : e=b
+  · right
+    have hwbC : InWay b C := heb ▸ hwe
+    obtain ⟨hs,hfresh,K,hlo,hhi,hcap⟩ := repeated_first_late_fresh
+      (hpos b hb) (hpos c hc) hc hwb hm1 hwc hwbC
+    exact ⟨heb,hs,hfresh,K,hlo,hhi,hcap⟩
+  · exact Or.inl ⟨heb,hec⟩
+
+```
+
+## Checked shifted anchor module; source SHA f809911f4190a100a41788e6352be130f5c0e1dd77539c37d3eab71926a34f62; check receipt SHA 514a5820bb61e6e73d5991ce9ee2ba48998e1c4cdd7b90533a6bd41b6066c5e5
+
+```lean
+/-- Exclusion of lonely instants on the second anchor window `[9/8, 15/8]`,
+supplied directly by `¬SavedBandClearPoint g`. -/
+def NoSecondClear (ds : Finset ℝ) : Prop :=
+  ∀ R : ℝ, 9 ≤ R → R ≤ 15 → ¬LonelyAt ds (R / 8)
+
+/-- `¬SavedBandClearPoint g` supplies `NoSecondClear` on `Finset.univ.image g`,
+mirroring `saved_noBand_supplies_first_clear_exclusion`. -/
+theorem saved_noBand_supplies_second_clear_exclusion (g : Fin 7 → ℝ)
+    (h : ¬SavedBandClearPoint g) :
+    NoSecondClear (Finset.univ.image g) := by
+  intro R hlo hhi hc
+  apply h
+  refine ⟨R, by linarith only [hlo], hhi, Or.inr hlo, ?_⟩
+  intro i
+  exact hc (g i) (Finset.mem_image.mpr ⟨i, Finset.mem_univ _, rfl⟩)
+
+/-- The anchor reader `1` is clear at its own opening instant `9 / 8`
+(scaled phase `1 + 1 / 8` sits on the closed clear-window edge). -/
+theorem one_clear_at_nine_eighths : ¬InWay (1 : ℝ) ((9 : ℝ) / 8) := by
+  apply not_inWay_iff.mpr
+  apply clear_of_window (1 : ℤ)
+  · norm_num
+  · norm_num
+
+/-- Uniform anchor own-opening mechanism at every integer label `k`: on the
+open window `(k - 1/8, k + 1/8)` the anchor is active and its next opening is
+exactly `k + 1/8`. Label `k = 1` is `9/8`; label `k = 2` is `17/8`. -/
+theorem anchor_label_window {t : ℝ} {k : ℤ}
+    (hlo : (k : ℝ) - 1 / 8 < t) (hhi : t < (k : ℝ) + 1 / 8) :
+    InWay (1 : ℝ) t ∧ nextOpening (1 : ℝ) t = (k : ℝ) + 1 / 8 := by
+  have hnear : |(1 : ℝ) * t - (k : ℝ)| < 1 / 8 := by
+    rw [abs_lt]
+    constructor <;> linarith only [hlo, hhi]
+  have hw : InWay (1 : ℝ) t :=
+    lt_of_le_of_lt (Fresh.Cascade.distInt_le ((1 : ℝ) * t) k) hnear
+  have hop : nextOpening (1 : ℝ) t = (k : ℝ) + 1 / 8 := by
+    rw [nextOpening_eq hnear, div_one]
+  exact ⟨hw, hop⟩
+
+/-- Under `NoSecondClear ds`, any instant `P in [9/8, 15/8]` has an actual
+active maximum-selected reader. -/
+theorem actual_step_at_no_second_clear {ds : Finset ℝ}
+    (hno2 : NoSecondClear ds) {P : ℝ}
+    (hlo : (9 : ℝ) / 8 ≤ P) (hhi : P ≤ (15 : ℝ) / 8) :
+    ∃ q ∈ ds, InWay q P ∧ IsMove ds P (nextOpening q P) := by
+  have hnot : ¬LonelyAt ds P := by
+    have hh := hno2 (8 * P) (by linarith only [hlo]) (by linarith only [hhi])
+    simpa only [mul_div_cancel_left₀ _ (by norm_num : (8 : ℝ) ≠ 0)] using hh
+  rcases step_or_lonely ds P with hl | hstep
+  · exact (hnot hl).elim
+  · exact hstep
+
+theorem second_window_forced_three_handovers
+    {ds : Finset ℝ} (hno2 : NoSecondClear ds)
+    (hmin : ∀ u ∈ ds, (1 : ℝ) ≤ u) :
+    ∃ v1 ∈ ds, ∃ v2 ∈ ds, ∃ v3 ∈ ds,
+      let V1 := nextOpening v1 ((9 : ℝ) / 8)
+      let V2 := nextOpening v2 V1
+      let V3 := nextOpening v3 V2
+      v1 ≠ 1 ∧ v2 ≠ 1 ∧ v3 ≠ 1 ∧ v1 ≠ v2 ∧ v3 ≠ v2 ∧
+      InWay v1 ((9 : ℝ) / 8) ∧ InWay v2 V1 ∧ InWay v3 V2 ∧
+      IsMove ds ((9 : ℝ) / 8) V1 ∧ IsMove ds V1 V2 ∧ IsMove ds V2 V3 ∧
+      (9 : ℝ) / 8 < V1 ∧ V1 < (11 : ℝ) / 8 ∧
+      V1 < V2 ∧ V2 < (13 : ℝ) / 8 ∧
+      V2 < V3 ∧ V3 < (15 : ℝ) / 8 ∧
+      ¬InWay (1 : ℝ) V1 ∧ ¬InWay (1 : ℝ) V2 ∧ ¬InWay (1 : ℝ) V3 ∧
+      (InWay v2 ((9 : ℝ) / 8) → 3 * v1 < v2 ∧ ¬InWay v1 V2 ∧ v3 ≠ v1) ∧
+      ((v3 ≠ v1 ∧ v3 ≠ v2) ∨
+       (v3 = v1 ∧ 3 * v2 < v1 ∧ ¬InWay v2 ((9 : ℝ) / 8) ∧
+        ∃ K : ℤ, (K : ℝ) + 19 / 24 < v2 * ((9 : ℝ) / 8) ∧
+          v2 * ((9 : ℝ) / 8) ≤ (K : ℝ) + 7 / 8 ∧
+          |v2 * V1 - ((K : ℝ) + 1)| < 1 / 8)) := by
+
+theorem anchor_return_normalized_second_window_continuation
+    (g : Fin 7 → ℝ) (pin : g 0 = 1) (ordered : Monotone g)
+    (noBand : ¬SavedBandClearPoint g)
+    {b c K Q : ℝ} (hb19 : 19 < b) (hc19 : 19 / 3 < c)
+    (hKlo : 1 / 8 < K) (hKP : K ≤ Q)
+    (hQ78 : 7 / 8 < Q) (hQhi : Q < 2357 / 2508)
+    (hw1Q : InWay (1 : ℝ) Q) (hmQ : IsMove (Finset.univ.image g) Q ((9 : ℝ) / 8)) :
+    let ds := Finset.univ.image g
+    nextOpening (1 : ℝ) Q = (9 : ℝ) / 8 ∧
+    ¬InWay (1 : ℝ) ((9 : ℝ) / 8) ∧
+    (1 : ℝ) < c * ((9 : ℝ) / 8 - Q) ∧
+    (3 : ℝ) < b * ((9 : ℝ) / 8 - Q) ∧
+    ∃ v1 ∈ ds, ∃ v2 ∈ ds, ∃ v3 ∈ ds,
+      let V1 := nextOpening v1 ((9 : ℝ) / 8)
+      let V2 := nextOpening v2 V1
+      let V3 := nextOpening v3 V2
+      v1 ≠ 1 ∧ v2 ≠ 1 ∧ v3 ≠ 1 ∧ v1 ≠ v2 ∧ v3 ≠ v2 ∧
+      InWay v1 ((9 : ℝ) / 8) ∧ InWay v2 V1 ∧ InWay v3 V2 ∧
+      IsMove ds ((9 : ℝ) / 8) V1 ∧ IsMove ds V1 V2 ∧ IsMove ds V2 V3 ∧
+      (9 : ℝ) / 8 < V1 ∧ V1 < (11 : ℝ) / 8 ∧
+      V1 < V2 ∧ V2 < (13 : ℝ) / 8 ∧
+      V2 < V3 ∧ V3 < (15 : ℝ) / 8 ∧
+      ¬InWay (1 : ℝ) V1 ∧ ¬InWay (1 : ℝ) V2 ∧ ¬InWay (1 : ℝ) V3 ∧
+      (InWay v2 ((9 : ℝ) / 8) → 3 * v1 < v2 ∧ ¬InWay v1 V2 ∧ v3 ≠ v1) ∧
+      ((v3 ≠ v1 ∧ v3 ≠ v2) ∨
+       (v3 = v1 ∧ 3 * v2 < v1 ∧ ¬InWay v2 ((9 : ℝ) / 8) ∧
+        ∃ K0 : ℤ, (K0 : ℝ) + 19 / 24 < v2 * ((9 : ℝ) / 8) ∧
+          v2 * ((9 : ℝ) / 8) ≤ (K0 : ℝ) + 7 / 8 ∧
+          |v2 * V1 - ((K0 : ℝ) + 1)| < 1 / 8)) := by
+  have hmin : ∀ u ∈ Finset.univ.image g, (1 : ℝ) ≤ u := by
+    intro u hu
+    obtain ⟨i, _, rfl⟩ := Finset.mem_image.mp hu
+    simpa only [pin] using ordered (Fin.zero_le i)
+  have hno2 := saved_noBand_supplies_second_clear_exclusion g noBand
+  have hbase := anchor_return_continues_after_leaves hb19 hc19 hmin
+    hKlo hKP hQ78 hQhi hw1Q hmQ
+  rcases hbase with ⟨_, _, _, _, _, _, _, hopen, hcl, _, hcLap, hbLap, _⟩
+  have h3 := second_window_forced_three_handovers hno2 hmin
+  exact ⟨hopen, hcl, hcLap, hbLap, h3⟩
+
+```
+
+## Checked tail-state-free actual-step alternative; source SHA f7f969d4e471eddeb46fd5a0aacb66a6183fe4eb57d86d6349a48e98084c58ef; check receipt SHA 6099070ac6c39d069dabeca2a0c0955e12d700235d38b9831c2a010d7d1f2873
+
+```lean
+/-- Tail-state-free step alternative at any instant `P`: either `P` is lonely
+(`LonelyAt ds P`), or some active reader achieves the actual maximum move. -/
+theorem step_or_lonely (ds : Finset ℝ) (P : ℝ) :
+    LonelyAt ds P ∨ ∃ q ∈ ds, InWay q P ∧ IsMove ds P (nextOpening q P) := by
+  by_cases h : ∃ j ∈ ds, InWay j P
+  · obtain ⟨j, hj, hwj⟩ := h
+    rcases isMove_step ds P with hfix | ⟨q, hq, hwq, heq, hmax⟩
+    · exact (hfix.1 j hj hwj).elim
+    · exact Or.inr ⟨q, hq, hwq, Or.inr ⟨q, hq, hwq, rfl, by simpa only [heq] using hmax⟩⟩
+  · left
+    intro d hd
+    exact not_inWay_iff.mp (fun hw => h ⟨d, hd, hw⟩)
+
+```
+
+## Checked A1/A2/A3 actual-resolution branch; source SHA 1bf7bc8467a1e6c17342e91672f8390ed17d3162e658d785ee3478de8d758748; check receipt SHA 1c27202e0a5f91257329946a721dadec5c29354d2ad73c4cc10f4f428c8d136e
+
+```lean
+/-- A genuine outsider selected at an actual instant `Q` (without requiring
+`Q < 7 / 8`). -/
+def GenuineOutsiderAtAny (ds : Finset ℝ) (b c f x Q u : ℝ) : Prop :=
+  u ∈ ds ∧ InWay u Q ∧ IsMove ds Q (nextOpening u Q) ∧
+  u ≠ 1 ∧ u ≠ b ∧ u ≠ c ∧ u ≠ f ∧ u ≠ x
+
+/-- Exact actual return of anchor `1` on `(7 / 8, 9 / 8)`, moving to `9 / 8`. -/
+def AnchorReturnAt (ds : Finset ℝ) (Q : ℝ) : Prop :=
+  7 / 8 < Q ∧ Q < 9 / 8 ∧ InWay 1 Q ∧ IsMove ds Q (9 / 8)
+
+/-- Exact short left-edge sliver when a reader clear at `U` freshly enters at `V`. -/
+def FreshEntryFace (s U V : ℝ) : Prop :=
+  ∃ n : ℤ, (n : ℝ) - 1 / 8 - s * (V - U) < s * U ∧
+    s * U ≤ (n : ℝ) - 1 / 8 ∧ |s * V - (n : ℝ)| < 1 / 8
+
+/-- Tail-state-free beyond-first-window outcome at `Q`: positive isolation
+(`LonelyAt`), genuine outsider outside `{1, b, c, f, x}`, or actual anchor-`1`
+return to `9 / 8`. -/
+def BeyondW1ResolvedAt (ds : Finset ℝ) (b c f x Q : ℝ) : Prop :=
+  LonelyAt ds Q ∨
+  (∃ u : ℝ, GenuineOutsiderAtAny ds b c f x Q u) ∨
+  AnchorReturnAt ds Q
+
+/-- Strictly inside `(7 / 8, 9 / 8)`, anchor `1` is active around integer `1`
+and its exact next opening is `9 / 8`. -/
+theorem anchor_one_inWay_and_nextOpening {Q : ℝ}
+    (hlo : 7 / 8 < Q) (hhi : Q < 9 / 8) :
+    InWay 1 Q ∧ nextOpening 1 Q = 9 / 8 := by
+  have hnear : |(1 : ℝ) * Q - ((1 : ℤ) : ℝ)| < 1 / 8 := by
+    rw [abs_lt]
+    push_cast
+    constructor <;> linarith only [hlo, hhi]
+  have hw : InWay 1 Q :=
+    lt_of_le_of_lt (Fresh.Cascade.distInt_le ((1 : ℝ) * Q) (1 : ℤ)) hnear
+  have hopen : nextOpening 1 Q = 9 / 8 := by
+    rw [nextOpening_eq hnear]
+    norm_num
+  exact ⟨hw, hopen⟩
+
+/-- When `1 ∈ ds` and `7 / 8 < Q < 9 / 8`, no active reader whose next opening
+lies strictly before `9 / 8` can win the actual maximum at `Q`. -/
+theorem anchor_one_excludes_fast_selector {ds : Finset ℝ} {s Q : ℝ}
+    (h1mem : (1 : ℝ) ∈ ds) (hQlo : 7 / 8 < Q) (hQhi : Q < 9 / 8)
+    (hm : IsMove ds Q (nextOpening s Q)) (hlt : nextOpening s Q < 9 / 8) :
+    False := by
+  obtain ⟨hw1, hopen1⟩ := anchor_one_inWay_and_nextOpening hQlo hQhi
+  have hmax : nextOpening 1 Q ≤ nextOpening s Q := actual_max_opening hm h1mem hw1
+  rw [hopen1] at hmax
+  linarith only [hmax, hlt]
+
+/-- Whenever `{b, c, f, x}` are all clear at `Q ∈ (1 / 8, 9 / 8)`, `Q` is
+lonely, selects a genuine outsider outside `{1, b, c, f, x}`, or triggers
+anchor `1`'s actual return `IsMove ds Q (9 / 8)`. -/
+theorem resolve_four_clear_beyond_w1 {ds : Finset ℝ} {b c f x Q : ℝ}
+    (hQlo : 1 / 8 < Q) (hQhi : Q < 9 / 8)
+    (hbQ : ¬InWay b Q) (hcQ : ¬InWay c Q) (hfQ : ¬InWay f Q) (hxQ : ¬InWay x Q) :
+    BeyondW1ResolvedAt ds b c f x Q := by
+  rcases step_or_lonely ds Q with hl | ⟨u, hu, hwu, hmu⟩
+  · exact Or.inl hl
+  · have hub : u ≠ b := by intro he; subst u; exact hbQ hwu
+    have huc : u ≠ c := by intro he; subst u; exact hcQ hwu
+    have huf : u ≠ f := by intro he; subst u; exact hfQ hwu
+    have hux : u ≠ x := by intro he; subst u; exact hxQ hwu
+    by_cases hu1 : u = 1
+    · subst u
+      have hQgt : 7 / 8 < Q := by
+        by_contra hle
+        exact one_clear_of_closed_first_window (by linarith only [hQlo])
+          (le_of_not_gt hle) hwu
+      obtain ⟨_, hopen1⟩ := anchor_one_inWay_and_nextOpening hQgt hQhi
+      have hm98 : IsMove ds Q (9 / 8) := by simpa only [hopen1] using hmu
+      exact Or.inr (Or.inr ⟨hQgt, hQhi, hwu, hm98⟩)
+    · exact Or.inr (Or.inl ⟨u, hu, hwu, hmu, hu1, hub, huc, huf, hux⟩)
+
+theorem leaf_A3_resolves_beyond_w1
+    {ds : Finset ℝ}
+    {b c f x J P' t : ℝ} {Nf Nx : ℤ}
+    (hb : 0 < b) (hc : 0 < c) (hf : 0 < f) (hx : 0 < x)
+    (hb19 : 19 < b) (hc19 : 19 / 3 < c)
+    (hcb : 3 * c < b) (hfc : 7 * f < 3 * c) (hxb : 3 * x < b) (hcx : 7 * x < 3 * c)
+    (hJP' : J < P') (hP'lo : 1 / 8 < P') (hP'hi : P' < 548 / 627)
+    (hfP' : f * P' = (Nf : ℝ) + 1 / 8) (hxJ : x * J = (Nx : ℝ) + 1 / 8)
+    (hxJP' : x * (P' - J) < 100 / 231)
+    (hwt : InWay t P')
+    (htbc : t = b ∨ t = c) :
+    ∃ Q : ℝ, P' < Q ∧ 1 / 8 < Q ∧ Q < 2357 / 2508 ∧
+      BeyondW1ResolvedAt ds b c f x Q := by
+
+```
+
+## Native entry label; source SHA 8945648d96b4b1dc973f94f2ca8b7ed4df32316cd88ead3a472252f6523c74b3
+
+```lean
+noncomputable def label (x : ℝ) : ℤ := ⌈x-7/8⌉
+
+noncomputable def advance (s Q P : ℝ) : ℕ := (label (s*P)-label (s*Q)).toNat
+
+theorem entry_interval (s Q : ℝ) (K : ℤ) :
+    EntryWindow s Q K ↔ (K : ℝ)-1/8 < s*Q ∧ s*Q ≤ (K : ℝ)+7/8 := by
+  constructor
+  · intro he
+    rcases he with hret|hcap
+    all_goals constructor <;> linarith
+  · intro he
+    by_cases hl : (K : ℝ)+1/8 ≤ s*Q
+    · exact Or.inl ⟨hl,he.2⟩
+    · exact Or.inr ⟨he.1,lt_of_not_ge hl⟩
+
+theorem entry_iff_label (s Q : ℝ) (K : ℤ) : EntryWindow s Q K ↔ label (s*Q)=K := by
+  rw [entry_interval]
+  unfold label
+  rw [Int.ceil_eq_iff]
+  constructor
+  · intro he
+    constructor <;> linarith only [he.1,he.2]
+  · intro he
+    constructor <;> linarith only [he.1,he.2]
+
+theorem label_entry (s Q : ℝ) : EntryWindow s Q (label (s*Q)) :=
+  (entry_iff_label s Q _).2 rfl
+
+```
+
+## One-reader insertion/deformation and conditional label monotonicity; source SHA d4a2fe528a093eba0976937b5065bbaff94d9b0b4fa17d0c6901ff82a5d83a0c
+
+```lean
+noncomputable def labelledOpening (s U : ℝ) : ℝ :=
+  Fresh.FastestCaptureRetention.opening s (label (s*U))
+
+theorem clear_opening_le (s U : ℝ) (hs : 0<s) (hw : ¬InWay s U) :
+    labelledOpening s U  ≤  U := by
+  have hh := le_of_not_gt (fun h=>(hw ((inWay_iff_lower_not_passed s U).2 h)))
+  dsimp [labelledOpening,Fresh.FastestCaptureRetention.opening]
+  apply (div_le_iff₀ hs).2
+  nlinarith only [hh]
+
+theorem captured_opening (s U : ℝ) (hw : InWay s U) :
+    nextOpening s U=labelledOpening s U := next_at_label s U hw
+
+
+theorem insert_step {ds : Finset ℝ} (hpos : ∀ d∈ds,0<d) (s U : ℝ) (hs : 0<s) :
+    step (insert s ds) U=max (step ds U) (labelledOpening s U) := by
+  exact isMove_unique (isMove_step _ _) (insert_move hpos s U _ hs (isMove_step ds U))
+
+theorem unchanged_move_iff {ds : Finset ℝ} (hpos : ∀ d∈ds,0<d) (s U B : ℝ)
+    (hs : 0<s) (hm : IsMove ds U B) :
+    IsMove (insert s ds) U B  ↔  (label (s*U) : ℝ)+1/8  ≤  s*B := by
+  have hfull := insert_move hpos s U B hs hm
+  have ho : labelledOpening s U ≤ B  ↔  (label (s*U) : ℝ)+1/8 ≤ s*B := by
+    dsimp [labelledOpening,Fresh.FastestCaptureRetention.opening]
+    rw [div_le_iff₀ hs,mul_comm B s]
+  constructor
+  · intro hh
+    have he := isMove_unique hfull hh
+    exact ho.1 (he ▸ le_max_right B (labelledOpening s U))
+  · intro hh
+    simpa only [max_eq_left (ho.2 hh)] using hfull
+
+theorem displacing_move {ds : Finset ℝ} (hpos : ∀ d∈ds,0<d) (s U B : ℝ)
+    (hs : 0<s) (hm : IsMove ds U B)
+    (hface : s*B<(label (s*U) : ℝ)+1/8) :
+    B<labelledOpening s U ∧ IsMove (insert s ds) U (labelledOpening s U) := by
+  have hlt : B<labelledOpening s U := by
+    dsimp [labelledOpening,Fresh.FastestCaptureRetention.opening]
+    apply (lt_div_iff₀ hs).2
+    simpa only [mul_comm] using hface
+  exact ⟨hlt,by simpa only [max_eq_right hlt.le] using insert_move hpos s U B hs hm⟩
+
+theorem move_passes_entry_opening {ds : Finset ℝ} (hpos : ∀ d∈ds,0<d) (U B s : ℝ)
+    (hm : IsMove ds U B) (hs : s∈ds) :
+    (label (s*U) : ℝ)+1/8 ≤ s*B := by
+  have hsp := hpos s hs
+  by_cases hw : InWay s U
+  · have hn : nextOpening s U ≤ B := by
+      rcases hm with hf|⟨d,hd,hwd,hB,hmax⟩
+      · exact (hf.1 s hs hw).elim
+      · exact hmax s hs hw
+    rw [captured_opening s U hw] at hn
+    dsimp [labelledOpening,Fresh.FastestCaptureRetention.opening] at hn
+    have hh := (div_le_iff₀ hsp).1 hn
+    simpa only [mul_comm] using hh
+  · have hn := clear_opening_le s U hsp hw
+    have hle := le_trans hn (le_of_isMove hpos hm)
+    dsimp [labelledOpening,Fresh.FastestCaptureRetention.opening] at hle
+    have hh := (div_le_iff₀ hsp).1 hle
+    simpa only [mul_comm] using hh
+
+theorem union_move_iff {ds added : Finset ℝ} (hpos : ∀ d∈ds,0<d)
+    (hadded : ∀ s∈added,0<s) (U B : ℝ) (hm : IsMove ds U B) :
+    IsMove (ds∪added) U B ↔ ∀ s∈added,(label (s*U) : ℝ)+1/8 ≤ s*B := by
+  have hboth : ∀ s∈ds∪added,0<s := by
+
+theorem physical_step {v : Fin 8 → ℝ} (hv : IsArrangement v) (k a : Fin 8) (ha : a≠k) (U : ℝ) :
+    step (disparitySet v k) U=max (step (others v k a) U) (labelledOpening (reading v k a) U) := by
+  rw [←insert_others v k a ha]
+  exact insert_step (others_pos hv k a) _ U (disparitySet_pos hv k _ (mem_disparitySet.mpr ⟨a,ha,rfl⟩))
+
+theorem same_others {v w : Fin 8 → ℝ} (k a : Fin 8) (ha : a≠k)
+    (he : ∀ i : Fin 8,i≠a → w i=v i) : others w k a=others v k a := by
+  have hk := he k ha.symm
+  unfold others
+  apply Finset.image_congr
+  intro i hi
+  have hia := (Finset.mem_erase.mp hi).1
+  simp only [reading,he i hia,hk]
+
+theorem physical_deformation_step {v w : Fin 8 → ℝ} (hw : IsArrangement w) (k a : Fin 8)
+    (ha : a≠k) (he : ∀ i : Fin 8,i≠a → w i=v i) (U : ℝ) :
+    step (disparitySet w k) U=max (step (others v k a) U) (labelledOpening (reading w k a) U) := by
+  rw [physical_step hw k a ha U,same_others k a ha he]
+
+theorem physical_deformation_move_iff {v w : Fin 8 → ℝ} (hw : IsArrangement w) (k a : Fin 8)
+    (ha : a≠k) (he : ∀ i : Fin 8,i≠a → w i=v i) (U B : ℝ)
+    (hm : IsMove (others v k a) U B) :
+    IsMove (disparitySet w k) U B ↔
+      (label (reading w k a*U) : ℝ)+1/8 ≤ reading w k a*B := by
+  have hp := disparitySet_pos hw k _ (mem_disparitySet.mpr ⟨a,ha,rfl⟩)
+  have hothers := others_pos hw k a
+  rw [same_others k a ha he] at hothers
+  rw [←insert_others w k a ha,same_others k a ha he]
+  exact unchanged_move_iff hothers _ U B hp hm
+
+theorem same_label_monotone {ds : Finset ℝ} (hpos : ∀ d∈ds,0<d) (s t U : ℝ)
+    (hs : 0<s) (hst : s ≤ t) (hlabel : label (s*U)=label (t*U))
+    (hN : 0 ≤ (label (s*U) : ℝ)+1/8) :
+    step (insert t ds) U ≤ step (insert s ds) U := by
+  have ht : 0<t := lt_of_lt_of_le hs hst
+  rw [insert_step hpos t U ht,insert_step hpos s U hs]
+  apply max_le_max le_rfl
+  dsimp [labelledOpening,Fresh.FastestCaptureRetention.opening]
+  rw [←hlabel]
+  exact div_le_div_of_nonneg_left hN hs hst
+
+theorem positive_entry_label (s U : ℝ) (hs : 0<s) (hU : 0<U) :
+    0 ≤ label (s*U) := by
+  have hb := ((entry_interval s U _).1 (label_entry s U)).2
+  have hpos := mul_pos hs hU
+  by_contra hn
+  have hN : label (s*U) ≤ -1 := by omega
+  have hR : (label (s*U) : ℝ) ≤ -1 := by exact_mod_cast hN
+  linarith only [hb,hpos,hR]
+
+theorem positive_same_label_monotone {ds : Finset ℝ} (hpos : ∀ d∈ds,0<d) (s t U : ℝ)
+    (hs : 0<s) (hst : s ≤ t) (hU : 0<U) (hlabel : label (s*U)=label (t*U)) :
+    step (insert t ds) U ≤ step (insert s ds) U := by
+  have hN : (0 : ℝ) ≤ (label (s*U) : ℝ) := by exact_mod_cast positive_entry_label s U hs hU
+  exact same_label_monotone hpos s t U hs hst hlabel (by linarith only [hN])
+
+```
+
+## Relative step upper-bound characterization; source SHA a3a49562bd20d7834767815987eccf0444ff0a4cb1cec9d861129bd8d0049af9
+
+```lean
+/-- The exact native maximum is characterized by its upper bounds,
+including the origin when all readings are clear. -/
+theorem step_le_iff {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d) (T B : ℝ) :
+    step ds T ≤ B ↔ T ≤ B ∧ ∀ d ∈ ds, labelledOpening d T ≤ B := by
+  induction ds using Finset.induction_on with
+  | empty =>
+    have h : step (∅ : Finset ℝ) T = T := by
+      apply isMove_unique (isMove_step _ _)
+      exact Or.inl ⟨by simp, rfl⟩
+    simp [h]
+  | @insert d ds hmem ih =>
+    have hd : 0 < d := hpos d (Finset.mem_insert_self _ _)
+    have hp : ∀ r ∈ ds, 0 < r := fun r hr => hpos r (Finset.mem_insert_of_mem hr)
+    rw [insert_step hp d T hd, max_le_iff, ih hp]
+    constructor
+    · rintro ⟨⟨hT, hrest⟩, hnew⟩
+      refine ⟨hT, ?_⟩
+      intro r hr
+      rcases Finset.mem_insert.mp hr with rfl | hr
+      · exact hnew
+      · exact hrest r hr
+    · rintro ⟨hT, hall⟩
+      exact ⟨⟨hT, fun r hr => hall r (Finset.mem_insert_of_mem hr)⟩,
+        hall d (Finset.mem_insert_self _ _)⟩
+
+/-- The absolute lap cancels in the entry test at a named opening.
+The ceiling is taken on the relative phase, including closed faces. -/
+theorem relative_opening {a d T : ℝ} (k : ℤ)
+    (hT : a * T = (k : ℝ) + 1 / 8) :
+    labelledOpening d T =
+      (a * T + (label (1 / 8 + (d - a) * T) : ℝ)) / d := by
+  have hr := NativePhaseCycleJumpProof.relative_phase (d := d) k hT
+  unfold labelledOpening FastestCaptureRetention.opening
+  rw [hr, label_add_int, hT]
+  push_cast
+  congr 1
+  ring
+
+/-- For any positive readings, relative entry labels determine all
+upper bounds on the next native step from a named exit. -/
+theorem named_step_le_iff {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d)
+    {a T B : ℝ} (k : ℤ) (hT : a * T = (k : ℝ) + 1 / 8) :
+    step ds T ≤ B ↔ T ≤ B ∧
+      ∀ d ∈ ds, (a * T + (label (1 / 8 + (d - a) * T) : ℝ)) / d ≤ B := by
+  rw [step_le_iff hpos]
+  simp only [relative_opening k hT]
+
+#print axioms step_le_iff
+#print axioms relative_opening
+#print axioms named_step_le_iff
+
+```
+
+## Fresh-start landing equivalence; source SHA 1847ef182524187f8556a26d576483eb15278040ef4d95ddf58be57338ea6b9e
+
+```lean
+/-- **The cascade from `t₀ > 0` lands iff a lonely instant at or after `t₀` exists** [L; the existence direction
+rests on `exists_fixed_of_lonely`, [PROVISIONAL: counting tool] there]. -/
+theorem lands_iff_from {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d) {t₀ : ℝ} (ht₀ : 0 < t₀) :
+    CascadeFixes ds t₀ ↔ ∃ s, t₀ ≤ s ∧ LonelyAt ds s := by
+  constructor
+  · rintro ⟨seq, h0, hmv, N, hN⟩
+    obtain ⟨hl, hge, -⟩ := landing_first_from hpos hmv hN
+    exact ⟨seq N, h0 ▸ hge, hl⟩
+  · rintro ⟨s, hs, hl⟩
+    obtain ⟨N, hN⟩ := exists_fixed_of_lonely hpos ht₀ hl hs
+    exact ⟨cascadeSeq ds t₀, cascadeSeq_zero _ _, cascadeSeq_isMove _ _, N, hN⟩
+
+#print axioms lands_iff_from
+
+```

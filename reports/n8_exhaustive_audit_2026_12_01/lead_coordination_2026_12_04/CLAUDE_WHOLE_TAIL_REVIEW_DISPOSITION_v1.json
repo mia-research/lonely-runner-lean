@@ -1,0 +1,24 @@
+{
+  "disposition": "no theorem or whole-family proof credit; raw proposed obstructions rejected",
+  "artifacts_sha256": {
+    "CLAUDE_WHOLE_COMPARABLE_TAIL_BRIEF_v1.txt": "a8b9f78b8187c2e931d59563e12661dbe7f33a9f68dcf42cd2daa1310ba0ea48",
+    "CLAUDE_WHOLE_COMPARABLE_TAIL_REVIEW_v1.raw.txt": "df3195227e62276170eb1274b060a5e0b21c1f9bc38427c7cea20448c528f245",
+    "CLAUDE_WHOLE_COMPARABLE_TAIL_REVIEW_v1.txt": "d4292401ec198b8a28e4194db7cf6c738e17ffbe3fe69ff772b829171a8c54c9",
+    "CLAUDE_WHOLE_COMPARABLE_TAIL_CURATOR_RECEIPT_v1.txt": "51a3bdc2f8ee2336737d860ad306c683efa8f26d3b5e36cab2e63f2209923d29",
+    "WHOLE_TAIL_PRIMARY_SOURCE_RECONCILIATION_v2.txt": "2129c03d5ad127cc15a5ca1509b967d9d24828bba1997ec6cb69c5e28eaa1405",
+    "EXACT_SOURCE_BUNDLE_v1.txt": "47233de9ca0ced816f20ebf9d8942a5ebd7911cd2546398904350faecdabcfde",
+    "EXACT_SOURCE_BUNDLE_v1_ROOT_VERIFICATION.json": "a963a10aadd3c55ed582318bd0e7a11ecedaa10c006ac8da436da7394b5d18bf"
+  },
+  "consultation": "One Claude Opus call terminated exit0, session70798; it saw summaries and lacked direct file access. No restart or second whole-family consultation.",
+  "counterclaim_resolution": {
+    "scale_family": "For all real M>=7, n=ceil M and R=(n+1/8)/M give1<R<=65/56<6/5; phases of8M+j are n+1/8+jR/8 forj0..5, all in the same closed-clear window. Hence SavedBandClearPoint holds and the alleged noBand family is false. No scale bound for the actual residual follows.",
+    "repeated_tuple": "(1,56,56,56,56,56,56) is clear atR57/56 and is not a noBand member. Do not add strict-order or multiplicity hypotheses to the image-based target.",
+    "window_equivalence": "Positive physical AP v_j=1+j starts fixed at t1/8 but is also lonely at t9/8, so a later lonely time does not imply original-trajectory visit to its window.",
+    "logic": "Failure to find a derivation is not a proof of nonimplication or a counterexample."
+  },
+  "source_findings": "Paid local anchor max excludes targets below9/8 once an actual state is inside(7/8,9/8); no universal original visit, global step-monotonicity declaration or full crossing theorem found in reviewed paid sources. Existing bounded-opening lemmas retain a supplied lonely-bound premise; removing it requires a new proved actual-target-bound generalization.",
+  "next_candidate": "One universal actual first-crossing/interleaving applicability bridge under pin/order/noBand; no supplied point or moves. Explicitly no witness conclusion. Local finite counting must be tagged provisional tool; no global move/time cap.",
+  "accepted_frontier": "IntegratedNativeResultsV47",
+  "tail_complete": false,
+  "global_n8_complete": false
+}

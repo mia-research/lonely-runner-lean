@@ -1,0 +1,33 @@
+Rules: 1,7,8,9,13,15,17,18,22.
+
+# Whole comparable-tail review (bounded consultation)
+
+## Result
+
+No sound family-wide implication or smaller proved sufficient intermediate was produced. The useful result is a precise gap in the present paid route, consistent with the source note's [OWED] status. This consultation gives no proof credit and no counterexample to the target.
+
+The target remains
+`∀ g, g 0=1 → Monotone g → Residual g → ∃ T>0, LonelyAt (univ.image g) T`,
+with `Residual` shorthand for the eight fields recorded in the target note. In particular it is an arbitrary-time witness statement. Any physical conclusion still needs the actual positive, pairwise-distinct speed arrangement, subject, positive minimum disparity, normalized image equality, and time rescaling.
+
+## Exact route gap
+
+The checked starting results establish real maximum-opening handovers from the first window under pin/order/noBand alone. `normalized_tail_forced_two_handovers` reaches its third instant with another active reader; `normalized_tail_third_handover` gives an exact third-setter split. Their conclusions do not include a lonely point. See `native_mechanism_phase_2026_12_02/ComparableTailApplicationV1.lean:9`, `TailThirdHandoverV2.lean:135`, and the exact-domain summary in `ZCodeComparableTailTarget2026_12_04_v1.md:50-57`.
+
+The shifted second-window handover result is conditional on starting at `9/8` with `NoSecondClear`; see `ZCodeTailKAnchorAfterDec4V3.lean:304-323`. The report-local noBand adapter supplies `NoSecondClear`, but it does not make the original cascade visit `9/8` (`ZCodeComparableTailTarget2026_12_04_v1.md:57`). The accepted continuation has still more entry hypotheses: actual `Q→9/8`, anchor active at Q, and numeric/history conditions (`ZCodeTailKAnchorAfterDec4V3.lean:455-483`). The sources do not derive this actual entry for every member of the comparable family. The missing link is therefore a universal witness/branch argument for the actual cascade, or another proved family-wide route to loneliness—not another statement about what happens after a supplied entry.
+
+The generic next-step and deformation calculus supplies local forward implications at its actual hypotheses (`LonelyRunnerFresh/Fresh/Cascade.lean:191,225,237,251,268,310`; `LonelyRunnerFresh/Fresh/NativeOneReaderDeformation.lean:64-115,150-190`). It does not by itself select a future lonely time or establish that the conditional second-window entry occurs. Treating an indefinitely iterated sequence of local handovers as eventual loneliness would leave termination/reachability unproved.
+
+## Consultation limits and correction
+
+Claude Opus completed one bounded call (exit 0), but explicitly reported it could not read the cited workspace files; its response relied only on the supplied brief. It therefore is not an independent source or theorem review. Raw output is preserved in `CLAUDE_WHOLE_COMPARABLE_TAIL_REVIEW_v1.raw.txt`.
+
+Do not reuse Claude's proposed scale/noBand example. Its asserted reason that `8M·R/8 = MR` is integral “for every R” is false for real R. For instance at `R=11/10`, `MR=77/10` when `M=7`; and the first reader's scaled phase is `R/8=11/80`, which is clear. This directly contradicts the purported noBand argument; no valid residual counterexample or scale obstruction was established. Also, the output's claim equating cascade landing in a window with a lonely point is unsupported and should not be used.
+
+## Evidence labels
+
+- [L, existing checked result as reported in source/check records]: the exact handover and conditional continuation statements above. This work did not rerun Lean or independently validate their check records.
+- [OBS, source-level reconciliation]: the stated hypotheses do not supply universal actual entry to the second-window theorem; the initial paid handovers stop with active-reader alternatives.
+- [OWED]: derive the universal arbitrary-time lonely witness (or a non-tautological intermediate with a proved sufficient path) over the whole family and complete the physical join. Existing Common47 acceptance is only the q∈[54,56] continuous physical slice; Q80 is selected-trace source evidence only. Neither resolves this gap.
+
+This supports ARW item 1 only, under the overarching AP/grid G1/G2 n=8 goal. It does not close the full tail, any of the remaining work items, or the programme.

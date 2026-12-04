@@ -1,0 +1,49 @@
+Rules: I could not read `docs/n8/RULES_n8_v5.md`, and the `rules-auditor` agent did not run. This session only has the lean-lsp and Claude Docs tools: no file reading, no shell, no agents. **[PROVISIONAL — rules-auditor unavailable]**
+
+## I could not read any of the cited sources
+
+None of the cited files would open. The lean-lsp tools refused every path because they could not find a Lean project there. That covered the `reports/…` `.lean` files, `LonelyRunnerFresh/Fresh/*.lean` and the rules file. A text search of `LonelyRunner/` for `SurvivingGlobalTail` found nothing.
+
+So I have **no source observations**, and I have not checked any of the file:line citations. Everything below about paid facts 1–6 relies on your brief's description of them. Where I state something as checked, it means arithmetic I did by hand from the stated definitions, not something read from a file.
+
+## Verdict (based on the brief's statements of the paid facts)
+
+The premises plus paid facts 1–6 **do not** give `∃T>0, LonelyAt ds T` for every normalised tuple. They also give no smaller universal intermediate that isn't just a restatement of the goal.
+
+## Checked by hand
+
+1. **The family has no upper bound on scale, even for physically realisable tuples.**
+   - Take M ≥ 7 and g = (1, 8M, 8M+1, …, 8M+5).
+   - Every inequality holds: all ratios are close to 1, 8M ≥ 56 > 51, and 8M > 17.
+   - noBand holds because the reading 8M is a multiple of 8, so g₁·R/8 = MR is an integer for every R.
+   - Physical realisation, for any s > 0: speeds s, s+1, s+8M, …, s+8M+5. These are positive and pairwise distinct, the subject has speed s, and d_min = 1.
+   - Consequence: any `[PROVISIONAL: covering]` over a bounded set of g values cannot be universal without a separately proved scaling reduction.
+2. **The normalised family includes tuples that no physical arrangement produces.** Each normalised value can come from at most two runners (v_k ± m·x), so a value repeated three or more times cannot be physical. An example is (1, 56, 56, 56, 56, 56, 56). This is harmless for proving loneliness (more tuples covered than needed), but it makes the normalised goal strictly stronger than the physical one. A physical conclusion still needs the v, k, m and image-equality join you listed.
+3. **noBand excludes the grid point R = 8 automatically,** because the reading g₀ = 1 sits exactly on an integer there.
+
+## Each route and the hypothesis it lacks
+
+- **Paid facts 1 and 2 (the first window):** they force the path 1/8 → B → C plus a third handover with a branch split, and none of them reaches loneliness. A universal first-window route would need, for every family member, either loneliness inside [1/8, 7/8] or a closed branch tree in which every branch ends lonely. Neither is paid. The brief gives no evidence that every member is lonely in the first window.
+- **Paid facts 3 and 4 (the second window):** fact 3 starts *at* 9/8. Getting there needs the original cascade to land exactly on 9/8. If the cascade leaves the first window at some T in (7/8, 9/8), the reading 1 sends it to at least 9/8. Another blocked reader's opening beyond 9/8 can carry it further. The landing is exactly 9/8 only if no blocked reader's opening lies beyond it. That is the "actual Q → 9/8, anchor active" hypothesis fact 4 assumes and nothing supplies. Even after landing there, fact 3 gives three handovers and no loneliness.
+- **Paid fact 5 (Cascade.lean):** if "self-move iff lonely" and "localisation towards a supplied lonely point" are as described, then "the cascade lands in window k" is equivalent to "window k contains a lonely point". So any intermediate stated in terms of the cascade landing is a restatement of the goal for that window, not a smaller statement.
+- **Paid fact 6 (deformation laws):** these relate one tuple's steps to a perturbed tuple's steps under their own hypotheses. Using them needs a starting tuple already known to be lonely and a deformation path that stays inside those hypotheses. Neither is supplied for an arbitrary family member.
+
+## The missing link, stated exactly
+
+Every paid fact is forward-local: from a state, it says what the next steps are. The goal is an existence statement: for every g in the family, there is a window k containing a lonely T. No paid fact chooses the window k or gives a quantity that decreases from one window to the next.
+
+Within a single window, the cascade either lands or leaves. That follows from strict moves plus finitely many openings in a bounded interval, and finite openings are on the owner's imported-termination register. Repeating that either/or across windows is open-ended iteration, not a proof.
+
+So the obstruction is **which window**, not termination inside a window. What is missing is a statement about g alone, not about the cascade, that picks out a window known to be lonely.
+
+## Possible intermediates (both labelled CONJECTURE, neither paid)
+
+- **S₁:** there is an explicit region of g, cut out by inequalities, on which [1/8, 7/8] is lonely, and another region on which [9/8, 15/8] is lonely, and the two regions cover the family. Because of the unbounded-scale fact above, these regions would have to be described in a scale-free way.
+- **S₂:** for every family member, the first window's exit lands exactly at 9/8 with the anchor active. That would supply fact 4's hypothesis, but it still leaves the second window's loneliness open.
+
+## Still owed
+
+- A `rules-auditor` pass on this reply. Attempted 2026-12-04; there was no Agent tool in this session.
+- A read of the rules file and of all cited sources, to check every citation and each paid fact as described.
+
+My self-audit cannot cover any rule-numbered requirement, because the rules file was not read. On the context-sensitive parts of this review, the gap and route analysis was done with no independent check. I edited, wrote and ran nothing.

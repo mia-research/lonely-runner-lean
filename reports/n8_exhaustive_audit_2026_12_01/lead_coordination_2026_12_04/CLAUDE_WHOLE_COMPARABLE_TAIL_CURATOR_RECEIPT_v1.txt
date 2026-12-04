@@ -1,0 +1,10 @@
+Curator receipt — 2026-12-04
+
+One Claude Opus consultation completed: `claude -p --model opus --effort high --tools '' --no-session-persistence --output-format text`, exit 0, process session 70798. No second consultation was launched. The model reported it could not read local files; treat its answer as a bounded outside opinion based on the supplied brief, not an independent source review.
+
+Frozen inputs/outputs:
+- Brief: `CLAUDE_WHOLE_COMPARABLE_TAIL_BRIEF_v1.txt`
+- Raw model output: `CLAUDE_WHOLE_COMPARABLE_TAIL_REVIEW_v1.raw.txt`
+- Curated conclusion: `CLAUDE_WHOLE_COMPARABLE_TAIL_REVIEW_v1.txt`
+
+Disposition: no accepted theorem, no new computation, no proof credit. Retain the precise unpaid transition from actual first-window branches to arbitrary-time loneliness. Claude's attempted unbounded-scale argument was rejected because its real-R integrality assertion is false; its purported example is not established to satisfy noBand. Parent/root must independently review before any mathematical status change.

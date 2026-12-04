@@ -1,0 +1,28 @@
+Bounded source/math review request — whole comparable-tail family
+
+Scope: Give a source-grounded mathematical review of whether the exact premises below imply an arbitrary-time lonely witness for every normalized tuple, or whether the cited paid facts yield a smaller non-tautological intermediate with a valid sufficient path to that witness. If not, state a concrete logical gap/obstruction and exact citations. Do not propose another conditional interface, finite sample inference, selected-trace extrapolation, or generic deformation law. Do not assume any clear point, actual move, branch, first-window/second-window landing, or termination. No fixed time/window/global move/word cap. No TailBelow17/cap49/near-kernel/NStar consumer premises; no lower-order classical proof imports. Tied normalized readings are allowed. Any counting/covering tool must be explicitly tagged [PROVISIONAL: counting tool] or [PROVISIONAL: covering] and its exact premise stated. Preserve the distinction between normalized disparities and positive pairwise-distinct physical speeds, with actual subject/d_min/scale join required for a physical conclusion.
+
+Whole normalized family, with g:Fin 7→ℝ:
+  g 0=1; Monotone g (ties allowed); ¬SavedBandClearPoint g;
+  51<g 6; 17<g 5;
+  g 4<(25/3)g 3; g 5<6g 4; g 6<7g 5;
+  g 6<27g 4; g 6<75g 3.
+Here ds=Finset.univ.image g. SavedBandClearPoint is report-local in `reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ComparableTailFirstMovesV1.lean:14`: ∃R, 1≤R≤15, (R≤7∨9≤R), and ∀i, 1/8≤distInt(g i*(R/8)). The historical source is `reports/n8_retrospective_2026_12_01/recovered_branch/GlobalTailAssembly.lean:58`, structure `Fresh.ChainBoxReplay.SurvivingGlobalTail`; its `BandClearPoint` is displayed equivalently in `LonelyRunnerFresh/Fresh/BandNoCarve.lean:37`. The residual inequalities are exactly its eight fields after replacing historical BandClearPoint with the report-local SavedBandClearPoint; g0 pin and monotonicity are external premises, not structure fields.
+
+Goal witness: ∃T>0, LonelyAt ds T, where LonelyAt means every reading is at least 1/8 from an integer. This is arbitrary time, no placement requirement. In a normalized physical proof, retain the actual positive pairwise-distinct arrangement v, subject k, positive d_min m, equality between normalized disparity image and ds, and rescale T to T/m.
+
+Paid facts and their limits (do not silently upgrade):
+1) `ComparableTailApplicationV1.lean:9`, `normalized_tail_forced_two_handovers`, checked at exact pin/order/noBand premises: actual 1/8→B→C maximum-opening steps; first and second selectors distinct; 1/8<B<9/56, B<C<23/56; active outsider remains at C. No isolation.
+2) `TailThirdHandoverV2.lean:135`, `normalized_tail_third_handover`, same universal pin/order/noBand inputs: actual third handover and exact branch split, no isolation.
+3) `ZCodeTailKAnchorAfterDec4V3.lean:304`, `second_window_forced_three_handovers`: with NoSecondClear and members≥1, actual shifted 9/8→V1→V2→V3 handovers. noBand supplies NoSecondClear, but theorem does not show original cascade visits 9/8.
+4) `ZCodeTailKAnchorAfterDec4V3.lean:455`, shifted continuation is conditional on actual Q→9/8, anchor active at Q and numerical/history inequalities; it does not derive these for every family input or continue universally.
+5) `LonelyRunnerFresh/Fresh/Cascade.lean:191,225,237,251,268,310`: actual next-step uniqueness/existence, self-move iff lonely, opening localization towards a SUPPLIED lonely point. These do not produce one.
+6) `LonelyRunnerFresh/Fresh/NativeOneReaderDeformation.lean:64-115, 150-190`: generic insertion/deformation laws (`insert_step`, `unchanged_move_iff`, `displacing_move`, `move_passes_entry_opening`, `union_move_iff`, physical step/deformation). Consult as paid laws only at their exact hypotheses; do not rebuild them. No claim these resolve arbitrary tuple applicability.
+
+Guardrails from accepted/current records:
+- `lead_coordination_2026_12_04/COMMON47_SCOPED_INTEGRATION_ACCEPTANCE_v1.json`: accepted only exact continuous physical q∈[54,56] slice and noBand exclusion there; universal tail/global n8/four-item programme explicitly false.
+- `lead_coordination_2026_12_04/Q80_SOURCE_EVIDENCE_ACCEPTANCE_v1.json`: bounded existing q=80 selected trace source-mechanism evidence only, not Lean or family-wide emptiness.
+- `lead_coordination_2026_12_04/E2_E4_PROXY_AND_CASCADE_RECONCILIATION_v1.txt`: sampled A/C records and unexplained K2+ gaps; no extrapolation.
+- Full target/citation boundary: `native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md`, especially §2 paid boundary, §3 open core, §4 triple. It records no identified smaller universal S and explicitly calls mechanism NOT UNDERSTOOD. Independently assess if the source logic supports a better exact intermediate now; do not merely repeat the note.
+
+Analysis request: audit whether the present combination of inequalities, noBand, and real paid laws has any demonstrable route to arbitrary-time loneliness. Seek an exact quantified implication with all premises paid/derived. If there is no sound derivation, name the exact missing link (for example reachability/termination vs return-local laws) and show why each plausible paid route has a specific hypothesis not supplied. Do not call open-ended iteration a proof. Do not count the accepted q-slice or Q80 trace as universal evidence. Keep any useful conjectural route labeled as such. Return concise opinion with exact file/line citations and explicit source observation versus checked statement distinction. Do not edit code, run Lean, scripts, populations, cascades, or modify canonical/data/ledger files.

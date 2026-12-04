@@ -17,7 +17,7 @@
   "execution_handle": "Codex chat 01a240a8-e94a-7ec3-95a4-d12cfdfc1af6",
   "mode": "Tail-first active-chat workflow; tail-supporting parallel tasks; fallback item only at a genuine dependency bottleneck; no schedule.",
   "wakeup_mechanism": "Subagent notifications and awaited external process receipts during active chat; no scheduled wakeup or guaranteed continuation after yielding.",
-  "last_runtime_observation": "V47 and its two new component modules all passed root serial Lean/evaluator gates; no root Lean process is running. E2/E4 and E3 source receipts delivered. Whole-family mathematical review curator active; native ZCode runtime remains unknown after UI timeouts.",
+  "last_runtime_observation": "Claude Opus session70798 is terminal exit0. No root Lean process is active. Primary-source audit and source bundle are delivered; bridge implementation agent is active. Native ZCode runtime remains unknown after UI timeouts.",
   "frontier": {
     "common_import": "IntegratedNativeResultsV47",
     "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV47.check_v4.json",
@@ -37,8 +37,8 @@
       "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
       "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
     },
-    "next": "Collect the bounded Claude whole-comparable-tail source/mathematics review. Seek the actual family-wide forcing implication with exact quantifiers, ties and physical joins; do not substitute another example proof or conditional interface. No new population or broad sweep.",
-    "state": "Common47 exact continuous physical q54..56 case and SavedBandClearPoint exclusion are checked and integrated, retaining V46. Q80 recapture and p26/q136 seven-move explanations have only bounded source-evidence acceptance. E2/E4 proxy distinctions are documented; genuine untraced mechanisms and the full real comparable survivor implication remain open. All four programme items remain open.",
+    "next": "Collect frozen ComparableTailAnchorCrossingV1 candidate and independent mathematical/scope review; root serial report Lean/evaluator checks only. Preserve the whole family and ties, derive actual crossing without a supplied lonely point or entry. No global cap, new population, or repeated prefix extension; arbitrary-time witness remains the required end state.",
+    "state": "Common47 exact q54..56 physical/consumer case remains checked and integrated. Named long-trace mechanisms have only bounded source credit. Whole-tail Opus review produced no proof; its scale/noBand and window-equivalence claims were rejected using exact primary-source reconciliation. One whole-family actual crossing/interleaving bridge is being implemented; universal witness and all four programme items remain open.",
     "step_2_displacement_question": {
       "worker": "claude",
       "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
@@ -177,10 +177,22 @@
       "source_sha256": "81daab3e9240816022f295c7c2bd381340649e1fc4efc147864ca44b5bbb2f97",
       "scope": "Read-only source/selected-record reconciliation. A minimum g=(1,3,4,5,7,24,58) fixes at9/7 in two moves inside a short S6 component; C minimum starts clear. Certificate selection and length ranking do not themselves describe forced handoffs.",
       "limits": "Untraced K2+ mechanism claims and analytical ranking remain open; no new population or global proof."
+    },
+    "whole_tail_review": {
+      "state": "Terminal exit0; no valid family-wide proof or obstruction established; raw claims corrected by independent primary-source review.",
+      "disposition": "lead_coordination_2026_12_04/CLAUDE_WHOLE_TAIL_REVIEW_DISPOSITION_v1.json",
+      "review": "lead_coordination_2026_12_04/WHOLE_TAIL_PRIMARY_SOURCE_RECONCILIATION_v2.txt",
+      "source_bundle": "lead_coordination_2026_12_04/EXACT_SOURCE_BUNDLE_v1.txt",
+      "source_bundle_root_check": "lead_coordination_2026_12_04/EXACT_SOURCE_BUNDLE_v1_ROOT_VERIFICATION.json"
+    },
+    "anchor_crossing_bridge": {
+      "state": "One source-derived candidate being implemented; not compiled or accepted.",
+      "scope": "Whole normalized pin/order/noBand family, ties allowed: actual first crossing/skip of9/8 and interleaving with fresh anchor sequence. Uses positivity and a tagged local finite-opening counting tool; no global time/move cap.",
+      "limit": "Does not imply any lonely witness. Stop after this one applicability bridge and name the remaining whole-family obstruction; no prefix-extension series."
     }
   },
   "running_run_ids": [
-    "codex_whole_comparable_tail_review"
+    "codex_anchor_crossing_bridge"
   ],
   "ready_packet_ids": [],
   "paused": [
@@ -213,9 +225,9 @@
       "record_snapshot": "ZCODE_CURRENT_RUN_BEFORE_ZCODE_codex_lead_handoff_2026_12_04.json"
     }
   ],
-  "generation": 24,
-  "published_at_utc": "2026-12-04T13:01:35.772724+00:00",
-  "published_by_tag": "codex_tail_whole_review",
+  "generation": 25,
+  "published_at_utc": "2026-12-04T13:30:41.175245+00:00",
+  "published_by_tag": "codex_tail_primary_source_review",
   "generation_history": [
     {
       "generation": 1,
@@ -336,13 +348,18 @@
       "generation": 24,
       "at_utc": "2026-12-04T13:01:35.772724+00:00",
       "tag": "codex_tail_whole_review"
+    },
+    {
+      "generation": 25,
+      "at_utc": "2026-12-04T13:30:41.175245+00:00",
+      "tag": "codex_tail_primary_source_review"
     }
   ],
   "running_runs": [
     {
-      "id": "codex_whole_comparable_tail_review",
-      "provider": "Codex collaboration curator /root/remaining_work_reconciliation",
-      "state": "Source-context curation and bounded Claude Opus consultation requested; curator agent active. A Claude subprocess launch/handle has not yet been observed by root.",
+      "id": "codex_anchor_crossing_bridge",
+      "provider": "Codex collaboration /root/remaining_work_reconciliation",
+      "state": "Implementing one bounded whole-family actual crossing/interleaving candidate, with exact source bundle supplied for any bounded Claude help. No worker compiler.",
       "ARW_item": 1
     }
   ],
