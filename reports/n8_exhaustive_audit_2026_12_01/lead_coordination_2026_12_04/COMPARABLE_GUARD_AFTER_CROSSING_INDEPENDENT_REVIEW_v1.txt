@@ -1,0 +1,18 @@
+# Comparable guard-after-crossing analysis: independent source review
+
+Reviewed note v2 SHA-256: `3691d00672be8b676df7e773392e8d4acef030cffe23bf56f9f960458d9c2c38`.
+Reviewed prior note v1 SHA-256: `6608142427b98840f438e4f45c98cf62116ca3f9510b7fb4909744203c0b2bc0`.
+
+## Accepted source-level scope
+
+The v2 corrections are sound. `ComparableTailAnchorCrossingV4.whole_family_first_anchor_crossing` yields an original canonical crossing and bounds original post-crossing states `X₀,X₁,X₂`; its auxiliary `Y_n=cascadeSeq ds (9/8) n` is the same normalized step map and same disparity set at absolute normalized times. V4 only gives order interleaving between X and Y, not equality or selector transfer (V4 lines 254–310). But the goal `S_iso` is a lonely time for that same `ds`; any `LonelyAt ds (Y_n)` is itself a valid positive arbitrary-time witness. Therefore X-selector transfer is not a required frontier. A sufficient, method-specific route would be to continue the actual Y orbit and derive a lonely Y state; that route is not a necessary owner-level obligation.
+
+The Common48 payment correction is verified from exact receipts. `ClaudeTailNativeRecaptureMapDec4CoreV1.lean` SHA-256 is `ed37f3e058132401f0aa1da4ec0cbc8569e6bffe59646b3825ac8f68649407e3`. Its direct check receipt `ClaudeTailNativeRecaptureMapDec4CoreV1.check_v1.json` SHA-256 `37f02ed319c2c01179374eb2a19607df9c52a53a025f4e65ef1e4adc3dbb9de4` reports exit code 0, matching source hash and checked declarations including `slow_entry_after_fast_step`, `fresh_x_selected_at_T`, and `actual_word_fresh_x` (their `#print axioms` rows have only standard `propext`, `Classical.choice`, `Quot.sound`). Integrated Common48 receipt `IntegratedNativeResultsV48.check_v4.json` SHA-256 `be00bf13f93f67b8b641254ddd28fbff635b0bd4fd88a67877118a2313a782e7` has exit code 0 and a dependency record matching the module source/output/check-record hashes. The old source header “NOT compiled here” is stale, not grounds to reject these paid statements.
+
+## Exact Y-branch application
+
+The repeated-first branch of `ZCodeTailKAnchorAfterDec4V3.second_window_forced_three_handovers` (statement lines 304–323; split lines 318–323 and construction 367–390) provides `v3=v1`, `3*v2<v1`, and `¬InWay v2 (9/8)`. The actual steps are `9/8 → V1=nextOpening v1 (9/8)` by v1, then `V1 → V2=nextOpening v2 V1` by v2 (lines 307–313). Thus `slow_entry_after_fast_step` applies with `q=v1`, `s=v2`, `T=9/8`, `U=V1`, `V=V2`: positivity/minimum comes from the family hypotheses; `q` is active at T and opens at U; `s` is clear at T, active at U and selected on U→V; and `3*s≤q` follows from `3*v2<v1`. Its paid conclusion is lonely at V2 or an actual selected next reader there with the stated conditional ratio. NoBand excludes the lonely alternative at V2 because V2 lies in `[9/8,15/8]`. The remaining selector alternative is not closed by this application. It is genuine partial Y-branch source credit, not a witness or tail closure.
+
+## Remaining scope
+
+The source analysis correctly treats `no derivation found` as a bounded review status, not logical nonimplication. `twoComparable` (`g5<6g4`) and `lastComparable` (`g6<7g5`) are respectively opposite to the premises `6*g4≤g5` and `7*g5≤g6` of the cited lower-order separation lemmas; these are route-specific nonmatches only. The other pointwise recapture laws require actual history, phase and selector premises not supplied merely by the seven sorted-coordinate guards. The direct Y route is a valid possible frontier, but neither a universal Y-state loneliness nor the full arbitrary-time witness was derived. No new Lean/proof credit or full-tail acceptance is asserted here.

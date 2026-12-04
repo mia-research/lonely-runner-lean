@@ -1,0 +1,14 @@
+Rules:1,7,8,9,13,16,17,18,20,22.
+[L] Authoritative ZCODE_CURRENT_RUN generation27 retains Codex lead and checked IntegratedNativeResultsV48; consistency checker PASS.
+[L] ComparableTailAnchorCrossingV4 + Common48 root serial checks/evaluators PASS, standard axioms only,7+2 explicit prints; Common48 validates168report+4canonical dependencies.
+[L] Bridge applies full normalized pin/order/noBand family including ties: actual original first crossing and three following-state bounds via same-map interleaving. [PROVISIONAL: counting tool] supports only local bounded first crossing. No universal lonely witness.
+[OBS] Post-crossing analysisv3 in nested L/ is source-only; independent reviewv2 and POST_CROSSING_SOURCE_ACCEPTANCE_v1.json credit exact repeated-first Y substitution into paid slow_entry_after_fast_step, including fast recapture travel>3/4. Next-selector closure remains open.
+[OBS] A lonely point on same-ds auxiliary orbit at absolute times already suffices for arbitrary-time S_iso; original-X selector transport is unnecessary. No physical clock reset.
+[OBS] NativeRecaptureMapCoreV1 is already paid in Common48; stale draft headers cannot override checked receipts. V1 analysis corrected in v2/v3; retain all versions.
+[OBS] Full-family guard-only covering route failed; smallg3 strict-subdomain candidate remains unformalized [PROVISIONAL: covering], no subset formalization authorized. Exact failed-route tuple is explained by an actual one-step clear landing, not a noBand survivor.
+[OWED] Whole actual comparable residual (pin/order,seven numerical guards,noBand) needs arbitrary-time lonely witness or valid full-domain emptiness and physical arrangement/subject/d_min/image/rescaling/chosen-consumer joins. No extra universal premise or global time/move/word cap.
+[OWED] All four programme items remain open: tail forcing/applicability; paid mechanism/domain matching; physical/chosen-consumer joins; full positive-distinct-speed n8 assembly. Tail-first retained; different item only at real dependency bottleneck.
+[OBS] No live math worker/compiler/external consultation; native ZCode runtime remains unknown after UI timeouts. No new sweep, audit/cap49 restart, canonical audit/data/SQLite edit or schedule.
+[OBS] Frozen proof/review commit556ed781; Common48 frontier record commita96f7385; this checkpoint records corrected source application and terminal workers.
+[OBS] Next research must target full-family witness mechanism using actual guards and paid recapture laws, or another valid full-domain route; no more prefix extensions, conditional interfaces or narrow-case accumulation.
+[OBS] Use low-cost Luna workers for bounded analysis/implementation/reviews; root final mathematical scope/acceptance and serial Lean. Brief exact sufficient target + accepted receipt provenance upfront; process oversight advisory only. Claim free ZCode bonuses during normal use, use weekly reset when low, respect observed availability.

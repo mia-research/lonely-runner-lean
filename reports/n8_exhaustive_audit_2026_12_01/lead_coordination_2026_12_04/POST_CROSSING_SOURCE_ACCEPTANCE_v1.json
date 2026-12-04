@@ -1,0 +1,17 @@
+{
+  "status": "accepted_bounded_source_analysis_and_paid_branch_application_only",
+  "source": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/L/COMPARABLE_GUARD_AFTER_CROSSING_ANALYSIS_v3.txt",
+  "source_sha256": "d738ad79822d8358f649d795be76ef9e70fa41a4c6be015d92d6a45c81b97f3e",
+  "review": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/COMPARABLE_GUARD_AFTER_CROSSING_INDEPENDENT_REVIEW_v2.txt",
+  "review_sha256": "e984b78cf7ff106bfeef16fe6d19f20b887b01e9c670d204693997fabb408d97",
+  "credit": "The repeated-first branch on the actual same-ds absolute-time Y orbit instantiates paid slow_entry_after_fast_step with q=v1,s=v2,T=9/8,U=V1,V=V2. Its actual fast recapture entails v1*(V2-V1)>3/4; noBand excludes the lonely alternative at V2, leaving the next-selector case.",
+  "target_sufficiency": "Any positive-time lonely Y state would directly satisfy S_iso on the same ds; no selector transfer to original X is required.",
+  "provenance": "Recapture-map CoreV1 is paid and hash-validated in Common48 despite stale draft header; no new theorem or compilation claimed here.",
+  "limits": [
+    "No universal closure of next-selector or other Y branches",
+    "No arbitrary-time witness or full-domain emptiness",
+    "No physical or chosen-consumer join",
+    "No G2 or global n8 completion"
+  ],
+  "tail_complete": false
+}

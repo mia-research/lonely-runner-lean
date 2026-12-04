@@ -1,0 +1,57 @@
+Rules: 1, 7, 8, 9, 13, 18, 22.
+
+# Post-crossing guard analysis — corrected v2
+
+## Finding
+
+[OBS] I found no full-family lonely-witness derivation in the currently paid post-crossing bridge plus the identified pointwise factor-three laws. This is a source-analysis status, not a claim that the hypotheses logically fail to imply the witness. The owner-level obligation remains the whole-family witness statement
+
+```text
+For every g with g(0)=1, Monotone g, no SavedBandClearPoint, and
+  51<g(6), 17<g(5),
+  g(4)<(25/3)g(3), g(5)<6g(4),
+  g(6)<7g(5), g(6)<27g(4), g(6)<75g(3),
+there is T>0 with LonelyAt (image g) T.
+```
+
+This is the owner-level obligation `S_iso`; no narrower selector itinerary is an accepted replacement.
+
+## What the accepted bridge actually supplies
+
+[L] `ComparableTailAnchorCrossingV4.whole_family_first_anchor_crossing` takes only pin, monotonicity, and noBand (source lines 207–220). It finds an actual original canonical state Q with `7/8<Q<9/8≤F(Q)`, and preserves the next three actual `IsMove` edges, while bounding the post-crossing states `X₀<11/8`, `X₁<13/8`, `X₂<15/8` (lines 243–253, 327–344). It does not assert `Q→9/8` or that the orbit visits 9/8.
+
+[L] Since these three post-crossing states are in the closed noBand second interval, noBand excludes loneliness there, so each has a moving actual step. The generic `step_or_lonely` alternative retains all active maxima, including ties; it does not say which one is selected in a way that closes the trajectory.
+
+[L] Separately, `ZCodeTailKAnchorAfterDec4V3.second_window_forced_three_handovers` (lines 304–323) starts a fresh same-map orbit at absolute normalized time 9/8. Its `hbranch`/`hcases` are actual pointwise selector splits: if v₂ is active at 9/8, then `3*v₁<v₂` and v₁ is clear at V₂; in the repeated-first case it gives `3*v₂<v₁` plus a late phase strip. Ties are retained in the underlying `IsMove` maximum. This is a paid finite handover mechanism on that orbit, not an eventual-isolation conclusion.
+
+[OBS] V4 interleaves the original post-crossing orbit with that fresh orbit via same-step monotonicity, giving order bounds only (V4 lines 254–280 and `hinter`). It transfers no equality of states, selector identities, active sets, or own-phase integer labels from Y to X. In particular, the fresh-orbit factor-three branches cannot be assigned to the selectors on the original `X₀,X₁,X₂` edges. Calling the fresh orbit a reset of the physical clock would also be wrong; it is only a comparison trajectory at absolute normalized time 9/8.
+
+## Pointwise recapture laws and the seven guards
+
+[L] Correction to v1: `ClaudeTailNativeRecaptureMapDec4CoreV1` is paid in Common48. Common48's checked dependency record gives source SHA-256 `ed37f3e058132401f0aa1da4ec0cbc8569e6bffe59646b3825ac8f68649407e3`, output SHA-256 `16dc728a0d4c0e6cd88cf8264172bc64a4374c93678dd2d6cb01bc410047b62d`, and check-record SHA-256 `37f02ed319c2c01179374eb2a19607df9c52a53a025f4e65ef1e4adc3dbb9de4`; its join is likewise in Common48 with checked hashes. The “draft/uncompiled” header in the older prose report is stale and does not control its checked/accepted status.
+
+[L] `slow_entry_after_fast_step` requires a specific actual state pattern: q is active at T and opens at U; s is clear at T, active at U, satisfies `3*s≤q`, and its opening is the actual selected move U→V. It derives exact phase strips, s's travel window, q's recapture threshold, and a result at V that is lonely or gives the actual next selector r with `r≠s` and `(InWay r U → 3*s≤r)`. `fresh_x_selected_at_T` is stronger still: it takes named actual history/openings, phase labels and ratios including `3*f<c` and `15*x<7*f`, and returns lonely at its selected endpoint or a new actual selector with the corresponding pointwise factor-three alternative (CoreV1 lines 97–132 and 191–230). These laws retain actual maxima and ties; their ratio statements apply at the supplied states, not as global bad-set disjointness or a timeless separation of all readings.
+
+[OBS] The source family has the seven named guards `aboveBand` (`51<g6`), `sixthLarge` (`17<g5`), `threeComparable` (`g4<(25/3)g3`), `twoComparable` (`g5<6g4`), `lastComparable` (`g6<7g5`), `topComparable` (`g6<27g4`), and `fourthComparable` (`g6<75g3`) (target v1 lines 34–45). `ComparableTailAnchorCrossingV4` itself consumes none of these numeric guards; it proves the crossing bridge under pin/order/noBand alone.
+
+[OBS] For the direct absolute-time Y route, let `Y_n=cascadeSeq (image g) (9/8) n`. A lonely Y_n would immediately be a positive arbitrary-time witness for S_iso on the same disparity set. This route does not require transferring selector identities to the original X trajectory, and that transfer is not the next required frontier. The paid shifted theorem gives three actual Y handovers and its pointwise returned-second/repeated-first split, but after its third landing (<15/8) it supplies no arbitrary-time continuation-to-loneliness result. The Common48 recapture map can be applied only when its named actual-entry/phase/ratio hypotheses occur on the actual Y history. The sources reviewed here do not derive a full-tail, arbitrary-time closure of those branches from the seven named guards, nor a universal Y_n witness. This reports “not found in these paid laws,” not logical nonimplication.
+
+[OBS] Two particularly clear nonmatches for other paid methods are: `clearAnyTime_of_last_gap` requires `7*g5≤g6`, the strict opposite of `lastComparable` (`g6<7*g5`); `clearAnyTime_of_pair_gap` requires `6*g4≤g5`, the strict opposite of `twoComparable` (`g5<6*g4`). Those specific arbitrary-time lower-order separation lemmas therefore cannot be invoked on this survivor. This does not make either reversed inequality a required new hypothesis and does not establish that no other route uses the guards.
+
+[OBS] The recapture-map ratios and states (`3*s≤q`, clear-to-active entry, selector identity, own-opening phase labels; and on its composed x branch `3*f<c`, `15*x<7*f` plus the named actual chain) are not the same statements as the seven sorted-coordinate guards. None of the cited paid declarations derives the required actual Y-state histories/phase data on the full guard family. That is the specific method frontier: show how the seven guards, together with the actual Y cascade/noBand facts, force enough of these pointwise branches to reach a lonely Y_n, or use a different full-domain mechanism. Do not add the pointwise branch hypotheses to the owner theorem.
+
+## Scope separation and next exact frontier
+
+[OWED] **Method-specific gap:** along the absolute-time Y cascade on the same ds, use the pointwise old-active / fresh-entry / fast-recapture laws together with the seven guards/noBand to derive an arbitrary-time lonely witness, or give another full-domain mechanism. A proof using Y suffices for S_iso; no selector transfer to the original X trajectory is required. Do not assume a fixed number of handovers, a bound, or the fresh-orbit selector identities.
+
+[OWED] **Owner theorem obligation:** prove arbitrary-time `LonelyAt` for the entire stated family, or prove a valid full-domain emptiness result. It does not require using the factor-three route, the reversed lower-order separation lemmas, or any particular new condition. A method-specific missing implication is not itself an additional hypothesis to the owner's theorem.
+
+[OBS] This note does not create a new conditional theorem/interface, prefix extension, numerical population, or proof promotion. No Lean/LSP/compiler, cascade, or new consultation was run. Common48 remains accepted at its exact scoped components; whole-tail and full programme remain open.
+
+## Source basis
+
+- `native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV4.lean`: whole-family actual crossing and three-state original-orbit interleaving.
+- `native_mechanism_phase_2026_12_02/ZCodeTailKAnchorAfterDec4V3.lean:304–323`: shifted actual three-handover branch split.
+- `native_mechanism_phase_2026_12_02/ClaudeTailNativeRecaptureMapDec4CoreV1.lean:97–132, 191–230`: paid pointwise slow-entry and selected fresh-x recapture laws; Common48 checked dependency record supplies source/output/check-record hashes.
+- `native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md:34–45, 57–64, 68–78`: exact family guards, paid boundary, and arbitrary-time witness specification.
+- `lead_coordination_2026_12_04/COMPARABLE_GUARD_FORCING_ROOT_DISPOSITION_v1.json`: prior guard-only measure route disposition and exact counterexample scope.

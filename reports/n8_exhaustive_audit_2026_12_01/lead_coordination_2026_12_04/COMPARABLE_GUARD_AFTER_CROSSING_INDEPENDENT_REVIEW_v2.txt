@@ -1,0 +1,10 @@
+# Comparable guard-after-crossing analysis v3: delta review
+
+Reviewed note v3 SHA-256: `d738ad79822d8358f649d795be76ef9e70fa41a4c6be015d92d6a45c81b97f3e`.
+Prior v2 SHA-256: `3691d00672be8b676df7e773392e8d4acef030cffe23bf56f9f960458d9c2c38`.
+
+The sole substantive delta is correct and supported by the paid statements. In the repeated-first branch of `second_window_forced_three_handovers`, take `q=v1`, `s=v2`, `T=9/8`, `U=V1`, `V=V2`. The branch supplies `3*v2<v1` and `¬InWay v2 T`; the theorem supplies `InWay v1 T`, `V1=nextOpening v1 T`, and the actual selected move `IsMove ds V1 V2` by active `v2` with `V2=nextOpening v2 V1` (ZCodeTailKAnchorAfterDec4V3.lean 304–323, 367–394). Positivity and `hmin` are available in the normalized family. Hence every premise of the paid `slow_entry_after_fast_step` is met (ClaudeTailNativeRecaptureMapDec4CoreV1.lean 98–109).
+
+That theorem returns either loneliness at V2 or an actual next-selector alternative, plus the pointwise recapture implication `InWay v1 V2 → 3/4 < v1*(V2−V1)`. In this branch `v3=v1` and `v3` is active at V2, so the strict recapture inequality follows. Also `9/8<V2<13/8`, so noBand excludes loneliness at V2. The remaining conclusion is therefore an actual next move and this recapture bound; it does not imply a lonely point or close the later branch. The note correctly presents this as local source credit on the auxiliary same-ds Y orbit, not transfer of selectors to original X and not a tail result.
+
+Accepted review scope: the v3 delta is accurate at source level. This says nothing beyond the stated branch instantiation. Direct Y continuation is a possible route to S_iso, not a necessary method; full-family arbitrary-time loneliness remains undischarged by this finite branch result. No compiler, new proof, population, or cascade was run for this review.
