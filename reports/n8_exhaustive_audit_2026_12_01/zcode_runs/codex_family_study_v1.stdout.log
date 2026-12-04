@@ -1292,3 +1292,170 @@ exec
 max recorded moves 13
 distinct fixing instants 56
 
+exec
+/bin/zsh -lc 'ls -lh run_v1' in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/comparable_family_study_2026_12_04
+ succeeded in 0ms:
+total 9960
+-rw-r--r--@ 1 trentpalelei  staff   365K Dec  4 20:46 A_cascades_v1.jsonl
+-rw-r--r--@ 1 trentpalelei  staff   3.7K Dec  4 20:46 A_summary_v1.json
+-rw-r--r--@ 1 trentpalelei  staff   4.1M Dec  4 20:46 A_tuples_v1.tsv.gz
+-rw-r--r--@ 1 trentpalelei  staff     0B Dec  4 20:47 C_tuples_v1.tsv.gz
+-rw-r--r--@ 1 trentpalelei  staff   342B Dec  4 20:47 comparison_s1_v1.json
+-rw-r--r--@ 1 trentpalelei  staff   369K Dec  4 20:47 comparison_s1_witnesses_v1.tsv.gz
+-rw-r--r--@ 1 trentpalelei  staff   2.5K Dec  4 20:43 named_tuple_v1.json
+-rw-r--r--@ 1 trentpalelei  staff   3.6K Dec  4 20:43 self_tests_v1.json
+
+exec
+/bin/zsh -lc 'cat run_v1/comparison_s1_v1.json' in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/comparable_family_study_2026_12_04
+ succeeded in 0ms:
+{
+  "denominator": 1,
+  "computed_h4_bound": 6,
+  "computed_g4_bound": "6",
+  "requested_comparison_g4_bound": 20,
+  "count": 143020,
+  "witness_pruned_count": 142379,
+  "unpruned_empty_count": 0,
+  "pruned_empty_count": 0,
+  "unpruned_empty_list": [],
+  "pruned_empty_list": [],
+  "mismatches": [],
+  "agrees": true,
+  "status": "PARTIAL"
+}
+
+codex
+Rules: 7, 8, 14, 15, 18, 22.
+
+A’s delivered whole box is g4 ≤ 7: 388,306 tuples, with no empty clear sets. All 589 selected cascades fixed and passed checks (a)–(d), with no exceptions.
+
+[PROVISIONAL: covering] The witness-pruned and unpruned SavedBandClearPoint decisions agree on all 143,020 integer tuples with g4 ≤ 6. The requested comparison through g4 ≤ 20 remains OWED. C is now processing.
+exec
+/bin/zsh -lc 'ls -lh run_v1' in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/comparable_family_study_2026_12_04
+ succeeded in 0ms:
+total 14128
+-rw-r--r--@ 1 trentpalelei  staff   365K Dec  4 20:46 A_cascades_v1.jsonl
+-rw-r--r--@ 1 trentpalelei  staff   3.7K Dec  4 20:46 A_summary_v1.json
+-rw-r--r--@ 1 trentpalelei  staff   4.1M Dec  4 20:46 A_tuples_v1.tsv.gz
+-rw-r--r--@ 1 trentpalelei  staff   1.8M Dec  4 20:48 C_tuples_v1.tsv.gz
+-rw-r--r--@ 1 trentpalelei  staff   342B Dec  4 20:47 comparison_s1_v1.json
+-rw-r--r--@ 1 trentpalelei  staff   369K Dec  4 20:47 comparison_s1_witnesses_v1.tsv.gz
+-rw-r--r--@ 1 trentpalelei  staff   2.5K Dec  4 20:43 named_tuple_v1.json
+-rw-r--r--@ 1 trentpalelei  staff   3.6K Dec  4 20:43 self_tests_v1.json
+
+exec
+/bin/zsh -lc "python3 -c 'import ast,json; from pathlib import Path; print(json.dumps({p:sum(isinstance(n,ast.Constant) and isinstance(n.value,float) for n in ast.walk(ast.parse(Path(p).read_text()))) for p in (\"study_exact_v1.py\",\"verify_outputs_v1.py\")}))'" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/comparable_family_study_2026_12_04
+ succeeded in 0ms:
+{"study_exact_v1.py": 0, "verify_outputs_v1.py": 0}
+
+codex
+Rules: 8, 14, 15, 18, 22.
+
+C has processed all 158,030 tuples through h4 = 8 (g4 = 4) and is finishing the next whole shell. I’ll then validate the recorded counts, minimum-point witnesses and selection groups, and write RESULTS_v1.md with the exact partial bounds and outstanding work.
+exec
+/bin/zsh -lc "python3 -c 'from verify_outputs_v1 import expected_shell; print({h:expected_shell(2,h) for h in (9,10)})'" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/comparable_family_study_2026_12_04
+ succeeded in 0ms:
+{9: 316407, 10: 673162}
+
+ succeeded in 384963ms:
+{"dataset": "A", "h4": 1, "g4": "1", "count": 0, "cumulative": 0, "elapsed_ns": 103250}
+{"dataset": "A", "h4": 2, "g4": "2", "count": 0, "cumulative": 0, "elapsed_ns": 244042}
+{"dataset": "A", "h4": 3, "g4": "3", "count": 0, "cumulative": 0, "elapsed_ns": 386208}
+{"dataset": "A", "h4": 4, "g4": "4", "count": 6522, "cumulative": 6522, "elapsed_ns": 2581008584}
+{"dataset": "A", "h4": 5, "g4": "5", "count": 33766, "cumulative": 40288, "elapsed_ns": 12999587583}
+{"dataset": "A", "h4": 6, "g4": "6", "count": 102732, "cumulative": 143020, "elapsed_ns": 42647323625}
+{"dataset": "A", "h4": 7, "g4": "7", "count": 245286, "cumulative": 388306, "elapsed_ns": 97532996083}
+{"dataset": "C", "h4": 2, "g4": "1", "count": 0, "cumulative": 0, "elapsed_ns": 27583}
+{"dataset": "C", "h4": 3, "g4": "3/2", "count": 0, "cumulative": 0, "elapsed_ns": 103125}
+{"dataset": "C", "h4": 4, "g4": "2", "count": 0, "cumulative": 0, "elapsed_ns": 365125}
+{"dataset": "C", "h4": 5, "g4": "5/2", "count": 0, "cumulative": 0, "elapsed_ns": 959250}
+{"dataset": "C", "h4": 6, "g4": "3", "count": 2053, "cumulative": 2053, "elapsed_ns": 529090125}
+{"dataset": "C", "h4": 7, "g4": "7/2", "count": 33439, "cumulative": 35492, "elapsed_ns": 8398789083}
+{"dataset": "C", "h4": 8, "g4": "4", "count": 122538, "cumulative": 158030, "elapsed_ns": 36626573500}
+{"dataset": "C", "h4": 9, "g4": "9/2", "count": 316407, "cumulative": 474437, "elapsed_ns": 124248328833}
+
+exec
+/bin/zsh -lc 'python3 verify_outputs_v1.py run_v1' in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/comparable_family_study_2026_12_04
+exec
+/bin/zsh -lc "python3 -c 'import json; from pathlib import Path; d=json.loads(Path(\"run_v1/run_summary_v1.json\").read_text()); print(json.dumps({\"datasets\":[{k:v for k,v in x.items() if k not in (\"smallest_200_indices\",\"shells\")} for x in d[\"datasets\"]],\"comparisons\":d[\"comparisons\"]},indent=2))'" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/comparable_family_study_2026_12_04
+ succeeded in 0ms:
+{
+  "datasets": [
+    {
+      "dataset": "A",
+      "denominator": 1,
+      "requested_h4_bound": 60,
+      "computed_h4_bound": 7,
+      "computed_g4_bound": "7",
+      "status": "PARTIAL",
+      "count": 388306,
+      "empty_count": 0,
+      "empty_tuples": [],
+      "selected_count": 589,
+      "fixed_count": 589,
+      "exceptions": [],
+      "every_997th_count": 389,
+      "resource_policy": {
+        "budget_ns": 120000000000,
+        "stop": "after first whole shell reaching budget"
+      },
+      "enumeration": "h4,h3,h2,h1,h5,h6 ascending; 1-based index; ties in lengths broken by index"
+    },
+    {
+      "dataset": "C",
+      "denominator": 2,
+      "requested_h4_bound": 60,
+      "computed_h4_bound": 9,
+      "computed_g4_bound": "9/2",
+      "status": "PARTIAL",
+      "count": 474437,
+      "empty_count": 0,
+      "empty_tuples": [],
+      "selected_count": 673,
+      "fixed_count": 673,
+      "exceptions": [],
+      "every_997th_count": 475,
+      "resource_policy": {
+        "budget_ns": 120000000000,
+        "stop": "after first whole shell reaching budget"
+      },
+      "enumeration": "h4,h3,h2,h1,h5,h6 ascending; 1-based index; ties in lengths broken by index"
+    }
+  ],
+  "comparisons": [
+    {
+      "denominator": 1,
+      "computed_h4_bound": 6,
+      "computed_g4_bound": "6",
+      "requested_comparison_g4_bound": 20,
+      "count": 143020,
+      "witness_pruned_count": 142379,
+      "unpruned_empty_count": 0,
+      "pruned_empty_count": 0,
+      "unpruned_empty_list": [],
+      "pruned_empty_list": [],
+      "mismatches": [],
+      "agrees": true,
+      "status": "PARTIAL"
+    },
+    {
+      "denominator": 2,
+      "computed_h4_bound": 6,
+      "computed_g4_bound": "3",
+      "requested_comparison_g4_bound": 20,
+      "count": 2053,
+      "witness_pruned_count": 2049,
+      "unpruned_empty_count": 0,
+      "pruned_empty_count": 0,
+      "unpruned_empty_list": [],
+      "pruned_empty_list": [],
+      "mismatches": [],
+      "agrees": true,
+      "status": "PARTIAL"
+    }
+  ]
+}
+
+ succeeded in 38011ms:
+{"A": {"requested_h4_bound": 60, "requested_total_tuple_count": 126713164274, "delivered_h4_bound": 7, "delivered_count": 388306, "checked_rows": 388306, "selected_rows_checked": 589, "fixed_count": 589, "named_tuple_rows_in_box": 0, "whole_shell_counts": {"1": 0, "2": 0, "3": 0, "4": 6522, "5": 33766, "6": 102732, "7": 245286, "8": 507684, "9": 948171, "10": 1641570, "11": 2678799, "12": 4164788, "13": 6235793, "14": 9046976, "15": 12767315, "16": 17614022, "17": 23795548, "18": 31609507, "19": 41249171, "20": 53085819, "21": 67477989, "22": 84833331, "23": 105549965, "24": 130122863, "25": 158978775, "26": 192806904, "27": 232174879, "28": 277716120, "29": 330071775, "30": 390062730, "31": 458441610, "32": 536044470, "33": 623849325, "34": 722422740, "35": 833439372, "36": 957735188, "37": 1096299027, "38": 1250488657, "39": 1421588297, "40": 1610759287, "41": 1819629592, "42": 2048890747, "43": 2301403852, "44": 2578312502, "45": 2881145637, "46": 3211725493, "47": 3572090492, "48": 3963876359, "49": 4389345304, "50": 4849277596, "51": 5348256708, "52": 5887656628, "53": 6469756954, "54": 7096738560, "55": 7771639948, "56": 8496856678, "57": 9275046709, "58": 10109502434, "59": 11000087707, "60": 11955327601}, "status": "passed"}, "C": {"requested_h4_bound": 60, "requested_total_tuple_count": 118796645238, "delivered_h4_bound": 9, "delivered_count": 474437, "checked_rows": 474437, "selected_rows_checked": 673, "fixed_count": 673, "named_tuple_rows_in_box": 0, "whole_shell_counts": {"2": 0, "3": 0, "4": 0, "5": 0, "6": 2053, "7": 33439, "8": 122538, "9": 316407, "10": 673162, "11": 1264307, "12": 2180267, "13": 3539153, "14": 5480316, "15": 8161671, "16": 11783841, "17": 16563335, "18": 22746606, "19": 30598078, "20": 40411416, "21": 52528797, "22": 67338246, "23": 85229799, "24": 106677862, "25": 132152362, "26": 162219262, "27": 197479822, "28": 238556692, "29": 286087966, "30": 340869392, "31": 403650067, "32": 475258483, "33": 556651667, "34": 648538201, "35": 752307139, "36": 867813233, "37": 996917325, "38": 1140922225, "39": 1301076124, "40": 1478529189, "41": 1674844504, "42": 1890942133, "43": 2129149363, "44": 2390798339, "45": 2677399599, "46": 2990730919, "47": 3332769483, "48": 3705143837, "49": 4110047923, "50": 4548637039, "51": 5024643243, "52": 5539770043, "53": 6096261433, "54": 6696256125, "55": 7342694080, "56": 8037943685, "57": 8784617445, "58": 9585913055, "59": 10442355587, "60": 11361046961}, "status": "passed"}}
+

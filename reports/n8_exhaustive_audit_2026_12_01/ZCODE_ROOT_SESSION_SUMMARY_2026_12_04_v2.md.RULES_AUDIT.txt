@@ -1,0 +1,7 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 21 | "W01 adopted before the owner's rule-21 ruling: one run record, R/ZCODE_CURRENT_RUN.json, published by a generation-checked publisher with byte snapshots" | No new proof-scaffolding or architecture documents: a new run-record architecture was adopted before the owner ruled on it.
+- Rule 21 | "W09 adopted before the owner's rule-21 ruling: a run sheet generated from the record." | No new proof-scaffolding or architecture documents: a new generated run-sheet document was adopted before the owner ruled on it.
+
+Existence step named: n/a (no existence claim)

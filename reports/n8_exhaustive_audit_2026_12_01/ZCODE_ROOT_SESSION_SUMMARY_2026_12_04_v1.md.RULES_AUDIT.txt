@@ -1,0 +1,9 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 7 | "`TailBelow17` (`Fresh/FilterAssembly.lean:1102`): a reading above 49·d_min makes the cascade land in the first two windows." | This existence step rests on a threshold and a window bound, and it has no [PROVISIONAL: covering] tag at the step. The tag appears only on the next bullet. The window idea is also banned as the shape of an existence argument unless tagged.
+- Rule 19 | "that premise says every disparity set with a reading above 49·d_min has a lonely instant in the first two windows; for the comparable family, which has none there by definition, it says the family is empty. That is stronger than an isolation." | In a consolidated document, this text explains instead of giving one line per finding in the form "E355 found x and y".
+- Rule 21 | "W01 adopted: one run record, R/ZCODE_CURRENT_RUN.json, published by a generation-checked publisher, with byte snapshots." | New workflow architecture was adopted while the draft itself records the owner's rule-21 ruling on it as "[OWED]".
+- Rule 21 | "W09: a run sheet generated from the record." | Same clause: a new architecture artefact, adopted before the owner's ruling.
+
+Existence step named: none. The only existence-bearing step is the window bound (`TailBelow17`, plus the root's reading tagged covering), and it does not name any step of rules 1-4.

@@ -1,0 +1,152 @@
+Review of ZCode's n=8 work — 4 December 2026, Australia/Brisbane
+
+Assessment
+
+Keep the checked, scoped mathematical work. ZCode has made useful progress
+on actual selected moves, branch-specific premise discharge and exact phase
+classification. The reviewed record does not establish the universal
+AP/grid displacement mechanism, the finite type classification, or n=8.
+The most recent V45/V46 additions expose already paid handovers on the
+canonical cascade. They do not resolve the comparable survivor.
+
+This review inspects files and existing evidence. It neither takes control
+of the ZCode workflow nor changes its sources, acceptance or live ledgers.
+No Lean compilation, new population or new cascade search was run. The
+computational checks below validate recorded rows and traces only.
+
+Paths below are relative to reports/n8_exhaustive_audit_2026_12_01/.
+D = native_mechanism_phase_2026_12_02/.
+S = comparable_family_study_2026_12_04/.
+
+Findings, in order of importance
+
+1. Finite negative evidence cannot decide that the comparable family is empty.
+
+zcode_runs/owner_report_2026_12_04_v30.txt:10 says the study decides between
+"the family is empty" and "the tail must be stated at isolation strength".
+The study only enumerates specified integer and half-integer boxes, and is
+currently partial even on those boxes. An empty-window example establishes
+nonemptiness of the normalized survivor; no examples in these boxes only
+establishes their absence within those boxes. All real readings and the
+unbounded domain remain unpaid. No completeness reduction from that domain
+to these boxes was supplied by this study.
+
+Even a normalized counterexample needs a physical realization before it
+refutes the physical TailBelow17 proposition. The search allows arbitrary
+ties among seven readings; not every such multiplicity can arise from
+distinct speeds on a line. A counterexample with distinct readings can be
+realized directly by a positive subject speed a and other speeds a+g_i.
+
+Required correction: state the alternatives as "found an exact survivor"
+or "found none in the completed lattice box". A found survivor with an
+outside-window lonely witness is compatible with the owner's goal. Its
+consequence for TailBelow17 requires the physical join.
+
+2. The study's verifier assumes away a principal legitimate outcome.
+
+S/verify_outputs_v1.py:62-64 requires no exceptions, all check flags true,
+and the fixing instant equal to the window's smallest clear point.
+S/study_exact_v1.py:105-126 deliberately records an understood exception
+when the window clear set is empty and the cascade fixes later. In that
+case check b is None and smallest_R is None, although the later instant
+can be a valid isolation and every actual move can be correct.
+
+Thus the verifier will fail on precisely the outside-window isolation
+that the study is intended to discover. A 10,000-step unresolved trace also
+needs a separate outcome rather than being treated as a false calculation.
+
+Required correction in a new version: distinguish a valid window landing,
+a valid later landing with empty window clear set, an unresolved trace,
+and a genuine predicate/move/record disagreement. Validate the evidence
+for each outcome. Keep undefined window-minimum comparisons inapplicable.
+This is a tooling defect; it does not invalidate the current no-exception
+integer traces.
+
+3. The two-window consumer is a stronger route condition than eventual isolation.
+
+LonelyRunnerFresh/Fresh/FilterAssembly.lean:1102 defines TailBelow17 using
+CascadeLandsBelow17. FilterSkeleton.lean:145 restricts its scaled landing
+to [1,7] or [9,15]. Cascade.lean:430 instead equates physical isolation
+with cascade fixing without that two-window restriction.
+
+ZCode correctly noticed this distinction. Failure to prove the stronger
+consumer is not evidence against the owner's eventual-isolation goal.
+Conversely, an eventual-isolation result cannot silently discharge the
+stronger consumer. Any replacement route must actually be assembled at
+the weaker strength, including its physical joins and remaining sectors.
+The stronger premise has not been shown false by this review.
+
+4. V45/V46 are useful canonical interfaces, not the missing forcing mechanism.
+
+D/ZCodeTailCanonicalHandoversDec4V4.lean identifies paid moves with the
+canonical sequence by IsMove uniqueness. D/ZCodeTailAnchorWindowDec4V1.lean
+carries the paid local inequalities into that canonical statement.
+The seven comparable numerical guards are unused by these proofs.
+The latter theorem also assumes an actual sequence index at 9/8 (line 37);
+it does not prove the cascade universally reaches that anchor.
+
+These statements are honestly scoped and their IsMoves are derived from
+paid actual maximum facts. They neither prove a later fix nor explain how
+the comparable inequalities force it. Repeating additional handover
+interfaces should be credited as interface work, separately from removing
+the eventual-witness antecedent or finding the AP/grid displacement rule.
+
+5. Operational status still contains stale duplicates.
+
+ZCODE_CURRENT_RUN.json:77 lists codex_family_study_v1 as the running run,
+while :97 says codex_tools_v1 and codex_canon_v1 are in flight. Its own
+completed_runs lists those older runs as completed. The generated run sheet
+is an improvement, but generation-checked publication does not establish
+semantic consistency of every copied narrative field. New handoffs should
+read the exact running-run records, receipts and frontier rather than
+interpret the stale availability sentence as runtime evidence.
+
+Positive findings and verification
+
+- V42-V44 record actual guard discharge and phase/selector work at named
+  branch or fixed-domain scopes. V45/V46 record canonical transport of paid
+  results. All five integration records explicitly retain open global goals.
+- The latest V46 check record's 495 dependency artifact hashes matched disk:
+  report Lean sources, compiled outputs and check records, plus canonical
+  Framework/Cascade/Localisation sources and isolated compiled outputs.
+  The correct canonical output directory is isolated_build/, not the local
+  project's .lake build directory.
+- All 15 new module entries across integration records V42-V46 have review
+  files matching their recorded review hashes. This validates provenance;
+  it is not an independent reproof of every imported theorem.
+- Recorded V46 axiom output uses propext, Classical.choice and Quot.sound.
+  No new compiler run was performed by this review.
+- The study uses Fraction/integer arithmetic for its mathematical decisions.
+  Its closed clear intervals preserve boundary equality, while InWay is
+  strict. The scaled opening formula agrees with the framework definition.
+- Independently checked all 388,306 completed A rows for family inequalities,
+  ordering and sequential indices: no invalid row found. Their shell counts
+  are 6,522; 33,766; 102,732; 245,286 at g4=4,5,6,7 respectively.
+- Independently recomputed activity, next-opening maxima, tied setters and
+  successive target consistency for all 589 recorded A traces (1,107 states):
+  no discrepancy found. This recomputes recorded edges, not new trajectories.
+- The A summary reports PARTIAL, g4<=7, 388,306 tuples, zero empty window
+  sets, and all 589 selected cascades fixed. Selection is not an exhaustive
+  cascade run over all 388,306 tuples. The bounded search is not universal.
+- The named tuple (1,2,4,6,10,20,80) satisfies the numerical envelope but
+  has a clear window point R=81/80, with recorded cascade R=1 -> 81/80.
+  Hence it is not a noBand survivor. In normalized time its isolation is
+  t=81/640; no stationary physical runner convention is needed.
+
+Recommended continuation
+
+Preserve the accepted scoped results and collect the existing study at its
+actual delivered bounds. Correct the verifier and the finite-search claim
+before accepting that study. Then use exact landing/exception patterns to
+identify what forces the comparable witness in the owner's AP/grid/d_min
+terms. Keep the two-window consumer optional unless a chosen route needs
+and can justify it. Track progress by the universal premise discharged or
+the exception mechanism explained, rather than the common-import version.
+
+Limits and handoff
+
+This is an evidence and source review, not a full Lean replay of V1-V46.
+The shared study was still producing outputs during inspection; the A
+figures above are a completed-file snapshot, not a claim that the whole
+study or its independent acceptance gate is finished. No live controller,
+proof source, canonical audit, SQLite or workflow setting was modified.

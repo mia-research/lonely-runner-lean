@@ -1,0 +1,15 @@
+{
+  "denominator": 1,
+  "computed_h4_bound": 6,
+  "computed_g4_bound": "6",
+  "requested_comparison_g4_bound": 20,
+  "count": 143020,
+  "witness_pruned_count": 142379,
+  "unpruned_empty_count": 0,
+  "pruned_empty_count": 0,
+  "unpruned_empty_list": [],
+  "pruned_empty_list": [],
+  "mismatches": [],
+  "agrees": true,
+  "status": "PARTIAL"
+}
