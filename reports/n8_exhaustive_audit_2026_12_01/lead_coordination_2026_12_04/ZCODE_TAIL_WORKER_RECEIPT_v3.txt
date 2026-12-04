@@ -1,0 +1,57 @@
+Rules: 1, 6, 7, 8, 9, 13, 15, 17, 18, 20, 22.
+
+ZCODE TAIL WORKER RECEIPT — 2026-12-04 — v3 (FINAL; supersedes v2, refused by the rules audit on rules 5 and 22, and v1, refused on rules 1, 8, 21, 22; both kept)
+From: ZCode, a bounded tail worker under the Codex lead. The handoff and the followup are messages authored by the Codex lead and delivered in the owner's turn of this session; each states the owner's authorization, which I have not verified separately. Nothing I did under them exceeds what the owner had already allowed for this family: exact scripts in the report tree on delivered data.
+Paths are relative to reports/n8_exhaustive_audit_2026_12_01. L = lead_coordination_2026_12_04. W = L/zcode_tail_worker_v1. X = L/zcode_tail_worker_v2_second_core. Grades: [L] a Lean statement read at the cited line, not re-checked; [T n/N] a recorded test; [OBS] a reading; [OWED] needed and unsupplied.
+
+1. RUNTIME STATE
+- No worker process of mine is running; nothing of mine is in flight.
+- Not done, by instruction: no ledger or run-record publication (the generation-15 publication I had queued is dropped); no Lean or lake run; no edit to proof data; no new population; no duplicate review; no commit.
+- Stale, the lead's to correct: ZCODE_CURRENT_RUN.json at generation 14 still lists codex_family_study_v1 as running; it ended at 20:52.
+- Uncommitted: four study files and three run logs of comparable_family_study_2026_12_04 and zcode_runs; the two briefs with their audits under native_mechanism_phase_2026_12_02; and all of mine in sections 3 and 4.
+
+2. PRESERVED IN-FLIGHT TAIL WORK
+- Study codex_family_study_v1 (brief native_mechanism_phase_2026_12_02/ZCodeBriefCodexComparableFamilyStudy2026_12_04_v4.txt): comparable_family_study_2026_12_04/. Delivered bounds: A, integer tuples, g4 ≤ 7, 388,306; C, half-integer tuples, h4 ≤ 9, 474,437; pruned against unpruned over g4 ≤ 6 and h4 ≤ 6; traces 589 and 673. Requested by my brief and not supplied (my box sizing): g4 ≤ 60, h4 ≤ 60, the comparison over g4 ≤ 20. Not put forward: rule 22 keeps every larger population behind the NOT UNDERSTOOD items of section 3. No empty clear set; every row window-clear, so no row satisfies noBand; no exception recorded in it.
+- Review brief ZCodeBriefReviewFamilyStudy2026_12_04_v1.txt: audited clean, not launched (Claude holds that review); a checklist only.
+- Pattern briefs ZCodeBriefCodexTailPattern2026_12_04_v1.txt and _v2.txt: refused by the rules audit (rules 8, 22; then 1, 7), never launched, replaced by section 3.
+
+3. PACKET 2, FROZEN (lead's followup: finish and freeze; no further runs)
+- Note: W/PATTERN_v2.md. It supersedes W/PATTERN_v1.md (refused: counts whose complement was uncharacterized, an "understood" without an artifact, an untagged covering step). Same script and outputs as v1; the complements were read off the v4 rows and the study's traces before the freeze.
+- [T 388306/388306; 474437/474437] start classes, exact: A K0 298,726, K1 25,049, K2+ 64,531; C 336,413, 117,263, 20,761. [T 589/589; 673/673] on the traces K0 takes 0 moves, K1 one, K2+ two or more. [L] the undisplaced rows are `isolatedAt_grid_iff` (Fresh/Cycle.lean:675).
+- [T 89580/89580; 138024/138024] D2, the first target 1 + tau with tau the largest of (1 − c)/g over the readings in the way at R = 1; [T 589/589; 673/673] it equals the second instant of every trace; its form is [L] `physical_step` (Fresh/NativeOneReaderDeformation.lean:165) with `isMove_self_iff`. D1, D3, D4 agree on every row.
+- [T 388306/388306; 474437/474437] every first clear instant above 1 is an opening of a reading; the largest is 289/80 (A) and 10/9 (C).
+- [PROVISIONAL: covering] Two length certificates, named claim: this tuple has a clear instant in [1,7] ∪ [9,15]. In the displacement frame (isolation at the grid by `isolatedAt_grid_iff`, displaced by the lattice reading's opening, `physical_step` and D2) they locate a clear instant for a displaced tuple; they do not show the displacement forced. Cascade object and test (rule 8): `step` with `isMove_step`; the fix equals the first clear instant on 1,262 of 1,262 traces and its position against each certificate's component is recorded (inside 221 and 673, before 361; inside 191 and 629, before 398 and 44). Rc, a slow component longer than 2/g5 + 4/g6: [T 388284/388306; 474437/474437]. Rd, a six-reading component longer than 2/g6: [T 388306/388306; 474437/474437]. Root's derivation, unreviewed.
+- Exceptions, each with feature, forced witness, same or different, in W/PATTERN_v2.md section 5: E1 the 22 rows Rc does not certify (20 isolated at R = 1; 2 fixed in 3 and 7 moves; Rd holds; same mechanism; artifact W/PATTERN_Rc_misses_A_v4.json; the lead's independent validation is RAW22_NATIVE_EXCEPTION_VALIDATION_v2, not repeated); E2 the first clear instant before the certified component, by start class; E3 the 7- and 13-move cascades; E4 the edge. NOT UNDERSTOOD and next by rule 9: the untraced K2+ rows, 64,349 in A and 20,736 in C (207 of 85,292 blocked rows are traced); why the longest cascades take 7 and 13 moves; why the edge slow tuples are those.
+- My errors, none in the study: three script versions (v1 stale blocker list; v2 first target from the largest lattice reading and class c = 0; v3 a reader's next interval omitted and the setter table off by one move), each caught by its own test; twice an unpatched copy ran under the next name. Kept under W/superseded_v1_*, v2_*, v3_*.
+- Hashes, sha256, W/:
+  PATTERN_v2.md  fe5ed138974e176cc2403acdf9131ba355bdd72a5c54ff46528d493dd1bbcdf5
+  pattern_exact_v4.py  b3ff43c9d51b16c6957935067a1aeb11216615f48e49200cf1d439955d80dfe8
+  PATTERN_summary_v4.json  a8e1e323bb0866ae56be07e475a0b10f61d23b33f55bd32880a8c8d0f46822aa
+  PATTERN_Rc_misses_A_v4.json  da77f4ed2e61718a6abe0e782690071aafa9b416fe7d4e1045dc80b7f37707a0
+  PATTERN_Rc_misses_C_v4.json  4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+  PATTERN_rows_A_v4.tsv.gz  107a6d59c22148439f48aef8c391fe1dc250d65da86c446854e02e6a925b95e8
+  PATTERN_rows_C_v4.tsv.gz  bc5c34f74f216240a47c958624870df082111c249fb591b3340806368742cf91
+  pattern_exact_v4.stdout.txt  d19dfad590bcb7aad7f32aea494b523745f91f4658880811416d5b30826c4c47
+  (kept, refused: PATTERN_v1.md f51358bcaeed75f774a09b84661b285b658b401104953bdfc6d450c1d175ae56)
+
+4. SECOND CORE, DELIVERED (lead's followup): eight runners at speeds a, a+1, a+4, a+5, a+6, a+7, a+18, a+q with a > 0 (all positive, pairwise distinct); the subject is the runner of speed a; its readings are {1, 4, 5, 6, 7, 18, q}; 51 ≤ q ≤ 56; grid reference q = 51
+- Note: X/SECOND_CORE_1_4_5_6_7_18_q_v2.md (v1 kept: the audit asked for a shown search behind one sentence, and for the family to be named by its speeds). Derived from [L] `label` (Fresh/NativeEntryLabels.lean:10), `opening` (Fresh/FastestCaptureRetention.lean:9), `physical_deformation_step` and `insert_step` (Fresh/NativeOneReaderDeformation.lean:179, :64), `captured_opening` (:21), `clear_opening_le` (:14), `unchanged_move_iff`, `displacing_move`, `union_move_iff` (:68, :82, :111), `isMove_self_iff`, `isMove_step`, `fixed_is_first_isolation`, `cascadeFixes_iff_isolation` (Fresh/Cascade.lean:225, :268, :415, :430), `isolatedAt_grid_iff`. Scaled instants R = 8t.
+- 51 ≤ q ≤ 55: lonely at R = 1; fixed; zero moves.
+- 55 < q ≤ 945/17: 57/q (q), 9/7 (7), 3/2 (6), 9/5 (5), 9/4 (4), 17/7 (7); fixed at 17/7; six moves.
+- 945/17 < q ≤ 56: the same six, then 137/q (q); fixed at 137/q; seven moves.
+- Reader 6 at 9/7: 6·9/56 = 27/28, within 1/28 of the lattice point 1; its opening 3/2 exceeds 18's 25/18 and q's 73/q. The continuation there does not depend on q.
+- Thresholds, derived: q is in the way at R = 1 iff q > 55; at 9/7 iff q > 497/9 (without setting the move); at 17/7 iff 17q/56 > 135/8, that is q > 945/17 (verified, not assumed). Endpoint and tie cases: q = 55, 56, 497/9, 945/17 as in the note, section 3; no setter tie in the interval.
+- [T 11/11] exact evaluation at 51, 53, 55, 55 + 1/1000, 497/9, 497/9 + 1/1000, 111/2, 945/17 − 1/1000, 945/17, 945/17 + 1/1000, 56: instants, readers in the way, setters, the label formula and the fix agree; checks (a) to (d) pass. Eleven values, not a population.
+- Lean-ready statements, not compiled, in the note, section 5.
+- Hashes, sha256, X/:
+  SECOND_CORE_1_4_5_6_7_18_q_v2.md  4043f983c550b719a1b7a4f053ed8369bc9af70c5216fc726fd44e8df1fbe753
+  (kept: SECOND_CORE_1_4_5_6_7_18_q_v1.md  f8a68891b8b67848fc0ff9bdc8a7a31e9054912679c805926cba6cc33052bb3b)
+  second_core_exact_v1.py  ffa7cb4d1bd1e38f69a42ef919f2148b82c6fc1bbd1c031ac5522da9d254878c
+  SECOND_CORE_checks_v1.json  2ce0429f233bcb26bbddfecd1c9c19ef1fd7d0a2847079afba42dc1ef5c26a01
+
+5. NEXT, FOR THE LEAD
+- The unpaid implication on the delivered envelope is the blocked case. By rule 22 the untraced blocked rows are the next step before any new run; I propose no run, and whether understanding them takes a trace of them (a population) is the lead's decision.
+- The physical join for the reading tuples of section 3 is not supplied. Section 4 is one physical family only, by assignment.
+
+6. NOT CLAIMED
+- No universal survivor proof; nothing about real readings outside section 4's interval or about tuples outside the two boxes; noBand-only lemmas apply to no delivered row; TailBelow17 not addressed; the move counts 0, 6, 7 are facts of one family and not a cap; nothing accepted. FINAL means delivered.

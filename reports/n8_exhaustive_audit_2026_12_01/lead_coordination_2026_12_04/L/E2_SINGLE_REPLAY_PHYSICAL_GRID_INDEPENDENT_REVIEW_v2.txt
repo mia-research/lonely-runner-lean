@@ -1,0 +1,39 @@
+# Corrected independent one-record review: saved K2+ row and physical/grid join
+
+Versioning and scope
+
+This v2 corrects the R-versus-physical-time labels and separates the guard checks for the two tuples. I changed v1 in place several times before acceptance; those earlier bytes were not retained. The final v1 currently present has SHA-256 `9f69a3df614e376232da7f7ad6ddd5502b07d9333ed987de185ff77795fde313`. This v2 is a new, exclusively created file. I reviewed only saved A record 143159 and its proposed same-image physical/grid construction. No population, cascade replay, or Lean run was made.
+
+Source hashes at review:
+
+- `trace_first_rd_untraced_k2.json`: `ddb2986686724dd0e4cf2d567b675ab15f39c4b0dcd056025429c4f77cb626db`
+- `replay_first_rd_untraced_k2.py`: `ab838d8ae2b66559eb85be60643074bd3e5903aa9158840d8633ebf81112400d`
+- `FINDING.txt`: `9013efee40505dff0425055305eec05650b3d755faed722f3efa668b2d0d3e0f`
+- primary `A_tuples_v1.tsv.gz`: `02eacec459d54c7d4ec1f061149d3a75c3d99182ae7170220d8022f07440a4b5`
+- `PATTERN_rows_A_v4.tsv.gz`: `107a6d59c22148439f48aef8c391fe1dc250d65da86c446854e02e6a925b95e8`
+- saved `A_cascades_v1.jsonl`: `1a833eebf3c157675d1b2585a1645f1dff9083a9698426346fa7063436267b5c`
+- root supplement `e2_single_replay_v1/PHYSICAL_GRID_JOIN_v1.txt`: `90a477fbd146302cdc919c956bbc11c806685628daf31f3c27372e4ff0f1a383`
+- paid `Fresh/Grid.lean`: `e3f71619f3414782e6634b9a6887fa2170d9b71120776d416fbc4008f5673ddb`
+- paid `Fresh/Framework.lean`: `092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33`
+
+Record selection and exact cascade
+
+I streamed the existing v4 pattern rows with predicates `dataset=A`, `start_class=K2plus`, `Rd_first=0`, `Rd_hit=1`; the least qualifying index is 143159. Its primary tuple matches entrywise: `g=(1,1,1,1,7,24,52)`, denominator 1, `empty=0`, first clear `R*=9/7`, clear length `127/26`, and 68 components. The index is absent from the saved 589-cascade index set. `K2plus` describes the start class; it does not specify a move count.
+
+Use dimensionless `R=8T`, where physical time is `T`. At `R=1` only reading 24 is strictly in the way. Its physical next opening is `T=(3+1/8)/24=25/192`, equivalently `R=25/24`. At `R=25/24` only reading 7 is in the way. Its physical next opening is `T=(1+1/8)/7=9/56`, equivalently `R=9/7`. Thus the two R-space openings are `(8·3+1)/24=25/24` and `(8·1+1)/7=9/7`. At `R=9/7`, the distances to integers for readings 1, 7, 24, 52 are `9/56`, `1/8`, `1/7`, `5/14`, respectively, all at least `1/8`. The saved witness is reached by two singleton-setter moves and is fixed.
+
+The recorded S6 interval is in R coordinates, with endpoints `9/7` and `31/24`; its length is `31/24−9/7=1/168 < 2/52=1/26`. In physical time both lengths are divided by 8, so the comparison is unchanged. The first clear point is distinct from the later long-component certificate. The clear point `R=9/7∈[1,7]` means this record fails noBand. The same-image normalized physical tuple `(1,1,7,7,24,24,52)` also has this clear point. Neither is a noBand counterexample, and this one row does not generalize to other rows.
+
+Physical and grid join
+
+For `b>0`, actual speeds `b+(2,19,25,26,27,33,50,78)` are positive and strictly increasing. Subject index 3 (zero-based) has speed `b+26`; its disparities are `(24,7,1,1,7,24,52)`, with image `{1,7,24,52}`, `d_min=1`, and sorted physical tuple `(1,1,7,7,24,24,52)`. The saved tuple is the distinct image-padding representative `(1,1,1,1,7,24,52)`.
+
+For clarity, the saved tuple's guards are checked at its own coordinates `g3=1,g4=7,g5=24,g6=52`: `g6>51`, `g5>17`, `g4<(25/3)g3` (`7<25/3`), `g5<6g4` (`24<42`), `g6<7g5` (`52<168`), `g6<27g4` (`52<189`), and `g6<75g3` (`52<75`). The sorted physical tuple's guards are `g3=7,g4=24,g5=24,g6=52`: `g6>51`, `g5>17`, `g4<(25/3)g3` (`24<175/3`), `g5<6g4` (`24<144`), `g6<7g5` (`52<168`), `g6<27g4` (`52<648`), and `g6<75g3` (`52<525`). Both tuples therefore meet the seven numerical guards; both fail noBand at `R=9/7`.
+
+A valid constructed grid reference is `b+(0,21,25,26,27,36,55,78)`, with index residues `(0,5,1,2,3,4,7,6)` modulo 8. These are all eight residues. `CompleteResidues` is defined at `Fresh/Framework.lean:74`; `GridGlobalIsolation` is stated at line 95 and proved by `Fresh/Grid.lean:348`. With spacing 1 and coprime numerator 1, this gives global isolation at physical `T=1/8` (equivalently `R=1`). This reference is a valid constructed grid choice, not established as the unique reference selected by a cascade.
+
+Endpoint checks use four one-speed changes: `0→2`, `21→19`, `36→33`, `55→50`, with other coordinates fixed. Each intermediate speed vector stays positive and strictly ordered. The initial grid reference image is `{1,5,10,26,29,52}`; after the first change it is `{1,5,10,24,29,52}`. At this first changed endpoint, only 24 is active at `R=1`; its next opening is `R=25/24` (`T=25/192`), all-clear. The phases there for readings `1,5,10,24,29,52` are `25/192,125/192,125/96,25/8,725/192,325/48`, all at distance at least `1/8` from an integer.
+
+After the second change, image `{1,7,10,24,29,52}` has only 24 active at `R=1`; at `R=25/24`, only 7 is active (phase `175/192`, distance `17/192<1/8`), and its next opening is `R=9/7` (`T=9/56`). At that endpoint the phases for readings `1,7,10,24,29,52` are `9/56,9/8,45/28,27/7,261/56,117/14`, all clear. The third change removes 10 and adds a duplicate 7; the fourth removes 29 and adds a duplicate 24. These two endpoint images are `{1,7,24,29,52}` and `{1,7,24,52}` and retain the same two-move trace. At final physical time `T=9/56` (equivalently `R=9/7`), the final image phases are `9/56,9/8,27/7,117/14`, all clear. Physical setter indices are `{0,6}` for reading 24 and `{1,5}` for reading 7; ties are retained.
+
+This checks endpoint identities and physical admissibility only. It claims no loneliness or cascade-continuity for every intermediate speed vector, no unique reference, no generalization to other records, and no universal tail result. The historical replay file's `physical_realization_supplied=false` describes its original scope; the separate root supplement supplies this bounded join. No uncompiled Native API claim is credited.

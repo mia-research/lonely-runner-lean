@@ -1,0 +1,23 @@
+Rules: 1,5,6,7,8,9,13,17,18,22.
+
+# One-reader deformation: global witness-transfer attempt
+
+**Candidate route.** For a fixed core `D` of readings and a moving reading `s`, define
+
+`C(D) = {T>0 | LonelyAt D T}` and `C_s = C(D) ∩ {T | distInt(s*T)≥1/8}`.
+
+A witness for `insert s D` is exactly a point of `C_s`. The source `Fresh.NativeOneReaderDeformation.insert_step` gives, at every supplied absolute state U,
+
+`step (insert s D) U = max (step D U) (labelledOpening s U)`.
+
+Its `same_comparison_coalesces` says two inserted readings preserve the same actual comparison when both labelled-opening inequalities hold at the same supplied U→B. `paired_face_difference` and `both_ties_same_reading` only settle a paired open/close tie for that same reading pair and labels. A tempting global argument is to vary one reading continuously from a grid/AP reference and continue a point of `C_s` through opening/closing faces; at a pinch, the paired-face identities might transfer the witness to the next component.
+
+**Exact failed step: a selected component need not persist.** In the AP diagnostic core `(1,2,3,4,5,6)` with moving reading `s=7`, T=1/8 clears all seven readings since their phases are exactly `1/8,2/8,…,7/8`. At this point the core reading 1 is at the lower clear boundary (`T≥1/8` in its first clear cell), while the distinct reading 7 is at the upper clear boundary (`7T≤7/8`). These are already opposing faces for different readers; no same-reading paired-tie lemma excludes the pinch.
+
+Now deform only the last reading from 7 to any `s>7`. In the corresponding initial clear cell for s, the inequalities require `sT≤7/8`, hence `T≤7/(8s)<1/8`, contradicting the core's first-cell requirement `T≥1/8`. Thus the AP witness component at T=1/8 disappears immediately. This is an exact mixed-reader face pinch. It proves only that continuing this selected component fails; another clear-time component for the deformed tuple may appear later. I have not shown global failure of `C_s`.
+
+**Why the source laws do not finish the transfer.** The one-reader max formula and face lemmas apply at one given state/label. They do not identify or track every component of `C(D)` as s varies, show that a lost component meets a new witness component, or give a bound on the integer labels as T and s change. A component-switch argument would have to handle mixed-reader endpoint faces and ties, including simultaneous components, not merely same-pair open/close ties. The AP example is not in the comparable residual: it fails `51<g 6` and has a SavedBandClearPoint. No deformation path is assumed to stay inside the seven-guard/noBand family. Therefore this route supplies neither an in-domain counterexample nor an arbitrary-time witness for the actual family.
+
+**Next required step for this route:** an all-component transfer theorem (or equivalent exact coverage of the parameter-time set) proving that when one component disappears, some other component supplies a witness, with unbounded labels and tie faces accounted for. No such derivation follows from the fixed-entry max identity alone. This is the precise failed implication in this attempt; no global degree or conservation law is asserted.
+
+Source identities inspected text-only: `LonelyRunnerFresh/Fresh/NativeOneReaderDeformation.lean`, especially `insert_step`, `same_comparison_coalesces`, `paired_face_difference`, `both_ties_same_reading`; residual `SavedBandClearPoint` at `native_mechanism_phase_2026_12_02/ComparableTailFirstMovesV1.lean:14–17`. This note is algebraic diagnosis only, not a checked theorem or residual counterexample.

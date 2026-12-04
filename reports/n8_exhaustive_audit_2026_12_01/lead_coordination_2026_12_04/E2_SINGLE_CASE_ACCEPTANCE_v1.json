@@ -1,0 +1,30 @@
+{
+  "status": "accepted_single_saved_case_source_evidence_only",
+  "record_id": 143159,
+  "source_trace": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/e2_single_replay_v1/trace_first_rd_untraced_k2.json",
+  "source_trace_sha256": "ddb2986686724dd0e4cf2d567b675ab15f39c4b0dcd056025429c4f77cb626db",
+  "historical_one_run_producer": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/e2_single_replay_v1/replay_first_rd_untraced_k2.py",
+  "producer_sha256": "ab838d8ae2b66559eb85be60643074bd3e5903aa9158840d8633ebf81112400d",
+  "producer_caution": "Historical fixed-output producer: do not rerun over frozen trace. Any future replay must use a new output and exclusive creation.",
+  "independent_review": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/L/E2_SINGLE_REPLAY_PHYSICAL_GRID_INDEPENDENT_REVIEW_v2.txt",
+  "independent_review_sha256": "3e729027f636d669c127631cf0e2e6dba52f5eb877c08a7bf767bebee215848e",
+  "physical_grid_join": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/e2_single_replay_v1/PHYSICAL_GRID_JOIN_v1.txt",
+  "physical_grid_join_sha256": "90a477fbd146302cdc919c956bbc11c806685628daf31f3c27372e4ff0f1a383",
+  "checked": "ExactcanonicalR1->25/24->9/7fixed, setters24then7, strictactive/closedclear ties preserved. ShortS6component1/168<1/26 differs from laterRdcertificate.",
+  "physical": "Forb>0, positive distinctv=b+(2,19,25,26,27,33,50,78), moving subjectindex3=b+26, dmin1,image{1,7,24,52}; sortedactualtuple(1,1,7,7,24,24,52).",
+  "grid": "Chosenreferenceb+(0,21,25,26,27,36,55,78) complete mod8; checkedGridtheorem suppliesglobalT1/8. Fourone-speedendpointcomparisons yieldcasephysicalT9/56. Notuniquelycascadechosenreference orproofEVERYintermediateparameterisolates.",
+  "rule22": {
+    "feature": "UntracedK2startwithcertificatefirstlongcomponentlater; repeatedpadding1 but realizablephysicalimage.",
+    "forcing": "Only24activeatR1 thenonly7activeat25/24; bothphysicalpairsretainmaxima; allclearat9/7.",
+    "same_or_different": "Same24then7 mechanismaspreviousE4case; notQ80/E3longrecapture. Metricexceptiondoesnotforceanewcascadeclass."
+  },
+  "limits": [
+    "Onecaseresolved; remaininguntracedgroupsunresolved",
+    "CasefailsnoBand; notin-domaincounterexample",
+    "No fullfamilywitness/emptiness, globalG2classification or n8result",
+    "No newLean/commonimport"
+  ],
+  "provisional_counting_tool_scope": "Localfinite replay tothisrowsalreadysavedwitnessonly, no globaltime/move/wordcap",
+  "review_incident": "v1reviewunits/guardtranscriptionandversionmutationrejected; acceptednewexclusivev2only. Earlierinplacev1byteversionswerenotretained; finalv1snapshotpreserved.",
+  "tail_complete": false
+}

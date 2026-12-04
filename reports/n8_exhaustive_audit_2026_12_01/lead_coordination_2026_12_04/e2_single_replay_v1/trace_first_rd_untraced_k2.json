@@ -1,0 +1,123 @@
+{
+  "record_id": 143159,
+  "selection": "first A pattern row with start_class=K2plus, Rd_first=0, Rd_hit=1",
+  "hashes": {
+    "pattern_sha256": "107a6d59c22148439f48aef8c391fe1dc250d65da86c446854e02e6a925b95e8",
+    "tuples_sha256": "02eacec459d54c7d4ec1f061149d3a75c3d99182ae7170220d8022f07440a4b5",
+    "traces_sha256": "1a833eebf3c157675d1b2585a1645f1dff9083a9698426346fa7063436267b5c"
+  },
+  "primary_tuple": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "7",
+    "24",
+    "52"
+  ],
+  "primary_tuple_metadata": {
+    "denominator": "1",
+    "empty": "0",
+    "clear_length": "127/26",
+    "smallest_R": "9/7",
+    "components": 68
+  },
+  "pattern_metadata": {
+    "start_class": "K2plus",
+    "Rd_first": "0",
+    "Rd_hit": "1",
+    "R_star": "9/7",
+    "S6_at_R_star_lo": "9/7",
+    "S6_at_R_star_hi": "31/24",
+    "its_length": "1/168",
+    "slack_g6_at_R_star": "-13/56",
+    "two_over_g6": "1/26"
+  },
+  "saved_cascade_record_present": false,
+  "saved_witness_directly_rechecked": true,
+  "image_cardinality": 4,
+  "physical_realization_supplied": false,
+  "replay": {
+    "steps": 2,
+    "fix": "9/7",
+    "status": "fixed at saved witness",
+    "events": [
+      {
+        "R": "1",
+        "active_indices": [
+          5
+        ],
+        "active_readings": [
+          "24"
+        ],
+        "distances": [
+          "1/8",
+          "1/8",
+          "1/8",
+          "1/8",
+          "1/8",
+          "0",
+          "1/2"
+        ],
+        "target": "25/24",
+        "opening_by_index": {
+          "5": "25/24"
+        },
+        "setters": [
+          5
+        ],
+        "setter_readings": [
+          "24"
+        ],
+        "isMove": true
+      },
+      {
+        "R": "25/24",
+        "active_indices": [
+          4
+        ],
+        "active_readings": [
+          "7"
+        ],
+        "distances": [
+          "25/192",
+          "25/192",
+          "25/192",
+          "25/192",
+          "17/192",
+          "1/8",
+          "11/48"
+        ],
+        "target": "9/7",
+        "opening_by_index": {
+          "4": "9/7"
+        },
+        "setters": [
+          4
+        ],
+        "setter_readings": [
+          "7"
+        ],
+        "isMove": true
+      },
+      {
+        "R": "9/7",
+        "active_indices": [],
+        "active_readings": [],
+        "distances": [
+          "9/56",
+          "9/56",
+          "9/56",
+          "9/56",
+          "1/8",
+          "1/7",
+          "5/14"
+        ],
+        "target": "9/7",
+        "setters": [],
+        "isMove": true
+      }
+    ]
+  },
+  "scope": "One finite saved row; no noBand inference and no generality claim."
+}

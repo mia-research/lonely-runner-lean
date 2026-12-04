@@ -1,0 +1,34 @@
+# Independent one-record review: saved K2+ row and physical/grid join
+
+Scope and source binding
+
+Reviewed only the saved A record indexed 143159 and the proposed same-image physical/grid construction. I did not rerun a population, a cascade replay, or Lean. Hashes at review time:
+
+- `trace_first_rd_untraced_k2.json`: `ddb2986686724dd0e4cf2d567b675ab15f39c4b0dcd056025429c4f77cb626db`
+- `replay_first_rd_untraced_k2.py`: `ab838d8ae2b66559eb85be60643074bd3e5903aa9158840d8633ebf81112400d`
+- `FINDING.txt`: `9013efee40505dff0425055305eec05650b3d755faed722f3efa668b2d0d3e0f`
+- primary `A_tuples_v1.tsv.gz`: `02eacec459d54c7d4ec1f061149d3a75c3d99182ae7170220d8022f07440a4b5`
+- `PATTERN_rows_A_v4.tsv.gz`: `107a6d59c22148439f48aef8c391fe1dc250d65da86c446854e02e6a925b95e8`
+- saved `A_cascades_v1.jsonl`: `1a833eebf3c157675d1b2585a1645f1dff9083a9698426346fa7063436267b5c`
+- root physical/grid supplement `e2_single_replay_v1/PHYSICAL_GRID_JOIN_v1.txt`: `90a477fbd146302cdc919c956bbc11c806685628daf31f3c27372e4ff0f1a383`
+- paid `Fresh/Grid.lean`: `e3f71619f3414782e6634b9a6887fa2170d9b71120776d416fbc4008f5673ddb`
+- paid `Fresh/Framework.lean`: `092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33`
+
+I independently streamed the existing v4 pattern rows using exactly `dataset=A`, `start_class=K2plus`, `Rd_first=0`, `Rd_hit=1`; the least qualifying index is 143159. The primary tuple at that index agrees entrywise and has denominator 1, `empty=0`, `smallest_R=9/7`, clear length `127/26`, and 68 components. The index is absent from the existing saved 589-cascade index set. `K2plus` is a start-class label; it does not assert a move count.
+
+Exact replay arithmetic
+
+For `g=(1,1,1,1,7,24,52)`, at `R=1` only reading 24 is strictly in the way: its opening is `(3+1/8)/24=25/24`. At `R=25/24`, only reading 7 is in the way: its opening is `(1+1/8)/7=9/7`. At `R=9/7`, the distances to integers for readings 1, 7, 24, 52 are respectively `9/56`, `1/8`, `1/7`, `5/14`, all at least `1/8`. Thus the exact max-opening trace has two singleton-setter moves and fixes at the saved witness. The recorded S6 component endpoints are `9/7` and `31/24`; their length is `31/24−9/7=1/168`, strictly below `2/52=1/26`. This distinguishes the first clear point from the later long-component certificate.
+
+The image `{1,7,24,52}` has clear point `9/7∈[1,7]`, so this example fails noBand. The normalized physical tuple `(1,1,7,7,24,24,52)` has the same image and fails noBand for the same reason. Neither is a noBand counterexample, and this one row does not justify generalizing to any other row.
+
+Physical/grid join for this image
+
+For any `b>0`, take actual speeds
+`b+(2,19,25,26,27,33,50,78)` and subject index 3 (zero-based), speed `b+26`. They are positive and strictly increasing; the seven disparities are `(24,7,1,1,7,24,52)`, so their image is `{1,7,24,52}`, `d_min=1`, and their sorted normalized tuple is `(1,1,7,7,24,24,52)`. Both the saved tuple `g=(1,1,1,1,7,24,52)` and the actual sorted physical disparity tuple satisfy the seven stated numeric guards; `51<52`, `17<24`, `24<(25/3)·7`, `24<6·7`, `52<7·24`, `52<27·24`, and `52<75·7`.
+
+A valid chosen grid reference is the speed vector `b+(0,21,25,26,27,36,55,78)`, with index residues `(0,5,1,2,3,4,7,6)` mod 8. These are all eight residues. The paid `CompleteResidues` definition (`Fresh/Framework.lean:74`), `GridGlobalIsolation` statement (`Fresh/Framework.lean:95`), and `gridGlobalIsolation` proof (`Fresh/Grid.lean:348`) therefore give global isolation at `T=1/8` (take grid spacing 1 and coprime numerator 1). This is a constructed valid reference, not evidence that it is the uniquely selected reference for a cascade.
+
+Endpoint checks also reproduce the two-move image trace by changing one physical speed at a time: `0→2`, then `21→19`, then `36→33`, then `55→50`, with other coordinates fixed. The initial grid reference has disparity image `{1,5,10,26,29,52}`; after the first change the image is `{1,5,10,24,29,52}`. Every intermediate speed vector remains positive and strictly ordered, since each adjacent gap stays positive during each linear coordinate change. At the first changed endpoint, only 24 is active at `R=1`; its opening `25/24` is all-clear (the clearance distances for 1, 5, 10, 24, 29, 52 there are `25/192, 67/192, 29/96, 1/8, 43/192, 11/48`). The second changed endpoint has image `{1,7,10,24,29,52}`: 24 opens at `25/24`, then 7 is the only active reading and opens at `9/7`, where the image is clear. The third and fourth changed endpoints drop 10 and 29 while adding duplicate 7 and 24 respectively, so their images are `{1,7,24,29,52}` and `{1,7,24,52}` and their traces still fix at `9/7`. At final physical time `T=9/56` (equivalently `R=8T=9/7`), phases of the final image are `9/56, 9/8, 27/7, 117/14`, each clear.
+
+This verifies endpoint identities and physical admissibility only. It proves no isolation or cascade-continuity claim for every intermediate speed vector, and no uniqueness of reference selection. The recorded case itself is source-level evidence; no uncompiled Native API claim or universal tail conclusion is credited.

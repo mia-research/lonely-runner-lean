@@ -1,0 +1,4 @@
+RULES AUDIT
+First line present: yes
+Breaches: NONE
+Existence step named: isolation proved at the grid (`isolatedAt_grid_iff`), and the deviation displaces it (opening of the lattice reading, `physical_step`, D2). The draft says it does not show the displacement is forced.
