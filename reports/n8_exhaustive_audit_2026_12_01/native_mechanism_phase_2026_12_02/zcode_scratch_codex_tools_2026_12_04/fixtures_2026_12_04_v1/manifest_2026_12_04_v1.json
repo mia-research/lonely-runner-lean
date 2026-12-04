@@ -1,0 +1,138 @@
+{
+  "synthetic_only": true,
+  "cases": [
+    {
+      "case": "one_line",
+      "directory": "one_line",
+      "expected_verdict": "PASS",
+      "expected_compiler_outcome": "SUCCESS",
+      "reason_contains": null
+    },
+    {
+      "case": "multi_line",
+      "directory": "multi_line",
+      "expected_verdict": "PASS",
+      "expected_compiler_outcome": "SUCCESS",
+      "reason_contains": null
+    },
+    {
+      "case": "axiom_free",
+      "directory": "axiom_free",
+      "expected_verdict": "PASS",
+      "expected_compiler_outcome": "SUCCESS",
+      "reason_contains": null
+    },
+    {
+      "case": "private_same_file",
+      "directory": "private_same_file",
+      "expected_verdict": "PASS",
+      "expected_compiler_outcome": "SUCCESS",
+      "reason_contains": null
+    },
+    {
+      "case": "private_external",
+      "directory": "private_external",
+      "expected_verdict": "EVALUATOR_ERROR",
+      "expected_compiler_outcome": "SUCCESS",
+      "reason_contains": "cannot be checked from another file"
+    },
+    {
+      "case": "namespace_collision",
+      "directory": "namespace_collision",
+      "expected_verdict": "FAIL",
+      "expected_compiler_outcome": "SUCCESS",
+      "reason_contains": "no print line: B.p"
+    },
+    {
+      "case": "missing_print",
+      "directory": "missing_print",
+      "expected_verdict": "FAIL",
+      "expected_compiler_outcome": "SUCCESS",
+      "reason_contains": "no print line: A.p"
+    },
+    {
+      "case": "timeout",
+      "directory": "timeout",
+      "expected_verdict": "FAIL",
+      "expected_compiler_outcome": "TIMEOUT",
+      "reason_contains": "timeout"
+    },
+    {
+      "case": "sorry_ax",
+      "directory": "sorry_ax",
+      "expected_verdict": "FAIL",
+      "expected_compiler_outcome": "SUCCESS",
+      "reason_contains": "sorryAx anywhere"
+    },
+    {
+      "case": "other_axiom",
+      "directory": "other_axiom",
+      "expected_verdict": "FAIL",
+      "expected_compiler_outcome": "SUCCESS",
+      "reason_contains": "customAxiom"
+    },
+    {
+      "case": "source_changed",
+      "directory": "source_changed",
+      "expected_verdict": "FAIL",
+      "expected_compiler_outcome": "SUCCESS",
+      "reason_contains": "source_sha256 mismatch"
+    },
+    {
+      "case": "nonzero_without_error",
+      "directory": "nonzero_without_error",
+      "expected_verdict": "FAIL",
+      "expected_compiler_outcome": "NONZERO_EXIT",
+      "reason_contains": "nonzero exit code: 7"
+    },
+    {
+      "case": "malformed_record",
+      "directory": "malformed_record",
+      "expected_verdict": "EVALUATOR_ERROR",
+      "expected_compiler_outcome": "UNKNOWN",
+      "reason_contains": "JSONDecodeError"
+    },
+    {
+      "case": "unexpected_print",
+      "directory": "unexpected_print",
+      "expected_verdict": "FAIL",
+      "expected_compiler_outcome": "SUCCESS",
+      "reason_contains": "printed name not in manifest: B.p"
+    },
+    {
+      "case": "log_changed",
+      "directory": "log_changed",
+      "expected_verdict": "FAIL",
+      "expected_compiler_outcome": "SUCCESS",
+      "reason_contains": "log_sha256 mismatch"
+    },
+    {
+      "case": "output_changed",
+      "directory": "output_changed",
+      "expected_verdict": "FAIL",
+      "expected_compiler_outcome": "SUCCESS",
+      "reason_contains": "output_sha256 mismatch"
+    },
+    {
+      "case": "missing_log",
+      "directory": "missing_log",
+      "expected_verdict": "FAIL",
+      "expected_compiler_outcome": "SUCCESS",
+      "reason_contains": "missing log:"
+    },
+    {
+      "case": "truncated_print",
+      "directory": "truncated_print",
+      "expected_verdict": "EVALUATOR_ERROR",
+      "expected_compiler_outcome": "SUCCESS",
+      "reason_contains": "malformed/truncated"
+    },
+    {
+      "case": "sorry_in_diagnostic",
+      "directory": "sorry_in_diagnostic",
+      "expected_verdict": "FAIL",
+      "expected_compiler_outcome": "SUCCESS",
+      "reason_contains": "sorryAx anywhere"
+    }
+  ]
+}

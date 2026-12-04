@@ -1,0 +1,8 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 13 | "Nothing built or promoted today uses either." | a claim about what exists in the Lean library with no search shown. The draft says "The commands and their output are in the session record" and does not show them. It also says the search "finds names" and "does not read a proof", so the search cannot support the claim as stated.
+- Rule 7 | "Still your decision: whether to run the cap-49 gate. [PROVISIONAL: covering] It is a certifier run and rests on a cap." | a cap used as the basis of a run. A cap is not a covering or complement statement, so the covering tag does not apply to it, and the tag at this step does not name the claim it supports.
+- Rule 21 | "A one-page run sheet generated from the record (`ZCODE_CURRENT_RUN_SHEET.md`)" | a new scaffolding or architecture document.
+- Rule 21 | "one current-run record (`ZCODE_CURRENT_RUN.json`) is the authority" | a new scaffolding or architecture document.
+Existence step named: n/a (no existence claim)

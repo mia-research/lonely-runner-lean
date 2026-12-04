@@ -1,0 +1,48 @@
+"""Run the read-only root consistency tool with separate --overlay arguments."""
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+import sys
+
+TASK = Path(__file__).resolve().parent
+R = TASK.parent.parent
+TOOL = R/'zcode_consistency_check_2026_12_04_v2.py'
+CASES = [
+    ('A', [('ACTIVE_WORKFLOW','ACTIVE_WORKFLOW_BEFORE_ZCODE_common44_w01_2026_12_04.json'),
+           ('CURRENT_STATE','CURRENT_STATE_BEFORE_ZCODE_common44_w01_2026_12_04.json'),
+           ('ZCODE_CURRENT_RUN','NONE')], 1, 'no authoritative run record', []),
+    ('B', [('ACTIVE_WORKFLOW','ACTIVE_WORKFLOW_BEFORE_ZCODE_common44_w01_fix_2026_12_04.json'),
+           ('CURRENT_STATE','CURRENT_STATE_BEFORE_ZCODE_refusal_fixture_2026_12_04.json'),
+           ('ZCODE_CURRENT_RUN','ZCODE_CURRENT_RUN_BEFORE_ZCODE_refusal_fixture_2026_12_04.json')],
+           1, None, ['winddown_block_scoped','no_misspelled_winddown_key']),
+    ('C', [], 0, None, [])]
+
+
+def main():
+    inputs = {TOOL, *(R/n for n in ('ZCODE_CURRENT_RUN.json','ACTIVE_WORKFLOW.json','CURRENT_STATE.json'))}
+    inputs.update(R/n for _, overlays, *_ in CASES for _, n in overlays if n != 'NONE')
+    sha = lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+    before = {str(p):sha(p) for p in sorted(inputs)}
+    rows = []
+    for name, overlays, exit_code, reason, failed in CASES:
+        command = [sys.executable, '-B', str(TOOL)]
+        for key, path in overlays:
+            command.extend(['--overlay', f'{key}={R/path if path != "NONE" else "NONE"}'])
+        proc = subprocess.run(command, capture_output=True, text=True)
+        try: result = json.loads(proc.stdout)
+        except ValueError: result = None
+        matched = proc.returncode == exit_code and result is not None and (reason is None or reason in result.get('reason','')) and set(failed) <= set(result.get('failed_checks',[]))
+        if name == 'C': matched = matched and result.get('consistent') is True and result.get('failed_checks') == []
+        rows.append(dict(case=name, command=command, expected_exit=exit_code, actual_exit=proc.returncode,
+                         expected_reason_contains=reason, expected_failed_checks_include=failed, matched=matched,
+                         result=result, stdout=proc.stdout, stderr=proc.stderr))
+    after = {str(p):sha(p) for p in sorted(inputs)}
+    report = {'tool':str(TOOL),'input_hashes_before':before,'input_hashes_unchanged':before==after,'cases':rows}
+    with (TASK/'consistency_fixture_results_2026_12_04_v1.json').open('x') as stream:
+        json.dump(report,stream,indent=2);stream.write('\n')
+    print(json.dumps(report,indent=2))
+    return 0 if all(r['matched'] for r in rows) and before == after else 1
+
+
+if __name__ == '__main__': raise SystemExit(main())

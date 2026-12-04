@@ -1,0 +1,6 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 13 | "IsMove takes the greatest next opening over ACTIVE readers only (its definition is in LonelyRunnerFresh/Fresh/Framework.lean)" | A claim about what exists in the Lean tree (where `IsMove` is defined and what it says) with no search shown. The brief shows searches for `step` and `isMove_step` in Cascade.lean only.
+
+Existence step named: rule 1 (isolation proved at the AP/grid; deviation displaces it), with rules 2 to 4 named as its structure (two neighbours bind; frozen runners keep their point; two runners never share a speed).

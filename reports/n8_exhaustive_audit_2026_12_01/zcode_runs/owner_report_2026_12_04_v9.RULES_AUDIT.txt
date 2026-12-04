@@ -1,0 +1,6 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 17 | "Tokens: you are right, and the split has changed" ... "From now I do only what the contract makes single-writer" | Rule 17 says token efficiency is not a concern. Here a token warning is accepted and given as the reason to narrow the work the drafter does itself.
+
+Existence step named: rule 1 (displacement of the isolation from the AP/grid arrangement), named for the brief of the Claude note: "poses it as rule 1: which AP or grid arrangement a comparable tuple deviates from, which of the handovers are instances of rules 1 to 4, and where the isolation goes"

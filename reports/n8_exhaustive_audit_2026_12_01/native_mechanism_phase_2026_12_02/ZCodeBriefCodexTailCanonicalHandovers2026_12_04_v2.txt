@@ -1,0 +1,41 @@
+Rules: 1, 6, 7, 8, 9, 13, 15, 16, 18, 22.
+BRIEF — codex — comparable tail: targets 1 and 2 as Lean theorems — 2026-12-04 v2
+(v1 was refused by rules-auditor under rule 13: it made claims about what exists in Lean without showing the searches. v2 shows them.)
+
+First read in full, before anything else: D/ZCodeWorkerContract2026_12_04_v2.txt and the three frame files it names. Paths are relative to /Users/trentpalelei/Desktop/Math Ex. D = reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02.
+Then read D/ZCodeComparableTailTarget2026_12_04_v1.md. It is your own note of this morning, promoted verbatim (sha256 e06b3cbace578043559095f38d579376011b03ddc1d073f43fa3a55efea91731).
+
+PAID: D/IntegratedNativeResultsV44.lean is the last accepted common import.
+
+SEARCHES, run by the root on 2026-12-04. The paid statements your note's table cites, by file and line (the accepted AnchorAfter module is V3; V1 failed and is not to be imported):
+```
+$ grep -n "^theorem normalized_tail_forced_two_handovers\|^theorem normalized_tail_third_handover\|^theorem step_or_lonely\|^theorem saved_noBand_supplies_second_clear_exclusion\|^theorem second_window_forced_three_handovers" D/*.lean
+ComparableTailApplicationV1.lean:9:theorem normalized_tail_forced_two_handovers (g : Fin 7 → ℝ)
+ZCodeTailKAnchorAfterDec4V3.lean:57:theorem saved_noBand_supplies_second_clear_exclusion (g : Fin 7 → ℝ)
+ZCodeTailKAnchorAfterDec4V3.lean:304:theorem second_window_forced_three_handovers
+TailThirdHandoverV2.lean:135:theorem normalized_tail_third_handover (g : Fin 7 → ℝ)
+ZCodeTailKOneActiveDec4CoreV2.lean:140:theorem step_or_lonely (ds : Finset ℝ) (P : ℝ) :
+```
+Membership of the import closure of IntegratedNativeResultsV44, computed by following import lines: ComparableTailApplicationV1, TailThirdHandoverV2, ZCodeTailKOneActiveDec4CoreV2 and ZCodeTailKAnchorAfterDec4V3 are each in it.
+The framework names your note uses:
+```
+$ grep -n "theorem isMove_unique\|theorem cascadeSeq_isMove\|def cascadeSeq\|def step " LonelyRunnerFresh/Fresh/Cascade.lean
+237:theorem isMove_unique {ds : Finset ℝ} {t t₁ t₂ : ℝ} (h₁ : IsMove ds t t₁) (h₂ : IsMove ds t t₂) : t₁ = t₂ := by
+266:noncomputable def step (ds : Finset ℝ) (t : ℝ) : ℝ := Classical.choose (exists_isMove ds t)
+274:noncomputable def cascadeSeq (ds : Finset ℝ) (t₀ : ℝ) (n : ℕ) : ℝ := (step ds)^[n] t₀
+280:theorem cascadeSeq_isMove (ds : Finset ℝ) (t₀ : ℝ) (n : ℕ) :
+$ sed -n "268,269p" LonelyRunnerFresh/Fresh/Cascade.lean
+theorem isMove_step (ds : Finset ℝ) (t : ℝ) : IsMove ds t (step ds t) :=
+  Classical.choose_spec (exists_isMove ds t)
+```
+Any other name you use, you look up in the source first. A name in the note that is not in the source is reported, not assumed.
+
+TASK: one new module, D/zcode_scratch_codex_tail_2026_12_04/ZCodeTailCanonicalHandoversDec4V1.lean, namespace N8Review.ZCodeTailCanonicalHandoversDec4V1, stating and proving targets 1 and 2 of section 5 of your note.
+- Target 1. On the whole pin/order/noBand family, with ds = Finset.univ.image g and T n = cascadeSeq ds (1/8) n: there are b, c, e in ds, active at T 0, T 1 and T 2, with T 1 = nextOpening b (T 0), T 2 = nextOpening c (T 1), T 3 = nextOpening e (T 2), each edge an actual move, and the exact third-setter split of the paid theorem.
+- Target 2. The same family, with a canonical index n such that T n = 9/8 taken as a hypothesis: three readers v1, v2, v3 in ds with T (n+1), T (n+2), T (n+3) equal to their successive openings, actual edges, and the exact shifted third-setter split. No assumption that old readers are clear at T n.
+The displacement step these theorems expose is the cascade's actual step, `step` and `isMove_step` above: IsMove, the greatest next opening over ACTIVE readers only. The sequence's edges are those steps (`cascadeSeq`, `cascadeSeq_isMove`).
+Reuse the paid theorems at their exact statements. Do not prove handover algebra again. The family's inequalities and the noBand premise are the note's. No reader is named in a hypothesis, no move is supplied, and no cap and no window bound enters either statement.
+For each move in each statement, say whether it is an explicit IsMove premise or derived through the paid criterion (contract rule 8). Every theorem and private helper ends with its own #print axioms line (contract rule 6). Contract rule 13 holds without exception: nothing from fewer runners, nothing from a stationary-runner problem, nothing from the literature.
+If a target cannot be stated without a definition or a premise the note does not have, deliver it as a stated PARTIAL with the missing premise explicit in the statement, and name it in the FINAL (contract rules 10 and 11).
+
+You do not compile (contract rule 3). Deliver with the module a short record JSON: what each theorem takes and returns, which paid statements it reuses, and the complement.

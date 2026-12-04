@@ -1,0 +1,33 @@
+Rules: 1, 6, 7, 8, 9, 10, 11, 13, 15, 16, 18, 19, 20, 22.
+[PROVISIONAL — rules-auditor unavailable: Claude Code is at its 5-hour limit until 13:30 AEST; this reply is being checked by an isolated ZCode subagent running the same agent definition, and the Claude agent re-check is owed]
+
+## Your three points
+1. **Codex.** Released. It no longer gets one bounded task at a time.
+2. **Commits.** [L] The first commit is in: `aed2a367` on `n8-fresh-2026-11`: 2,390 files, 61 MB, the whole record under `reports/n8_exhaustive_audit_2026_12_01/` and nothing from other sessions' paths. I will commit at each integration. A policy file there leaves out Lean build outputs, `audit.sqlite` (366 MB) and sixteen data files over 2 MB. The earlier "no commits" line was the previous session's standing constraint; I know of no reason for it beyond that session not having your ask. No push. No E-number in the message, because this phase is recorded in the ledgers, not in the E-log.
+3. **Too thin.** Yes.
+
+## Why wave 1 moved the needle little
+- It was queue hygiene. Eleven modules are kernel-clean and ten are credited and integrated (Common42, Common43). No ARW item is resolved.
+- The queue was the symptom. Thirteen modules ran across five strands. In the tail strand each module opens about as many branches as it settles: the AfterX module has 13 theorems and lists 8 items with no theorem; AnchorAfter lists 3. Two days of tail work added conditional setter words for named readers. ARW v3, your own correction, says a full setter word is not a condition of n=8.
+
+## What "resolved" means, from the canonical source
+[L] `lonelyRunnerEight_of_band_tail6 (hBand : BandCertData6) (hTail : TailBelow17) : LonelyRunnerEight` (`Fresh/BandAssembly6.lean:41`). Three universal premises stand behind it.
+
+| Premise | Family | Routes on record |
+|---|---|---|
+| `BandCertData6` | all readings at most 17 | certificate and tranche route; band-side residue [41,43) in other sessions' pipelines |
+| `OutsideBelow17` | some reading above 17, none above 49 | (a) a gate that has never been run; (b) schema classes, pinch in progress; (c) whole-domain theorems for four parents, [PROVISIONAL: covering, saved bounded-band implementation] out of 75,897 saved parents |
+| `TailBelow17` | some reading above 49 | after the paid separations `g6 ≥ 7g5` and `g5 ≥ 6g4`, the comparable tail. Nothing there settles the family; the words cover about its first dozen handovers |
+
+## Recommendation
+- **Pause everything else.** Root50 drafting, further tail words, the classification note. Root50 is one parent inside the band where the never-run gate may supply the formal premise.
+- **One item: the comparable tail.** Change the unit of work from one more word to the family. First a one-page definition of done taken from the consumers: the target proposition, what is paid for the whole family with no named readers, and the smallest missing statement. Then codex, budget released, on that statement. The brief for the definition of done is written and is in audit now.
+- **Finish only what is in flight.** The reviews of the H1 pair and of AnchorAfter V3, then one more commit.
+
+## One decision for you: the cap-49 gate
+I have not started it, because it is a certifier run and your standing constraints hold those. (i) Feature: one finite evaluation, `checkRoots 49 42 = true` by `native_decide`, over the nondecreasing six-tuples up to 49, with a complete source-level chain from it to `OutsideBelow17` for the whole band. (ii) What forces its status: no transcript of the evaluation exists in any tree the audit inspected, so it is unverified, not failed. (iii) Mechanism: different from everything in the native phase; it is a bounded implementation route.
+- If it passes, `OutsideBelow17` is supplied for the whole 17 to 49 band.
+- The cost: the theorem would depend on `Lean.ofReduceBool`, which is outside your standard three axioms.
+- ARW v3 says such a gate is not a substitute for explaining G1 and G2. I agree. It is a lever on the formal assembly only.
+
+Say the word and I run it in the background with a time cap. You decide on the axiom when the result is in.

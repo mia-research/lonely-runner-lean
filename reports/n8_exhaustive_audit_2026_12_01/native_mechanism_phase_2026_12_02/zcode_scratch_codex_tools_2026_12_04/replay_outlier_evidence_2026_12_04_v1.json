@@ -1,0 +1,53 @@
+[
+  {
+    "module": "Root50BSelectorDec4V2",
+    "verdict": "FAIL",
+    "compiler_outcome": "NONZERO_EXIT",
+    "failure_reasons": [
+      "nonzero exit code: 1",
+      "sorryAx anywhere in log",
+      "nonstandard axioms for N8Review.Root50BSelectorDec4V1.B_clear_0_2_3: sorryAx",
+      "nonstandard axioms for N8Review.Root50BSelectorDec4V1.B_actual_step_confined: sorryAx"
+    ],
+    "source_census_notes": [
+      "line 89: end N8Review.Root50BSelectorDec4V2 closes N8Review.Root50BSelectorDec4V1"
+    ],
+    "recorded_source_sha256": "52c2bb32f114a179ebc16864f73cbd5d510e1e8dd54d3909f115bfdd93bed4f9",
+    "source_sha256_on_disk": "52c2bb32f114a179ebc16864f73cbd5d510e1e8dd54d3909f115bfdd93bed4f9",
+    "interpretation": "Existing artifact discrepancy; replay does not infer when or why the bytes/namespace endings changed. Hash mismatch forces FAIL; mismatched end labels are census notes in sources already rejected by the compiler."
+  },
+  {
+    "module": "Root50XActualSelectorDec4V9",
+    "verdict": "FAIL",
+    "compiler_outcome": "NONZERO_EXIT",
+    "failure_reasons": [
+      "nonzero exit code: 1",
+      "sorryAx anywhere in log",
+      "nonstandard axioms for N8Review.Root50XActualSelectorDec4V2.X_clear_except_2_5_6: sorryAx",
+      "nonstandard axioms for N8Review.Root50XActualSelectorDec4V2.X5_clear_if_not_band: sorryAx",
+      "nonstandard axioms for N8Review.Root50XActualSelectorDec4V2.X5_band_of_way: sorryAx",
+      "nonstandard axioms for N8Review.Root50XActualSelectorDec4V2.Z_clear_if_not_band: sorryAx",
+      "nonstandard axioms for N8Review.Root50XActualSelectorDec4V2.Z_band_of_way: sorryAx",
+      "nonstandard axioms for N8Review.Root50XActualSelectorDec4V2.X2_phase: sorryAx",
+      "nonstandard axioms for N8Review.Root50XActualSelectorDec4V2.X_actual_step_cases: sorryAx"
+    ],
+    "source_census_notes": [
+      "line 246: end N8Review.Root50XActualSelectorDec4V9 closes N8Review.Root50XActualSelectorDec4V2"
+    ],
+    "recorded_source_sha256": "45904bc06a39c89ef45565f36ceff0aa3cb7762328510c22c986d7484e1aa245",
+    "source_sha256_on_disk": "45904bc06a39c89ef45565f36ceff0aa3cb7762328510c22c986d7484e1aa245",
+    "interpretation": "Existing artifact discrepancy; replay does not infer when or why the bytes/namespace endings changed. Hash mismatch forces FAIL; mismatched end labels are census notes in sources already rejected by the compiler."
+  },
+  {
+    "module": "TailOutsiderDec3V3",
+    "verdict": "FAIL",
+    "compiler_outcome": "SUCCESS",
+    "failure_reasons": [
+      "source_sha256 mismatch: TailOutsiderDec3V3.lean"
+    ],
+    "source_census_notes": [],
+    "recorded_source_sha256": "3242aba033dabb8d7a2aae1a7c2e400bc7e5da30752faad4228e9068c20ef613",
+    "source_sha256_on_disk": "4e7c775b6a7cea72c5bea3d59a6f8b591297adc779fb507111e65526e6c87fa8",
+    "interpretation": "Existing artifact discrepancy; replay does not infer when or why the bytes/namespace endings changed. Hash mismatch forces FAIL; mismatched end labels are census notes in sources already rejected by the compiler."
+  }
+]

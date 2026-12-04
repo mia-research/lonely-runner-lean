@@ -1,0 +1,16 @@
+Rules: 1, 6, 7, 8, 9, 13, 15, 16, 18, 22.
+BRIEF — Claude — comparable tail: what can force a lonely instant inside the framework. Note only. — 2026-12-04 v1
+
+First read in full, before anything else: D/ZCodeWorkerContract2026_12_04_v2.txt and the three frame files it names. Paths are relative to /Users/trentpalelei/Desktop/Math Ex. D = reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02.
+Then read D/ZCodeComparableTailTarget2026_12_04_v1.md, a source analysis by codex. Its section 2 is the paid boundary and its section 3 the open core. Then read the canonical definitions in LonelyRunnerFresh/Fresh/Framework.lean and LonelyRunnerFresh/Fresh/Cascade.lean.
+
+TASK. One note, no Lean: D/claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md. The question: on the comparable family of that note (g 0 = 1, Monotone g, its five strict comparisons, aboveBand, sixthLarge, noBand), what in the framework can force a lonely instant, or can forbid an unending sequence of actual handovers?
+The only move-producing step is the cascade's actual step: IsMove, the greatest next opening over ACTIVE readers only (LonelyRunnerFresh/Fresh/Cascade.lean, isMove_step, line 268). Every claim you make about what the cascade does is a lemma of those two framework files or of a paid module named in the note's table, quoted with file and line, or a conjecture marked as one.
+Write, in this order.
+ 1. Every lemma of the two framework files that constrains the sequence of actual steps: no overshoot, own-opening clearance, what holds at a self-move, localization of moves to openings, existence and uniqueness of the step. Quote each with file, line and exact hypotheses.
+ 2. The shape of a continuing chain: at one actual step, what must hold for the next move to be a handover rather than a self-move; which readers can set it; whether the family's inequalities bound how many handovers can follow. Each as a conjecture with a derivation in the framework's own objects, or marked NOT UNDERSTOOD (contract rule 12: the feature, what forces it, same or different).
+ 3. A candidate statement S, if you find one, that names no reader, supplies no move, uses no time or move budget and no window, and from which the note's S_iso follows by framework lemmas. Give the derivation. If you find none, say so and give the reason.
+ 4. The rule-22 triple for the sentence "the comparable family has no clear point in the first two windows". [PROVISIONAL: covering] It rests on a window bound.
+Hard limits (contract rules 7, 9 and 13): no stationary runner in any form; a normalized reading of 1 is a reading. Nothing from fewer runners, from a stationary-runner problem or from the literature is cited or used. No density, coverage, recurrence, clock or termination-budget argument.
+Say only what you did (contract rule 10). FINAL means delivered, not accepted. Mark PARTIAL what is partial and name the complement.
+You do not compile and you run nothing: your tools are read, write and search. Write only inside D/claude_scratch_2026_12_04/.

@@ -1,0 +1,9 @@
+FALLBACK RULES AUDITS — [PROVISIONAL — rules-auditor unavailable] (Claude Code at its 5-hour limit until 13:30 AEST, 2026-12-04; Claude agent re-check OWED)
+Auditor: isolated ZCode subagent running the agent definition .claude/agents/rules-auditor.md.
+
+ZCodeBriefReviewAnchorAfterV3_2026_12_04_v1.txt — Breaches: Rule 13, one item (dependency-closure claim without a shown search); fixed in v2 by giving the search.
+ZCodeBriefReviewAnchorAfterV3_2026_12_04_v2.txt — Breaches: NONE.
+ZCodeBriefCodexComparableTailTarget2026_12_04_v1.txt — Breaches: Rule 13, two items (Lean-content claims without shown searches); fixed in v2 by giving the searches.
+ZCodeBriefCodexComparableTailTarget2026_12_04_v2.txt — Breaches: NONE.
+owner_report_2026_12_04_v6.txt — Breaches: Rule 18, one item: "Done, and I will commit at each integration." (verdict word without a grade).
+owner_report_2026_12_04_v7.txt — ROOT SELF-AUDIT of the one changed sentence, mechanical layer only (rule 18 verdict word replaced by a graded factual statement: '[L] The first commit is in'); every other sentence is byte-identical to v6 and is covered by the isolated audit above. Uncovered by isolation: none beyond that sentence. Frame layers: not re-audited for this change.

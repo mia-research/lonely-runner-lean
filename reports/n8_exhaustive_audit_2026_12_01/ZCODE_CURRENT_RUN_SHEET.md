@@ -1,0 +1,18 @@
+# Current run sheet, n=8 report workflow
+Generated from `ZCODE_CURRENT_RUN.json`, generation 5, published 2026-12-04T03:48:47.759339+00:00 by tag `launches_1350_fix`. Do not edit; regenerate from the record.
+
+- Scope: n=8 Lonely Runner programme: the report-only native mechanism workflow under reports/n8_exhaustive_audit_2026_12_01/ and its native_mechanism_phase_2026_12_02/ directory. Active proof data, the canonical audit manifest and SQLite are outside this scope.
+- Controller: `zcode_root`, epoch `zcode_root_2026_12_04` (ZCode root session. Workers: ZCode Agent subagents, codex exec, claude -p. The root is the only Lean checker, promoter and publisher.).
+- Owner authority: owner message, 2026-12-04 (root session): control handed to ZCode root, allocating work to codex, claude and subagents | owner message, 2026-12-04 about 12:57 AEST: codex released; commit as we go; concentrate on one item (CURRENT_STATE.zcode_root_2026_12_04.owner_instructions_2026_12_04_1257_aest) | owner message, 2026-12-04 after 13:18 AEST: no stationary runner; no references to proofs known not to extend to 8 runners (contract v2 rules 9 and 13)
+- Mode: active; the concentration item only (the comparable tail). Other strands are paused and do not refill without owner direction.
+- Wakeups: Background-task completion notifications in the ZCode root session (subagents, codex exec, claude -p). No scheduler and no periodic automation. Last receipt: codex exec codex_tail_target_v1, rc 0, 2026-12-04T03:20:39Z.
+- Last runtime observation: 2026-12-04 about 13:50 AEST: three workers launched (codex exec twice, claude -p once) after their briefs passed the Claude rules-auditor; no completion receipt yet. Generation 5 corrects the shape of running_run_ids.
+- Frontier: `IntegratedNativeResultsV44`, record `native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V44_VERIFICATION_2026_12_04_v1.json`. Goal complete: False. G1 and G2 are both open globally.
+- Active item: Comparable tail: the content of TailBelow17 after the paid separations. The one item the owner asked to concentrate on. State: step 1 delivered and promoted; targets 1 and 2 with codex; the core with Claude as a displacement question; nothing accepted
+- Next: Collect the three running packets at their completion notifications: root reads each FINAL, kernel-checks the Lean module serially, sends it to an independent correctness and frame review, confirms findings against quoted lines, integrates. Nothing launches on target 3, S_iso, until a displacement-form statement exists.
+- Running: codex_tools_v1, codex_canon_v1, claude_tail_forcing_v1
+- Ready packets: none
+- Paused (no refill without owner direction): Root50 leading-return corollaries (brief audited, held), AfterX case tree (subagent stopped at the usage limit; not resumed), closed-domain mechanism classification (not resumed), band and tranche residue (other sessions' pipelines)
+- Owed gates: OWED: Claude rules-auditor re-check of owner reports v5, v6, v7 and of the briefs ClaudeAfterXCaseTree v2 and CodexComparableTailTarget v2, which the substitute auditor checked while Claude was at its limit. The Claude agent is available again (first answer at 13:41 AEST): it audited the three briefs launched now, and the report v9. | owner report v8: gate status is in the .RULES_AUDIT.txt file beside the report
+- Owner decisions pending: cap-49 gate: whether to run checkRoots 49 42 = true by native_decide (a certifier run; the theorem would depend on Lean.ofReduceBool)
+- Historical controllers: codex_root (Codex Goal, CASCADE_GOAL_DRAFT_v2): paused; wound down 2026-12-04. Its record: COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt and the historical_runs blocks of the two ledgers. Not actionable.

@@ -1,0 +1,24 @@
+{
+ "created_utc": "2026-12-04T03:30:10Z",
+ "runner": "zcode_check_modules_2026_12_04_v1.py",
+ "runner_sha256": "d628637b81244eb18a15ff7d5c380779a92276e12a3f3a14fbe106557c36092c",
+ "timeout_seconds": 180,
+ "results": {
+  "IntegratedNativeResultsV44": {
+   "source_sha256": "27ceb3e62f793843f119ace91f5b9741d8195798b58e8c7c69b82251d5527552",
+   "source_unchanged": true,
+   "status": "PASS",
+   "exit_code": 0,
+   "elapsed_seconds": 30.6,
+   "axiom_rows": 19,
+   "declarations": 0,
+   "unprinted_declarations": [],
+   "nonstandard_axioms": [],
+   "errors": [],
+   "output_sha256": "d9002f4c93ac45d51e642a756d5966a96817a93dda25169093f70905e0bd78ce",
+   "log_sha256": "eaacf2aa2777fbfd81b930f9f7577ff730fde2cd37429aa4f951adcb76888b7d",
+   "record_sha256": "28c8da8771eaf30981ff70591a3481c9b2e4d49fd571bbc2f021cb086f0050a1",
+   "wall_seconds": 31.3
+  }
+ }
+}

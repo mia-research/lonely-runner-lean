@@ -1,0 +1,49 @@
+Consistency check fixtures, 2026-12-04 (zcode_consistency_check_2026_12_04_v2.py; read-only overlays)
+
+== A pre-publication ledgers, no run record (expected exit 1)
+usage: zcode_consistency_check_2026_12_04_v2.py [-h] [--overlay OVERLAY]
+zcode_consistency_check_2026_12_04_v2.py: error: unrecognized arguments: --overlay ACTIVE_WORKFLOW=reports/n8_exhaustive_audit_2026_12_01/ACTIVE_WORKFLOW_BEFORE_ZCODE_common44_w01_2026_12_04.json --overlay CURRENT_STATE=reports/n8_exhaustive_audit_2026_12_01/CURRENT_STATE_BEFORE_ZCODE_common44_w01_2026_12_04.json --overlay ZCODE_CURRENT_RUN=NONE
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+    import json;r=json.load(open('/tmp/zc_fixture.json'));print('   exit',2 if False else '', '| reason:',r.get('reason'),'| failed:',r.get('failed_checks'))
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/json/__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/json/decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+   exit=2
+== B generation-1 ledger pair (misspelled key present) (expected exit 1)
+usage: zcode_consistency_check_2026_12_04_v2.py [-h] [--overlay OVERLAY]
+zcode_consistency_check_2026_12_04_v2.py: error: unrecognized arguments: --overlay ACTIVE_WORKFLOW=reports/n8_exhaustive_audit_2026_12_01/ACTIVE_WORKFLOW_BEFORE_ZCODE_common44_w01_fix_2026_12_04.json --overlay CURRENT_STATE=reports/n8_exhaustive_audit_2026_12_01/CURRENT_STATE_BEFORE_ZCODE_refusal_fixture_2026_12_04.json --overlay ZCODE_CURRENT_RUN=reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN_BEFORE_ZCODE_refusal_fixture_2026_12_04.json
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+    import json;r=json.load(open('/tmp/zc_fixture.json'));print('   exit',2 if False else '', '| reason:',r.get('reason'),'| failed:',r.get('failed_checks'))
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/json/__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/json/decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+   exit=2
+== C live (generation 3) (expected exit 0)
+   exit  | reason: None | failed: []
+   exit=0

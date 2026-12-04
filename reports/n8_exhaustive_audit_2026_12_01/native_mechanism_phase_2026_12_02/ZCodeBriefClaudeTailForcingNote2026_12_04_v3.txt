@@ -1,0 +1,32 @@
+Rules: 1, 2, 6, 7, 8, 9, 13, 15, 16, 18, 22.
+BRIEF — Claude — comparable tail: the displacement of the isolation, in the framework's own objects. Note only. — 2026-12-04 v3
+(v1 was refused by rules-auditor: it posed the question as termination and as a bound on the number of handovers, and named no step of the existence frame. v2 was refused under rule 13: it described IsMove without the search that shows its definition.)
+
+First read in full, before anything else: D/ZCodeWorkerContract2026_12_04_v2.txt and the three frame files it names. Paths are relative to /Users/trentpalelei/Desktop/Math Ex. D = reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02.
+Then read D/ZCodeComparableTailTarget2026_12_04_v1.md, a source analysis by codex. Its section 2 is the paid boundary and its section 3 the open core. Then read the canonical definitions in LonelyRunnerFresh/Fresh/Framework.lean and LonelyRunnerFresh/Fresh/Cascade.lean.
+
+THE FRAME OF THE QUESTION (docs/n8/RULES_n8_v5.md, existence frame). The existence step is rule 1: isolation is already proved at the AP/grid; any other arrangement is an AP/grid arrangement plus a deviation; the deviation displaces the isolation instead of destroying it; what is to be shown is that this displacement is forced. Rules 2 to 4 are its structure: isolation is individual per runner, with the two neighbours binding; freezing some runners and moving the others keeps the isolation point of the frozen runners; two runners never share a speed. The owner's test of a result: it explains a part of that displacement, meaning what changes, what forces the handover, and where the isolation goes.
+
+TASK. One note, no Lean: D/claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md. On the comparable family of the codex note (g 0 = 1, Monotone g, its five strict comparisons, aboveBand, sixthLarge, noBand), explain the displacement in those terms. Write, in this order.
+ 1. The reference. For a member of the family, which AP or grid arrangement is it a deviation from, stated in the framework's own objects: readings, the full rotation of the slowest speed, residues. Quote the framework or paid source that fixes the reference, with file and line, or mark the reference NOT FOUND.
+ 2. What changes, and what forces the handover. The only move-producing step is the cascade's actual step. Searches run by the root on 2026-12-04:
+ ```
+ $ grep -n "def IsMove" LonelyRunnerFresh/Fresh/Framework.lean
+ 128:def IsMove (ds : Finset ℝ) (t t' : ℝ) : Prop :=
+ $ sed -n "128,130p" LonelyRunnerFresh/Fresh/Framework.lean
+ def IsMove (ds : Finset ℝ) (t t' : ℝ) : Prop :=
+   ((∀ d ∈ ds, ¬ InWay d t) ∧ t' = t) ∨
+   (∃ d ∈ ds, InWay d t ∧ t' = nextOpening d t ∧ ∀ d' ∈ ds, InWay d' t → nextOpening d' t ≤ t')
+ $ grep -n "def step " LonelyRunnerFresh/Fresh/Cascade.lean
+ 266:noncomputable def step (ds : Finset ℝ) (t : ℝ) : ℝ := Classical.choose (exists_isMove ds t)
+ $ sed -n "268,269p" LonelyRunnerFresh/Fresh/Cascade.lean
+ theorem isMove_step (ds : Finset ℝ) (t : ℝ) : IsMove ds t (step ds t) :=
+   Classical.choose_spec (exists_isMove ds t)
+ ```
+ Quote every lemma of the two framework files that constrains the sequence of actual steps, with file, line and exact hypotheses. Then, for each paid handover of the note's table, say which of rules 1 to 4 it is an instance of, or mark it NOT UNDERSTOOD (contract rule 12: the feature, what forces it, same or different). Every further claim about what the cascade does is a lemma of those files or of a paid module named in the table, quoted with file and line, or a conjecture marked as one.
+ 3. Where the isolation goes. The smallest statement, in displacement form, that the paid results support and from which a lonely instant for the family follows by framework lemmas. Displacement form means: the deviation of a named AP or grid arrangement, the handovers that carry the isolation, and the instant it lands on. Give the derivation. If no such statement is supported, say so and give the reason.
+ 4. The rule-22 triple for the sentence "the comparable family has no clear point in the first two windows". [PROVISIONAL: covering] It rests on a window bound.
+No termination argument and no count of moves is offered as the shape of an existence claim (rule 7).
+Hard limits (contract rules 7, 9 and 13): no stationary runner in any form; a normalized reading of 1 is a reading. Nothing from fewer runners, from a stationary-runner problem or from the literature is cited or used. No density, coverage, recurrence or clock argument.
+Say only what you did (contract rule 10). FINAL means delivered, not accepted. Mark PARTIAL what is partial and name the complement.
+You do not compile and you run nothing: your tools are read, write and search. Write only inside D/claude_scratch_2026_12_04/.

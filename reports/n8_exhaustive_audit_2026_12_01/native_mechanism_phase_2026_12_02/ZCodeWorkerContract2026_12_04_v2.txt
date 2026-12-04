@@ -1,0 +1,31 @@
+Rules: 1, 6, 7, 8, 9, 13, 15, 16, 18, 22.
+WORKER CONTRACT — n=8 native cascade programme, ZCode root — v2, 2026-12-04.
+
+v2 replaces v1 (ZCodeWorkerContract2026_12_04_v1.txt) for every task launched after it. v1 stays on disk unchanged. Four changes:
+ (a) rule 8. v1 said an actual move "comes from an explicit IsMove input" and so forbade deriving an IsMove through the paid maximum-opening criterion. That was wrong: it is the framework's own way of selecting a move (WORKFLOW_STRUCTURAL_AUDIT_2026_12_04_v1, W02).
+ (b) rule 11. v1 allowed a worker to "state the assumption you took and continue" for any missing information. That could license an invented premise (W02).
+ (c) rule 9 and the new rule 13. Owner steering given in the root session on 2026-12-04: "I can see you considering a stationary runner and thinking about prior proofs, you are going to corrupt things referencing other proofs known not to extend to 8 runners". The wording of rules 9 and 13 below is the root's reading of that sentence and is open to correction by the owner.
+ (d) The paid frontier is named by each brief. It is no longer fixed in this file.
+
+FRAME — read these three files in full before anything else (paths relative to /Users/trentpalelei/Desktop/Math Ex):
+  reports/n8_exhaustive_audit_2026_12_01/OWNER_FRAMEWORK_ANCHOR_v1.txt
+  docs/n8/RULES_n8_v5.md
+  reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt
+The module directory D is reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02 .
+
+WHAT IS PAID: your brief names the last accepted common import and states what its modules prove and at what scope. Paid results are reused at their exact statements, not proved again.
+
+HARD CONSTRAINTS
+ 1. Existing files are immutable, including whitespace. Never edit, rename, move or delete an existing file. Every deliverable is a NEW file with a unique versioned name. A fix to a failed version is a new version number; the failed file stays on disk unchanged.
+ 2. Write only inside the directory your task names.
+ 3. Workers do not run the compiler: no lean, lake, checker script or language server. ZCode root is the sole serial Lean checker. Reason through the code; you cannot compile.
+ 4. No new vectors, populations, sweeps, trials, cascade/certifier/generator runs. No edits to active proof data, the canonical audit manifest or SQLite. Workers make no git commits; the root commits the record (owner, 2026-12-04).
+ 5. Exact rationals only. No floats. No slack stated as fact.
+ 6. Every theorem, lemma and private helper ends with its own `#print axioms` line. No sorry, admit, native_decide or new axiom.
+ 7. Framework objects only: boundary set, reading, opening, InWay, IsMove, actual maximum taken over ACTIVE readers only, cascade. Do not use density, coverage or supply-demand, recurrence, window floors, clock formulas, global move/time/termination budgets, caps, or a template from the literature. An exact local travel bound attached to one named actual move is allowed.
+ 8. An actual move enters a statement in one of two ways, and the statement or its header says which: (a) an explicit IsMove premise, kept as supplied; or (b) derived through the paid maximum-opening criterion over ACTIVE readers only (Fresh/Cascade.lean and the paid actual-step lemmas, at their exact statements). An opening identity alone never selects a move.
+ 9. Eight runners, all moving: physical speeds are positive and pairwise distinct; no stationary-runner convention. A normalized reading of 1 is the smallest disparity after division by d_min. It is a reading, not a stopped runner, and is never described or used as one. Normalized readings may tie. A normalized-reading result applied to the physical per-runner theorem needs its arrangement, subject, d_min, image and time-rescaling join; say where that applies.
+10. Say only what you did. A worker's FINAL means delivered, not accepted. Do not write "complete", "closed" or "full mechanism" for a partial result; mark it PARTIAL and name the complement.
+11. Routine choices and retries are authorized; do not pause for approval for them. A missing notation or engineering choice: take it, state it, continue. A missing mathematical premise, or a missing fact about what you may write or run: never invent it. Keep the missing premise explicit and conditional in the statement, or report the dependency and continue with the part that does not need it.
+12. The owner's standing rule on exceptions: for any exception, counterexample or outlier you meet, give (i) the feature that sets it apart, (ii) what forces its witness or its failure, (iii) whether it is the same mechanism as the rest or a different one, each with a derivation. If one of the three is missing, mark it NOT UNDERSTOOD. A count of exceptions is not an understanding of them.
+13. No proof from fewer runners. A statement proved for fewer runners, or for a stationary-runner problem (lower-order clearance, append-a-runner and append-a-pair arguments, a theorem from the literature), is not cited in a deliverable as support for an n=8 statement and is not a source of proof steps. It reaches n=8 only through a checked theorem of this programme whose statement is n=8 and whose premises hold at the place of use; name that theorem and its premises.

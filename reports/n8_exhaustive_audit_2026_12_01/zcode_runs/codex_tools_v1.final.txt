@@ -1,0 +1,66 @@
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.
+
+All four deliverables are delivered. All writes stayed inside the task directory. No compiler, canonical checker, generator, certifier, or ledger updater ran.
+
+Files:
+
+- [Full file list: 111 files](file_list_2026_12_04_v1.txt)
+- [Evaluator](zcode_verdict_eval_2026_12_04_v1.py)
+- [Fixture runner](run_verdict_fixtures_2026_12_04_v1.py) and [saved results](verdict_fixture_results_2026_12_04_v1.json)
+- [Replay runner](replay_verdict_records_2026_12_04_v1.py) and [full module table](replay_table_2026_12_04_v1.txt)
+- [Consistency fixture runner](run_consistency_fixtures_2026_12_04_v1.py) and [saved results](consistency_fixture_results_2026_12_04_v1.json)
+- [Delivery report](TOOLING_DELIVERY_2026_12_04_v1.txt)
+
+Offline fixtures: **19/19 matched**, including CLI exit statuses.
+
+| Fixture | Expected | Actual |
+|---|---|---|
+| One-line print | PASS | PASS |
+| Multi-line print | PASS | PASS |
+| Axiom-free print | PASS | PASS |
+| Private, same file | PASS | PASS |
+| Private, external file | EVALUATOR_ERROR | EVALUATOR_ERROR |
+| Namespace collision | FAIL | FAIL |
+| Missing print | FAIL | FAIL |
+| Timeout | FAIL | FAIL |
+| sorryAx | FAIL | FAIL |
+| Other nonstandard axiom | FAIL | FAIL |
+| Source changed | FAIL | FAIL |
+| Nonzero exit, no error line | FAIL | FAIL |
+| Malformed record | EVALUATOR_ERROR | EVALUATOR_ERROR |
+| Unexpected printed name | FAIL | FAIL |
+| Log changed | FAIL | FAIL |
+| Output changed | FAIL | FAIL |
+| Missing log | FAIL | FAIL |
+| Truncated print | EVALUATOR_ERROR | EVALUATOR_ERROR |
+| sorryAx in diagnostic | FAIL | FAIL |
+
+Read-only replay: **260 records; 110 PASS, 150 FAIL, 0 EVALUATOR_ERROR**. All inspected input hashes remained unchanged.
+
+| Module | Root status | Evaluator | Disagreement reason |
+|---|---|---|---|
+| ClaudeTailNativeRecaptureMapDec4CoreV1 | FAIL | PASS | v1 misparsed standard axiom list |
+| ClaudeTailNativeRecaptureMapDec4JoinV1 | SKIPPED | PASS | Later check passed |
+| ClaudeTailAfterXFastReturnDec4CoreV1 | SKIPPED | PASS | Later check passed |
+| ClaudeTailAfterXFastReturnDec4JoinV1 | SKIPPED | PASS | Later check passed |
+| IntegratedNativeResultsV42 | PASS | FAIL | 21 imported prints outside manifest |
+| IntegratedNativeResultsV43 | PASS | FAIL | 31 imported prints outside manifest |
+| IntegratedNativeResultsV44 | PASS | FAIL | 19 imported prints outside manifest |
+| Root50BPhaseWindowsDec4V12 | PASS | FAIL | Seven definition prints outside manifest |
+| Root50XActualSelectorDec4V11 | PASS | FAIL | Three definition prints outside manifest |
+| TailFreshOutsiderYClearMActiveNRawJoinDec4V4 | PASS | FAIL | Two private abbreviation prints outside manifest |
+| ZCodeTailKAnchorAfterDec4V3 | PASS | FAIL | Definition print outside manifest |
+
+All 11 disagreement rows have compiler outcome **SUCCESS**. The seven PASS→FAIL differences follow the requested theorem/lemma-only manifest rule; they are not compiler failures.
+
+Consistency fixtures:
+
+| Case | Expected | Actual |
+|---|---|---|
+| A | Exit 1; no authoritative run record | Matched |
+| B | Exit 1; `winddown_block_scoped`, `no_misspelled_winddown_key` fail | Matched |
+| C | Exit 0; consistent | Matched |
+
+Each overlay was passed separately. The earlier root attempt’s argparse failures were not counted as results.
+
+`TailOutsiderDec3V3` also fails source-hash validation. The historical cause of that mismatch is **NOT UNDERSTOOD** from the available records; exact hashes are saved in the evidence. No requested deliverable is PARTIAL.

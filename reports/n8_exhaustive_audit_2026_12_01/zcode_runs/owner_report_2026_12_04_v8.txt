@@ -1,0 +1,47 @@
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 19, 20, 22.
+
+## Your warning: stationary runner, proofs from fewer runners
+Nothing built or promoted today uses either. For the next promotion I tested instead of assuming.
+- [L] Common44 is three modules and everything they import: 160 report modules plus the framework files `Framework`, `Cascade` and `Localisation`, 163 files. I searched all of them for four families of marker: stationary or zero speed; fewer-runner append and clearance names (`appendPair`, `clear_seven`, `clear_six`, `NativeOrders`); the historical separated and lower-order routes (`GlobalScaleSeparation`, `ClearAnyTime`, `TailDispatch`, `closeResidue`, `NStarK`); literature templates.
+- [L] Result: five hits, all in the stationary family. Four state the prohibition. The fifth is the header of AnchorAfter V3: reader `1` "is the normalized `d_min`-scaled slowest disparity (NOT a stationary physical runner)". Zero hits in the other three families.
+- The limit of that test: it finds names. It does not read a proof for an idea carried over without its name. The independent frame reviews are the check on that, and both passed for these three modules.
+- Where what you saw is real: codex's note on the comparable tail. It quotes the historical lower-order statements: `clearAnyTime_of_last_gap`, which calls `clear_seven`, and `clearAnyTime_of_pair_gap`, which uses `appendPair` and `clear_six`. In the note they only mark a boundary: the comparable tail is where both of their premises fail. The note does not put them forward. It sits in codex's scratch directory, not promoted.
+- The fence is now in a new contract version, `ZCodeWorkerContract2026_12_04_v2.txt`. Rule 9: a normalized reading of 1 is a reading and is never described or used as a stopped runner. Rule 13: a proof for fewer runners, or for a stationary-runner problem, is not cited as support and is not a source of proof steps; it reaches n=8 only through a checked theorem of this programme whose premises hold at the place of use. That wording is my reading of your sentence. If you mean that the lower-order reductions are out even inside the separated regimes, say so. I have used none today.
+
+## Is the Codex material useful?
+Yes. The audit's first two findings are defects in my own work today, and the goal text is the governing contract with two clauses you have since replaced.
+
+**Goal text.** I keep all of it: G1 and G2, the drift gate, independent correctness and frame review, exact rationals, root-only serial checking, the ban on new runs and imported shapes, and completion only by an unconditional end-to-end theorem. Two clauses are superseded by your later instructions: no commits (you asked for commits as we go), and one Claude worker plus two subagents (you released codex and asked for concentration).
+
+**Structural audit, finding by finding.**
+
+| Finding | True against the live files? | What I do |
+|---|---|---|
+| W01 one live state | Yes, and mine. `CURRENT_STATE.active_workflow` said paused with "WAIT for owner resumption", and `current_common_import` said Common41, while my overlay said active, Common43. | [L] Published with Common44: one current-run record (`ZCODE_CURRENT_RUN.json`) is the authority; the paused run, its queue and its instructions sit under a historical block; a read-only consistency check passes on all seven checks. |
+| W02 contract rules 8 and 11 | Yes, and mine. Rule 8 forbade what the framework itself does. | Contract v2, written. |
+| W03 separate build, review, integration | A bookkeeping gap. The case it cites ended when I reviewed NativeMap and put it in Common43. | Four states per module, and named dependency coverage, in every integration record from Common44 on. |
+| W04 ownership, competing writers | Partly in place: scratch directories, root-only promotion, exclusive creation, snapshots. | Adopt the generation check on ledger writes. No compiler lock now: one controller. Revisit at a transfer. |
+| W05 test the acceptance parser | Yes. Queue v1 mislabelled passing modules, and the generic runner still matches theorem names by short name. Today gave a second instance: the first version of my consistency check had a test that could never pass. | A verdict evaluator with offline fixtures for the failure cases. Owed. |
+| W06 queue by exact version | Yes. Task rows still say uncompiled and suspended for modules whose successors are integrated. | Follows from W01. |
+| W07 backpressure | Already how I have run since both limits. | Record it formally. |
+| W08 reuse and discharged antecedents as the unit of progress | Yes. It is the concentration conclusion, reached independently. | Each packet names the antecedent it discharges. |
+| W09 handovers from state | Yes. My overlays are piling up. | [L] A one-page run sheet generated from the record (`ZCODE_CURRENT_RUN_SHEET.md`). |
+| W10 wakeups and gate availability | Already practised. | Keep the explicit gate status. |
+
+Its limit: it is about coordination. Adopting all ten would not have moved the mathematics of wave 1. W08 is the only one that bears on your "too thin" question.
+
+## Codex's definition of done for the comparable tail
+This is the first step of the concentration item, and it is not good news.
+- [L] The tail proposition, unfolded from the canonical source: for every arrangement, subject and d_min, if some disparity exceeds 49·d_min, the cascade from 1/(8·d_min) stabilizes at a lonely instant in the first two windows.
+- [L] Paid without named readers or supplied moves: the first two handovers, the third handover with its branch restrictions, step-or-lonely at any instant, and three handovers at an anchor at 9/8. The last is AnchorAfter V3, going into Common44 now.
+- [OWED] The core. Codex found no smaller forcing statement. Its honest specification is `S_iso`: every normalized tuple with `g 0 = 1`, monotone, in the comparable family, has a lonely instant at some time. It marks that NOT UNDERSTOOD, and it notes that `S_iso` does not supply the tail proposition. Codex's reading, which I have not re-derived: the family has no clear point in the first two windows by definition, so what the tail needs there is that the family is empty, which is stronger than `S_iso`.
+- Its three ranked targets: the first two are assembly consequences of paid results (the first three handovers at canonical cascade indices, and the shifted three at an actual anchor entry). The third is `S_iso` itself.
+- I have launched nothing on it. The first two can go to codex under contract v2 once Common44 is through. The third is the real item and has no statement yet.
+
+## State
+- [L] Common44 (the fresh-y pair V4 and AnchorAfter V3): both reviews APPROVE-EXACT-SCOPE. I confirmed all four MINOR notes against the quoted lines and the three source hashes against the check records. Drift gate 570 of 570. Kernel: exit 0, 19 axiom prints, all within the three standard axioms. Nothing is left unintegrated from the handover queue.
+- [L] Ledger write: published as generation 3 of the run record, with byte snapshots before every change.
+- Two errors of mine in that write, for the record. (i) The first publication created a misspelled key and left the wind-down block unscoped. The consistency check caught it on its first run. (ii) I then ran a fragment meant as a refusal test against the live record. It was not a refusal case, so it published (generation 2) and emptied that misspelled key's value. The snapshots hold the prior bytes, generation 3 corrected it, and no accepted artifact was touched. The guard is now a new publisher version that refuses an undeclared key, unit-tested offline in six cases.
+- Commit: this record is committed together with this report's audit file. The hash is in the next report.
+- Still owed: the verdict evaluator, and the Claude re-audit of the three reports and two briefs that the substitute auditor checked.
+- Still your decision: whether to run the cap-49 gate.

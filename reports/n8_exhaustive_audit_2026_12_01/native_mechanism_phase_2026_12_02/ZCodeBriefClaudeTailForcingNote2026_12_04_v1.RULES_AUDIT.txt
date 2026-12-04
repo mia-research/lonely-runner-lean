@@ -1,0 +1,7 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 7 | "or can forbid an unending sequence of actual handovers" | termination is set up as the shape of the existence question (no unending handover chain, therefore a lonely instant). It carries no [PROVISIONAL] tag, and the brief's own hard limit bans termination-budget arguments.
+- Rule 7 | "whether the family's inequalities bound how many handovers can follow" | a bound on the number of moves is a move budget or cap used as the shape of an existence argument, and it is untagged.
+
+Existence step named: none. The brief asks the subagent to find what forces a lonely instant and a statement S that implies S_iso, but it names none of the rule 1 to 4 steps: isolation proved at the AP/grid, deviation displaces it, two neighbours bind, frozen runners keep their point, or no two runners share a speed.

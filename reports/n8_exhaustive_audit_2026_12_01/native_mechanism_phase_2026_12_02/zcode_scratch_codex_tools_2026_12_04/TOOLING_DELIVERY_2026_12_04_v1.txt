@@ -1,0 +1,73 @@
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.
+TOOLING DELIVERY — 2026-12-04 v1
+
+All four requested deliverables are delivered. No compiler, canonical checker, language server, generator/certifier, ledger updater or git mutation was run. All writes are inside this task directory.
+
+EVALUATOR
+Run: python3 -B zcode_verdict_eval_2026_12_04_v1.py --record RECORD --log LOG --source SOURCE --manifest MANIFEST [--output OLEAN]
+Explicit manifest schema: {"declarations": [{"name": "Namespace.name", "private": false}]}
+Exit codes: PASS 0; FAIL 1; EVALUATOR_ERROR 2. Compiler outcome is a separate field. Evaluator errors never count toward PASS/FAIL.
+Private declarations default to the defining source module; defining_module can identify an external declaration, which returns EVALUATOR_ERROR because it cannot be checked from this file. Same-file generated private names are matched only using exact module, numeric discriminator, and fully qualified logical name.
+No new evaluation of dependencies or proof acceptance is asserted. The replay is a text census and saved-artifact evaluation, not Lean elaboration. All theorem/lemma token counts independently matched the census; two mismatched end labels in compiler-failed sources are saved as notes.
+
+DELIVERABLE 2 — OFFLINE FIXTURES
+case | expected | actual | match
+one_line | PASS | PASS | True
+multi_line | PASS | PASS | True
+axiom_free | PASS | PASS | True
+private_same_file | PASS | PASS | True
+private_external | EVALUATOR_ERROR | EVALUATOR_ERROR | True
+namespace_collision | FAIL | FAIL | True
+missing_print | FAIL | FAIL | True
+timeout | FAIL | FAIL | True
+sorry_ax | FAIL | FAIL | True
+other_axiom | FAIL | FAIL | True
+source_changed | FAIL | FAIL | True
+nonzero_without_error | FAIL | FAIL | True
+malformed_record | EVALUATOR_ERROR | EVALUATOR_ERROR | True
+unexpected_print | FAIL | FAIL | True
+log_changed | FAIL | FAIL | True
+output_changed | FAIL | FAIL | True
+missing_log | FAIL | FAIL | True
+truncated_print | EVALUATOR_ERROR | EVALUATOR_ERROR | True
+sorry_in_diagnostic | FAIL | FAIL | True
+
+All 19 API fixtures matched, including compiler-outcome and expected reason checks. All 19 CLI invocations also matched verdict and process exit. Fixture .lean/.olean files are synthetic text/bytes; no compiler was run.
+
+DELIVERABLE 3 — READ-ONLY REPLAY
+Records: 260; PASS: 110; FAIL: 150; EVALUATOR_ERROR: 0.
+Full module/status/reason table: replay_table_2026_12_04_v1.txt. Full results, source manifests and input hashes are adjacent JSON files. Every historical root summary status is retained, including superseded skips.
+Input hashes before/after replay: unchanged. Consistency-tool inputs before/after: unchanged.
+
+DISAGREEMENTS
+module | evaluator | root | reason
+ClaudeTailAfterXFastReturnDec4CoreV1 | PASS | SKIPPED (ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v1.json) | Later check passed; v1 skipped after predecessor misclassification
+ClaudeTailAfterXFastReturnDec4JoinV1 | PASS | SKIPPED (ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v1.json) | Later check passed; v1 skipped after predecessor misclassification
+ClaudeTailNativeRecaptureMapDec4CoreV1 | PASS | FAIL (ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v1.json) | v1 treated comma-separated standard axiom list as nonstandard
+ClaudeTailNativeRecaptureMapDec4JoinV1 | PASS | SKIPPED (ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v1.json) | Later check passed; v1 skipped after predecessor misclassification
+IntegratedNativeResultsV42 | FAIL | PASS (ZCODE_ROOT_CHECK_COMMON42_w1.json) | 21 imported theorem prints outside local manifest
+IntegratedNativeResultsV43 | FAIL | PASS (ZCODE_ROOT_CHECK_COMMON43_w1.json) | 31 imported theorem prints outside local manifest
+IntegratedNativeResultsV44 | FAIL | PASS (ZCODE_ROOT_CHECK_COMMON44_w1.json) | 19 imported theorem prints outside local manifest
+Root50BPhaseWindowsDec4V12 | FAIL | PASS (ZCODE_ROOT_CHECK_CODX_ROOT50_BPHASE_V12_w1.json) | 7 local def prints (B1, B4, B5a, B5b, B6a, B6b, B6c) outside manifest
+Root50XActualSelectorDec4V11 | FAIL | PASS (ZCODE_ROOT_CHECK_CODX_ROOT50_V11_w1.json) | 3 local def prints (X2AtX, X5AtX, ZAtX) outside manifest
+TailFreshOutsiderYClearMActiveNRawJoinDec4V4 | FAIL | PASS (ZCODE_ROOT_CHECK_CLAUDE_H1_FRESHY_V4_w1.json) | 2 private abbrev prints (AtPResult, FreshAtNOutcome) outside manifest
+ZCodeTailKAnchorAfterDec4V3 | FAIL | PASS (ZCODE_ROOT_CHECK_ANCHOR_V3_w1.json) | local def NoSecondClear print outside manifest
+
+The seven root-PASS/replay-FAIL rows all have compiler outcome SUCCESS. Their printed axioms are permitted. FAIL is forced by the explicitly requested printed-name membership rule under the theorem/lemma-only manifest. Integration sources print imported theorems; the other four sources also print definitions/abbreviations. These are different source features using the same membership check. No manifest was silently expanded to hide them.
+The lone historical FAIL/replay-PASS discrepancy is the v1 multiline axiom parsing defect. The three SKIPPED/replay-PASS discrepancies are its historical scheduling effects; v2 subsequently checked those modules successfully.
+TailOutsiderDec3V3 has an on-disk source hash different from source_sha256 in its record; it fails independently of compiler success. Why those historical bytes changed is NOT UNDERSTOOD from these inputs; no historical cause is asserted. See replay_outlier_evidence_2026_12_04_v1.json for exact hashes and the two failed-source end-label mismatches.
+
+DELIVERABLE 4 — CONSISTENCY FIXTURES
+case | expected exit/reason | actual exit/reason | match
+A | 1: no authoritative run record | 1: no authoritative run record (ZCODE_CURRENT_RUN.json absent or overlaid with NONE) | True
+B | 1: winddown_block_scoped, no_misspelled_winddown_key | 1: winddown_block_scoped, no_misspelled_winddown_key | True
+C | 0: consistent; no failed checks | 0: consistent; no failed checks | True
+
+Each overlay was passed as two argv entries: --overlay and NAME=PATH; each overlay has its own --overlay. Actual A/B/C results match all stated expectations. The older root fixture file reports argparse exit 2 for A/B because its overlay argument construction was invalid; it was not treated as a test result. No ledger update script was invoked.
+
+LIMITS / DIFFERENT BEHAVIOR
+An initial progress update miscounted 12 disagreements / 8 root-PASS discrepancies; corrected after enumeration to 11 / 7. All saved tables use the enumerated counts.
+No requested deliverable is PARTIAL. The cause of the pre-existing TailOutsiderDec3V3 historical hash mismatch is NOT UNDERSTOOD and outside this read-only tooling task; its required FAIL verdict is delivered.
+
+FILES
+All paths are relative to this task directory. file_list_2026_12_04_v1.txt enumerates every delivered file, including every synthetic fixture input.

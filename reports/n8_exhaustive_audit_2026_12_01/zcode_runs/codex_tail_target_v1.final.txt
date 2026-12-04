@@ -1,0 +1,24 @@
+Rules: 1, 6, 7, 8, 9, 10, 11, 13, 14, 18, 19, 20, 22.
+
+[OWED] Target: every comparable-tail input must yield individual isolation; the cited current terminal additionally requires the canonical cascade landing in `W₀ ∪ W₁`.
+
+[L] Two actual handovers follow from pin/order/noBand alone.  
+[L] A third follows, with returned-second/repeated-first restrictions.  
+[L] Shifted three-handover algebra is checked; later continuations retain conditional premises.
+
+[OWED] The honest witness specification is:
+
+```lean
+∀ g, g 0 = 1 → Monotone g → Residual g →
+  ∃ T, 0 < T ∧ LonelyAt (Finset.univ.image g) T
+```
+
+This `S_iso` does not supply `TailBelow17`. No smaller sufficient native forcing statement was identified: the universal forcing core remains **NOT UNDERSTOOD**.
+
+The three ranked targets are:
+
+1. [OBS] Join the paid initial prefix to canonical cascade indices.
+2. [OBS] Join shifted handovers at an actual canonical anchor entry.
+3. [OWED] Establish family-wide `S_iso`.
+
+[OBS] Wrote the 96-line [requested note](/Users/trentpalelei/Desktop/Math%20Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tail_2026_12_04/ZCodeComparableTailTarget2026_12_04_v1.md), including historical definitions, exact consumer distinctions, the NStar correction and rule-22 triple.

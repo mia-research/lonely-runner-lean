@@ -1,0 +1,7 @@
+RULES AUDIT
+First line present: yes (not required for a brief; the rule numbers it cites all exist in the rules file)
+Breaches:
+- Rule 13 | "Its closure holds the modules your note's paid-boundary table cites: ComparableTailApplicationV1 (normalized_tail_forced_two_handovers), TailThirdHandoverV2 (normalized_tail_third_handover), ZCodeTailKOneActiveDec4CoreV2 (step_or_lonely) and ZCodeTailKAnchorAfterDec4V3 (saved_noBand_supplies_second_clear_exclusion, second_window_forced_three_handovers)." | claim about what exists in Lean with no search shown
+- Rule 13 | "IsMove, the greatest next opening over ACTIVE readers only (LonelyRunnerFresh/Fresh/Cascade.lean, isMove_step, line 268)" | claim about what exists in Lean (name and line location) with no search shown
+
+Existence step named: n/a (no existence claim)

@@ -1,0 +1,64 @@
+{
+ "ACTIVE_WORKFLOW": {
+  "zcode_root_2026_12_04": {
+   "owner_instructions_2026_12_04_1257_aest": {
+    "codex": "use it; its tokens are there to be used (no longer one bounded task at a time)",
+    "commits": "commit as we go at reasonable places; supersedes the handover's no-commits constraint. First: aed2a367 on n8-fresh-2026-11 (2390 files, 61 MB, the whole record under reports/n8_exhaustive_audit_2026_12_01/; excluded by .gitignore there: *.olean, audit.sqlite, sixteen data files over 2 MB). Repeatable: zcode_commit_record_2026_12_04_v1.py stages; git commit by root. No push.",
+    "concentration_question": "owner: wave 1 moved the needle little; too thin? concentrate on one item and resolve it before moving on?",
+    "zcode_root_answer": "yes. Wave 1 was queue hygiene: eleven modules kernel-clean, ten credited and integrated (Common42, Common43), no ARW item resolved. The queue itself was spread: thirteen modules, five strands, and the tail strand opens about as many branches as it settles.",
+    "recommendation": "one item: the comparable tail, the family left after the paid separations g6 >= 7g5 and g5 >= 6g4, which is the content of the tail premise TailBelow17 of lonelyRunnerEight_of_band_tail6 (Fresh/BandAssembly6.lean:41). Unit of work changes from one more setter word to the family: first the definition of done from the consumers (target proposition, paid boundary, smallest missing statement), then all drafting capacity on that statement.",
+    "paused": [
+     "Root50 drafting (leading-return corollaries brief held; Root50 is one saved parent inside the 17 to 49 band)",
+     "further tail setter words (AfterX case tree not resumed; no AnchorAfter continuation)",
+     "closed-domain mechanism classification (not resumed)",
+     "band and tranche residue"
+    ],
+    "finish_in_flight_only": [
+     "H1 fresh-y V4 pair review (resumed after the limit)",
+     "ZCodeTailKAnchorAfterDec4V3 review (running)"
+    ],
+    "pending_owner_decision": {
+     "cap49_gate": "run it? It is a certifier run, which the standing constraints hold. Source-level chain in historical commit 1be1611b71bd49c03f52ae66d201e9e6aed44ca4: checkRoots 49 42 = true by native_decide implies OutsideBelow17 for the whole 17 to 49 band. No transcript exists in any tree the audit inspected: unverified, not failed. If it passes, the theorem depends on Lean.ofReduceBool, outside the standard three axioms. ARW v3: such a gate is not a substitute for explaining G1 and G2."
+    },
+    "running_after_this_note": [
+     "codex: definition of done for the comparable tail (brief ZCodeBriefCodexComparableTailTarget2026_12_04_v1.txt; fallback rules-audit in progress)"
+    ],
+    "canonical_consumer_facts_2026_12_04": {
+     "terminal_theorem": "Fresh/BandAssembly6.lean:41 lonelyRunnerEight_of_band_tail6 (hBand : BandCertData6) (hTail : TailBelow17) : LonelyRunnerEight",
+     "premises": "BandCertData6 (Fresh/BandCertDataExt.lean:64), OutsideBelow17 (Fresh/FilterAssembly.lean:1094), TailBelow17 (Fresh/FilterAssembly.lean:1102), CascadeLandsBelow17 (Fresh/FilterSkeleton.lean:193)"
+    }
+   }
+  }
+ },
+ "CURRENT_STATE": {
+  "zcode_root_2026_12_04": {
+   "owner_instructions_2026_12_04_1257_aest": {
+    "codex": "use it; its tokens are there to be used (no longer one bounded task at a time)",
+    "commits": "commit as we go at reasonable places; supersedes the handover's no-commits constraint. First: aed2a367 on n8-fresh-2026-11 (2390 files, 61 MB, the whole record under reports/n8_exhaustive_audit_2026_12_01/; excluded by .gitignore there: *.olean, audit.sqlite, sixteen data files over 2 MB). Repeatable: zcode_commit_record_2026_12_04_v1.py stages; git commit by root. No push.",
+    "concentration_question": "owner: wave 1 moved the needle little; too thin? concentrate on one item and resolve it before moving on?",
+    "zcode_root_answer": "yes. Wave 1 was queue hygiene: eleven modules kernel-clean, ten credited and integrated (Common42, Common43), no ARW item resolved. The queue itself was spread: thirteen modules, five strands, and the tail strand opens about as many branches as it settles.",
+    "recommendation": "one item: the comparable tail, the family left after the paid separations g6 >= 7g5 and g5 >= 6g4, which is the content of the tail premise TailBelow17 of lonelyRunnerEight_of_band_tail6 (Fresh/BandAssembly6.lean:41). Unit of work changes from one more setter word to the family: first the definition of done from the consumers (target proposition, paid boundary, smallest missing statement), then all drafting capacity on that statement.",
+    "paused": [
+     "Root50 drafting (leading-return corollaries brief held; Root50 is one saved parent inside the 17 to 49 band)",
+     "further tail setter words (AfterX case tree not resumed; no AnchorAfter continuation)",
+     "closed-domain mechanism classification (not resumed)",
+     "band and tranche residue"
+    ],
+    "finish_in_flight_only": [
+     "H1 fresh-y V4 pair review (resumed after the limit)",
+     "ZCodeTailKAnchorAfterDec4V3 review (running)"
+    ],
+    "pending_owner_decision": {
+     "cap49_gate": "run it? It is a certifier run, which the standing constraints hold. Source-level chain in historical commit 1be1611b71bd49c03f52ae66d201e9e6aed44ca4: checkRoots 49 42 = true by native_decide implies OutsideBelow17 for the whole 17 to 49 band. No transcript exists in any tree the audit inspected: unverified, not failed. If it passes, the theorem depends on Lean.ofReduceBool, outside the standard three axioms. ARW v3: such a gate is not a substitute for explaining G1 and G2."
+    },
+    "running_after_this_note": [
+     "codex: definition of done for the comparable tail (brief ZCodeBriefCodexComparableTailTarget2026_12_04_v1.txt; fallback rules-audit in progress)"
+    ],
+    "canonical_consumer_facts_2026_12_04": {
+     "terminal_theorem": "Fresh/BandAssembly6.lean:41 lonelyRunnerEight_of_band_tail6 (hBand : BandCertData6) (hTail : TailBelow17) : LonelyRunnerEight",
+     "premises": "BandCertData6 (Fresh/BandCertDataExt.lean:64), OutsideBelow17 (Fresh/FilterAssembly.lean:1094), TailBelow17 (Fresh/FilterAssembly.lean:1102), CascadeLandsBelow17 (Fresh/FilterSkeleton.lean:193)"
+    }
+   }
+  }
+ }
+}

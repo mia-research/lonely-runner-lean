@@ -1,0 +1,84 @@
+{
+  "scope": "n=8 Lonely Runner programme: the report-only native mechanism workflow under reports/n8_exhaustive_audit_2026_12_01/ and its native_mechanism_phase_2026_12_02/ directory. Active proof data, the canonical audit manifest and SQLite are outside this scope.",
+  "controller_id": "zcode_root",
+  "controller_epoch": "zcode_root_2026_12_04",
+  "owner_authorization_ref": [
+    "owner message, 2026-12-04 (root session): control handed to ZCode root, allocating work to codex, claude and subagents",
+    "owner message, 2026-12-04 about 12:57 AEST: codex released; commit as we go; concentrate on one item (CURRENT_STATE.zcode_root_2026_12_04.owner_instructions_2026_12_04_1257_aest)",
+    "owner message, 2026-12-04 after 13:18 AEST: no stationary runner; no references to proofs known not to extend to 8 runners (contract v2 rules 9 and 13)"
+  ],
+  "execution_provider": "ZCode root session. Workers: ZCode Agent subagents, codex exec, claude -p. The root is the only Lean checker, promoter and publisher.",
+  "execution_handle": "ZCode session sess_72321b82-ec74-4ae8-a910-290085ae2cca",
+  "mode": "active; the concentration item only (the comparable tail). Other strands are paused and do not refill without owner direction.",
+  "wakeup_mechanism": "Background-task completion notifications in the ZCode root session (subagents, codex exec, claude -p). No scheduler and no periodic automation. Last receipt: codex exec codex_tail_target_v1, rc 0, 2026-12-04T03:20:39Z.",
+  "last_runtime_observation": "2026-12-04T03:31Z: IntegratedNativeResultsV44 kernel check PASS (ZCODE_ROOT_CHECK_COMMON44_w1.json); H1 V4 pair review returned APPROVE-EXACT-SCOPE.",
+  "frontier": {
+    "common_import": "IntegratedNativeResultsV44",
+    "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV44.check_v1.json",
+    "verification_record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V44_VERIFICATION_2026_12_04_v1.json",
+    "modules": [
+      "TailFreshOutsiderYClearMActiveNDec4V4",
+      "TailFreshOutsiderYClearMActiveNRawJoinDec4V4",
+      "ZCodeTailKAnchorAfterDec4V3"
+    ],
+    "goal_complete": false,
+    "G1_G2": "G1 and G2 are both open globally"
+  },
+  "active_item": {
+    "item": "Comparable tail: the content of TailBelow17 after the paid separations. The one item the owner asked to concentrate on.",
+    "step_1_definition_of_done": {
+      "worker": "codex",
+      "note": "native_mechanism_phase_2026_12_02/zcode_scratch_codex_tail_2026_12_04/ZCodeComparableTailTarget2026_12_04_v1.md",
+      "note_sha256": "e06b3cbace578043559095f38d579376011b03ddc1d073f43fa3a55efea91731",
+      "state": "delivered; in the worker's scratch directory, not promoted; read by root in full",
+      "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
+    },
+    "next": "Promote the note verbatim with a root fence note (contract v2 rules 9 and 13). Targets 1 and 2 of the note (assembly consequences) go to codex under contract v2. Target 3, S_iso, has no statement; nothing launches on it until one exists.",
+    "state": "step 1 delivered; nothing launched"
+  },
+  "running_run_ids": [],
+  "ready_packet_ids": [
+    "codex: comparable tail targets 1 and 2 (brief to write under contract v2)",
+    "W05 verdict evaluator with offline fixtures (to delegate)"
+  ],
+  "paused": [
+    "Root50 leading-return corollaries (brief audited, held)",
+    "AfterX case tree (subagent stopped at the usage limit; not resumed)",
+    "closed-domain mechanism classification (not resumed)",
+    "band and tranche residue (other sessions' pipelines)"
+  ],
+  "review_gate_ids": [
+    "OWED: Claude rules-auditor re-check of owner reports v5, v6, v7 and of the briefs ClaudeAfterXCaseTree v2 and CodexComparableTailTarget v2, which the substitute auditor checked while Claude was at its limit",
+    "owner report v8: gate status is in the .RULES_AUDIT.txt file beside the report"
+  ],
+  "owner_decisions_pending": [
+    "cap-49 gate: whether to run checkRoots 49 42 = true by native_decide (a certifier run; the theorem would depend on Lean.ofReduceBool)",
+    "scope of contract v2 rule 13: whether lower-order reductions are out even inside the separated regimes"
+  ],
+  "worker_availability": {
+    "claude": "5-hour limit at about 11:12 AEST. The reset time, 13:30 AEST, has passed; availability not yet observed at publication.",
+    "codex": "available; the owner released the bound on 2026-12-04. One run completed at 13:20 AEST (codex_tail_target_v1, rc 0).",
+    "zcode_subagents": "available; at most three heavy subagents at a time"
+  },
+  "historical_controllers": [
+    {
+      "controller": "codex_root (Codex Goal, CASCADE_GOAL_DRAFT_v2)",
+      "state": "paused; wound down 2026-12-04. Its record: COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt and the historical_runs blocks of the two ledgers. Not actionable."
+    }
+  ],
+  "generation": 2,
+  "published_at_utc": "2026-12-04T03:37:51.864388+00:00",
+  "published_by_tag": "refusal_fixture",
+  "generation_history": [
+    {
+      "generation": 1,
+      "at_utc": "2026-12-04T03:36:27.532362+00:00",
+      "tag": "common44_w01"
+    },
+    {
+      "generation": 2,
+      "at_utc": "2026-12-04T03:37:51.864388+00:00",
+      "tag": "refusal_fixture"
+    }
+  ]
+}

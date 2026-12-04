@@ -1,0 +1,34 @@
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.
+BRIEF — codex — tooling: a verdict evaluator with offline fixtures, a read-only replay, and fixture runs for the root's consistency check — 2026-12-04 v1
+
+First read in full: D/ZCodeWorkerContract2026_12_04_v2.txt. Paths are relative to /Users/trentpalelei/Desktop/Math Ex. D = reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02. R = reports/n8_exhaustive_audit_2026_12_01.
+This is a tooling task. It contains no mathematics and no Lean proof content. Contract rules 3 and 4 hold: no lean, lake, checker script or language server; no generator or certifier run; nothing written outside your task directory.
+
+Your task directory, which you create: D/zcode_scratch_codex_tools_2026_12_04/
+
+DELIVERABLE 1 — a verdict evaluator: D/zcode_scratch_codex_tools_2026_12_04/zcode_verdict_eval_2026_12_04_v1.py
+Input for one module: its existing check record <module>.check_v1.json, its log <module>.check_v1.log, its source <module>.lean, and an explicit expected-declaration manifest of fully qualified names.
+Reference reading before you write it:
+- R/zcode_check_modules_2026_12_04_v1.py, the root's runner. DECL_RE is at line 22; lines 64 to 66 compare declaration names by short name.
+- R/ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v1.json and R/ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v2.json. In v1 multi-line axiom strings were not split on commas, so passing modules were labelled FAIL and their dependents were skipped. v2 corrected it.
+- D/check_native_module_v1.py, the canonical checker that writes the records.
+The evaluator returns exactly one of three verdicts: PASS; FAIL, with reasons; EVALUATOR_ERROR, when it could not evaluate. EVALUATOR_ERROR never counts as PASS or as FAIL, and the compiler outcome is reported separately from the evaluator's own failure.
+FAIL when any of these holds: nonzero exit code; a printed axiom outside {propext, Classical.choice, Quot.sound}; sorryAx anywhere in the log; an expected declaration with no print line; a printed name that is not in the manifest; source on disk with a hash different from the record's source_sha256; output or log hash different from the record; timeout; missing log.
+It parses the one-line print `[propext, Classical.choice, Quot.sound]`, the multi-line print, and the axiom-free form `<name> does not depend on any axioms`. It compares fully qualified names. An expected declaration may be marked private in the manifest; a private name cannot be checked from another file, and the evaluator says so instead of guessing.
+The evaluator reads. It never writes outside your task directory.
+
+DELIVERABLE 2 — offline fixtures, in the task directory
+Synthetic records, logs and sources, each with its expected verdict in a JSON manifest, and a runner script that runs the evaluator on each and compares. Cases: a one-line print; a multi-line print; an axiom-free print; a private declaration; the same short name declared in two namespaces with only one printed; a missing print; a timeout; a nonstandard axiom, twice (sorryAx and one other); a source changed after its check; a nonzero exit with no error line in the log; a malformed record. Save the runner's output.
+
+DELIVERABLE 3 — a read-only replay over the real records
+Run the evaluator on every *.check_v1.json in D, with its log and source on disk, taking the expected declarations from the source text (every theorem and lemma declaration, private ones marked). Output a table: module, evaluator verdict, the root runner's recorded status where one exists (R/ZCODE_ROOT_CHECK_*.json), and every disagreement with its reason. Read-only on D and R.
+
+DELIVERABLE 4 — fixture runs for the root's consistency check
+Tool: R/zcode_consistency_check_2026_12_04_v2.py. Its option is --overlay NAME=PATH, with NAME one of ZCODE_CURRENT_RUN, ACTIVE_WORKFLOW, CURRENT_STATE, and PATH NONE meaning the file is absent. Pass each overlay as its own argument. The file R/zcode_runs/consistency_check_fixtures_2026_12_04_v1.txt records the root's own attempt, which passed the overlays as one string so that they did not run; it is not a result.
+Cases, with the expected outcome of each:
+ A. ACTIVE_WORKFLOW=R/ACTIVE_WORKFLOW_BEFORE_ZCODE_common44_w01_2026_12_04.json, CURRENT_STATE=R/CURRENT_STATE_BEFORE_ZCODE_common44_w01_2026_12_04.json, ZCODE_CURRENT_RUN=NONE. Expected: exit 1, reason "no authoritative run record".
+ B. ACTIVE_WORKFLOW=R/ACTIVE_WORKFLOW_BEFORE_ZCODE_common44_w01_fix_2026_12_04.json, CURRENT_STATE=R/CURRENT_STATE_BEFORE_ZCODE_refusal_fixture_2026_12_04.json, ZCODE_CURRENT_RUN=R/ZCODE_CURRENT_RUN_BEFORE_ZCODE_refusal_fixture_2026_12_04.json. Expected: exit 1, failed checks including winddown_block_scoped and no_misspelled_winddown_key.
+ C. No overlay. Expected: exit 0.
+Do not run any zcode_ledger_update_* script. Those publish to live files.
+
+FINAL: the file list; the fixture tables for deliverables 2 and 4, expected against actual; the disagreement table for deliverable 3. Mark anything not delivered PARTIAL and name what is missing (contract rule 10). Where a tool behaves differently from what you expected, report what it did and what you expected (contract rule 12).

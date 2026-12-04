@@ -1,0 +1,54 @@
+{
+ "consistent": true,
+ "generation": 3,
+ "failed_checks": [],
+ "checks": {
+  "one_active_controller": {
+   "ok": true,
+   "seen": {
+    "run_record": "zcode_root",
+    "active_workflow": "zcode_root",
+    "current_state": "zcode_root"
+   }
+  },
+  "one_accepted_frontier": {
+   "ok": true,
+   "frontier": {
+    "run_record": "IntegratedNativeResultsV44",
+    "current_state.native_mechanism_phase": "IntegratedNativeResultsV44",
+    "current_state.zcode_root": "IntegratedNativeResultsV44",
+    "active_workflow.zcode_root": "IntegratedNativeResultsV44"
+   },
+   "statuses": {
+    "active_workflow": "active_zcode_root_common44_integrated",
+    "current_state": "active_zcode_root_common44_integrated"
+   },
+   "status_tag_expected": "common44"
+  },
+  "no_live_wait_instruction": {
+   "ok": true,
+   "stale_phrases": {}
+  },
+  "winddown_block_scoped": {
+   "ok": true,
+   "applies_to": "the Codex-rooted controller, wound down on 2026-12-04",
+   "superseded_for_new_work_by": "zcode_root"
+  },
+  "no_misspelled_winddown_key": {
+   "ok": true,
+   "keys": []
+  },
+  "no_obsolete_actionable_task": {
+   "ok": true,
+   "suspended_queue_length": 0,
+   "rows_with_obsolete_status": []
+  },
+  "ledgers_point_at_run_record": {
+   "ok": true,
+   "pointers": {
+    "active_workflow": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json",
+    "current_state": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json"
+   }
+  }
+ }
+}

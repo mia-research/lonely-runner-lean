@@ -1,0 +1,6 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 7 | "for every arrangement, subject and d_min, if some disparity exceeds 49·d_min, the cascade from 1/(8·d_min) stabilizes at a lonely instant in the first two windows" | This is an existence statement adopted as the target ("definition of done"). It rests on a cap (49·d_min) and a window bound ("first two windows"), and carries no [PROVISIONAL: covering] or [PROVISIONAL: counting tool] tag at the step.
+
+Existence step named: none (the tail proposition and `S_iso` are existence statements, and neither names a step of the displacement frame in rules 1-4)

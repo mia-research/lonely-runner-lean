@@ -1,0 +1,114 @@
+{
+ "record": "INTEGRATED_NATIVE_RESULTS_V44_VERIFICATION_2026_12_04_v1",
+ "created_utc": "2026-12-04T03:36:04.644915+00:00",
+ "controller": "zcode_root",
+ "common_import": "IntegratedNativeResultsV44",
+ "imports": "IntegratedNativeResultsV43 plus the three modules below. The closure grows from 158 to 162 entries: the three modules and this file. No other new dependency; every dependency is inside Common43's reviewed closure.",
+ "check": {
+  "exit_code": 0,
+  "axiom_prints": 19,
+  "axioms_within_standard": true,
+  "source_sha256": "27ceb3e62f793843f119ace91f5b9741d8195798b58e8c7c69b82251d5527552",
+  "check_record_sha256": "28c8da8771eaf30981ff70591a3481c9b2e4d49fd571bbc2f021cb086f0050a1",
+  "runner_record": "ZCODE_ROOT_CHECK_COMMON44_w1.json"
+ },
+ "modules": [
+  {
+   "module": "TailFreshOutsiderYClearMActiveNDec4V4",
+   "source_sha256": "25303446b84d6669bc0ce32f747e42ccfec8583c5d809963921b776d4cf29dd7",
+   "build": {
+    "status": "checked",
+    "exit_code": 0,
+    "check_record": "TailFreshOutsiderYClearMActiveNDec4V4.check_v1.json",
+    "check_record_sha256": "b510a65cf0ce35106c24e85aeaccb6796c9709ac05e8467310637f24e2b8a7ce",
+    "axiom_prints": 6,
+    "source_matches_disk": true
+   },
+   "correctness_review": {
+    "file": "ZCodeReviewH1FreshYPairV4_2026_12_04_v1.md",
+    "sha256": "577fbbdfcc297750bf06c7baa913ff56a7295841bbb27f4190780f5673f610c4",
+    "verdict": "APPROVE-EXACT-SCOPE"
+   },
+   "frame_review": {
+    "file": "ZCodeReviewH1FreshYPairV4_2026_12_04_v1.md",
+    "sha256": "577fbbdfcc297750bf06c7baa913ff56a7295841bbb27f4190780f5673f610c4",
+    "verdict": "APPROVE-EXACT-SCOPE",
+    "note": "one review file covers correctness and framework frame"
+   },
+   "integration": "IntegratedNativeResultsV44",
+   "root_confirmed_notes": [
+    "F3 (MINOR, confirmed by root from the check log): hmMN, hyclearM, hmNP at lines 86-88 are premises the proof does not use (warnings 86:30, 87:5, 88:30). Over-hypothesization; no unsoundness."
+   ]
+  },
+  {
+   "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V4",
+   "source_sha256": "7ebca84ef44f7a51e3f369549ba7d7f5b83824462a3c5ee5e7a4371be431ae9e",
+   "build": {
+    "status": "checked",
+    "exit_code": 0,
+    "check_record": "TailFreshOutsiderYClearMActiveNRawJoinDec4V4.check_v1.json",
+    "check_record_sha256": "19d9b0b9c4067376511de0285f3ecfc0d623622947509950d61c3d0dd16a82c0",
+    "axiom_prints": 3,
+    "source_matches_disk": true
+   },
+   "correctness_review": {
+    "file": "ZCodeReviewH1FreshYPairV4_2026_12_04_v1.md",
+    "sha256": "577fbbdfcc297750bf06c7baa913ff56a7295841bbb27f4190780f5673f610c4",
+    "verdict": "APPROVE-EXACT-SCOPE"
+   },
+   "frame_review": {
+    "file": "ZCodeReviewH1FreshYPairV4_2026_12_04_v1.md",
+    "sha256": "577fbbdfcc297750bf06c7baa913ff56a7295841bbb27f4190780f5673f610c4",
+    "verdict": "APPROVE-EXACT-SCOPE",
+    "note": "one review file covers correctness and framework frame"
+   },
+   "integration": "IntegratedNativeResultsV44",
+   "root_confirmed_notes": [
+    "F2 (MINOR, record-only, confirmed by root): the record's linter list names qM/hqMb; the join log's eight unused-variable warnings are on hmK, hcK, hfK, hfc, hcx, hxb', hHlo, hHhi.",
+    "F1 (MINOR, record-only, confirmed by root): H1FreshYPairRepairDec4V4Record.json:31 cites the endpoint statement at V4 lines 74-96; it is at line 72 in both V3 and V4."
+   ]
+  },
+  {
+   "module": "ZCodeTailKAnchorAfterDec4V3",
+   "source_sha256": "f809911f4190a100a41788e6352be130f5c0e1dd77539c37d3eab71926a34f62",
+   "build": {
+    "status": "checked",
+    "exit_code": 0,
+    "check_record": "ZCodeTailKAnchorAfterDec4V3.check_v1.json",
+    "check_record_sha256": "514a5820bb61e6e73d5991ce9ee2ba48998e1c4cdd7b90533a6bd41b6066c5e5",
+    "axiom_prints": 18,
+    "source_matches_disk": true
+   },
+   "correctness_review": {
+    "file": "ZCodeReviewAnchorAfterV3_2026_12_04_v1.md",
+    "sha256": "6ef5ad9fa02f4e7053fb5c91862a6429e2ac03a3d09f74cae42678bfd4b7bcde",
+    "verdict": "APPROVE-EXACT-SCOPE"
+   },
+   "frame_review": {
+    "file": "ZCodeReviewAnchorAfterV3_2026_12_04_v1.md",
+    "sha256": "6ef5ad9fa02f4e7053fb5c91862a6429e2ac03a3d09f74cae42678bfd4b7bcde",
+    "verdict": "APPROVE-EXACT-SCOPE",
+    "note": "one review file covers correctness and framework frame"
+   },
+   "integration": "IntegratedNativeResultsV44",
+   "root_confirmed_notes": [
+    "1 MINOR (confirmed by root on 2026-12-04 before this record): the header says the mechanism re-fires verbatim where only returned_second_excludes_first is applied unchanged.",
+    "Root fix over the worker's V2: one line, hlo3 : (9 : \u211d) / 8 \u2264 V2, because the private lemma requires 9/8 \u2264 P (ZCodeTailKAnchorAfterDec4V3RootFix.json)."
+   ]
+  }
+ ],
+ "closure_marker_search": {
+  "owner_steering": "no stationary runner; no proofs from fewer runners (contract v2 rules 9, 13)",
+  "files": "163: the 160 report modules of the Common44 closure including this file, and Fresh/Framework.lean, Fresh/Cascade.lean, Fresh/Localisation.lean",
+  "families": [
+   "stationary or zero speed",
+   "appendPair, clear_seven, clear_six, NativeOrders",
+   "GlobalScaleSeparation, ClearAnyTime, clearAnyTime, TailDispatch, closeResidue, NStarK",
+   "literature templates"
+  ],
+  "hits": "5, all in the first family: four state the prohibition; the fifth is the AnchorAfter V3 header saying reader 1 is a normalized disparity, not a stationary physical runner. 0 in the other three families.",
+  "limit": "lexical search for names; it does not read a proof for an idea carried over without its name. The independent frame reviews are the check on that."
+ },
+ "scope": "Coexistence of scoped results at their recorded premises. Not an unconditional universal assembly. G1 and G2 remain open.",
+ "not_yet_integrated": []
+}

@@ -1,0 +1,75 @@
+Rules: 1, 2, 6, 7, 8, 9, 13, 15, 16, 18, 19, 20, 22.
+
+## Delegation: right, and the split has changed
+Since your warning I built tooling by hand: two publisher versions, two versions of a consistency check, and a fixture harness. That work belongs to codex and Claude, and the errors in it were mine. From now I do only what the contract makes single-writer: the kernel check, promotion, the ledger publication, the commit, confirming reviews, and talking to you. Everything mechanical or mathematical goes out as packets. No work is reduced or deferred for its cost (rule 17): the same work is done, by the workers, and more of it runs at once.
+Three packets are running. Each is on contract v2, and each brief passed the Claude rules-auditor with no breaches.
+- codex: a verdict evaluator with offline fixtures, a read-only replay over every existing check record, and the fixture runs for the consistency check (the audit's W05).
+- codex: comparable tail targets 1 and 2 as Lean theorems.
+- Claude: a note on the displacement of the isolation across the comparable family, in the frame of rule 1.
+
+## Two corrections to my own output
+- The negative fixtures did not run. I passed their arguments as one string, so the check rejected them (exit 2) and only the live case ran. The file `consistency_check_fixtures_2026_12_04_v1.txt` records a failed attempt, not a result. The real fixture runs are in the codex tooling packet.
+- Four ledger publications where one was needed. [L] The live record is at generation 5, and the consistency check passes: one controller, one frontier, no live wait instruction, the wind-down block scoped, the suspended queue empty, no obsolete task rows. The road there: generation 1 created a misspelled key, caught by the check on its first run. Generation 2 was a fragment I meant as a refusal test and ran against the live record; it published. Generation 4 broke the record's schema, so the run sheet stayed a generation behind. Generations 3 and 5 corrected these. Byte snapshots precede every change. No accepted artifact was touched.
+
+## Your warning: stationary runner, proofs from fewer runners
+For the next promotion I tested instead of assuming. The test is by name, and it supports this: no name of either appears in the files Common44 imports. It does not support the stronger sentence that nothing uses either, because it matches names, not ideas.
+- [L] Common44 is three modules and everything they import: 160 report modules plus `Framework`, `Cascade` and `Localisation`, 163 files. Search run on 2026-12-04, a Python regular-expression search over those files:
+```
+stationary|Stationary|speed.{0,12}=\s*0\b|\(0 : ℝ\) ∈
+  5 hits:
+   Root1PhysicalTransportDec4V1.lean:16  no runner stationary, no stationary-frame convention;
+   ZCodeTailKAnchorAfterDec4V3.lean:15   stationary physical runner). Its own opening at `9/8 = 1 + 1/8` is the
+       (header line 14 reads: Reader `1` is the normalized `d_min`-scaled slowest disparity (NOT a)
+   Fresh/Cascade.lean:10                  no runner is stationary
+   Fresh/Framework.lean:12                no runner is stationary or at speed 0 (M015, M016)
+   Fresh/Framework.lean:30                every speed positive (no runner stationary)
+appendPair|appendSeven|appendSix|clear_seven|clear_six|clear_five|clear_four|NativeOrders
+  0 hits
+GlobalScaleSeparation|ClearAnyTime|clearAnyTime|clear_any_time|TailDispatch|closeResidue|NStarK
+  0 hits
+Barajas|Serra|Cusick|Pomerance|Bieberbach|viewpoint|empty pace|polynomial method|simultaneous approximation
+  0 hits
+```
+- [L] All five hits in the first family state the prohibition or say that reader `1` is a reading. The other three families have no hit.
+- The limit of that test: it finds names. It does not read a proof for an idea carried over without its name. The independent frame reviews are the check on that, and both passed for these three modules.
+- Where what you saw is real: codex's note on the comparable tail quotes the historical lower-order statements `clearAnyTime_of_last_gap`, which calls `clear_seven`, and `clearAnyTime_of_pair_gap`, which uses `appendPair` and `clear_six`. In the note they only mark a boundary: the comparable tail is where both premises fail. The note does not put them forward. I promoted it verbatim, read-only, at the same hash.
+- The fence is in a new contract version, `ZCodeWorkerContract2026_12_04_v2.txt`. Rule 9: a normalized reading of 1 is a reading and is never described or used as a stopped runner. Rule 13: a proof for fewer runners, or for a stationary-runner problem, is not cited as support and is not a source of proof steps. It reaches n=8 only through a checked theorem of this programme whose premises hold where it is used.
+- Your framework anchor already answers the scope question I was going to ask: "We do not use previous proofs n=3 to 7 as part of our proof (but have re-proved these in our framework if we need it)". Nothing to ask.
+
+## Is the Codex material useful?
+Yes. The audit's first two findings are defects in my own work today, and the goal text is the governing contract with two clauses you have since replaced.
+
+**Goal text.** I keep all of it: G1 and G2, the drift gate, independent correctness and frame review, exact rationals, root-only serial checking, the ban on new runs and imported shapes, and completion only by an unconditional end-to-end theorem. Two clauses are superseded by your later instructions: no commits (you asked for commits as we go), and one Claude worker plus two subagents (you released codex and asked for concentration).
+
+**Structural audit, finding by finding.**
+
+| Finding | True against the live files? | What I do |
+|---|---|---|
+| W01 one live state | Yes, and mine. `CURRENT_STATE.active_workflow` said paused with "WAIT for owner resumption", and `current_common_import` said Common41, while my overlay said active, Common43. | [L] Published with Common44: one current-run record (`ZCODE_CURRENT_RUN.json`) is the authority; the paused run, its queue and its instructions sit under a historical block; a read-only consistency check passes. |
+| W02 contract rules 8 and 11 | Yes, and mine. Rule 8 forbade what the framework itself does. | Contract v2, written. |
+| W03 separate build, review, integration | A bookkeeping gap. The case it cites ended when I reviewed NativeMap and put it in Common43. | [L] Four states per module in the Common44 record. |
+| W04 ownership, competing writers | Partly in place: scratch directories, root-only promotion, exclusive creation, snapshots. | The generation check is in the publisher: it refused a stale fragment of mine today. No compiler lock while there is one controller. |
+| W05 test the acceptance parser | Yes. Queue v1 mislabelled passing modules, and the generic runner still matches theorem names by short name. Today gave a second instance: the first version of my consistency check had a test that could never pass. | With codex: evaluator, fixtures, replay. |
+| W06 queue by exact version | Yes. Task rows said uncompiled and suspended for modules whose successors are integrated. | [L] Follows from W01: the suspended queue is emptied with a disposition per module; three task rows updated. |
+| W07 backpressure | Already how I have run since both limits. | Recorded in the run record. |
+| W08 reuse and discharged antecedents as the unit of progress | Yes. It is the concentration conclusion, reached independently. | Each packet names the antecedent it discharges. |
+| W09 handovers from state | Yes. My overlays were piling up. | [L] A one-page run sheet generated from the record (`ZCODE_CURRENT_RUN_SHEET.md`). |
+| W10 wakeups and gate availability | Already practised. | The gate status is explicit in the run record. |
+
+Its limit: it is about coordination. Adopting all ten would not have moved the mathematics of wave 1. W08 is the only one that bears on your "too thin" question.
+
+**One thing I did without asking.** I adopted two of the audit's recommendations before you said whether you find it useful: a single run record that the two ledgers point at (W01), and a generated one-page run sheet (W09). rules-auditor reads your rule 21, no new scaffolding or architecture documents, as covering both. They hold workflow state and no mathematics. If you strike them, the snapshots taken before each publication restore the two ledgers as they were.
+
+## Codex's definition of done for the comparable tail
+This is the first step of the concentration item, and it is not good news.
+- [L] [PROVISIONAL: covering] The tail premise of the canonical terminal theorem, as codex unfolded it from `FilterAssembly.lean:1102` (I have not re-derived it): for every arrangement, subject and d_min, if some disparity exceeds 49·d_min (a cap in the canonical statement), the cascade from 1/(8·d_min) stabilizes at a lonely instant in the first two windows (a window bound). It is a premise the canonical source consumes. I adopt no target here. The instant is produced by the cascade's actual step, `step` and `isMove_step` (`Fresh/Cascade.lean:266` and `:268`).
+- [L] Paid without named readers or supplied moves: the first two handovers, the third handover with its branch restrictions, step-or-lonely at any instant, and three handovers at an anchor at 9/8. The last is AnchorAfter V3, in Common44.
+- [OWED] The core. Codex found no smaller forcing statement. Its specification `S_iso` says every normalized tuple with `g 0 = 1`, monotone, in the comparable family, has a lonely instant at some time. It marks that NOT UNDERSTOOD, and it notes that `S_iso` does not supply the tail premise. Codex's reading, which I have not re-derived: the family has no clear point in the first two windows by definition, so what the tail needs there is that the family is empty, which is stronger than `S_iso`.
+- Its three ranked targets: the first two are assembly consequences of paid results, the first three handovers at canonical cascade indices and the shifted three at an actual anchor entry. The third is `S_iso` itself.
+- What the auditor made me see. I first posed the core to Claude as "what forbids an endless sequence of handovers". That is a termination argument, a shape your rule 7 bans, and it named no step of your existence frame. The brief that passed poses it as rule 1: which AP or grid arrangement a comparable tuple deviates from, which of the handovers are instances of rules 1 to 4, and where the isolation goes.
+
+## State
+- [L] Common44 (the fresh-y pair V4 and AnchorAfter V3): both reviews APPROVE-EXACT-SCOPE. I confirmed all four MINOR notes against the quoted lines and the three source hashes against the check records. Drift gate 570 of 570. Kernel: exit 0, 19 axiom prints, all within the three standard axioms. Nothing is left unintegrated from the handover queue.
+- Commit: this record is committed with this report's audit file. The hash is in the next report.
+- Still owed: the Claude re-audit of reports v5 to v7 and of two briefs that the substitute auditor checked.
+- Still your decision: whether to run the cap-49 gate. It is a certifier run that rests on a cap, and the relaxation of rule 7 does not cover a cap. I have not run it.

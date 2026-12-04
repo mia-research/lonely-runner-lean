@@ -1,0 +1,4 @@
+RULES AUDIT
+First line present: yes
+Breaches: NONE
+Existence step named: rule 1 (isolation proved at the AP/grid; the deviation displaces it; the brief asks the worker to show that displacement is forced), with rules 2 to 4 named as its structure (the two neighbours bind; frozen runners keep their point; two runners never share a speed).

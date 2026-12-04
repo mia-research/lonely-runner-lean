@@ -1,0 +1,157 @@
+{
+  "source_census_differences": [],
+  "cli_fixtures": [
+    {
+      "case": "one_line",
+      "expected_verdict": "PASS",
+      "actual_verdict": "PASS",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stderr": ""
+    },
+    {
+      "case": "multi_line",
+      "expected_verdict": "PASS",
+      "actual_verdict": "PASS",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stderr": ""
+    },
+    {
+      "case": "axiom_free",
+      "expected_verdict": "PASS",
+      "actual_verdict": "PASS",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stderr": ""
+    },
+    {
+      "case": "private_same_file",
+      "expected_verdict": "PASS",
+      "actual_verdict": "PASS",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stderr": ""
+    },
+    {
+      "case": "private_external",
+      "expected_verdict": "EVALUATOR_ERROR",
+      "actual_verdict": "EVALUATOR_ERROR",
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "stderr": ""
+    },
+    {
+      "case": "namespace_collision",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "stderr": ""
+    },
+    {
+      "case": "missing_print",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "stderr": ""
+    },
+    {
+      "case": "timeout",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "stderr": ""
+    },
+    {
+      "case": "sorry_ax",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "stderr": ""
+    },
+    {
+      "case": "other_axiom",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "stderr": ""
+    },
+    {
+      "case": "source_changed",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "stderr": ""
+    },
+    {
+      "case": "nonzero_without_error",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "stderr": ""
+    },
+    {
+      "case": "malformed_record",
+      "expected_verdict": "EVALUATOR_ERROR",
+      "actual_verdict": "EVALUATOR_ERROR",
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "stderr": ""
+    },
+    {
+      "case": "unexpected_print",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "stderr": ""
+    },
+    {
+      "case": "log_changed",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "stderr": ""
+    },
+    {
+      "case": "output_changed",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "stderr": ""
+    },
+    {
+      "case": "missing_log",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "stderr": ""
+    },
+    {
+      "case": "truncated_print",
+      "expected_verdict": "EVALUATOR_ERROR",
+      "actual_verdict": "EVALUATOR_ERROR",
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "stderr": ""
+    },
+    {
+      "case": "sorry_in_diagnostic",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "stderr": ""
+    }
+  ]
+}

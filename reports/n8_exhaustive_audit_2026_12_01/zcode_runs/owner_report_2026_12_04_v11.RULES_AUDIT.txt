@@ -1,0 +1,7 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 21 | "I adopted two of the audit's recommendations before you said whether you find it useful: a single run record that the two ledgers point at (W01), and a generated one-page run sheet (W09)." | No new proof-scaffolding or architecture documents
+- Rule 21 | "[L] A one-page run sheet generated from the record (`ZCODE_CURRENT_RUN_SHEET.md`)." | No new proof-scaffolding or architecture documents
+
+Existence step named: n/a (no existence claim)

@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-04T03:00:07.395004+00:00",
+  "updated_at_utc": "2026-12-04T03:48:47.759339+00:00",
   "objective": "Advance n8 Actual Remaining Work toward unconditional physical Lean proof through owner AP/grid/native cascade framework",
   "post_compaction_review_2026_12_02": {
     "read_in_full": [
@@ -22,7 +22,7 @@
     "rules_review": "/root/h1_handover_mechanism approved the synthesis with scoped h1 and 25\u201329 wording.",
     "historical_status_boundaries_at_review": "Latest h1 v2 is an exact scoped landing derivation, not Lean acceptance or universal closure. The 25\u201329 parent report is partial; its claimed terminal tied-setter branch was flagged for an infeasibility correction. Existing audit jobs continue."
   },
-  "status": "active_zcode_root_common43_integrated",
+  "status": "active_zcode_root_common44_integrated",
   "native_mechanism_phase": {
     "client_date": "2026-12-02",
     "directory": "native_mechanism_phase_2026_12_02",
@@ -189,7 +189,8 @@
       "2": "Whole closed Root2Domain native CascadeFixes plus explicit physical normalization/rescaling and all7 saved residual cells; Common35 verified, universal membership remains separate.",
       "1": "Whole closed Root1Domain plus all6 saved residual cells and explicit physical consumer; Commons26-28. Universal membership remains separate."
     },
-    "current_common_import": "IntegratedNativeResultsV41.check_v1.json"
+    "current_common_import": "IntegratedNativeResultsV44.check_v1.json",
+    "live_state_authority": "ZCODE_CURRENT_RUN.json. The other fields of this object are the Codex-rooted controller's record at wind-down."
   },
   "controlling_scope": [
     "CASCADE_GOAL_DRAFT_v2.txt (activated)",
@@ -563,18 +564,15 @@
     }
   },
   "active_workflow": {
-    "ledger": "reports/n8_exhaustive_audit_2026_12_01/ACTIVE_WORKFLOW.json",
-    "mode": "active_chat",
-    "controller": "root",
-    "status": "drained_no_refill_user_requested_pause",
-    "protocol": "Research\u2192independentreview\u2192rootserialcheck\u2192integration\u2192individualrefill; unknowns remainexplicit; no schedule",
-    "active_tasks": [],
-    "continuation": "Disabled by owner wind-down instruction; no automatic slot refill until owner resumes.",
-    "goal_draft": "reports/n8_exhaustive_audit_2026_12_01/CASCADE_GOAL_DRAFT_v2.txt",
-    "framework_anchor": "reports/n8_exhaustive_audit_2026_12_01/OWNER_FRAMEWORK_ANCHOR_v1.txt",
-    "drift_control": "Mandatory per-task and post-compaction native-cascade frame gate with independent review; no imported density/global coverage/caps as proof shape.",
-    "goal_status": "paused",
-    "latest_handoff": "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt"
+    "authority": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json",
+    "controller": "zcode_root",
+    "controller_epoch": "zcode_root_2026_12_04",
+    "status": "active",
+    "mode": "active; the concentration item only (the comparable tail). Other strands are paused and do not refill without owner direction.",
+    "protocol": "Research, independent correctness and frame review, root serial check, integration, ledger. Unknowns stay explicit. No schedule.",
+    "active_item": "Comparable tail: the content of TailBelow17 after the paid separations. The one item the owner asked to concentrate on.",
+    "wakeups": "Background-task completion notifications in the ZCode root session (subagents, codex exec, claude -p). No scheduler and no periodic automation. Last receipt: codex exec codex_tail_target_v1, rc 0, 2026-12-04T03:20:39Z.",
+    "previous_controller_record": "historical_runs.codex_goal_winddown_2026_12_04"
   },
   "rolling_cell0_2026_12_03": {
     "status": "accepted reviewed integrated",
@@ -1211,7 +1209,10 @@
         "axiom_print_count": null
       }
     },
-    "goal_status": "paused"
+    "goal_status": "paused",
+    "applies_to": "the Codex-rooted controller, wound down on 2026-12-04",
+    "superseded_for_new_work_by": "zcode_root",
+    "pending_statuses_superseded_by": "CURRENT_STATE.zcode_root_2026_12_04.resume_queue_status"
   },
   "conversation_completeness_review": {
     "report": "reports/n8_exhaustive_audit_2026_12_01/CONVERSATION_COMPLETENESS_REVIEW_2026_12_04_v1.txt",
@@ -1223,7 +1224,7 @@
     "handover": "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt",
     "owner_instruction_2026_12_04": "Owner wound down the Codex-rooted workflow (near its token limit) and handed control to ZCode root, allocating work to codex, claude and subagents.",
     "frontier": {
-      "last_integrated_common_import": "IntegratedNativeResultsV43",
+      "last_integrated_common_import": "IntegratedNativeResultsV44",
       "goal_complete": false,
       "G1_G2": "both open globally"
     },
@@ -1301,26 +1302,26 @@
       {
         "module": "TailFreshOutsiderYClearMActiveNDec4V3",
         "status": "FAILED (retained)",
-        "next": "superseded",
-        "integration": "\u2014"
+        "next": "superseded; its successor is INTEGRATED in IntegratedNativeResultsV44 (review APPROVE-EXACT-SCOPE; notes confirmed by root)",
+        "integration": "accepted scoped result, at the module's recorded premises"
       },
       {
         "module": "TailFreshOutsiderYClearMActiveNDec4V4",
         "status": "Claude repair; checked exit 0, 6 axiom prints",
-        "next": "review running",
-        "integration": "not integrated"
+        "next": "INTEGRATED in IntegratedNativeResultsV44 as TailFreshOutsiderYClearMActiveNDec4V4 (review APPROVE-EXACT-SCOPE; notes confirmed by root)",
+        "integration": "accepted scoped result, at the module's recorded premises"
       },
       {
         "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V3",
         "status": "never checked",
-        "next": "superseded",
-        "integration": "\u2014"
+        "next": "superseded; its successor is INTEGRATED in IntegratedNativeResultsV44 (review APPROVE-EXACT-SCOPE; notes confirmed by root)",
+        "integration": "accepted scoped result, at the module's recorded premises"
       },
       {
         "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V4",
         "status": "Claude rebase (also rebinds the N-step selector witness); checked exit 0, 3 axiom prints",
-        "next": "review running",
-        "integration": "not integrated"
+        "next": "INTEGRATED in IntegratedNativeResultsV44 as TailFreshOutsiderYClearMActiveNRawJoinDec4V4 (review APPROVE-EXACT-SCOPE; notes confirmed by root)",
+        "integration": "accepted scoped result, at the module's recorded premises"
       },
       {
         "module": "ClaudeTailNativeRecaptureMapDec4CoreV1",
@@ -1349,20 +1350,20 @@
       {
         "module": "ZCodeTailKAnchorAfterDec4V1",
         "status": "FAILED (retained): 328:63, 329:63, 331:62; cause: two obtains left the instant P implicit to delayed linarith holes, binding the in-way facts at 9/8 instead of V1 (V2)",
-        "next": "superseded",
-        "integration": "\u2014"
+        "next": "superseded; its successor is INTEGRATED in IntegratedNativeResultsV44 (review APPROVE-EXACT-SCOPE; notes confirmed by root)",
+        "integration": "accepted scoped result, at the module's recorded premises"
       },
       {
         "module": "ZCodeTailKAnchorAfterDec4V2",
         "status": "uncompiled worker draft (ZCode subagent) kept in D/zcode_scratch_anchor_2026_12_04; sha256 c39d58fada291aa9b0d9533a2ad00dcb37d410cec7328f659f9b09f5f7509d28; not promoted",
-        "next": "superseded: its third call passed `V1 \u2264 V2` where the lemma's statement asks `9/8 \u2264 P`",
-        "integration": "\u2014"
+        "next": "superseded; its successor is INTEGRATED in IntegratedNativeResultsV44 (review APPROVE-EXACT-SCOPE; notes confirmed by root)",
+        "integration": "accepted scoped result, at the module's recorded premises"
       },
       {
         "module": "ZCodeTailKAnchorAfterDec4V3",
         "status": "root one-line fix on the worker's V2 (ZCodeTailKAnchorAfterDec4V3RootFix.json); checked exit 0, 18 axiom prints, standard axioms only (ZCODE_ROOT_CHECK_ANCHOR_V3_w1.json)",
-        "next": "independent review owed; brief ZCodeBriefReviewAnchorAfterV3 in fallback rules-audit",
-        "integration": "not integrated"
+        "next": "INTEGRATED in IntegratedNativeResultsV44 as ZCodeTailKAnchorAfterDec4V3 (review APPROVE-EXACT-SCOPE; notes confirmed by root)",
+        "integration": "accepted scoped result, at the module's recorded premises"
       },
       {
         "module": "Root50XActualSelectorDec4V10",
@@ -1427,12 +1428,12 @@
       "immutability": "manifest re-verified after every external return: 570 of 570 match"
     },
     "worker_availability": {
-      "claude": "5-hour usage limit reached at about 11:12 AEST on 2026-12-04 (resets 13:30 AEST). One run lost: the AfterX case-tree launch returned the limit message. Slot empty until the reset.",
-      "codex": "available; bounded tasks only; session 01a23e88-c762-7341-a94f-8b6eaa126292",
-      "zcode_subagents": "unaffected"
+      "claude": "available again; first audit answer at 13:41 AEST on 2026-12-04; one worker run launched (claude_tail_forcing_v1)",
+      "codex": "available; two runs in flight (codex_tools_v1, codex_canon_v1); earlier run codex_tail_target_v1 completed at 13:20 AEST with rc 0",
+      "zcode_subagents": "available; none running; used for the independent reviews of the packets"
     },
     "owed_gates": {
-      "rules_auditor_claude_agent": "OWED. The rules-auditor agent runs on Claude Code and returned the limit message for owner_report_2026_12_04_v2 at about 11:12 AEST. Until 13:30 AEST new briefs and owner reports are checked by an isolated ZCode subagent running the same agent definition (.claude/agents/rules-auditor.md); outputs carry [PROVISIONAL \u2014 rules-auditor unavailable]. Re-check with the Claude agent after 13:30 AEST."
+      "rules_auditor_claude_agent": "OWED: Claude rules-auditor re-check of owner reports v5, v6, v7 and of the briefs ClaudeAfterXCaseTree v2 and CodexComparableTailTarget v2, which the substitute auditor checked while Claude was at its limit. The Claude agent is available again (first answer at 13:41 AEST): it audited the three briefs launched now, and the report v9."
     },
     "wave_2": {
       "afterx_case_tree": "ZCode subagent drafting ClaudeTailAfterXFastReturnDec4CasesV1 on ZCodeBriefClaudeAfterXCaseTree2026_12_04_v2.txt (rules-auditor: Breaches NONE before the limit); scratch D/claude_scratch_2026_12_04",
@@ -1491,6 +1492,151 @@
         "ClaudeTailNativeRecaptureMapDec4CoreV1",
         "ClaudeTailNativeRecaptureMapDec4JoinV1"
       ]
+    },
+    "owner_instructions_2026_12_04_1257_aest": {
+      "codex": "use it; its tokens are there to be used (no longer one bounded task at a time)",
+      "commits": "commit as we go at reasonable places; supersedes the handover's no-commits constraint. First: aed2a367 on n8-fresh-2026-11 (2390 files, 61 MB, the whole record under reports/n8_exhaustive_audit_2026_12_01/; excluded by .gitignore there: *.olean, audit.sqlite, sixteen data files over 2 MB). Repeatable: zcode_commit_record_2026_12_04_v1.py stages; git commit by root. No push.",
+      "concentration_question": "owner: wave 1 moved the needle little; too thin? concentrate on one item and resolve it before moving on?",
+      "zcode_root_answer": "yes. Wave 1 was queue hygiene: eleven modules kernel-clean, ten credited and integrated (Common42, Common43), no ARW item resolved. The queue itself was spread: thirteen modules, five strands, and the tail strand opens about as many branches as it settles.",
+      "recommendation": "one item: the comparable tail, the family left after the paid separations g6 >= 7g5 and g5 >= 6g4, which is the content of the tail premise TailBelow17 of lonelyRunnerEight_of_band_tail6 (Fresh/BandAssembly6.lean:41). Unit of work changes from one more setter word to the family: first the definition of done from the consumers (target proposition, paid boundary, smallest missing statement), then all drafting capacity on that statement.",
+      "paused": [
+        "Root50 drafting (leading-return corollaries brief held; Root50 is one saved parent inside the 17 to 49 band)",
+        "further tail setter words (AfterX case tree not resumed; no AnchorAfter continuation)",
+        "closed-domain mechanism classification (not resumed)",
+        "band and tranche residue"
+      ],
+      "finish_in_flight_only": [
+        "H1 fresh-y V4 pair review (resumed after the limit)",
+        "ZCodeTailKAnchorAfterDec4V3 review (running)"
+      ],
+      "pending_owner_decision": {
+        "cap49_gate": "run it? It is a certifier run, which the standing constraints hold. Source-level chain in historical commit 1be1611b71bd49c03f52ae66d201e9e6aed44ca4: checkRoots 49 42 = true by native_decide implies OutsideBelow17 for the whole 17 to 49 band. No transcript exists in any tree the audit inspected: unverified, not failed. If it passes, the theorem depends on Lean.ofReduceBool, outside the standard three axioms. ARW v3: such a gate is not a substitute for explaining G1 and G2."
+      },
+      "running_after_this_note": [
+        "codex: definition of done for the comparable tail (brief ZCodeBriefCodexComparableTailTarget2026_12_04_v1.txt; fallback rules-audit in progress)"
+      ],
+      "canonical_consumer_facts_2026_12_04": {
+        "terminal_theorem": "Fresh/BandAssembly6.lean:41 lonelyRunnerEight_of_band_tail6 (hBand : BandCertData6) (hTail : TailBelow17) : LonelyRunnerEight",
+        "premises": "BandCertData6 (Fresh/BandCertDataExt.lean:64), OutsideBelow17 (Fresh/FilterAssembly.lean:1094), TailBelow17 (Fresh/FilterAssembly.lean:1102), CascadeLandsBelow17 (Fresh/FilterSkeleton.lean:193)"
+      }
+    },
+    "current_run_authority": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json",
+    "integration_v44": {
+      "common_import": "IntegratedNativeResultsV44",
+      "verification_record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V44_VERIFICATION_2026_12_04_v1.json",
+      "runner_record": "ZCODE_ROOT_CHECK_COMMON44_w1.json",
+      "modules": [
+        "TailFreshOutsiderYClearMActiveNDec4V4",
+        "TailFreshOutsiderYClearMActiveNRawJoinDec4V4",
+        "ZCodeTailKAnchorAfterDec4V3"
+      ],
+      "exit_code": 0,
+      "axiom_prints": 19
+    },
+    "concentration_item_2026_12_04": {
+      "item": "Comparable tail: the content of TailBelow17 after the paid separations. The one item the owner asked to concentrate on.",
+      "step_1_definition_of_done": {
+        "worker": "codex",
+        "note": "native_mechanism_phase_2026_12_02/zcode_scratch_codex_tail_2026_12_04/ZCodeComparableTailTarget2026_12_04_v1.md",
+        "note_sha256": "e06b3cbace578043559095f38d579376011b03ddc1d073f43fa3a55efea91731",
+        "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
+        "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
+      },
+      "next": "Collect the three running packets at their completion notifications: root reads each FINAL, kernel-checks the Lean module serially, sends it to an independent correctness and frame review, confirms findings against quoted lines, integrates. Nothing launches on target 3, S_iso, until a displacement-form statement exists.",
+      "state": "step 1 delivered and promoted; targets 1 and 2 with codex; the core with Claude as a displacement question; nothing accepted"
+    },
+    "owner_steering_2026_12_04_after_1318_aest": {
+      "when": "2026-12-04, after 13:18 AEST, root session; exact time not recorded",
+      "verbatim": "I can see you considering a stationary runner and thinking about prior proofs, you are going to corrupt things referencing other proofs known not to extend to 8 runnders",
+      "root_reading": "no stationary runner in any form (a normalized reading of 1 is a disparity); no proof from fewer runners cited or used. Written as contract v2 rules 9 and 13; the reading is the root's and open to correction.",
+      "test_before_common44": "lexical marker search over the 163-file closure: 5 hits, all the prohibition or the reader-1 clarification; 0 for fewer-runner, historical lower-order and literature markers",
+      "scope_open": "whether lower-order reductions are out even inside the separated regimes; asked once"
+    },
+    "worker_contract": {
+      "current": "native_mechanism_phase_2026_12_02/ZCodeWorkerContract2026_12_04_v2.txt",
+      "current_sha256": "adb9dbba5ac7977ef45521aaa874b68eaa4d66e0809447219fa16629c98f6e6b",
+      "superseded": "ZCodeWorkerContract2026_12_04_v1.txt (rules 8 and 11 were wrong; see v2 header)"
+    },
+    "structural_workflow_audit_adoption_2026_12_04": {
+      "source": "WORKFLOW_STRUCTURAL_AUDIT_2026_12_04_v1.txt (Codex, 2026-12-04 11:24 AEST; root-authored, not independently reviewed)",
+      "W01": "adopted: ZCODE_CURRENT_RUN.json is the authority, published by the generation-checked updater v2; the paused, wait and Common41 fields are reconciled in this publication; zcode_consistency_check_2026_12_04_v1.py added",
+      "W02": "adopted: contract v2, rules 8 and 11",
+      "W03": "adopted: build, correctness review, frame review and integration recorded separately from Common44. The case it cites ended with the NativeMap review and Common43.",
+      "W04": "partly: generation check and byte snapshots adopted; no compiler lock while there is one controller; revisit at a transfer",
+      "W05": "adopted, owed: verdict evaluator with offline fixtures",
+      "W06": "adopted through W01: the suspended queue is emptied with a per-module disposition; three task rows updated",
+      "W07": "practised since the two usage limits; recorded here formally",
+      "W08": "adopted: each packet names the antecedent it discharges",
+      "W09": "adopted: ZCODE_CURRENT_RUN_SHEET.md is generated from the record",
+      "W10": "practised; gates carry an explicit available, provisional or owed status",
+      "limit": "coordination only; adopting all ten does not move the mathematics"
+    },
+    "publication_notes_2026_12_04": [
+      "generation 1 (updater v2, tag common44_w01): ledgers reconciled to Common44. One misspelled top-level key `windown_2026_12_04` was created and the real wind-down block left unscoped. Caught by the consistency check on its first run.",
+      "generation 2 (tag refusal_fixture): an erroneous publication by the root. A fragment meant as a refusal test was run against the live record. It was not a refusal case (the misspelled key already existed), so it replaced that key's value with an empty object and re-published the run record. Prior bytes: CURRENT_STATE_BEFORE_ZCODE_refusal_fixture_2026_12_04.json and ZCODE_CURRENT_RUN_BEFORE_ZCODE_refusal_fixture_2026_12_04.json. No accepted artifact was touched.",
+      "generation 3 (updater v3, tag common44_w01_fix): the misspelled key dropped, the wind-down block scoped. A corrective fragment built from generation 1 was refused by the generation check while the live record stood at generation 2."
+    ],
+    "publication_notes_2026_12_04_addendum": [
+      "generation 4 (tag launches_1350): the three running packets and the promoted note were published, with running_run_ids holding objects instead of ids. The publisher then failed at rendering the run sheet, after the files were in place, so the sheet stayed at generation 3. Root's error: the fragment broke the record's schema.",
+      "generation 5 (tag launches_1350_fix): running_run_ids is a list of ids again; the details are in running_runs; the sheet is regenerated. The rule-13 scope question is withdrawn (OWNER_FRAMEWORK_ANCHOR_v1.txt answers it)."
+    ]
+  },
+  "historical_runs": {
+    "codex_goal_winddown_2026_12_04": {
+      "controller": "codex_root",
+      "state": "paused; wound down 2026-12-04",
+      "active_workflow": {
+        "ledger": "reports/n8_exhaustive_audit_2026_12_01/ACTIVE_WORKFLOW.json",
+        "mode": "active_chat",
+        "controller": "root",
+        "status": "drained_no_refill_user_requested_pause",
+        "protocol": "Research\u2192independentreview\u2192rootserialcheck\u2192integration\u2192individualrefill; unknowns remainexplicit; no schedule",
+        "active_tasks": [],
+        "continuation": "Disabled by owner wind-down instruction; no automatic slot refill until owner resumes.",
+        "goal_draft": "reports/n8_exhaustive_audit_2026_12_01/CASCADE_GOAL_DRAFT_v2.txt",
+        "framework_anchor": "reports/n8_exhaustive_audit_2026_12_01/OWNER_FRAMEWORK_ANCHOR_v1.txt",
+        "drift_control": "Mandatory per-task and post-compaction native-cascade frame gate with independent review; no imported density/global coverage/caps as proof shape.",
+        "goal_status": "paused",
+        "latest_handoff": "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt"
+      },
+      "suspended_resume_queue": [
+        "TailFSelectedPremiseDischargeDec4V5",
+        "Root50BSelectorDec4V6",
+        "TailFSelectedRecaptureAdapterDec4V2",
+        "TailFSelectedFreshFAfterCAdapterDec4V1",
+        "TailFreshOutsiderYClearMActiveNDec4V3",
+        "TailFreshOutsiderYClearMActiveNRawJoinDec4V3",
+        "ClaudeTailNativeRecaptureMapDec4CoreV1",
+        "ClaudeTailNativeRecaptureMapDec4JoinV1",
+        "ClaudeTailAfterXFastReturnDec4CoreV1",
+        "ClaudeTailAfterXFastReturnDec4JoinV1",
+        "ZCodeTailKAnchorAfterDec4V1",
+        "Root50XActualSelectorDec4V10",
+        "Root50BPhaseWindowsDec4V10"
+      ],
+      "disposition": {
+        "TailFSelectedPremiseDischargeDec4V5": "Common42",
+        "Root50BSelectorDec4V6": "Common42",
+        "TailFSelectedRecaptureAdapterDec4V2": "failed; superseded by V3, in Common42",
+        "TailFSelectedFreshFAfterCAdapterDec4V1": "superseded by V3, in Common42",
+        "TailFreshOutsiderYClearMActiveNDec4V3": "failed; superseded by V4, in Common44",
+        "TailFreshOutsiderYClearMActiveNRawJoinDec4V3": "failed; superseded by V4, in Common44",
+        "ClaudeTailNativeRecaptureMapDec4CoreV1": "Common43",
+        "ClaudeTailNativeRecaptureMapDec4JoinV1": "Common43",
+        "ClaudeTailAfterXFastReturnDec4CoreV1": "Common42",
+        "ClaudeTailAfterXFastReturnDec4JoinV1": "Common42",
+        "ZCodeTailKAnchorAfterDec4V1": "failed; superseded by V3, in Common44",
+        "Root50XActualSelectorDec4V10": "failed; superseded by V11, in Common43",
+        "Root50BPhaseWindowsDec4V10": "failed; superseded by V12, in Common43"
+      },
+      "resume_sequence": [
+        "WAIT for owner resumption; no new process or slot refill.",
+        "Read comprehensive handover v13 and full guarded frame/rules/ARW/current state.",
+        "Inspect actual runtimes to avoid duplicate jobs.",
+        "Follow suspended dependency-aware queue and acceptance gates in handover."
+      ],
+      "external_worker_poll_policy": "Suspended during wind-down. On explicit resume, inspect external FINAL/runtime at each compiler completion before starting another module; freeze and refill individually only while authorized active."
     }
-  }
+  },
+  "current_run_authority": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json"
 }

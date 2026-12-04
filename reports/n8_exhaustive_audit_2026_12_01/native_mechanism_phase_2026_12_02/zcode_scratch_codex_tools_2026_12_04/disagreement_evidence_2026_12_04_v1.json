@@ -1,0 +1,860 @@
+[
+  {
+    "module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+    "root_file": "ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v1.json",
+    "root_status": "SKIPPED",
+    "evaluator_verdict": "PASS",
+    "reason": "Historical scheduling skip (predecessor did not pass); a later real check record now exists. This is a scheduling status, not a compiler/evaluator FAIL.",
+    "feature": "v1 queue did not invoke a check after predecessor status failed",
+    "forcing": "v2 root summary and the later canonical check record both exist and show successful compilation; replay checks those saved artifacts.",
+    "mechanism": "Scheduling consequence of the v1 parsing defect, not an evaluated failure."
+  },
+  {
+    "module": "ClaudeTailAfterXFastReturnDec4JoinV1",
+    "root_file": "ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v1.json",
+    "root_status": "SKIPPED",
+    "evaluator_verdict": "PASS",
+    "reason": "Historical scheduling skip (predecessor did not pass); a later real check record now exists. This is a scheduling status, not a compiler/evaluator FAIL.",
+    "feature": "v1 queue did not invoke a check after predecessor status failed",
+    "forcing": "v2 root summary and the later canonical check record both exist and show successful compilation; replay checks those saved artifacts.",
+    "mechanism": "Scheduling consequence of the v1 parsing defect, not an evaluated failure."
+  },
+  {
+    "module": "ClaudeTailNativeRecaptureMapDec4CoreV1",
+    "root_file": "ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v1.json",
+    "root_status": "FAIL",
+    "evaluator_verdict": "PASS",
+    "reason": "Root recorded comma-containing standard axiom lists as nonstandard; exact comma splitting leaves only permitted axioms. Current source/log/output hashes match, and all fully qualified declarations have prints.",
+    "feature": "v1 nonstandard_axioms contains whole comma/newline-separated lists",
+    "forcing": "Splitting each list on commas yields a subset of the three permitted axioms; all expected full names and file hashes validate.",
+    "mechanism": "Root axiom parsing defect, reproduced by the multiline fixture; differs from genuine nonstandard-axiom failures."
+  },
+  {
+    "module": "ClaudeTailNativeRecaptureMapDec4JoinV1",
+    "root_file": "ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v1.json",
+    "root_status": "SKIPPED",
+    "evaluator_verdict": "PASS",
+    "reason": "Historical scheduling skip (predecessor did not pass); a later real check record now exists. This is a scheduling status, not a compiler/evaluator FAIL.",
+    "feature": "v1 queue did not invoke a check after predecessor status failed",
+    "forcing": "v2 root summary and the later canonical check record both exist and show successful compilation; replay checks those saved artifacts.",
+    "mechanism": "Scheduling consequence of the v1 parsing defect, not an evaluated failure."
+  },
+  {
+    "module": "IntegratedNativeResultsV42",
+    "root_file": "ZCODE_ROOT_CHECK_COMMON42_w1.json",
+    "root_status": "PASS",
+    "evaluator_verdict": "FAIL",
+    "reason": "printed name not in manifest: N8Review.TailFSelectedPremiseDischargeDec4V5.actual_prefix_f_selected_c_active_L_discharge_guards; printed name not in manifest: N8Review.TailFSelectedRecaptureAdapterDec4V3.actual_prefix_f_selected_c_recapture_discharge; printed name not in manifest: N8Review.TailFSelectedFreshFAfterCAdapterDec4V3.actual_prefix_f_selected_fresh_f_consumer; printed name not in manifest: N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.f_clear_at_T; printed name not in manifest: N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.old_reader_return_in_slow_step; printed name not in manifest: N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.retained_with_budget; printed name not in manifest: N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.selected_step_retains2; printed name not in manifest: N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.selected_step_retains3; printed name not in manifest: N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.actual_word_f_return_at_V; printed name not in manifest: N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.c_selected_at_W; printed name not in manifest: N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.b_after_c_step; printed name not in manifest: N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.b_selected_at_W; printed name not in manifest: N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.c_fresh_at_b_opening; printed name not in manifest: N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.chain_c_then_b; printed name not in manifest: N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.chain_b_then_c; printed name not in manifest: N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.b_return_after_b_then_c; printed name not in manifest: N8Review.ClaudeTailAfterXFastReturnDec4JoinV1.actual_word_after_x_f_return_join; printed name not in manifest: N8Review.Root50BSelectorDec4V6.B_clear_0_2_3; printed name not in manifest: N8Review.Root50BSelectorDec4V6.B_actual_step_confined; printed name not in manifest: N8Review.Root50BSelectorDec4V6.B_after_Y; printed name not in manifest: N8Review.Root50BSelectorDec4V6.B_T_order_iff",
+    "features": [
+      {
+        "printed_name": "N8Review.TailFSelectedPremiseDischargeDec4V5.actual_prefix_f_selected_c_active_L_discharge_guards",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          20
+        ]
+      },
+      {
+        "printed_name": "N8Review.TailFSelectedRecaptureAdapterDec4V3.actual_prefix_f_selected_c_recapture_discharge",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          21
+        ]
+      },
+      {
+        "printed_name": "N8Review.TailFSelectedFreshFAfterCAdapterDec4V3.actual_prefix_f_selected_fresh_f_consumer",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          22
+        ]
+      },
+      {
+        "printed_name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.f_clear_at_T",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          23
+        ]
+      },
+      {
+        "printed_name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.old_reader_return_in_slow_step",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          24
+        ]
+      },
+      {
+        "printed_name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.retained_with_budget",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          25
+        ]
+      },
+      {
+        "printed_name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.selected_step_retains2",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          26
+        ]
+      },
+      {
+        "printed_name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.selected_step_retains3",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          27
+        ]
+      },
+      {
+        "printed_name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.actual_word_f_return_at_V",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          28
+        ]
+      },
+      {
+        "printed_name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.c_selected_at_W",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          29
+        ]
+      },
+      {
+        "printed_name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.b_after_c_step",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          30
+        ]
+      },
+      {
+        "printed_name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.b_selected_at_W",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          31
+        ]
+      },
+      {
+        "printed_name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.c_fresh_at_b_opening",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          32
+        ]
+      },
+      {
+        "printed_name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.chain_c_then_b",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          33
+        ]
+      },
+      {
+        "printed_name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.chain_b_then_c",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          34
+        ]
+      },
+      {
+        "printed_name": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.b_return_after_b_then_c",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          35
+        ]
+      },
+      {
+        "printed_name": "N8Review.ClaudeTailAfterXFastReturnDec4JoinV1.actual_word_after_x_f_return_join",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          36
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50BSelectorDec4V6.B_clear_0_2_3",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          37
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50BSelectorDec4V6.B_actual_step_confined",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          38
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50BSelectorDec4V6.B_after_Y",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          39
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50BSelectorDec4V6.B_T_order_iff",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          40
+        ]
+      }
+    ],
+    "forcing": "The requested replay manifest consists of source theorem/lemma declarations. Every printed name outside that manifest forces FAIL under the requested policy, even with compiler exit 0 and permitted axioms.",
+    "mechanism": "Same strict manifest-membership check, with different source features: imported prints versus local def/abbrev prints. This is not a new compiler failure."
+  },
+  {
+    "module": "IntegratedNativeResultsV43",
+    "root_file": "ZCODE_ROOT_CHECK_COMMON43_w1.json",
+    "root_status": "PASS",
+    "evaluator_verdict": "FAIL",
+    "reason": "printed name not in manifest: N8Review.Root50XActualSelectorDec4V11.x3_after_A_bounds; printed name not in manifest: N8Review.Root50XActualSelectorDec4V11.X_clear_except_2_5_6; printed name not in manifest: N8Review.Root50XActualSelectorDec4V11.X2_clear_if_not_band; printed name not in manifest: N8Review.Root50XActualSelectorDec4V11.X2_band_of_way; printed name not in manifest: N8Review.Root50XActualSelectorDec4V11.X5_clear_if_not_band; printed name not in manifest: N8Review.Root50XActualSelectorDec4V11.X5_band_of_way; printed name not in manifest: N8Review.Root50XActualSelectorDec4V11.Z_clear_if_not_band; printed name not in manifest: N8Review.Root50XActualSelectorDec4V11.Z_band_of_way; printed name not in manifest: N8Review.Root50XActualSelectorDec4V11.X2_phase; printed name not in manifest: N8Review.Root50XActualSelectorDec4V11.X5_phase; printed name not in manifest: N8Review.Root50XActualSelectorDec4V11.Z_phase; printed name not in manifest: N8Review.Root50XActualSelectorDec4V11.B_after_Y; printed name not in manifest: N8Review.Root50XActualSelectorDec4V11.T_after_Y; printed name not in manifest: N8Review.Root50XActualSelectorDec4V11.B_later_than_T_when_X2_X5; printed name not in manifest: N8Review.Root50XActualSelectorDec4V11.X_actual_step_cases; printed name not in manifest: N8Review.Root50BPhaseWindowsDec4V12.B1_clear_if_not_band; printed name not in manifest: N8Review.Root50BPhaseWindowsDec4V12.B1_band_of_way; printed name not in manifest: N8Review.Root50BPhaseWindowsDec4V12.B4_clear_if_not_band; printed name not in manifest: N8Review.Root50BPhaseWindowsDec4V12.B4_band_of_way; printed name not in manifest: N8Review.Root50BPhaseWindowsDec4V12.B5_clear_if_not_bands; printed name not in manifest: N8Review.Root50BPhaseWindowsDec4V12.B5_band_of_way; printed name not in manifest: N8Review.Root50BPhaseWindowsDec4V12.B6_clear_if_not_bands; printed name not in manifest: N8Review.Root50BPhaseWindowsDec4V12.B6_band_of_way; printed name not in manifest: N8Review.Root50BPhaseWindowsDec4V12.B_phase_of_active; printed name not in manifest: N8Review.Root50BPhaseWindowsDec4V12.B_actual_maximum_phase; printed name not in manifest: N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.slow_entry_after_fast_step; printed name not in manifest: N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.retained_through_step; printed name not in manifest: N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.fresh_x_entry_at_T; printed name not in manifest: N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.fresh_x_selected_at_T; printed name not in manifest: N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.actual_word_fresh_x; printed name not in manifest: N8Review.ClaudeTailNativeRecaptureMapDec4JoinV1.actual_word_fresh_x_join",
+    "features": [
+      {
+        "printed_name": "N8Review.Root50XActualSelectorDec4V11.x3_after_A_bounds",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          17
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50XActualSelectorDec4V11.X_clear_except_2_5_6",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          18
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50XActualSelectorDec4V11.X2_clear_if_not_band",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          19
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50XActualSelectorDec4V11.X2_band_of_way",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          20
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50XActualSelectorDec4V11.X5_clear_if_not_band",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          21
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50XActualSelectorDec4V11.X5_band_of_way",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          22
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50XActualSelectorDec4V11.Z_clear_if_not_band",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          23
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50XActualSelectorDec4V11.Z_band_of_way",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          24
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50XActualSelectorDec4V11.X2_phase",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          25
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50XActualSelectorDec4V11.X5_phase",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          26
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50XActualSelectorDec4V11.Z_phase",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          27
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50XActualSelectorDec4V11.B_after_Y",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          28
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50XActualSelectorDec4V11.T_after_Y",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          29
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50XActualSelectorDec4V11.B_later_than_T_when_X2_X5",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          30
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50XActualSelectorDec4V11.X_actual_step_cases",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          31
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50BPhaseWindowsDec4V12.B1_clear_if_not_band",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          32
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50BPhaseWindowsDec4V12.B1_band_of_way",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          33
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50BPhaseWindowsDec4V12.B4_clear_if_not_band",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          34
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50BPhaseWindowsDec4V12.B4_band_of_way",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          35
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50BPhaseWindowsDec4V12.B5_clear_if_not_bands",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          36
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50BPhaseWindowsDec4V12.B5_band_of_way",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          37
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50BPhaseWindowsDec4V12.B6_clear_if_not_bands",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          38
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50BPhaseWindowsDec4V12.B6_band_of_way",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          39
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50BPhaseWindowsDec4V12.B_phase_of_active",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          40
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50BPhaseWindowsDec4V12.B_actual_maximum_phase",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          41
+        ]
+      },
+      {
+        "printed_name": "N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.slow_entry_after_fast_step",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          42
+        ]
+      },
+      {
+        "printed_name": "N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.retained_through_step",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          43
+        ]
+      },
+      {
+        "printed_name": "N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.fresh_x_entry_at_T",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          44
+        ]
+      },
+      {
+        "printed_name": "N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.fresh_x_selected_at_T",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          45
+        ]
+      },
+      {
+        "printed_name": "N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.actual_word_fresh_x",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          46
+        ]
+      },
+      {
+        "printed_name": "N8Review.ClaudeTailNativeRecaptureMapDec4JoinV1.actual_word_fresh_x_join",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          47
+        ]
+      }
+    ],
+    "forcing": "The requested replay manifest consists of source theorem/lemma declarations. Every printed name outside that manifest forces FAIL under the requested policy, even with compiler exit 0 and permitted axioms.",
+    "mechanism": "Same strict manifest-membership check, with different source features: imported prints versus local def/abbrev prints. This is not a new compiler failure."
+  },
+  {
+    "module": "IntegratedNativeResultsV44",
+    "root_file": "ZCODE_ROOT_CHECK_COMMON44_w1.json",
+    "root_status": "PASS",
+    "evaluator_verdict": "FAIL",
+    "reason": "printed name not in manifest: N8Review.TailFreshOutsiderYClearMActiveNDec4V4.fresh_entry_high_facet_endpoint; printed name not in manifest: N8Review.TailFreshOutsiderYClearMActiveNRawJoinDec4V4.actual_prefix_fresh_y_clear_M_active_N; printed name not in manifest: N8Review.ZCodeTailKAnchorAfterDec4V3.saved_noBand_supplies_second_clear_exclusion; printed name not in manifest: N8Review.ZCodeTailKAnchorAfterDec4V3.one_clear_at_nine_eighths; printed name not in manifest: N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_label_window; printed name not in manifest: N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_clear_label_window; printed name not in manifest: N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_clear_at_own_opening; printed name not in manifest: N8Review.ZCodeTailKAnchorAfterDec4V3.active_at_Q_and_9_8_forces_gt_3; printed name not in manifest: N8Review.ZCodeTailKAnchorAfterDec4V3.c_lap_advance; printed name not in manifest: N8Review.ZCodeTailKAnchorAfterDec4V3.b_lap_advance; printed name not in manifest: N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_step_bounds; printed name not in manifest: N8Review.ZCodeTailKAnchorAfterDec4V3.reader_label_transport; printed name not in manifest: N8Review.ZCodeTailKAnchorAfterDec4V3.x_phase_ledger_at_anchor_opening; printed name not in manifest: N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_step_or_isolation; printed name not in manifest: N8Review.ZCodeTailKAnchorAfterDec4V3.actual_step_at_no_second_clear; printed name not in manifest: N8Review.ZCodeTailKAnchorAfterDec4V3.repeated_first_late_fresh_at; printed name not in manifest: N8Review.ZCodeTailKAnchorAfterDec4V3.second_window_forced_three_handovers; printed name not in manifest: N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_return_continues_after_leaves; printed name not in manifest: N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_return_normalized_second_window_continuation",
+    "features": [
+      {
+        "printed_name": "N8Review.TailFreshOutsiderYClearMActiveNDec4V4.fresh_entry_high_facet_endpoint",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          18
+        ]
+      },
+      {
+        "printed_name": "N8Review.TailFreshOutsiderYClearMActiveNRawJoinDec4V4.actual_prefix_fresh_y_clear_M_active_N",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          19
+        ]
+      },
+      {
+        "printed_name": "N8Review.ZCodeTailKAnchorAfterDec4V3.saved_noBand_supplies_second_clear_exclusion",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          20
+        ]
+      },
+      {
+        "printed_name": "N8Review.ZCodeTailKAnchorAfterDec4V3.one_clear_at_nine_eighths",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          21
+        ]
+      },
+      {
+        "printed_name": "N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_label_window",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          22
+        ]
+      },
+      {
+        "printed_name": "N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_clear_label_window",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          23
+        ]
+      },
+      {
+        "printed_name": "N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_clear_at_own_opening",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          24
+        ]
+      },
+      {
+        "printed_name": "N8Review.ZCodeTailKAnchorAfterDec4V3.active_at_Q_and_9_8_forces_gt_3",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          25
+        ]
+      },
+      {
+        "printed_name": "N8Review.ZCodeTailKAnchorAfterDec4V3.c_lap_advance",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          26
+        ]
+      },
+      {
+        "printed_name": "N8Review.ZCodeTailKAnchorAfterDec4V3.b_lap_advance",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          27
+        ]
+      },
+      {
+        "printed_name": "N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_step_bounds",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          28
+        ]
+      },
+      {
+        "printed_name": "N8Review.ZCodeTailKAnchorAfterDec4V3.reader_label_transport",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          29
+        ]
+      },
+      {
+        "printed_name": "N8Review.ZCodeTailKAnchorAfterDec4V3.x_phase_ledger_at_anchor_opening",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          30
+        ]
+      },
+      {
+        "printed_name": "N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_step_or_isolation",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          31
+        ]
+      },
+      {
+        "printed_name": "N8Review.ZCodeTailKAnchorAfterDec4V3.actual_step_at_no_second_clear",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          32
+        ]
+      },
+      {
+        "printed_name": "N8Review.ZCodeTailKAnchorAfterDec4V3.repeated_first_late_fresh_at",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          33
+        ]
+      },
+      {
+        "printed_name": "N8Review.ZCodeTailKAnchorAfterDec4V3.second_window_forced_three_handovers",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          34
+        ]
+      },
+      {
+        "printed_name": "N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_return_continues_after_leaves",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          35
+        ]
+      },
+      {
+        "printed_name": "N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_return_normalized_second_window_continuation",
+        "classification": "imported declaration explicitly printed by integration source",
+        "source_evidence": [],
+        "print_command_lines": [
+          36
+        ]
+      }
+    ],
+    "forcing": "The requested replay manifest consists of source theorem/lemma declarations. Every printed name outside that manifest forces FAIL under the requested policy, even with compiler exit 0 and permitted axioms.",
+    "mechanism": "Same strict manifest-membership check, with different source features: imported prints versus local def/abbrev prints. This is not a new compiler failure."
+  },
+  {
+    "module": "Root50BPhaseWindowsDec4V12",
+    "root_file": "ZCODE_ROOT_CHECK_CODX_ROOT50_BPHASE_V12_w1.json",
+    "root_status": "PASS",
+    "evaluator_verdict": "FAIL",
+    "reason": "printed name not in manifest: N8Review.Root50BPhaseWindowsDec4V12.B1; printed name not in manifest: N8Review.Root50BPhaseWindowsDec4V12.B4; printed name not in manifest: N8Review.Root50BPhaseWindowsDec4V12.B5a; printed name not in manifest: N8Review.Root50BPhaseWindowsDec4V12.B5b; printed name not in manifest: N8Review.Root50BPhaseWindowsDec4V12.B6a; printed name not in manifest: N8Review.Root50BPhaseWindowsDec4V12.B6b; printed name not in manifest: N8Review.Root50BPhaseWindowsDec4V12.B6c",
+    "features": [
+      {
+        "printed_name": "N8Review.Root50BPhaseWindowsDec4V12.B1",
+        "classification": "definition/abbreviation, excluded by theorem/lemma-only manifest",
+        "source_evidence": [
+          {
+            "source_line": 13,
+            "declaration_head": "def B1 (g : Fin 7 \u2192 \u211d) : Prop"
+          }
+        ],
+        "print_command_lines": [
+          15,
+          55,
+          62
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50BPhaseWindowsDec4V12.B4",
+        "classification": "definition/abbreviation, excluded by theorem/lemma-only manifest",
+        "source_evidence": [
+          {
+            "source_line": 17,
+            "declaration_head": "def B4 (g : Fin 7 \u2192 \u211d) : Prop"
+          }
+        ],
+        "print_command_lines": [
+          19,
+          78,
+          85
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50BPhaseWindowsDec4V12.B5a",
+        "classification": "definition/abbreviation, excluded by theorem/lemma-only manifest",
+        "source_evidence": [
+          {
+            "source_line": 21,
+            "declaration_head": "def B5a (g : Fin 7 \u2192 \u211d) : Prop"
+          }
+        ],
+        "print_command_lines": [
+          23
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50BPhaseWindowsDec4V12.B5b",
+        "classification": "definition/abbreviation, excluded by theorem/lemma-only manifest",
+        "source_evidence": [
+          {
+            "source_line": 25,
+            "declaration_head": "def B5b (g : Fin 7 \u2192 \u211d) : Prop"
+          }
+        ],
+        "print_command_lines": [
+          27
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50BPhaseWindowsDec4V12.B6a",
+        "classification": "definition/abbreviation, excluded by theorem/lemma-only manifest",
+        "source_evidence": [
+          {
+            "source_line": 29,
+            "declaration_head": "def B6a (g : Fin 7 \u2192 \u211d) : Prop"
+          }
+        ],
+        "print_command_lines": [
+          31
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50BPhaseWindowsDec4V12.B6b",
+        "classification": "definition/abbreviation, excluded by theorem/lemma-only manifest",
+        "source_evidence": [
+          {
+            "source_line": 33,
+            "declaration_head": "def B6b (g : Fin 7 \u2192 \u211d) : Prop"
+          }
+        ],
+        "print_command_lines": [
+          35
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50BPhaseWindowsDec4V12.B6c",
+        "classification": "definition/abbreviation, excluded by theorem/lemma-only manifest",
+        "source_evidence": [
+          {
+            "source_line": 37,
+            "declaration_head": "def B6c (g : Fin 7 \u2192 \u211d) : Prop"
+          }
+        ],
+        "print_command_lines": [
+          39
+        ]
+      }
+    ],
+    "forcing": "The requested replay manifest consists of source theorem/lemma declarations. Every printed name outside that manifest forces FAIL under the requested policy, even with compiler exit 0 and permitted axioms.",
+    "mechanism": "Same strict manifest-membership check, with different source features: imported prints versus local def/abbrev prints. This is not a new compiler failure."
+  },
+  {
+    "module": "Root50XActualSelectorDec4V11",
+    "root_file": "ZCODE_ROOT_CHECK_CODX_ROOT50_V11_w1.json",
+    "root_status": "PASS",
+    "evaluator_verdict": "FAIL",
+    "reason": "printed name not in manifest: N8Review.Root50XActualSelectorDec4V11.X2AtX; printed name not in manifest: N8Review.Root50XActualSelectorDec4V11.X5AtX; printed name not in manifest: N8Review.Root50XActualSelectorDec4V11.ZAtX",
+    "features": [
+      {
+        "printed_name": "N8Review.Root50XActualSelectorDec4V11.X2AtX",
+        "classification": "definition/abbreviation, excluded by theorem/lemma-only manifest",
+        "source_evidence": [
+          {
+            "source_line": 12,
+            "declaration_head": "def X2AtX (g : Fin 7 \u2192 \u211d) : Prop"
+          }
+        ],
+        "print_command_lines": [
+          14
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50XActualSelectorDec4V11.X5AtX",
+        "classification": "definition/abbreviation, excluded by theorem/lemma-only manifest",
+        "source_evidence": [
+          {
+            "source_line": 16,
+            "declaration_head": "def X5AtX (g : Fin 7 \u2192 \u211d) : Prop"
+          }
+        ],
+        "print_command_lines": [
+          18
+        ]
+      },
+      {
+        "printed_name": "N8Review.Root50XActualSelectorDec4V11.ZAtX",
+        "classification": "definition/abbreviation, excluded by theorem/lemma-only manifest",
+        "source_evidence": [
+          {
+            "source_line": 20,
+            "declaration_head": "def ZAtX (g : Fin 7 \u2192 \u211d) : Prop"
+          }
+        ],
+        "print_command_lines": [
+          22
+        ]
+      }
+    ],
+    "forcing": "The requested replay manifest consists of source theorem/lemma declarations. Every printed name outside that manifest forces FAIL under the requested policy, even with compiler exit 0 and permitted axioms.",
+    "mechanism": "Same strict manifest-membership check, with different source features: imported prints versus local def/abbrev prints. This is not a new compiler failure."
+  },
+  {
+    "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V4",
+    "root_file": "ZCODE_ROOT_CHECK_CLAUDE_H1_FRESHY_V4_w1.json",
+    "root_status": "PASS",
+    "evaluator_verdict": "FAIL",
+    "reason": "printed name not in manifest: _private.TailFreshOutsiderYClearMActiveNRawJoinDec4V4.0.N8Review.TailFreshOutsiderYClearMActiveNRawJoinDec4V4.AtPResult; printed name not in manifest: _private.TailFreshOutsiderYClearMActiveNRawJoinDec4V4.0.N8Review.TailFreshOutsiderYClearMActiveNRawJoinDec4V4.FreshAtNOutcome",
+    "features": [
+      {
+        "printed_name": "_private.TailFreshOutsiderYClearMActiveNRawJoinDec4V4.0.N8Review.TailFreshOutsiderYClearMActiveNRawJoinDec4V4.AtPResult",
+        "classification": "definition/abbreviation, excluded by theorem/lemma-only manifest",
+        "source_evidence": [
+          {
+            "source_line": 22,
+            "declaration_head": "private abbrev AtPResult (ds : Finset \u211d) (b c f x y P : \u211d) : Prop"
+          }
+        ],
+        "print_command_lines": [
+          135
+        ]
+      },
+      {
+        "printed_name": "_private.TailFreshOutsiderYClearMActiveNRawJoinDec4V4.0.N8Review.TailFreshOutsiderYClearMActiveNRawJoinDec4V4.FreshAtNOutcome",
+        "classification": "definition/abbreviation, excluded by theorem/lemma-only manifest",
+        "source_evidence": [
+          {
+            "source_line": 29,
+            "declaration_head": "private abbrev FreshAtNOutcome (ds : Finset \u211d) (b c f x y K : \u211d) : Prop"
+          }
+        ],
+        "print_command_lines": [
+          136
+        ]
+      }
+    ],
+    "forcing": "The requested replay manifest consists of source theorem/lemma declarations. Every printed name outside that manifest forces FAIL under the requested policy, even with compiler exit 0 and permitted axioms.",
+    "mechanism": "Same strict manifest-membership check, with different source features: imported prints versus local def/abbrev prints. This is not a new compiler failure."
+  },
+  {
+    "module": "ZCodeTailKAnchorAfterDec4V3",
+    "root_file": "ZCODE_ROOT_CHECK_ANCHOR_V3_w1.json",
+    "root_status": "PASS",
+    "evaluator_verdict": "FAIL",
+    "reason": "printed name not in manifest: N8Review.ZCodeTailKAnchorAfterDec4V3.NoSecondClear",
+    "features": [
+      {
+        "printed_name": "N8Review.ZCodeTailKAnchorAfterDec4V3.NoSecondClear",
+        "classification": "definition/abbreviation, excluded by theorem/lemma-only manifest",
+        "source_evidence": [
+          {
+            "source_line": 52,
+            "declaration_head": "def NoSecondClear (ds : Finset \u211d) : Prop"
+          }
+        ],
+        "print_command_lines": [
+          495
+        ]
+      }
+    ],
+    "forcing": "The requested replay manifest consists of source theorem/lemma declarations. Every printed name outside that manifest forces FAIL under the requested policy, even with compiler exit 0 and permitted axioms.",
+    "mechanism": "Same strict manifest-membership check, with different source features: imported prints versus local def/abbrev prints. This is not a new compiler failure."
+  }
+]

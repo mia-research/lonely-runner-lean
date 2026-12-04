@@ -1,0 +1,81 @@
+{
+  "rules": [
+    1,
+    6,
+    7,
+    8,
+    9,
+    13,
+    15,
+    16,
+    18,
+    22
+  ],
+  "status": "delivered source; uncompiled; not accepted",
+  "source": "ZCodeTailCanonicalHandoversDec4V2.lean",
+  "sha256": "dbcba5d6e9c121246bd0cfc6d256e43e02585dad6a2e6814852b45ee08251ab4",
+  "namespace": "N8Review.ZCodeTailCanonicalHandoversDec4V1",
+  "version_note": "Requested V1 file preserved as superseded uncompiled draft. V2 avoids inferred conjunction-tail elaboration risk by rewriting the goal. This was source reasoning, not an observed compiler failure. Import V2 only; its namespace retains the requested V1 API.",
+  "common_import": "IntegratedNativeResultsV44",
+  "family": "g : Fin 7 → ℝ; g 0 = 1; Monotone g; not SavedBandClearPoint g; 51 < g 6; 17 < g 5; g 4 < (25/3)*g 3; g 5 < 6*g 4; g 6 < 7*g 5; g 6 < 27*g 4; g 6 < 75*g 3. Seven numerical guards unused by the paid producers.",
+  "canonical_objects": "ds = Finset.univ.image g; T n = cascadeSeq ds (1/8) n",
+  "theorems": [
+    {
+      "name": "canonical_initial_three_handovers",
+      "takes": "family above",
+      "returns": "b,c,e in ds, active at T0,T1,T2; T1,T2,T3 their successive openings; three actual IsMove edges; b≠c, e≠c; exact returned-second implication and fresh/repeated-first disjunction including integer phase bounds and capture inequality.",
+      "paid_reuse": [
+        "N8Review.TailThirdHandover.normalized_tail_third_handover",
+        "Fresh.Cascade.cascadeSeq_zero",
+        "Fresh.Cascade.cascadeSeq_isMove",
+        "Fresh.Cascade.isMove_unique"
+      ],
+      "move_origin": "All three edges derived by paid ACTIVE-reader maximum criterion; no IsMove input."
+    },
+    {
+      "name": "canonical_anchor_three_handovers",
+      "takes": "family above; n : ℕ; T n = 9/8",
+      "returns": "v1,v2,v3 in ds active at Tn,T(n+1),T(n+2); successive opening identities and actual IsMove edges; non-anchor and consecutive-distinct facts; anchor clear at all three targets; exact shifted returned-second implication and fresh/repeated-first phase split.",
+      "paid_reuse": [
+        "N8Review.ZCodeTailKAnchorAfterDec4V3.saved_noBand_supplies_second_clear_exclusion",
+        "N8Review.ZCodeTailKAnchorAfterDec4V3.second_window_forced_three_handovers",
+        "Fresh.Cascade.cascadeSeq_isMove",
+        "Fresh.Cascade.isMove_unique"
+      ],
+      "derived_inputs": "pin/order gives every image member ≥1; noBand supplies NoSecondClear. Old-reader clearance at Tn is not assumed.",
+      "move_origin": "All three edges derived by paid ACTIVE-reader maximum criterion; no IsMove input."
+    }
+  ],
+  "private_helper": {
+    "name": "canonical_three_edges",
+    "takes": "three explicit IsMove premises and canonical entry equality",
+    "returns": "three canonical endpoint equalities",
+    "uses": [
+      "Fresh.Cascade.isMove_unique",
+      "Fresh.Cascade.cascadeSeq_isMove"
+    ],
+    "actual_step": "cascadeSeq_isMove source is proved using isMove_step; step chooses exists_isMove, whose maximum is over active readers only."
+  },
+  "source_lookups": [
+    "ComparableTailFirstMovesV1.lean:14 SavedBandClearPoint; source read.",
+    "ComparableTailApplicationV1.lean:9 normalized_tail_forced_two_handovers; full source read, reused through third-handover producer.",
+    "TailThirdHandoverV2.lean:135 normalized_tail_third_handover; full source read.",
+    "ZCodeTailKAnchorAfterDec4V3.lean:57,304; full source read.",
+    "LonelyRunnerFresh/Fresh/Cascade.lean:237,251,266,268,274,276,280; exact source read for uniqueness, active maximum, step, step move, sequence, zero and canonical edges.",
+    "LonelyRunnerFresh/Fresh/Framework.lean:121,124,128; InWay, nextOpening and IsMove definitions read.",
+    "IntegratedNativeResultsV44.lean import lines and full source read."
+  ],
+  "verification": {
+    "compiler_run": false,
+    "checker_or_language_server_run": false,
+    "source_review_only": true,
+    "axiom_prints": "Each of the two public theorems and the private helper immediately followed by its own #print axioms; output not evaluated."
+  },
+  "missing_mathematical_premises": [],
+  "complement": [
+    "Root serial compilation and axiom-output inspection remain pending.",
+    "No universal reachability of 9/8, eventual lonely witness, continuation past these prefixes, or physical per-subject transport is proved. Physical use requires arrangement, subject, positive d_min, normalized image and time rescaling joins.",
+    "The comparable universal witness mechanism (note target 3) remains NOT UNDERSTOOD; targets 1–2 only identify paid prefixes with the actual canonical steps."
+  ],
+  "excluded_support": "No fewer-runner, stationary-runner or literature result used as a proof step."
+}

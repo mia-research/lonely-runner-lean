@@ -1,0 +1,6 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 13 | "Membership of the import closure of IntegratedNativeResultsV44, computed by following import lines: ComparableTailApplicationV1, TailThirdHandoverV2, ZCodeTailKOneActiveDec4CoreV2 and ZCodeTailKAnchorAfterDec4V3 are each in it." | a claim about what exists in Lean with no search shown: the brief describes how membership was found, but shows no import-line output.
+
+Existence step named: rule 1, "deviation displaces it": "The displacement step these theorems expose is the cascade's actual step, `step` and `isMove_step` above".
