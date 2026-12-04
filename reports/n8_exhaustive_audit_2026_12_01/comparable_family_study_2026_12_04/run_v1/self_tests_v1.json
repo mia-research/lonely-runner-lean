@@ -1,0 +1,170 @@
+{
+  "tests": [
+    {
+      "g": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "clear": {
+        "empty": false,
+        "length": "0",
+        "smallest": "1",
+        "components": 8
+      },
+      "cascade": {
+        "fix": "1",
+        "status": "fixed",
+        "steps": 0,
+        "trace": [
+          {
+            "n": 0,
+            "R": "1",
+            "active_indices": [],
+            "active_readings": [],
+            "target": "1",
+            "setters": [],
+            "setter_readings": [],
+            "isMove": true
+          }
+        ],
+        "exceptions": [],
+        "checks": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      }
+    },
+    {
+      "g": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "8"
+      ],
+      "clear": {
+        "empty": false,
+        "length": "9",
+        "smallest": "9/8",
+        "components": 12
+      },
+      "cascade": {
+        "fix": "9/8",
+        "status": "fixed",
+        "steps": 1,
+        "trace": [
+          {
+            "n": 0,
+            "R": "1",
+            "active_indices": [
+              6
+            ],
+            "active_readings": [
+              "8"
+            ],
+            "target": "9/8",
+            "setters": [
+              6
+            ],
+            "setter_readings": [
+              "8"
+            ],
+            "isMove": true
+          },
+          {
+            "n": 1,
+            "R": "9/8",
+            "active_indices": [],
+            "active_readings": [],
+            "target": "9/8",
+            "setters": [],
+            "setter_readings": [],
+            "isMove": true
+          }
+        ],
+        "exceptions": [],
+        "checks": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      }
+    },
+    {
+      "g": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "16"
+      ],
+      "clear": {
+        "empty": false,
+        "length": "9",
+        "smallest": "17/16",
+        "components": 24
+      },
+      "cascade": {
+        "fix": "17/16",
+        "status": "fixed",
+        "steps": 1,
+        "trace": [
+          {
+            "n": 0,
+            "R": "1",
+            "active_indices": [
+              6
+            ],
+            "active_readings": [
+              "16"
+            ],
+            "target": "17/16",
+            "setters": [
+              6
+            ],
+            "setter_readings": [
+              "16"
+            ],
+            "isMove": true
+          },
+          {
+            "n": 1,
+            "R": "17/16",
+            "active_indices": [],
+            "active_readings": [],
+            "target": "17/16",
+            "setters": [],
+            "setter_readings": [],
+            "isMove": true
+          }
+        ],
+        "exceptions": [],
+        "checks": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true
+        }
+      }
+    }
+  ],
+  "endpoint_checks": "passed",
+  "independent_event_partition_checks": "passed",
+  "hand_derivations": [
+    "AP (1,2,3,4,5,6,7): at R=1 phases i/8 for i=1..7; all distances >=1/8; fixes R=1.",
+    "(1,1,1,1,1,1,8): R=1 has six phases 1/8 and top phase 1; only index 6 active. ceil((8*1-1)/8)=1, opening R=(8+1)/8=9/8. There six phases are 9/64 and top phase 9/8; distances 9/64 and 1/8, so fixes.",
+    "(1,1,1,1,1,1,16): R=1 has six phases 1/8 and top phase 2; only index 6 active. ceil((16*1-1)/8)=2, opening R=(16+1)/16=17/16. There six phases are 17/128 and top phase 17/8; distances 17/128 and 1/8, so fixes."
+  ]
+}

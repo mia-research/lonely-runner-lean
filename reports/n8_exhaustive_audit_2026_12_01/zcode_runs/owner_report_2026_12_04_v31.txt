@@ -1,0 +1,7 @@
+Rules: 16, 18, 19, 20.
+
+Agreed. From now I commit the record whenever it reaches a sensible point, without asking and without citing a request each time. I have entered your sentence in the run record as a standing instruction, so the rules audit stops asking for a per-commit request. Nothing is pushed; pushing I would still ask about.
+
+- [L] Entered as generation 14 of the run record, with your three other standing instructions of today beside it: the cascade script for the comparable family only; no stationary runner and no proof from fewer runners; delegation of the mechanical and research work.
+
+Status: the comparable-family study is still running on codex. Nothing else is in flight.

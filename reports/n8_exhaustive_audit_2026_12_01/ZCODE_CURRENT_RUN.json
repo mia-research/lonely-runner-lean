@@ -6,7 +6,8 @@
     "owner message, 2026-12-04 (root session): control handed to ZCode root, allocating work to codex, claude and subagents",
     "owner message, 2026-12-04 about 12:57 AEST: codex released; commit as we go; concentrate on one item (CURRENT_STATE.zcode_root_2026_12_04.owner_instructions_2026_12_04_1257_aest)",
     "owner message, 2026-12-04 after 13:18 AEST: no stationary runner; no references to proofs known not to extend to 8 runners (contract v2 rules 9 and 13)",
-    "owner message, 2026-12-04 (evening), reply 'Do it' to owner_report_2026_12_04_v28.txt. The root reads it as authorizing the bounded exact-rational cascade script for the comparable family that Decision 1 described, and nothing else: not the cap-49 gate, not a ruling on the run sheet, not the choice of tail target."
+    "owner message, 2026-12-04 (evening), reply 'Do it' to owner_report_2026_12_04_v28.txt. The root reads it as authorizing the bounded exact-rational cascade script for the comparable family that Decision 1 described, and nothing else: not the cap-49 gate, not a ruling on the run sheet, not the choice of tail target.",
+    "owner message, 2026-12-04 (evening): \"I don't think you need my input for a commit\". Standing instruction, in the root's reading: the root commits the record whenever it judges fit, without asking and without a per-commit request; this line is the request that RULES_n8_v5 rule 16 refers to. Pushing is not covered and stays unasked-for."
   ],
   "execution_provider": "ZCode root session. Workers: ZCode Agent subagents, codex exec, claude -p. The root is the only Lean checker, promoter and publisher.",
   "execution_handle": "ZCode session sess_72321b82-ec74-4ae8-a910-290085ae2cca",
@@ -102,9 +103,9 @@
       "state": "paused; wound down 2026-12-04. Its record: COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt and the historical_runs blocks of the two ledgers. Not actionable."
     }
   ],
-  "generation": 13,
-  "published_at_utc": "2026-12-04T10:40:41.699077+00:00",
-  "published_by_tag": "family_study",
+  "generation": 14,
+  "published_at_utc": "2026-12-04T10:46:37.168713+00:00",
+  "published_by_tag": "commit_standing",
   "generation_history": [
     {
       "generation": 1,
@@ -170,6 +171,11 @@
       "generation": 13,
       "at_utc": "2026-12-04T10:40:41.699077+00:00",
       "tag": "family_study"
+    },
+    {
+      "generation": 14,
+      "at_utc": "2026-12-04T10:46:37.168713+00:00",
+      "tag": "commit_standing"
     }
   ],
   "running_runs": [
@@ -277,5 +283,11 @@
       "zcode_preflight_lint_2026_12_04_v1.py"
     ],
     "verdict_of_record": "zcode_verdict_eval_2026_12_04_v3.py over the canonical checker's output, with a manifest from manifest_builder_2026_12_04_v5.py"
+  },
+  "standing_instructions": {
+    "commits": "owner, 2026-12-04: commit without asking; a standing request for rule 16",
+    "cascade_runs": "owner, 2026-12-04 ('Do it'): the bounded exact-rational script for the comparable family only",
+    "no_stationary_runner": "owner, 2026-12-04: no stationary runner in any form; no proof from fewer runners cited or used (contract v2, rules 9 and 13)",
+    "delegation": "owner, 2026-12-04: mechanical and research work goes to codex, Claude and subagents; the root keeps the single-writer steps"
   }
 }

@@ -1,0 +1,8 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 14 | "The data sets, whole (rule 14): every integer tuple of the family with g4 ≤ 60; the half-integer tuples with h4 ≤ 60; and the cascade on every tuple with an empty clear set, on the 200 with the least clear length, and on every 997th." | A partial data set presented as full. The cascade runs cover only a selected subset (the empty-set tuples, the 200 least, every 997th), yet they are listed under "whole".
+- Rule 13 | "The record does not say whether it has a clear point." | A claim about what exists in `docs/n8` with no search shown.
+- Rule 22 | "`(1,2,4,6,10,20,80)`, the tuple the record offers as nearby, satisfies all seven family conditions" | An outlier against the record's classification of this tuple is mentioned without (ii) what forces its witness or failure and (iii) same-or-different mechanism, each with a named script or derivation. It is not marked "not understood", and a new run and population are proposed while it is open ("It is in the data set, and it gets a line of its own").
+
+Existence step named: n/a (no existence claim)

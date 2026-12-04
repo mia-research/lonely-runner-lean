@@ -1,0 +1,15 @@
+Rules: 1, 6, 7, 8, 9, 12, 13, 14, 15, 16, 18, 19, 20, 22.
+
+**Running: the comparable-family study, on your "Do it".**
+- What I took it to cover: the bounded exact-rational cascade script for the comparable family that decision 1 described, and nothing else. The cap-49 gate, the run sheet, and the choice of tail target are still yours.
+- The design, so that it settles something either way.
+  1. The exact test of your definition, not a sampling. [PROVISIONAL: covering] It supports one claim: the decision of `SavedBandClearPoint` for one tuple. A reading g is in the way at scaled instant R exactly on the open intervals ((8k−1)/g, (8k+1)/g). [1,7] ∪ [9,15] minus those is the clear set, computed in exact rationals over the whole window. The definition fails exactly when that set is empty.
+  2. The cascade from 1/8, exactly, with every instant, every setter, and where it fixes. The displacement step is the cascade's actual step, `step` and `isMove_step` (`Fresh/Cascade.lean:266` and `:268`).
+  3. The cascade checks the test (rule 8): the fix is lonely, it equals the first clear instant, and every step satisfies `IsMove`. Each disagreement is an exception under rule 22.
+- The data sets. The exact test runs on every tuple of two whole sets (rule 14): every integer tuple of the family with g4 ≤ 60, and every half-integer tuple with h4 ≤ 60. The cascade costs more per tuple, so it runs on three subsets of each, named in the brief: every tuple with an empty clear set, the 200 with the least clear length, and every 997th.
+- What I expect from it: whether any member has no clear instant in the first two windows, which decides between "the family is empty" and "the tail must be stated at isolation strength"; and, for the tuples closest to that edge, where the cascade lands and who sets the handovers. That is the pattern your method starts with.
+- One find on the way, under rule 22. (i) The feature: the tuple `(1,2,4,6,10,20,80)` satisfies all seven family conditions. (ii) What forces that: the seven inequalities evaluated directly, an exact check by the root on 2026-12-04 (17 < 20; 51 < 80; 10 < (25/3)·6; 20 < 6·10; 80 < 7·20; 80 < 27·10; 80 < 75·6). (iii) Same or different: this is a membership fact, not a cascade outcome. Whether the tuple has a clear instant in the first two windows is NOT UNDERSTOOD. The record says of it only "not asserted to be in a near-kernel or a no-band family" (`comparable_tail_handover_v1.md:34`, quoted in the search of owner_report_2026_12_04_v28.txt). The running study is the artifact that settles it.
+- The auditor refused my first three drafts of the brief. The reason worth telling you: I had proposed skipping tuples by a length comparison, which establishes a clear instant by covering. The brief now allows a skip only when the script has produced an exact instant that is clear for all seven readings.
+- When it returns, the script and its results go to an independent review against the Lean definitions before any of it is relied on.
+
+Commit `ad5d992a`, on your instruction. Run record at generation 13.
