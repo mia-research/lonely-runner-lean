@@ -1,0 +1,1996 @@
+[
+ {
+  "dataset": "A",
+  "index": 221819,
+  "h": [
+   1,
+   3,
+   4,
+   5,
+   7,
+   18,
+   52
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "3",
+   "4",
+   "5",
+   "7",
+   "18",
+   "52"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "+3",
+   "-4",
+   "-3",
+   "-1",
+   "+2",
+   "-4"
+  ],
+  "slow_tuple_h1_to_h4": [
+   3,
+   4,
+   5,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "22/117",
+  "S6_components": 16,
+  "longest_S6": "5/36",
+  "two_over_g6": "1/26",
+  "first_S6_component_longer_than_2_over_g6": [
+   "65/18",
+   "15/4"
+  ],
+  "R_star": "1",
+  "S6_component_containing_R_star": [
+   "1",
+   "1"
+  ],
+  "clear_length": "47/117",
+  "clear_components": 16,
+  "start_class": "K0",
+  "cascade": {
+   "fix": "1",
+   "status": "fixed",
+   "steps": 0,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "1",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": true,
+  "cascade_here_equals_recorded_trace": true
+ },
+ {
+  "dataset": "A",
+  "index": 221820,
+  "h": [
+   1,
+   3,
+   4,
+   5,
+   7,
+   18,
+   53
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "3",
+   "4",
+   "5",
+   "7",
+   "18",
+   "53"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "+3",
+   "-4",
+   "-3",
+   "-1",
+   "+2",
+   "-3"
+  ],
+  "slow_tuple_h1_to_h4": [
+   3,
+   4,
+   5,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "89/477",
+  "S6_components": 16,
+  "longest_S6": "5/36",
+  "two_over_g6": "2/53",
+  "first_S6_component_longer_than_2_over_g6": [
+   "65/18",
+   "15/4"
+  ],
+  "R_star": "1",
+  "S6_component_containing_R_star": [
+   "1",
+   "1"
+  ],
+  "clear_length": "1141/2385",
+  "clear_components": 16,
+  "start_class": "K0",
+  "cascade": {
+   "fix": "1",
+   "status": "fixed",
+   "steps": 0,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "1",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": false,
+  "cascade_here_equals_recorded_trace": null
+ },
+ {
+  "dataset": "A",
+  "index": 221821,
+  "h": [
+   1,
+   3,
+   4,
+   5,
+   7,
+   18,
+   54
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "3",
+   "4",
+   "5",
+   "7",
+   "18",
+   "54"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "+3",
+   "-4",
+   "-3",
+   "-1",
+   "+2",
+   "-2"
+  ],
+  "slow_tuple_h1_to_h4": [
+   3,
+   4,
+   5,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "5/27",
+  "S6_components": 16,
+  "longest_S6": "5/36",
+  "two_over_g6": "1/27",
+  "first_S6_component_longer_than_2_over_g6": [
+   "65/18",
+   "15/4"
+  ],
+  "R_star": "1",
+  "S6_component_containing_R_star": [
+   "1",
+   "1"
+  ],
+  "clear_length": "61/135",
+  "clear_components": 20,
+  "start_class": "K0",
+  "cascade": {
+   "fix": "1",
+   "status": "fixed",
+   "steps": 0,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "1",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": true,
+  "cascade_here_equals_recorded_trace": true
+ },
+ {
+  "dataset": "A",
+  "index": 221822,
+  "h": [
+   1,
+   3,
+   4,
+   5,
+   7,
+   18,
+   55
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "3",
+   "4",
+   "5",
+   "7",
+   "18",
+   "55"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "+3",
+   "-4",
+   "-3",
+   "-1",
+   "+2",
+   "-1"
+  ],
+  "slow_tuple_h1_to_h4": [
+   3,
+   4,
+   5,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "91/495",
+  "S6_components": 16,
+  "longest_S6": "5/36",
+  "two_over_g6": "2/55",
+  "first_S6_component_longer_than_2_over_g6": [
+   "65/18",
+   "15/4"
+  ],
+  "R_star": "1",
+  "S6_component_containing_R_star": [
+   "1",
+   "1"
+  ],
+  "clear_length": "5/11",
+  "clear_components": 20,
+  "start_class": "K0",
+  "cascade": {
+   "fix": "1",
+   "status": "fixed",
+   "steps": 0,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "1",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": true,
+  "cascade_here_equals_recorded_trace": true
+ },
+ {
+  "dataset": "A",
+  "index": 221823,
+  "h": [
+   1,
+   3,
+   4,
+   5,
+   7,
+   18,
+   56
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "3",
+   "4",
+   "5",
+   "7",
+   "18",
+   "56"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "+3",
+   "-4",
+   "-3",
+   "-1",
+   "+2",
+   "0"
+  ],
+  "slow_tuple_h1_to_h4": [
+   3,
+   4,
+   5,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "23/126",
+  "S6_components": 16,
+  "longest_S6": "5/36",
+  "two_over_g6": "1/28",
+  "first_S6_component_longer_than_2_over_g6": [
+   "65/18",
+   "15/4"
+  ],
+  "R_star": "25/18",
+  "S6_component_containing_R_star": [
+   "25/18",
+   "7/5"
+  ],
+  "clear_length": "16/35",
+  "clear_components": 12,
+  "start_class": "K2plus",
+  "cascade": {
+   "fix": "25/18",
+   "status": "fixed",
+   "steps": 3,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [
+      6
+     ],
+     "active_readings": [
+      "56"
+     ],
+     "target": "57/56",
+     "setters": [
+      6
+     ],
+     "setter_readings": [
+      "56"
+     ],
+     "isMove": true
+    },
+    {
+     "n": 1,
+     "R": "57/56",
+     "active_indices": [
+      4
+     ],
+     "active_readings": [
+      "7"
+     ],
+     "target": "9/7",
+     "setters": [
+      4
+     ],
+     "setter_readings": [
+      "7"
+     ],
+     "isMove": true
+    },
+    {
+     "n": 2,
+     "R": "9/7",
+     "active_indices": [
+      5,
+      6
+     ],
+     "active_readings": [
+      "18",
+      "56"
+     ],
+     "target": "25/18",
+     "setters": [
+      5
+     ],
+     "setter_readings": [
+      "18"
+     ],
+     "isMove": true
+    },
+    {
+     "n": 3,
+     "R": "25/18",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "25/18",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": true,
+  "cascade_here_equals_recorded_trace": true
+ },
+ {
+  "dataset": "A",
+  "index": 221824,
+  "h": [
+   1,
+   3,
+   4,
+   5,
+   7,
+   18,
+   57
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "3",
+   "4",
+   "5",
+   "7",
+   "18",
+   "57"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "+3",
+   "-4",
+   "-3",
+   "-1",
+   "+2",
+   "+1"
+  ],
+  "slow_tuple_h1_to_h4": [
+   3,
+   4,
+   5,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "31/171",
+  "S6_components": 16,
+  "longest_S6": "5/36",
+  "two_over_g6": "2/57",
+  "first_S6_component_longer_than_2_over_g6": [
+   "65/18",
+   "15/4"
+  ],
+  "R_star": "1",
+  "S6_component_containing_R_star": [
+   "1",
+   "1"
+  ],
+  "clear_length": "71/171",
+  "clear_components": 16,
+  "start_class": "K0",
+  "cascade": {
+   "fix": "1",
+   "status": "fixed",
+   "steps": 0,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "1",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": true,
+  "cascade_here_equals_recorded_trace": true
+ },
+ {
+  "dataset": "A",
+  "index": 221825,
+  "h": [
+   1,
+   3,
+   4,
+   5,
+   7,
+   18,
+   58
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "3",
+   "4",
+   "5",
+   "7",
+   "18",
+   "58"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "+3",
+   "-4",
+   "-3",
+   "-1",
+   "+2",
+   "+2"
+  ],
+  "slow_tuple_h1_to_h4": [
+   3,
+   4,
+   5,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "47/261",
+  "S6_components": 16,
+  "longest_S6": "5/36",
+  "two_over_g6": "1/29",
+  "first_S6_component_longer_than_2_over_g6": [
+   "65/18",
+   "15/4"
+  ],
+  "R_star": "1",
+  "S6_component_containing_R_star": [
+   "1",
+   "1"
+  ],
+  "clear_length": "563/1305",
+  "clear_components": 20,
+  "start_class": "K0",
+  "cascade": {
+   "fix": "1",
+   "status": "fixed",
+   "steps": 0,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "1",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": true,
+  "cascade_here_equals_recorded_trace": true
+ },
+ {
+  "dataset": "A",
+  "index": 221826,
+  "h": [
+   1,
+   3,
+   4,
+   5,
+   7,
+   18,
+   59
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "3",
+   "4",
+   "5",
+   "7",
+   "18",
+   "59"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "+3",
+   "-4",
+   "-3",
+   "-1",
+   "+2",
+   "+3"
+  ],
+  "slow_tuple_h1_to_h4": [
+   3,
+   4,
+   5,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "95/531",
+  "S6_components": 16,
+  "longest_S6": "5/36",
+  "two_over_g6": "2/59",
+  "first_S6_component_longer_than_2_over_g6": [
+   "65/18",
+   "15/4"
+  ],
+  "R_star": "1",
+  "S6_component_containing_R_star": [
+   "1",
+   "1"
+  ],
+  "clear_length": "137/295",
+  "clear_components": 20,
+  "start_class": "K0",
+  "cascade": {
+   "fix": "1",
+   "status": "fixed",
+   "steps": 0,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "1",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": true,
+  "cascade_here_equals_recorded_trace": true
+ },
+ {
+  "dataset": "A",
+  "index": 221893,
+  "h": [
+   1,
+   3,
+   4,
+   5,
+   7,
+   19,
+   52
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "3",
+   "4",
+   "5",
+   "7",
+   "19",
+   "52"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "+3",
+   "-4",
+   "-3",
+   "-1",
+   "+3",
+   "-4"
+  ],
+  "slow_tuple_h1_to_h4": [
+   3,
+   4,
+   5,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "45/247",
+  "S6_components": 16,
+  "longest_S6": "22/133",
+  "two_over_g6": "1/26",
+  "first_S6_component_longer_than_2_over_g6": [
+   "25/19",
+   "7/5"
+  ],
+  "R_star": "1",
+  "S6_component_containing_R_star": [
+   "1",
+   "1"
+  ],
+  "clear_length": "1221/1729",
+  "clear_components": 20,
+  "start_class": "K0",
+  "cascade": {
+   "fix": "1",
+   "status": "fixed",
+   "steps": 0,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "1",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": false,
+  "cascade_here_equals_recorded_trace": null
+ },
+ {
+  "dataset": "A",
+  "index": 221894,
+  "h": [
+   1,
+   3,
+   4,
+   5,
+   7,
+   19,
+   53
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "3",
+   "4",
+   "5",
+   "7",
+   "19",
+   "53"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "+3",
+   "-4",
+   "-3",
+   "-1",
+   "+3",
+   "-3"
+  ],
+  "slow_tuple_h1_to_h4": [
+   3,
+   4,
+   5,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "182/1007",
+  "S6_components": 16,
+  "longest_S6": "22/133",
+  "two_over_g6": "2/53",
+  "first_S6_component_longer_than_2_over_g6": [
+   "25/19",
+   "7/5"
+  ],
+  "R_star": "1",
+  "S6_component_containing_R_star": [
+   "1",
+   "1"
+  ],
+  "clear_length": "24552/35245",
+  "clear_components": 24,
+  "start_class": "K0",
+  "cascade": {
+   "fix": "1",
+   "status": "fixed",
+   "steps": 0,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "1",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": false,
+  "cascade_here_equals_recorded_trace": null
+ },
+ {
+  "dataset": "A",
+  "index": 221895,
+  "h": [
+   1,
+   3,
+   4,
+   5,
+   7,
+   19,
+   54
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "3",
+   "4",
+   "5",
+   "7",
+   "19",
+   "54"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "+3",
+   "-4",
+   "-3",
+   "-1",
+   "+3",
+   "-2"
+  ],
+  "slow_tuple_h1_to_h4": [
+   3,
+   4,
+   5,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "92/513",
+  "S6_components": 16,
+  "longest_S6": "22/133",
+  "two_over_g6": "1/27",
+  "first_S6_component_longer_than_2_over_g6": [
+   "25/19",
+   "7/5"
+  ],
+  "R_star": "1",
+  "S6_component_containing_R_star": [
+   "1",
+   "1"
+  ],
+  "clear_length": "1784/2565",
+  "clear_components": 20,
+  "start_class": "K0",
+  "cascade": {
+   "fix": "1",
+   "status": "fixed",
+   "steps": 0,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "1",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": false,
+  "cascade_here_equals_recorded_trace": null
+ },
+ {
+  "dataset": "A",
+  "index": 281279,
+  "h": [
+   1,
+   4,
+   5,
+   6,
+   7,
+   18,
+   52
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "4",
+   "5",
+   "6",
+   "7",
+   "18",
+   "52"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "+2",
+   "-4"
+  ],
+  "slow_tuple_h1_to_h4": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "22/117",
+  "S6_components": 16,
+  "longest_S6": "1/6",
+  "two_over_g6": "1/26",
+  "first_S6_component_longer_than_2_over_g6": [
+   "17/7",
+   "5/2"
+  ],
+  "R_star": "1",
+  "S6_component_containing_R_star": [
+   "1",
+   "1"
+  ],
+  "clear_length": "857/819",
+  "clear_components": 28,
+  "start_class": "K0",
+  "cascade": {
+   "fix": "1",
+   "status": "fixed",
+   "steps": 0,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "1",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": false,
+  "cascade_here_equals_recorded_trace": null
+ },
+ {
+  "dataset": "A",
+  "index": 281280,
+  "h": [
+   1,
+   4,
+   5,
+   6,
+   7,
+   18,
+   53
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "4",
+   "5",
+   "6",
+   "7",
+   "18",
+   "53"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "+2",
+   "-3"
+  ],
+  "slow_tuple_h1_to_h4": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "89/477",
+  "S6_components": 16,
+  "longest_S6": "1/6",
+  "two_over_g6": "2/53",
+  "first_S6_component_longer_than_2_over_g6": [
+   "17/7",
+   "5/2"
+  ],
+  "R_star": "1",
+  "S6_component_containing_R_star": [
+   "1",
+   "1"
+  ],
+  "clear_length": "193/159",
+  "clear_components": 20,
+  "start_class": "K0",
+  "cascade": {
+   "fix": "1",
+   "status": "fixed",
+   "steps": 0,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "1",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": false,
+  "cascade_here_equals_recorded_trace": null
+ },
+ {
+  "dataset": "A",
+  "index": 281281,
+  "h": [
+   1,
+   4,
+   5,
+   6,
+   7,
+   18,
+   54
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "4",
+   "5",
+   "6",
+   "7",
+   "18",
+   "54"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "+2",
+   "-2"
+  ],
+  "slow_tuple_h1_to_h4": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "5/27",
+  "S6_components": 16,
+  "longest_S6": "1/6",
+  "two_over_g6": "1/27",
+  "first_S6_component_longer_than_2_over_g6": [
+   "17/7",
+   "5/2"
+  ],
+  "R_star": "1",
+  "S6_component_containing_R_star": [
+   "1",
+   "1"
+  ],
+  "clear_length": "229/189",
+  "clear_components": 24,
+  "start_class": "K0",
+  "cascade": {
+   "fix": "1",
+   "status": "fixed",
+   "steps": 0,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "1",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": false,
+  "cascade_here_equals_recorded_trace": null
+ },
+ {
+  "dataset": "A",
+  "index": 281282,
+  "h": [
+   1,
+   4,
+   5,
+   6,
+   7,
+   18,
+   55
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "4",
+   "5",
+   "6",
+   "7",
+   "18",
+   "55"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "+2",
+   "-1"
+  ],
+  "slow_tuple_h1_to_h4": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "91/495",
+  "S6_components": 16,
+  "longest_S6": "1/6",
+  "two_over_g6": "2/55",
+  "first_S6_component_longer_than_2_over_g6": [
+   "17/7",
+   "5/2"
+  ],
+  "R_star": "1",
+  "S6_component_containing_R_star": [
+   "1",
+   "1"
+  ],
+  "clear_length": "3713/3465",
+  "clear_components": 28,
+  "start_class": "K0",
+  "cascade": {
+   "fix": "1",
+   "status": "fixed",
+   "steps": 0,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "1",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": false,
+  "cascade_here_equals_recorded_trace": null
+ },
+ {
+  "dataset": "A",
+  "index": 281283,
+  "h": [
+   1,
+   4,
+   5,
+   6,
+   7,
+   18,
+   56
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "4",
+   "5",
+   "6",
+   "7",
+   "18",
+   "56"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "+2",
+   "0"
+  ],
+  "slow_tuple_h1_to_h4": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "23/126",
+  "S6_components": 16,
+  "longest_S6": "1/6",
+  "two_over_g6": "1/28",
+  "first_S6_component_longer_than_2_over_g6": [
+   "17/7",
+   "5/2"
+  ],
+  "R_star": "137/56",
+  "S6_component_containing_R_star": [
+   "17/7",
+   "5/2"
+  ],
+  "clear_length": "68/63",
+  "clear_components": 20,
+  "start_class": "K2plus",
+  "cascade": {
+   "fix": "137/56",
+   "status": "fixed",
+   "steps": 7,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [
+      6
+     ],
+     "active_readings": [
+      "56"
+     ],
+     "target": "57/56",
+     "setters": [
+      6
+     ],
+     "setter_readings": [
+      "56"
+     ],
+     "isMove": true
+    },
+    {
+     "n": 1,
+     "R": "57/56",
+     "active_indices": [
+      4
+     ],
+     "active_readings": [
+      "7"
+     ],
+     "target": "9/7",
+     "setters": [
+      4
+     ],
+     "setter_readings": [
+      "7"
+     ],
+     "isMove": true
+    },
+    {
+     "n": 2,
+     "R": "9/7",
+     "active_indices": [
+      3,
+      5,
+      6
+     ],
+     "active_readings": [
+      "6",
+      "18",
+      "56"
+     ],
+     "target": "3/2",
+     "setters": [
+      3
+     ],
+     "setter_readings": [
+      "6"
+     ],
+     "isMove": true
+    },
+    {
+     "n": 3,
+     "R": "3/2",
+     "active_indices": [
+      2
+     ],
+     "active_readings": [
+      "5"
+     ],
+     "target": "9/5",
+     "setters": [
+      2
+     ],
+     "setter_readings": [
+      "5"
+     ],
+     "isMove": true
+    },
+    {
+     "n": 4,
+     "R": "9/5",
+     "active_indices": [
+      1,
+      5
+     ],
+     "active_readings": [
+      "4",
+      "18"
+     ],
+     "target": "9/4",
+     "setters": [
+      1
+     ],
+     "setter_readings": [
+      "4"
+     ],
+     "isMove": true
+    },
+    {
+     "n": 5,
+     "R": "9/4",
+     "active_indices": [
+      4,
+      5
+     ],
+     "active_readings": [
+      "7",
+      "18"
+     ],
+     "target": "17/7",
+     "setters": [
+      4
+     ],
+     "setter_readings": [
+      "7"
+     ],
+     "isMove": true
+    },
+    {
+     "n": 6,
+     "R": "17/7",
+     "active_indices": [
+      6
+     ],
+     "active_readings": [
+      "56"
+     ],
+     "target": "137/56",
+     "setters": [
+      6
+     ],
+     "setter_readings": [
+      "56"
+     ],
+     "isMove": true
+    },
+    {
+     "n": 7,
+     "R": "137/56",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "137/56",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": false,
+  "cascade_here_equals_recorded_trace": null
+ },
+ {
+  "dataset": "A",
+  "index": 281284,
+  "h": [
+   1,
+   4,
+   5,
+   6,
+   7,
+   18,
+   57
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "4",
+   "5",
+   "6",
+   "7",
+   "18",
+   "57"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "+2",
+   "+1"
+  ],
+  "slow_tuple_h1_to_h4": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "31/171",
+  "S6_components": 16,
+  "longest_S6": "1/6",
+  "two_over_g6": "2/57",
+  "first_S6_component_longer_than_2_over_g6": [
+   "17/7",
+   "5/2"
+  ],
+  "R_star": "1",
+  "S6_component_containing_R_star": [
+   "1",
+   "1"
+  ],
+  "clear_length": "1469/1197",
+  "clear_components": 24,
+  "start_class": "K0",
+  "cascade": {
+   "fix": "1",
+   "status": "fixed",
+   "steps": 0,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "1",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": false,
+  "cascade_here_equals_recorded_trace": null
+ },
+ {
+  "dataset": "A",
+  "index": 281285,
+  "h": [
+   1,
+   4,
+   5,
+   6,
+   7,
+   18,
+   58
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "4",
+   "5",
+   "6",
+   "7",
+   "18",
+   "58"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "+2",
+   "+2"
+  ],
+  "slow_tuple_h1_to_h4": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "47/261",
+  "S6_components": 16,
+  "longest_S6": "1/6",
+  "two_over_g6": "1/29",
+  "first_S6_component_longer_than_2_over_g6": [
+   "17/7",
+   "5/2"
+  ],
+  "R_star": "1",
+  "S6_component_containing_R_star": [
+   "1",
+   "1"
+  ],
+  "clear_length": "1999/1827",
+  "clear_components": 28,
+  "start_class": "K0",
+  "cascade": {
+   "fix": "1",
+   "status": "fixed",
+   "steps": 0,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "1",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": false,
+  "cascade_here_equals_recorded_trace": null
+ },
+ {
+  "dataset": "A",
+  "index": 281286,
+  "h": [
+   1,
+   4,
+   5,
+   6,
+   7,
+   18,
+   59
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "4",
+   "5",
+   "6",
+   "7",
+   "18",
+   "59"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "+2",
+   "+3"
+  ],
+  "slow_tuple_h1_to_h4": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "95/531",
+  "S6_components": 16,
+  "longest_S6": "1/6",
+  "two_over_g6": "2/59",
+  "first_S6_component_longer_than_2_over_g6": [
+   "17/7",
+   "5/2"
+  ],
+  "R_star": "1",
+  "S6_component_containing_R_star": [
+   "1",
+   "1"
+  ],
+  "clear_length": "529/531",
+  "clear_components": 24,
+  "start_class": "K0",
+  "cascade": {
+   "fix": "1",
+   "status": "fixed",
+   "steps": 0,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "1",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": false,
+  "cascade_here_equals_recorded_trace": null
+ },
+ {
+  "dataset": "A",
+  "index": 281353,
+  "h": [
+   1,
+   4,
+   5,
+   6,
+   7,
+   19,
+   52
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "4",
+   "5",
+   "6",
+   "7",
+   "19",
+   "52"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "+3",
+   "-4"
+  ],
+  "slow_tuple_h1_to_h4": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "45/247",
+  "S6_components": 20,
+  "longest_S6": "22/133",
+  "two_over_g6": "1/26",
+  "first_S6_component_longer_than_2_over_g6": [
+   "17/7",
+   "47/19"
+  ],
+  "R_star": "1",
+  "S6_component_containing_R_star": [
+   "1",
+   "1"
+  ],
+  "clear_length": "599/741",
+  "clear_components": 24,
+  "start_class": "K0",
+  "cascade": {
+   "fix": "1",
+   "status": "fixed",
+   "steps": 0,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "1",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": false,
+  "cascade_here_equals_recorded_trace": null
+ },
+ {
+  "dataset": "A",
+  "index": 281354,
+  "h": [
+   1,
+   4,
+   5,
+   6,
+   7,
+   19,
+   53
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "4",
+   "5",
+   "6",
+   "7",
+   "19",
+   "53"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "+3",
+   "-3"
+  ],
+  "slow_tuple_h1_to_h4": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "182/1007",
+  "S6_components": 20,
+  "longest_S6": "22/133",
+  "two_over_g6": "2/53",
+  "first_S6_component_longer_than_2_over_g6": [
+   "17/7",
+   "47/19"
+  ],
+  "R_star": "1",
+  "S6_component_containing_R_star": [
+   "1",
+   "1"
+  ],
+  "clear_length": "16162/21147",
+  "clear_components": 28,
+  "start_class": "K0",
+  "cascade": {
+   "fix": "1",
+   "status": "fixed",
+   "steps": 0,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "1",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": false,
+  "cascade_here_equals_recorded_trace": null
+ },
+ {
+  "dataset": "A",
+  "index": 281355,
+  "h": [
+   1,
+   4,
+   5,
+   6,
+   7,
+   19,
+   54
+  ],
+  "den": 1,
+  "g": [
+   "1",
+   "4",
+   "5",
+   "6",
+   "7",
+   "19",
+   "54"
+  ],
+  "signed_classes_at_R1": [
+   "+1",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "+3",
+   "-2"
+  ],
+  "slow_tuple_h1_to_h4": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "longest_S5": "5/28",
+  "S5_components": 16,
+  "two_over_g5_plus_four_over_g6": "92/513",
+  "S6_components": 20,
+  "longest_S6": "22/133",
+  "two_over_g6": "1/27",
+  "first_S6_component_longer_than_2_over_g6": [
+   "17/7",
+   "47/19"
+  ],
+  "R_star": "1",
+  "S6_component_containing_R_star": [
+   "1",
+   "1"
+  ],
+  "clear_length": "1112/1197",
+  "clear_components": 24,
+  "start_class": "K0",
+  "cascade": {
+   "fix": "1",
+   "status": "fixed",
+   "steps": 0,
+   "trace": [
+    {
+     "n": 0,
+     "R": "1",
+     "active_indices": [],
+     "active_readings": [],
+     "target": "1",
+     "setters": [],
+     "setter_readings": [],
+     "isMove": true
+    }
+   ],
+   "exceptions": [],
+   "checks": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d": true
+   }
+  },
+  "already_traced_by_the_study": false,
+  "cascade_here_equals_recorded_trace": null
+ }
+]

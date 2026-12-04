@@ -1,0 +1,27 @@
+Rules: 1,8,9,10,13,15,17,18,22.
+
+[OBS] Framework objective: explain why admissible changes force displacement of the AP/grid isolation; ARW item 1 (tail displacement mechanism/applicability), not programme completion. Existing q=80 E3 record is row index 221847 in A_cascades_v1.jsonl, selected group `smallest_200`; its normalized g is exactly (1,3,4,5,7,18,80). It is NOT the unrelated named_tuple_v1 record (1,2,4,6,10,20,80).
+
+[OBS] Provenance: verifier_repair_v3/verifier_v3.py run against the existing study directory (only; no population generation or cascade search) independently recomputed recorded steps using exact Fractions, the strict InWay predicate and maximum next-opening rule, and bound each trace to the matching tuple row. It passed 589/589 A selected traces and 1,107 recorded instants, including this 13-move trace; receipt at /tmp/q80_verifier_existing_record_v2.json. The existing record's status is an observation, not a proof. The verifier did not recompute clear-set lengths/components; irrelevant to validating this cascade chain.
+
+[P] Exact native opening rule in phase coordinate R=8t for disparity d:
+H_d(R)=(8 ceil(dR/8 - 1/8)+1)/d.
+The next phase is max(R, max_d H_d(R)); a reader is active iff its phase is strictly within 1/8 of an integer, equivalently H_d(R)>R. Equal maxima all belong to the setter set. This states the existing rule, not a new cap or move budget.
+
+[OBS] Actual q=80 record chain; at every row the target is the unique maximum opening (there are no ties):
+R=1 --80-->81/80 --7-->9/7 --18-->25/18 --80-->113/80 --5-->9/5 --4-->9/4 --7-->17/7 --3-->3 --80-->241/80 --5-->17/5 --7-->25/7 --18-->65/18 --80-->289/80.
+There are exactly 13 moves (14 recorded states including terminal fixed state). The active set can contain non-setters: at R=9/5 it is {4,18,80}, but 4 alone has the largest next opening 9/4. At R=17/5 it is {7,80}, and 7 alone sets 25/7. This is actual-reader competition, not a count of active readers.
+
+[OBS] Feature (rule 22): the q-reading repeatedly re-enters the strict 1/8 in-way band after the fixed core readers hand off. Its first displacement at R=1 creates 81/80; the core 7 and 18 then hand off to 9/7 and 25/18; q re-enters and sets 113/80. Later q again sets 241/80 and 289/80, while core readings 5,4,7,3,5,7,18 supply the intervening and competing handoffs. This cyclic alternation is the feature distinguishing it from the q=54..56 trace summarized in CLAUDE_GRID54_TO56_APPLICATION_v2, where the first q-induced move hands to 7, then 18, then the q reading is already clear at the 25/18 landing.
+
+[P] Exact local handoff inequalities (fully specify parameter intervals, including ties) can be written without a hidden approximation. For any current phase R and proposed target T, disparity q does not outrank T iff
+ceil(qR/8-1/8) <= (qT-1)/8,
+which is equivalently the union over integers k of the exact rational half-open cells
+8k-1 < qR <= 8k+7 and q >= (8k+1)/T.
+Equality q=(8k+1)/T is a setter tie; strict inequality is a strict non-setter. q is active precisely on the open cells 8k-1 < qR < 8k+1 (strict endpoints are clear). These conditions, alongside the same inequalities for each fixed core disparity and equality of the winning max, are the exact parameter test at every handoff; they do not assert a global q-shape.
+
+[OBS] At q=80 the exact decisive phases and openings are: R=1, H80=81/80; at 81/80 q is on a clear endpoint (80R/8=81/8); at 9/7 q is clear (80R/8=90/7, distance 1/7); at 25/18 q is active and H80=113/80; at 113/80 it is clear at endpoint 113/8; at 9/5 it is active but H4=9/4 dominates; at 3 q sets 241/80; at 17/5 it is active but H7=25/7 dominates; at 65/18 q sets 289/80. The remaining target checks are the unique core openings recorded above. Strict InWay makes phase distance exactly 1/8 clear, as at 81/80 and 113/80.
+
+[P] Same mechanism: same native max-next-opening cascade and same seven-reading inserted-family deformation, with q itself switching between setter, clear reader and non-setter; no alternate isolation principle. No formula, endpoint 80 or finite move count is offered as a global bound. Physical speeds a and a+d for d in the listed tuple have a>0, are all positive and pairwise distinct; this realizes the exact disparities without a stationary runner. The record itself is normalized and does not constitute a universal physical theorem.
+
+[OWED] This explains one finite selected trajectory, not the full tail domain or all real q, does not complete ARW item 1, does not prove universal applicability, and does not alter canonical frontier V46. No Lean run or proof acceptance is claimed. Existing source-reviewed q=54..56 derivation is reused as a contrast only; it remains source-only/unaccepted per its own file.

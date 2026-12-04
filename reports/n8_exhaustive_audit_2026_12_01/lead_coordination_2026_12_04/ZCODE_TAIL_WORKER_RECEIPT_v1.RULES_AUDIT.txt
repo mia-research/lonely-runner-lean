@@ -1,0 +1,11 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 1 | "Two length certificates for the named claim "this tuple has a clear instant in [1,7] ∪ [9,15]"" … "their place in the displacement frame is not named." | The draft offers an existence claim (a clear instant exists) but names none of the displacement frame steps from rules 1 to 4.
+- Rule 8 | "Rc, a slow component (readings g0 to g4) longer than 2/g5 + 4/g6; Rd, a six-reading component (g0 to g5) longer than 2/g6" … "They are pattern-step rules about where a clear instant is, not statements about the cascade's displacement" | Component lengths are a proxy. They are tracked with no cascade object named and no test through the cascade.
+- Rule 22 | "[T 90813/102496] A: blockers of class −1, all in their first in-the-way interval after R = 1." | The 11,683 rows outside this count are reported only as a count. There is no (i) distinguishing feature, (ii) what forces it or (iii) same or different mechanism, and they are not marked not understood.
+- Rule 22 | "[T 173/182] A: the second move is set by the top slow reading." | The 9 traces outside this count are reported only as a count. There is no (i), (ii) or (iii), and they are not marked not understood.
+- Rule 22 | "Same mechanism as the hits of the same start class; a failure of Rc's hypothesis only. Understood." | Item (iii) gives no named script or derivation, yet the exception is marked understood.
+- Rule 21 | "per the handoff message of 2026-12-04 carrying the owner's authorization" | A hand-back or notification from another agent is treated as the owner's approval.
+
+Existence step named: none. The Rc/Rd covering certificates support an existence claim and name no step of rules 1 to 4.

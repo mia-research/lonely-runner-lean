@@ -1,0 +1,484 @@
+'N8Review.GridTop54To56.gridTopOffset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopSpeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopReadings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopIndex54' depends on axioms: [propext]
+'N8Review.GridTop54To56.gridTopOffset_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:38:39: warning: This simp argument is unused:
+  Fin.cases
+
+Hint: Omit it from the simp argument list.
+  simp [gridTopOffset,̵ ̵F̵i̵n̵.̵c̵a̵s̵e̵s̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:38:50: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'N8Review.GridTop54To56.gridTopOffset_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:42:57: warning: unused variable `hqhi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:45:55: warning: This simp argument is unused:
+  Fin.cases
+
+Hint: Omit it from the simp argument list.
+  simp [gridTopOffset,̵ ̵F̵i̵n̵.̵c̵a̵s̵e̵s̵] at hij ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:46:4: warning: 'norm_num at hij ⊢' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'N8Review.GridTop54To56.gridTopOffset_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopArrangement' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:75:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  a + gridTopOffset q i - a
+in the target expression
+  |a + gridTopOffset q i - (a + 0)| = gridTopOffset q i
+
+case h
+a q : ℝ
+hqlo : 54 ≤ q
+i : Fin 8
+hi : i ∈ ↑(Finset.univ.erase 0)
+hi0 : i ≠ 0
+hzero : gridTopOffset q 0 = 0
+ho : 0 ≤ gridTopOffset q i
+⊢ |a + gridTopOffset q i - (a + 0)| = gridTopOffset q i
+'N8Review.GridTop54To56.gridTopDisparities' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:80:47: warning: unused variable `hqhi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.GridTop54To56.gridTopDmin' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:109:26: warning: This simp argument is unused:
+  Fin.cases
+
+Hint: Omit it from the simp argument list.
+  simp [gridTopIndex54,̵ ̵F̵i̵n̵.̵c̵a̵s̵e̵s̵] at hij ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:109:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:109:50: warning: 'norm_num at hij ⊢' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'N8Review.GridTop54To56.gridTop54CompleteResidues' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:117:71: warning: This simp argument is unused:
+  Fin.cases
+
+Hint: Omit it from the simp argument list.
+  simp [gridTopSpeed, gridTopOffset, gridTopIndex54,̵ ̵F̵i̵n̵.̵c̵a̵s̵e̵s̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:117:86: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:117:86: warning: 'norm_num' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'N8Review.GridTop54To56.gridTop54GlobalIsolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_clear_start_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_clear_start_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_start_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopB_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:176:48: warning: unused variable `hqhi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.GridTop54To56.gridTopB_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:190:32: error: linarith failed to find a contradiction
+case «1».h1.h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨1, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨1, ⋯⟩ ≠ 5
+a✝ : gridTopOffset q ((fun i => i) ⟨1, ⋯⟩) * gridTopB q < ↑0 + 1 / 8
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:190:32: error: linarith failed to find a contradiction
+case «1».h2.h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨1, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨1, ⋯⟩ ≠ 5
+a✝ : ↑0 + 7 / 8 < gridTopOffset q ((fun i => i) ⟨1, ⋯⟩) * gridTopB q
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:191:32: error: linarith failed to find a contradiction
+case «2».h1.h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨2, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨2, ⋯⟩ ≠ 5
+a✝ : gridTopOffset q ((fun i => i) ⟨2, ⋯⟩) * gridTopB q < ↑0 + 1 / 8
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:191:32: error: linarith failed to find a contradiction
+case «2».h2.h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨2, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨2, ⋯⟩ ≠ 5
+a✝ : ↑0 + 7 / 8 < gridTopOffset q ((fun i => i) ⟨2, ⋯⟩) * gridTopB q
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:192:32: error: linarith failed to find a contradiction
+case «3».h1.h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨3, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨3, ⋯⟩ ≠ 5
+a✝ : gridTopOffset q ((fun i => i) ⟨3, ⋯⟩) * gridTopB q < ↑0 + 1 / 8
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:192:32: error: linarith failed to find a contradiction
+case «3».h2.h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨3, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨3, ⋯⟩ ≠ 5
+a✝ : ↑0 + 7 / 8 < gridTopOffset q ((fun i => i) ⟨3, ⋯⟩) * gridTopB q
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:193:32: error: linarith failed to find a contradiction
+case «4».h1.h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨4, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨4, ⋯⟩ ≠ 5
+a✝ : gridTopOffset q ((fun i => i) ⟨4, ⋯⟩) * gridTopB q < ↑0 + 1 / 8
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:193:32: error: linarith failed to find a contradiction
+case «4».h2.h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨4, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨4, ⋯⟩ ≠ 5
+a✝ : ↑0 + 7 / 8 < gridTopOffset q ((fun i => i) ⟨4, ⋯⟩) * gridTopB q
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:195:32: error: linarith failed to find a contradiction
+case «6».h1.h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨6, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨6, ⋯⟩ ≠ 5
+a✝ : gridTopOffset q ((fun i => i) ⟨6, ⋯⟩) * gridTopB q < ↑2 + 1 / 8
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:195:32: error: linarith failed to find a contradiction
+case «6».h2.h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨6, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨6, ⋯⟩ ≠ 5
+a✝ : ↑2 + 7 / 8 < gridTopOffset q ((fun i => i) ⟨6, ⋯⟩) * gridTopB q
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:199:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  gridTopOffset q 7
+in the target expression
+  1 / 8 ≤ distInt (gridTopOffset q ((fun i => i) ⟨7, ⋯⟩) * gridTopB q)
+
+case «7»
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 56
+hb1 : 1 / 8 < gridTopB q
+hb2 : gridTopB q < 1 / 7
+hi0 : (fun i => i) ⟨7, ⋯⟩ ≠ 0
+hi7 : (fun i => i) ⟨7, ⋯⟩ ≠ 5
+hqB : q * gridTopB q = 57 / 8
+⊢ 1 / 8 ≤ distInt (gridTopOffset q ((fun i => i) ⟨7, ⋯⟩) * gridTopB q)
+'N8Review.GridTop54To56.gridTop_clear_B_except7' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:208:4: error: Tactic `apply` failed: could not unify the conclusion of `(lt_div_iff₀ ?m.49).mpr`
+  ?m.36 < ?m.37 / (8 * q)
+with the goal
+  7 / 8 < 7 * (57 / (8 * q))
+
+Note: The full type of `(lt_div_iff₀ ?m.49).mpr` is
+  ?m.36 * (8 * q) < ?m.37 → ?m.36 < ?m.37 / (8 * q)
+
+q : ℝ
+hqlo : 54 < q
+hqhi : q ≤ 56
+⊢ 7 / 8 < 7 * (57 / (8 * q))
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:212:4: error: Tactic `apply` failed: could not unify the conclusion of `(div_lt_iff₀ ?m.90).mpr`
+  ?m.78 / (8 * q) < ?m.77
+with the goal
+  7 * (57 / (8 * q)) < 9 / 8
+
+Note: The full type of `(div_lt_iff₀ ?m.90).mpr` is
+  ?m.78 < ?m.77 * (8 * q) → ?m.78 / (8 * q) < ?m.77
+
+q : ℝ
+hqlo : 54 < q
+hqhi : q ≤ 56
+hlow : 7 / 8 < 7 * gridTopB q
+⊢ 7 * (57 / (8 * q)) < 9 / 8
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:217:54: error: Application type mismatch: The argument
+  hnear
+has type
+  |7 * gridTopB q - 1| < 1 / 8
+but is expected to have type
+  |7 * gridTopB q - ↑1| < 1 / 8
+in the application
+  lt_of_le_of_lt (Cascade.distInt_le (7 * gridTopB q) 1) hnear
+'N8Review.GridTop54To56.gridTop_B_reader7_active' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:225:4: error: Tactic `apply` failed: could not unify the conclusion of `(lt_div_iff₀ ?m.58).mpr`
+  ?m.45 < ?m.46 / (8 * q)
+with the goal
+  7 / 8 < 7 * (57 / (8 * q))
+
+Note: The full type of `(lt_div_iff₀ ?m.58).mpr` is
+  ?m.45 * (8 * q) < ?m.46 → ?m.45 < ?m.46 / (8 * q)
+
+q : ℝ
+hqlo : 54 < q
+hqhi : q ≤ 56
+⊢ 7 / 8 < 7 * (57 / (8 * q))
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:229:4: error: Tactic `apply` failed: could not unify the conclusion of `(div_lt_iff₀ ?m.99).mpr`
+  ?m.87 / (8 * q) < ?m.86
+with the goal
+  7 * (57 / (8 * q)) < 9 / 8
+
+Note: The full type of `(div_lt_iff₀ ?m.99).mpr` is
+  ?m.87 < ?m.86 * (8 * q) → ?m.87 / (8 * q) < ?m.86
+
+q : ℝ
+hqlo : 54 < q
+hqhi : q ≤ 56
+hlow : 7 / 8 < 7 * gridTopB q
+⊢ 7 * (57 / (8 * q)) < 9 / 8
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:234:21: error: Application type mismatch: The argument
+  hnear
+has type
+  |7 * gridTopB q - 1| < 1 / 8
+but is expected to have type
+  |7 * gridTopB q - ↑?m.197| < 1 / 8
+in the application
+  nextOpening_eq hnear
+'N8Review.GridTop54To56.gridTop_B_reader7_opening' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:250:31: error: Application type mismatch: The argument
+  hopen
+has type
+  nextOpening q (1 / 8) = gridTopB q
+but is expected to have type
+  gridTopB q = nextOpening q (1 / 8)
+in the application
+  And.intro hopen
+'N8Review.GridTop54To56.gridTop_start_move' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_start_step' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:279:51: error: Application type mismatch: The argument
+  hqlo
+has type
+  55 < q
+but is expected to have type
+  54 < q
+in the application
+  gridTop_B_reader7_active hqlo
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:279:62: error: Application type mismatch: The argument
+  hopen
+has type
+  nextOpening 7 (gridTopB q) = 9 / 56
+but is expected to have type
+  9 / 56 = nextOpening 7 (gridTopB q)
+in the application
+  And.intro hopen
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:288:65: error: Application type mismatch: The argument
+  hqlo
+has type
+  55 < q
+but is expected to have type
+  54 ≤ q
+in the application
+  gridTop_clear_B_except7 hqlo
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:289:65: error: Application type mismatch: The argument
+  hqlo
+has type
+  55 < q
+but is expected to have type
+  54 ≤ q
+in the application
+  gridTop_clear_B_except7 hqlo
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:290:65: error: Application type mismatch: The argument
+  hqlo
+has type
+  55 < q
+but is expected to have type
+  54 ≤ q
+in the application
+  gridTop_clear_B_except7 hqlo
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:291:65: error: Application type mismatch: The argument
+  hqlo
+has type
+  55 < q
+but is expected to have type
+  54 ≤ q
+in the application
+  gridTop_clear_B_except7 hqlo
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:293:65: error: Application type mismatch: The argument
+  hqlo
+has type
+  55 < q
+but is expected to have type
+  54 ≤ q
+in the application
+  gridTop_clear_B_except7 hqlo
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:294:65: error: Application type mismatch: The argument
+  hqlo
+has type
+  55 < q
+but is expected to have type
+  54 ≤ q
+in the application
+  gridTop_clear_B_except7 hqlo
+'N8Review.GridTop54To56.gridTop_B_step' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:303:2: error: unsolved goals
+case «1».h1
+hi0 : (fun i => i) ⟨1, ⋯⟩ ≠ 0
+hi18 : (fun i => i) ⟨1, ⋯⟩ ≠ 6
+⊢ 1 / 8 ≤ gridTopOffset 54 1 * (9 / 56)
+
+case «1».h2
+hi0 : (fun i => i) ⟨1, ⋯⟩ ≠ 0
+hi18 : (fun i => i) ⟨1, ⋯⟩ ≠ 6
+⊢ gridTopOffset 54 1 * (9 / 56) ≤ 7 / 8
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:304:2: error: unsolved goals
+case «2».h1
+hi0 : (fun i => i) ⟨2, ⋯⟩ ≠ 0
+hi18 : (fun i => i) ⟨2, ⋯⟩ ≠ 6
+⊢ 1 / 8 ≤ gridTopOffset 54 ⟨2, ⋯⟩ * (9 / 56)
+
+case «2».h2
+hi0 : (fun i => i) ⟨2, ⋯⟩ ≠ 0
+hi18 : (fun i => i) ⟨2, ⋯⟩ ≠ 6
+⊢ gridTopOffset 54 ⟨2, ⋯⟩ * (9 / 56) ≤ 7 / 8
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:305:2: error: unsolved goals
+case «3».h1
+hi0 : (fun i => i) ⟨3, ⋯⟩ ≠ 0
+hi18 : (fun i => i) ⟨3, ⋯⟩ ≠ 6
+⊢ 1 / 8 ≤ gridTopOffset 54 ⟨3, ⋯⟩ * (9 / 56)
+
+case «3».h2
+hi0 : (fun i => i) ⟨3, ⋯⟩ ≠ 0
+hi18 : (fun i => i) ⟨3, ⋯⟩ ≠ 6
+⊢ gridTopOffset 54 ⟨3, ⋯⟩ * (9 / 56) ≤ 7 / 8
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:306:2: error: unsolved goals
+case «4».h1
+hi0 : (fun i => i) ⟨4, ⋯⟩ ≠ 0
+hi18 : (fun i => i) ⟨4, ⋯⟩ ≠ 6
+⊢ 1 / 8 ≤ gridTopOffset 54 ⟨4, ⋯⟩ * (9 / 56)
+
+case «4».h2
+hi0 : (fun i => i) ⟨4, ⋯⟩ ≠ 0
+hi18 : (fun i => i) ⟨4, ⋯⟩ ≠ 6
+⊢ gridTopOffset 54 ⟨4, ⋯⟩ * (9 / 56) ≤ 7 / 8
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:307:2: error: unsolved goals
+case «5».h1
+hi0 : (fun i => i) ⟨5, ⋯⟩ ≠ 0
+hi18 : (fun i => i) ⟨5, ⋯⟩ ≠ 6
+⊢ 9 / 8 ≤ gridTopOffset 54 ⟨5, ⋯⟩ * (9 / 56)
+
+case «5».h2
+hi0 : (fun i => i) ⟨5, ⋯⟩ ≠ 0
+hi18 : (fun i => i) ⟨5, ⋯⟩ ≠ 6
+⊢ gridTopOffset 54 ⟨5, ⋯⟩ * (9 / 56) ≤ 15 / 8
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:309:2: error: unsolved goals
+case «7».h1
+hi0 : (fun i => i) ⟨7, ⋯⟩ ≠ 0
+hi18 : (fun i => i) ⟨7, ⋯⟩ ≠ 6
+⊢ 65 / 8 ≤ gridTopOffset 54 ⟨7, ⋯⟩ * (9 / 56)
+
+case «7».h2
+hi0 : (fun i => i) ⟨7, ⋯⟩ ≠ 0
+hi18 : (fun i => i) ⟨7, ⋯⟩ ≠ 6
+⊢ gridTopOffset 54 ⟨7, ⋯⟩ * (9 / 56) ≤ 71 / 8
+'N8Review.GridTop54To56.gridTop_clear_C_except18' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:314:15: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  AddGroup ℕ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:314:46: error: unsolved goals
+⊢ False
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:315:54: error(lean.unknownIdentifier): Unknown identifier `hnear`
+'N8Review.GridTop54To56.gridTop_C_reader18_active' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:320:15: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  AddGroup ℕ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:320:46: error: unsolved goals
+⊢ False
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:321:21: error(lean.unknownIdentifier): Unknown identifier `hnear`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:319:75: error: unsolved goals
+case refine_1
+⊢ AddGroup ℕ
+
+case refine_2
+hnear : |18 * (9 / 56) - 3| < 1 / 8
+⊢ nextOpening 18 (9 / 56) = 25 / 144
+'N8Review.GridTop54To56.gridTop_C_reader18_opening' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:326:55: warning: unused variable `hqhi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.GridTop54To56.gridTop_clear_C_q_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:335:41: warning: unused variable `hqlo`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.GridTop54To56.gridTop_C_q_high_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_C_q_high_opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:355:61: warning: unused variable `hqhi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.GridTop54To56.gridTop_C_q_high_before_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:367:54: error: Application type mismatch: The argument
+  hopen
+has type
+  nextOpening 18 (9 / 56) = 25 / 144
+but is expected to have type
+  25 / 144 = nextOpening 18 (9 / 56)
+in the application
+  And.intro hopen
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V2.lean:385:14: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  gridTopOffset q 7
+in the target expression
+  nextOpening (gridTopOffset q ((fun i => i) ⟨7, ⋯⟩)) (9 / 56) ≤ 25 / 144
+
+case neg
+q : ℝ
+hqlo : 54 < q
+hqhi : q ≤ 56
+hopen : nextOpening 18 (9 / 56) = 25 / 144
+hi : (fun i => i) ⟨7, ⋯⟩ ∈ Finset.univ.erase 0
+hd : gridTopOffset q ((fun i => i) ⟨7, ⋯⟩) ∈ gridTopReadings q
+hdway : InWay (gridTopOffset q ((fun i => i) ⟨7, �

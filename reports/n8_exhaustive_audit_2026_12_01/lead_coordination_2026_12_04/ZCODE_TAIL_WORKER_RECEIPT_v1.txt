@@ -1,0 +1,57 @@
+Rules: 1, 6, 7, 8, 9, 13, 15, 17, 18, 20, 22.
+
+ZCODE TAIL WORKER RECEIPT — 2026-12-04 — v1
+From: ZCode (formerly root controller of the n=8 report workflow; now a bounded tail worker under the Codex lead, per the handoff message of 2026-12-04 carrying the owner's authorization).
+Paths are relative to reports/n8_exhaustive_audit_2026_12_01. W = lead_coordination_2026_12_04/zcode_tail_worker_v1. Grades: [L] a Lean statement read at the cited line, not re-checked; [T n/N] a recorded test; [OBS] a reading; [OWED] needed and unsupplied.
+
+1. RUNTIME STATE
+- Handoff acknowledged. Role: bounded tail worker. Not done by me, by instruction: no publication of ACTIVE_WORKFLOW, CURRENT_STATE or ZCODE_CURRENT_RUN (the generation-15 publication I had queued is dropped); no Lean or lake run; no edit to proof data; no new population; no duplicate review; no commit.
+- No worker process of mine is running: no codex exec and no claude -p was launched by me after the study run, and nothing of mine is in flight.
+- Stale state the lead may wish to correct (not touched by me): ZCODE_CURRENT_RUN.json is at generation 14 with running_run_ids ['codex_family_study_v1']; that run ended at 20:52.
+- Uncommitted as of 21:10: comparable_family_study_2026_12_04/RESULTS_v1.md, artifact_manifest_v1.json, run_v1/A_tuples_v1.tsv.gz, run_v1/C_tuples_v1.tsv.gz (untracked); zcode_runs/codex_family_study_v1.final.txt, .meta, .stdout.log (modified); and everything of mine listed in section 4.
+
+2. IN-FLIGHT TAIL WORK, PRESERVED
+- [T, delivered, not accepted] Study codex_family_study_v1 (brief native_mechanism_phase_2026_12_02/ZCodeBriefCodexComparableFamilyStudy2026_12_04_v4.txt): comparable_family_study_2026_12_04/, study_exact_v1.py, verify_outputs_v1.py, RESULTS_v1.md, run_v1/.
+  Delivered bounds: A, integer tuples, g4 ≤ 7: 388,306; C, half-integer tuples, h4 ≤ 9 (g4 ≤ 9/2): 474,437; pruned-against-unpruned comparison over g4 ≤ 6 (A, 143,020) and h4 ≤ 6 (C, 2,053); cascades on 589 (A) and 673 (C) tuples.
+  Requested and owed: g4 ≤ 60 (126,713,164,274 integer tuples) and h4 ≤ 60 (118,796,645,238), and the comparison over g4 ≤ 20. My box sizing was the error; the delivery is PARTIAL.
+  Outcome: no empty clear set in either box; all 1,262 cascades fixed with checks (a) to (d) passing. Every row is window-clear, so no row satisfies noBand.
+- Review brief native_mechanism_phase_2026_12_02/ZCodeBriefReviewFamilyStudy2026_12_04_v1.txt: audited, Breaches: NONE. NOT launched: Claude is already reviewing the source for the lead, so it would be a duplicate. It stands as a checklist (function-by-function fidelity to the Lean definitions; enumeration counts; three hand re-derived cascades; 300 recomputed clear sets; the prune; over-claims in RESULTS_v1.md).
+- Pattern briefs ZCodeBriefCodexTailPattern2026_12_04_v1.txt (refused: rules 8, 22) and _v2.txt (refused: rules 1, 7), each with its RULES_AUDIT file: superseded, never launched. The v2 refusal is recorded as it bears on section 5: a length certificate for a clear instant names no step of the displacement frame.
+
+3. THIS PACKET (packet 2 of GOAL_AND_PROCESS_v2: witness and blocker patterns from the delivered envelope)
+- Script W/pattern_exact_v4.py reads only the delivered run_v1 files, imports the study's functions, enlarges no box, and calls the cascade on 22 tuples only (15 new, 7 agreeing with the study's traces).
+- Note W/PATTERN_v1.md. Findings, one line each:
+  [L] `isolatedAt_grid_iff` (Fresh/Cycle.lean:675), `isMove_self_iff` (Fresh/Cascade.lean:225), `physical_step` (Fresh/NativeOneReaderDeformation.lean:165), `fixed_is_first_isolation` (Fresh/Cascade.lean:415).
+  [T 298726/388306] A rows isolated at R = 1 by the grid criterion (no reading 0 mod 8); [T 89580/388306] not isolated at any integer grid instant. [T 198794/474437] C rows isolated at R = 2 (d = 1/2); [T 5706/474437] at R = 1 (d = 1); [T 275643/474437] at no half-lattice grid instant.
+  [T 89580/89580; 138024/138024] D2: the first target is 1 + tau, tau the largest of (1 − c)/g over the readings in the way at R = 1 (integer readings: tau = 1/dmin, the smallest such reading). [T 589/589; 673/673] it equals the second instant of every recorded trace.
+  [T 89580/89580; 138024/138024] D3: the readers blocking the first target are exactly those whose phase at T1 is within 1/8 of a lattice point. D1 and D4 also agree on every row.
+  [T 388306/388306; 474437/474437] start classes: A K0 298,726, K1 25,049, K2+ 64,531; C 336,413, 117,263, 20,761; on the traces K0 takes 0 moves, K1 one, K2+ two or more.
+  [T 90813/102496] A: blockers of class −1, all in their first in-the-way interval after R = 1. [T 173/182] A: the second move is set by the top slow reading.
+  [T 388306/388306; 474437/474437] every first clear instant above 1 is an opening of at least one reading; the largest is 289/80 (A) and 10/9 (C); none is 7 or more.
+- [PROVISIONAL: covering] Two length certificates for the named claim "this tuple has a clear instant in [1,7] ∪ [9,15]", root's derivation, unreviewed: Rc, a slow component (readings g0 to g4) longer than 2/g5 + 4/g6; Rd, a six-reading component (g0 to g5) longer than 2/g6. Tested: Rc holds on 388,284 of 388,306 (A) and 474,437 of 474,437 (C); Rd on all of both; no refutation. They are pattern-step rules about where a clear instant is, not statements about the cascade's displacement; their place in the displacement frame is not named.
+
+4. ARTIFACTS (W/), sha256
+- pattern_exact_v4.py  b3ff43c9d51b16c6957935067a1aeb11216615f48e49200cf1d439955d80dfe8
+- PATTERN_summary_v4.json  a8e1e323bb0866ae56be07e475a0b10f61d23b33f55bd32880a8c8d0f46822aa
+- PATTERN_Rc_misses_A_v4.json  da77f4ed2e61718a6abe0e782690071aafa9b416fe7d4e1045dc80b7f37707a0
+- PATTERN_Rc_misses_C_v4.json  4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945  (empty list)
+- PATTERN_rows_A_v4.tsv.gz  107a6d59c22148439f48aef8c391fe1dc250d65da86c446854e02e6a925b95e8
+- PATTERN_rows_C_v4.tsv.gz  bc5c34f74f216240a47c958624870df082111c249fb591b3340806368742cf91
+- pattern_exact_v4.stdout.txt  d19dfad590bcb7aad7f32aea494b523745f91f4658880811416d5b30826c4c47
+- PATTERN_v1.md (written after the hash run; unhashed).
+- Superseded, kept and labelled: W/superseded_v1_stale_variable_defect/, W/superseded_v2_wrong_first_target_derivation/, W/superseded_v3_blocker_rule_and_setter_label/.
+
+5. EXCEPTIONS (feature; forced witness or failure; same or different)
+- E1. Rc has no component on 22 rows of A. Slow tuple (3,4,5,7) or (4,5,6,7), longest slow component 5/28; g5 18 or 19, g6 52 to 59. Witness: 20 are clear at R = 1 by the grid criterion; (1,3,4,5,7,18,56) fixes at 25/18 in 3 moves and (1,4,5,6,7,18,56) at 137/56 in 7, setters 56, 7, 18 and 56, 7, 6, 5, 4, 7, 56; Rd holds on all 22. Same mechanism as the hits of the same start class; a failure of Rc's hypothesis only. Understood.
+- E2. The first clear instant lies before the first six-reading component longer than 2/g6 on 208,305 rows of A and 36,559 of C, in a single point of that clear set on 200,855 and 21,117. Witness: one forced move in K1 rows; recorded moves on 398 (A) and 44 (C) traced rows. NOT UNDERSTOOD: the 64,349 (A) and 20,736 (C) blocked rows without a trace.
+- E3. The longest cascades, 7 and 13 moves, (1,4,5,6,7,26,136) and (1,3,4,5,7,18,80). Each move passes check (d). NOT UNDERSTOOD: why that many moves.
+- E4. The edge (200 smallest clear sets): slow tuple (3,4,5,7) in A; (5,6,7,8) and three others in C. Each slow component is bounded by one reading's exit and another's entry. NOT UNDERSTOOD: why these tuples and no others; it is the enumerated minimum.
+- My own errors, all mine, none in the study: v1 stale blocker list; v2 first target from the largest in-the-way reading and class c = 0; v3 omitted a reading's next interval and mislabelled the setter table; twice an unpatched copy ran under the next name. Caught by the tests; kept in the superseded folders.
+
+6. NEXT SOURCE-FACING IMPLICATION (for the lead's scope and reuse check)
+- The start classes are exact and cheap: a readings tuple with g0 = 1 is isolated at R = 1 iff no reading is 0 mod 8 (`isolatedAt_grid_iff`); with exactly one lattice reading d the first move is `labelledOpening d (1/8)`, scaled 1 + 1/d (`physical_step` with `isMove_self_iff`), and the target is isolated iff no reading's first in-the-way interval after R = 1 straddles 1/d (D3). Whether an existing lemma in the entry-label or opening-face files already states D3 was not searched by me.
+- The unpaid implication these rows point at is the blocked case: after the lattice reading's opening the moves are set in turn by the slow readings of negative class (the top slow reading sets the second move in 173 of 182 traces), and the cascade stops at an opening where all other readings are clear. Why it stops, and in how many moves, is supplied only as traces, on 207 of 85,292 blocked rows.
+- The join from these reading tuples to physical arrangements is not supplied; K0 rows are covered by the grid criterion at the level of reading tuples only.
+
+7. NOT CLAIMED
+- No universal survivor proof; no statement about real readings or about tuples outside the two boxes; noBand-only lemmas apply to no row here; TailBelow17 not addressed; nothing accepted; FINAL means delivered.

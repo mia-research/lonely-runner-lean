@@ -1,0 +1,563 @@
+'N8Review.GridTop54To56.gridTopOffset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopSpeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopReadings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopIndex54' depends on axioms: [propext]
+'N8Review.GridTop54To56.gridTopOffset_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:38:39: warning: This simp argument is unused:
+  Fin.cases
+
+Hint: Omit it from the simp argument list.
+  simp [gridTopOffset,̵ ̵F̵i̵n̵.̵c̵a̵s̵e̵s̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:38:50: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'N8Review.GridTop54To56.gridTopOffset_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:42:57: warning: unused variable `hqhi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:45:55: warning: This simp argument is unused:
+  Fin.cases
+
+Hint: Omit it from the simp argument list.
+  simp [gridTopOffset,̵ ̵F̵i̵n̵.̵c̵a̵s̵e̵s̵] at hij ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:46:4: warning: 'norm_num at hij ⊢' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'N8Review.GridTop54To56.gridTopOffset_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopArrangement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopDisparities' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:80:47: warning: unused variable `hqhi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.GridTop54To56.gridTopDmin' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:109:26: warning: This simp argument is unused:
+  Fin.cases
+
+Hint: Omit it from the simp argument list.
+  simp [gridTopIndex54,̵ ̵F̵i̵n̵.̵c̵a̵s̵e̵s̵] at hij ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:109:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:109:50: warning: 'norm_num at hij ⊢' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'N8Review.GridTop54To56.gridTop54CompleteResidues' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:117:71: warning: This simp argument is unused:
+  Fin.cases
+
+Hint: Omit it from the simp argument list.
+  simp [gridTopSpeed, gridTopOffset, gridTopIndex54,̵ ̵F̵i̵n̵.̵c̵a̵s̵e̵s̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:117:86: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:117:86: warning: 'norm_num' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'N8Review.GridTop54To56.gridTop54GlobalIsolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_clear_start_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_clear_start_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:154:6: error: Type mismatch: After simplification, term
+  not_lt_of_ge
+    (gridTop_clear_start_prefix 1
+      (of_eq_true
+        (Eq.trans Finset.mem_insert._simp_1
+          (Eq.trans
+            (congr (congrArg Or (eq_self 1))
+              (Eq.trans Finset.mem_insert._simp_1
+                (Eq.trans
+                  (congr (congrArg Or (OfNat.one_ne_ofNat._simp_1 3))
+                    (Eq.trans Finset.mem_insert._simp_1
+                      (Eq.trans
+                        (congr (congrArg Or (OfNat.one_ne_ofNat._simp_1 4))
+                          (Eq.trans Finset.mem_insert._simp_1
+                            (Eq.trans
+                              (congr (congrArg Or (OfNat.one_ne_ofNat._simp_1 5))
+                                (Eq.trans Finset.mem_insert._simp_1
+                                  (Eq.trans
+                                    (congr (congrArg Or (OfNat.one_ne_ofNat._simp_1 7))
+                                      (Eq.trans Finset.mem_singleton._simp_1 (OfNat.one_ne_ofNat._simp_1 18)))
+                                    (or_self False))))
+                              (or_self False))))
+                        (or_self False))))
+                  (or_self False))))
+            (or_false True)))))
+ has type
+  8⁻¹ ≤ distInt 8⁻¹
+but is expected to have type
+  ¬InWay 1 8⁻¹
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:155:6: error: Type mismatch: After simplification, term
+  not_lt_of_ge
+    (gridTop_clear_start_prefix 3
+      (of_eq_true
+        (Eq.trans Finset.mem_insert._simp_1
+          (Eq.trans
+            (congr (congrArg Or (OfNat.ofNat_ne_one._simp_1 3))
+              (Eq.trans Finset.mem_insert._simp_1
+                (Eq.trans
+                  (congr (congrArg Or (eq_self 3))
+                    (Eq.trans Finset.mem_insert._simp_1
+                      (Eq.trans
+                        (congr
+                          (congrArg Or (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                          (Eq.trans Finset.mem_insert._simp_1
+                            (Eq.trans
+                              (congr
+                                (congrArg Or
+                                  (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                                (Eq.trans Finset.mem_insert._simp_1
+                                  (Eq.trans
+                                    (congr
+                                      (congrArg Or
+                                        (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                                      (Eq.trans Finset.mem_singleton._simp_1
+                                        (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false)))))
+                                    (or_self False))))
+                              (or_self False))))
+                        (or_self False))))
+                  (or_false True))))
+            (or_true False)))))
+ has type
+  8⁻¹ ≤ distInt (3 * 8⁻¹)
+but is expected to have type
+  ¬InWay 3 8⁻¹
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:156:6: error: Type mismatch: After simplification, term
+  not_lt_of_ge
+    (gridTop_clear_start_prefix 4
+      (of_eq_true
+        (Eq.trans Finset.mem_insert._simp_1
+          (Eq.trans
+            (congr (congrArg Or (OfNat.ofNat_ne_one._simp_1 4))
+              (Eq.trans Finset.mem_insert._simp_1
+                (Eq.trans
+                  (congr (congrArg Or (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (Nat.succ_ne_self._simp_1 3)))
+                    (Eq.trans Finset.mem_insert._simp_1
+                      (Eq.trans
+                        (congr (congrArg Or (eq_self 4))
+                          (Eq.trans Finset.mem_insert._simp_1
+                            (Eq.trans
+                              (congr
+                                (congrArg Or
+                                  (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                                (Eq.trans Finset.mem_insert._simp_1
+                                  (Eq.trans
+                                    (congr
+                                      (congrArg Or
+                                        (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                                      (Eq.trans Finset.mem_singleton._simp_1
+                                        (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false)))))
+                                    (or_self False))))
+                              (or_self False))))
+                        (or_false True))))
+                  (or_true False))))
+            (or_true False)))))
+ has type
+  8⁻¹ ≤ distInt (4 * 8⁻¹)
+but is expected to have type
+  ¬InWay 4 8⁻¹
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:157:6: error: Type mismatch: After simplification, term
+  not_lt_of_ge
+    (gridTop_clear_start_prefix 5
+      (of_eq_true
+        (Eq.trans Finset.mem_insert._simp_1
+          (Eq.trans
+            (congr (congrArg Or (OfNat.ofNat_ne_one._simp_1 5))
+              (Eq.trans Finset.mem_insert._simp_1
+                (Eq.trans
+                  (congr (congrArg Or (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                    (Eq.trans Finset.mem_insert._simp_1
+                      (Eq.trans
+                        (congr (congrArg Or (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (Nat.succ_ne_self._simp_1 4)))
+                          (Eq.trans Finset.mem_insert._simp_1
+                            (Eq.trans
+                              (congr (congrArg Or (eq_self 5))
+                                (Eq.trans Finset.mem_insert._simp_1
+                                  (Eq.trans
+                                    (congr
+                                      (congrArg Or
+                                        (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                                      (Eq.trans Finset.mem_singleton._simp_1
+                                        (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false)))))
+                                    (or_self False))))
+                              (or_false True))))
+                        (or_true False))))
+                  (or_true False))))
+            (or_true False)))))
+ has type
+  8⁻¹ ≤ distInt (5 * 8⁻¹)
+but is expected to have type
+  ¬InWay 5 8⁻¹
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:158:6: error: Type mismatch: After simplification, term
+  not_lt_of_ge
+    (gridTop_clear_start_prefix 7
+      (of_eq_true
+        (Eq.trans Finset.mem_insert._simp_1
+          (Eq.trans
+            (congr (congrArg Or (OfNat.ofNat_ne_one._simp_1 7))
+              (Eq.trans Finset.mem_insert._simp_1
+                (Eq.trans
+                  (congr (congrArg Or (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                    (Eq.trans Finset.mem_insert._simp_1
+                      (Eq.trans
+                        (congr
+                          (congrArg Or (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                          (Eq.trans Finset.mem_insert._simp_1
+                            (Eq.trans
+                              (congr
+                                (congrArg Or
+                                  (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                                (Eq.trans Finset.mem_insert._simp_1
+                                  (Eq.trans
+                                    (congr (congrArg Or (eq_self 7))
+                                      (Eq.trans Finset.mem_singleton._simp_1
+                                        (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false)))))
+                                    (or_false True))))
+                              (or_true False))))
+                        (or_true False))))
+                  (or_true False))))
+            (or_true False)))))
+ has type
+  8⁻¹ ≤ distInt (7 * 8⁻¹)
+but is expected to have type
+  ¬InWay 7 8⁻¹
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:159:6: error: Type mismatch: After simplification, term
+  not_lt_of_ge
+    (gridTop_clear_start_prefix 18
+      (of_eq_true
+        (Eq.trans Finset.mem_insert._simp_1
+          (Eq.trans
+            (congr (congrArg Or (OfNat.ofNat_ne_one._simp_1 18))
+              (Eq.trans Finset.mem_insert._simp_1
+                (Eq.trans
+                  (congr (congrArg Or (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                    (Eq.trans Finset.mem_insert._simp_1
+                      (Eq.trans
+                        (congr
+                          (congrArg Or (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                          (Eq.trans Finset.mem_insert._simp_1
+                            (Eq.trans
+                              (congr
+                                (congrArg Or
+                                  (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                                (Eq.trans Finset.mem_insert._simp_1
+                                  (Eq.trans
+                                    (congr
+                                      (congrArg Or
+                                        (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                                      (Eq.trans Finset.mem_singleton._simp_1 (eq_self 18)))
+                                    (or_true False))))
+                              (or_true False))))
+                        (or_true False))))
+                  (or_true False))))
+            (or_true False)))))
+ has type
+  8⁻¹ ≤ distInt (18 * 8⁻¹)
+but is expected to have type
+  ¬InWay 18 8⁻¹
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:160:6: error: Type mismatch: After simplification, term
+  not_lt_of_ge (gridTop_clear_start_q hqlo hqhi)
+ has type
+  8⁻¹ ≤ distInt (q * 8⁻¹)
+but is expected to have type
+  ¬InWay q 8⁻¹
+'N8Review.GridTop54To56.gridTop_start_fixed' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopB_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:176:48: warning: unused variable `hqhi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.GridTop54To56.gridTopB_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_clear_B_except7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_B_reader7_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_B_reader7_opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_start_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_start_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_B_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_clear_C_except18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_C_reader18_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_C_reader18_opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:325:55: warning: unused variable `hqhi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.GridTop54To56.gridTop_clear_C_q_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:334:41: warning: unused variable `hqlo`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.GridTop54To56.gridTop_C_q_high_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_C_q_high_opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:354:61: warning: unused variable `hqhi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.GridTop54To56.gridTop_C_q_high_before_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:362:8: error: (kernel) deterministic timeout
+'N8Review.GridTop54To56.gridTop_C_step' does not depend on any axioms
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:394:34: warning: unused variable `q`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.GridTop54To56.gridTop_clear_end_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_clear_end_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:425:6: error: Type mismatch: After simplification, term
+  not_lt_of_ge
+    (gridTop_clear_end_prefix q 1
+      (of_eq_true
+        (Eq.trans Finset.mem_insert._simp_1
+          (Eq.trans
+            (congr (congrArg Or (eq_self 1))
+              (Eq.trans Finset.mem_insert._simp_1
+                (Eq.trans
+                  (congr (congrArg Or (OfNat.one_ne_ofNat._simp_1 3))
+                    (Eq.trans Finset.mem_insert._simp_1
+                      (Eq.trans
+                        (congr (congrArg Or (OfNat.one_ne_ofNat._simp_1 4))
+                          (Eq.trans Finset.mem_insert._simp_1
+                            (Eq.trans
+                              (congr (congrArg Or (OfNat.one_ne_ofNat._simp_1 5))
+                                (Eq.trans Finset.mem_insert._simp_1
+                                  (Eq.trans
+                                    (congr (congrArg Or (OfNat.one_ne_ofNat._simp_1 7))
+                                      (Eq.trans Finset.mem_singleton._simp_1 (OfNat.one_ne_ofNat._simp_1 18)))
+                                    (or_self False))))
+                              (or_self False))))
+                        (or_self False))))
+                  (or_self False))))
+            (or_false True)))))
+ has type
+  8⁻¹ ≤ distInt (25 / 144)
+but is expected to have type
+  ¬InWay 1 (25 / 144)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:426:6: error: Type mismatch: After simplification, term
+  not_lt_of_ge
+    (gridTop_clear_end_prefix q 3
+      (of_eq_true
+        (Eq.trans Finset.mem_insert._simp_1
+          (Eq.trans
+            (congr (congrArg Or (OfNat.ofNat_ne_one._simp_1 3))
+              (Eq.trans Finset.mem_insert._simp_1
+                (Eq.trans
+                  (congr (congrArg Or (eq_self 3))
+                    (Eq.trans Finset.mem_insert._simp_1
+                      (Eq.trans
+                        (congr
+                          (congrArg Or (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                          (Eq.trans Finset.mem_insert._simp_1
+                            (Eq.trans
+                              (congr
+                                (congrArg Or
+                                  (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                                (Eq.trans Finset.mem_insert._simp_1
+                                  (Eq.trans
+                                    (congr
+                                      (congrArg Or
+                                        (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                                      (Eq.trans Finset.mem_singleton._simp_1
+                                        (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false)))))
+                                    (or_self False))))
+                              (or_self False))))
+                        (or_self False))))
+                  (or_false True))))
+            (or_true False)))))
+ has type
+  8⁻¹ ≤ distInt (3 * (25 / 144))
+but is expected to have type
+  ¬InWay 3 (25 / 144)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:427:6: error: Type mismatch: After simplification, term
+  not_lt_of_ge
+    (gridTop_clear_end_prefix q 4
+      (of_eq_true
+        (Eq.trans Finset.mem_insert._simp_1
+          (Eq.trans
+            (congr (congrArg Or (OfNat.ofNat_ne_one._simp_1 4))
+              (Eq.trans Finset.mem_insert._simp_1
+                (Eq.trans
+                  (congr (congrArg Or (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (Nat.succ_ne_self._simp_1 3)))
+                    (Eq.trans Finset.mem_insert._simp_1
+                      (Eq.trans
+                        (congr (congrArg Or (eq_self 4))
+                          (Eq.trans Finset.mem_insert._simp_1
+                            (Eq.trans
+                              (congr
+                                (congrArg Or
+                                  (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                                (Eq.trans Finset.mem_insert._simp_1
+                                  (Eq.trans
+                                    (congr
+                                      (congrArg Or
+                                        (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                                      (Eq.trans Finset.mem_singleton._simp_1
+                                        (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false)))))
+                                    (or_self False))))
+                              (or_self False))))
+                        (or_false True))))
+                  (or_true False))))
+            (or_true False)))))
+ has type
+  8⁻¹ ≤ distInt (4 * (25 / 144))
+but is expected to have type
+  ¬InWay 4 (25 / 144)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:428:6: error: Type mismatch: After simplification, term
+  not_lt_of_ge
+    (gridTop_clear_end_prefix q 5
+      (of_eq_true
+        (Eq.trans Finset.mem_insert._simp_1
+          (Eq.trans
+            (congr (congrArg Or (OfNat.ofNat_ne_one._simp_1 5))
+              (Eq.trans Finset.mem_insert._simp_1
+                (Eq.trans
+                  (congr (congrArg Or (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                    (Eq.trans Finset.mem_insert._simp_1
+                      (Eq.trans
+                        (congr (congrArg Or (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (Nat.succ_ne_self._simp_1 4)))
+                          (Eq.trans Finset.mem_insert._simp_1
+                            (Eq.trans
+                              (congr (congrArg Or (eq_self 5))
+                                (Eq.trans Finset.mem_insert._simp_1
+                                  (Eq.trans
+                                    (congr
+                                      (congrArg Or
+                                        (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                                      (Eq.trans Finset.mem_singleton._simp_1
+                                        (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false)))))
+                                    (or_self False))))
+                              (or_false True))))
+                        (or_true False))))
+                  (or_true False))))
+            (or_true False)))))
+ has type
+  8⁻¹ ≤ distInt (5 * (25 / 144))
+but is expected to have type
+  ¬InWay 5 (25 / 144)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:429:6: error: Type mismatch: After simplification, term
+  not_lt_of_ge
+    (gridTop_clear_end_prefix q 7
+      (of_eq_true
+        (Eq.trans Finset.mem_insert._simp_1
+          (Eq.trans
+            (congr (congrArg Or (OfNat.ofNat_ne_one._simp_1 7))
+              (Eq.trans Finset.mem_insert._simp_1
+                (Eq.trans
+                  (congr (congrArg Or (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                    (Eq.trans Finset.mem_insert._simp_1
+                      (Eq.trans
+                        (congr
+                          (congrArg Or (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                          (Eq.trans Finset.mem_insert._simp_1
+                            (Eq.trans
+                              (congr
+                                (congrArg Or
+                                  (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                                (Eq.trans Finset.mem_insert._simp_1
+                                  (Eq.trans
+                                    (congr (congrArg Or (eq_self 7))
+                                      (Eq.trans Finset.mem_singleton._simp_1
+                                        (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false)))))
+                                    (or_false True))))
+                              (or_true False))))
+                        (or_true False))))
+                  (or_true False))))
+            (or_true False)))))
+ has type
+  8⁻¹ ≤ distInt (7 * (25 / 144))
+but is expected to have type
+  ¬InWay 7 (25 / 144)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:430:6: error: Type mismatch: After simplification, term
+  not_lt_of_ge
+    (gridTop_clear_end_prefix q 18
+      (of_eq_true
+        (Eq.trans Finset.mem_insert._simp_1
+          (Eq.trans
+            (congr (congrArg Or (OfNat.ofNat_ne_one._simp_1 18))
+              (Eq.trans Finset.mem_insert._simp_1
+                (Eq.trans
+                  (congr (congrArg Or (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                    (Eq.trans Finset.mem_insert._simp_1
+                      (Eq.trans
+                        (congr
+                          (congrArg Or (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                          (Eq.trans Finset.mem_insert._simp_1
+                            (Eq.trans
+                              (congr
+                                (congrArg Or
+                                  (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                                (Eq.trans Finset.mem_insert._simp_1
+                                  (Eq.trans
+                                    (congr
+                                      (congrArg Or
+                                        (Eq.trans OfNat.ofNat_eq_ofNat._simp_1 (eq_false_of_decide (Eq.refl false))))
+                                      (Eq.trans Finset.mem_singleton._simp_1 (eq_self 18)))
+                                    (or_true False))))
+                              (or_true False))))
+                        (or_true False))))
+                  (or_true False))))
+            (or_true False)))))
+ has type
+  8⁻¹ ≤ distInt (18 * (25 / 144))
+but is expected to have type
+  ¬InWay 18 (25 / 144)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:431:6: error: Type mismatch: After simplification, term
+  not_lt_of_ge (gridTop_clear_end_q hqlo hqhi)
+ has type
+  8⁻¹ ≤ distInt (q * (25 / 144))
+but is expected to have type
+  ¬InWay q (25 / 144)
+'N8Review.GridTop54To56.gridTop_end_fixed' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_start_lonely' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTop_end_lonely' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:470:49: warning: unused variable `ha`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.GridTop54To56.gridTopPhysicalStartIsolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:477:47: warning: unused variable `ha`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.GridTop54To56.gridTopPhysicalEndIsolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.GridTop54To56.gridTopPhysicalIsolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:505:6: error: linarith failed to find a contradiction
+case «7».h
+q : ℝ
+hqlo : 54 ≤ q
+hqhi : q ≤ 55
+hi : (fun i => i) ⟨7, ⋯⟩ ∈ Finset.univ.erase 0
+hd : gridTopOffset q ((fun i => i) ⟨7, ⋯⟩) ∈ gridTopReadings q
+hi0 : (fun i => i) ⟨7, ⋯⟩ ≠ 0
+ho : 0 ≤ gridTopOffset q ((fun i => i) ⟨7, ⋯⟩)
+a✝ : gridTopOffset q ((fun i => i) ⟨7, ⋯⟩) ≤ 0
+⊢ False
+failed
+'N8Review.GridTop54To56.gridTopFixedStartMove' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:524:23: error: Application type mismatch: The argument
+  hqlo
+has type
+  55 < q
+but is expected to have type
+  54 < q
+in the application
+  gridTop_C_step hqlo
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:527:26: error: Application type mismatch: The argument
+  hqlo
+has type
+  55 < q
+but is expected to have type
+  54 ≤ q
+in the application
+  gridTop_end_fixed hqlo
+'N8Review.GridTop54To56.gridTopActualCascadeEdges' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:550:21: error: Application type mismatch: The argument
+  hq'
+has type
+  55 < q
+but is expected to have type
+  54 < q
+in the application
+  gridTop_C_step hq'
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/GridTop54To56V3.lean:532:8: error: (kernel) unknown constant 'N8Review.GridTop54To56.gridTop_C_step'
+'N8Review.GridTop54To56.gridTopCascadeApplication' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ gridTopCascadeApplication]

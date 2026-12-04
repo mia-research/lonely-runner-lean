@@ -1,0 +1,7 @@
+# GridTop54To56V2 scope note
+
+This staged report module concerns only the continuous difference family `{1,3,4,5,7,18,q}`, `54≤q≤56`, realized at subject zero by positive physical speeds `a+(0,1,3,4,5,7,18,q)` with `a>0`. It derives the physical disparity image and `d_min=1`, the actual cascade branches (fixed at `1/8` through the closed face `q=55`; otherwise `1/8 → 57/(8q) → 9/56 → 25/144`), the fixed endpoint, subject-zero endpoint isolation, and the checked grid-global-isolation reference at `q=54`. No runner is stationary.
+
+The endpoint has `t=25/144`, hence normalized `R=8t=25/18`. The source-level correspondence to the report-local `SavedBandClearPoint` definition in `ComparableTailFirstMovesV1.lean` is that normalized `g=(1,3,4,5,7,18,q)` has `1≤R≤15`, `R≤7`, and the endpoint clearances proved in this module. This note records the intended consumer join only; V2 does not import or prove that consumer predicate. If checked, the join excludes this whole continuous q-slice from noBand survivor-only premises. It does not prove universal TailBelow17 or global-tail closure.
+
+This slice proves nothing for other subjects or speed families, does not establish entry into this family, and is not the n=8 theorem or a global move bound. `NativeOneReaderDeformation` is not imported; its generic calculus is source-level motivation only. V2 is a staged candidate awaiting root-controlled compilation and review, not an accepted theorem.

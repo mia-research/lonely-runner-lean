@@ -1,0 +1,6 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 13 | "The recorded trace of (1,4,5,6,7,18,56) agrees." | A claim about what exists in the record, with no log entry, document or search shown.
+
+Existence step named: rule 1. Isolation is proved at the grid, via "`isolatedAt_grid_iff`" at "grid reference q = 51", and the draft traces how the deviation displaces it ("the first isolation passes from 17/7 to 137/q").

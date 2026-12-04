@@ -1,0 +1,8 @@
+{
+  "status": "NOT_ACCEPTED",
+  "compiler_disposition": "180s timeout inferred from runner timeout path followed by truncated-UTF8 read failure",
+  "runner_failure": "UnicodeDecodeError reading timeout-truncated log; no normal check receipt emitted",
+  "source_sha256": "2e4b4a4946aacbbf1d7899a6b25caf1bcebdccef44d6e188e51513871ef6e996",
+  "raw_log_sha256": "e81e6e1e5109149b54164379deddf3e499d9353bb7dc75a16015a88be8b5a175",
+  "compiled_output_exists": false
+}

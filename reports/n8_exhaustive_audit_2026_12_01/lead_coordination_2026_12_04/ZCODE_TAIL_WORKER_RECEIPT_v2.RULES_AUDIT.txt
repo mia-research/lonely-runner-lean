@@ -1,0 +1,7 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 5 | "offsets (0; 1, 4, 5, 6, 7, 18, q)" | the list starts at 0. Rule 5 bans a runner at speed 0 and any speed list that begins at 0.
+- Rule 22 | "Owed: g4 ≤ 60, h4 ≤ 60, the comparison over g4 ≤ 20 (my box sizing)." | this lists a larger population as owed while items are still open and marked "NOT UNDERSTOOD": "the untraced K2+ rows, 64,349 in A and 20,736 in C", "why the longest cascades take 7 and 13 moves" and "why the edge slow tuples are those". Rule 22 says no new run, sweep or population may be proposed until those are dealt with.
+
+Existence step named: rule 1, isolation proved at the grid (`isolatedAt_grid_iff`), then displaced by the lattice reading's opening (`physical_step`, D2). The draft says this does not show that the displacement is forced. The step rests on covering and carries the tag [PROVISIONAL: covering], with the supported claim named.

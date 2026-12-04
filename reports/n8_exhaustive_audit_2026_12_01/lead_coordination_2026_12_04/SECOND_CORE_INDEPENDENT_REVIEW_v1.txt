@@ -1,0 +1,23 @@
+Rules: 13, 16, 17, 18.
+
+# Second-core q-family — independent source review
+
+Reviewed the v1 note, its rules-audit refusal, exact script and recorded sample JSON. Source hashes:
+- note: `f8a68891b8b67848fc0ff9bdc8a7a31e9054912679c805926cba6cc33052bb3b`
+- rules audit: `1aacf5dcc63f6302d875fd312861bef5a1ed0dee6eee877448b8174f53e0b54f`
+- script: `ffa7cb4d1bd1e38f69a42ef919f2148b82c6fc1bbd1c031ac5522da9d254878c`
+- checks JSON: `2ce0429f233bcb26bbddfecd1c9c19ef1fd7d0a2847079afba42dc1ef5c26a01`
+
+## Bounded derivation review
+
+For offsets `(0,1,4,5,6,7,18,q)`, `a>0`, `51≤q≤56`, the physical speeds are positive and distinct; the seven subject-zero disparities have minimum 1. At scaled `R=1`, the six fixed readings are clear. q is clear through q=55 inclusive and active for q>55. In that moving branch q alone opens to `57/q`; at that point 7 is active and the other readings are clear, so 7 forces `9/7`. At `9/7`, 6 and 18 are active; their openings are `3/2` and `25/18`. q is active only for q>`497/9`, and then opens at `73/q<3/2`; thus 6 is the strict maximum setter. The remaining openings are `5→9/5`, `4→9/4`, `7→17/7`. At `17/7`, q is active exactly for q>`945/17`; if so it forces `137/q`, otherwise the endpoint is fixed. The endpoint q-phase is `137/8=17+1/8`. These inequalities support the stated branch thresholds and no-tie max chain for this family. The 11-point script checks are spot checks, not the basis for the interval argument.
+
+q=51 is a complete residue grid: indices `(0,1,4,5,6,7,18,51)` cover all residues mod 8, so the cited grid criterion gives the subject-zero start isolation. The fixed endpoint plus the cited first-fix law supports first isolation for this subject; the reading 1 also rules out a positive isolation before scaled R=1. This is one continuous physical family, not a universal tail result or move bound.
+
+## Required corrections; v1 remains draft
+
+At R=`17/7`, reading 18 has phase `153/28=5+13/28`, so its distance to the nearest integer is `13/28`, not `3/28`. Reading 1 has phase `17/56`; its margin above `1/8` is `17/56−1/8=5/28`, not `1/56`.
+
+At the final point `R=137/q`, reading 7 has phase `959/(8q)`. For `945/17<q≤56`, this ranges from just below `2+1183/7560` down to `2+9/64`; the minimum clearance is `9/64` at q=56, while `1183/7560` is the supremum at the threshold. Both are clear, but v1 reverses the min/max attribution. Also change line 17’s “within 1/8 of every lattice point” to “within 1/8 of some/nearest integer.”
+
+The v1 rules audit refused its q=56 “recorded trace agrees” sentence for lacking a citation. The q=56 tuple has no original selected study cascade trace; its existing ZCode raw-miss trace is primary-index-bound and was independently checked in `RAW22_NATIVE_EXCEPTION_VALIDATION_v1/v2`. Do not describe it as an original selected trace. These source and arithmetic issues mean v1 is a draft, not accepted evidence. No worker source was edited and no Lean was run; the full AP/grid G1/G2 objective and all four work items remain open.

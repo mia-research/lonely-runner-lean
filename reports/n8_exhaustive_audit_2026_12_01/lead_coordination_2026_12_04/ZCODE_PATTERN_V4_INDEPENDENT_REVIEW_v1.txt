@@ -1,0 +1,25 @@
+Rules: 1, 7, 8, 9, 13, 15, 18, 22.
+
+# ZCode pattern v4 — bounded source audit
+
+Hashes (receipt v1 reports these; root independently checked all seven packet hashes stable):
+- `pattern_exact_v4.py`: `b3ff43c9d51b16c6957935067a1aeb11216615f48e49200cf1d439955d80dfe8`
+- `PATTERN_summary_v4.json`: `a8e1e323bb0866ae56be07e475a0b10f61d23b33f55bd32880a8c8d0f46822aa`
+- `PATTERN_v1.md`: `f51358bcaeed75f774a09b84661b285b658b401104953bdfc6d450c1d175ae56`
+- `PATTERN_Rc_misses_A_v4.json`: `da77f4ed2e61718a6abe0e782690071aafa9b416fe7d4e1045dc80b7f37707a0` (matches the raw 22 archive independently validated earlier).
+
+## Source-supported within delivered boxes
+
+The script reads original `run_v1` rows, uses exact `Fraction` arithmetic and the study’s exact interval/activity/opening helpers; it does not enlarge the boxes. D1 is directly compared with the strict activity predicate. D2 computes `T1=1+max((1−c)/g)` over readers active at R=1 and compares it with the exact maximum-opening formula. D3 compares active indices at T1 with centered residue predictions. The 22 Rc misses are exactly the rows with no S5 component strictly longer than `2/g5+4/g6`; groups are 11 per slow core `(3,4,5,7)` and `(4,5,6,7)`, with p=g5 in {18,19}, q=g6 in {52…59} for p=18 and {52…54} for p=19. The earlier bounded raw-22 review independently matched each same-index h/den/g to the primary file, confirmed each minimum and every saved trace, and found all 22 maxima `5/28 ≤ 2/p+4/q`; the 22 are misses of this strict certificate.
+
+Start-class counters follow the source tests: K0 means no reader at R=1; K1 means T1 is clear; K2+ means T1 has an active blocker. Trace-step classes are counted only on selected existing traces. Setter indexing is consistent with the generator: trace entry n records the state at instant n and its setter list selects move n+1; the first-move table reads entry 0. Setter indices are zero-based positions in the seven-reading tuple. Note the `setter_by_step_and_index` bin uses `min(n+1,6)`, so its “step 6” bucket actually means step 6 and later. A’s setter-incidence total 534 exceeds its 518 recorded edges by 16, reflecting tied setter incidences; it is not a count of moves. The first-move setter counts do match all moving traces: A 147 at index 5 and 57 at 6; C 66 and 114.
+
+The half-lattice check is correctly subject-specific: for C with h0=2 and scale d=1/2, no h_i divisible by 8 means the zero-reference subject has no coincident grid residue at R=2; a reading divisible by 8 blocks every odd grid numerator. The separate all-even/no-divisible-by-16 check concerns R=1 with integer scale. These tuple-level facts do not make a physical arrangement join.
+
+## Corrections and limits
+
+Two aggregate statements are too strong. First, `form_of_R_star` caps `min(len(opens),3)` at code line 298; A’s 3,551 `opening_only_3_readings` means **three or more**, not exactly three as PATTERN_v1 line 41 says. Second, D4’s `first_ok` check at lines 212–216 samples 50 points; its 627,060/966,168 agreement totals are sampled consistency checks, not a full exact test that no earlier interval was missed. The interval formula itself matches the open-window arithmetic, but the aggregate should be described accordingly.
+
+E1’s “same mechanism” is not an explanation. All traces use the same generic maximum-opening rule. The 20 K0 rows fix at R=1; the two K2+ rows share the initial 56→57/56 and 7→9/7 openings, then differ: the `(1,3,4,5,7,18,56)` trace is forced by 18 to 25/18, while `(1,4,5,6,7,18,56)` has 6 active and 6 forces 3/2 before later setters. They are distinct continuations, not an evidenced coalesced exception mechanism. Keep E2/E3/E4 NOT UNDERSTOOD.
+
+The receipt and PATTERN_v1 are delivered drafts, not accepted aggregate claims: the rules audit refused them for unclassified setter/blocker/certificate cases, untagged provisional coverage, and E1’s “understood” label without a mechanism artifact. Rc/Rd remain empirical finite certificates, not a universal interval theorem. No physical join, noBand case, larger-box result, or universal tail conclusion is established; full AP/grid G1/G2 and all four work items remain open. This review performs no population or cascade rerun and no compiler check.

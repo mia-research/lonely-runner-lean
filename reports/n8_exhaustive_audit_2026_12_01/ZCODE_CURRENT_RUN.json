@@ -37,8 +37,8 @@
       "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
       "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
     },
-    "next": "Collect repaired GridTop54To56V2; root serial compiler/evaluator plus exact-version independent review before credit. ZCode queued second-core continuous derivation; retain E2/E3/E4 NOT UNDERSTOOD and prioritize existing blocked cases after current E1 continuation; no new population.",
-    "state": "ARW1: verifier and22raw exception records accepted at bounded evidence scope. ZCode v4 data hashes checked; v1 draft receipt refused by its rules audit, NEWv2 pending; aggregate claims await independent review. First continuous-family V1 failed root Lean check; V2 repair assigned to Luna, independent mathematical slice review delivered. Universal tail and all4 programme items remain open.",
+    "next": "CollectfrozenGridTop54To56V4, rootserialCPU/evaluator, thenchosenSavedBandClearPointconsumerjoinonlyaftercorepasses; exactversionindependentreview. CollectQ80V2exactparameterforcingandreview; no newpopulations. ZCodeUIunavailabletwotimeouts, runtimeunknown, workfromfrozendeliveredfileswithoutrestart.",
+    "state": "ARW1 open: V3firstfamilyLeanrunfailed; V4repair delegated usingClaude diagnostics, consumerjoincandidate staged. Secondcore source derivation delivered and independent review corrected3clearance errors; noLeanacceptance. Existingq80record13movechainvalidated; genericallreaderformula inworkerV1rejected, NEWV2parameterforcingderivation assigned. No proof-frontier advance beyondV46; all4programmeitems open.",
     "step_2_displacement_question": {
       "worker": "claude",
       "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
@@ -98,20 +98,38 @@
     "native_grid_application": {
       "source": "lead_coordination_2026_12_04/CLAUDE_GRID54_TO56_APPLICATION_v2.txt",
       "source_sha256": "55dbdf72e37705fd4f938ee6314211b7267591c250cdd722c4cfe53a22c69039",
-      "state": "V1 root compiler exit1 with100errors, not accepted; Luna NEWV2 repair assigned. Independent mathematical slice review supports corrected scope, requires window8 correction; SavedBandClearPoint prose correspondence not checked consumer theorem.",
+      "state": "V1,V2,V3notaccepted. V3exit1/177.885s, canonicalmanifestunchanged, fullcheck_v2receiptcomplete(UTF8repairworks). V4repairdelegated; consumerV1stagedunaccepted.",
       "domain": "g=(1,3,4,5,7,18,q),54<=q<=56; positive physical subjecta and explicit realization",
       "source_boundary": "complete-residue q54 reference is paid; q<=55 fixed initial point, q>55 candidate actual three-edge continuation to25/18 in Rcoordinates; not universal move bound",
       "failed_check": "native_mechanism_phase_2026_12_02/GridTop54To56V1.check_v1.json",
-      "independent_review": "lead_coordination_2026_12_04/GridTop54To56_INDEPENDENT_REVIEW_v1.txt"
+      "independent_review": "lead_coordination_2026_12_04/GridTop54To56_INDEPENDENT_REVIEW_v2.txt",
+      "latest_failed_source": "native_mechanism_phase_2026_12_02/GridTop54To56V3.lean",
+      "latest_failed_check": "native_mechanism_phase_2026_12_02/GridTop54To56V3.check_v2.json"
     },
     "raw22_record_receipt": "lead_coordination_2026_12_04/RAW22_RECORD_EVIDENCE_ACCEPTANCE_v2.json",
     "zcode_pattern_packet": {
-      "state": "V4_DATA_DELIVERED_RECEIPT_V1_DRAFT_RULES_AUDIT_REFUSED",
-      "receipt": "lead_coordination_2026_12_04/ZCODE_TAIL_WORKER_RECEIPT_v1.txt",
-      "receipt_sha256": "6ca03b505b12553f59234db8b28df8507792d4a5062866ae91d779a56c8ce63b",
-      "hashes": "All7 listed artifact hashes match; Rc_misses_A_v4 identical acceptedraw22source. Receipt generation14 note is stale history; authoritative generation18 atcollection.",
+      "state": "V2_FINAL_DELIVERED_OWN_RULES_AUDIT_REFUSED_AGGREGATES_NOT_ACCEPTED",
+      "receipt": "lead_coordination_2026_12_04/ZCODE_TAIL_WORKER_RECEIPT_v2.txt",
+      "receipt_sha256": "a41d21c0d67b0c261deae9468a46b2cf3cf011f65168fc9e4701b25be54675f3",
+      "hashes": "All11v2receiptlistedpacket+secondcoreartifacthashescheckedmatching. Claimedgeneration14isstale;actual21atcollection. LargerpopulationlistedOWEDnotauthorizednewrun; rootretainsno-new-populationconstraint.",
       "exceptions": "E1 continuation current; E2blocked-reader, E3longtraces, E4edge-minima remain NOT UNDERSTOOD; no theorem promotion.",
-      "ui_clarification": "V1 note/receipt written but native rules audit refused beforefinaldelivery: unclassified setter/blocker/component exceptions and untaggedcovering. ZCode producing NEWv2; existingv4hashes matched but aggregateclaims notaccepted. Queued rootfocusbrief delivered bySteer, secondcontinuouscore next."
+      "ui_clarification": "V1 note/receipt written but native rules audit refused beforefinaldelivery: unclassified setter/blocker/component exceptions and untaggedcovering. ZCode producing NEWv2; existingv4hashes matched but aggregateclaims notaccepted. Queued rootfocusbrief delivered bySteer, secondcontinuouscore next.",
+      "independent_review": "lead_coordination_2026_12_04/ZCODE_PATTERN_V4_INDEPENDENT_REVIEW_v1.txt",
+      "review_limits": "D4sample consistency notexactwholeintervaltest; capped3openingbin means3ormore; genericmaxrule doesnotexplain distinctE1continuations; aggregatenoteunaccepted."
+    },
+    "second_core_native_application": {
+      "source": "lead_coordination_2026_12_04/zcode_tail_worker_v2_second_core/SECOND_CORE_1_4_5_6_7_18_q_v1.md",
+      "source_sha256": "f8a68891b8b67848fc0ff9bdc8a7a31e9054912679c805926cba6cc33052bb3b",
+      "independent_review": "lead_coordination_2026_12_04/SECOND_CORE_INDEPENDENT_REVIEW_v1.txt",
+      "scope": "g=(1,4,5,6,7,18,q),51<=q<=56; positivephysicalspeeds a+offset; completegridref51. Source-supportedbranchesfixedR1throughq55; sixmovesfixed17/7through945/17; seventh137/qabove.",
+      "limits": "Sourcev1draft3clearancearithmeticerrorscorrectedinreview, nomoduleaccepted. Offset0 meanszerodisparity, physicalspeeda>0; ownrulesauditstationaryobjectionoverreach, notpermissiontouseastationaryrunner."
+    },
+    "q80_existing_exception": {
+      "source": "lead_coordination_2026_12_04/Q80_NATIVE_MECHANISM_v1.txt",
+      "record": "existingAselectedtraceindex221847,g=(1,3,4,5,7,18,80),13moves",
+      "state": "V1trajectoryobservationsourcevalidatedbutgenericformulaREJECTED. NEWV2mustderiveexactparameterinterval/tiesandrecaptureforcing, notjustsame-max-rulelabel.",
+      "root_defect": "Allreaderlabelmustuseceil(x-7/8);ceil(x-1/8)isnextOpeningandcannotbeusedoverclearreadersinmax.",
+      "universal_tail_complete": false
     }
   },
   "running_run_ids": [
@@ -150,9 +168,9 @@
       "record_snapshot": "ZCODE_CURRENT_RUN_BEFORE_ZCODE_codex_lead_handoff_2026_12_04.json"
     }
   ],
-  "generation": 20,
-  "published_at_utc": "2026-12-04T12:09:40.531687+00:00",
-  "published_by_tag": "codex_tail_native_w4",
+  "generation": 22,
+  "published_at_utc": "2026-12-04T12:25:52.351614+00:00",
+  "published_by_tag": "codex_tail_native_w6",
   "generation_history": [
     {
       "generation": 1,
@@ -253,6 +271,16 @@
       "generation": 20,
       "at_utc": "2026-12-04T12:09:40.531687+00:00",
       "tag": "codex_tail_native_w4"
+    },
+    {
+      "generation": 21,
+      "at_utc": "2026-12-04T12:15:29.129281+00:00",
+      "tag": "codex_tail_native_w5"
+    },
+    {
+      "generation": 22,
+      "at_utc": "2026-12-04T12:25:52.351614+00:00",
+      "tag": "codex_tail_native_w6"
     }
   ],
   "running_runs": [
