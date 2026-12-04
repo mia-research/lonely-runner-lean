@@ -17,7 +17,7 @@
   "execution_handle": "Codex chat 01a240a8-e94a-7ec3-95a4-d12cfdfc1af6",
   "mode": "Tail-first active-chat workflow; tail-supporting parallel tasks; fallback item only at a genuine dependency bottleneck; no schedule.",
   "wakeup_mechanism": "Subagent notifications and awaited external process receipts during active chat; no scheduled wakeup or guaranteed continuation after yielding.",
-  "last_runtime_observation": "ZCode native session explicitly acknowledged lead handoff, dropped its queued ledger publication and left duplicate source review unlaunched; continues bounded pattern packet. Verifier delivered producer report, independent acceptance pending; Claude source review delivered and root reconciled.",
+  "last_runtime_observation": "Verifier v3 delivered, independent delta review completed and lead accepted only its bounded record-check scope. Native ZCode UI showed pattern v4 repair command RUNNING; next grid-reference explanation remains QUEUED. Claude source-only q-family derivation DELIVERED; low-cost Codex revision WORKING.",
   "frontier": {
     "common_import": "IntegratedNativeResultsV46",
     "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV46.check_v1.json",
@@ -37,8 +37,8 @@
       "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
       "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
     },
-    "next": "Independently accept verifier scope, collect ZCode actual pattern/exception artifact, and derive the next native displacement question; preserve items2-4 and all paid work.",
-    "state": "Tail-supporting verifier repair and independent source review dispatched; ZCode preserving in-flight tail-pattern/exception work under delivered lead handoff; acknowledgement pending.",
+    "next": "Collect frozen ZCode pattern/exception receipt and corrected q-family draft; independently review actual grid-to-deformed opening mechanism before any formalization. Retain ARW2-4 and paid V46.",
+    "state": "ARW1 tool evidence accepted at bounded witness/trace scope. ZCode pattern repair working; native grid-reference followup queued; conditional q-family source revision working. Universal tail remains open.",
     "step_2_displacement_question": {
       "worker": "claude",
       "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
@@ -59,7 +59,8 @@
     "record_search_2026_12_04": {
       "file": "native_mechanism_phase_2026_12_02/RECORD_SEARCH_SURVIVOR_EXISTENCE_2026_12_04_v1.md",
       "state": "delivered; three citations confirmed by root",
-      "consequence": "the record cannot settle whether the comparable family has a member; no saved cascade data reach readings above 51. The pattern step of the owner's method has not been taken for this family."
+      "consequence": "the record cannot settle whether the comparable family has a member; no saved cascade data reach readings above 51. The pattern step of the owner's method has not been taken for this family.",
+      "historical_note": "Predates delivered above51 numerical-envelope study; old no-saved-above51 statement is not current data availability."
     },
     "rule_22_triple_comparable_family": {
       "i": "Actual survivor includes pin/order, seven numerical conditions AND noBand; search envelope omits noBand until evaluated.",
@@ -69,7 +70,7 @@
     },
     "study_2026_12_04": {
       "brief": "native_mechanism_phase_2026_12_02/ZCodeBriefCodexComparableFamilyStudy2026_12_04_v4.txt",
-      "state": "delivered_PARTIAL_not_independently_accepted",
+      "state": "accepted_only_completed_box_witnesses_and_selected_recorded_traces",
       "design": [
         "step 1: the clear set as the closed complement of the seven in-the-way interval families inside [1,7] union [9,15], exact; SavedBandClearPoint fails exactly when it is empty",
         "step 2: the cascade from 1/8 exactly, with setters and the fixing instant",
@@ -90,16 +91,16 @@
         "selected_traces": 1262,
         "empty_window_sets": 0,
         "noBand_members": 0
-      }
+      },
+      "acceptance": "lead_coordination_2026_12_04/VERIFIER_V3_ACCEPTANCE_v1.json",
+      "unaccepted_metadata_scope": "Not an independent recomputation of every clear length/component count; no universal real-family/noBand implication."
     }
   },
   "running_run_ids": [
-    "zcode_tail_pattern_v1",
-    "claude_native_R0_hypothesis_review_v1"
+    "zcode_tail_pattern_v4",
+    "codex_grid54_to56_source_revision_v2"
   ],
-  "ready_packet_ids": [
-    "independent_verifier_v2_acceptance"
-  ],
+  "ready_packet_ids": [],
   "paused": [
     "Root50 leading-return corollaries (brief audited, held)",
     "AfterX case tree (subagent stopped at the usage limit; not resumed)",
@@ -109,13 +110,14 @@
   ],
   "review_gate_ids": [
     "OWED: Claude rules-auditor re-check of owner reports v5, v6, v7 and of two substitute-audited briefs. Owner reports v8, v11, v13 audited by the Claude agent; the open item is rule 21 on the run sheet, put to the owner.",
-    "Delivered comparable-family study: independent definition/boundary/outcome review pending; verifier v1 later-landing/unresolved cases need versioned repair."
+    "Final ZCode pattern/exception artifacts pending delivery and independent review.",
+    "Conditional grid54-to56 family draft is source work only; no Lean/physical consumer credit yet."
   ],
   "owner_decisions_pending": [],
   "worker_availability": {
-    "claude": "Study source review delivered; independent local R0 hypothesis check pending, no proof credit.",
-    "low_cost_codex": "Verifier delivered under verifier_repair_v1; producer idle pending independent acceptance.",
-    "zcode": "Native UI worker acknowledgement observed; bounded pattern/exception packet underway. CLI remains unavailable; no shared-ledger/compiler ownership.",
+    "claude": "Source reviews and continuous-family hand draft delivered; available for later independent review.",
+    "low_cost_codex": "Verifier v3 delivered/accepted as tool; source-only family draft revision working.",
+    "zcode": "Native session working on pattern v4 repair; next mathematical grid-reference question queued. CLI failure remains separate.",
     "process_oversight": "/root/process_oversight completed initial independent advisory and separately identified rules check; invoked at boundaries, no daemon"
   },
   "historical_controllers": [
@@ -130,9 +132,9 @@
       "record_snapshot": "ZCODE_CURRENT_RUN_BEFORE_ZCODE_codex_lead_handoff_2026_12_04.json"
     }
   ],
-  "generation": 16,
-  "published_at_utc": "2026-12-04T11:17:14.579548+00:00",
-  "published_by_tag": "full_goal_hierarchy",
+  "generation": 17,
+  "published_at_utc": "2026-12-04T11:38:34.132013+00:00",
+  "published_by_tag": "tail_receipts_w1",
   "generation_history": [
     {
       "generation": 1,
@@ -213,24 +215,29 @@
       "generation": 16,
       "at_utc": "2026-12-04T11:17:14.579548+00:00",
       "tag": "full_goal_hierarchy"
+    },
+    {
+      "generation": 17,
+      "at_utc": "2026-12-04T11:38:34.132013+00:00",
+      "tag": "tail_receipts_w1"
     }
   ],
   "running_runs": [
     {
-      "id": "zcode_tail_pattern_v1",
+      "id": "zcode_tail_pattern_v4",
       "provider": "native ZCode session",
-      "state": "lead handoff acknowledged; pattern worker underway",
+      "state": "working; live UI confirmed running corrected pattern command",
       "ARW_item": 1,
-      "outputs": "lead_coordination_2026_12_04/ worker output; exact receipt pending",
-      "scope": "existing numerical-envelope patterns and exceptions; no global proof acceptance or ledger ownership"
+      "outputs": "lead_coordination_2026_12_04/zcode_tail_worker_v1/",
+      "next": "finish and freeze current artifact; queued grid-reference/exception explanation afterward"
     },
     {
-      "id": "claude_native_R0_hypothesis_review_v1",
-      "provider": "Claude CLI",
-      "state": "bounded mathematical hypothesis review pending",
-      "handle": "exec session63613",
+      "id": "codex_grid54_to56_source_revision_v2",
+      "provider": "lower-cost Codex /root/remaining_work_reconciliation",
+      "state": "working; source-only revision of delivered Claude draft",
       "ARW_item": 1,
-      "scope": "conditional local handover explanation only; not chosen governing existence proof"
+      "outputs": "lead_coordination_2026_12_04/GRID54_TO56_APPLICATION_v2.txt",
+      "scope": "conditional whole-real-parameter family application, no Lean or global-tail credit"
     }
   ],
   "schema_notes": [
@@ -320,6 +327,19 @@
       "ARW_item": 1,
       "artifact": "lead_coordination_2026_12_04/verifier_repair_v1/run_v2i/verifier_v2_report.json",
       "claim": "862743primary rows and1262recorded traces checked by producer; independent review owed"
+    },
+    {
+      "id": "verifier_v3_record_acceptance",
+      "state": "accepted_tool_scope",
+      "ARW_item": 1,
+      "receipt": "lead_coordination_2026_12_04/VERIFIER_V3_ACCEPTANCE_v1.json",
+      "proof_frontier_advanced": false
+    },
+    {
+      "id": "two_grid_reference_examples",
+      "state": "independent_exact_record_source_check",
+      "receipt": "lead_coordination_2026_12_04/GRID_REFERENCE_EXCEPTION_CHECK_v2.txt",
+      "scope": "first original selected trace checked; second original selected trace absent; two example-specific physical grid references checked; no universal proof"
     }
   ],
   "usage_limit_events_2026_12_04": [
@@ -368,7 +388,8 @@
     "goal_changes": "require owner steering; routine task and worker choices do not change stable objective",
     "tail_priority": "Tail through complete stated domain first; independent fallback only at a genuine dependency bottleneck, return capacity to tail when dependency resolves.",
     "resource_policy": "Use available weekly ZCode reset when low; claim free bonus tokens encountered during normal instructions; bonus pending until native UI marks usable. No promotion schedule.",
-    "packet_goal_mapping": "Every packet names overarching framework objective plus ARW item ID; no classical proof template imported."
+    "packet_goal_mapping": "Every packet names overarching framework objective plus ARW item ID; no classical proof template imported.",
+    "artifact_readiness": "Distinguish WORKING, QUEUED, DELIVERED and ACCEPTED. Integration reads a frozen delivered artifact/hash receipt; do not treat changing intermediate outputs as final evidence."
   },
   "process_oversight": {
     "agent": "/root/process_oversight",

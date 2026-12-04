@@ -1,0 +1,179 @@
+{
+  "status": "FINAL delivered, not accepted",
+  "fixtures": {
+    "window_landing": {
+      "outcome": "window_landing",
+      "errors": [],
+      "edges": 0
+    },
+    "unresolved_cutoff": {
+      "outcome": "unresolved_recorded_cutoff",
+      "errors": [],
+      "edges": 0
+    },
+    "incorrect_maximum": {
+      "outcome": "genuine_error",
+      "errors": [
+        "trace[0]: target is not maximum active opening",
+        "no fixed endpoint and no explicit cutoff"
+      ],
+      "edges": 0
+    },
+    "tie_setters": {
+      "outcome": "window_landing",
+      "errors": [],
+      "edges": 1
+    },
+    "closed_endpoint": {
+      "outcome": "window_landing",
+      "errors": [],
+      "edges": 0
+    },
+    "missing_fields": {
+      "outcome": "genuine_error",
+      "errors": [
+        "clear is missing required fields"
+      ],
+      "edges": 0
+    },
+    "closed_window_endpoints": {
+      "checked": [
+        "1",
+        "7",
+        "9",
+        "15"
+      ],
+      "tuple": "AP self-test input",
+      "passed": true
+    },
+    "empty_window_later_landing_classifier": {
+      "outcome": "empty_window_valid_later_landing",
+      "synthetic_predicate_input": true
+    },
+    "incorrect_activity": {
+      "outcome": "genuine_error",
+      "errors": [
+        "trace[0]: active-index mismatch",
+        "no fixed endpoint and no explicit cutoff"
+      ],
+      "edges": 0
+    },
+    "clear_none": {
+      "outcome": "genuine_error",
+      "errors": [
+        "clear must be an object"
+      ],
+      "edges": 0
+    },
+    "bad_g": {
+      "outcome": "genuine_error",
+      "errors": [
+        "g must be a seven-element list/tuple"
+      ],
+      "edges": 0
+    },
+    "swapped_index_tuple_same_groups": {
+      "errors": [
+        "trace tuple differs from primary tuple at this exact index",
+        "trace readings differ from primary tuple at this exact index"
+      ]
+    },
+    "missing_primary_shell": {
+      "errors": [
+        "missing, duplicated, or out-of-order primary shell rows",
+        "shell 1 expected/declared/observed count mismatch",
+        "shell 2 expected/declared/observed count mismatch",
+        "shell 3 expected/declared/observed count mismatch"
+      ]
+    },
+    "duplicated_primary_shell": {
+      "errors": [
+        "missing, duplicated, or out-of-order primary shell rows",
+        "shell 1 expected/declared/observed count mismatch",
+        "shell 2 expected/declared/observed count mismatch",
+        "shell 3 expected/declared/observed count mismatch"
+      ]
+    }
+  },
+  "datasets": [
+    {
+      "dataset": "A",
+      "denominator": 1,
+      "primary_rows_unique_and_in_scope": 388306,
+      "selected_traces_verified": 589,
+      "recorded_instants_recomputed": 1107,
+      "outcomes": {
+        "window_landing": 589,
+        "empty_window_valid_later_landing": 0,
+        "unresolved_recorded_cutoff": 0,
+        "genuine_error": 0
+      },
+      "delivered_h4_bound": 7,
+      "expected_per_shell_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 6522,
+        "5": 33766,
+        "6": 102732,
+        "7": 245286
+      },
+      "actual_empty_rows": 0,
+      "selection_group_counts": {
+        "empty": 0,
+        "smallest_200": 200,
+        "every_997th": 389
+      },
+      "observed_trace_group_counts": {
+        "empty": 0,
+        "smallest_200": 200,
+        "every_997th": 389
+      },
+      "scope_note": "Tuple rows are numerical-envelope cases; all must be checked for SavedBandClearPoint before any noBand-only theorem could apply."
+    },
+    {
+      "dataset": "C",
+      "denominator": 2,
+      "primary_rows_unique_and_in_scope": 474437,
+      "selected_traces_verified": 673,
+      "recorded_instants_recomputed": 881,
+      "outcomes": {
+        "window_landing": 673,
+        "empty_window_valid_later_landing": 0,
+        "unresolved_recorded_cutoff": 0,
+        "genuine_error": 0
+      },
+      "delivered_h4_bound": 9,
+      "expected_per_shell_counts": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 2053,
+        "7": 33439,
+        "8": 122538,
+        "9": 316407
+      },
+      "actual_empty_rows": 0,
+      "selection_group_counts": {
+        "empty": 0,
+        "smallest_200": 200,
+        "every_997th": 475
+      },
+      "observed_trace_group_counts": {
+        "empty": 0,
+        "smallest_200": 200,
+        "every_997th": 475
+      },
+      "scope_note": "Tuple rows are numerical-envelope cases; all must be checked for SavedBandClearPoint before any noBand-only theorem could apply."
+    }
+  ],
+  "limitations": [
+    "No new trajectories or tuple populations were generated.",
+    "The delivered primary rows were checked for uniqueness, exact per-shell family counts, box totals, empty-list and selection-group consistency; every selected trace is bound to the tuple at its own index.",
+    "All selected recorded trace steps were independently recomputed. Minimum clear-point witnesses were checked, but every clear-set length and component count was not independently recomputed.",
+    "The study bounds remain partial (A h4<=7; C h4<=9); requested larger shells remain unprocessed.",
+    "Study rows are numerical-envelope tuples and carry SavedBandClearPoint witnesses; they do not instantiate noBand-only survivor results or prove the universal survivor implication.",
+    "This verifier supports ARW item 1 only; it neither completes that item nor the broader AP/grid G1/G2 n=8 programme or the remaining domain, consumer-join, and assembly items."
+  ]
+}

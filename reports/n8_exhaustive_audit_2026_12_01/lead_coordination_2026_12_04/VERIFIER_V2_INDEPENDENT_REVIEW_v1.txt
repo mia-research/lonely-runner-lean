@@ -1,0 +1,23 @@
+Rules: 1, 8, 13, 14, 15, 18, 22.
+
+# Independent verifier v2 review — ARW1 only
+
+## Finding and bounded acceptance
+
+Accept the core recorded-step checker at its stated narrow scope: recomputation of exact `InWay` activity, next-opening maximum and complete setter-index ties, fixed-step record, endpoint loneliness, plus selection ranking/group coverage and nonempty minimum-point clearance. Source: `verifier_v2.py` lines 37–50, 53–67, 80–164, 191–233. The equations agree with canonical `Framework.lean` lines 121–130 (`InWay`, `nextOpening`, `IsMove`); the report-local theorem makes `SavedBandClearPoint` the exact closed-window witness predicate at `ComparableTailFirstMovesV1.lean` lines 12–25. The output is consistent with its stated scope: report lines 9–14, 18–20, and JSON `run_v2i/verifier_v2_report.json` report 388,306 + 474,437 primary rows, 1,262 selected traces, 1,988 recorded instants, and window landings for all selected traces. This supports only the delivered numerical envelope; it establishes no noBand case or theorem.
+
+## Defects / required scope correction
+
+1. **Selected trace index is not bound to its primary tuple.** `validate_dataset` retains only global `seen_tuples` (lines 177–188), then accepts a cascade if its `h` is anywhere in that set and its `g` matches `h` (224–225). It never checks the tuple recorded at that specific `index`. Thus a selected row with index `i` can carry another delivered primary tuple `h_j` and pass those checks if the selected group labels also match. Minimal counterexample: primary index 1→tuple A and index 2→tuple B; selected set contains both with the same group label; swap the two cascade rows’ `h`/`g` while retaining indices/groups and valid traces. Both tuples remain globally present and the current checks accept the cross-wiring. This defeats row/index/tuple identity and means selection identity is not fully validated. Keep an index→tuple/group map and compare each trace against its indexed primary row.
+
+2. **Malformed trace schema is not consistently converted to a verifier result.** Reproducible with Python 3 `-B`: load `verifier_v2.py` via `runpy.run_path`; call `verify_trace` on `{'g':['1']*7,'clear':None,'cascade':{'trace':[{'n':0,'R':'1','active_indices':[],'active_readings':[],'target':'1','setters':[],'setter_readings':[],'isMove':True}],'fix':'1'}}`. It raises `AttributeError: 'NoneType' object has no attribute 'get'` at `clear.get` (lines 91–96), rather than returning `genuine_error`. Similar unchecked container/field assumptions exist in dataset loading (174–207, 218–228). This is fail-stop, not evidence of false acceptance, but it fails the advertised malformed-schema classification; validate container and required field types before use and catch/report malformed input.
+
+## Coverage and limits
+
+All/partial shells: verifier checks a contiguous shell list through the summary’s claimed computed bound and rows stay under that bound (189–205); it does not independently derive expected shell counts or establish requested-box completeness. Original study was explicitly partial: A through h4=7, C through h4=9, with later shells owed (`RESULTS_v1.md` lines 8–10, 18–20). Report totals must stay described as delivered-bound counts.
+
+Minimum versus clear witness: a nonempty primary row’s recorded `smallest_R` must be in-window and exactly clear (195–198); cascade fix is compared to that minimum when present (151–153). This does not recompute the minimum/entire clear set. Length and component counts are explicitly not independently recomputed (scope lines 20; verifier lines 191–200 only checks empty-row consistency).
+
+Outcome classification: every selected trace is independently checked before fixed/cutoff outcome assignment, but the “later landing” fixture calls `classify_outcome` with supplied booleans (fixtures lines 283–286); it is not an end-to-end later-cascade fixture. The actual delivered 1,262 selected traces all have window witnesses, so this limitation yields no observed Band-false case. Empty shells, missing records, or incorrect proof premises are not inferred.
+
+No authority to mark the comparable-tail item or broader ARW complete. This review makes no Lean run and no completeness claim.

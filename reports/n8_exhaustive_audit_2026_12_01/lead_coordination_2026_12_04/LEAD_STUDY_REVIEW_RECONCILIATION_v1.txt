@@ -1,0 +1,15 @@
+Rules: 1,7,8,13,14,15,18,19,22.
+Lead reconciliation of Claude study source review — v1
+[OBS] Claude independently re-derived the scaled clear bands, integer ceiling ranges, strict activity and next-opening maximum formula from supplied source; this supports the transcription review, not a new Lean result.
+[OBS] Confirmed v1 verifier defects: rejects later valid fixing when the window clear set is empty; rejects recorded unresolved cutoffs without a separate outcome; lacks tuple uniqueness; trusts clear-length/component metadata rather than independently deriving every metric.
+[OBS] The delivered study never reaches either empty-window or cutoff outcome, so those tool defects do not by themselves invalidate its existing witness rows or successful traces.
+[T 388306/388306] Root read all A primary rows: zero clear-length=0; zero smallest_R>=9; minimum clear length482/3045; largest recorded smallest_R289/80.
+[T 474437/474437] Root read all C primary rows: zero clear-length=0; zero smallest_R>=9; minimum clear length5123/5642; largest recorded smallest_R10/9.
+[OBS] These are exact aggregations of delivered TSV fields, not an independent recomputation of every interval union or new cascade trajectory.
+[OBS] Claude's proposed singleton-only next case and suggestion to inspect observed second-window rows do not identify any delivered case: both counts are zero; do not assign those speculative packets as if data supported them.
+[OBS] A lonely fix strictly inside scaled R in(7,9) is impossible in these normalized inputs: reading1 has distInt(R/8)<1/8 there; only later windows/outside-window outcomes consistent with the anchor can occur.
+[OBS] Claude's openness discussion is not accepted as a new universal lemma; a zero-width clear component need not automatically vanish under an admissible perturbation, and persistence/completeness requires the actual hypotheses.
+[OBS] NoBand hypotheses cannot be instantiated on any of the862743 delivered primary tuples. Their witness patterns may guide a conjectured rule on the envelope; a universal survivor implication remains unpaid.
+[OBS] ZCode native session acknowledged Codex lead, dropped its queued generation15 publication and left its duplicate study review unlaunched; it is taking the existing witness/blocker-pattern packet with no other worker in flight at acknowledgement.
+[OWED] Independently validate ZCode's proposed long slow-component condition and explain its reported22 misses; these are failures of a sufficient condition, not failed isolation or proof counterexamples. A named interval alone is not a formula for the cascade's first landing.
+[OWED] The new verifier version, its fixtures and delivered-data validation are still producer work until independent acceptance; V46 remains the proof frontier.

@@ -1,0 +1,32 @@
+{
+  "status": "accepted_record_verification_tool_at_stated_scope",
+  "ARW_item": 1,
+  "mathematical_frontier_unchanged": "IntegratedNativeResultsV46",
+  "full_framework_goal_and_all4_items_open": true,
+  "files": {
+    "verifier_repair_v3/verifier_v3.py": {
+      "sha256": "ba0df2984b688e4a4e836a6d1948c4742abf12ea8eadfdafd5404b28048c6a47",
+      "bytes": 27658
+    },
+    "verifier_repair_v3/run_v3/verifier_v3_results.json": {
+      "sha256": "78d2f7996e16256cc2393614091b8d511941d8fe45c942824e39433523716dd5",
+      "bytes": 5522
+    },
+    "VERIFIER_V3_INDEPENDENT_REVIEW_v1.txt": {
+      "sha256": "77ae66a061ab4421a758c3e798bdcb8bd8712285abd3b5ecc8eefbb8af4afe0e",
+      "bytes": 2971
+    }
+  },
+  "accepted_claims": [
+    "completed lattice-box tuple uniqueness and exact integer population counts",
+    "selected trace-to-primary index/tuple identity",
+    "exact recorded active readers, selected maximum/ties and fixed endpoint witnesses",
+    "distinct legitimate outcome classification without treating cutoff as proof failure"
+  ],
+  "limits": [
+    "primary length/component metrics not independently recomputed for every row",
+    "later-landing outcome fixture is predicate/classifier-level, not a discovered end-to-end noBand trajectory",
+    "no universal noBand/existence/finiteness/physical-join proof",
+    "producer performed one full delivered-data validation; independent reviewer checked source and targeted fixtures, not a second full data run"
+  ]
+}

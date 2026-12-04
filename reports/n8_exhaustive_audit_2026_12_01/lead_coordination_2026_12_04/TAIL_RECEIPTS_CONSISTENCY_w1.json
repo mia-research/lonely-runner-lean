@@ -1,0 +1,54 @@
+{
+  "consistent": true,
+  "generation": 17,
+  "failed_checks": [],
+  "checks": {
+    "one_active_controller": {
+      "ok": true,
+      "seen": {
+        "run_record": "codex_lead",
+        "active_workflow": "codex_lead",
+        "current_state": "codex_lead"
+      }
+    },
+    "one_accepted_frontier": {
+      "ok": true,
+      "frontier": {
+        "run_record": "IntegratedNativeResultsV46",
+        "current_state.native_mechanism_phase": "IntegratedNativeResultsV46",
+        "current_state.zcode_root": "IntegratedNativeResultsV46",
+        "active_workflow.zcode_root": "IntegratedNativeResultsV46"
+      },
+      "statuses": {
+        "active_workflow": "active_codex_lead_common46_integrated",
+        "current_state": "active_codex_lead_common46_integrated"
+      },
+      "status_tag_expected": "common46"
+    },
+    "no_live_wait_instruction": {
+      "ok": true,
+      "stale_phrases": {}
+    },
+    "winddown_block_scoped": {
+      "ok": true,
+      "applies_to": "Historical Codex proof-goal winddown; retained paused audit/cap49/other-session scope, not this owner-requested lead review/setup.",
+      "superseded_for_new_work_by": "codex_lead"
+    },
+    "no_misspelled_winddown_key": {
+      "ok": true,
+      "keys": []
+    },
+    "no_obsolete_actionable_task": {
+      "ok": true,
+      "suspended_queue_length": 0,
+      "rows_with_obsolete_status": []
+    },
+    "ledgers_point_at_run_record": {
+      "ok": true,
+      "pointers": {
+        "active_workflow": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json",
+        "current_state": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json"
+      }
+    }
+  }
+}

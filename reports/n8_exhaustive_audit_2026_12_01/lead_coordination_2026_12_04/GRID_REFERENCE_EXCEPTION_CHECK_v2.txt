@@ -1,0 +1,26 @@
+Rules: 1, 8, 13, 14, 15, 18, 22.
+
+# Two grid-reference examples — bounded evidence check
+
+## Delivered records
+
+Read original `comparable_family_study_2026_12_04/run_v1/A_tuples_v1.tsv.gz` and `A_cascades_v1.jsonl` directly. Tuple `(1,3,4,5,7,18,56)` is primary index **221823**, nonempty clear set, length `16/35`, minimum `25/18`, 12 components. Its selected trace exists in `A_cascades_v1.jsonl`, group `smallest_200`, four instants. Tuple `(1,4,5,6,7,18,56)` is primary index **281283**, nonempty, length `68/63`, minimum `137/56`, 20 components. No selected trace for this second tuple is present in A or C cascade files; I report it missing and do not construct one.
+
+## Exact check of the existing trace
+
+For normalized readings `g=(1,3,4,5,7,18,56)`, `InWay(d,R)` is `distInt(dR/8)<1/8` and an active reading opens at `(8 ceil(dR/8−1/8)+1)/d`, equivalent to canonical `Fresh.Framework.InWay` and `nextOpening` (Framework.lean lines 121–130). Recomputed exact steps agree with every recorded active-index, target and setter list:
+
+- `R=1`: only index 6 (reading 56) is active: `56/8=7`; all other residues mod 8 are nonzero and at least one, hence clear. Its opening is `57/56`.
+- `R=57/56`: only index 4 (reading 7) is active; its opening is `9/7`.
+- `R=9/7`: indices 5 and 6 (18 and 56) are active. Their openings are `25/18` and `73/56`; `25/18>73/56`, so index 5 alone is the maximum setter.
+- At `R=25/18` all seven readings are clear, so the recorded endpoint is fixed and equals the recorded closed-window minimum.
+
+This independently confirms the existing record only. The second tuple has the same initial reader 56 at `R=1` and its forced opening is `57/56`; later steps are unverified because no delivered trace was found.
+
+## Distinct grid references and physical examples
+
+Keep six readings unchanged and replace 56 with 54 for the first tuple, or 51 for the second. The resulting exact mod-8 residues are respectively `(1,3,4,5,7,2,6)` and `(1,4,5,6,7,2,3)`: each is precisely `1,…,7`. By direct phase computation at `R=1`, `d/8` therefore has distance at least `1/8` from every integer for each of the seven readings. This is the expected grid clearance. In the original tail examples the respective residues are `(1,3,4,5,7,2,0)` and `(1,4,5,6,7,2,0)`: each has one residue 0 and one residue 2; example one omits 6 and example two omits 3. Neither repeats residue 2.
+
+These are two concrete physical realizations: for any `a>0`, use `(a,a+g1,…,a+g7)` with the respective replacement `g`. Each has eight positive pairwise-distinct speeds and normalized disparities exactly the listed seven readings. This checks realization for these examples only, not a universal physical join.
+
+The existing paid `Cycle.lean` theorem `isolatedAt_grid_iff` lines 675–689 gives the exact mod-8 criterion for a runner on a complete grid. `DisplacedLanding.lean` `gridPart_first_step` lines 1039–1058 and `NativeOneReaderDeformation.lean` `insert_step` / `displacing_move` lines 64–90 are compatible mechanism references, not invoked as proofs of these records. No Lean was run. No statement here establishes a generic law, cascade budget, or tail completion; ARW2–4 and the full AP/grid goal remain open.

@@ -1,0 +1,18 @@
+Rules: 1, 8, 13, 14, 15, 18, 22.
+
+# Independent verifier v3 delta review — ARW1 tool scope
+
+## Decision
+
+Accept v3 at the bounded delivered-record verification scope described here. Both material v2 findings are repaired:
+
+- **Index/tuple binding:** v2 checked selected `h` against the global tuple set; v3 builds `index_to_tuple` from the primary rows and `trace_binding_errors` requires the trace tuple/readings and group labels to match the selection at that same index (`verifier_v3.py` lines 288–309, 249–270, 358–368). The synthetic same-group swapped-index fixture at lines 454–460 reports exact-index mismatch.
+- **Malformed schemas:** v3 checks container and field types and wraps `verify_trace` so malformed input returns `genuine_error` (lines 80–105, 122–142, 204–210). The focused fixtures include `clear=None` and malformed `g` (444–453). I independently loaded the file with Python `-B`/`runpy` and ran `fixtures()` in memory: all 14 fixture cases returned successfully, including those two.
+
+The v2 gap on independent shell counts is also resolved: integer formula `expected_shell_count` derives the count from the strict inequalities (219–230); `shell_manifest_errors` checks shell IDs, declarations, and observed counts (233–246); total box count and actual empty list are checked at 316–327. Selection derivation, selected count, per-group counts, trace coverage, and observed trace group counts are checked at 329–378. I independently evaluated the formula for the reported bounds; A totals by h4=1..7 are `0,0,0,6522,33766,102732,245286`, and C h4=2..9 are `0,0,0,0,2053,33439,122538,316407`, matching the delivered result JSON. This is a bounded count check, not a rerun of 862,743 primary records; no full dataset validation was run.
+
+## Evidence limits and remaining scope
+
+The machine report records A: 388,306 rows through h4=7 and 589 selected traces/1,107 instants; C: 474,437 through h4=9 and 673 traces/881 instants (`run_v3/verifier_v3_results.json`). These are the delivered partial boxes; larger requested shells remain unprocessed. All delivered rows have checked closed-window clear witnesses, so they do not furnish noBand-premise cases for survivor-only handover results. The later-landing fixture still tests classification from supplied predicates, not an end-to-end later cascade; no such observed landing is claimed. Lengths and component counts are not independently recomputed (scope lines 19–21).
+
+The verifier recomputes selected recorded moves and endpoints; it creates no trajectories and establishes no physical join, universal noBand result, Lean theorem, proof acceptance, or ARW1 completion. It does not close the remaining AP/grid forced-displacement G1/G2 n=8 objective: ARW1 and the full four-item objective remain open, including residual-domain matching, chosen-consumer joins, and physical assembly (scope lines 15, 21; code lines 483–489). This review is tool-scope acceptance only.
