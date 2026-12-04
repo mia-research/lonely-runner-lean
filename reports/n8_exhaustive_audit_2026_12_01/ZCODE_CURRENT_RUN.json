@@ -17,13 +17,13 @@
   "execution_handle": "Codex chat 01a240a8-e94a-7ec3-95a4-d12cfdfc1af6",
   "mode": "Tail-first active-chat workflow; tail-supporting parallel tasks; fallback item only at a genuine dependency bottleneck; no schedule.",
   "wakeup_mechanism": "Subagent notifications and awaited external process receipts during active chat; no scheduled wakeup or guaranteed continuation after yielding.",
-  "last_runtime_observation": "Claude Opus session70798 is terminal exit0. No root Lean process is active. Primary-source audit and source bundle are delivered; bridge implementation agent is active. Native ZCode runtime remains unknown after UI timeouts.",
+  "last_runtime_observation": "Common48 root check/evaluator PASS; root accepted normalized bridge scope only and committed frozen proof/review artifacts as556ed781. No compiler or new population active. Guard-analysis worker is correcting its source note while an independent reviewer checks it; no original-X selector transport is required by the arbitrary-time target. Native ZCode runtime remains unknown.",
   "frontier": {
-    "common_import": "IntegratedNativeResultsV47",
-    "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV47.check_v4.json",
-    "verification_record": "lead_coordination_2026_12_04/COMMON47_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
+    "common_import": "IntegratedNativeResultsV48",
+    "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV48.check_v4.json",
+    "verification_record": "lead_coordination_2026_12_04/COMMON48_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
     "modules": [
-      "GridTop54To56ConsumerV4"
+      "ComparableTailAnchorCrossingV4"
     ],
     "goal_complete": false,
     "G1_G2": "G1 and G2 are both open globally"
@@ -37,8 +37,8 @@
       "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
       "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
     },
-    "next": "Collect frozen ComparableTailAnchorCrossingV1 candidate and independent mathematical/scope review; root serial report Lean/evaluator checks only. Preserve the whole family and ties, derive actual crossing without a supplied lonely point or entry. No global cap, new population, or repeated prefix extension; arbitrary-time witness remains the required end state.",
-    "state": "Common47 exact q54..56 physical/consumer case remains checked and integrated. Named long-trace mechanisms have only bounded source credit. Whole-tail Opus review produced no proof; its scale/noBand and window-equivalence claims were rejected using exact primary-source reconciliation. One whole-family actual crossing/interleaving bridge is being implemented; universal witness and all four programme items remain open.",
+    "next": "Continue the active bounded post-crossing/actual-seven-guards analysis on the exact whole family; distinguish its numerical envelope from proved survivor-domain implications. Seek an actual arbitrary-time lonely witness or a concrete logical obstruction; a direct witness on the same-ds auxiliary Y orbit is a valid route, and no selector transfer to the original X itinerary is required. Do not extend crossing prefixes or formalize another strict subset. Keep items2-4 open and preserve all paid results.",
+    "state": "Common48 is integrated. The exact q=54..56 physical case and consumer exclusion remain paid. The whole-family normalized anchor-crossing/interleaving bridge is accepted, but supplies no lonely witness. The guard-only full-family proof route failed review; its strict-subdomain covering candidate is provisional only. A bounded post-crossing/actual-seven-guards analysis is active. Universal tail forcing and programme items2-4 remain open.",
     "step_2_displacement_question": {
       "worker": "claude",
       "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
@@ -100,7 +100,7 @@
       "source_sha256": "7c0afca2b4f9cd8d10c35fb95d8b84d1b0757f88bc8cc3a9f8eaf7c4b62726a7",
       "consumer_source": "native_mechanism_phase_2026_12_02/GridTop54To56ConsumerV4.lean",
       "consumer_source_sha256": "1a15a13c463e5be58097e97d212dd6c725bbc91787ac9f4ee427af60bd614047",
-      "state": "accepted_exact_continuous_case; common-import IntegratedNativeResultsV47 check/evaluator PASS and scoped acceptance recorded.",
+      "state": "accepted_exact_continuous_case; Common48 check/evaluator PASS and scoped acceptance recorded.",
       "domain": "Actual positive physical speeds a+(0,1,3,4,5,7,18,q), a>0, 54<=q<=56, with subject index0 of speed a.",
       "mechanism": "q<=55: start t=1/8 fixed, including q=55. 55<q<=56: actual moves 1/8 -> 57/(8q) -> 9/56 -> 25/144, then fixed. Endpoint subject isolation holds throughout the continuous slice.",
       "consumer_join": "The seven normalized differences have SavedBandClearPoint at R=25/18; therefore the report-local noBand premise is impossible on this slice.",
@@ -110,10 +110,10 @@
       "consumer_verdict": "native_mechanism_phase_2026_12_02/GridTop54To56ConsumerV4.verdict_v1.json",
       "independent_review": "lead_coordination_2026_12_04/GRID54_V7_AND_CONSUMER_SOURCE_REVIEW_v1.txt",
       "case_acceptance": "lead_coordination_2026_12_04/GRID54_CONTINUOUS_CASE_ACCEPTANCE_v1.json",
-      "common_import": "IntegratedNativeResultsV47",
-      "common_check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV47.check_v4.json",
-      "common_verdict": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV47.verdict_v1.json",
-      "common_acceptance": "lead_coordination_2026_12_04/COMMON47_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
+      "common_import": "IntegratedNativeResultsV48",
+      "common_check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV48.check_v4.json",
+      "common_verdict": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV48.verdict_v1.json",
+      "common_acceptance": "lead_coordination_2026_12_04/COMMON48_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
       "limits": [
         "No arbitrary real comparable-tail witness or global survivor-domain proof.",
         "Not TailBelow17 or cap49 completion.",
@@ -186,13 +186,26 @@
       "source_bundle_root_check": "lead_coordination_2026_12_04/EXACT_SOURCE_BUNDLE_v1_ROOT_VERIFICATION.json"
     },
     "anchor_crossing_bridge": {
-      "state": "One source-derived candidate being implemented; not compiled or accepted.",
-      "scope": "Whole normalized pin/order/noBand family, ties allowed: actual first crossing/skip of9/8 and interleaving with fresh anchor sequence. Uses positivity and a tagged local finite-opening counting tool; no global time/move cap.",
-      "limit": "Does not imply any lonely witness. Stop after this one applicability bridge and name the remaining whole-family obstruction; no prefix-extension series."
+      "state": "accepted_normalized_applicability_bridge_only; common48 scoped integration and evaluator PASS",
+      "acceptance": "lead_coordination_2026_12_04/ANCHOR_CROSSING_BRIDGE_ACCEPTANCE_v1.json",
+      "common_acceptance": "lead_coordination_2026_12_04/COMMON48_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
+      "scope": "Every normalized pin/order/noBand tuple, ties allowed: monotone step; actual first crossing/skip and three actual following-state bounds, using same ds at absolute 9/8 for the auxiliary orbit.",
+      "counting_scope": "[PROVISIONAL: counting tool] supports local bounded first crossing only; no global time/move/word cap.",
+      "limits": "No arbitrary-time lonely witness; no physical arrangement/subject/dmin/image/rescaling join; no full tail, G2, or n8 conclusion. Stop prefix-extension series."
+    },
+    "comparable_guard_forcing_2026_12_05": {
+      "state": "full_family_route_failed_review_no_proof_credit; bounded post-crossing/actual-seven-guards source analysis active",
+      "disposition": "lead_coordination_2026_12_04/COMPARABLE_GUARD_FORCING_ROOT_DISPOSITION_v1.json",
+      "independent_review": "lead_coordination_2026_12_04/COMPARABLE_GUARD_FORCING_INDEPENDENT_REVIEW_v1.txt",
+      "candidate": "[PROVISIONAL: covering] The unformalized measure-algebra candidate applies only on strict subdomain g3<714/685; do not treat it as a family-wide implication or pursue another narrow-case formalization.",
+      "route_failure": "The guard-only first-order bad-set sum fails at image tuple (1,4,4,4,5,24,56); that tuple fails noBand, so it is not a counterexample to the actual tail implication.",
+      "next": "Analyze actual post-crossing states and seven guards on the whole residual family; distinguish numerical envelope from survivor-domain implications. No new populations or worker Lean.",
+      "followup_review": "Post-crossing source analysis v1 not accepted; correction and independent review active. Same-ds Y witness suffices without X selector transport."
     }
   },
   "running_run_ids": [
-    "codex_anchor_crossing_bridge"
+    "codex_comparable_guard_forcing",
+    "codex_post_crossing_independent_review"
   ],
   "ready_packet_ids": [],
   "paused": [
@@ -204,7 +217,7 @@
   ],
   "review_gate_ids": [
     "OWED: Claude rules-auditor re-check of owner reports v5, v6, v7 and of two substitute-audited briefs. Owner reports v8, v11, v13 audited by the Claude agent; the open item is rule 21 on the run sheet, put to the owner.",
-    "E3 p26/q136 selected-trace source explanation: explicit complete-residue grid-anchor supplement pending; E2/E4 and universal survivor mechanism unresolved."
+    "E3 p26/q136 selected-trace source explanation and explicit complete-residue grid anchor: accepted bounded source evidence in E3_P26_Q136_SOURCE_EVIDENCE_ACCEPTANCE_v1.json. E2/E4 untraced mechanisms and the universal comparable-survivor mechanism remain unresolved."
   ],
   "owner_decisions_pending": [],
   "worker_availability": {
@@ -225,9 +238,9 @@
       "record_snapshot": "ZCODE_CURRENT_RUN_BEFORE_ZCODE_codex_lead_handoff_2026_12_04.json"
     }
   ],
-  "generation": 25,
-  "published_at_utc": "2026-12-04T13:30:41.175245+00:00",
-  "published_by_tag": "codex_tail_primary_source_review",
+  "generation": 26,
+  "published_at_utc": "2026-12-04T14:09:53.544028+00:00",
+  "published_by_tag": "codex_common48_w12",
   "generation_history": [
     {
       "generation": 1,
@@ -353,13 +366,24 @@
       "generation": 25,
       "at_utc": "2026-12-04T13:30:41.175245+00:00",
       "tag": "codex_tail_primary_source_review"
+    },
+    {
+      "generation": 26,
+      "at_utc": "2026-12-04T14:09:53.544028+00:00",
+      "tag": "codex_common48_w12"
     }
   ],
   "running_runs": [
     {
-      "id": "codex_anchor_crossing_bridge",
-      "provider": "Codex collaboration /root/remaining_work_reconciliation",
-      "state": "Implementing one bounded whole-family actual crossing/interleaving candidate, with exact source bundle supplied for any bounded Claude help. No worker compiler.",
+      "id": "codex_comparable_guard_forcing",
+      "provider": "Codex collaboration /root/comparable_guard_forcing",
+      "state": "Correcting bounded source analysis: direct same-ds absolute-time Y witness is sufficient; no selector transfer to X required. No new consultation, population or compiler.",
+      "ARW_item": 1
+    },
+    {
+      "id": "codex_post_crossing_independent_review",
+      "provider": "Codex collaboration /root/verifier_independent_review",
+      "state": "Independent source/scope review of bounded post-crossing analysis, including accepted recapture-law provenance.",
       "ARW_item": 1
     }
   ],
@@ -471,6 +495,23 @@
       "root_disposition": "Accepted only at exact continuous physical q=54..56 subject-zero case and local SavedBandClearPoint consumer scope; all universal limits remain explicit.",
       "acceptance": "lead_coordination_2026_12_04/GRID54_CONTINUOUS_CASE_ACCEPTANCE_v1.json",
       "common_acceptance": "lead_coordination_2026_12_04/COMMON47_SCOPED_INTEGRATION_ACCEPTANCE_v1.json"
+    },
+    {
+      "id": "codex_anchor_crossing_bridge_v4",
+      "state": "accepted_scoped_bridge",
+      "ARW_item": 1,
+      "artifact": "native_mechanism_phase_2026_12_02/ComparableTailAnchorCrossingV4.lean",
+      "acceptance": "lead_coordination_2026_12_04/ANCHOR_CROSSING_BRIDGE_ACCEPTANCE_v1.json",
+      "integration": "lead_coordination_2026_12_04/COMMON48_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
+      "scope": "Normalized whole-family pin/order/noBand applicability; local first crossing and three-state interleaving only. No lonely witness or physical n8 join."
+    },
+    {
+      "id": "comparable_guard_forcing_review_v1",
+      "state": "reviewed_full_family_route_failed_no_proof_credit",
+      "ARW_item": 1,
+      "disposition": "lead_coordination_2026_12_04/COMPARABLE_GUARD_FORCING_ROOT_DISPOSITION_v1.json",
+      "review": "lead_coordination_2026_12_04/COMPARABLE_GUARD_FORCING_INDEPENDENT_REVIEW_v1.txt",
+      "scope": "A strict-subdomain [PROVISIONAL: covering] candidate remains unformalized; the full-family first-order sum argument fails. No theorem credit."
     }
   ],
   "usage_limit_events_2026_12_04": [

@@ -1,0 +1,1745 @@
+{
+  "updated_at_utc": "2026-12-04T12:56:00.850733+00:00",
+  "objective": "Prove n=8 via the owner\u2019s AP/grid forced-displacement framework: G1 explain the actual cascade and G2 exhaustive finite mechanisms modulo d_min,d_max,scale, followed by unconditional physical per-subject Lean assembly. Tail-first is priority within this goal, not a replacement for it.",
+  "post_compaction_review_2026_12_02": {
+    "read_in_full": [
+      "ACTUAL_REMAINING_WORK_v1.md",
+      "ACTUAL_REMAINING_WORK_v2.md",
+      "ACTUAL_REMAINING_WORK_v3.md",
+      "original attached framework",
+      "docs/n8/FRAMEWORK_COMPILATION_v9.md"
+    ],
+    "cascade_sources_reviewed": [
+      "Fresh/Framework.lean",
+      "Fresh/Cascade.lean",
+      "Fresh/NativeOneReaderDeformation.lean",
+      "Fresh/NativeFixedPrefixTransport.lean",
+      "Fresh/NativeAffineMoveFaces.lean",
+      "Fresh/RatioDecisions.lean"
+    ],
+    "governing_interpretation": "V3 governs priorities; v1/v2 retain source and implementation detail. Explain forced AP/grid displacement, connect existing reductions to mechanisms, assemble one valid route. Do not reopen paid generic laws or finite reductions.",
+    "status_boundaries": "Superseded by December2 integration: h1 hull+234box physical adapter and full saved parent cascade checked; two actual tail handovers and corrected split checked; fixed25\u201329 geometry fully reconciled. Residual mechanism matching/universal assembly remain open. No active audit jobs.",
+    "rules_review": "/root/h1_handover_mechanism approved the synthesis with scoped h1 and 25\u201329 wording.",
+    "historical_status_boundaries_at_review": "Latest h1 v2 is an exact scoped landing derivation, not Lean acceptance or universal closure. The 25\u201329 parent report is partial; its claimed terminal tied-setter branch was flagged for an infeasibility correction. Existing audit jobs continue."
+  },
+  "status": "active_codex_lead_common47_integrated",
+  "native_mechanism_phase": {
+    "client_date": "2026-12-02",
+    "directory": "native_mechanism_phase_2026_12_02",
+    "h1_worker": "/root/h1_handover_mechanism",
+    "h1_scope": "Reviewed physical complete-grid path for least-speed subject, arbitrary positive base and scale, on existing hull. Endpoint disparity transfer is separate from interior-subject path construction.",
+    "band2529_worker": "/root/band2529_repair_mechanism",
+    "band2529_completed_report": "native_mechanism_phase_2026_12_02/band2529_parent_cascade_v2.md",
+    "band2529_next": "Wholeparents0 and48 are paid. Match other residual domains to paid mechanism families; do not reopen the checked slow-core extension or infer proof-gap counts from omissions.",
+    "root_evidence": "Parent phases and reachability independently reviewed; h1 path corrected namespace/full intervals; accepted V4 isolated proof and axiom transcript checked. Failed V1\u2013V3 drafts preserved and not credited.",
+    "compiler_ownership": "Root sole serial proof compiler; canonical audit stopped unchanged",
+    "h1_path_report": "native_mechanism_phase_2026_12_02/h1_physical_grid_bridge_v2.md",
+    "h1_clearance_lean": "native_mechanism_phase_2026_12_02/H1HullClearanceV4.lean",
+    "h1_clearance_acceptance": "native_mechanism_phase_2026_12_02/H1HullClearanceV4.check_v1.json",
+    "h1_clearance_status": "H1HullClearanceV4 and H1Caps234JoinV2 accepted;234 exact closed boxes connect to physical per-subject isolation/CascadeFixes under explicit arrangement,d_min,image equality. Existing universal band/schema membership remains separate; no first-landing claim.",
+    "band2529_result": "The same saved parent now has a fully Lean-checked actual cascade theorem. This does not repair all emitted25\u201329geometry or settle other omitted parents.",
+    "independent_review": "native_mechanism_phase_2026_12_02/native_mechanism_independent_review_v2.md; completed, scoped final synthesis approved; root reviewed all final artifacts and accepted Lean axiom transcript.",
+    "worker_status": "All current math/review workers terminal; Claude successful FINAL; ZCode final/idle observed. No active compiler.",
+    "roi_followup": {
+      "objective": "Formalize the already reviewed parent actual handovers and connect checked h1 endpoint clearance to physical per-subject Isolation/CascadeFixes.",
+      "parent_worker": "Completed; Parent2529CascadeCompositionV1.lean and scope note.",
+      "h1_worker": "Completed; H1Caps234JoinV2.lean and exact literal provenance V2.",
+      "independent_reviewer": "Completed; ROI_INTEGRATION_REVIEW_v1.md.",
+      "compiler_owner": "root only; serial report-only checks via check_native_module_v1.py; canonical imports and accepted report imports hash-validated",
+      "scope": "No new population/sweep, no active proof/generator edits or commits; exact original domains; no global proof closure claim.",
+      "dependency_boundary": "Fresh.Framework/Cascade/Localisation checked; BandNoCarve/FilterAssembly not yet in canonical checked closure. Prefer checked physical Cascade interface; source-level band consumer findings remain distinct.",
+      "accepted_modules": [
+        "H1PhysicalAdapterV2",
+        "H1Caps234JoinV2",
+        "H1Caps234AxiomsV1",
+        "Parent2529CascadeV3",
+        "Parent2529StartV1",
+        "Parent2529TerminalV1",
+        "Parent2529PhasesV1",
+        "Parent2529MovesV1",
+        "Parent2529AHLandingV2",
+        "Parent2529CascadeChainsV1",
+        "Parent2529CascadeCompositionV1"
+      ],
+      "h1_result": "For all234 exact saved closed boxes, accepted literal-to-Hull and physical per-subject isolation/CascadeFixes theorem under explicit ordinary arrangement,d_min and normalized image equality. Finite data count/IDs/bounds are kernel-proved without axioms. No global membership or existing h2941 schema join claimed.",
+      "h1_provenance": "h1_caps234_literal_provenance_v2.json; source SHA8a7c037b7fa104925d6cee1f0c10ae3b7d81f7ca874104e4924749ca5fa1d7ad; root and independent reviewer both compared all234 ordered IDs/D/n/closedlohi.",
+      "parent_result": "Parent2529CascadeCompositionV1.parent2529_cascade_fixes accepted with only Parent g hypothesis; concrete native start/E/F/A-H/G handovers and all closed-boundary cases discharged; standard three axioms only.",
+      "active_compiler": null,
+      "next": [
+        "Credit these scoped applications as paid; do not reopen the234box applicability or this saved parent mechanism.",
+        "Connect paid rules to other remaining native admissible families using existing reductions; chosen band consumers still need their actual domain/schema joins.",
+        "No new global time, move-budget, finiteness or cap obligations inferred."
+      ],
+      "failed_drafts_not_accepted": [
+        "H1PhysicalAdapterV1",
+        "H1Caps234JoinV1",
+        "Parent2529CascadeV2",
+        "Parent2529CascadeBranchesV1",
+        "Parent2529AHLandingV1 (source-only/uncompiled)"
+      ],
+      "status": "Complete; root and independent reviewer accepted scoped results; no active compiler or worker.",
+      "independent_review": "native_mechanism_phase_2026_12_02/ROI_INTEGRATION_REVIEW_v1.md; scoped final synthesis approved.",
+      "root_verification": "native_mechanism_phase_2026_12_02/ROI_INTEGRATION_VERIFICATION_v1.json;12 accepted modules including original H1HullClearanceV4 checked against current source/output/log hashes and standard axiom rows; all234 source identities/closed boxes independently matched."
+    },
+    "next_two": {
+      "governing": "ACTUAL_REMAINING_WORK_v4.md; integrates checked advancements while preserving v3 G1/G2 interpretation.",
+      "A": "ComparableTailFirstMovesV1 + ComparableTailApplicationV1 accepted: explicit pin/order/noBand force two consecutive actual maximal-opening handovers, distinct first and second setters, exact local bounds, and a further blocker. No supplied hcore/near-kernel/entry profile. Later outsider/recovery application remains owed. Physical return laws remain conditional on explicit lift.",
+      "B": "[PROVISIONAL: covering] Full75897 fixed parents classified against saved resister union:6761 covered closed sorted parents,69136 have genuine admissible open omissions;1,380,920 symbolic cells retained. Entire classification independently reproduced by root active-box-mask algorithm; no isolation-failure or proof-gap count inferred.",
+      "partition_repair": "Band2529ExactSplitV1 accepted exit0,6 printed footprints standard3; corrected independent-bit children use old W, not reset1; pure report-only Python implementation. Does not repair saved data.",
+      "workers": {
+        "A": "/root/h1_handover_mechanism",
+        "B": "/root/band2529_repair_mechanism",
+        "review": "/root/audit_continue_luna"
+      },
+      "compiler": "root sole owner; all checks complete; no active compiler; canonical audit remains stopped unchanged",
+      "scope": "No new arrangement population, certifier/generator runs, active source edits, canonical ledger changes or commits.",
+      "status": "complete_scoped_results_accepted_independently_reviewed",
+      "A_report": "comparable_tail_handover_v5.md; final review clarifies separate pin/order hypotheses; earlier routing/algebra drafts not authoritative.",
+      "B_report": "band2529_population_domain_disposition_v3.md; machine-readable full domain result band2529_population_domain_subtraction_v4.json",
+      "B_known_alternative": "Parent0=(2,2,3,5,7,25) fully paid by Parent2529CascadeCompositionV1 despite4 omitted sorted cells in stored union. Other residual cascade mechanisms NOT UNDERSTOOD pending matches to paid laws.",
+      "accepted_modules": [
+        "Band2529ExactSplitV1",
+        "Band2529SplitDomainV1",
+        "ComparableTailFirstMovesV1",
+        "ComparableTailApplicationV1"
+      ],
+      "acceptance": "next_two_acceptance_verification_v2.json:4modules,12exported footprints standard3; allsource/output/log hashes verified; exact geometry inputs+compressed outputs verified.",
+      "B_independent": "band2529_sorted_domain_independent_verification_v2.json; all75897 exact statuses match separate memoized active-mask decision.",
+      "next": [
+        "Use actual first two max-selected handovers to derive a paid native recovery profile, including newly entering readers and actual outsider comparisons; do not reopen paid downstream branches.",
+        "Match exact saved-domain residuals to paid cascade mechanisms (root0 already done), keeping symbolic admissibility and ties explicit; no new population until rule22 mechanism work.",
+        "Corrected split and full-child assembly are paid report-only lemmas; no saved geometry is retroactively repaired and no active generator is changed."
+      ],
+      "B_main_independent": "band2529_main_interiors_independent_v1.json:2538531 unitcells enumerated across19534 mainpieces;0 positive root intersections",
+      "independent_review": "NEXT_TWO_INDEPENDENT_REVIEW_v3.md (v2 accepted scoped conclusions; v3 corrects first-old-denominator-unit wording only)",
+      "workers_status": "All three workers completed; no active compiler; canonical audit remains stopped",
+      "independent_review_sha256": "0bda5093c44713080c184999140efe44ac6dc250881d9949d23835cee2d49c29",
+      "governing_at_dispatch": "ACTUAL_REMAINING_WORK_v3.md; paid reductions and downstream profile proofs retained"
+    },
+    "tail_continuation": {
+      "objective": "From paid initial two actual tail moves, force an outsider or resolve the narrow repeated-first-setter branch using existing capture/retention algebra.",
+      "governing": "ACTUAL_REMAINING_WORK_v4.md G1/G2; no new population or global budget.",
+      "accepted": "TailThirdHandoverV2: finite-set third actual maximum; initiallycapturedsecond\u21923b<c+firstclear; repeatedfirst\u2192slowfreshsecond exactlatephase19/24<cT\u2212K\u22647/8; nophysical liftneeded.",
+      "failed_drafts": "TailThirdHandoverV1 and TailPairReturnResolutionV1-V3 failed tactics/parser/cast, preserved and uncredited.",
+      "inflight": null,
+      "workers": {
+        "return_mechanism": "/root/h1_handover_mechanism completed algebra",
+        "outsider_applicability": "/root/band2529_repair_mechanism completed exactguard report;maxface does notsupplylaterlabeladvance margin",
+        "review": "/root/audit_continue_luna active"
+      },
+      "limits": "No source/generator/ledger changes; no new samples/sweeps; paid generic laws/profile branches retained. Finite-set proof applies directly, physical paid return theorem remains separate corroboration.",
+      "next": "Superseded by both_fronts: returned outsider activeatC branch now retains processedtriple+anchor; fresh-at-C branch has necessary8f<3c<b ifslowc returns, but recovery/profile applicability remains open.",
+      "accepted_pair_resolution": "Actual third setter is different fromb,c ORactualmaxbreturn clearsb,c,anchor1atD<37/56 andforcesactualfourthdifferentfromb,c,1. Sameinitialpair does notsustain this branch.",
+      "status": "complete scoped batch; three public application theorems accepted,8helper/application footprints standard3; common import accepted; independent review complete",
+      "accepted_modules": [
+        "TailThirdHandoverV2",
+        "TailPairReturnResolutionV4"
+      ],
+      "common_import": "IntegratedNativeResultsV2.check_v1.json; previous integrated results and continuation coexist, no new assembly theorem",
+      "workers_status": "All3workers completed; no active compiler or audit writer",
+      "review": "TAIL_CONTINUATION_REVIEW_v1.md",
+      "verification": "TAIL_CONTINUATION_VERIFICATION_v1.json",
+      "outsider_report": "tail_two_move_outsider_face_v1.md: maxcontrolslabelatB, laterclearanceface requireslabeladvance margin; directcohort/highprofile premises not automatic.",
+      "evidence_sha256": {
+        "TailThirdHandoverV2.check_v1.json": "a859f9106204589b18ebf21975e21c8f3e0d295e5669a72e78dc647f0bd19818",
+        "TailPairReturnResolutionV4.check_v1.json": "fbabceb311b41db010aff2807bc4deca9ba0cc72623baeaa21c8c79c3f7ed3ed",
+        "IntegratedNativeResultsV2.check_v1.json": "ed34cd2c01aa6732f0ddda3eed1fdd5b16d97d7e08dc16afde5500fe63db2857",
+        "TAIL_CONTINUATION_VERIFICATION_v1.json": "3215ae495222bee328adb8855aab72acadca6de30b5fd289b392bc3b8cb1e8db",
+        "TAIL_CONTINUATION_REVIEW_v1.md": "050ee0178f2767807f089e166ba5e62a7b3994149f141d196187fc003216e45d",
+        "tail_two_move_outsider_face_v1.md": "24262adb9ae95cfe5390430c46b3d5c1f7d4d89b4fa3f993eb0699b6e1b2d596"
+      }
+    },
+    "both_fronts": {
+      "priority": "new reader first; fixed residual-to-paid-mechanism match second, both explicitly requested",
+      "A": "TailNewReaderInteractionV3 acceptedexit0 std3. Returned-factiveC branch resolvesb,c,f,anchor andforcesnextmax. Slowc returnatE forcesfreshfC with8f<3c<b; wholefreshCbranchunclosed.",
+      "B": "Parent2529BoundedClearV2 +SlowCore2529ExtensionV3 acceptedexit0 std3. Allslowreadingsin[1,4] withsamefastcore haveboundedclearpoint thenCFixesviaexisting[PROVISIONAL:countingtool]. WholeParent48=(2,3,3,5,7,25) paid,2residualcellsexactlymatched.",
+      "compiler": "All root checks completed; no active proof compiler or audit writer",
+      "review": "BOTH_FRONTS_REVIEW_v2.md authoritative; v1 historical",
+      "limits": "No newpopulation/vector/cascade/certifier/generatorrun; canonical audit stopped; oldgenericreductions/mechanismspaid.",
+      "B_scope": "Pin g0=1; slow g1..3\u2208[1,4]; fastg4[5,6],g5[7,8],g6[25,26]. Verified clearpoint+CascadeFixes via existing tagged counting bridge; does not assert a first setter word.",
+      "accepted_modules": [
+        "TailNewReaderInteractionV3",
+        "Parent2529BoundedClearV2",
+        "SlowCore2529ExtensionV3"
+      ],
+      "verification": "BOTH_FRONTS_VERIFICATION_v1.json passedbothmodule/input/outputhashes androot48all2residualrecords.",
+      "status": "complete scoped batch; both requested advances accepted and independently reviewed",
+      "workers_status": "All3 workers completed",
+      "common_import": "IntegratedNativeResultsV3.check_v1.json exit0; five result probes standard3",
+      "current_unknowns": "Tail fresh-at-C outsider/profile applicability and subsequent outside reader remain open; other fixed residual domains require family matches. These are not counts of new types or independent proof gaps.",
+      "provenance": "Exact wholeParent48=(2,3,3,5,7,25) and2storedresidualcells checked against hashed fixed data. Parents0/48 are current known full matches in this task.",
+      "failed_or_uncompiled_excluded": [
+        "TailNewReaderInteractionV1-V2 failed",
+        "Parent2529BoundedClearV1 failed missing namespace",
+        "SlowCore2529ExtensionV1 uncompiled worker draft",
+        "SlowCore2529ExtensionV2 failed reference-coordinate reduction"
+      ],
+      "evidence_sha256": {
+        "TailNewReaderInteractionV3.check_v1.json": "cea885a7f6b650e4bd63af388da71ea71941b1b6c86ac3302e028b04070c3466",
+        "Parent2529BoundedClearV2.check_v1.json": "03e64e2300e2fabe20c48fc8c422ece1c7847a5e0376d9b639f006016e83d6f6",
+        "SlowCore2529ExtensionV3.check_v1.json": "ff10acb5fd9c63d19492ee621893a8323b3d1f562465111f07d7109f39f97931",
+        "IntegratedNativeResultsV3.check_v1.json": "fe6a8f78e35981f014d41d953d6ea7ee52c3b732c2dff33251f29fe68207c5ad",
+        "BOTH_FRONTS_VERIFICATION_v1.json": "8c5a94b167a4e1ea01f63af3a87d99530af6a5ff229733e538244961eb760fc0",
+        "BOTH_FRONTS_REVIEW_v2.md": "d589e08c1b085306e0fa55898ba92cb96358965f83ec45684551a02fae47a6c6"
+      }
+    },
+    "known_fixed_residual_matches_current": {
+      "0": "Parent2529CascadeCompositionV1 fullactualcascade;4storedresidualcells",
+      "48": "SlowCore2529ExtensionV3 fullsortedParent48CFixes;2storedresidualcells;clearpointbridge, notfirstwordidentity",
+      "2": "Whole closed Root2Domain native CascadeFixes plus explicit physical normalization/rescaling and all7 saved residual cells; Common35 verified, universal membership remains separate.",
+      "1": "Whole closed Root1Domain plus all6 saved residual cells and explicit physical consumer; Commons26-28. Universal membership remains separate."
+    },
+    "current_common_import": "IntegratedNativeResultsV47.check_v4.json",
+    "live_state_authority": "ZCODE_CURRENT_RUN.json. The other fields of this object are the Codex-rooted controller's record at wind-down."
+  },
+  "controlling_scope": [
+    "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/GOAL_AND_PROCESS_v3.txt",
+    "OWNER_FRAMEWORK_ANCHOR_v1.txt",
+    "docs/n8/RULES_n8_v5.md",
+    "ACTUAL_REMAINING_WORK_v3.md/v4 plus V46 overlays",
+    "ZCODE_CURRENT_RUN.json"
+  ],
+  "latest_checkpoint": "ACTUAL_REMAINING_WORK_v4.md",
+  "baseline_source_inventory": "inventory_summary.json",
+  "work_ledger": "audit.sqlite:workitems",
+  "verification": "batch13_verification_v1.json",
+  "active_audit_compiler_sessions": [],
+  "other_session_processes": "Observed cap51/proof jobs untouched; live state must be rechecked before any later mutation.",
+  "next": [
+    "Independently accept verifier scope, collect ZCode actual pattern/exception artifact, and derive the next native displacement question; preserve items2-4 and all paid work.",
+    "After tail progress retain ARW2residual mechanism matching,ARW3chosenjoins,ARW4fullassembly; do not treat tail as entire programme."
+  ],
+  "full_audit_complete": false,
+  "batch2_targets": "batch2_replay_targets_v1.json",
+  "batch2_replay_manifest": "fresh_isolated_replay_v3.json",
+  "batch2_scope": [
+    "Certificate caller-premise and consumer trace",
+    "Strip49/TailWidth checker and manifest linkage",
+    "Controlled declaration-level dependencies/types/axioms export",
+    "Six-target clean replay incl one300-second timeout retry"
+  ],
+  "replay_manifests": {
+    "fresh": "fresh_isolated_replay_v3.json",
+    "original": "original_isolated_replay_v2.json"
+  },
+  "legacy_replay_note": "isolated_replay.json and older snapshots preserved; latest Fresh v3 manifest and SQLite are authoritative for current replay status.",
+  "rules_review": "Batches6and7 final results/verification/state approved in rules_review_batches6_7_final_v1.md. All234storedcapsdomains now understood at retained-window forcing level; fixed4194root domain/data accounting complete. Source recovery, exact arithmetic, reference/audit-only derivation and clean replay remain distinct. Fullauditopen; integrationdeferred.",
+  "batch3_target": "Fresh.TailWidthCert",
+  "batch3_replay_progress": "batch3_replay_progress_v1.json",
+  "batch3_limits": {
+    "maximum_new_modules": 80,
+    "between_module_seconds": 900,
+    "per_module_timeout_seconds": 300
+  },
+  "batch3_source_reports": [
+    "batch3_checker_core_semantics_v1.md",
+    "batch3_checker_core_inventory_v1.md"
+  ],
+  "batch3_prefix_result": "34 new source modules checked;40/688 checker closure; stopped at913.076sec between-module budget, not core completion",
+  "batch3_reference_result": "batch3_reference_core_probe_v2.json; existing artifact inspection only",
+  "batch4_replay_progress": "batch4_replay_progress_v1.json",
+  "user_integration_steering": "Latestuser: outsourceauditlower/local; mainfocusactualremainingproofwork. Proof-status/source-consumerreconciliationnowauthorized; noactiveproofrepairs/newgenerators/commitsperformed.",
+  "batch4_source_reports": [
+    "batch4_obligation_integration_evidence_v1.md",
+    "batch4_owed_reconciliation_v1.md"
+  ],
+  "batch4_prefix_result": "62newmodulespassed;134cumulativeclean;102/688checkerchain;planned908.426secstop",
+  "batch4_source_api_result": "batch4_band_semantics_recheck_v2.json; existing source against reference dependencies only",
+  "batch4_exact_exception_result": "batch4_frontier_stored_case_replay_v1.json; one unchanged historical vector",
+  "integration_evidence": "batch4_obligation_integration_evidence_v1.json and batch4_owed_marker_ledger_v1.json; audit evidence, no integration implemented",
+  "active_audit_read_jobs": [],
+  "batch5_replay_progress": "batch5_replay_progress_v1.json",
+  "batch5_source_delta": "batch5_source_snapshot_delta_v1.json",
+  "batch5_scope": [
+    "Continue clean688dependencyreplay",
+    "Exacttailresidual/historical-domain comparison",
+    "Bandtranche consumer/data/coverage reconciliation",
+    "Preserve frozenbaseline and dated externally changing source/data delta"
+  ],
+  "source_scope_delta": "batch7_source_snapshot_delta_v1.json:23249baselinehashesunchanged;7additions,6classifiedseparatelyand1newqueued;all7deltareplaypendingoutsidebaseline",
+  "live_data_delta": "batch7_band4143_data_delta_v1.json; currentrevisionandBatch5revisionprefixsaved; baselineprefixpreserved; no passB completion inferred",
+  "batch5_prefix_result": "31newsourcepasses;165cumulativeclean;133/688core;normal1034.764secondbetween-modulebudgetstop",
+  "batch5_reference_result": "batch5_reference_2941_probe_v1.json; current compiled conditional Grand, standard axioms; not fresh source replay",
+  "batch5_source_reports": [
+    "batch5_tail_residual_reconciliation_v1.md",
+    "batch5_band_tranche_reconciliation_v1.md"
+  ],
+  "batch6_replay_progress": "batch6_replay_progress_v1.json",
+  "batch7_replay_progress": "batch7_replay_progress_v1.json",
+  "batch6_exception_result": "All234stored35\u201337caps leafdomains reconciled to2existingplane-sidewindowtypes; independent29952branchvertexchecks. NoLeanrecords/newconsumerlinkage/fullwordsclaim.",
+  "batch6_tail_helper_result": "All5actualhistoricaldefinitionslocated; ordinarypremisesmatchcalls; nativechecker/APIversiontrustremainseparate.",
+  "batch6_prefix_result": "32newsourcepasses;197cumulativeclean;165/688core;normal909.922secondbetweenmodulebudgetstop",
+  "batch7_reference_probe": "batch7_reference_flags_probe_v2.json; bothprobescompleted0, nativeaxiomsandsorryAxexplicit; M4CertSoundimpossiblederivationstandardaxioms/referenceonly",
+  "batch6_rules_review": "Final results/verification/footprints approved; rules_review_batch6_final_v1.md",
+  "batch7_source_reports": [
+    "batch7_2941_partition_reconciliation_v1.md",
+    "batch7_m4_delta_source_admission_v2.md"
+  ],
+  "batch7_reference_result": "Fresh696+original9stableimports;19footprints incl5namednativecheckaxioms/8selectedoriginalsorryAx; derivedlegacyM4refutationstandardaxioms/referenceonly",
+  "batch7_statement_comparison": "batch7_reference_flags_statement_comparison_v1.json; 18existingtypes+legacydefinition manuallymatched, no sourcebinaryidentity",
+  "batch7_prefix_result": "36newsourcepasses;233cumulativeclean;201/688core487remain;1154printedFreshfootprintsstd;normal914.897secstop",
+  "batch6_source_reports": [
+    "batch6_caps_reconciliation_v1.md",
+    "batch6_tail_helper_provenance_v1.md",
+    "batch6_flagged_declaration_source_v1.md"
+  ],
+  "worker_model_policy": "MODEL_ROUTING_v1.json; local advisory clerical work, fresh gpt-6-luna/medium routine workers, selective stronger escalation; applies at next dispatch",
+  "worker_model_policy_note": "User-directed cost preference supersedes prior default full-history inherited-model delegation; all verification requirements preserved. Main chat model unchanged.",
+  "background_audit_owner": "No active background audit writer/compiler; stopped Batch13. Root coordinates any explicitly chosen later resumption; canonical manifest/SQLite untouched by integration.",
+  "main_proof_focus": "OriginalownerG1/G2: provedAP/grid anchors, admissible physical-speed deformation andforcedcascade handovers toindividualisolation; completeconnection/applicabilityofpaidmechanismsusingalreadyprovedreductions. Comparabletail is a concreteworkingdomain, notnewdefinitionofresearchprogramme.",
+  "small_n_bridge": "small_n_bridge_reconciliation_v2.md/.json authoritative; exactactualordersevenroutes andn8calls; optionalfirsttwo-windowstrengtheningnotglobalnewobligation",
+  "historical_bounded_gate": "historical_cap49_gate_reconciliation_v1.md/.json; fullreal-domainchecker/callersourceexists; checkRoots49 42=true acceptance unverified, notpassorfail",
+  "critical_handoff_correction": "E997 NStar6+ladder\u21d2fullNStar7 isstrongerthancitedfast-onlylemma; SurvivingGlobalTailcomparabilityexcludesitsfastconditions; dispatchbodydoesnotconsumenstarfield.",
+  "batch8_prefix_result": "36newsourcepasses;269cumulativeclean255Fresh14original;237/688core451remain;1298printedFreshfootprintsstd; normal906.669secstop",
+  "batch8_replay_progress": "batch8_replay_progress_v1.json",
+  "batch9_replay_progress": "batch9_replay_progress_v1.json",
+  "main_proof_reconciliation": "ACTUAL_REMAINING_WORK_v4.md + remaining_work_dispatch_2026_12_03 latestoverlay. Keepitem1/2OPENwithnamedremainingcases, credit50ClaudeRoot1extension+6outsiderbranch+10exactcellconsumerdecls atscoped hypotheses. Zbranchpaid,x3shadowgapremoved, no wholeRoot1/universalclosure.",
+  "main_proof_rules_review": "native_mechanism_phase_2026_12_02/INTEGRATION_REVIEW_v1.md; v4 exact premises, common import, and corrected state/control pointers independently approved.",
+  "background_next_after_batch9": "Superseded:10/11complete; automaticboundedlocalcheckercontinuationauthorized, no historicalcap49run.",
+  "client_review_date": "2026-12-02",
+  "client_timezone": "Australia/Brisbane",
+  "framework_drift_review": "FRAMEWORK_DRIFT_REVIEW_v1.json; fullDec2attachmentcomparedwithv2; limitedpriority/scope driftcorrectedinv3; earlierproof/auditfacts retained",
+  "framework_drift_rules_review": "rules_review_framework_drift_v1.md plus n8_rules_luna approval of v3; count/coverrelaxations provisional; no blanketcapauthorization ornewfirsttime/fullword/NStar/lowerorderproofobligation",
+  "batch9_prefix_result": "34newpasses;303cumulativeclean289Fresh14original;271/688core417remain;1410printedFreshfootprintsstd;normal948.385secstop",
+  "import_closure_scope_note": "IMPORT_CLOSURE_SCOPE_NOTE_v1.json;723allimportnames=688localFreshsources+35externalnames; countingdifferenceisnotsourcedrift",
+  "background_worker_status": "Batch13 reconciled and stopped at first nonchecked record Nv_OrderSixPropElevenEN timeout; no active audit controller; no further retry authorized by this work.",
+  "batch10_prefix_result": "61new;364cumulative;332/688core;1679printedFreshfootprintsstd;901.338seconds",
+  "batch11_prefix_result": "34new;398cumulative384Fresh14original;366/688core322remain;1761printedFreshfootprintsstd;975.649seconds",
+  "batch12_replay_progress": "batch12_replay_progress_v1.json",
+  "batch12_prefix_result": "5newclean;403cumulative389Fresh14original;371/688core317remain;1777printedFreshfootprintsstd; firstnoncheckedNv_OrderSixPropElevenNtimeout300.328sec",
+  "audit_retry": {
+    "module": "Fresh.Nv_OrderSixPropElevenN",
+    "prior_timeout_seconds": 300.328,
+    "new_limit_seconds": 900,
+    "source_hash_unchanged": true,
+    "prior_log_bytes": 0,
+    "proof_rejection_observed": false,
+    "stop_on_retry_failure": true
+  },
+  "active_proof_compiler_sessions": [],
+  "batch13_prefix_result": "10 new clean;414 cumulative400Fresh14original;382/688 closure306remain;1814 printed Fresh footprints standard; stopped on300-second timeout.",
+  "latest_proof_progress": "native_mechanism_phase_2026_12_02/ZCODE_ONE_ACTIVE_COMPOSE_VERIFICATION_v1.json",
+  "background_audit_owner_history": "/root/audit_continue_luna; exclusiveauditcompiler/Freshmanifest/SQLite; noactiveproofedits",
+  "integration_2026_12_02": {
+    "governing_record": "ACTUAL_REMAINING_WORK_v4.md",
+    "common_import": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV1.check_v1.json",
+    "new_theorems": 0,
+    "paid": [
+      "exacth1hull and234saved-box physicalapplication",
+      "fullsaved25\u201329parentcascade",
+      "firsttwoactualtailhandovers",
+      "corrected independent-bit partition/assembly",
+      "fullfixed25\u201329saved-domainreconciliation at provisionalgeometryscope"
+    ],
+    "owed": [
+      "nativecontinuation/profileapplicability",
+      "residual-domain matches to paidmechanisms",
+      "chosen universal consumer/schemajoins",
+      "validend-to-endassembly"
+    ],
+    "preserved": "v1-v3 original records and all proof sources/data/canonical audit manifest/SQLite; no commits",
+    "verification": "native_mechanism_phase_2026_12_02/INTEGRATION_VERIFICATION_v1.json",
+    "review": "native_mechanism_phase_2026_12_02/INTEGRATION_REVIEW_v1.md",
+    "status": "complete; exact premises reviewed, accepted modules import together, artifact hashes verified, state/control pointers aligned",
+    "workers_status": "reviewer completed; no active proof compiler or audit writer",
+    "authoritative_record_sha256": "79ed68c39f2678f9681e0259f176f5349b135b2d60d4059d0cd10c800c792a15",
+    "acceptance_sha256": "d5188f148d4e4582bfcfadbe1d56d9cb4104716853bd40ab0560ed202ea25ece",
+    "verification_sha256": "5ec97dce0663dd985ca92d7219a17897ef53fd84caaa0fd4c11a866e7b839998",
+    "review_sha256": "5efad054c5a33b984cee032b63f6bd04d1d11c88bc25b4fbb43977d41b3fcdd6"
+  },
+  "delegated_pair_2026_12_02": {
+    "user_request": "Do two next tasks via subagents to reduce root context use.",
+    "A": {
+      "worker": "/root/h1_handover_mechanism",
+      "target": "Fresh-at-C outsider forced continuation after paid b,c pair; use8f<3c<b conditionalreturn signature; derive strongerapplication/paidprofilematch.",
+      "status": "Accepted ContinuationV2/V7 plusResolutionV12. Explicitactual b\u2192c\u2192b\u2192f prefix, latephase+3c<b and c\u2208InWay(E) supply8f<3c andEbound. AtE,b/cselectorcases forceoutside reader orclearoldtripleandforceoutside; notfullfresh/no-return/globalclosure."
+    },
+    "B": {
+      "worker": "/root/band2529_repair_mechanism",
+      "target": "Next fixed residual-family domain match after paid parents0/48, reusing paid endpoint/mechanism families.",
+      "status": "AcceptedRoot1EndpointSlowTransferV4. GuardedRoot1family9g3\u22647g4,41g3\u22647g6 getsCFixesusingexisting[PROVISIONAL:countingtool]. [PROVISIONAL:covering] independentexactFractionsverifystrictopenboxinresidualparent1ordinal2; notentirecell/parent."
+    },
+    "reviewer": "/root/audit_continue_luna; finalNEXT_PAIR_REVIEW_v2.md approved preciseassumptions/scopes",
+    "root_role": "Focused mathematical review, serial isolated compilation, provenance/scope integration; delegate drafting and fixes to workers.",
+    "compiler": "Allcheckscomplete; no active proof compiler or audit writer",
+    "constraints": "No new arrangements/populations/sweeps/cascade/certifier/generator runs; no active source/data/ledger edits or commits; exact arithmetic; failed drafts uncredited; keep scope conditional.",
+    "pending_final": null,
+    "verification_script": "native_mechanism_phase_2026_12_02/verify_next_pair_v1.py ready, outputNEXT_PAIR_VERIFICATION_v1.json notyetcreated",
+    "verification": "NEXT_PAIR_VERIFICATION_v1.json via verify_next_pair_v3.py; geometryfrompreservedv1 + explicitlyvalidatedsourcecorrectionv3; no silenthashbypass",
+    "metadata_correction": "WorkerJSONv1/v2 Parent2529CascadeCompositionV1SHAtranscriptionwrong;v3computedactualSHA matchesacceptedrecord. Sources/data/mathunchanged;rootverifiedexplicitcorrection, no bypass.",
+    "status": "complete scoped batch; both worker-owned proof tasks accepted, independently reviewed and integrated",
+    "workers_status": "Bothsubstantiveworkersandreviewercompleted",
+    "accepted_modules": [
+      "TailFreshSlowReturnContinuationV2",
+      "TailFreshSlowReturnContinuationV7",
+      "TailFreshSlowReturnResolutionV12",
+      "Root1EndpointSlowTransferV4"
+    ],
+    "common_import": "IntegratedNativeResultsV4.check_v1.json acceptedexit0; sixprintedfootprintsstd3 includingRoot1reference_parentprobe",
+    "evidence_sha256": {
+      "TailFreshSlowReturnContinuationV2.check_v1.json": "c622e8111cd5eccd2953304de5690c0a75f44c510e37cf4b80f1f86c33188a3d",
+      "TailFreshSlowReturnContinuationV7.check_v1.json": "cfee2dc117fcd9ec00f9d4bb098ad156982e3b71204bee3348b47016b9cd3dc6",
+      "TailFreshSlowReturnResolutionV12.check_v1.json": "41262b8d17c38d683b730be70ace1ca8aaf30a514d707037d17542a263be6dba",
+      "Root1EndpointSlowTransferV4.check_v1.json": "871fb48de7f7ab93605c0d7dbfba8026e3afed7997c88233e309780e3b861f9f",
+      "IntegratedNativeResultsV4.check_v1.json": "e1bc1bf4a983c26d28d85f94c9d6fbf125aa299b09a9ebd17c15891b2c69f674",
+      "NEXT_PAIR_VERIFICATION_v1.json": "3f94941dae3ef0ac2dbd82f5e2efa3d6e41fb4350b460f2682df0dc67e735723",
+      "NEXT_PAIR_REVIEW_v2.md": "a8e6d3c54c6f208b2976dd13f38ad40cd91c70cee96cb1df07ea1382e9022ce2",
+      "root1_guarded_slice_match_v3.json": "0493f0ccfa0aac43a9597b43a39ec5826571374045ae70d6a051133f202b33aa"
+    }
+  },
+  "fresh_clear_2026_12_03": {
+    "target": "Incoming b\u2192c\u2192b\u2192f trace; c clearatE (c-returnE subcasealready paid). Explain actualnext selectors, no genericreproof/newpopulation.",
+    "workers": {
+      "main": "/root/h1_handover_mechanism",
+      "support": "/root/band2529_repair_mechanism",
+      "review": "/root/audit_continue_luna"
+    },
+    "candidate_mechanism": "IfbactiveE, ownD recaptureforces3f<b; actualbnextF retainsf. IfcclearF forceoutside; ifcactiveF, ownC recapture+two b-gaps force7f<3c<b. Then actualc\u2192b tail resolvesoldtriple oroutsideralreadyintervenes; localphaseboundsstaywithinnoBandwindow.",
+    "scope_caution": "c own-clearC; no8f<3c borrowed from c-returnE. Candidate mechanism nowaccepted atscoped JoinV4; subsequentoutsiderinteraction OPEN assigned.",
+    "status": "complete: scoped fresh-clear normalized selector branch accepted, common-import checked, independently reviewed, hashes recursively verified",
+    "constraints": "No new vectors/populations/cascade/certifier/generator runs, no active proof/data/audit ledger edits or commits; canonical audit stopped.",
+    "compiler_owner": "root sole compiler; all freshclear checks complete; no active compiler",
+    "accepted_helpers": [
+      "TailFreshAtEGapRatioDec3V1.check_v1.json"
+    ],
+    "accepted_modules": [
+      "TailFreshAtEGapRatioDec3V1",
+      "TailFreshAtEGapRatioDec3V3",
+      "TailFreshClearEntryDec3V2",
+      "TailFreshClearAtESelectorDec3V4",
+      "TailFreshClearJoinDec3V4"
+    ],
+    "failed_uncredited": [
+      "TailFreshClearAtESelectorDec3V3 (parser error, sorryAx downstream)",
+      "TailFreshClearJoinDec3V3 (definitional alignment error, sorryAx downstream)"
+    ],
+    "uncompiled_uncredited_drafts": [
+      "TailFreshAtEGapRatioDec3V2",
+      "TailFreshClearAtEContinuationDec3V1",
+      "TailFreshClearEntryDec3V1",
+      "TailFreshClearAtESelectorDec3V1",
+      "TailFreshClearAtESelectorDec3V2",
+      "TailFreshClearJoinDec3V1",
+      "TailFreshClearJoinDec3V2",
+      "IntegratedNativeResultsV5"
+    ],
+    "result": "Under explicit normalized actual b,c,b,f prefix, late c phase,3c<b,f clearC,c clearE andnoBand: actual outsider occurs atE, or b-selectedF then outsiderF, or c-selectedG then outsiderG, or b-selectedH then outsiderH. Eventadapter derives3f<b and7f<3c on cactiveF subcase; no borrowed8f ratio.",
+    "remaining": "Explain next outsider interactions across the paid trace alternatives; this local branch result does not establish universal isolation.",
+    "review": "FRESH_CLEAR_REVIEW_v1.md",
+    "report": "tail_fresh_c_clear_at_E_continuation_dec3_v2.md",
+    "common_import": "IntegratedNativeResultsV6.check_v1.json",
+    "verification": "FRESH_CLEAR_VERIFICATION_v1.json via verify_fresh_clear_dec3_v4.py",
+    "evidence_sha256": {
+      "FRESH_CLEAR_VERIFICATION_v1.json": "ceff8c49cec18116be719c98985916ca74a6d6d36a2156d0ff62cc20d19e323c",
+      "FRESH_CLEAR_REVIEW_v1.md": "60d48d91a0c2fc33f78721966cd4139bbfe8f6bd69b61f86568a62c574b66a65",
+      "tail_fresh_c_clear_at_E_continuation_dec3_v2.md": "f169d3e5a4026057d2e79359913a2b511ef13f207d791dedadd31532c236fd05",
+      "TailFreshClearJoinDec3V4.check_v1.json": "609741e0dd56904403c8292f123233fca11ddc0fbd4afd39ea8e2754760145dc",
+      "IntegratedNativeResultsV6.check_v1.json": "e93217fa8fb89e88e9527fd50b017d73cdbb19ac407f7a86ab51fadfe99781f2"
+    },
+    "verification_schema_note": "VerifierV2 failed multiline-whitespace parsing;V3 found legacyH1 schema missing structuredaxiom_rows;V4 explicitly validates all3 H1 footprints in already-hashedlog with exact declarationnames. Failedverifiers/draftsretained, no acceptance bypass.",
+    "next": "Study forced outsider interaction with cleared b,c,f and remaining outsiders across paid return/clear alternatives; preserve local branch credit."
+  },
+  "claude_root1_2026_12_03": {
+    "task": "Remaining work item2: exact mechanism extension on Root1 complement outside paid guards; no new populations or compiler",
+    "session_id": "86c6d877-6173-4755-8e4f-8327dd17fde3",
+    "pid": 41139,
+    "run_record": "native_mechanism_phase_2026_12_02/ClaudeRoot1Dec3RunV1.json",
+    "brief": "native_mechanism_phase_2026_12_02/ClaudeRoot1Dec3BriefV1.txt",
+    "status": "complete accepted independentlyreviewed integrated; no activeClaude run orcompiler orapprovalwait",
+    "supervision": "root monitoring stream and artifacts; dontAsk plus allowed read/search/write/Agent only; no shell/compiler tools",
+    "scope": "new uniquely versioned ClaudeRoot1Dec3 artifacts only; no active proof/data/audit ledger edits/commits; outputs require root review",
+    "accepted_modules": [
+      "ClaudeRoot1Dec3HandoverV1",
+      "ClaudeRoot1Dec3ResidualStepV1"
+    ],
+    "run_record_corrections": "native_mechanism_phase_2026_12_02/ClaudeRoot1Dec3RunV2.json",
+    "correction_pid": 42895,
+    "result": "Root1Domain with ReachesX\u2192XClear gives actual CascadeFixes via native step chain, no countingbridge. X=9/g3 is forced new x3 firstlap exit at A/G, with exact boundary g3=g4=5 clear. XClear excludes x5 lap2 and x6 lap6/7 windows. BoxXY proves actual X\u2192Y=17/g5 and fixation for a further continuous residual subfamily.",
+    "remaining": "ReachesX\u2227\u00acXClear outside BoxXY (especially competingfast6 and later slow1/2 interactions) NOTUNDERSTOOD; no entireRoot1/globalproofclosure or wholecell-count claim.",
+    "box_check": "native_mechanism_phase_2026_12_02/ClaudeRoot1Dec3BoxCheckRootRecordV1.json; 116 exact affineextremum checks, no arrangement sweep",
+    "report": "native_mechanism_phase_2026_12_02/ClaudeRoot1Dec3ReportV4.md (root scope clarification of ClaudeV3; all priorversions preserved)",
+    "claude_record": "native_mechanism_phase_2026_12_02/ClaudeRoot1Dec3RecordV2.json (worker status; final report pointer superseded by latestoverlay)",
+    "verification": "native_mechanism_phase_2026_12_02/CLAUDE_ROOT1_VERIFICATION_v1.json via verify_claude_root1_dec3_v1.py",
+    "common_import": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV7.check_v1.json",
+    "worker_status": "Both CLI runs finishedsuccess; no activeClaude process, no outstandingapproval or proofcompiler",
+    "evidence_sha256": {
+      "ClaudeRoot1Dec3HandoverV1.check_v1.json": "74613df87b5e030875e6d95822e57e91d4e1fd0fc7a43c0eed7b5139e65798bf",
+      "ClaudeRoot1Dec3ResidualStepV1.check_v1.json": "176dd839e0502bf537f642648e23faa12822c153c92140ce942b3291b1c0b85f",
+      "ClaudeRoot1Dec3BoxCheckRootRecordV1.json": "3c51f8adfe2a98e066980cf87892ec9388e74dbc9c7afe0e6d61cf9b9e049e5f",
+      "ClaudeRoot1Dec3ReportV4.md": "bb1ab085a45cdce8cab85f621fa071e6470629eac1e4c398bdb71ad77b5c4686",
+      "IntegratedNativeResultsV7.check_v1.json": "80f731ad82c9fbcb380e096d06a5eb455ae65ac3e65019efb27fcacdbb8671e8",
+      "CLAUDE_ROOT1_VERIFICATION_v1.json": "8ca5a4e864f07d5e2cd902e34c7d514a478e1392d77905fa9916690c7b478a7f",
+      "CLAUDE_ROOT1_REVIEW_v1.md": "4cdb2b1dc8b2c0638d8e3242f00c82913e61d50be580db93cde4f3152a54a442"
+    },
+    "review": "native_mechanism_phase_2026_12_02/CLAUDE_ROOT1_REVIEW_v1.md"
+  },
+  "next_active_target_options": [
+    "Actual newly forced outsider interaction after paid b,c,b,f local alternatives",
+    "Root1 residual ReachesX\u2227\u00acXClear outside checkedBoxXY; explain activefast6 candidate competitions and laterg1/g2 landings before newpopulations",
+    "Exact domain joins from acceptedRoot1family to savedresidualcells when needed for chosenroute"
+  ],
+  "remaining_work_dispatch_2026_12_03": {
+    "governing": "ACTUAL_REMAINING_WORK_v4.md plus accepted freshclear/ClaudeRoot1 overlays",
+    "user_request": "Another task to Claude and two subagents; keep ActualRemainingWork focus and delegate NOTUNDERSTOOD portions",
+    "items_status": {
+      "1": "OPEN: forced outsider interaction remains; paid initial/return/clear selectors retained",
+      "2": "OPEN: Root1 residual ReachesX\u2227\u00acXClear outsideBoxXY and residual-domain joins remain; paid parents0/48, root1conditionalfamily retained",
+      "3": "OPEN: chosen universal consumer/schema joins unchanged; no new importedobligation",
+      "4": "OPEN: valid chosen end-to-end physical assembly; no globalproofclosure"
+    },
+    "workers": {
+      "claude": {
+        "item": 2,
+        "target": "Root1 unknown cascade afterX beyondBoxXY: actual activecandidate competition, Y/fast6 landings and laterg1/g2returns",
+        "session_id": "86c6d877-6173-4755-8e4f-8327dd17fde3",
+        "pid": 51355,
+        "record": "native_mechanism_phase_2026_12_02/ClaudeRoot1NextDec3RunV1.json",
+        "status": "complete:50newdeclsacceptedstandard3; rootshadowguardeliminationchecked; conditionalextendedfamily andwholeZentrybranchpaid. RemainingYTailOKR direct/W tails NOTUNDERSTOOD.",
+        "accepted_modules": [
+          "ClaudeRoot1NextDec3SelectorV1",
+          "ClaudeRoot1NextDec3LandingV2",
+          "ClaudeRoot1NextDec3TailV3",
+          "ClaudeRoot1NextDec3AssemblyV3",
+          "ClaudeRoot1NextDec3ReachabilityV2"
+        ],
+        "followup_record": "native_mechanism_phase_2026_12_02/ClaudeRoot1NextDec3RunV2.json",
+        "followup_pid": 57734,
+        "schema_note": "TailV2precompile checkerfalsepositive on docline starting import ofLandingV1; TailV3doconlychangeandAssemblyV3importonlysuccessor, originalmathematicalstatements/namespacespreserved.",
+        "report": "native_mechanism_phase_2026_12_02/ClaudeRoot1NextDec3ReportV6.md",
+        "process_status": "CLIexited, noapprovalwait"
+      },
+      "tail": {
+        "item": 1,
+        "agent": "/root/h1_handover_mechanism",
+        "target": "Actual outsider interaction after paidb,c,b,f alternatives; precise entry and actualmove proof",
+        "prefix": "TailOutsiderDec3",
+        "status": "complete scoped branch: helperV4+actualeventEntryV6accepted6standard3footprints; secondoutsiderforced whenxactiveG&H. ComplementxclearG remainsNOTUNDERSTOOD.",
+        "accepted_modules": [
+          "TailOutsiderDec3V4",
+          "TailOutsiderDec3EntryV6"
+        ],
+        "report": "native_mechanism_phase_2026_12_02/tail_outsider_dec3_v2.md",
+        "source_correction": "TailOutsiderDec3SourceMutationV1.json exactlyreconstructs4whitespaceeditsagainstoriginalV3SHA; currentV3notcredited, V4separatelyaccepted, no hashbypass"
+      },
+      "domain_join": {
+        "item": 2,
+        "agent": "/root/band2529_repair_mechanism",
+        "target": "AcceptedRoot1mechanism/domain join to6existingRoot1residualcells; wholecells versus exactsubdomains versus unresolvedremainder",
+        "prefix": "Root1ResidualJoinDec3",
+        "status": "complete scoped joins: V3exact6cellbounds andExtendedV2bothconditionalconsumers accepted10standard3footprints. No entire-cellclearancefromretainedpremisesalone.",
+        "accepted_modules": [
+          "Root1ResidualJoinDec3V3",
+          "Root1ResidualJoinDec3ExtendedV2"
+        ],
+        "report": "native_mechanism_phase_2026_12_02/Root1ResidualJoinDec3V4.md"
+      },
+      "review": {
+        "agent": "/root/audit_continue_luna",
+        "status": "complete finalTHREE_ASSIGNMENTS_REVIEW_v2 approved scopes, exactpremises, replacementprovenance; no furtherreviewowed"
+      }
+    },
+    "compiler": "allcheckscomplete rootsolecompiler; no activeproofcompiler",
+    "constraints": "No newvectors/populations/sweeps/cascade/certifier/generator runs; noactiveproof/data/canonicalmanifest/SQLiteedits/commits; newuniqueversionedreportartifacts only",
+    "credit_policy": "Localacceptedbranches paid; broadlistitem staysOPEN until remainingrequiredscope proved. NOTUNDERSTOOD assigned, never silently erased.",
+    "common_import": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV8.check_v1.json",
+    "verification": "native_mechanism_phase_2026_12_02/THREE_ASSIGNMENTS_VERIFICATION_v1.json",
+    "verification_scope": "66newprintedproofdeclarationsstandard3;47reportmodulesrecursive source/output/dependencyhashverified;exact6Leanintervaldefinitions independentlyparsedagainstrawsavedrows; canonicalauditmanifestunchanged",
+    "remaining_after_batch": {
+      "item1": "x clearatG butactiveH outsiderhistory andlateroutsiderinteractions remain; activeG&Hlocalbranchpaid",
+      "item2": "Root1 ReachesX\u2227\u00acXClear\u2227YEntry\u2227\u00acYTailOKR fordirect/Wentries, includingx1atV2,x4/x6atV1/V2,andUtail; x3faceautomatic andZentrypaid; exact6cellconditionalconsumerjoinpaid",
+      "item3_4": "unchanged chosenuniversalconsumerpremises/validend-to-endphysicalassembly; no newglobalobligations"
+    },
+    "review": "native_mechanism_phase_2026_12_02/THREE_ASSIGNMENTS_REVIEW_v2.md",
+    "evidence_sha256": {
+      "THREE_ASSIGNMENTS_VERIFICATION_v1.json": "c0b89313febb21d0146076d8765fbc71547101e5a414ba30fc1e03548236d50b",
+      "THREE_ASSIGNMENTS_REVIEW_v2.md": "867606fe29007e067cebd6eeba8daa5f15898bebce1674ebf542ff187f228e2d",
+      "IntegratedNativeResultsV8.check_v1.json": "096a456cc53653fe1e6af55293b0ef2548fdce0ffdd53d6286df31f29c8ebbda",
+      "ClaudeRoot1NextDec3ReportV6.md": "44ed7af1bf08f43d817876fa9b56d11953a2e4287cfa1de3baefb8652477809a",
+      "tail_outsider_dec3_v2.md": "ab922c1ac8c7336d12e63c6c0788468ee5a310c024bace4052e05ef0f0f97841",
+      "Root1ResidualJoinDec3V4.md": "d8fa034d35432809f996db5bd64e372a40491c80bd1c724a6dea8a5d01a86487",
+      "ClaudeRoot1NextDec3CheckRootRecordV1.json": "07b78b2a474588f154985f2061f6c87e8847e51cc4c461034238eb1cae796c83",
+      "TailOutsiderDec3SourceMutationV1.json": "1a2c2657b690974427ba3a661541a3e05256f1c91247d821996083947464c9a8"
+    }
+  },
+  "active_workflow": {
+    "authority": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json",
+    "controller": "codex_lead",
+    "controller_epoch": "codex_lead_2026_12_04_01a240a8",
+    "status": "tail_first_phase_with_full_goal_retained",
+    "mode": "Tail-first active-chat workflow; tail-supporting parallel tasks; fallback item only at a genuine dependency bottleneck; no schedule.",
+    "protocol": "Use bounded workers; rules-auditor check, independent correctness/frame review, serial executable check when needed, integration and receipt.",
+    "active_item": "ARW item1: tail displacement mechanism/application; items2-4 remain open under the overarching n8 framework goal.",
+    "wakeups": "Subagent notifications and awaited external process receipts during active chat; no scheduled wakeup or guaranteed continuation after yielding.",
+    "previous_controller_record": "ZCODE_ROOT_SESSION_SUMMARY_2026_12_04_v2.md at bdd623dc"
+  },
+  "rolling_cell0_2026_12_03": {
+    "status": "accepted reviewed integrated",
+    "module": "Root1Cell0RollingDec3V2",
+    "exact_scope": "Every point of exact saved open Root1Cell0 has actual CascadeFixes(readings g)(1/8), no supplied tail guard. Excluded faces/othercells not asserted.",
+    "review": "native_mechanism_phase_2026_12_02/Root1Cell0RollingReviewV1.md",
+    "common_import": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV9.check_v1.json",
+    "verification": "native_mechanism_phase_2026_12_02/CELL0_ROLLING_VERIFICATION_v1.json",
+    "next": "WorkerrefilledtoexactCells1/4lowg4nativeprefixapplication; otherworkersnotheldforwholebatch."
+  },
+  "rolling_low_g4_2026_12_03": {
+    "status": "accepted independentlyreviewed integrated",
+    "modules": [
+      "Root1LowG4RollingDec3V3"
+    ],
+    "scope": "Exact open strictly sorted saved Cells1 and4 imply actual CascadeFixes with no tail premise; x4 cannot force the A branch at E/F.",
+    "common_import": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV10.check_v1.json",
+    "verification": "native_mechanism_phase_2026_12_02/LOW_G4_ROLLING_VERIFICATION_v1.json",
+    "review": "native_mechanism_phase_2026_12_02/Root1LowG4RollingReviewV1.md",
+    "remaining": "Othercells/outerfaces notasserted; broadlistitem2 remainsopen."
+  },
+  "rolling_uface_handover_2026_12_03": {
+    "status": "accepted independentlyreviewed integrated",
+    "common_import": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV11.check_v1.json",
+    "verification": "native_mechanism_phase_2026_12_02/ROLLING_UFACE_HANDOVER_VERIFICATION_v1.json",
+    "scopes": {
+      "RW1-FRESH-OUTSIDER": "ActualG->H(b)->J(x),bactiveJ forces3x<b, lateclearxGphase and nextactualq, possiblyb.",
+      "RW2-SLOW12-FACE": "Root1Domain and65g2<=7g6 imply actualCascadeFixes; Cell2/3/5 corollaries retain face."
+    },
+    "broad_items": "1-4 remainOPEN"
+  },
+  "rolling_claude_continuation_2026_12_03": {
+    "status": "accepted independentlyreviewed integrated",
+    "modules": [
+      "ClaudeRoot1RollingDec3V2PhaseV1",
+      "ClaudeRoot1RollingDec3V1LandingV1",
+      "ClaudeRoot1RollingDec3V2SelectV2",
+      "ClaudeRoot1RollingDec3ComposeV3"
+    ],
+    "declarations": 30,
+    "arithmetic_comparisons": 22,
+    "scope": "30 native phase/selector/conditionalcompositiondeclarations; actualV2->V1recaptureusesweakerhistory,onlyactivecandidatesinmaxima,retainties. YTailOKN remainsowed.",
+    "remaining": "V1Clear,X4/X6CascadeFixesandUClearapplicationstillconditional;notwholeRoot1closure.",
+    "integration": {
+      "review": "ClaudeRoot1RollingReviewV2.md",
+      "verification": "CLAUDE_ROLLING_VERIFICATION_v2.json",
+      "common_import": "IntegratedNativeResultsV12.check_v1.json",
+      "sha256": {
+        "ClaudeRoot1RollingReviewV2.md": "3dd3e455e54ee18bdd77977f13b96bb5c1a774c3a4ebae7c7dd50237d74e8771",
+        "CLAUDE_ROLLING_VERIFICATION_v2.json": "6855cb97fde670624ab3faeb2fbe2554d0170cda99090a68c013fed7460d1dc5",
+        "IntegratedNativeResultsV12.check_v1.json": "2569ba729a955b8f13a5234e24c1913f0f112b93a212ab5a924abc44d12268bb",
+        "ClaudeRoot1RollingDec3V2PhaseV1.check_v1.json": "d0b2d5137dcb8da823995e496475de7e2f28dabb2052298937ca1ffd3917dceb",
+        "ClaudeRoot1RollingDec3V1LandingV1.check_v1.json": "6f33ae0facba91a0570395b9d44d619e5f8862eb01d4fb5c54206fcd611708dd",
+        "ClaudeRoot1RollingDec3V2SelectV2.check_v1.json": "40c484a568a95794105a90ed75c71cb8458a7936f0fe2a29226bc748ba8e44a0",
+        "ClaudeRoot1RollingDec3ComposeV3.check_v1.json": "5d0a3b84743fe012f5e8b362e6a0f672dda7346c9bd21ecd00f8b87ecf16b2fb"
+      }
+    }
+  },
+  "rolling_x4_2026_12_03": {
+    "status": "accepted independentlyreviewed integrated",
+    "modules": [
+      "ClaudeRoot1X4RollingDec3PhaseV1",
+      "ClaudeRoot1X4RollingDec3MoveV1",
+      "ClaudeRoot1X4RollingDec3ComposeV1"
+    ],
+    "scope": "ActualY/V2X4entryderivesx3clearance;X4ClearinequalitiesimplyfixedX4;freshx1forcesactualX4->9/g1.20decls.",
+    "remaining": "Freshx1landingandx5/x6X4selector/landing,X6landing,nonclearV1andotherY/Ubranchesremain.",
+    "integration": {
+      "review": "ClaudeRoot1X4RollingReviewV1.md",
+      "verification": "CLAUDE_X4_ROLLING_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV13.check_v1.json",
+      "sha256": {
+        "ClaudeRoot1X4RollingReviewV1.md": "d8e58def7446b4698ba5dbeec35b424b9d0c52c22e3340890d34784706bed30e",
+        "CLAUDE_X4_ROLLING_VERIFICATION_v1.json": "73319772083156902996df38d528641e9a6e6950e2d01169f652f0f78be7048c",
+        "IntegratedNativeResultsV13.check_v1.json": "f6d3cd1757d8837b860a2c8cc9a44d6bc8ae564fbb9a019ada01d57eb04010be",
+        "ClaudeRoot1X4RollingDec3PhaseV1.check_v1.json": "91e79616fe561779ed8f96b3f38317d704a9c32a41fd0c91e7e379e7382a65b4",
+        "ClaudeRoot1X4RollingDec3MoveV1.check_v1.json": "bb90a1754f543bd8012f97a176641444c233df20711b9b8718737fb1620d5536",
+        "ClaudeRoot1X4RollingDec3ComposeV1.check_v1.json": "3c2e08e3b3cc1e9eecfb0434b13e96bf1d5cd774c52cb6704eec93d83ad82ea6"
+      }
+    }
+  },
+  "rolling_u_slow_return_2026_12_03": {
+    "status": "accepted independentlyreviewed integrated",
+    "scope": "ActualY->U->V1/V2slowhandoverandx3clearance;8decls,allstd3,actualhistorysuppliesYcore/Ux4face.",
+    "integration": {
+      "review": "Root1USlowReturnRollingReviewV1.md",
+      "verification": "U_SLOW_RETURN_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV14.check_v1.json",
+      "sha256": {
+        "Root1USlowReturnRollingReviewV1.md": "d0512cd28c7763e58bead4a6eeb231280551b085277e1df8493cfa6311c4686e",
+        "U_SLOW_RETURN_VERIFICATION_v1.json": "5cf7dbe4369341a7ed38a121622fd59928a46da8c02d5196e4ca82c8beb17a8d",
+        "IntegratedNativeResultsV14.check_v1.json": "8c8f7f7b0503b8234f1ee7d629b7c73bad3bf7498f76639a57922d194f284461",
+        "Root1USlowReturnRollingDec3V2.check_v1.json": "38f0a61ca05b2b5dc23b7fdf85eb206b46ae059665c1dc9eaf0607c0c175a242"
+      }
+    },
+    "next": "Nativehistorysuggestsx5/x6automaticatV;Bandformalizinginsteadcallingtheseunpaidforever."
+  },
+  "rolling_tail_returning_b_2026_12_03": {
+    "status": "accepted independentlyreviewed integrated",
+    "scope": "Actualpaidprefixderivesratios/nextJselector;SAMEq=bcontinuesK,b/x/anchorclearK,c/fclearorfreshslivers,actualKselector.9declsinclprivate.",
+    "integration": {
+      "review": "TailReturningBRollingReviewV1.md",
+      "verification": "TAIL_RETURNING_B_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV15.check_v1.json",
+      "sha256": {
+        "TailReturningBRollingReviewV1.md": "8d2d1f1384ba9519230f497d9ff5ab7e1715fc44f366f5bb7d77e3ec736c286e",
+        "TAIL_RETURNING_B_VERIFICATION_v1.json": "7cf7d2e8f46c6b056ef8b0476fc7569720fcec3a782e8d3ac6ce0964e463c286",
+        "IntegratedNativeResultsV15.check_v1.json": "2f6b4f0f5065efa71010728d7f4261d8aaf459dceb8ee1949fd450299b7ef07e",
+        "TailReturningBRollingDec3V4.check_v1.json": "bf42a9c896ea849acba8ed4a54e6323917fe85e72bae17ede4aa58e270b7e460",
+        "TailReturningBRollingDec3EntryCoreV1.check_v1.json": "2cc606dcfe8a613c409d3d07719f99b16294913778377a18d7d1d809c802d63a",
+        "TailReturningBRollingDec3EntryV5.check_v1.json": "2aef200dc12c93f6b51eede585f8032eddd1795c55bc9100fa1b66b7aef7f399"
+      }
+    },
+    "remaining": "q!=b, freshc/fKresolution,andlateroutsiderinteractionsnotpaid;notfulltail."
+  },
+  "rolling_x4_fresh_2026_12_04": {
+    "status": "accepted independentlyreviewed integrated",
+    "scope": "FreshY/V2/X4/x1landing: x0/x1/x2/x4clear;V1fClearfixesactualendpointanddischargesX4antecedentonsubfamily;16decls.",
+    "integration": {
+      "review": "ClaudeRoot1X4FreshRollingReviewV1.md",
+      "verification": "X4_FRESH_ROLLING_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV16.check_v1.json",
+      "sha256": {
+        "ClaudeRoot1X4FreshRollingReviewV1.md": "5a5f50b48272a29b6eea9e01346f74d9d659ef4a472524d81e21297cbb52fd78",
+        "X4_FRESH_ROLLING_VERIFICATION_v1.json": "846a5fb4f364863836f21b397776cf530e52ae0d3184ab8f33f91438c072cfe8",
+        "IntegratedNativeResultsV16.check_v1.json": "3f6ebb46816492efdb1216552f315fd60adb71bfb8fcbb4e20c0a81917935076",
+        "ClaudeRoot1X4FreshRollingDec3PhaseV2.check_v1.json": "4c6bb0896be2641badd3ce6203ba9bff42846c68685ea9ebe515a7ef70b8bc12",
+        "ClaudeRoot1X4FreshRollingDec3ComposeV2.check_v1.json": "e8202610bd9ef39d6781f543983a9a4f14c97edf71bd7e84b8f2aa3a398c7cd1"
+      }
+    }
+  },
+  "RW2-ACTUAL-HISTORY-PRUNE_2026_12_04": {
+    "status": "accepted independentlyreviewed integrated",
+    "scope": "FOURglobalactualReachesXprunesW4a,X6Wb,freshx5lap4,F6c;X5WprunedEonly;conditionalprunedfamilyYTailOKPpaid12decls.",
+    "remaining": "Nonprunedwindowsnotprovenreachablebyintervalrows;YTailOKPactualconsumerpremisesremain.",
+    "integration": {
+      "review": "ClaudeRoot1HistoryPruneReviewV1.md",
+      "verification": "HISTORY_PRUNE_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV17.check_v1.json",
+      "sha256": {
+        "ClaudeRoot1HistoryPruneReviewV1.md": "f3d216bb10fb9ca95ad2dce75c2f692eb3d139b2f83bfad7e448fc0ecd6a3b03",
+        "HISTORY_PRUNE_VERIFICATION_v1.json": "8be6b416d55567f67e22e8fa194557d87ff024d4e74f911c44ca8a4dc49015b3",
+        "IntegratedNativeResultsV17.check_v1.json": "32d70af87566bbfa975f81906b4886d63f45083f51851eb9e10a9725ec8942c6",
+        "ClaudeRoot1HistoryPruneDec3V2.check_v1.json": "86e6660ef6e872544ddda30e030029d617ab37918477f1c455182a2911e5197e",
+        "ClaudeRoot1HistoryPruneDec3ComposeV2.check_v1.json": "c6c3a5b473e19564e2caa512169ccbd733bf712cb5beb941b0393f69af107389"
+      }
+    }
+  },
+  "RW2-U-SLOW-LANDING_2026_12_04": {
+    "status": "accepted independentlyreviewed integrated",
+    "scope": "Historyderivesx5/x6clearatbothslowlandings,x2atV1;V1fixed-or-x4actualmove.6decls;generichelperss\u2264g2/s\u22643explicit.",
+    "remaining": "FullUentryx4removalandsubsequentactualV1terminalseparateUEntrypackage,V2freshx1stillunpaid.",
+    "integration": {
+      "review": "Root1USlowLandingRollingReviewV2.md",
+      "verification": "U_SLOW_LANDING_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV18.check_v1.json",
+      "sha256": {
+        "Root1USlowLandingRollingReviewV2.md": "245d41268a67e6cbb499837c561e66cc46c7677459a8ff5a0ec3dbe0c847eac7",
+        "U_SLOW_LANDING_VERIFICATION_v1.json": "46d79eb70e392c5a7cff844e5004d827fca4520e98baadcbd82763378d1289b9",
+        "IntegratedNativeResultsV18.check_v1.json": "f48e43bd703c802bc6f44c73f1396451636d161e1a53f5c3dc9d81cdd33dbd6c",
+        "Root1USlowLandingRollingDec3V5.check_v1.json": "99626dd7e4caae761ea4d85dcfd41fbd774019f7b5ddadb2e695bcdb7b50f530"
+      }
+    }
+  },
+  "rolling_u_entry_terminal_2026_12_04": {
+    "status": "accepted independentlyreviewed integrated",
+    "scope": "ActualUentryW/A-direct/Eforced,slowx4clear;actualY->U->V1fixedwhenx1activeU,14decls.",
+    "remaining": "U/V2freshx1stillopen;YTailOKFUuniversalRoot1consumerconditional;combinepaidPpruneswhenbestfamilyassembled.",
+    "integration": {
+      "review": "ClaudeRoot1UEntryReviewV2.md",
+      "verification": "U_ENTRY_TERMINAL_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV19.check_v1.json",
+      "sha256": {
+        "ClaudeRoot1UEntryReviewV2.md": "f9b7c5977593c3032229a6a9a5ad5595c46dfe0477d83f76fe922d6d2f8e68b5",
+        "U_ENTRY_TERMINAL_VERIFICATION_v1.json": "e2e86cc85e8f83d13418ffe4e0d6179393813795fa02729d01d319b7c617e03d",
+        "IntegratedNativeResultsV19.check_v1.json": "246962f8055d7c8037ccbd28eae3e995d7d0e3990820999f94f2c82c53c7a06a",
+        "ClaudeRoot1UEntryDec4V1.check_v1.json": "66b7ac52a7981b4068cc803055d816f7faeb777aa78cafcd86346110deeaf2e3",
+        "ClaudeRoot1UEntryDec4TerminalV2.check_v1.json": "6593972dd7186c3d367c6fb49e25da352cf215597f8197ef1e22e836229147fb"
+      }
+    }
+  },
+  "tail_k_fresh_slice_2026_12_04": {
+    "status": "accepted independentlyreviewed integrated",
+    "scope": "Bothc/factiveKactualtimeline:Hclearance,7x<3c/15x<7f,selec\u00adtedc/f/otherweakmax/retention.10declsinclprivate.",
+    "remaining": "Rawfullprefixproducerjoinstillnewadapter;oneactiveK,q!=b,laterresolutionnotpaid.",
+    "integration": {
+      "review": "TailKFreshReaderRollingReviewV1.md",
+      "verification": "TAIL_K_FRESH_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV21.check_v1.json",
+      "sha256": {
+        "TailKFreshReaderRollingReviewV1.md": "b7515dd7e5cbae9972f6632b00898ebf520422b2f3d2c1c4731a20637b788d4f",
+        "TAIL_K_FRESH_VERIFICATION_v1.json": "746844ced0c1725964d7608314ebe1c07f606a7a97cf1308cbb0be147ccc8e35",
+        "IntegratedNativeResultsV21.check_v1.json": "e92bf55653cc9dfc251c9a6a58a946ba6dd820ba35e513b247b627cd9e212d66",
+        "TailKFreshReaderRollingDec3V3.check_v1.json": "24cd5d89aeb61b5e05b8b1bb953abab6cc3754a9b26b3243a9c15e2bce1ac352",
+        "TailKFreshReaderRollingDec3V4.check_v1.json": "601010b73ed4df78a1455fbfa9d4a77c53f4dd4adf60aa80b54538f5fa4d86fb",
+        "TailKFreshReaderRollingDec3V5.check_v1.json": "b6679270c8a4053088d30c61bcd949a102f8ba9b3a5eed037ba098ea1f67e32f"
+      }
+    }
+  },
+  "RW2-U-FRESH-X1-CLOSURE_2026_12_04": {
+    "status": "accepted independentlyreviewed integrated",
+    "scope": "ActualU/V2freshB1landingCFixeswithoutwindowpremise;actualselected25/g5->17/g3->105/g6skipchainorclear.23std3.",
+    "remaining": "WholeU/NoUparentconsumerassemblyseparateBandtask;otherRoot1Yslowreturnsunpaid.",
+    "integration": {
+      "review": "ClaudeRoot1UFreshReviewV1.md",
+      "verification": "U_FRESH_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV22.check_v1.json",
+      "sha256": {
+        "ClaudeRoot1UFreshReviewV1.md": "9a20b573e3664cea95c2c18395d27c1b9b8a5f215f19e8637019c1bede778e83",
+        "U_FRESH_VERIFICATION_v1.json": "7b36b026952118aca6ea47b7406e5ace22543aa924a8d6eae3d529b585448d1d",
+        "IntegratedNativeResultsV22.check_v1.json": "34eba219199b6aa353e736c445f0770bfa03a0df7e33b1dbf76b83e5995d4b75",
+        "ClaudeRoot1UFreshDec4PhaseV1.check_v1.json": "ad7777f00a0febfdfa928c27241e541ac21e91f047d78cc123df2427fe22f877",
+        "ClaudeRoot1UFreshDec4LandingV1.check_v1.json": "51ba469286a3b372b6b305d89f3e84f49f8f9682bbc28bb1b9ba99b94d47fde6"
+      }
+    }
+  },
+  "RW2-U-V2-SELECTOR_2026_12_04": {
+    "status": "accepted independentlyreviewed integrated",
+    "scope": "ActualU->V2andV2fixed-or-x1;Eguardderivedactualentry,physicalx2boundary9/8clear.7std3.",
+    "remaining": "JoinactualV2selectorwithUFreshwholeU/NoUassemblyseparate;noextraEguardgap.",
+    "integration": {
+      "review": "Root1USlowV2RollingReviewV1.md",
+      "verification": "U_V2_SELECTOR_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV23.check_v1.json",
+      "sha256": {
+        "Root1USlowV2RollingReviewV1.md": "7c8c328d129efffdee74c664c086070b20731f1b317bccecafc69c5a4cd23220",
+        "U_V2_SELECTOR_VERIFICATION_v1.json": "52aa91be1c08245bcb2e0655631e2510fcdc673986b83f2f05637325758decfd",
+        "IntegratedNativeResultsV23.check_v1.json": "3305ef4a9aab4cd69d97f497ce7b208c989e7b51e6aaaa5a53e29a3ddd0bd4af",
+        "Root1USlowV2RollingDec4V5.check_v1.json": "5a116a24c58f2175b97b88e6bc679b6af3e0a69296de276eeb6344f54739b3db",
+        "Root1USlowV2RollingDec4V12.check_v1.json": "ecfa09dbb4d49584311d23fb33fc68aff32a2ad27c399052183dee8660db332b",
+        "Root1USlowV2RollingDec4V13.check_v1.json": "434961322127d6c59d476a363265b18f200753cd5f0189d6a089a7bbfb8ff05a"
+      }
+    }
+  },
+  "RW1-K-FRESH-PREFIX-JOIN_2026_12_04": {
+    "status": "accepted independentlyreviewed integrated",
+    "scope": "RawactualB...JprefixproducesSAMEq=b/K/rwitnesses,derivesfresh-pairspeed/max/selectorresultsunderboth-activeK.1std3.",
+    "remaining": "ExactlyoneactiveK,q!=b,andlaterM/Nreadersnotclosed.",
+    "integration": {
+      "review": "TailKFreshReaderPrefixJoinReviewV1.md",
+      "verification": "TAIL_K_PREFIX_JOIN_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV24.check_v1.json",
+      "sha256": {
+        "TailKFreshReaderPrefixJoinReviewV1.md": "32e7265600f7231b74aa7d2beb82cab5837fc7306bf8323199f890024d6730d7",
+        "TAIL_K_PREFIX_JOIN_VERIFICATION_v1.json": "a03840ccd7a14c69b6c881affd3b84e322625641ae193e99974dd74a15079367",
+        "IntegratedNativeResultsV24.check_v1.json": "ca1eb2a11e46a26573f924465fc8e59034bfcd9b90a88e259f5aba17cf5f28f6",
+        "TailKFreshReaderRollingDec3JoinV6.check_v1.json": "3796cbdd110b373a60c9f6e7c7b4268c735c3754ac327a118d929abef459d030"
+      }
+    }
+  },
+  "RW2-U-PRUNED-CONSUMER_2026_12_04": {
+    "status": "accepted independentlyreviewed integrated",
+    "scope": "WHOLEactualUbranchCFixesfromYwithoutUClear/window/landingpremise. PrunedRoot1YTailNoUonlyfirstTWOHistoryPrunePclauses.4std3.",
+    "remaining": "OtherYfirst/secondslowreturnclausesremainunlessnewnativeanchorcaseproofsdischargethem;notglobaln8.",
+    "integration": {
+      "review": "Root1UClosureReviewV1.md",
+      "verification": "ROOT1_U_CLOSURE_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV25.check_v1.json",
+      "sha256": {
+        "Root1UClosureReviewV1.md": "903042925933444c16224117076f6490359f4bc015c0dcba56fb0cc92b48d69d",
+        "ROOT1_U_CLOSURE_VERIFICATION_v1.json": "cb85c8b9e3be392290b895e65b3fbde928a2572427dbc56b326f30adbee88b45",
+        "IntegratedNativeResultsV25.check_v1.json": "2b6b8274f3570067a02bbad88802f6fe8094ed35b098ee098417002e00a429df",
+        "Root1UClosureDec4V4.check_v1.json": "5037244a1eb3b4ce4a13bf1eebadc8e8bf4fe5a878c9f1495e368a6def51680b"
+      }
+    }
+  },
+  "latest_handoff": "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt",
+  "RW2-NATIVE-ANCHORS_2026_12_04": {
+    "status": "accepted independently reviewed and integrated",
+    "scope": "WHOLE CLOSED normalized Root1Domain (2,2,4,5,7,25), no YTail/window/landing premise; native X5/W opening clearance and paid Z/U complement",
+    "proof_declarations": 8,
+    "integration": {
+      "review": "Root1NativeAnchorsReviewV1.md",
+      "verification": "ROOT1_NATIVE_ANCHORS_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV26.check_v1.json",
+      "sha256": {
+        "Root1NativeAnchorsReviewV1.md": "187c6b9f7e017a0f38ebfede34d203c604bb0388cc7acaa42c539977d75306d6",
+        "ROOT1_NATIVE_ANCHORS_VERIFICATION_v1.json": "413add2c76a6b300117ffd0f125d4c60c945b605301acba6bf45db284e07b546",
+        "IntegratedNativeResultsV26.check_v1.json": "6591dae0d87b9371e1526a5a4992022a5075ee112e71d687dcee4dba437e95b4",
+        "Root1NativeAnchorsDec4V5.check_v1.json": "a91389c475e0789ba75660dd66f460f50849981ebd773c4fa1037bd4b5653ed3"
+      }
+    },
+    "retained_provisional_tool": "Fresh.Cascade.exists_fixed_of_lonely clear-point conversion; exact paid source role, not new global budget",
+    "no_longer_existence_gaps": "Root1 first/second Y returns and U guards under this domain are covered by unconditional normalized parent theorem; detailed setter words optional G1 work",
+    "unresolved": "PhysicalconsumerPAIDbyCommon28. Otheradmissibledomains/globalmembership/unconditionalphysicaln8unproved."
+  },
+  "RW2-NATIVE-ANCHORS-RESIDUAL_2026_12_04": {
+    "status": "accepted independentlyreviewed integrated",
+    "scope": "AllsixexactopenRoot1savedcells consumeclosednormalizedparent; inclusiveparentfacescoveredbyparenttheoremdirectly, notinferredfromopencells",
+    "integration": {
+      "review": "Root1NativeAnchorsResidualJoinReviewV1.md",
+      "verification": "ROOT1_NATIVE_ANCHORS_RESIDUAL_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV27.check_v1.json",
+      "sha256": {
+        "Root1NativeAnchorsResidualJoinReviewV1.md": "ebd7d8e1100a775cf29d8e25ede23ac8bfe7efb87e4a907b83e45a751220b0af",
+        "ROOT1_NATIVE_ANCHORS_RESIDUAL_VERIFICATION_v1.json": "ca09b7baad9f4d9e024fbf607d91c80c420ed9d3ba8f464ca70ca6d5c95f6922",
+        "IntegratedNativeResultsV27.check_v1.json": "b295eea1e4d1b00bf234acb237cf283450a6a49c2a3467108ba3881915fc2241"
+      }
+    }
+  },
+  "RW3-ROOT1-PHYSICAL_2026_12_04": {
+    "status": "accepted independentlyreviewed integrated",
+    "scope": "Physical per-subject Isolation, IsolatedAt at s/m and physical CascadeFixes from IsArrangement, IsDmin, Root1Domain and exact normalized-image equality. Native normalized closure supplied by acceptedV5; NO suppliedCFixes/windowguard",
+    "proof_declarations": 6,
+    "remaining": "Domain/image identification hypotheses explicit; otherphysicaldomains/universalrouteassemblyunproved",
+    "integration": {
+      "review": "Root1PhysicalReviewV1.md",
+      "verification": "ROOT1_PHYSICAL_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV28.check_v1.json",
+      "sha256": {
+        "Root1PhysicalReviewV1.md": "9026e579d463ef22a419407ccf4b2dbeb2f9a720871292b238cd08c3393b5322",
+        "ROOT1_PHYSICAL_VERIFICATION_v1.json": "831fefe02b75906bcf272aa002449101175bb00a277d6a1c1f4d026ab35c31db",
+        "IntegratedNativeResultsV28.check_v1.json": "ad57af51ed96a8c4bb6ff9f6bf6afd10118c3bcab38f73de8f87aaf40c2d6f2a"
+      }
+    }
+  },
+  "historical_audit_objective": "Exhaustive n=8 audit, preserving existing reduction/displacement work",
+  "audit_controlling_scope": "AUDIT_CONTROL.md (canonical audit remains stopped)",
+  "RW2-PARENT2-AFAST-SEED_2026_12_04": {
+    "status": "accepted independently reviewed and integrated",
+    "paid_scope": "ClosedParent2Domain under strict A-fast phase31g4<9g6<33g4: x3clear atA, actual unique A->33/g6/8 and fixedendpoint, sixstd3",
+    "remaining": "A-x3/X/Y/T/F7 branchassembly, wholeParent2closure, savedcellsandphysicalconsumer notyetprovedbythismodule; no claimstartvisitsA",
+    "integration": {
+      "review": "Root2NativeSeedRouteReviewV1.md",
+      "verification": "ROOT2_AFAST_SEED_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV29.check_v1.json",
+      "sha256": {
+        "Root2NativeSeedRouteReviewV1.md": "312d0afa3030954c385ba61010ad0d7c87f02f775373ccf40705ebe34063e2b6",
+        "ROOT2_AFAST_SEED_VERIFICATION_v1.json": "0a6b4ec14071e107c5257562afaa60ad2428dd62398ac8fb72d06144c3601485",
+        "IntegratedNativeResultsV29.check_v1.json": "1f758ce5c89d027b5a69f965c4aa2b4a3defa7c00349a1d48558e9b5d66c4a87",
+        "Root2NativeSeedRouteDec4V2.check_v1.json": "0a8a5cf5e63f821f92ccdeaa053fb1d57c73f168efc5a64fdaac19b5c1b30e02"
+      }
+    }
+  },
+  "RW1-K-F-C-RETURN_2026_12_04": {
+    "status": "accepted, independently reviewed and integrated",
+    "scope": "Actual f-selected K branch with c active again at L: the return law gives 3f<c; actual c/b handovers clear the named old readers and end at a lonely point or an actual outsider selected at L, M or N. The raw-prefix join derives speed ratios and the H time window.",
+    "proof_prints": 16,
+    "new_mathematical_scope": "One conditional native branch and its actual-prefix application; helper count is not a count of new mechanisms.",
+    "remaining": "Outsider continuation; c-clear-at-L and c-selected-at-K branches; exactly-one-active K; other actual prefixes and global physical assembly. A nonempty-branch witness is not required to use this conditional coverage.",
+    "integration": {
+      "review": "ClaudeTailKFReturnReviewV1.md",
+      "verification": "TAIL_K_F_C_RETURN_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV30.check_v1.json",
+      "sha256": {
+        "ClaudeTailKFReturnReviewV1.md": "7c0e56bbbf551046bb9c2b5b8a567a17460ef840cd87238b8412ce20014b2e17",
+        "TAIL_K_F_C_RETURN_VERIFICATION_v1.json": "3898f37324066fd6b813abda8be4f4bf54a621c68a129744e4e4373e07316ce2",
+        "IntegratedNativeResultsV30.check_v1.json": "a18a3bea07f5c1ee03a67961e08889171b8740f5055bf81c36ea61201e2eb086",
+        "ClaudeTailKFReturnDec4CoreV2.check_v1.json": "4e72e30d6d4db5db750a19a6414aefd743ab3decf51eae508934ab4f0c8a4843",
+        "ClaudeTailKFReturnDec4JoinV2.check_v1.json": "ef925ba8451c191459161b05e3846750e35e96c5859659fa05978f3947b387e0"
+      }
+    }
+  },
+  "RW1-CSELECTED_CHECKED_PENDING_INTEGRATION_2026_12_04": {
+    "module": "TailKCSelectedDec4V10",
+    "status": "Superseded by integrated RW1-K-C-SELECTED_2026_12_04",
+    "scope": "Conditional actual H/J/K c-selected continuation; raw B...J producer adapter requested"
+  },
+  "RW1-K-C-SELECTED_2026_12_04": {
+    "status": "accepted, independently reviewed and integrated",
+    "paid_scope": "Actual H->J(x)->K(b), both c/f active at K, c selected K->M: actual M selector is outsider or b; if b selected, N clears 1,b,c,f,x and forces an actual outsider. Supplied speed ratios and H bounds remain explicit.",
+    "proof_prints": 9,
+    "remaining": "Thin raw B...J producer adapter is being rewritten with a proper Prop outcome interface; alternative K branches, later outsider and global physical assembly remain separate.",
+    "integration": {
+      "review": "TailKCSelectedReviewV1.md",
+      "verification": "TAIL_K_C_SELECTED_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV31.check_v1.json",
+      "sha256": {
+        "TailKCSelectedReviewV1.md": "a6cc4d9c1af52e8f8d1d44d46db13025b5685beda33659e833eb22f156aea63b",
+        "TAIL_K_C_SELECTED_VERIFICATION_v1.json": "52b42db9656c5f54c66733a833364538c87c0b06c37f03b41f82a2c6ec2d57dd",
+        "IntegratedNativeResultsV31.check_v1.json": "6209ea05cadd2ef9f36ac13fe5766e29294e6771f1899aa8a5fc1bd834c20172"
+      }
+    }
+  },
+  "RW2-PARENT2-WHOLE_2026_12_04": {
+    "status": "accepted, independently reviewed and integrated",
+    "paid_scope": "WHOLE closed normalized Root2Domain for parent (2,2,4,6,7,25), with exact domain premise only: native A/X/Y/T/F7 clearance yields CascadeFixes from 1/8 using existing tagged lonely-point converter. No initial visitation of A, physical membership, other parent or global n8 claim.",
+    "new_proof_prints": 37,
+    "prior_Afast_prints_reused": 6,
+    "remaining": "Physical and seven saved-cell consumers staged, not checked; universal family membership and global assembly remain open.",
+    "integration": {
+      "review": "Root2WholeParentReviewV2.md",
+      "verification": "ROOT2_WHOLE_PARENT_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV32.check_v1.json",
+      "sha256": {
+        "Root2WholeParentReviewV2.md": "83d49cfc341e3df74ee0a3f327ac304abce62ea7045223beb334366448e5b45e",
+        "ROOT2_WHOLE_PARENT_VERIFICATION_v1.json": "b57dd49bcb4f866970414f7a40d914477bba0bebc5a4f12e1d9bf17935ff4f13",
+        "IntegratedNativeResultsV32.check_v1.json": "6169d5981b330a71a62882495311f68a01bb83fd229123ef326caa1c575af81a",
+        "REVIEW_IMMUTABILITY_REPAIR_v1.json": "47e0c1ed452ba89067c8b4dff4dba027e4acf93843e1fc065c99f2b30b5278c7",
+        "ACCEPTED_REVIEW_INTEGRITY_AFTER_REPAIR_v1.json": "a5a1705c539363a53ee19c437c06c4d427b8e13998e71b429bf07defe29b1577"
+      }
+    }
+  },
+  "RW1-K-C-RAW-PREFIX_2026_12_04": {
+    "status": "accepted independently reviewed and integrated",
+    "paid_scope": "Actual raw B...J prefix retains base19<b,19/3<c,3c<b,E in(1/8,1/3) and event history; derives downstream ratios/H window and same q/K/r witnesses. For q=b, bothactiveK and r=c consumes checked c-selected continuation.",
+    "remaining": "Other prefix/selection branches and later outsider interaction; retained base premises; physical and global assembly.",
+    "integration": {
+      "verification": "TAIL_K_C_RAW_PREFIX_VERIFICATION_v1.json",
+      "review": "TailKCSelectedRawPrefixReviewV2.md",
+      "common_import": "IntegratedNativeResultsV33.check_v1.json",
+      "sha256": {
+        "TAIL_K_C_RAW_PREFIX_VERIFICATION_v1.json": "9a4bbceee80e94bb2666741f47d18619d74f1a47533ac4a800ce22474bc4c857",
+        "TailKCSelectedRawPrefixReviewV2.md": "8e32c2e24d091fd8ccff2d4ab9cfcf688d1ded71a84d78ed83002a9ca63fd232",
+        "IntegratedNativeResultsV33.check_v1.json": "087f1fee6bfa20f0a1d658fac2082568fe948ad63bcaaa8580d147d8e683a816"
+      }
+    }
+  },
+  "RW1-K-F-SELECTED-GENERAL_2026_12_04": {
+    "status": "accepted independently reviewed and integrated",
+    "paid_scope": "Actual raw B...J prefix under retained19<b,19/3<c,3c<b,E window and event history. Actual q=b and r=f derive15x<7f and5x<c from f-activeK alone; no c-at-K guard. Native actual continuation including fresh c at N gives lonely or outsider outside{1,b,c,f,x}; NoFirstClear yields outsider before321/380.",
+    "proof_prints": 19,
+    "remaining": "Subsequent outsider; c-only K/other actual prefixes; explicit base-premise discharge; physical/global assembly. BeyondW1 endpoints separate, actual composition pending.",
+    "integration": {
+      "review": "ZCodeFSelectedGeneralReviewV1.md",
+      "verification": "ZCODE_F_SELECTED_GENERAL_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV34.check_v1.json",
+      "sha256": {
+        "ZCodeFSelectedGeneralReviewV1.md": "5745c351f431c46be1c99e323375934da8cc2cb0f2566f8016decb6e11d0d3c4",
+        "ZCODE_F_SELECTED_GENERAL_VERIFICATION_v1.json": "c4edc5b70541947e82206fa2503432e60f5ac60bcfc6804846633a876592f21a",
+        "IntegratedNativeResultsV34.check_v1.json": "154b9cfb9932ed871d05719a3d81845156d55ee6f292d47bc83eaa3e27ae3cce",
+        "ZCodeTailKOneActiveDec4CoreV2.check_v1.json": "6099070ac6c39d069dabeca2a0c0955e12d700235d38b9831c2a010d7d1f2873",
+        "ZCodeTailKFSelectedGeneralDec4V1.check_v1.json": "e849bc97da56a61c4a39ab937cbefc1c92cf0eaefa2f18fd6c66d11d7f3389ac"
+      }
+    }
+  },
+  "RW3-ROOT2-PHYSICAL-SAVED-CELLS_2026_12_04": {
+    "status": "accepted independently reviewed and integrated",
+    "paid_scope": "Whole closed Root2Domain physical per-subject isolation/CascadeFixes under explicit IsArrangement, IsDmin, exact normalized-image equality; normalized time s and physical s/m. All seven exact saved open sorted parent2 cells inherit the same mechanism, rational literals and actual saved rows independently matched.",
+    "proof_prints": 5,
+    "remaining": "Universal physical membership in Root2Domain, other families and global n8 assembly; cell closed faces not inferred from open cells (parent theorem directly covers its closed domain).",
+    "integration": {
+      "review": "Root2PhysicalResidualReviewV2.md",
+      "verification": "ROOT2_PHYSICAL_RESIDUAL_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV35.check_v1.json",
+      "sha256": {
+        "Root2PhysicalResidualReviewV2.md": "651dac85167281e1196fe0a22a47cd8a89588f612fb84d4404ed68d0a9f8b549",
+        "ROOT2_PHYSICAL_RESIDUAL_VERIFICATION_v1.json": "4fb63edaa2246c7349b18260e380f03ace25598ed449755c181dddb63d4df84d",
+        "IntegratedNativeResultsV35.check_v1.json": "e8afd5147586a760ebbbc0caebf8838599e99dfe85eb1c731a9be1b11cf21486",
+        "Root2PhysicalConsumerDec4V2.check_v1.json": "218241ed71401538bd0b9122d12c6d37de6a7d0db5c1739d353b9c24e2831545",
+        "Root2ResidualJoinDec4V2.check_v1.json": "3e85b8cff7acd8df6c7b4116fab83c0d4bd5882ba0ab7f2a5e78ea2d25fd08ef",
+        "Root2ResidualJoinDec4V2.json": "cf4fc483c09cafe60ecafcc81867c91562fec535a3c56cc11381360951fc00ea"
+      }
+    }
+  },
+  "RW1-FRESH-Y-HIGH_2026_12_04": {
+    "status": "accepted independently reviewed and integrated at endpoint scope",
+    "paid_scope": "Conditional b<3y high facet clears all six named readers at own-openingP and gives lonely or actual outsider; raw prefix derives ratio/H margins; NoFirstClear removes lonely within the proven window. Endpoint scope: L->M/M->N maxima are neither premises nor derived, so full actual-word application must carry those moves externally. Low face/later outsider/global assembly open.",
+    "proof_prints": 14,
+    "integration": {
+      "review": "ClaudeTailFreshYHighReviewV1.md",
+      "verification": "CLAUDE_FRESH_Y_HIGH_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV36.check_v1.json",
+      "sha256": {
+        "ClaudeTailFreshYHighReviewV1.md": "1d7e3024d88459b136508623969a45c8402fdf8b64acffb93c727d651758dbd7",
+        "CLAUDE_FRESH_Y_HIGH_VERIFICATION_v1.json": "07ffde518ed71a64ec38b5278dbb9314419c9da54d4dd3648c6b47697c4dc589",
+        "IntegratedNativeResultsV36.check_v1.json": "f307743e4fab656ffad4c420a34d0975790eb68683b0cae094dd2084a6bc7977"
+      }
+    }
+  },
+  "RW1-FRESH-Y-LOW_2026_12_04": {
+    "status": "accepted independently reviewed and integrated at endpoint scope",
+    "paid_scope": "Conditional fresh-y low3y<=b endpoint-state: exact entry1/6<y(P-N)<1/4, recapture thresholds, wide3c<=8y clearanceatP, b-selected step retainsy; c<=y midface advances throughQ retaining lonely/outsider/anchor alternatives. Raw-prefix ratios derived; actual L/M selection witnesses must be carried externally. Slow8y<3c and intermediateQ/later outsider/anchor remain open.",
+    "proof_prints": 21,
+    "integration": {
+      "review": "ClaudeTailFreshYLowReviewV1.md",
+      "verification": "CLAUDE_FRESH_Y_LOW_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV37.check_v1.json",
+      "sha256": {
+        "ClaudeTailFreshYLowReviewV1.md": "4d6990a826f54baf851c281b7e6fbff3834830062ada2dc8a3340278e908f2e8",
+        "CLAUDE_FRESH_Y_LOW_VERIFICATION_v1.json": "e4812c2fcc2694cd3448d96dc8eadea07dcff073a00fc22efd022d3609fad41a",
+        "IntegratedNativeResultsV37.check_v1.json": "6ae9d97e7492cd87f8dc23e1822a1dabd95ff7031246b421dd1146593f6b7e3d"
+      }
+    }
+  },
+  "RW1-C-RECAPTURE-ACTUAL_2026_12_04": {
+    "status": "accepted independently reviewed and integrated",
+    "paid_scope": "Conditional actual c recapture at P after named f/c/b/y openings: derived label advance,3/4<c(P-M),8y<3c; actual c-selectedP->R keepsy clear, retainsf/x alreadyactiveP and confines freshf/x to exact strips. b-selectedR->Q retainsb/c/y. Actual late L->M/M->N/N->P supplied and returned alongside actual K->L/P->R; opening identities alone do not prove those selections. P<3697/3420 andR<383/342<9/8; no P<7/8 conclusion, lonelyR>=7/8 and anchorcrossing retained.",
+    "proof_prints": 20,
+    "remaining": "Freshf/x interactions, other actual P/R selectors, later outsider/anchor, retainedbase-prefix conditions and physical/global assembly. No reachability or universal membership claim.",
+    "integration": {
+      "review": "ClaudeTailFreshYRecaptureReviewV5.md",
+      "verification": "CLAUDE_FRESH_Y_RECAPTURE_VERIFICATION_v3.json",
+      "common_import": "IntegratedNativeResultsV38.check_v1.json",
+      "sha256": {
+        "ClaudeTailFreshYRecaptureReviewV5.md": "305575c40d93a9163b3ad357f6c84319d614e89b500be8e2867f0f85f946363c",
+        "CLAUDE_FRESH_Y_RECAPTURE_VERIFICATION_v3.json": "7dfa57285ecf32020f2c1fb2723f693182b25497d12a5ef7c66b7ede02c033e1",
+        "IntegratedNativeResultsV38.check_v1.json": "053c6f3052c7d61461e135b801c552da0ff1b356ec1e9482a600c7177e56d3de",
+        "ClaudeTailFreshYRecaptureDec4CoreV2.check_v1.json": "993f298d3c21448db4da2b6be5e0e5120b792d144c7dc00f75c05cdf550e42e4",
+        "ClaudeTailFreshYRecaptureDec4JoinV3.check_v1.json": "55aab8afefd4b1be5a00c3d9732f6242834792f90be79e7d32beb82b32a09108"
+      }
+    }
+  },
+  "RW1-CSELECTED-Y-ACTIVE-MN_2026_12_04": {
+    "status": "accepted independently reviewed and integrated",
+    "paid_scope": "Actual c-selectedK->M(c)->N(b)->P(y), y activeM/N, derives3b<y via returnedsecond and clearsallold6atP; chosenNoFirstClear forcesactualoutsider. Same rawq/r witnesses andties preserved frompaidRawPrefixV6; actualconditionalq=b,r=c/hyM branch consumesderivedratios/Hwindow. EarlyM orNselectorz!=y exits retained; no full-tail/globalclaim.",
+    "proof_prints": 12,
+    "remaining": "FreshyclearM branch highdraft/lowcomplement, otherq/r choices, earlyM/lateroutsider, retainedbase19<b,19/3<c,3c<b,Ewindow/raw event assumptions andphysical/globalassembly.",
+    "integration": {
+      "review": "H1TailYActiveMNReviewV1.md",
+      "verification": "H1_TAIL_Y_ACTIVE_MN_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV39.check_v1.json",
+      "sha256": {
+        "H1TailYActiveMNReviewV1.md": "d4a159b484020b716b7782c8ce3ca204f9a84d6e25360516f0e431dd580b338b",
+        "H1_TAIL_Y_ACTIVE_MN_VERIFICATION_v1.json": "9d05f612b1d2fc675c5cab0c6393a32974c2820eab44c788e44a0138707a6eda",
+        "IntegratedNativeResultsV39.check_v1.json": "21c3d98f2610ffa006f7f72841a690c25c593c63f69f159e15d9be49e86ad355",
+        "TailFreshOutsiderYActiveMNDec4V6.check_v1.json": "d976aab332351b8f62a2eb077168e14d51cedec33aee2ef809b793e2cd4a2b58",
+        "TailFreshOutsiderYActiveMNAdapterDec4V6.check_v1.json": "60e0b34549b39ca208ab7100d6f0c32eecad0aa8502134d62c4167cc0edee27c",
+        "TailFreshOutsiderYActiveMNRawJoinDec4V7.check_v1.json": "9078cfc44f41d7e294dccd9c440ca65601231a22d128825dc557ad9708be0c7f"
+      }
+    }
+  },
+  "RW1-FRESH-F-AFTER-C_2026_12_04": {
+    "status": "accepted independently reviewed and integrated",
+    "paid_scope": "Actual freshfclearP/activeR selectedR->S after cP->R in f-selectedK word: derivedlabeladvance/46y<21f andexactstrip1/6<f(S-R)<1/4; retainsyS, x/anchorifactiveR retained undermax, cselectedS->T retainsc/f/y. Actual latewordmoves suppliedandreturned; lonelyS>=7/8 retained.",
+    "proof_prints": 12,
+    "remaining": "Stripoccupancynotdecided/no feasibilityclaim; c/b/otherfreshreader/outsider alternatives,lateranchor, retainedbasepremisesandphysical/globalassembly remainopen.",
+    "integration": {
+      "review": "ClaudeTailFreshFAfterCReviewV1.md",
+      "verification": "CLAUDE_FRESH_F_AFTER_C_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV40.check_v1.json",
+      "sha256": {
+        "ClaudeTailFreshFAfterCReviewV1.md": "14bcdf9220dc001a8adc134767cb7f5c14ce24308caf9a26aa6ae5bb72b070ac",
+        "CLAUDE_FRESH_F_AFTER_C_VERIFICATION_v1.json": "f87e1abc145835e6d85f6a0a1e03fe677beadfe5b1b06ed13af6205c1172b51d",
+        "IntegratedNativeResultsV40.check_v1.json": "34b584e1810b896145c1835a3f7a68c50c21d4758e715bb3f8309b7f5e83fec5",
+        "ClaudeTailFreshFAfterCDec4CoreV1.check_v1.json": "de9e44e6ebf481d16d6b8fdab463d360805a1ec5d87d8e70bc8b8f275aae2b73",
+        "ClaudeTailFreshFAfterCDec4JoinV1.check_v1.json": "a6be0eed5236198ca2bf07fad0ef61b9f4bd74145fb2d37e60fd202403e75e6f"
+      }
+    }
+  },
+  "RW1-ONE-ACTIVE-ACTUAL-COMPOSE_2026_12_04": {
+    "status": "accepted independently reviewed and integrated",
+    "paid_scope": "Actual one-active K composition under retained raw prefix/base premises: CasesV2 A1/A2/A3 and FOnly outcomes carry all supplied selected edges through exact leaf-bound derivations into actual move chains. COnly reaches lonely, actual outsider, or actual Q->9/8 anchor return with Q<2357/2508. FOnly reaches actual outsider before7/8. Same existential q/K/r and ties preserved; normalized adapter adds no endpoint profile premises.",
+    "new_print_rows": 25,
+    "remaining": "Post9/8 and outsider continuation, other K/J/prefix branches, retained numeric/history assumptions, physical image/rescaling application and universal assembly. Local chain is no global move/time budget; print rows are not types.",
+    "integration": {
+      "review": "ZCodeTailKOneActiveComposeReviewV1.md",
+      "verification": "ZCODE_ONE_ACTIVE_COMPOSE_VERIFICATION_v1.json",
+      "common_import": "IntegratedNativeResultsV41.check_v1.json",
+      "sha256": {
+        "ZCodeTailKOneActiveComposeReviewV1.md": "98930a25755ebce6d476f81aa1037947c35688b90774ba913cb4069e9e0ec7b4",
+        "ZCODE_ONE_ACTIVE_COMPOSE_VERIFICATION_v1.json": "0391184a27037033bbef2e6c88030598b551d9d138fde15df27d9ccf06793c43",
+        "IntegratedNativeResultsV41.check_v1.json": "38e01e03938011d35e7ae6a0275957008994699b6f22e54eee5c1c96179d57ea",
+        "ZCodeTailKOneActiveDec4CasesV2.check_v1.json": "a5ed58cae1f5fd2149eaebaf64993bfc67f5c3a32210b64bb0ed5bd129bf2fad",
+        "ZCodeTailKOneActiveBeyondW1Dec4V1.check_v1.json": "1c27202e0a5f91257329946a721dadec5c29354d2ad73c4cc10f4f428c8d136e",
+        "ZCodeTailKOneActiveComposeDec4V1.check_v1.json": "f92a7a64c484c4570ba4dab2c13300a1d8344199a1bb86893f0a6d94114d8098"
+      }
+    }
+  },
+  "winddown_2026_12_04": {
+    "instruction": "Let started work finish; do not start new processes; comprehensive handover after all reports.",
+    "all_workers_reported": true,
+    "new_jobs_allowed": false,
+    "refill_enabled": false,
+    "handoff": "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt",
+    "manifest": "reports/n8_exhaustive_audit_2026_12_01/WINDDOWN_ARTIFACT_MANIFEST_2026_12_04_v1.json",
+    "pending_statuses": {
+      "TailFSelectedPremiseDischargeDec4V5": {
+        "status": "checked_not_integrated",
+        "source_sha256": "71c65cccac0a876fc8dd2cc137179a1f10f70d7df80ce01986c97e97e54c0843",
+        "check_exit": 0,
+        "axiom_print_count": 3
+      },
+      "Root50BSelectorDec4V6": {
+        "status": "checked_not_integrated",
+        "source_sha256": "b42b913ce64a6295eaf869c01f8960ac0f26f74e21ceb735e838bdb2710dee9c",
+        "check_exit": 0,
+        "axiom_print_count": 4
+      },
+      "TailFSelectedRecaptureAdapterDec4V2": {
+        "status": "failed_not_credited",
+        "source_sha256": "9358c7dff51a7641ba118fbe51f7a57e8e3348237301cd8434bb37b491c2b769",
+        "check_exit": 1,
+        "axiom_print_count": 3
+      },
+      "TailFSelectedFreshFAfterCAdapterDec4V1": {
+        "status": "uncompiled_not_credited",
+        "source_sha256": "d27a52f8208cd1da78ecfbcdad59c15336a1c1257b2155c1ea0f8d5d35db3dfe",
+        "check_exit": null,
+        "axiom_print_count": null
+      },
+      "TailFreshOutsiderYClearMActiveNDec4V3": {
+        "status": "uncompiled_not_credited",
+        "source_sha256": "dfca826f96c6a332d1397db191588ffa80a956a993ad303295f179d6baa38951",
+        "check_exit": null,
+        "axiom_print_count": null
+      },
+      "TailFreshOutsiderYClearMActiveNRawJoinDec4V3": {
+        "status": "uncompiled_not_credited",
+        "source_sha256": "6ebcf461411d42bf6920c7161863193e31003570dce8dd06b9b64f2abb14cf2d",
+        "check_exit": null,
+        "axiom_print_count": null
+      },
+      "ClaudeTailNativeRecaptureMapDec4CoreV1": {
+        "status": "uncompiled_not_credited",
+        "source_sha256": "ed37f3e058132401f0aa1da4ec0cbc8569e6bffe59646b3825ac8f68649407e3",
+        "check_exit": null,
+        "axiom_print_count": null
+      },
+      "ClaudeTailNativeRecaptureMapDec4JoinV1": {
+        "status": "uncompiled_not_credited",
+        "source_sha256": "9dea39ff647570767bec38670cc48d3cf890563edb9c344ea2a41382500bdc29",
+        "check_exit": null,
+        "axiom_print_count": null
+      },
+      "ClaudeTailAfterXFastReturnDec4CoreV1": {
+        "status": "uncompiled_not_credited",
+        "source_sha256": "1eba28f46064fc772e81e8ae3cee5baf2aad192e848d9cde67f04dc3eaaff12f",
+        "check_exit": null,
+        "axiom_print_count": null
+      },
+      "ClaudeTailAfterXFastReturnDec4JoinV1": {
+        "status": "uncompiled_not_credited",
+        "source_sha256": "b842474c96b96adc3c2e188196edb11478eeee1b92e53eb7bc4970f4848165c3",
+        "check_exit": null,
+        "axiom_print_count": null
+      },
+      "ZCodeTailKAnchorAfterDec4V1": {
+        "status": "uncompiled_not_credited",
+        "source_sha256": "ba717b100cbda5b0eab16eb350664de08d52714ba031f013f25e1a8cc5881a6e",
+        "check_exit": null,
+        "axiom_print_count": null
+      },
+      "Root50XActualSelectorDec4V10": {
+        "status": "uncompiled_not_credited",
+        "source_sha256": "6421d16ea495b4f14beed0efbced6e56f0945c46d57dcec48b9504b95f2f20db",
+        "check_exit": null,
+        "axiom_print_count": null
+      },
+      "Root50BPhaseWindowsDec4V10": {
+        "status": "uncompiled_not_credited",
+        "source_sha256": "962a7d91b0d37491a3d6396374dedf558c39c9d44fcd573317086035cbab639c",
+        "check_exit": null,
+        "axiom_print_count": null
+      }
+    },
+    "goal_status": "paused",
+    "applies_to": "Historical Codex proof-goal winddown; retained paused audit/cap49/other-session scope, not this owner-requested lead review/setup.",
+    "superseded_for_new_work_by": "codex_lead",
+    "pending_statuses_superseded_by": "CURRENT_STATE.zcode_root_2026_12_04.resume_queue_status"
+  },
+  "conversation_completeness_review": {
+    "report": "reports/n8_exhaustive_audit_2026_12_01/CONVERSATION_COMPLETENESS_REVIEW_2026_12_04_v1.txt",
+    "evidence": "reports/n8_exhaustive_audit_2026_12_01/CONVERSATION_REVIEW_MESSAGE_EVIDENCE_2026_12_04_v1.json",
+    "math_acceptance_changed": false,
+    "goal_remains_paused": true
+  },
+  "zcode_root_2026_12_04": {
+    "handover": "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt",
+    "owner_instruction_2026_12_04": "Owner wound down the Codex-rooted workflow (near its token limit) and handed control to ZCode root, allocating work to codex, claude and subagents.",
+    "frontier": {
+      "last_integrated_common_import": "IntegratedNativeResultsV47",
+      "goal_complete": false,
+      "G1_G2": "both open globally",
+      "common_import": "IntegratedNativeResultsV47",
+      "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV47.check_v4.json",
+      "verification_record": "lead_coordination_2026_12_04/COMMON47_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
+      "modules": [
+        "GridTop54To56ConsumerV4"
+      ]
+    },
+    "independent_verification_of_handover_on_resumption": {
+      "manifest_hashes": "570 of 570 match",
+      "check_records": "150 modules exit 0 with matching source/output hashes, standard axioms only, no sorryAx; 90 are retained failed versions; Common41 import closure holds 144 report modules",
+      "checked_not_integrated_at_handover": [
+        "TailFSelectedPremiseDischargeDec4V5",
+        "Root50BSelectorDec4V6"
+      ],
+      "other_exit0_not_in_closure": [
+        "ClaudeRoot1X4FreshRollingDec3PhaseV1",
+        "ClaudeRoot1YSlow1Dec4PhaseV1",
+        "H1Caps234AxiomsV1",
+        "ZCodeTailKOneActiveDec4JoinV2"
+      ],
+      "source_changed_after_check": "TailOutsiderDec3V3.lean (edited 2026-12-03 17:02, two minutes after its check); outside the Common41 closure; none of its importers was ever checked; zero dependency-hash drift inside the closure"
+    },
+    "foreign_job_observed": "lean Fresh/M4CertRung2_1_8_9_10_12_13_14.lean running in LonelyRunnerFresh since 2026-12-04 10:14 AEST (another session's pipeline); not touched",
+    "tooling": {
+      "create_workflow_tool": "not available in the ZCode root session; orchestration is direct (background subagents, claude -p, codex exec)",
+      "codex_budget": "weekly window 85 percent used at handover; resets 2026-12-10 17:41 AEST; codex receives bounded tasks only"
+    },
+    "root_serial_checks": {
+      "records": [
+        "ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v1.json (runner v1 mislabels passing modules FAIL through an axiom-set parsing bug; the checker's own .check_v1.json records are authoritative)",
+        "ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v2.json (runner v2, parsing fixed)",
+        "ZCODE_ROOT_CHECK_CODX_ROOT50_V11_w1.json"
+      ],
+      "runner": "zcode_check_modules_2026_12_04_v1.py (generic, serial, one module at a time)"
+    },
+    "resume_queue_status": [
+      {
+        "module": "TailFSelectedPremiseDischargeDec4V5",
+        "status": "checked (handover)",
+        "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE; two MINOR unused-premise notes recorded)",
+        "integration": "accepted scoped result, at the module's recorded premises"
+      },
+      {
+        "module": "Root50BSelectorDec4V6",
+        "status": "checked (handover)",
+        "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE)",
+        "integration": "accepted scoped result, at the module's recorded premises"
+      },
+      {
+        "module": "TailFSelectedRecaptureAdapterDec4V2",
+        "status": "FAILED (retained)",
+        "next": "superseded",
+        "integration": "\u2014"
+      },
+      {
+        "module": "TailFSelectedRecaptureAdapterDec4V3",
+        "status": "root-authored; checked exit 0",
+        "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE; MINOR notes shared with V5)",
+        "integration": "accepted scoped result, at the module's recorded premises"
+      },
+      {
+        "module": "TailFSelectedFreshFAfterCAdapterDec4V1",
+        "status": "never checked",
+        "next": "superseded",
+        "integration": "\u2014"
+      },
+      {
+        "module": "TailFSelectedFreshFAfterCAdapterDec4V2",
+        "status": "root rebase; FAILED (retained)",
+        "next": "superseded",
+        "integration": "\u2014"
+      },
+      {
+        "module": "TailFSelectedFreshFAfterCAdapterDec4V3",
+        "status": "checked exit 0",
+        "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE)",
+        "integration": "accepted scoped result, at the module's recorded premises"
+      },
+      {
+        "module": "TailFreshOutsiderYClearMActiveNDec4V3",
+        "status": "FAILED (retained)",
+        "next": "superseded; its successor is INTEGRATED in IntegratedNativeResultsV44 (review APPROVE-EXACT-SCOPE; notes confirmed by root)",
+        "integration": "accepted scoped result, at the module's recorded premises"
+      },
+      {
+        "module": "TailFreshOutsiderYClearMActiveNDec4V4",
+        "status": "Claude repair; checked exit 0, 6 axiom prints",
+        "next": "INTEGRATED in IntegratedNativeResultsV44 as TailFreshOutsiderYClearMActiveNDec4V4 (review APPROVE-EXACT-SCOPE; notes confirmed by root)",
+        "integration": "accepted scoped result, at the module's recorded premises"
+      },
+      {
+        "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V3",
+        "status": "never checked",
+        "next": "superseded; its successor is INTEGRATED in IntegratedNativeResultsV44 (review APPROVE-EXACT-SCOPE; notes confirmed by root)",
+        "integration": "accepted scoped result, at the module's recorded premises"
+      },
+      {
+        "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V4",
+        "status": "Claude rebase (also rebinds the N-step selector witness); checked exit 0, 3 axiom prints",
+        "next": "INTEGRATED in IntegratedNativeResultsV44 as TailFreshOutsiderYClearMActiveNRawJoinDec4V4 (review APPROVE-EXACT-SCOPE; notes confirmed by root)",
+        "integration": "accepted scoped result, at the module's recorded premises"
+      },
+      {
+        "module": "ClaudeTailNativeRecaptureMapDec4CoreV1",
+        "status": "checked exit 0, 14 axiom prints",
+        "next": "reviewed APPROVE-EXACT-SCOPE (ZCodeReviewNativeRecaptureMap2026_12_04_v1.md)",
+        "integration": "INTEGRATED in IntegratedNativeResultsV43"
+      },
+      {
+        "module": "ClaudeTailNativeRecaptureMapDec4JoinV1",
+        "status": "checked exit 0, 1 axiom print",
+        "next": "reviewed APPROVE-EXACT-SCOPE (ZCodeReviewNativeRecaptureMap2026_12_04_v1.md)",
+        "integration": "INTEGRATED in IntegratedNativeResultsV43"
+      },
+      {
+        "module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+        "status": "checked exit 0, 20 axiom prints",
+        "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE)",
+        "integration": "accepted scoped result, at the module's recorded premises"
+      },
+      {
+        "module": "ClaudeTailAfterXFastReturnDec4JoinV1",
+        "status": "checked exit 0, 1 axiom print",
+        "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE)",
+        "integration": "accepted scoped result, at the module's recorded premises"
+      },
+      {
+        "module": "ZCodeTailKAnchorAfterDec4V1",
+        "status": "FAILED (retained): 328:63, 329:63, 331:62; cause: two obtains left the instant P implicit to delayed linarith holes, binding the in-way facts at 9/8 instead of V1 (V2)",
+        "next": "superseded; its successor is INTEGRATED in IntegratedNativeResultsV44 (review APPROVE-EXACT-SCOPE; notes confirmed by root)",
+        "integration": "accepted scoped result, at the module's recorded premises"
+      },
+      {
+        "module": "ZCodeTailKAnchorAfterDec4V2",
+        "status": "uncompiled worker draft (ZCode subagent) kept in D/zcode_scratch_anchor_2026_12_04; sha256 c39d58fada291aa9b0d9533a2ad00dcb37d410cec7328f659f9b09f5f7509d28; not promoted",
+        "next": "superseded; its successor is INTEGRATED in IntegratedNativeResultsV44 (review APPROVE-EXACT-SCOPE; notes confirmed by root)",
+        "integration": "accepted scoped result, at the module's recorded premises"
+      },
+      {
+        "module": "ZCodeTailKAnchorAfterDec4V3",
+        "status": "root one-line fix on the worker's V2 (ZCodeTailKAnchorAfterDec4V3RootFix.json); checked exit 0, 18 axiom prints, standard axioms only (ZCODE_ROOT_CHECK_ANCHOR_V3_w1.json)",
+        "next": "INTEGRATED in IntegratedNativeResultsV44 as ZCodeTailKAnchorAfterDec4V3 (review APPROVE-EXACT-SCOPE; notes confirmed by root)",
+        "integration": "accepted scoped result, at the module's recorded premises"
+      },
+      {
+        "module": "Root50XActualSelectorDec4V10",
+        "status": "FAILED (retained)",
+        "next": "superseded",
+        "integration": "\u2014"
+      },
+      {
+        "module": "Root50XActualSelectorDec4V11",
+        "status": "codex repair, statements unchanged; checked exit 0",
+        "next": "reviewed APPROVE-EXACT-SCOPE (ZCodeReviewRoot50X11BPhaseV12_2026_12_04_v1.md)",
+        "integration": "INTEGRATED in IntegratedNativeResultsV43"
+      },
+      {
+        "module": "Root50BPhaseWindowsDec4V10",
+        "status": "FAILED (retained)",
+        "next": "superseded",
+        "integration": "\u2014"
+      },
+      {
+        "module": "Root50BPhaseWindowsDec4V11",
+        "status": "codex repair; FAILED (retained): 168:8, 173:7",
+        "next": "superseded",
+        "integration": "\u2014"
+      },
+      {
+        "module": "Root50BPhaseWindowsDec4V12",
+        "status": "codex repair; checked exit 0",
+        "next": "reviewed APPROVE-EXACT-SCOPE (ZCodeReviewRoot50X11BPhaseV12_2026_12_04_v1.md)",
+        "integration": "INTEGRATED in IntegratedNativeResultsV43"
+      }
+    ],
+    "wave_1": {
+      "reviewers (fresh-context ZCode subagents)": [
+        "ZCodeBriefReviewFSelectedGuards2026_12_04_v1.txt \u2014 V5, Adapter V3, consumer V3",
+        "ZCodeBriefReviewRoot50BSelectorV6_2026_12_04_v1.txt \u2014 BSelector V6",
+        "ZCodeBriefReviewNativeRecaptureMap2026_12_04_v1.txt \u2014 NativeMap Core V1 + Join V1",
+        "ZCodeBriefReviewAfterXFastReturn2026_12_04_v1.txt \u2014 AfterX Core V1 + Join V1"
+      ],
+      "repairers": [
+        "claude (fresh CLI session; tools Read, Write, Glob, Grep) \u2014 H1 fresh-y pair V3 -> V4; brief ZCodeBriefClaudeH1FreshYPairRepair2026_12_04_v5.txt; scratch D/claude_scratch_2026_12_04",
+        "codex (gpt-6.1-sol, workspace-write sandbox in its own scratch; session 01a23e88-c762-7341-a94f-8b6eaa126292) \u2014 Root50 X10/BPhaseV10 -> V11, then BPhaseV11 -> V12; scratch D/zcode_scratch_codex_2026_12_04",
+        "ZCode subagent \u2014 AnchorAfter V1 -> V2; brief ZCodeBriefAnchorAfterRepair2026_12_04_v2.txt; scratch D/zcode_scratch_anchor_2026_12_04"
+      ],
+      "worker_contract": "D/ZCodeWorkerContract2026_12_04_v1.txt (rules-auditor: Breaches NONE)",
+      "rules_audits": "every brief carries an adjacent .RULES_AUDIT.txt from the workspace rules-auditor agent; only briefs with Breaches NONE were sent",
+      "immutability_check_after_first_external_return": "WINDDOWN_ARTIFACT_MANIFEST_2026_12_04_v1.json: 570 of 570 files match"
+    },
+    "credit_rule": "A module is credited only after: root serial check exit 0 with standard axioms only and every declaration printed; independent review of correctness AND framework frame bound to the source hash; a checked common import. Worker FINAL means delivered, not accepted.",
+    "wave_1_updates_1100_aest": {
+      "returned": [
+        "codex round 1 (2 min): Root50XActualSelectorDec4V11, Root50BPhaseWindowsDec4V11; X11 passed, BPhaseV11 failed with two new errors",
+        "codex round 2 (1.5 min, resumed session): Root50BPhaseWindowsDec4V12; passed",
+        "Claude (8.5 min, fresh session): TailFreshOutsiderYClearMActiveNDec4V4 and RawJoinDec4V4; both passed at first check",
+        "reviews: Root50BSelectorDec4V6 APPROVE-EXACT-SCOPE (ZCodeReviewRoot50BSelectorV6_2026_12_04_v1.md); AfterX pair APPROVE-EXACT-SCOPE (ZCodeReviewAfterXFastReturn2026_12_04_v1.md)"
+      ],
+      "check_records": [
+        "ZCODE_ROOT_CHECK_CODX_ROOT50_V11_w1.json",
+        "ZCODE_ROOT_CHECK_CODX_ROOT50_BPHASE_V12_w1.json",
+        "ZCODE_ROOT_CHECK_CLAUDE_H1_FRESHY_V4_w1.json"
+      ],
+      "immutability": "manifest re-verified after every external return: 570 of 570 match"
+    },
+    "worker_availability": {
+      "claude": "available again; first audit answer at 13:41 AEST on 2026-12-04; one worker run launched (claude_tail_forcing_v1)",
+      "codex": "available; two runs in flight (codex_tools_v1, codex_canon_v1); earlier run codex_tail_target_v1 completed at 13:20 AEST with rc 0",
+      "zcode_subagents": "available; none running; used for the independent reviews of the packets"
+    },
+    "owed_gates": {
+      "rules_auditor_claude_agent": "OWED: Claude rules-auditor re-check of owner reports v5, v6, v7 and of two substitute-audited briefs. Owner reports v8, v11, v13 audited by the Claude agent; the open item is rule 21 on the run sheet, put to the owner."
+    },
+    "wave_2": {
+      "afterx_case_tree": "ZCode subagent drafting ClaudeTailAfterXFastReturnDec4CasesV1 on ZCodeBriefClaudeAfterXCaseTree2026_12_04_v2.txt (rules-auditor: Breaches NONE before the limit); scratch D/claude_scratch_2026_12_04",
+      "codex_root50_leading_return": "HELD until the Root50 review returns; brief ZCodeBriefCodexRoot50LeadingReturn2026_12_04_v1.txt (rules-auditor: Breaches NONE)",
+      "arw2_classification": "ZCode subagent writing D/ZCodeClosedDomainMechanismClasses2026_12_04_v1.md on ZCodeBriefClosedDomainMechanismClasses2026_12_04_v1.txt (rules-auditor: Breaches NONE)"
+    },
+    "integration_v42": {
+      "common_import": "IntegratedNativeResultsV42",
+      "check": "exit 0, 21 axiom prints, standard axioms only (ZCODE_ROOT_CHECK_COMMON42_w1.json)",
+      "record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V42_VERIFICATION_2026_12_04_v1.json",
+      "modules": [
+        "TailFSelectedPremiseDischargeDec4V5",
+        "Root50BSelectorDec4V6",
+        "TailFSelectedRecaptureAdapterDec4V3",
+        "TailFSelectedFreshFAfterCAdapterDec4V3",
+        "ClaudeTailAfterXFastReturnDec4CoreV1",
+        "ClaudeTailAfterXFastReturnDec4JoinV1"
+      ],
+      "dependency_only": [
+        "ClaudeTailNativeRecaptureMapDec4CoreV1",
+        "ClaudeTailNativeRecaptureMapDec4JoinV1"
+      ],
+      "not_claimed": "no universal arrangement membership, no global budget, no n=8 assembly; G1 and G2 open"
+    },
+    "usage_limit_event_2026_12_04": {
+      "time_aest": "2026-12-04 about 11:20",
+      "event": "ZCode five-hour usage limit reached (error 1308; stated reset 2026-12-04 10:40:06 UTC). Six subagents stopped mid-task: reviews of Root50XActualSelectorDec4V11 + Root50BPhaseWindowsDec4V12, of the H1 fresh-y V4 pair, of the NativeMap pair; the AnchorAfter V2 repair; the closed-domain classification; the AfterX case tree. A fallback rules-audit of owner_report_2026_12_04_v4 also stopped. None had written an output file except the AnchorAfter repairer, whose ZCodeTailKAnchorAfterDec4V2.lean (509 lines) sits in its scratch directory without its record.",
+      "effect_on_mathematics": "none: every check record written before the stop is on disk; IntegratedNativeResultsV42 was checked at about 11:20 before the stop; frozen manifest 570 of 570 intact afterwards",
+      "owner_action": "owner reported at about 12:40 AEST that the limit had been reset and that Claude renews at 13:30 AEST",
+      "resumption_1242_aest": {
+        "resumed_with_context": [
+          "Root50 X11/BPhaseV12 reviewer",
+          "AnchorAfter V2 repairer"
+        ],
+        "queued_paced": [
+          "NativeMap reviewer (resume)",
+          "H1 pair reviewer (resume)",
+          "AfterX case tree (resume)",
+          "closed-domain classification (resume)"
+        ],
+        "pacing": "at most three heavy subagents at a time"
+      },
+      "reviews_completed_before_the_stop": {
+        "Root50BSelectorDec4V6": "APPROVE-EXACT-SCOPE, no findings",
+        "ClaudeTailAfterXFastReturnDec4CoreV1 + JoinV1": "APPROVE-EXACT-SCOPE, no findings",
+        "TailFSelectedPremiseDischargeDec4V5 + RecaptureAdapterDec4V3 + FreshFAfterCAdapterDec4V3": "APPROVE-EXACT-SCOPE, two MINOR unused-premise notes confirmed by root"
+      }
+    },
+    "integration_v43": {
+      "common_import": "IntegratedNativeResultsV43",
+      "check": "exit 0, 31 axiom prints, standard axioms only (ZCODE_ROOT_CHECK_COMMON43_w1.json)",
+      "record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V43_VERIFICATION_2026_12_04_v1.json",
+      "modules": [
+        "Root50XActualSelectorDec4V11",
+        "Root50BPhaseWindowsDec4V12",
+        "ClaudeTailNativeRecaptureMapDec4CoreV1",
+        "ClaudeTailNativeRecaptureMapDec4JoinV1"
+      ]
+    },
+    "owner_instructions_2026_12_04_1257_aest": {
+      "codex": "use it; its tokens are there to be used (no longer one bounded task at a time)",
+      "commits": "commit as we go at reasonable places; supersedes the handover's no-commits constraint. First: aed2a367 on n8-fresh-2026-11 (2390 files, 61 MB, the whole record under reports/n8_exhaustive_audit_2026_12_01/; excluded by .gitignore there: *.olean, audit.sqlite, sixteen data files over 2 MB). Repeatable: zcode_commit_record_2026_12_04_v1.py stages; git commit by root. No push.",
+      "concentration_question": "owner: wave 1 moved the needle little; too thin? concentrate on one item and resolve it before moving on?",
+      "zcode_root_answer": "yes. Wave 1 was queue hygiene: eleven modules kernel-clean, ten credited and integrated (Common42, Common43), no ARW item resolved. The queue itself was spread: thirteen modules, five strands, and the tail strand opens about as many branches as it settles.",
+      "recommendation": "one item: the comparable tail, the family left after the paid separations g6 >= 7g5 and g5 >= 6g4, which is the content of the tail premise TailBelow17 of lonelyRunnerEight_of_band_tail6 (Fresh/BandAssembly6.lean:41). Unit of work changes from one more setter word to the family: first the definition of done from the consumers (target proposition, paid boundary, smallest missing statement), then all drafting capacity on that statement.",
+      "paused": [
+        "Root50 drafting (leading-return corollaries brief held; Root50 is one saved parent inside the 17 to 49 band)",
+        "further tail setter words (AfterX case tree not resumed; no AnchorAfter continuation)",
+        "closed-domain mechanism classification (not resumed)",
+        "band and tranche residue"
+      ],
+      "finish_in_flight_only": [
+        "H1 fresh-y V4 pair review (resumed after the limit)",
+        "ZCodeTailKAnchorAfterDec4V3 review (running)"
+      ],
+      "pending_owner_decision": {
+        "cap49_gate": "run it? It is a certifier run, which the standing constraints hold. Source-level chain in historical commit 1be1611b71bd49c03f52ae66d201e9e6aed44ca4: checkRoots 49 42 = true by native_decide implies OutsideBelow17 for the whole 17 to 49 band. No transcript exists in any tree the audit inspected: unverified, not failed. If it passes, the theorem depends on Lean.ofReduceBool, outside the standard three axioms. ARW v3: such a gate is not a substitute for explaining G1 and G2."
+      },
+      "running_after_this_note": [
+        "codex: definition of done for the comparable tail (brief ZCodeBriefCodexComparableTailTarget2026_12_04_v1.txt; fallback rules-audit in progress)"
+      ],
+      "canonical_consumer_facts_2026_12_04": {
+        "terminal_theorem": "Fresh/BandAssembly6.lean:41 lonelyRunnerEight_of_band_tail6 (hBand : BandCertData6) (hTail : TailBelow17) : LonelyRunnerEight",
+        "premises": "BandCertData6 (Fresh/BandCertDataExt.lean:64), OutsideBelow17 (Fresh/FilterAssembly.lean:1094), TailBelow17 (Fresh/FilterAssembly.lean:1102), CascadeLandsBelow17 (Fresh/FilterSkeleton.lean:193)"
+      }
+    },
+    "current_run_authority": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json",
+    "integration_v44": {
+      "common_import": "IntegratedNativeResultsV44",
+      "verification_record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V44_VERIFICATION_2026_12_04_v1.json",
+      "runner_record": "ZCODE_ROOT_CHECK_COMMON44_w1.json",
+      "modules": [
+        "TailFreshOutsiderYClearMActiveNDec4V4",
+        "TailFreshOutsiderYClearMActiveNRawJoinDec4V4",
+        "ZCodeTailKAnchorAfterDec4V3"
+      ],
+      "exit_code": 0,
+      "axiom_prints": 19
+    },
+    "concentration_item_2026_12_04": {
+      "item": "Comparable tail: the content of TailBelow17 after the paid separations. The one item the owner asked to concentrate on.",
+      "step_1_definition_of_done": {
+        "worker": "codex",
+        "note": "native_mechanism_phase_2026_12_02/zcode_scratch_codex_tail_2026_12_04/ZCodeComparableTailTarget2026_12_04_v1.md",
+        "note_sha256": "e06b3cbace578043559095f38d579376011b03ddc1d073f43fa3a55efea91731",
+        "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
+        "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
+      },
+      "next": "Collect the study at its notification. Send the script and the results to an independent review against the Lean definitions before any of it is relied on. Then the rule-22 triple of the comparable family from what the study shows.",
+      "state": "the pattern step for the comparable family is running under the owner's authorization; everything else waits on the owner",
+      "step_2_displacement_question": {
+        "worker": "claude",
+        "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
+        "state": "delivered, PARTIAL",
+        "result": "reference NOT FOUND; no displacement-form statement supported; the paid handover theorems do not use the comparable conditions"
+      },
+      "step_3_targets_1_2": {
+        "state": "[L] credited at exact scope in IntegratedNativeResultsV45",
+        "owed": "none at this scope: the six inequalities are credited in IntegratedNativeResultsV46 (ZCodeTailAnchorWindowDec4V1)"
+      },
+      "tail_premise_question_2026_12_04": {
+        "verified_statements": "[L] Cascade.lean:430 cascadeFixes_iff_isolation (isolation equals the cascade's fixing, no condition on where); :415 fixed_is_first_isolation (the fix is the first lonely instant); FilterSkeleton.lean:145 InWindow01 (the scaled instant lies in [1,7] or [9,15]); FilterAssembly.lean:1102 TailBelow17, consumed by BandAssembly6.lean:41 lonelyRunnerEight_of_band_tail6.",
+        "root_reading": "[PROVISIONAL: covering] TailBelow17 says every disparity set with a reading above 49 times d_min has a lonely instant in the first two windows. For the comparable family, which has none there by definition, it says the family is empty: stronger than an isolation. ACTUAL_REMAINING_WORK_v3.md line 23 adds no fixed time window as a condition of n=8.",
+        "owed": "[OWED] codex's reading that the separated results conclude a lonely instant at arbitrary time and not a landing in the first two windows, not verified by root. [OWED] whether a comparable arrangement with no clear point in the first two windows is known to exist: the record search is running.",
+        "owner_decision": "which target the tail item has: the canonical premise as it stands (the family must be shown empty), or isolation at arbitrary time (a new terminal theorem in a new file)."
+      },
+      "record_search_2026_12_04": {
+        "file": "native_mechanism_phase_2026_12_02/RECORD_SEARCH_SURVIVOR_EXISTENCE_2026_12_04_v1.md",
+        "state": "delivered; three citations confirmed by root",
+        "consequence": "the record cannot settle whether the comparable family has a member; no saved cascade data reach readings above 51. The pattern step of the owner's method has not been taken for this family."
+      },
+      "rule_22_triple_comparable_family": {
+        "i": "seven conditions on the readings and no clear point in the first two windows [PROVISIONAL: covering]",
+        "ii": "NOT UNDERSTOOD",
+        "iii": "NOT UNDERSTOOD",
+        "artifact": "none in the record searched; it would be a script that executes the cascade, which ACTIVE_WORKFLOW.json:69 forbids"
+      },
+      "study_2026_12_04": {
+        "brief": "native_mechanism_phase_2026_12_02/ZCodeBriefCodexComparableFamilyStudy2026_12_04_v4.txt",
+        "state": "running",
+        "design": [
+          "step 1: the clear set as the closed complement of the seven in-the-way interval families inside [1,7] union [9,15], exact; SavedBandClearPoint fails exactly when it is empty",
+          "step 2: the cascade from 1/8 exactly, with setters and the fixing instant",
+          "step 3: the cascade checks the test: fix iff lonely; the fix equals the smallest clear instant; each step satisfies IsMove",
+          "data sets: A every integer tuple of the family with g4 at most 60; B the cascade on the empty-clear-set tuples, the 200 smallest clear lengths, every 997th; C the same with half-integer readings",
+          "pruning by witness only"
+        ]
+      }
+    },
+    "owner_steering_2026_12_04_after_1318_aest": {
+      "when": "2026-12-04, after 13:18 AEST, root session; exact time not recorded",
+      "verbatim": "I can see you considering a stationary runner and thinking about prior proofs, you are going to corrupt things referencing other proofs known not to extend to 8 runnders",
+      "root_reading": "no stationary runner in any form (a normalized reading of 1 is a disparity); no proof from fewer runners cited or used. Written as contract v2 rules 9 and 13; the reading is the root's and open to correction.",
+      "test_before_common44": "lexical marker search over the 163-file closure: 5 hits, all the prohibition or the reader-1 clarification; 0 for fewer-runner, historical lower-order and literature markers",
+      "scope_open": "whether lower-order reductions are out even inside the separated regimes; asked once"
+    },
+    "worker_contract": {
+      "current": "native_mechanism_phase_2026_12_02/ZCodeWorkerContract2026_12_04_v2.txt",
+      "current_sha256": "adb9dbba5ac7977ef45521aaa874b68eaa4d66e0809447219fa16629c98f6e6b",
+      "superseded": "ZCodeWorkerContract2026_12_04_v1.txt (rules 8 and 11 were wrong; see v2 header)"
+    },
+    "structural_workflow_audit_adoption_2026_12_04": {
+      "source": "WORKFLOW_STRUCTURAL_AUDIT_2026_12_04_v1.txt (Codex, 2026-12-04 11:24 AEST; root-authored, not independently reviewed)",
+      "W01": "adopted: ZCODE_CURRENT_RUN.json is the authority, published by the generation-checked updater v2; the paused, wait and Common41 fields are reconciled in this publication; zcode_consistency_check_2026_12_04_v1.py added",
+      "W02": "adopted: contract v2, rules 8 and 11",
+      "W03": "adopted: build, correctness review, frame review and integration recorded separately from Common44. The case it cites ended with the NativeMap review and Common43.",
+      "W04": "partly: generation check and byte snapshots adopted; no compiler lock while there is one controller; revisit at a transfer",
+      "W05": "adopted, owed: verdict evaluator with offline fixtures",
+      "W06": "adopted through W01: the suspended queue is emptied with a per-module disposition; three task rows updated",
+      "W07": "practised since the two usage limits; recorded here formally",
+      "W08": "adopted: each packet names the antecedent it discharges",
+      "W09": "adopted: ZCODE_CURRENT_RUN_SHEET.md is generated from the record",
+      "W10": "practised; gates carry an explicit available, provisional or owed status",
+      "limit": "coordination only; adopting all ten does not move the mathematics"
+    },
+    "publication_notes_2026_12_04": [
+      "generation 1 (updater v2, tag common44_w01): ledgers reconciled to Common44. One misspelled top-level key `windown_2026_12_04` was created and the real wind-down block left unscoped. Caught by the consistency check on its first run.",
+      "generation 2 (tag refusal_fixture): an erroneous publication by the root. A fragment meant as a refusal test was run against the live record. It was not a refusal case (the misspelled key already existed), so it replaced that key's value with an empty object and re-published the run record. Prior bytes: CURRENT_STATE_BEFORE_ZCODE_refusal_fixture_2026_12_04.json and ZCODE_CURRENT_RUN_BEFORE_ZCODE_refusal_fixture_2026_12_04.json. No accepted artifact was touched.",
+      "generation 3 (updater v3, tag common44_w01_fix): the misspelled key dropped, the wind-down block scoped. A corrective fragment built from generation 1 was refused by the generation check while the live record stood at generation 2."
+    ],
+    "publication_notes_2026_12_04_addendum": [
+      "generation 13 (tag family_study): owner authorization 'Do it' recorded; the comparable-family exact study launched."
+    ],
+    "commits_2026_12_04": [
+      "aed2a367",
+      "7c6bcf52",
+      "d92b8f75",
+      "a7370540",
+      "247e41ba",
+      "e1e5285c"
+    ],
+    "integration_v45": {
+      "common_import": "IntegratedNativeResultsV45",
+      "verification_record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V45_VERIFICATION_2026_12_04_v1.json",
+      "runner_record": "ZCODE_ROOT_CHECK_COMMON45_w1.json",
+      "modules": [
+        "ZCodeTailCanonicalHandoversDec4V4"
+      ],
+      "exit_code": 0,
+      "axiom_prints": 2
+    },
+    "integration_v46": {
+      "common_import": "IntegratedNativeResultsV46",
+      "verification_record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V46_VERIFICATION_2026_12_04_v1.json",
+      "runner_record": "ZCODE_ROOT_CHECK_COMMON46_w1.json",
+      "modules": [
+        "ZCodeTailAnchorWindowDec4V1"
+      ],
+      "exit_code": 0,
+      "axiom_prints": 1
+    },
+    "adopted_tooling": {
+      "record": "ZCODE_TOOLING_ADOPTION_2026_12_04_v1.json",
+      "scripts": [
+        "zcode_verdict_eval_2026_12_04_v3.py",
+        "manifest_builder_2026_12_04_v5.py",
+        "zcode_preflight_lint_2026_12_04_v1.py"
+      ],
+      "verdict_of_record": "zcode_verdict_eval_2026_12_04_v3.py over the canonical checker's output, with a manifest from manifest_builder_2026_12_04_v5.py"
+    },
+    "owner_instructions_commits_2026_12_04_evening": "owner message, 2026-12-04 (evening): \"I don't think you need my input for a commit\". Standing instruction, in the root's reading: the root commits the record whenever it judges fit, without asking and without a per-commit request; this line is the request that RULES_n8_v5 rule 16 refers to. Pushing is not covered and stays unasked-for.",
+    "scope_note": "Historical ZCode controller receipts; accepted frontier remains V46. Current lead/goal/queue are in ZCODE_CURRENT_RUN.json.",
+    "integration_v47": {
+      "common_import": "IntegratedNativeResultsV47",
+      "verification_record": "lead_coordination_2026_12_04/COMMON47_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
+      "runner_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV47.check_v4.json",
+      "modules": [
+        "GridTop54To56ConsumerV4"
+      ],
+      "exit_code": 0,
+      "axiom_prints": 9,
+      "acceptance": "lead_coordination_2026_12_04/COMMON47_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
+      "exact_case_acceptance": "lead_coordination_2026_12_04/GRID54_CONTINUOUS_CASE_ACCEPTANCE_v1.json",
+      "universal_tail_complete": false,
+      "global_n8_complete": false,
+      "four_item_programme_complete": false
+    }
+  },
+  "historical_runs": {
+    "codex_goal_winddown_2026_12_04": {
+      "controller": "codex_root",
+      "state": "paused; wound down 2026-12-04",
+      "active_workflow": {
+        "ledger": "reports/n8_exhaustive_audit_2026_12_01/ACTIVE_WORKFLOW.json",
+        "mode": "active_chat",
+        "controller": "root",
+        "status": "drained_no_refill_user_requested_pause",
+        "protocol": "Research\u2192independentreview\u2192rootserialcheck\u2192integration\u2192individualrefill; unknowns remainexplicit; no schedule",
+        "active_tasks": [],
+        "continuation": "Disabled by owner wind-down instruction; no automatic slot refill until owner resumes.",
+        "goal_draft": "reports/n8_exhaustive_audit_2026_12_01/CASCADE_GOAL_DRAFT_v2.txt",
+        "framework_anchor": "reports/n8_exhaustive_audit_2026_12_01/OWNER_FRAMEWORK_ANCHOR_v1.txt",
+        "drift_control": "Mandatory per-task and post-compaction native-cascade frame gate with independent review; no imported density/global coverage/caps as proof shape.",
+        "goal_status": "paused",
+        "latest_handoff": "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt"
+      },
+      "suspended_resume_queue": [
+        "TailFSelectedPremiseDischargeDec4V5",
+        "Root50BSelectorDec4V6",
+        "TailFSelectedRecaptureAdapterDec4V2",
+        "TailFSelectedFreshFAfterCAdapterDec4V1",
+        "TailFreshOutsiderYClearMActiveNDec4V3",
+        "TailFreshOutsiderYClearMActiveNRawJoinDec4V3",
+        "ClaudeTailNativeRecaptureMapDec4CoreV1",
+        "ClaudeTailNativeRecaptureMapDec4JoinV1",
+        "ClaudeTailAfterXFastReturnDec4CoreV1",
+        "ClaudeTailAfterXFastReturnDec4JoinV1",
+        "ZCodeTailKAnchorAfterDec4V1",
+        "Root50XActualSelectorDec4V10",
+        "Root50BPhaseWindowsDec4V10"
+      ],
+      "disposition": {
+        "TailFSelectedPremiseDischargeDec4V5": "Common42",
+        "Root50BSelectorDec4V6": "Common42",
+        "TailFSelectedRecaptureAdapterDec4V2": "failed; superseded by V3, in Common42",
+        "TailFSelectedFreshFAfterCAdapterDec4V1": "superseded by V3, in Common42",
+        "TailFreshOutsiderYClearMActiveNDec4V3": "failed; superseded by V4, in Common44",
+        "TailFreshOutsiderYClearMActiveNRawJoinDec4V3": "failed; superseded by V4, in Common44",
+        "ClaudeTailNativeRecaptureMapDec4CoreV1": "Common43",
+        "ClaudeTailNativeRecaptureMapDec4JoinV1": "Common43",
+        "ClaudeTailAfterXFastReturnDec4CoreV1": "Common42",
+        "ClaudeTailAfterXFastReturnDec4JoinV1": "Common42",
+        "ZCodeTailKAnchorAfterDec4V1": "failed; superseded by V3, in Common44",
+        "Root50XActualSelectorDec4V10": "failed; superseded by V11, in Common43",
+        "Root50BPhaseWindowsDec4V10": "failed; superseded by V12, in Common43"
+      },
+      "resume_sequence": [
+        "WAIT for owner resumption; no new process or slot refill.",
+        "Read comprehensive handover v13 and full guarded frame/rules/ARW/current state.",
+        "Inspect actual runtimes to avoid duplicate jobs.",
+        "Follow suspended dependency-aware queue and acceptance gates in handover."
+      ],
+      "external_worker_poll_policy": "Suspended during wind-down. On explicit resume, inspect external FINAL/runtime at each compiler completion before starting another module; freeze and refill individually only while authorized active."
+    },
+    "zcode_lead_2026_12_04": {
+      "controller": "zcode_root",
+      "epoch": "zcode_root_2026_12_04",
+      "summary_commit": "bdd623dc",
+      "frontier": "IntegratedNativeResultsV46",
+      "snapshot": "ZCODE_CURRENT_RUN_BEFORE_ZCODE_codex_lead_handoff_2026_12_04.json",
+      "note": "Owner requests Codex lead now; no old-root live acknowledgement claimed."
+    }
+  },
+  "current_run_authority": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json"
+}

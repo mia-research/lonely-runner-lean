@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-04T12:56:00.850733+00:00",
+  "updated_at_utc": "2026-12-04T14:09:53.544028+00:00",
   "objective": "Prove n=8 via the owner\u2019s AP/grid forced-displacement framework: G1 explain the actual cascade and G2 exhaustive finite mechanisms modulo d_min,d_max,scale, followed by unconditional physical per-subject Lean assembly. Tail-first is priority within this goal, not a replacement for it.",
   "post_compaction_review_2026_12_02": {
     "read_in_full": [
@@ -22,7 +22,7 @@
     "rules_review": "/root/h1_handover_mechanism approved the synthesis with scoped h1 and 25\u201329 wording.",
     "historical_status_boundaries_at_review": "Latest h1 v2 is an exact scoped landing derivation, not Lean acceptance or universal closure. The 25\u201329 parent report is partial; its claimed terminal tied-setter branch was flagged for an infeasibility correction. Existing audit jobs continue."
   },
-  "status": "active_codex_lead_common47_integrated",
+  "status": "active_codex_lead_common48_integrated",
   "native_mechanism_phase": {
     "client_date": "2026-12-02",
     "directory": "native_mechanism_phase_2026_12_02",
@@ -189,8 +189,15 @@
       "2": "Whole closed Root2Domain native CascadeFixes plus explicit physical normalization/rescaling and all7 saved residual cells; Common35 verified, universal membership remains separate.",
       "1": "Whole closed Root1Domain plus all6 saved residual cells and explicit physical consumer; Commons26-28. Universal membership remains separate."
     },
-    "current_common_import": "IntegratedNativeResultsV47.check_v4.json",
-    "live_state_authority": "ZCODE_CURRENT_RUN.json. The other fields of this object are the Codex-rooted controller's record at wind-down."
+    "current_common_import": "IntegratedNativeResultsV48.check_v4.json",
+    "live_state_authority": "ZCODE_CURRENT_RUN.json. The other fields of this object are the Codex-rooted controller's record at wind-down.",
+    "current_tail_frontier": {
+      "common_acceptance": "lead_coordination_2026_12_04/COMMON48_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
+      "bridge_acceptance": "lead_coordination_2026_12_04/ANCHOR_CROSSING_BRIDGE_ACCEPTANCE_v1.json",
+      "guard_disposition": "lead_coordination_2026_12_04/COMPARABLE_GUARD_FORCING_ROOT_DISPOSITION_v1.json",
+      "status": "Bridge accepted at normalized scope; full-family lonely-witness conclusion remains open; bounded post-crossing/actual-seven-guards analysis active.",
+      "items2_4": "Remain open and unchanged."
+    }
   },
   "controlling_scope": [
     "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/GOAL_AND_PROCESS_v3.txt",
@@ -199,15 +206,15 @@
     "ACTUAL_REMAINING_WORK_v3.md/v4 plus V46 overlays",
     "ZCODE_CURRENT_RUN.json"
   ],
-  "latest_checkpoint": "ACTUAL_REMAINING_WORK_v4.md",
+  "latest_checkpoint": "lead_coordination_2026_12_04/COMMON48_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
   "baseline_source_inventory": "inventory_summary.json",
   "work_ledger": "audit.sqlite:workitems",
   "verification": "batch13_verification_v1.json",
   "active_audit_compiler_sessions": [],
   "other_session_processes": "Observed cap51/proof jobs untouched; live state must be rechecked before any later mutation.",
   "next": [
-    "Independently accept verifier scope, collect ZCode actual pattern/exception artifact, and derive the next native displacement question; preserve items2-4 and all paid work.",
-    "After tail progress retain ARW2residual mechanism matching,ARW3chosenjoins,ARW4fullassembly; do not treat tail as entire programme."
+    "Continue the active bounded post-crossing/actual-seven-guards analysis on the exact whole family; separate numerical-envelope patterns from proved noBand/survivor implications. Seek an arbitrary-time lonely witness or a concrete logical obstruction. A witness directly on the same-ds auxiliary Y orbit is sufficient; no selector transfer to original X is required. No prefix-extension series.",
+    "Preserve ARW items2-4: residual-domain mechanism matching, chosen consumer/domain/physical joins, and full n8 assembly remain open."
   ],
   "full_audit_complete": false,
   "batch2_targets": "batch2_replay_targets_v1.json",
@@ -1222,14 +1229,14 @@
     "handover": "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt",
     "owner_instruction_2026_12_04": "Owner wound down the Codex-rooted workflow (near its token limit) and handed control to ZCode root, allocating work to codex, claude and subagents.",
     "frontier": {
-      "last_integrated_common_import": "IntegratedNativeResultsV47",
+      "last_integrated_common_import": "IntegratedNativeResultsV48",
       "goal_complete": false,
       "G1_G2": "both open globally",
-      "common_import": "IntegratedNativeResultsV47",
-      "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV47.check_v4.json",
-      "verification_record": "lead_coordination_2026_12_04/COMMON47_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
+      "common_import": "IntegratedNativeResultsV48",
+      "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV48.check_v4.json",
+      "verification_record": "lead_coordination_2026_12_04/COMMON48_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
       "modules": [
-        "GridTop54To56ConsumerV4"
+        "ComparableTailAnchorCrossingV4"
       ]
     },
     "independent_verification_of_handover_on_resumption": {
