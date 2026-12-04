@@ -1,0 +1,7 @@
+Rules: 1,5,8,13,16,17,18.
+
+Staged, not compiler-checked. `TailPhysicalNormalizationV1.lean` uses only Mathlib and checked `Fresh.Framework`, `Fresh.Cascade`, `Fresh.Localisation`; the sort/image idea is copied as proof text from recovered `Fresh/GlobalTailAssembly.lean:26-49`. No historical import, classic tail dispatcher, cap49 gate, or lower-order theorem is used.
+
+Claimed scope: from any actual positive injective 8-speed arrangement, subject k, and actual `IsDmin v k m`, produce `m>0` and `g : Fin 7 → ℝ` with `g 0=1`, `Monotone g` (ties retained), and `univ.image g = disparitySet(v,k).image (d ↦ d/m)`. The optional existential wrapper chooses m with checked `Cascade.exists_dmin`. The report source explicitly prints axioms for each declared theorem.
+
+This only constructs the actual physical-to-normalized image representative. It does not show any seven residual numeric guards or noBand membership, produce an arbitrary-time LonelyAt witness, prove tail displacement, or assemble full n=8. Root owns the sole compiler check; this candidate is not yet accepted.

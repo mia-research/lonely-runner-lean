@@ -1,0 +1,41 @@
+Rules: 1, 7, 8, 9, 13, 17, 18, 22.
+
+# Bounded Opus attempt — curator receipt/review v2
+
+## Process receipt
+
+One Claude Opus consultation was run with `-p --model opus --effort high --tools '' --no-session-persistence --output-format text --restricted --strict-mcp-config --mcp-config /tmp/claude-empty-mcp-n8.json`. The process exited 0. Live CLI exec session handle while running: 77302. No follow-up consultation, tool/model action, Lean/LSP/compiler, population, cascade run, commit, or publication was performed.
+
+Frozen prompt: `COMPARABLE_GUARD_FORCING_OPUS_BRIEF_v2.txt`, SHA-256 `41780020e098dc6d08e819c243070343464797d3e718ac10bf720ba79ca4bb3c`.
+Raw output: `COMPARABLE_GUARD_FORCING_OPUS_BRIEF_v2.raw.txt`, SHA-256 `ec547749e054d33c7f7426ea9bd2955307b02912dfd202e83b100b503b584d8c`.
+
+The brief contains the complete rules file, exact named guard conditions, full V4 crossing and Common48 recapture Core/Join source, matching checked receipts/integration status, the relevant shifted-window declaration, accepted repeated-first Y application, Q80/E3 bounded evidence, and the root disposition of the earlier covering route. Q80/E3 are bounded mechanism examples only.
+
+## Result grade
+
+**No full-family witness or full-domain emptiness was produced.** The consultation reports “not found,” does not assert logical nonimplication, and claims no checking or promotion. Its repeated-first Y branch setup is broadly useful, but its proposed failed implication at the next selector is not accepted as the current frontier because a local clearance argument found by the root handles the stated case (c).
+
+## Source checks and corrections
+
+The response is right that the paid slow-entry instantiation at V2 uses `(q,s,T,U,V)=(v1,v2,9/8,V1,V2)`. The repeated-first branch gives `3*v2<v1`, v2 clear at 9/8, v1 active at 9/8, `V1=nextOpening v1 (9/8)`, v2 active at V1, and the actual selected move V1→V2. The paid lemma gives the exact local recapture and selector alternative. NoBand excludes loneliness at V2. Source basis: `ZCodeTailKAnchorAfterDec4V3.lean:304–402`, `ClaudeTailNativeRecaptureMapDec4CoreV1.lean:98–132`; Common48 records their accepted hashes.
+
+The consultation’s case (b) statement “this case includes w=v2” is false. In the repeated-first branch, v2=s opens at A=V2 and is clear there. Since q=v1 is active at A and opens A→B=V3, its actual opening gap is `<1/4`; `3s<q` therefore gives `s(B−A)<1/12`. `clear_after_phase` from s’s own opening at A then shows s clear at B, so it cannot be selected as w at B. The source helper `clear_after_phase` is in the accepted recapture Core source, lines 80–85.
+
+The consultation defines case (c) by w clear at A=V2, w selected at B=V3, and q=v1<3w. The root’s source-level correction shows that this case does not create an unhandled three-reader clearance: q opens A→B, so `q(B−A)<1/4`; w opens B→C=V4, so `w(C−B)<1/4`; q<3w gives `q(C−B)<3/4`, hence q is clear at C from its own opening at B. Also s=v2 opens at A, and `3s<q` with the first gap gives `s(B−A)<1/12`; since s<q/3<w, the second gap gives `s(C−B)<1/4`; so `s(C−A)<1/3`, and s is clear at C from its own opening at A. w is clear at C at its own opening. These are direct applications of `opening_gap` / `clear_after_phase` and exact inequalities, with ties in the next active maximum retained.
+
+This correction does **not** prove the consultation’s implication (I), “case (c) does not occur”; it shows only that case (c) need not be excluded to obtain the local three-reader clearance at C. It does not close the tail. If C≤15/8, noBand excludes loneliness at C, and any actual next selector must be outside `{q,s,w}`; the anchor is clear throughout that closed window. If C>15/8, then C<B+1/(4w)≤B+1/4<17/8 because w≥1. Hence C∈(15/8,17/8), where the anchor is active and forces an actual next move whose opening is at least 17/8. This gives a further exact local continuation, not loneliness or a full-tail closure. Independent reviewer validation of the root correction is pending at the time of this receipt.
+
+Two additional overclaims in the raw answer are not accepted:
+
+- Its `rho<3` discussion treats the fact that the named guard constants exceed 3 as excluding use of `retained_through_step`. That does not follow: a pointwise order such as s≤q can support ρ=1 when available. The retention theorem still needs its actual cumulative travel bound `g+ρ/4≤3/4`, which is not supplied merely by listing family guards.
+- The `<1/68` and `<1/204` step bounds use `g5>17` or `g6>51` as though the selected setter were g5 or g6. The theorem’s selectors are existential members of the image; no such index identity is known from the cited statements. Do not use those as bounds on the actual next move.
+
+The statement “no paid law covers (c)” is too broad. What the response shows is that its two attempted pointwise instantiations do not directly supply a conclusion from the case-(c) hypotheses. It does not audit every one of Common48’s 168 checked dependencies and does not establish nonimplication. The exact `returned_second_excludes_first` source is `TailThirdHandoverV2.lean:46–73`; its checked record has source SHA-256 `11381f148dde5ad936d970ff148219e7ec03e8289562fc1b0ebe6544aa0cab2e`, exit 0, and standard three axioms. The exact `isMove_self_iff` source is `Fresh/Cascade.lean:225–234`, whose source SHA-256 is `12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f`, present as the Common48 canonical dependency. In the repeated-first case, `returned_second_excludes_first` does apply at A with first q and second w when w is active at both A and B and q is the actual A→B setter; case (c), by definition, instead has w clear at A.
+
+The raw’s equivalence between an arbitrary lonely point and the same-ds Y orbit reaching a fixed/ lonely state is at most a route diagnostic. It must not replace the owner’s arbitrary-time witness goal or be stated as a new required interface. The finite-opening step is tagged `[PROVISIONAL: counting tool]`; its use is only to show this equivalence from a supplied lonely point, not to prove existence or introduce a move cap.
+
+Q80 `(1,3,4,5,7,18,80)` and E3 `(1,4,5,6,7,26,136)` illustrate selected first-window recapture/entry patterns only. Both examples fail noBand (their cited trace lands are clear), and neither is an example on the Y orbit or in the guarded residual family. They therefore cannot establish occurrence of the case-(c) branch in the target domain, nor refute its witness implication. Their rule-22 role here is bounded mechanism contrast only: a feature and its actual forced setter in that recorded example, same native maximum-opening rule, different terminal mechanism instance.
+
+## Outstanding status
+
+The attempt gives no full-domain arbitrary-time witness, no valid full-domain emptiness proof, and no physical join. Root’s local correction improves the actual post-V3 clearance analysis; it is not a proof of tail completion. Full arbitrary-time loneliness remains the owner-level obligation. No theorem promotion or canonical-data/ledger change was made.

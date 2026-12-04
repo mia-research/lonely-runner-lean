@@ -1,0 +1,21 @@
+{
+  "status": "accepted_scoped_common_import",
+  "frontier": "IntegratedNativeResultsV49",
+  "previous_frontier": "IntegratedNativeResultsV48",
+  "source_sha256": "1670bc089f360cabcd0d4c30cfcb6bb748f97adfb3fb652050a4271f2beb16c0",
+  "output_sha256": "19fbb327cf7d0bdef3544ba5547064a79fdf98f1e030d86b96f2ebbc8b0b59c0",
+  "check_record": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/IntegratedNativeResultsV49.check_v4.json",
+  "check_record_sha256": "5ebc6490f174da3f59fa89104ac04f12dba3c500720609de92cceb12835acac4",
+  "verdict": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/IntegratedNativeResultsV49.verdict_v1.json",
+  "verdict_sha256": "ac6b488f7c6ab24f5d5489a38862c7b54e7229b819d5f7aa7710dd8133c092b1",
+  "common_import_prints": 3,
+  "checked_report_dependencies": 170,
+  "checked_canonical_dependencies": 4,
+  "new_math_acceptance": "lead_coordination_2026_12_04/TAIL_PHYSICAL_NORMALIZATION_ACCEPTANCE_v1.json",
+  "new_math_scope": "Full-domain construction of actual positive dmin and tie-retaining sorted seven-opponent normalized tuple, pin1 and exact physical disparity image. Not residual membership/witness.",
+  "retained_paid_results": "V48 recursively imported; source/output/dependency hashes revalidated. No prior paid theorem narrowed/replaced.",
+  "canonical_audit_manifest_unchanged": true,
+  "universal_tail_complete": false,
+  "global_n8_complete": false,
+  "four_item_programme_complete": false
+}

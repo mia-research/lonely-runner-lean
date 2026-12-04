@@ -1,0 +1,39 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 7.425820792035665,
+  "source_sha256": "ddd315ec8d7935141c34e39141e389bec2792bf6286b9a2cedfe9034560c95f0",
+  "output_sha256": "fd48f494a1f3e6d16daee95bcb56a1bee1cd446a0ad2fb039f704bd69310ea3d",
+  "log_sha256": "1530363ec8b1409e6646d00710bf8994aeecd015f2ac900fd47255f5e98bc6e1",
+  "axiom_rows": [
+    [
+      "N8Review.TailPhysicalNormalizationV2.dmin_pos",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.TailPhysicalNormalizationV2.normalized_representative",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "N8Review.TailPhysicalNormalizationV2.exists_normalized_representative",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ]
+  ],
+  "canonical_dependencies": {
+    "Fresh.Framework": {
+      "source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "output_sha256": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf"
+    },
+    "Fresh.Cascade": {
+      "source_sha256": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+      "output_sha256": "465b6a9f2bfe3afee9aaa999eec51357b3c279b8b43eeea0daf6419640100435"
+    },
+    "Fresh.Localisation": {
+      "source_sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "output_sha256": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0"
+    }
+  },
+  "report_dependencies": {},
+  "compiler_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+  "canonical_manifest_unchanged": true,
+  "trust_boundary": "Checked local sources/output hashes; external pinned package/toolchain artifacts trusted."
+}

@@ -1,0 +1,35 @@
+# Independent review of the bounded guard-forcing response
+
+Raw response SHA-256: `ec547749e054d33c7f7426ea9bd2955307b02912dfd202e83b100b503b584d8c`.
+The response found no full-family witness or full-domain emptiness; that remains the correct global status. This review checks its specific local split and evidence only. No Lean, new cascade, or population was run.
+
+## Material correction to its failed derivation
+
+The response's proposed gap (I), that a fresh setter `w` at `V3` cannot satisfy `¬InWay w V2` and `v1<3w`, is an unnecessary and incorrectly diagnosed intermediate. In that case (`q=v1`, `s=v2`, `A=V2`, `B=V3`, `C=V4`), the paid retention route applies to the entire `q≤3w` side, including the response's case (c). This does not exclude case (c); it gives clearance of the prior readers at C.
+
+Let `w` be any actual maximum setter at B, retaining ties. The repeated-first data give `3s<q`, s's own-opening phase `s*A=k+1/8` and `InWay q A`; the step A→B is q's own opening, and B→C is w's own opening. Thus the checked own-opening bound gives `q*(B−A)<1/4` and `w*(C−B)<1/4` (`ZCodeTailKOneActiveDec4CoreV2.lean:20–32`). If `q≤3w`, then
+
+- `q*(C−B)≤3w*(C−B)<3/4`, so q is clear at C by `Fresh.Localisation.clear_of_window` (line 91), applied from q's own phase at B;
+- `s<w` follows from `3s<q≤3w`, and `s*(B−A)<1/12`; hence `s*(C−B)<1/4` and `s*(C−A)<1/3`. The exact paid `retained_through_step` applies with slow reader s, fast setter w, phase A, intermediate V=B, endpoint W=C, `ρ=s/w`, and `g=s*(B−A)`. Its hypotheses are `s≤ρw` (equality), `s*(B−A)≤g` (equality), `InWay w B`, `C=nextOpening w B`, and `g+ρ/4<1/12+1/4=1/3≤3/4`; conclusion: s is clear at C (CoreV1 lines 134–143).
+- w is clear at C by its own opening (`not_inWay_at_nextOpening`).
+
+All bounds are strict where needed; the endpoint clear-window lemma is closed. Equality `q=3w` belongs to this retention case. Thus the alleged case (c) is not a reason to prove (I) or exclude a selector. For the response's case (b), `w=s` is actually impossible: since q sets A→B and `q>3s`, `s*(B−A)<1/12<3/4`; from s's own phase at A, `clear_of_window` makes s clear at B, so it cannot be the active setter there.
+
+On the other side, if `3w<q` and w were active at A, the exact `returned_second_excludes_first` hypotheses hold with b=q, c=w, T=A: q is active and selected A→B, while w is active both A and B. Its conclusion `3q<w` contradicts `q>3w` for positive w (TailThirdHandoverV2.lean:46–51). Hence w is clear at A, and `slow_entry_after_fast_step` does apply with q=q, s=w, T=A, U=B, V=C. It yields a lonely-at-C-or-next-selector alternative and its conditional ratio/phase facts (NativeRecaptureMap CoreV1:98–109). That still does not close the future branch.
+
+For both cases, `C<17/8`: `V3<15/8`, `w≥1`, and its own opening gap gives `C−V3<1/(4w)≤1/4`. If C≤15/8, noBand excludes loneliness and, in the retention case, anchor 1 and q,s,w are clear, so a next setter must be outside those readings. If C>15/8, anchor 1 is active throughout `(15/8,17/8)` and forces an actual next step (with opening at least 17/8); noBand itself does not apply there. Therefore the corrected local frontier is continuation beyond C using the actual branch and guards, not proving the response's implication (I). No fixed iteration cap or blanket setter/index identification follows.
+
+The response's claim that “no paid law covers (c)” is too broad. The cited slow-entry law does not fit case (c)'s q/w ratio, but the paid retention law does cover q,s,w as above. Claims about the universe of 168 or logical nonimplication are unsupported; a safe statement is that this response did not find a full continuation proof in the cited material. The coordinate guards do not identify existential setters `q,w` with `g5,g6`, so bounds such as 1/68 or 1/204 apply only after such an identification. “Every guard constant exceeds 3” is not a general exclusion of the retention premise: case q≤3w satisfies the retention estimates directly, without invoking those constants.
+
+## Checked bounded example accounting
+
+The cited examples are accurately recognized as outside the noBand residual because each has a band clear point.
+
+- Q80 `(1,3,4,5,7,18,80)`: existing edge table has `R=81/80` active `{7}` with phase `567/640` and unique step to `9/7`; 18 is clear at `81/80` (phase `729/320`). At `9/7`, 18 alone is active and sets `25/18` (Q80_NATIVE_MECHANISM_v4 lines 15–19). The fixed endpoint is `R=289/80`; all phases are clear, including q phase `289/8` and d=18 phase `2601/320` (lines 37–39). Since `289/80∈[1,7]`, this is a `SavedBandClearPoint`, so it is not an in-domain counterexample. Its first-window local entrant motif is not the full repeated-first Y hypothesis (in particular the prior `3s<q` datum is not supplied by that trace).
+- E3 `(1,4,5,6,7,26,136)`: at `137/136`, the unique setter is 7 (phase `959/1088`) and d=6 is clear (phase `411/544`); at `9/7`, d=6 is the unique setter, opening to `3/2` (E3_P26_Q136_NATIVE_MECHANISM_v3 lines 15–24). At fixed `5/2` all listed phases are clear, with d=6 and d=26 exactly on clear boundaries (lines 26–28). Since `5/2∈[1,7]`, noBand fails. This is likewise a numerical illustration, not a residual-family exception.
+
+## Y fixed-point characterization
+
+The response's conditional equivalence “some positive lonely T iff the same-ds Y orbit eventually reaches a lonely fixed state” is mathematically supported as a characterization, not as a replacement owner goal. The reverse direction is immediate. Forward, noBand plus the pre-9/8 exclusion gives T>15/8; V4 `step_monotone` keeps every Y state ≤T when T is fixed, and V4's bounded-opening lemma puts its actual states into a finite set up to T. If every Y state were nonlonely, actual moves would be strictly increasing; the tagged finite-counting argument contradicts this. This proves no eventual-fixedness or arbitrary-time witness absent an initial T, and must not be promoted to a separate termination objective or interface.
+
+**Grade:** the response correctly reports no full witness found, but its chosen gap (I) is not viable because one side is already handled by retention and the other by the paid slow-entry split. The new exact math question is how the actual post-C branches (including anchor-active C>15/8 and tied maxima) combine with the seven guards/noBand to force some arbitrary-time lonely state, or another valid full-family mechanism. Full S_iso, physical join, and tail completion remain open. No theorem promotion.

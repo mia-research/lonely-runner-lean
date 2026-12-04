@@ -13,17 +13,17 @@
     "Subsequent owner steering: use available ZCode weekly reset when low, claim free bonus-token offers encountered during normal work; supplied already-claimed100M allowance screenshot and Claude capacity.",
     "Owner correction in this chat: tail pursuit is item1of4 of Actual Remaining Work; preserve the overarching new framework and remaining items2-4; original framework reattached."
   ],
-  "execution_provider": "Codex lead; lower-cost Codex verifier worker and Claude independent source reviewer; native ZCode current session reached and handoff delivered; CLI worker channel failed.",
+  "execution_provider": "Codex lead with lower-cost Luna implementation/source analysis/independent reviewers; one isolated Claude Opus full-family attempt terminal. Native ZCode task state unavailable.",
   "execution_handle": "Codex chat 01a240a8-e94a-7ec3-95a4-d12cfdfc1af6",
   "mode": "Tail-first active-chat workflow; tail-supporting parallel tasks; fallback item only at a genuine dependency bottleneck; no schedule.",
   "wakeup_mechanism": "Subagent notifications and awaited external process receipts during active chat; no scheduled wakeup or guaranteed continuation after yielding.",
-  "last_runtime_observation": "Common48 accepted and published; root compiler and external Claude consultation terminal. Bounded post-crossing source analysis v3 and independent review v2 complete, accepted only for paid Y repeated-first recapture application; no lonely witness. No new population or compiler; no outstanding worker mathematical task. Native ZCode runtime remains unknown.",
+  "last_runtime_observation": "Common49 root serialcheck/evaluator PASS3prints,170report+4canonical dependencies. Full-domain physical normalizerV2 accepted after independent math/delta review. Claude77302 terminalexit0, no fullproof; rawlocalgap corrected using paid retention. All mathematical workers/compiler terminal; no new population. ZCode inventoryrunning but taskwindow timedout, runtimeunknown.",
   "frontier": {
-    "common_import": "IntegratedNativeResultsV48",
-    "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV48.check_v4.json",
-    "verification_record": "lead_coordination_2026_12_04/COMMON48_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
+    "common_import": "IntegratedNativeResultsV49",
+    "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV49.check_v4.json",
+    "verification_record": "lead_coordination_2026_12_04/COMMON49_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
     "modules": [
-      "ComparableTailAnchorCrossingV4"
+      "TailPhysicalNormalizationV2"
     ],
     "goal_complete": false,
     "G1_G2": "G1 and G2 are both open globally"
@@ -37,8 +37,8 @@
       "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
       "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
     },
-    "next": "Keep tail item1 active: derive a full-family arbitrary-time lonely witness using actual seven guards/noBand and the paid displacement mechanisms, or a valid whole-domain emptiness result, then discharge physical/consumer joins. Any same-ds Y witness suffices without original-X selector transfer. The known repeated-first slow-entry/recapture application is already paid; its next-selector branch and other branches lack universal closure. Do not extend prefixes, assume branch hypotheses, formalize another strict subset, run new populations or reopen other programme items absent a real dependency bottleneck.",
-    "state": "Common48 integrated, including the accepted whole-normalized-family actual crossing/interleaving bridge. Exact q54..56 physical/consumer case retained. Guard-only covering route failed at full scope; reviewed Y repeated-first branch recapture is paid source application only, with next-selector closure open. Universal tail and items2-4 remain open.",
+    "next": "Target the entire actual comparable residual arbitrary-time witness (or valid whole-domain emptiness), using actual seven guards/noBand and paid displacement/retention mechanisms. Immediatepostrecapture retention/slow-entry split is now source-understood; do not formalize another prefix, add unpaid branchpremises, chase a narrow subset or refill failedconsultation. Same-ds absolute-timeY witness suffices withoutXselectortransport. Normalization image/pin/orderconstruction is paid; actual residual applicability and final chosen-consumer application remain separately owed.",
+    "state": "Common49 integrated: full-domain physical dmin/sorted-tuple/pin/order/image normalization now paid; V48 crossing and exact q54..56physicalcase retained. Claude one full-family attempt found no witness; its proposed localcasec obstruction repaired by existingretention, leaving globalbranchclosure open. Universal tail and programmeitems2-4 remain open.",
     "step_2_displacement_question": {
       "worker": "claude",
       "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
@@ -194,13 +194,23 @@
       "limits": "No arbitrary-time lonely witness; no physical arrangement/subject/dmin/image/rescaling join; no full tail, G2, or n8 conclusion. Stop prefix-extension series."
     },
     "comparable_guard_forcing_2026_12_05": {
-      "state": "full_family_covering_route_failed; bounded post-crossing source review complete with paid Y recapture branch credit only",
+      "state": "single_source-grounded_full-familyOpusattempt terminalnotfound; independentreviewcorrectedrawlocalgap; no universalproofcredit",
       "disposition": "lead_coordination_2026_12_04/COMPARABLE_GUARD_FORCING_ROOT_DISPOSITION_v1.json",
       "independent_review": "lead_coordination_2026_12_04/COMPARABLE_GUARD_FORCING_INDEPENDENT_REVIEW_v1.txt",
       "candidate": "[PROVISIONAL: covering] The unformalized measure-algebra candidate applies only on strict subdomain g3<714/685; do not treat it as a family-wide implication or pursue another narrow-case formalization.",
       "route_failure": "The guard-only first-order bad-set sum fails at image tuple (1,4,4,4,5,24,56); that tuple fails noBand, so it is not a counterexample to the actual tail implication.",
-      "next": "Analyze actual post-crossing states and seven guards on the whole residual family; distinguish numerical envelope from survivor-domain implications. No new populations or worker Lean.",
-      "followup_review": "lead_coordination_2026_12_04/POST_CROSSING_SOURCE_ACCEPTANCE_v1.json"
+      "next": "Whole-family arbitrary-time witness; no new prefix/subset/interface/consultationrefill.",
+      "followup_review": "lead_coordination_2026_12_04/POST_CROSSING_SOURCE_ACCEPTANCE_v1.json",
+      "second_attempt_disposition": "lead_coordination_2026_12_04/CLAUDE_FULL_FAMILY_ATTEMPT_V2_DISPOSITION_v1.json"
+    },
+    "physical_normalization": {
+      "state": "accepted_full_domain_normalization_only",
+      "source": "native_mechanism_phase_2026_12_02/TailPhysicalNormalizationV2.lean",
+      "acceptance": "lead_coordination_2026_12_04/TAIL_PHYSICAL_NORMALIZATION_ACCEPTANCE_v1.json",
+      "common_acceptance": "lead_coordination_2026_12_04/COMMON49_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
+      "paid": "Positive actualdmin; sortedseven-opponent normalizedtuple; pin1; monotoneincludingties; exact normalizedphysicaldisparityimage.",
+      "reusable_consumer": "Root1PhysicalTransportDec4V1.physical_lonely_of_normalized plus checked isolatedAt_iff_lonelyAt atphysicaltimes/m.",
+      "owed": "Residualseven guards/noBand applicability, normalizedfull-familywitness and finalconsumerapplication."
     }
   },
   "running_run_ids": [],
@@ -235,9 +245,9 @@
       "record_snapshot": "ZCODE_CURRENT_RUN_BEFORE_ZCODE_codex_lead_handoff_2026_12_04.json"
     }
   ],
-  "generation": 27,
-  "published_at_utc": "2026-12-04T14:14:22.453670+00:00",
-  "published_by_tag": "codex_tail_scope_w13",
+  "generation": 29,
+  "published_at_utc": "2026-12-04T14:35:40.692352+00:00",
+  "published_by_tag": "codex_common49_w15",
   "generation_history": [
     {
       "generation": 1,
@@ -373,6 +383,16 @@
       "generation": 27,
       "at_utc": "2026-12-04T14:14:22.453670+00:00",
       "tag": "codex_tail_scope_w13"
+    },
+    {
+      "generation": 28,
+      "at_utc": "2026-12-04T14:17:40.431210+00:00",
+      "tag": "codex_tail_attempt_w14"
+    },
+    {
+      "generation": 29,
+      "at_utc": "2026-12-04T14:35:40.692352+00:00",
+      "tag": "codex_common49_w15"
     }
   ],
   "running_runs": [],
@@ -501,6 +521,16 @@
       "disposition": "lead_coordination_2026_12_04/COMPARABLE_GUARD_FORCING_ROOT_DISPOSITION_v1.json",
       "review": "lead_coordination_2026_12_04/COMPARABLE_GUARD_FORCING_INDEPENDENT_REVIEW_v1.txt",
       "scope": "A strict-subdomain [PROVISIONAL: covering] candidate remains unformalized; the full-family first-order sum argument fails. No theorem credit."
+    },
+    {
+      "id": "claude_full_family_guard_attempt_v2",
+      "state": "terminalexit0_notfound_rawlocalgap_corrected",
+      "acceptance": "lead_coordination_2026_12_04/CLAUDE_FULL_FAMILY_ATTEMPT_V2_DISPOSITION_v1.json"
+    },
+    {
+      "id": "codex_physical_normalizer_v2",
+      "state": "accepted_full_domain_normalization_only",
+      "acceptance": "lead_coordination_2026_12_04/TAIL_PHYSICAL_NORMALIZATION_ACCEPTANCE_v1.json"
     }
   ],
   "usage_limit_events_2026_12_04": [

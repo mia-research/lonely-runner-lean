@@ -1,0 +1,25 @@
+{
+  "status": "accepted_full_domain_physical_normalization_only",
+  "source": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailPhysicalNormalizationV2.lean",
+  "source_sha256": "ddd315ec8d7935141c34e39141e389bec2792bf6286b9a2cedfe9034560c95f0",
+  "output_sha256": "fd48f494a1f3e6d16daee95bcb56a1bee1cd446a0ad2fb039f704bd69310ea3d",
+  "check_record": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailPhysicalNormalizationV2.check_v4.json",
+  "check_record_sha256": "c1fad448397c27dcb597771f32ebda1a78d9444cd48631a6511802fee43e7d79",
+  "verdict": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailPhysicalNormalizationV2.verdict_v1.json",
+  "verdict_sha256": "ffe442a51ff98d6af2120b70daa8903e7644fe610fdfa86641f5e5698f92f750",
+  "independent_math_review": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/TAIL_PHYSICAL_NORMALIZATION_V1_INDEPENDENT_REVIEW.txt",
+  "independent_final_delta_review": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/TAIL_PHYSICAL_NORMALIZATION_V2_INDEPENDENT_REVIEW.txt",
+  "independent_final_delta_review_sha256": "68092c118f798a87d45aca9151937147ec709959d04867d2019b9f7901fd121d",
+  "prints": 3,
+  "domain": "Every Fresh.IsArrangement v (positive injective8physicalspeeds), every subjectk, actual IsDmin m. Convenience wrapper chooses actualdmin.",
+  "result": "m>0 and an actual seven-opponent sorted normalized tupleg with pin1, Monotone including ties, and exact normalized disparity image.",
+  "physical_consumer_already_paid": "Root1PhysicalTransportDec4V1.physical_lonely_of_normalized plus Fresh.Cascade.isolatedAt_iff_lonelyAt transfers any supplied positive-time normalized witness to physical isolation at s/m.",
+  "limits": [
+    "No physical input automatically satisfies residualseven guards/noBand; residualapplicability stillowed",
+    "No full-family normalized lonely witness/emptiness",
+    "No chosen full-tail consumer or global n8 assembly completion"
+  ],
+  "failed_predecessor": "V1 failed Fin.succAbove_ne argument applications; retained and notaccepted",
+  "canonical_manifest_unchanged": true,
+  "tail_complete": false
+}

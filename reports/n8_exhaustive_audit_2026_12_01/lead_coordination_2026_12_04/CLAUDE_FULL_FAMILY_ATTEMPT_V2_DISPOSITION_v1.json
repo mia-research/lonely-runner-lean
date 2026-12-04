@@ -1,0 +1,27 @@
+{
+  "status": "full_family_attempt_not_found; raw_local_gap_corrected; no_theorem_credit",
+  "external_process": "Claude Opus exec77302 terminalexit0; one attempt, no refill",
+  "brief": "COMPARABLE_GUARD_FORCING_OPUS_BRIEF_v2.txt",
+  "brief_sha256": "41780020e098dc6d08e819c243070343464797d3e718ac10bf720ba79ca4bb3c",
+  "raw": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/COMPARABLE_GUARD_FORCING_OPUS_BRIEF_v2.raw.txt",
+  "raw_sha256": "ec547749e054d33c7f7426ea9bd2955307b02912dfd202e83b100b503b584d8c",
+  "source_bundle_integrity_review": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/COMPARABLE_GUARD_FORCING_OPUS_BRIEF_V2_TRUST_REVIEW_v1.txt",
+  "curator_review": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/COMPARABLE_GUARD_FORCING_OPUS_CURATOR_REVIEW_v2.txt",
+  "curator_review_sha256": "e71a0bb67189f171e3ad0ab6f4da1c643bc937f4907d497e5e214b2fa87d06d0",
+  "independent_math_review": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/COMPARABLE_GUARD_FORCING_OPUS_MATH_REVIEW_v1.txt",
+  "independent_math_review_sha256": "acf40ea788ab1b9050f3fa7a950375e68b9a56cb9582d378259b4f2ca631749c",
+  "accepted_source_correction": "After repeated-first q,s with3s<q, q setsA->B and w setsB->C. s is still clearB so w!=s. If q<=3w, q,s,w are clearC by exact own-phase/travel bounds; if3w<q, w was clearA and paid slow_entry applies. No need to exclude fresh-comparable casec; its occurrence is not disproved. All maximum ties retained.",
+  "boundary": "C<17/8. AtC<=15/8 noBand excludes loneliness; atC>15/8 anchor1 is active and forces another move. No global witness follows.",
+  "rejected_raw_claims": [
+    "Caseb includesw=s",
+    "Casec lacks a local retention route",
+    "Guardconstants>3 exclude every retention estimate",
+    "Existential setters can be assignedg5/g6 stepbounds without identity",
+    "Need proveI excludingcasec",
+    "Arbitrary-time witness goal can be replaced by terminationobjective"
+  ],
+  "diagnostic_only": "The Y fixed-point characterization uses [PROVISIONAL: counting tool] only given a supplied lonely point; not an existence proof, time/move/word cap, new interface or goal replacement.",
+  "example_scope": "Q80/E3 first-window illustrations satisfy numerical guards but fail noBand; not in-domain outliers or physical counterexamples. Their exact setters/clear endpoints independently checked.",
+  "remaining": "Whole-family arbitrary-time lonely witness or valid entire-domain emptiness, actual residual applicability and chosen physical consumer/assembly joins. No next-prefix formalization.",
+  "tail_complete": false
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "module",
+  "declarations": [
+    {
+      "name": "N8Review.TailPhysicalNormalizationV2.dmin_pos",
+      "private": false,
+      "line": 22,
+      "form": "theorem"
+    },
+    {
+      "name": "N8Review.TailPhysicalNormalizationV2.normalized_representative",
+      "private": false,
+      "line": 32,
+      "form": "theorem"
+    },
+    {
+      "name": "N8Review.TailPhysicalNormalizationV2.exists_normalized_representative",
+      "private": false,
+      "line": 88,
+      "form": "theorem"
+    }
+  ],
+  "source_census_notes": []
+}

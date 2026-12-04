@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "active_chat",
-  "updated_at_utc": "2026-12-04T14:09:53.544028+00:00",
+  "updated_at_utc": "2026-12-04T14:35:40.692352+00:00",
   "objective": "Prove n=8 via the owner\u2019s AP/grid forced-displacement framework: G1 explain the actual cascade and G2 exhaustive finite mechanisms modulo d_min,d_max,scale, followed by unconditional physical per-subject Lean assembly. Tail-first is priority within this goal, not a replacement for it.",
   "controller": "codex_lead",
   "governing": [
@@ -24,7 +24,7 @@
   "execution": {
     "refill": "Tail-first supporting packets; fallback item only at real dependency bottleneck; no unrelated pipeline restart.",
     "compiler_owner": "codex_lead",
-    "compiler_state": "No worker compiler active; Common48 root check/evaluator and scoped acceptance are complete. Root retains compiler ownership.",
+    "compiler_state": "Rootsolecompiler; Common49/normalizerV2 checks complete. No compiler active.",
     "integration_owner": "codex_lead",
     "independent_reviewer": "correctness/framework reviewer distinct from producer; explicit coverage; process adviser has no promotion authority",
     "research_slots": {
@@ -2014,7 +2014,7 @@
       "new_research_jobs": false
     }
   ],
-  "status": "active_codex_lead_common48_integrated",
+  "status": "active_codex_lead_common49_integrated",
   "resume_sequence": [
     "Read the stable goal/process note and authoritative current-run record; run zcode_consistency_check_2026_12_04_v2.py.",
     "Retain V46 and all paid work at exact scopes; use later overlays rather than stale ARWv4 prefix status.",
@@ -2282,14 +2282,14 @@
       "not_claimed": "no universal arrangement membership, no global budget, no n=8 assembly; G1 and G2 open"
     },
     "frontier": {
-      "last_integrated_common_import": "IntegratedNativeResultsV48",
+      "last_integrated_common_import": "IntegratedNativeResultsV49",
       "goal_complete": false,
-      "G1_G2": "both open globally",
-      "common_import": "IntegratedNativeResultsV48",
-      "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV48.check_v4.json",
-      "verification_record": "lead_coordination_2026_12_04/COMMON48_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
+      "G1_G2": "G1 and G2 are both open globally",
+      "common_import": "IntegratedNativeResultsV49",
+      "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV49.check_v4.json",
+      "verification_record": "lead_coordination_2026_12_04/COMMON49_SCOPED_INTEGRATION_ACCEPTANCE_v1.json",
       "modules": [
-        "ComparableTailAnchorCrossingV4"
+        "TailPhysicalNormalizationV2"
       ]
     },
     "usage_limit_event_2026_12_04": {

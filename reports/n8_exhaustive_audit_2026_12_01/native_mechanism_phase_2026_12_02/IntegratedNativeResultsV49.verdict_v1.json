@@ -1,0 +1,38 @@
+{
+  "verdict": "PASS",
+  "compiler_outcome": "SUCCESS",
+  "compiler_exit_code": 0,
+  "failure_reasons": [],
+  "evaluator_errors": [],
+  "private_declarations": [],
+  "printed_declarations": [
+    {
+      "printed_name": "N8Review.TailPhysicalNormalizationV2.dmin_pos",
+      "manifest_name": "N8Review.TailPhysicalNormalizationV2.dmin_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.TailPhysicalNormalizationV2.normalized_representative",
+      "manifest_name": "N8Review.TailPhysicalNormalizationV2.normalized_representative",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "printed_name": "N8Review.TailPhysicalNormalizationV2.exists_normalized_representative",
+      "manifest_name": "N8Review.TailPhysicalNormalizationV2.exists_normalized_representative",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "manifest_kind": "common_import"
+}

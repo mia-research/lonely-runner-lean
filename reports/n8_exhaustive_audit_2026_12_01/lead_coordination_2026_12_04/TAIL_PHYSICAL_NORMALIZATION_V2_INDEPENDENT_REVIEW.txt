@@ -1,0 +1,5 @@
+Rules: 16,18,21.
+
+V2 source SHA256: ddd315ec8d7935141c34e39141e389bec2792bf6286b9a2cedfe9034560c95f0.
+
+Exact source delta from V1: namespace declaration and closing namespace changed from TailPhysicalNormalizationV1 to TailPhysicalNormalizationV2; both `Fin.succAbove_ne _` applications now read `Fin.succAbove_ne _ _` (at hraw_lower and the forward image inclusion). No other source changes. These edits are consistent with the two reported elaboration errors and leave the reviewed theorem statements and proof structure unchanged. This is source-delta review only; root's serial compiler/axiom check is still pending, so V2 is not compiler-accepted here. V1 review and failed candidate remain preserved.

@@ -1,0 +1,9 @@
+'N8Review.TailPhysicalNormalizationV2.dmin_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.TailPhysicalNormalizationV2.normalized_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailPhysicalNormalizationV2.exists_normalized_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailPhysicalNormalizationV2.check_v4.json

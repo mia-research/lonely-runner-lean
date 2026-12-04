@@ -1,0 +1,3 @@
+Rules:1,5,8,13,16,17,18.
+V2 preserves V1 mathematical domain and construction; supplies the second explicit argument to Fin.succAbove_ne at two membership proof sites. V1 failed compilation and is not accepted.
+Full-domain physical normalization only: positive distinct8speed arrangement, subject, actual dmin -> positive m and normalized sorted7tuple, pin1, exact disparity image, ties retained. No residualnumericguards/noBand/witness/tailclosure/globalassembly theorem. Root sole compiler.

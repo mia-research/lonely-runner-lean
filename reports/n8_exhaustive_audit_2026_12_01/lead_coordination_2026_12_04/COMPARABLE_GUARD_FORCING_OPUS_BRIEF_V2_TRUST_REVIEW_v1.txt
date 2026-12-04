@@ -1,0 +1,14 @@
+# Frozen Claude brief trust check
+
+Reviewed brief: `/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/COMPARABLE_GUARD_FORCING_OPUS_BRIEF_v2.txt`
+SHA-256: `41780020e098dc6d08e819c243070343464797d3e718ac10bf720ba79ca4bb3c` (matches requested frozen hash).
+
+## Result: PASS, scoped to embedded-source integrity and task framing
+
+- The full working rules block matches `docs/n8/RULES_n8_v5.md` exactly on nonblank lines. The brief's opening rules header is `1, 7, 8, 9, 13, 17, 18, 22`.
+- Complete embedded source/receipt blocks compared byte-for-text after trimming outer blank lines against current files: `ComparableTailFirstMovesV1.lean`, `ComparableTailAnchorCrossingV4.lean`, `ClaudeTailNativeRecaptureMapDec4CoreV1.lean`, `ClaudeTailNativeRecaptureMapDec4JoinV1.lean`, the four listed V4/ZCode/Core/Join compiler JSON receipts, the two scoped acceptance receipts, the Q80/E3 evidence/review files and acceptance receipts, the root disposition, and the prior independent guard review. The latter is an exact embedded prefix followed by the prompt's source-grounding assertion.
+- `ZCodeTailKAnchorAfterDec4V3.lean` selected source excerpt matches current source by in-order nonblank-line matching. The historical `SurvivingGlobalTail` guard declaration excerpt matches `ZCodeComparableTailTarget2026_12_04_v1.md` in order.
+- Current V4, ZCode anchor V3, NativeRecaptureMap CoreV1 and JoinV1 sources each match an exit-0 compiler receipt's source hash. The brief includes all seven guard inequalities/names, the noBand definition/source passage, and the direct same-ds absolute-time Y sufficiency statement.
+- Framing permits a new derivation from the supplied premises: it asks for a full-family proof or full-domain emptiness and requires exact source grounding for claims. It does not demand that the needed theorem already exist. Common48's exact checks explicitly supersede the stale “NOT compiled here” source header; the brief preserves that trust boundary.
+
+No source or receipt mismatch found in the checked blocks. This is only a trust/input-integrity receipt, not mathematical review, proof credit, or result acceptance. The running Claude process was not polled or duplicated; its eventual answer remains to be reviewed separately.
