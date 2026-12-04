@@ -1,0 +1,136 @@
+{
+  "status": "timeout",
+  "exit_code": null,
+  "seconds": 180.129,
+  "command": [
+    "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+    "batch2_declaration_export_v1.lean"
+  ],
+  "source_sha256": "aaf619e521a27a15ff98237b65ceeaf2a8ec2b6b9b8f7ce1a1d72a0800eefbf5",
+  "controlled_inputs": [
+    {
+      "module": "Fresh.Framework",
+      "source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "output_sha256": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf"
+    },
+    {
+      "module": "Fresh.Nv_Defs",
+      "source_sha256": "be99c20433a71d5eb683f99a1d7a539a4c131aa1795250ecd2ad9b57776d77ea",
+      "output_sha256": "ddf8b88de879d84bbd467b0a3d1d4dff6e04bad18bfabb0ea5e0defdef12a10e"
+    },
+    {
+      "module": "Fresh.TailStrip49Compute",
+      "source_sha256": "5665918bf32b2b3ac8ccb1a5a714f0fdcb876160911e071e2d9c2f3c74174662",
+      "output_sha256": "19408d653384a21e0f327c2246e85df749187b60cbe439b6569c3023a3946a7c"
+    },
+    {
+      "module": "Fresh.LandingRule",
+      "source_sha256": "699f73d529219431d391e021f0b39a0c16e5f95ffb5eea454ff5ce40a4b01f45",
+      "output_sha256": "2441483e7724daa8bf349bcfea37c2937b87b4928daba6ad513f72e0b48dd1da"
+    },
+    {
+      "module": "Fresh.Localisation",
+      "source_sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "output_sha256": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0"
+    },
+    {
+      "module": "Fresh.TailStrip49CertCode",
+      "source_sha256": "7b18e28b5c10f30096d8100d627fd769d791afc7f75dd1dc8511f6d25561700f",
+      "output_sha256": "91781f1e277d0818cc37aa98720ba0f713593d3bfcf14bd86212481e81fe2961"
+    },
+    {
+      "module": "Fresh.WindowFirstOrder",
+      "source_sha256": "5cc8bd3c148fdde03766e841bae339638a620cf294e158c316a7c19b8afe4cfd",
+      "output_sha256": "9775ef8a9fe520b0eb46fb8c87597950e5e515e01e3d750db398fb63d6671f34"
+    },
+    {
+      "module": "Fresh.Strip49.S04C0422",
+      "source_sha256": "62251329bbdc133918d9eefe28a3dbcb987a9a51b27302acff9b4f0fb870e436",
+      "output_sha256": "1a527b188bec75492898db606de52dd033e8a33b5cd8b25776a64a7eb5d69776"
+    },
+    {
+      "module": "Fresh.TailWidthCertCode",
+      "source_sha256": "6cb924435d46e777a2fae6ec5db47e9c9767598fdaf8d16fa36e6659e1f2f22f",
+      "output_sha256": "06c42c689b45223be0fd94d31e349c671283ab082608ddb6a3d76c0b32e3ef49"
+    },
+    {
+      "module": "Fresh.WindowGeneral",
+      "source_sha256": "d1a4c8991518cdf14491523d4664222ca1ea965ee38a09ce4ee0c464bdde68a6",
+      "output_sha256": "4011981d1fbe8da566f60266815d321a2d41471ece3dd2ed01f4e9c2b6a6f4a3"
+    },
+    {
+      "module": "Fresh.TailW.cap17.S26C0000",
+      "source_sha256": "4c7498d53a940c7954139f9c24000192c343a09b0356b1e8c7bc5189e122d1f4",
+      "output_sha256": "02b475330f8290ebb9b33cbe394923d7c4b80b412abf4fed3745c2edc2f92fc7"
+    },
+    {
+      "module": "Fresh.TailW.cap51.S01C0590",
+      "source_sha256": "f354603fdfc852ff4c44331a0a38ccbd9b37302e18ef9601d961903bd4342028",
+      "output_sha256": "7bef7d86f2593e71305f5ae68f680e8c60035e87bf94f8313814ebf01948b498"
+    },
+    {
+      "module": "Fresh.LandingCert",
+      "source_sha256": "9251895f11801bbbdf90effdf5e36c7a256b8770807cdf8e4a7ecb21e61f7c43",
+      "output_sha256": "abc2796b265544c197ada67de76c679dc1a148190158eeea0e15e9f3b87b2eac"
+    },
+    {
+      "module": "Fresh.Cert.G000S3",
+      "source_sha256": "76db46dd92d719c78237a44bcb8b7e558d660fc57214a59f538d9bb30a386758",
+      "output_sha256": "cf605d23e3a1d3a798a6645083f5aebd8e9a11a75df6d04491112cd6f87e9534"
+    },
+    {
+      "module": "Fresh.Cert.G029S1",
+      "source_sha256": "c3896d6e4436bcc076504c68dcaeec6c68113024bdde1dbf4ed76bda079ebb83",
+      "output_sha256": "4af0bc4ac96f62536b9b56a38dfbe83cbd97cbd5be115e3931fcfa8687a03581"
+    },
+    {
+      "module": "Fresh.Cert.G124S2",
+      "source_sha256": "948cd46caf4d58221659948393f1c8e445eb02f9cb27919cda70380a61f42487",
+      "output_sha256": "4fce1722b9cb69b70e0ee2e91a9c007ebef35a25342652da98d4699f98c7a1c4"
+    },
+    {
+      "module": "Fresh.CertRR.B09836",
+      "source_sha256": "d39e9a557cc7359bdf27efcaa5107f91c4b15bc428b45651c2fdbbbd3cf1c12c",
+      "output_sha256": "2611cafbd83217aae07c277caf680d0702fa57af2c2ca166dae1f7687f792395"
+    },
+    {
+      "module": "Fresh.CertRR.B28993",
+      "source_sha256": "50bef68214f95cab625ab1eba5c8f326aacc07453347f746a271aaafe48ad74a",
+      "output_sha256": "c2adbbdc96e1eaecc3e8c67cb7717580d7d8f5c39e9213f0685ea6aa1457561e"
+    },
+    {
+      "module": "Fresh.CertRS.B29062",
+      "source_sha256": "6f52f72064415537155a1b2e08227682b3d57c7d109b83c3adf932cf068f54f0",
+      "output_sha256": "6958a94a43d7415e587232f1a7402a47da5e0af5be58a26019ea30962494fb8d"
+    },
+    {
+      "module": "Fresh.Cert.G000S2",
+      "source_sha256": "fcbbcd62a9e43c78deb79a4ebd8e4e3f96faff600c3c4d35436dee7a79745842",
+      "output_sha256": "4d47a1720559e7976a15b505b73f5c0156dd493891d3504322e08e1c7b204e86"
+    },
+    {
+      "module": "Fresh.Cert.G000S4",
+      "source_sha256": "7fd98c99d2bdfdcb53d7598975d81312f054c19ae42b445f74f2999146a32a51",
+      "output_sha256": "f016efaf4fc6c8032c320f61b81872424ec8b956775ddf97f3f75c3f60dec4d5"
+    },
+    {
+      "module": "Fresh.Cert.G000S5",
+      "source_sha256": "eb8770bd964a111150aa2196b159ce08a24b861a8299465d9a09cd88dfd27945",
+      "output_sha256": "947a6de9276fa5a3fc3fcf0c7e89071fc7a07fdc38680fee44ac144e778d8419"
+    },
+    {
+      "module": "Fresh.Cert.G032S3",
+      "source_sha256": "3543d6f46753692e2bbbda78efb5a283378778c3588d8a5ef879f47db7a2105c",
+      "output_sha256": "aaf4e2d674d9b5759c99d36ef20d961adc18c55114a459b5c79757cf997e2e0d"
+    },
+    {
+      "module": "Fresh.CertRS.B04438",
+      "source_sha256": "2eb0f288099c59bbc350870561b56b3ef3b5fe7a2805dcc54b8ae1dd9d312333",
+      "output_sha256": "a4c9a52d50e300d12beb4c2bbb8aa365b2392c36550cbab8bcd36583bb7cbf61"
+    }
+  ],
+  "local_declarations": 0,
+  "selected_signatures": 0,
+  "json_parse_errors": [],
+  "boundary": "Direct constants are declaration edges, not all mathematical assumptions; selected ordinary premises appear in printed types. External package build artifacts remain trusted."
+}

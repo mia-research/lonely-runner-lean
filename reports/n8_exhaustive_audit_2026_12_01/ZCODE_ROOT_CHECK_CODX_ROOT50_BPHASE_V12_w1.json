@@ -1,0 +1,24 @@
+{
+ "created_utc": "2026-12-04T01:01:08Z",
+ "runner": "zcode_check_modules_2026_12_04_v1.py",
+ "runner_sha256": "d628637b81244eb18a15ff7d5c380779a92276e12a3f3a14fbe106557c36092c",
+ "timeout_seconds": 180,
+ "results": {
+  "Root50BPhaseWindowsDec4V12": {
+   "source_sha256": "010f32eb6c6ee2ef50c3ec24899cc525ebdf833df5ee9b57029ec9e89a09a317",
+   "source_unchanged": true,
+   "status": "PASS",
+   "exit_code": 0,
+   "elapsed_seconds": 75.0,
+   "axiom_rows": 17,
+   "declarations": 10,
+   "unprinted_declarations": [],
+   "nonstandard_axioms": [],
+   "errors": [],
+   "output_sha256": "7ec48ad4e88d4cda6fdf4217e1d171f65ce95ef54f023e38493db6c88a7eddb1",
+   "log_sha256": "b344be4fd90e7befbfa155b4712b51f902f5e198ba18438683e0a61beb030f07",
+   "record_sha256": "d6565a4ac821bc64485165e3653a8aefaa9402759be020667fece2d3a58c96d4",
+   "wall_seconds": 75.4
+  }
+ }
+}

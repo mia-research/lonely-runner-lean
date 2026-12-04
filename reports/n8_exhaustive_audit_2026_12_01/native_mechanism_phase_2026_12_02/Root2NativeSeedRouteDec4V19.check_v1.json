@@ -1,0 +1,93 @@
+{
+  "exit_code": 1,
+  "elapsed_seconds": 21.134901334007736,
+  "source_sha256": "5daf237533f39e0d4f217e69bb539f88cd527378612958b38db53704ae53f440",
+  "output_sha256": null,
+  "log_sha256": "67b2fc020daf52f6cb2e6dc126945e65bd331ca80345fbaf890c78334595b666",
+  "axiom_rows": [
+    [
+      "N8Review.Root2NativeSeedRouteDec4V19.A_top_clear_if_not_band",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "N8Review.Root2NativeSeedRouteDec4V19.A3_clear_if_not_active",
+      "propext,\n sorryAx,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "N8Review.Root2NativeSeedRouteDec4V19.A_clear_except_3",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Root2NativeSeedRouteDec4V19.A3_phase",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Root2NativeSeedRouteDec4V19.A3_actual_move",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Root2NativeSeedRouteDec4V19.A_all_clear_if_no_active",
+      "propext,\n sorryAx,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "N8Review.Root2NativeSeedRouteDec4V19.T_direct_clear_except_6",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "N8Review.Root2NativeSeedRouteDec4V19.Wdirect_clear_if_not_band",
+      "propext,\n sorryAx,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "N8Review.Root2NativeSeedRouteDec4V19.directX5_W_phase",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Root2NativeSeedRouteDec4V19.T_direct_actual_step_cases",
+      "propext,\n sorryAx,\n Classical.choice,\n Quot.sound"
+    ]
+  ],
+  "canonical_dependencies": {
+    "Fresh.Cascade": {
+      "source_sha256": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+      "output_sha256": "465b6a9f2bfe3afee9aaa999eec51357b3c279b8b43eeea0daf6419640100435"
+    },
+    "Fresh.Framework": {
+      "source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "output_sha256": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf"
+    },
+    "Fresh.Localisation": {
+      "source_sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "output_sha256": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0"
+    }
+  },
+  "report_dependencies": {
+    "Root2NativeSeedRouteDec4V16": {
+      "source_sha256": "a0e19d4f7af136c3931c2373c90f135e913d7f5f25462ee73c4f395e1b3ee947",
+      "output_sha256": "44e555f225bd629b732cf20abf7c4653d7ae8151a76415082119f59285d0ac0f",
+      "record_sha256": "1619301d1d6861bc97cd00f54eab48649016feeb696e361cd0b4c41b564edc38"
+    },
+    "Root2NativeSeedRouteDec4V8": {
+      "source_sha256": "4e6a7b541eed9ad1c8a1fff69fb8dfe448d9591399f7629c82d9ef91245f2ef2",
+      "output_sha256": "9ab1cc5b1432fd9c26b4cbf8abece470a7c0e860c7f2117079ac4d98a83b6f81",
+      "record_sha256": "47daed0eb26c67fd935cdd7c7fe9960f5e0177aa89a6591b0be8a35eba908388"
+    },
+    "Root2NativeSeedRouteDec4V2": {
+      "source_sha256": "8f62635ade13a1f18a2fc5aba994acdab8079c823bc50214eada11a8fff0e2e4",
+      "output_sha256": "9290234073df0e27138e6b8741e398235477df843e5345796c5c08e25b436f46",
+      "record_sha256": "0a8a5cf5e63f821f92ccdeaa053fb1d57c73f168efc5a64fdaac19b5c1b30e02"
+    },
+    "Parent2529CascadeV3": {
+      "source_sha256": "2ba26e14423290afb7d22a1e5cc5f18e903e8ad4a3e40adb6e8d5ace51e2bd03",
+      "output_sha256": "b34f97fc83b9c80efd57419fefaf349eff3a4484f5c88db7fe16e6b32aaf0880",
+      "record_sha256": "9dda5d0c6ef9ef991ded26cb9e4215218a2ec5e8e73b33064a84d22f54375aaf"
+    },
+    "Parent2529PhasesV1": {
+      "source_sha256": "44432e8470577c5a338846c46e6f9319c23375718a1078b5bd388a42788af721",
+      "output_sha256": "84ed03009f46ae0db771bc6c624bad448053749b9040b3fa74ca752d04028786",
+      "record_sha256": "60a3423dad04532a99ded05dff677933068f3f0b29466e6fa9e1ac8b1c12a855"
+    }
+  },
+  "compiler_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+  "canonical_manifest_unchanged": true,
+  "trust_boundary": "Checked local sources/output hashes; external pinned package/toolchain artifacts trusted."
+}

@@ -1,0 +1,98 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V10.lean:40:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V10.lean:40:54: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V10.lean:40:67: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V10.lean:40:58: warning: 'norm_num' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V10.lean:113:49: error: linarith failed to find a contradiction
+case h
+g : Fin 7 → ℝ
+h : X2AtX g
+left✝¹¹ : g 0 = 1
+left✝¹⁰ : 2 ≤ g 1
+left✝⁹ : g 1 ≤ 3
+left✝⁸ : 3 ≤ g 2
+left✝⁷ : g 2 ≤ 4
+h3l : 4 ≤ g 3
+left✝⁶ : g 3 ≤ 5
+left✝⁵ : 6 ≤ g 4
+left✝⁴ : g 4 ≤ 7
+left✝³ : 7 ≤ g 5
+left✝² : g 5 ≤ 8
+left✝¹ : 25 ≤ g 6
+left✝ : g 6 ≤ 26
+right✝ : g 1 ≤ g 2
+a✝ : (8 * ↑1 + 1) * g 3 ≤ 9 * g 2
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V10.lean:124:49: error: linarith failed to find a contradiction
+case h
+g : Fin 7 → ℝ
+h : X5AtX g
+left✝¹¹ : g 0 = 1
+left✝¹⁰ : 2 ≤ g 1
+left✝⁹ : g 1 ≤ 3
+left✝⁸ : 3 ≤ g 2
+left✝⁷ : g 2 ≤ 4
+h3l : 4 ≤ g 3
+left✝⁶ : g 3 ≤ 5
+left✝⁵ : 6 ≤ g 4
+left✝⁴ : g 4 ≤ 7
+left✝³ : 7 ≤ g 5
+left✝² : g 5 ≤ 8
+left✝¹ : 25 ≤ g 6
+left✝ : g 6 ≤ 26
+right✝ : g 1 ≤ g 2
+a✝ : (8 * ↑2 + 1) * g 3 ≤ 9 * g 5
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V10.lean:135:49: error: linarith failed to find a contradiction
+case h
+g : Fin 7 → ℝ
+h : ZAtX g
+left✝¹⁰ : g 0 = 1
+left✝⁹ : 2 ≤ g 1
+left✝⁸ : g 1 ≤ 3
+left✝⁷ : 3 ≤ g 2
+left✝⁶ : g 2 ≤ 4
+h3l : 4 ≤ g 3
+left✝⁵ : g 3 ≤ 5
+left✝⁴ : 6 ≤ g 4
+left✝³ : g 4 ≤ 7
+left✝² : 7 ≤ g 5
+left✝¹ : g 5 ≤ 8
+h6l : 25 ≤ g 6
+left✝ : g 6 ≤ 26
+right✝ : g 1 ≤ g 2
+a✝ : (8 * ↑6 + 1) * g 3 ≤ 9 * g 6
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V10.lean:153:26: warning: unused variable `h2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.Root50XActualSelectorDec4V10.x3_after_A_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.X_clear_except_2_5_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.X2_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.X2_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.X5_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.X5_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.Z_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.Z_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.X2_phase' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.X5_phase' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.Z_phase' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.B_after_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.T_after_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.B_later_than_T_when_X2_X5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.X_actual_step_cases' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

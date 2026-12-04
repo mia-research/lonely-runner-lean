@@ -1,0 +1,62 @@
+[
+  {
+    "oid": "0d1173c7bc77128f38ba2041c2abf03f884a77b5",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/BandNoCarve.lean",
+    "sha256": "e0b05bbdc63d98be7122be4f795faafcd0a407ae2c852623f0672c9978d9e898",
+    "matches_git_candidate_sha256": true
+  },
+  {
+    "oid": "9087cf771feb4e99e4332a43c42e294399f296c7",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/FilterAssembly.lean",
+    "sha256": "2469358fd298b91d06ea8ef2c2b04c6b99156ead78e1cca4a401cba44f238bbe",
+    "matches_git_candidate_sha256": true
+  },
+  {
+    "oid": "e6afbcab930df1d4e09b8a722cd2b91ba85caf0f",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/FilterSkeleton.lean",
+    "sha256": "7fc2c65569f95ae69c1d285ff1726c987e97259ef0343ee9ace46a24746c4fa0",
+    "matches_git_candidate_sha256": true
+  },
+  {
+    "oid": "e6afbcab930df1d4e09b8a722cd2b91ba85caf0f",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FilterSkeleton.lean",
+    "sha256": "7fc2c65569f95ae69c1d285ff1726c987e97259ef0343ee9ace46a24746c4fa0",
+    "matches_git_candidate_sha256": true
+  },
+  {
+    "oid": "04901b0fb88bc136f551c07200cc2000b581f5e4",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactClassicalBridge.lean",
+    "sha256": "ea702f867834d629e7fd5a49e140886df3b609d764da6dab5f01e3303f0483f6",
+    "matches_git_candidate_sha256": true
+  },
+  {
+    "oid": "9a595930a3f617ef13d383fbb6192afcc8b248de",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactClassicalResidual.lean",
+    "sha256": "bf959c2cd744e74472a1fda1fb0000a6f63f7c933c2cf9bb92898c5c77b116b4",
+    "matches_git_candidate_sha256": true
+  },
+  {
+    "oid": "d9c048fb3c5076c646c9734dd3142fdc914094fa",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactFourReduction.lean",
+    "sha256": "bef56b4adad09d135480101abe2bb2239b51487e55d0b21ed8077e1d1e7e4c09",
+    "matches_git_candidate_sha256": true
+  },
+  {
+    "oid": "f0fe51793bdcf1911446d664cf5dd40b92fd1880",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FilterShortcuts.lean",
+    "sha256": "11927171c6b05c3c60f588a9eabfab4a87f8605b50ad23c9c0e3fb4c644a2ab2",
+    "matches_git_candidate_sha256": true
+  },
+  {
+    "oid": "0598762090922f64f49d010f9a1a31a0514ef58f",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FiniteRelations.lean",
+    "sha256": "1df659b455192cb2e8d33c863e6e2812205bfd75791ba803c109515cf0c72290",
+    "matches_git_candidate_sha256": true
+  },
+  {
+    "oid": "ece1ccb08e4584a31c3d411bbad5c0a5e2e7b854",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/TransferChecks.lean",
+    "sha256": "243c19ec4972a33e0103fc73f5bf962c8c3a6de2e2894a5e67b88d91b5fed66d",
+    "matches_git_candidate_sha256": true
+  }
+]

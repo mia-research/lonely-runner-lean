@@ -1,0 +1,7 @@
+{
+  "exit_code": 0,
+  "comparisons": 43,
+  "script_sha256": "979a2af31677471ce147a61d1e8c6966585a88279624759ff0e489ad2f09e74a",
+  "log_sha256": "ffa33f1e3e62ffad041e6e25b5a353e9e4de2e2127ba7449529f29b6e10028c3",
+  "scope": "exact native opening coefficient comparisons only; no sample/vector/cascade run"
+}

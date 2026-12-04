@@ -1,0 +1,78 @@
+{
+  "rules": [1, 7, 8, 9, 13, 15, 18, 22],
+  "grade": "[PROVISIONAL: covering] exact open-subbox containment in an existing omitted cell; family theorem draft not yet compiler-checked",
+  "scope": "partial guarded continuous slice of fixed parent_id 1 only; not the whole parent, not all six residual cells, not a population classification",
+  "parent": {
+    "parent_id": 1,
+    "tuple_g1_to_g6": [2, 2, 4, 5, 7, 25],
+    "parent_domain": "g0=1; each coordinate gj in [tuple[j],tuple[j]+1]; weakly sorted",
+    "exact_residual_record_ordinal_zero_based": 2,
+    "exact_residual_record": [1, 0, 4, 0, 2, 0, 0, 4, 16, 16, 16, 16, 16],
+    "cell_interpretation": "[parent_id,lo1..lo6,hi1..hi6], sixteenth offsets; open orthotope (2,9/4)x(9/4,3)x(4,5)x(41/8,6)x(7,8)x(25,26), restricted to strict order"
+  },
+  "proposed_guarded_mechanism_domain": {
+    "root1_unit_box": true,
+    "order": "g1<=g2<=g3<=g4<=g5<=g6",
+    "guards": ["9*g3<=7*g4", "41*g3<=7*g6"],
+    "mechanism": "Reuse the paid reference vector (1,2,2,3,g4,g5,g6) endpoint tree. Its fixed endpoint label is one of R=1, 9/g5, 33/g6, 9/g4, 41/g6. For any slow d in [1,g3], R>=1 and d*R<=7: at R=1 use g3<=5; at 9/g5 use 9*g3<=45<49<=7*g5; at 33/g6 use 33*g3<=33*g3<41*g3<=7*g6; at 9/g4 use the first guard; at 41/g6 use the second guard. Thus all slow readings including g0=1 are clear at the reference endpoint; fast readings are unchanged. The existing LonelyAt-to-CascadeFixes bridge then applies, tagged [PROVISIONAL: counting tool]. This does not establish the new reading set follows the reference's intermediate setter word or first landing."
+  },
+  "strict_rational_open_subbox_inside_recorded_cell": {
+    "coordinate_intervals_g1_to_g6": [
+      [[41, 20], [43, 20]],
+      [[23, 10], [12, 5]],
+      [[81, 20], [41, 10]],
+      [[53, 10], [27, 5]],
+      [[149, 20], [151, 20]],
+      [[507, 20], [509, 20]]
+    ],
+    "interval_convention": "each interval is open and [a,b] denotes exact rational endpoints numerator/denominator",
+    "strict_order_separation": [
+      "43/20 < 23/10",
+      "12/5 < 81/20",
+      "41/10 < 53/10",
+      "27/5 < 149/20",
+      "151/20 < 507/20"
+    ],
+    "cell_containment": [
+      "2 < 41/20 < 43/20 < 9/4",
+      "9/4 < 23/10 < 12/5 < 3",
+      "4 < 81/20 < 41/10 < 5",
+      "41/8 < 53/10 < 27/5 < 6",
+      "7 < 149/20 < 151/20 < 8",
+      "25 < 507/20 < 509/20 < 26"
+    ],
+    "guard_extrema": {
+      "9*g3<=7*g4": {
+        "max_lhs": [369, 10],
+        "min_rhs": [371, 10],
+        "strict_margin": [1, 5]
+      },
+      "41*g3<=7*g6": {
+        "max_lhs": [1681, 10],
+        "min_rhs": [3549, 20],
+        "strict_margin": [187, 20]
+      }
+    },
+    "continuous_nonempty_argument": "All interval widths are positive; listed strict coordinate separations and guard extrema hold uniformly on the open product box. No point sample is used."
+  },
+  "mechanism_status": {
+    "feature": "Both A and G slow-reader upper faces are satisfied throughout this residual subbox.",
+    "forcing": "A fixed endpoint in the five-label reference fast-core tree, with slow clearances transported by exact inequalities; subsequent CascadeFixes uses the existing clear-point bridge.",
+    "same_or_different": "Same fast-core mechanism plus slow-reader endpoint-clearance transport; not a claim of identical first word.",
+    "whole_parent1": "NOT UNDERSTOOD outside the guarded slice",
+    "other_parent1_residual_cells": "NOT UNDERSTOOD outside any separately verified guarded overlap",
+    "other_roots": "NOT UNDERSTOOD; no extrapolation"
+  },
+  "inputs_sha256": {
+    "band2529_population_parent_status_v4.jsonl.gz": "b8859f68d5e9c839b3469935e893ba9b6f8135ec81b326b0b69daee95d47ce88",
+    "band2529_population_sorted_residual_cells_v4.jsonl.gz": "6a50f9fa1251629cfd8d60fb9e5fa543a15925ff56bdd470aa7e7de2a356def5",
+    "Parent2529BoundedClearV2.lean": "d28a2e5b6c3d153fbcc49cb2934b485763c652f2295a6978277737eb8a51057f",
+    "Parent2529CascadeCompositionV1.lean": "10617b94c762fa5cd34de343935f4fd096c4fa95912092705471268d593399c52",
+    "SlowCore2529ExtensionV3.lean": "bb650a49f623013042c041ed1d4339f6b30c192ad534a5cec434d3cdee5975da"
+  },
+  "limitations": [
+    "The Lean draft is report-only and currently compiling under the root-owned serial compiler; no acceptance is claimed.",
+    "No source tree ancestry is inferred from merged leaves.",
+    "No new population, sample arrangement, cascade execution, certificate, generator, or audit run was made."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "root": "/Users/trentpalelei/Desktop/Math Ex",
+  "surfaces": [
+    [
+      "fresh",
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh",
+      "Fresh"
+    ],
+    [
+      "original",
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunner",
+      "LonelyRunner"
+    ],
+    [
+      "nested_fresh",
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh",
+      "Fresh"
+    ]
+  ],
+  "initial_source_files": 23249,
+  "lexer_checks_passed": 7,
+  "boundary": "All current Lean source in these surfaces. Historical refs inventoried separately. External Lean/mathlib dependencies are pinned inputs, not independently re-proved.",
+  "note": "Static findings are candidates for dependency/semantic review, not proof failures. Existing oleans are not treated as source replay evidence."
+}

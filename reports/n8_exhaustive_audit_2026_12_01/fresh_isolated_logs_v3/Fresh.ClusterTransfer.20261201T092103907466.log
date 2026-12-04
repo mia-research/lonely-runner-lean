@@ -1,0 +1,19 @@
+Fresh/ClusterTransfer.lean:100:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Fresh/ClusterTransfer.lean:128:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'Fresh.ClusterTransfer.clear_window_gate' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ClusterTransfer.cluster_transfer_gap' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ClusterTransfer.clearGap_of_period' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ClusterTransfer.exists_clear_step_quant' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ClusterTransfer.slow_one_vs_block' depends on axioms: [propext, choice, Quot.sound]

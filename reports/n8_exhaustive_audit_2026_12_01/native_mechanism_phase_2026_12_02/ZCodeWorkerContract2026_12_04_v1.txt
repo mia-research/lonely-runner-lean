@@ -1,0 +1,25 @@
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.
+WORKER CONTRACT — n=8 native cascade programme, ZCode root, 2026-12-04.
+The owner handed control of this workflow to ZCode root today. The Codex-rooted workflow is wound down; its handover is the frontier.
+
+FRAME — read these three files in full before anything else (paths relative to /Users/trentpalelei/Desktop/Math Ex):
+  reports/n8_exhaustive_audit_2026_12_01/OWNER_FRAMEWORK_ANCHOR_v1.txt
+  docs/n8/RULES_n8_v5.md
+  reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt
+The module directory D is reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02 .
+
+WHAT IS PAID: D/IntegratedNativeResultsV41.lean (Common41) is the last accepted common import. The handover states what its modules prove and at what scope. Paid results are reused at their exact statements, not proved again. Two further modules are checked but not yet integrated: D/TailFSelectedPremiseDischargeDec4V5.lean and D/Root50BSelectorDec4V6.lean.
+
+HARD CONSTRAINTS
+ 1. Existing files are immutable, including whitespace. Never edit, rename, move or delete an existing file. Every deliverable is a NEW file with a unique versioned name. A fix to a failed version is a new version number; the failed file stays on disk unchanged.
+ 2. Write only inside D, or where your task names.
+ 3. Workers do not run the compiler: no lean, lake, checker script or language server. ZCode root is the sole serial Lean checker. Reason through the code; you cannot compile.
+ 4. No new vectors, populations, sweeps, trials, cascade/certifier/generator runs. No edits to active proof data, the canonical audit manifest or SQLite. No git commits.
+ 5. Exact rationals only. No floats. No slack stated as fact.
+ 6. Every theorem, lemma and private helper ends with its own `#print axioms` line. No sorry, admit, native_decide or new axiom.
+ 7. Framework objects only: boundary set, reading, opening, InWay, IsMove, actual maximum taken over ACTIVE readers only, cascade. Do not use density, coverage or supply-demand, recurrence, window floors, clock formulas, global move/time/termination budgets, caps, or a template from the literature. An exact local travel bound attached to one named actual move is allowed.
+ 8. A "selected" or "actual" move is never inferred from an opening identity. It comes from an explicit IsMove input that the theorem takes and returns.
+ 9. Physical speeds are positive and pairwise distinct; no stationary-runner convention. Normalized readings may tie. A normalized-reading result applied to the physical per-runner theorem needs its arrangement, subject, d_min, image and time-rescaling join; say where that applies.
+10. Say only what you did. A worker's FINAL means delivered, not accepted. Do not write "complete", "closed" or "full mechanism" for a partial result; mark it PARTIAL and name the complement.
+11. Routine choices and retries are authorized. Do not pause for approval. If information is truly missing, state the assumption you took and continue.
+12. The owner's standing rule on exceptions: for any exception, counterexample or outlier you meet, give (i) the feature that sets it apart, (ii) what forces its witness or its failure, (iii) whether it is the same mechanism as the rest or a different one, each with a derivation. If one of the three is missing, mark it NOT UNDERSTOOD. A count of exceptions is not an understanding of them.

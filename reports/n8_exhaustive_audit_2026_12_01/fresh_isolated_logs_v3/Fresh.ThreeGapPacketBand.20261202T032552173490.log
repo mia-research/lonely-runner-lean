@@ -1,0 +1,2 @@
+'Fresh.ThreeGapPacketBand.clear_packet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.ThreeGapPacketBand.threeGapPacket_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]

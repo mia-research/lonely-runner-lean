@@ -1,0 +1,15 @@
+Fresh/UnitAPPacketThreeCharts.lean:97:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/UnitAPPacketThreeCharts.lean:97:15: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/UnitAPPacketThreeCharts.lean:97:6: warning: 'exfalso' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/UnitAPPacketThreeCharts.lean:97:15: warning: 'linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.UnitAPPacketThreeCharts.chart_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.UnitAPPacketThreeCharts.chart_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.UnitAPPacketThreeCharts.clear_chart' depends on axioms: [propext, Classical.choice, Quot.sound]

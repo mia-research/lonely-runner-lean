@@ -1,0 +1,102 @@
+{
+  "recorded_at_utc": "2026-12-01T06:56:38.868397+00:00",
+  "fresh_checked": 18,
+  "original_checked": 14,
+  "fresh_timeouts": [
+    "Fresh.CertRR.B09836"
+  ],
+  "fresh_printed_axiom_footprints": 60,
+  "fresh_unexpected_axioms": [],
+  "foundation_named_axiom_footprints": 5,
+  "experimental_source_role_dispositions": 224,
+  "historical_blobs_pattern_scanned": 558,
+  "historical_only_relative_to_proof_roots_also_current_artifacts": 165,
+  "workitem_counts": [
+    [
+      "axiom_footprint",
+      "checked",
+      5
+    ],
+    [
+      "bounded_target_pattern_scan",
+      "checked",
+      558
+    ],
+    [
+      "claimed_parent_coverage",
+      "failed",
+      1
+    ],
+    [
+      "clean_replay",
+      "checked",
+      32
+    ],
+    [
+      "clean_replay",
+      "queued",
+      23216
+    ],
+    [
+      "clean_replay",
+      "timeout",
+      1
+    ],
+    [
+      "current_source_geometry_reconciliation",
+      "checked",
+      1
+    ],
+    [
+      "exact_generic_certificate_arithmetic",
+      "checked",
+      1
+    ],
+    [
+      "instance_namespace_census",
+      "checked",
+      1
+    ],
+    [
+      "membership",
+      "unresolved",
+      1
+    ],
+    [
+      "missing_source_resolution",
+      "unresolved",
+      1
+    ],
+    [
+      "recorded_input_provenance",
+      "checked",
+      1
+    ],
+    [
+      "role_and_duplicate_classification",
+      "checked",
+      224
+    ],
+    [
+      "role_and_relevance",
+      "queued",
+      558
+    ],
+    [
+      "semantic_disposition",
+      "queued",
+      23249
+    ],
+    [
+      "signature_domain",
+      "failed",
+      2
+    ],
+    [
+      "source_hash",
+      "checked",
+      23249
+    ]
+  ],
+  "scope": "Batch evidence; full audit remains open. Role classification and pattern discovery are not clean replay or proof review."
+}

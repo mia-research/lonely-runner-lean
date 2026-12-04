@@ -1,0 +1,478 @@
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4SplitChunkDef.lean:8:(`t ∈ gen 3 x`).  `m4Pinned_of_chunks` derives `M4BoxNoCarvePinned` from all 969 chunks; the
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4SplitChunkDef.lean:33:/-- **`M4BoxNoCarvePinned` from the 969 chunk verdicts and the stall-box residue.** -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4SplitChunkDef.lean:35:    FilterAssemblyPerBoxV2.M4BoxNoCarvePinned := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4ZoneAssembly.lean:7:# `M4BoxNoCarvePinned` and `ChainBoxSoundPinned` from gap-pattern zone certificates (2026-11-22)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4ZoneAssembly.lean:13:`w = 0`: a clear instant `R ∈ [1,7]`).  `m4Pinned_of_zone` proves `M4BoxNoCarvePinned` from a
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4ZoneAssembly.lean:38:/-- **`M4BoxNoCarvePinned` from the per-tuple zone verdicts.** -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4ZoneAssembly.lean:42:    M4BoxNoCarvePinned := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4ZoneAssembly.lean:185:/-- **`M4BoxNoCarvePinned` from the 969 chunk verdicts.** -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4ZoneAssembly.lean:187:    M4BoxNoCarvePinned := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4ZoneAssembly.lean:211:/-- **`ChainBoxSoundPinned` from the per-box zone verdicts (`w = 1`).** -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4ZoneAssembly.lean:214:    ChainBoxSoundPinned := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Grid.lean:17:* `gridGlobalIsolation : GridGlobalIsolation`.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Grid.lean:344:/-- **`GridGlobalIsolation`** (v9 Theorems 4 and 5 for a grid): a grid arrangement `v₀ + idx j · d`, with the indices
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Grid.lean:348:theorem gridGlobalIsolation : GridGlobalIsolation := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean:20:theorem, and the full composition `CoverData + outside + tail -> LonelyRunnerEight`.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean:72:  exists THEN box+join kills every `W₁` word), so its soundness hypothesis `OneSidedSound`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean:78:  intervals).  Its soundness `PairwiseSound` is OWED; the bridge consumes the disjunction
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean:95:`OneSidedSound`, `PairwiseSound`, `OutsideBelow17` (the `[17,23) ∪ (23,25) X24 ∪ [25,49)`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean:98:`Fresh/PinchCert.lean`, in progress), and `TailBelow17` (`[49,∞)`, open), plus `CoverData`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean:114:The remaining OWED props (`OneSidedSound`, `PairwiseSound`, `OutsideBelow17`, `TailBelow17`,
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean:1033:the OWED soundness direction, `OneSidedSound`/`PairwiseSound`.) -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean:1045:hypothesis `OneSidedSound` carries the condition and the bridge splits on the carve. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean:1058:def OneSidedSound : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean:1067:def PairwiseSound : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean:1094:def OutsideBelow17 : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean:1102:def TailBelow17 : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean:1229:`OneSidedSound` (splitting on whether the arrangement carves `[1,7]`), class (iv) via
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean:1230:`PairwiseSound`; the no-carve routes go through the `notCarve_witness` lonely point. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean:1232:    (hOneS : OneSidedSound) (hPair : PairwiseSound) {v : Fin 8 → ℝ} (hv : Fresh.IsArrangement v)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean:1303:    (hOneS : OneSidedSound) (hPair : PairwiseSound) (hOutside : OutsideBelow17)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean:1304:    (hTail : TailBelow17) : Fresh.FilterSkeleton.AllArrangementsLandBelow17 := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean:1322:theorem filterAssembly (hCover : CoverData) (hCP : ClearPointOfCert) (hOneS : OneSidedSound)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean:1323:    (hPair : PairwiseSound) (hOutside : OutsideBelow17) (hTail : TailBelow17) :
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean:1324:    Fresh.LonelyRunnerEight :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathLaws.lean:15:Setting.  A path of speeds `v : ℝ → Fin 8 → ℝ`, `ContinuousOn v (Set.Icc 0 1)` (as `Framework.DisplacementPath`), a
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathLaws.lean:42:* The content OWED, named and not assumed: `PathLonelyBound` (a uniform bound on the lonely witnesses; cap-shaped,
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathLaws.lean:43:  rule 7) and `SuccessorIsolation` (isolation at `s₀` persists to a neighbourhood).  `isoSet_eq_of_owed` is the
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathLaws.lean:411:arrangement `s₀`: that is the content owed (`PathLonelyBound`, `SuccessorIsolation`), not a result. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathLaws.lean:564:def PathLonelyBound (v : ℝ → Fin 8 → ℝ) (k : Fin 8) : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathLaws.lean:570:def SuccessorIsolation (v : ℝ → Fin 8 → ℝ) (k : Fin 8) : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathLaws.lean:576:below `B`).  Hypothesis `PathLonelyBound` is OWED, not proved. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathLaws.lean:578:    (hB : PathLonelyBound v k) : IsClosed (isoSet v k) := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathLaws.lean:587:set is `[0,1]`.  Hypotheses `PathLonelyBound` and `SuccessorIsolation` are OWED.  Rule 7: the first is cap-shaped.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathLaws.lean:590:    (hB : PathLonelyBound v k) (hS : SuccessorIsolation v k) (h0 : (0 : ℝ) ∈ isoSet v k) :
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Kernel.lean:128:    TailBelow17 := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:23:  * `IsStartBlocker`, `StartBlockers`: log E427 ("start blockers are exactly slot 0, or slot 7 with ε > 0"), recorded
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:27:  * `LandingIsFirstIsolation`, `CascadeFindsIsolation`: paper Theorems 11 and 12 (v9 §6), `Spec/Doors.lean`.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:95:def ClearIffPosition : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:104:def PositionAtStart : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:123:def StartBlockers : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:140:def StartOpening : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:148:def StartDisplacement : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:156:is none.  This is `IsMove` at `t = 1/(8 d_min)` rewritten through (ii) and `StartOpening`; it adds nothing to
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:161:def FirstMoveIsLargestStartOpening : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:180:Comparison with (b) `Fresh.CascadeForm` by definitions: (b) → (d2) by `a = 1` (the `example` below).
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:183:Fresh) gives (b) [reasoned].  So (d2) is a restatement of (b), and of `LonelyRunnerEight`, not a "where" statement. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:185:def GridInstantDisplacement : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:191:example : Fresh.CascadeForm → GridInstantDisplacement := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:203:def LandingIsFirstIsolation : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:213:def CascadeFindsIsolation : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:228:Finding [reasoned, not formalised]: the slot-7 hypothesis is idle; see `EnteringEdgeEveryMove`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:230:def EnteringEdgeSlotSeven : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:240:`d t₀ ≤ N + 7/8 ≤ N' − 1/8 < d t₁`.  So this follows from `IsMove` alone and implies `EnteringEdgeSlotSeven`; as a
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:244:def EnteringEdgeEveryMove : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:256:    `StartBlockers` (ii), `StartOpening`, `StartDisplacement`, `FirstMoveIsLargestStartOpening` (d1),
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:257:    `LandingIsFirstIsolation`, `CascadeFindsIsolation` (location relative to a given isolation),
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:258:    `EnteringEdgeSlotSeven` (d3), `EnteringEdgeEveryMove`.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:259:    Change-of-variable claims, neither shape: `ClearIffPosition`, `PositionAtStart`.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:260:  * Existence statements: `GridInstantDisplacement` (d2), which is a restatement of `Fresh.CascadeForm` (b)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean:261:    [one direction by `example`, the other reasoned through Theorem 13], hence of `Fresh.LonelyRunnerEight`.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Localisation.lean:14:* `candidateScaleForm_iff`: candidate (c) of `Framework.lean` is equivalent to `LonelyRunnerEight`.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Localisation.lean:271:restatement through Theorem 9, so it carries no information beyond `LonelyRunnerEight`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Localisation.lean:272:theorem candidateScaleForm_iff : CandidateScaleForm ↔ LonelyRunnerEight := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Localisation.lean:273:  unfold CandidateScaleForm LonelyRunnerEight
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ChainSplitCheck.lean:5:# `ChainBoxSoundPinned` from a two-window self-splitting checker (2026-11-22)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ChainSplitCheck.lean:10:`NoCarve`) or in `[9,15]` (the `W₁` window, the second disjunct of `ChainBoxSoundPinned` with
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ChainSplitCheck.lean:99:/-- **`ChainBoxSoundPinned` from the per-box verdicts.** -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ChainSplitCheck.lean:102:    ChainBoxSoundPinned := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4SplitFinal.lean:972:# `M4BoxNoCarvePinned`, proved (2026-11-22)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4SplitFinal.lean:992:/-- **`M4BoxNoCarvePinned` is proved.** -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4SplitFinal.lean:993:theorem m4BoxNoCarvePinned_proved : Fresh.FilterAssemblyPerBoxV2.M4BoxNoCarvePinned :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/LandingPath.lean:18:the owed `PathLonelyBound`).  Grades: [L].
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/OneSidedGlue.lean:8:pieces into the OneSided spine lift that `Fresh.FilterAssembly.OneSidedSound`'s conclusion
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/OneSidedGlue.lean:42:  `Fresh.FilterAssembly.OneSidedSound`'s exact conclusion shape for `g`.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/OneSidedGlue.lean:55:  `Fresh.FilterAssembly.OneSidedSound` hypothesis shape (quantified over `JoinFam` families)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/OneSidedGlue.lean:182:word demand is realized on `g`.  (Mirrors `Fresh.SpineSound.SpineTotalOneSided`, with the
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/OneSidedGlue.lean:194:W₀-chain-conditional bridge (`capChainsRealized`) give `Fresh.FilterAssembly.OneSidedSound`'s
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/OneSidedGlue.lean:232:`Fresh.FilterAssembly.OneSidedSound`'s conclusion shape; consuming it inside
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean:14:`PairwiseSound` instantiated at the empty family is the J2-region statement for every box
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean:16:the per-box totality datum `SpineTotalPairwise n fam` is the box conclusion itself
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean:28:`s1 = chain`): OWED `ChainBoxSound`, no carve or a `W₁` clear point over the box (68 one-sided
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean:30:(iii) otherwise (exactly the 12,540 M4 tuples [T]): OWED `M4BoxNoCarve`, box-wide no carve.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean:54:/-- `PairwiseSound` is the unconditional J2-region statement over every box. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean:56:    PairwiseSound ↔ ∀ n : Fin 7 → ℤ, InRange17 n → ∀ g : Fin 7 → ℝ,
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean:67:    Fresh.SpineSound.SpineTotalPairwise n fam ↔
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean:119:def M4BoxNoCarve : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean:125:point.  For a two-sided box with a valid family this is `SpineTotalPairwise` by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean:128:def ChainBoxSound : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean:158:theorem allLandBelow17_perBox (hM4 : M4BoxNoCarve) (hCh : ChainBoxSound)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean:200:/-- **The per-box assembly**: the J2 region needs exactly `M4BoxNoCarve` (12,540 boxes) and
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean:201:`ChainBoxSound` (73 boxes); the outside and tail are unchanged. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean:202:theorem filterAssemblyPerBox (hM4 : M4BoxNoCarve) (hCh : ChainBoxSound)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean:203:    (hOutside : OutsideBelow17) (hTail : TailBelow17) : LonelyRunnerEight := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandComp.lean:759:premises — the full chain from the per-band slots to `LonelyRunnerEight`.  The OWED
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandComp.lean:760:set beyond this file's slots is exactly {`TailBelow17`} plus the slots' pending
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandComp.lean:781:    (hTail : FilterAssembly.TailBelow17) : LonelyRunnerEight :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:20:  - `PositionAtStart`: the identity `position ρ 1 = (⌊ρ⌋ mod 8) + frac ρ` holds for every real `ρ`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:22:  - `ClearIffPosition`: holds for every `R` (not only `R ≥ 1`), using only `m ≠ 0` (`clear_iff_position_core`).
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:23:  - `EnteringEdgeSlotSeven`: the slot-7 hypothesis is idle (`enteringEdge_firstMove`, no slot hypothesis); so are
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:24:    the hypotheses `0 < t₀` and `t₁ ≠ t₀` of `EnteringEdgeEveryMove` (`enteringEdge_anyMove`).  Why: a move either
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:166:/-- **`ClearIffPosition`** [L]: out of the way at the instant of state `R` iff the position is in `[1, 7]`.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:168:theorem clearIffPosition : ClearIffPosition := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:175:/-- **`PositionAtStart`** [L]: an identity, true for every real reading (`position_one`). -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:176:theorem positionAtStart : PositionAtStart := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:184:/-- **`StartBlockers`** [L]: in the way at the bound iff slot `0`, or slot `7` with `ε > 0`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:185:theorem startBlockers : StartBlockers := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:223:/-- **`StartOpening`** [L]: a start blocker's next opening is the state `(8L + 1)/ρ`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:224:theorem startOpening : StartOpening := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:240:/-- **`StartDisplacement`** [L]: slot `0` pushes the state by `(1 − ε)/ρ`, slot `7` by `(2 − ε)/ρ`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:241:theorem startDisplacement : StartDisplacement := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:280:/-- **`FirstMoveIsLargestStartOpening`** [L]: the first move, read through the start blockers. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:281:theorem firstMoveIsLargestStartOpening : FirstMoveIsLargestStartOpening := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:361:/-- **`EnteringEdgeEveryMove`** [L], from `enteringEdge_anyMove` (its hypotheses `0 < t₀`, `t₁ ≠ t₀` are idle). -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:362:theorem enteringEdgeEveryMove : EnteringEdgeEveryMove := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:368:/-- **The first move, with no slot hypothesis** [L]: the statement of `EnteringEdgeSlotSeven` with its hypothesis
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:379:/-- **`EnteringEdgeSlotSeven`** [L], from `enteringEdge_firstMove`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:380:theorem enteringEdgeSlotSeven : EnteringEdgeSlotSeven := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:388:/-- **`LandingIsFirstIsolation`** [L]: a landing of the cascade from the bound is the first isolation. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:389:theorem landingIsFirstIsolation : LandingIsFirstIsolation := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:420:/-- **`CascadeFindsIsolation`** [L]: given an isolation at `t > 0`, the cascade from the bound lands at or before `t`.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean:423:theorem cascadeFindsIsolation : CascadeFindsIsolation := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandCertDataExt.lean:7:The band data disjunction `Fresh.BandNoCarve.BandCertData` (fixed-R0, window-type,
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandCertDataExt.lean:13:other no-carve schemas, giving `bandNoCarve6 : BandCertData6 → OutsideBelow17`.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandCertDataExt.lean:47:/-- The per-tuple reading of the five-schema disjunction `BandCertData`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandCertDataExt.lean:67:/-- `BandCertData` is the five-schema part of `BandCertData6`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandCertDataExt.lean:68:theorem bandCertData6_of_bandData (h : BandCertData) : BandCertData6 :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandCertDataExt.lean:91:`OutsideBelow17`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandCertDataExt.lean:92:theorem outsideBelow17_of_bandData6 (hData : BandCertData6) : OutsideBelow17 := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandCertDataExt.lean:98:/-- **The main theorem, `OutsideBelow17`'s statement verbatim**, from the extended band
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterSkeleton.lean:37:The bridge to the shape filter (`FilterShapeBridge`, OWED): E802's completeness statement is
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterSkeleton.lean:39:proved fragment (no counterexamples survive: `LonelyRunnerEight` and emptiness of
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterSkeleton.lean:260:    LonelyRunnerEight := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterSkeleton.lean:313:def FilterShapeBridge : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterSkeleton.lean:352:def BoxSpineCover : Prop := AllArrangementsLabelled
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterSkeleton.lean:354:#print axioms BoxSpineCover
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean:9:The covering premise of the terminal assembly is upgraded from `BandCertData` (five
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean:23:`Fresh.BandCertDataExt`) and `TailBelow17` (the above-51 dispatch; the [49,51] strip is
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean:32:    (hM4 : FilterAssemblyPerBoxV2.M4BoxNoCarvePinned)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean:33:    (hChain : FilterAssemblyPerBoxV2.ChainBoxSoundPinned)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean:34:    (hBand : BandCertData6) (hTail : FilterAssembly.TailBelow17) : LonelyRunnerEight :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean:39:direction; at six schemas no reduction to `BandCertData` is possible (the off-plane
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean:42:    (hBand : BandCertData6) (hTail : FilterAssembly.TailBelow17) : LonelyRunnerEight :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Doors.lean:29:  arrangements, is exactly `LonelyRunnerEight`.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Doors.lean:45:all arrangements is equivalent to `LonelyRunnerEight` (`global_door_iff` and its two instances, plus
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Doors.lean:372:exactly `LonelyRunnerEight`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Doors.lean:375:    (∀ v, IsArrangement v → ∀ k m, IsDmin v k m → P v k m) ↔ LonelyRunnerEight := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Doors.lean:388:      BddAbove (Set.range (cascadeSeq (disparitySet v k) (1 / (8 * m))))) ↔ LonelyRunnerEight :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Doors.lean:398:      LonelyRunnerEight :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/RouteAssembly.lean:26:(`AdmissibleRUp v k`) is isolated for subject `k`.  `lonelyRunnerEight_of_remainder` concludes `LonelyRunnerEight` from
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/RouteAssembly.lean:27:it, and `remainder_iff` shows that hypothesis is equivalent to `LonelyRunnerEight`: it is the whole of what is owed
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/RouteAssembly.lean:60:    (hrem : ∀ v : Fin 8 → ℝ, ∀ k, AdmissibleRUp v k → Isolation v k) : LonelyRunnerEight := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/RouteAssembly.lean:67:/-- The hypothesis is exactly what is owed: link 4 on the remainder is equivalent to `LonelyRunnerEight`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/RouteAssembly.lean:69:    (∀ v : Fin 8 → ℝ, ∀ k, AdmissibleRUp v k → Isolation v k) ↔ LonelyRunnerEight := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandPinchData.lean:60:  `Fresh.BandNoCarve.BandCertData`'s hypothesis, not this file's.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Checked.lean:37:    TailBelow17 := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalData.lean:7:attempt for `Fresh.SpineSound`'s two hypothesis-carrying branches (`SpineTotalPairwise`,
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalData.lean:8:`SpineTotalOneSided`), box by box, from `experiments/n8/j2_cycle_v12.out` (5 two-sided boxes)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalData.lean:36:  `Fresh.FrontierFamilyCap.FrontierCarveCap`'s docstring).  The three rule-22 fields for
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalData.lean:63:chain cap forced by the box interval alone, then `SpineTotalPairwise` holds trivially —
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalData.lean:73:    SpineTotalPairwise n fam := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalData.lean:80:box interval alone, `SpineTotalOneSided` holds — again without using the chain, carve or
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalData.lean:86:    SpineTotalOneSided n fam := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalData.lean:113:(the `d·d̄ ≤ 1` law).  So any `SpineTotalOneSided` instance proved from caps alone is a
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalData.lean:176:`SpineTotalOneSided` (`spineTotalOneSided_of_intervalForcedDemand`) always yields an empty
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalData.lean:194:`SpineTotalPairwise` (whose `EdgeRealized` conclusion needs both) is never
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalData.lean:594:`Fresh.FrontierFamilyCap.FrontierCarveCap`'s docstring).  With (a)+(b) per box, the
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathForm.lean:7:`Fresh.Framework` proves `LonelyRunnerEight → DisplacementPath`.  This file proves the converse,
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathForm.lean:10:What the result says, and no more: the path form (a) is a RESTATEMENT of `LonelyRunnerEight`.  Neither direction proves
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathForm.lean:21:4. `DisplacementPath` at `s = 1` gives isolation of every subject of `w = v ∘ π`, and step 1 transports it to `v`.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathForm.lean:177:theorem displacementPath_imp_lonelyRunnerEight : DisplacementPath → LonelyRunnerEight := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathForm.lean:190:theorem displacementPath_iff : DisplacementPath ↔ LonelyRunnerEight :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ChainSplitFinal.lean:11:# `ChainBoxSoundPinned`, proved (2026-11-22)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ChainSplitFinal.lean:26:/-- **`ChainBoxSoundPinned` is proved.** -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ChainSplitFinal.lean:27:theorem chainBoxSoundPinned_proved : Fresh.FilterAssemblyPerBoxV2.ChainBoxSoundPinned := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WordCoverSide.lean:57:spine carries (`Fresh.SpineSound.SpineTotalOneSided`,
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WordCoverSide.lean:229:argument recorded as missing in `Fresh.FrontierFamilyCap.FrontierCarveCap`'s docstring):
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Cascade.lean:8:`CascadeForm`, `LonelyRunnerEight`).  Nothing is imported from the existing `LonelyRunner` repo; every proof below
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Cascade.lean:19:  (`cascadeFixes_iff_isolation`), and `CascadeForm ↔ LonelyRunnerEight` (`cascadeForm_iff`).
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Cascade.lean:462:/-- **Candidate (b) is the conjecture**: `CascadeForm ↔ LonelyRunnerEight`.  So (b) is a restatement, not a reduction:
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Cascade.lean:464:theorem cascadeForm_iff : CascadeForm ↔ LonelyRunnerEight := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FrontierCarveCapFalse.lean:5:# `FrontierCarveCap` is false: an explicit counterexample, native
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FrontierCarveCapFalse.lean:7:Written 2026-11-06.  New file; nothing existing is edited.  `Fresh.FrontierFamilyCapV2.FrontierCarveCap`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FrontierCarveCapFalse.lean:80:/-- **`FrontierCarveCap` is false.** -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FrontierCarveCapFalse.lean:81:theorem not_frontierCarveCap : ¬ FrontierCarveCap := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Framework.lean:95:def GridGlobalIsolation : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Framework.lean:104:def LonelyRunnerEight : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Framework.lean:113:def DisplacementPath : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Framework.lean:141:def CascadeForm : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Framework.lean:152:def CandidateScaleForm : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Framework.lean:160:theorem lonelyRunnerEight_imp_displacementPath : LonelyRunnerEight → DisplacementPath :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ChainZoneFinal.lean:12:# `ChainBoxSoundPinned`, proved (2026-11-22)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ChainZoneFinal.lean:27:theorem chainBoxSoundPinned_proved : ChainBoxSoundPinned := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean:9:**Defect in `FilterAssemblyPerBox.M4BoxNoCarve` [T, `experiments/n8/m4_negcycle_v1_boxes.jsonl`].**
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean:13:reading `302526/221983`.  So `M4BoxNoCarve` as stated is not the record's statement; the record
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean:32:/-- **OWED — the M4 boxes, pinned.**  As `M4BoxNoCarve`, with the least reading at `1`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean:34:def M4BoxNoCarvePinned : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean:38:/-- **OWED — the 73 chain boxes, pinned.**  As `ChainBoxSound`, with the least reading at `1`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean:40:def ChainBoxSoundPinned : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean:45:theorem m4_pinned_of_unpinned (h : M4BoxNoCarve) : M4BoxNoCarvePinned :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean:50:theorem chain_pinned_of_unpinned (h : ChainBoxSound) : ChainBoxSoundPinned :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean:69:theorem allLandBelow17_perBoxPinned (hM4 : M4BoxNoCarvePinned) (hCh : ChainBoxSoundPinned)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean:113:theorem filterAssemblyPerBoxPinned (hM4 : M4BoxNoCarvePinned) (hCh : ChainBoxSoundPinned)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean:114:    (hOutside : OutsideBelow17) (hTail : TailBelow17) : LonelyRunnerEight := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ResolutionReal.lean:18:Grades: [L].  Not claimed: a bound on the lap `n` (that is the owed `PathLonelyBound` / `WindowBound`).
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailFast.lean:25:* `tailFast_of_nstar` [L]: the part of `TailBelow17` with a fast top reading follows from
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/RouteAssemblyNat.lean:18:  `1/8`-clear instant) gives `LonelyRunnerEight` on real arrangements.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/RouteAssemblyNat.lean:41:theorem lonelyRunnerEight_of_natLonely8 (h : RealFromNat.NatLonely8) : LonelyRunnerEight :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/RouteAssemblyNat.lean:44:theorem lonelyRunnerEight_of_rest6 (h : FlankBand.ResidualRest6) : LonelyRunnerEight :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssemblyReduced.lean:11:`Fresh.BandNoCarve.filterAssembly_of_bandData` takes four premises: `M4BoxNoCarvePinned`,
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssemblyReduced.lean:12:`ChainBoxSoundPinned`, `BandCertData`, `TailBelow17`.  The first is
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssemblyReduced.lean:15:What remains is `BandCertData` and `TailBelow17`.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssemblyReduced.lean:22:/-- **`LonelyRunnerEight` from the two remaining premises.** -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssemblyReduced.lean:23:theorem lonelyRunnerEight_of_band_tail (hBand : BandCertData) (hTail : TailBelow17) :
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssemblyReduced.lean:24:    LonelyRunnerEight :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:13:The two owed statements of `PathLaws` are `SuccessorIsolation` and `PathLonelyBound` (the latter is cap-shaped, rule 7).
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:18:  arrangements gives `isoSet = [0,1]`, hence `SuccessorIsolation` (every point of `[0,1]` has the neighbourhood
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:20:* (2) `PathLonelyBound` against the conjecture.  `pathLonelyBound_iff_localBound` (a uniform bound is the same as a
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:55:/-! ## (1) The conjecture gives the isolation set `[0,1]`, hence `SuccessorIsolation` -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:58:theorem lre_isoSet_eq (h : LonelyRunnerEight) {v : ℝ → Fin 8 → ℝ}
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:65:/-- **`LonelyRunnerEight → SuccessorIsolation`** [L].  Precisely: for every path of arrangements on `[0,1]` and every
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:68:theorem lre_imp_successorIsolation (h : LonelyRunnerEight) {v : ℝ → Fin 8 → ℝ}
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:69:    (hv : ∀ s ∈ Set.Icc (0 : ℝ) 1, IsArrangement (v s)) (k : Fin 8) : SuccessorIsolation v k := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:78:`SuccessorIsolation` that the real-line induction uses. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:83:/-- `SuccessorIsolation` is strictly more than `RightIsolation` in form (two-sided neighbourhood) [L]. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:84:theorem successorIsolation_imp_right {v : ℝ → Fin 8 → ℝ} {k : Fin 8} (hS : SuccessorIsolation v k) :
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:94:theorem lre_imp_right (h : LonelyRunnerEight) {v : ℝ → Fin 8 → ℝ}
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:100:theorem lre_imp_closed (h : LonelyRunnerEight) {v : ℝ → Fin 8 → ℝ}
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:106:/-- `SuccessorIsolation` with `0 ∈ isoSet` gives only a start interval [L]: openness at `0`.  Nothing beyond the
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:108:theorem successorIsolation_only_openness {v : ℝ → Fin 8 → ℝ} {k : Fin 8} (hS : SuccessorIsolation v k)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:129:    PathLonelyBound v k ↔ ∀ s₀ ∈ Set.Icc (0 : ℝ) 1, LocalBound v k s₀ := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:341:    (hB : PathLonelyBound v k) : LeftClosed v k :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:357:classifies the pair (closedness, persistence to the right): together they are `LonelyRunnerEight`, as stage 1 showed for
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:360:    LonelyRunnerEight ↔
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:379:/-- The two owed statements together (the bound on every admissible grid-start path, and `SuccessorIsolation`) imply the
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:383:    (hB : ∀ v : ℝ → Fin 8 → ℝ, AdmissiblePath v → IsGrid (v 0) → ∀ k, PathLonelyBound v k)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:384:    (hS : ∀ v : ℝ → Fin 8 → ℝ, AdmissiblePath v → IsGrid (v 0) → ∀ k, SuccessorIsolation v k) :
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:385:    LonelyRunnerEight :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:395:def ConjectureGivesBound : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean:396:  LonelyRunnerEight → ∀ v : ℝ → Fin 8 → ℝ, AdmissiblePath v → IsGrid (v 0) → ∀ k, PathLonelyBound v k
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4ZoneFinal.lean:157:# `M4BoxNoCarvePinned`, proved (2026-11-22)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4ZoneFinal.lean:180:theorem m4BoxNoCarvePinned_proved : M4BoxNoCarvePinned := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TwoScale.lean:33:  proof that it is EXACTLY the existence of a lonely instant of `D` (an `↔`, so nothing is easier).  `CompatAll`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TwoScale.lean:485:def CompatAll : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailDispatchRebuilt.lean:15:The above-51 branch of `TailBelow17` needs the unbounded dispatch whose Lean
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailDispatchRebuilt.lean:41:`tailBelow17_of_above51` to the full `TailBelow17`.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailDispatchRebuilt.lean:329:/-- **The tail rebuilt**: the dispatch slots give the full `TailBelow17` —
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailDispatchRebuilt.lean:333:    Fresh.FilterAssembly.TailBelow17 :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean:5:# Band certificates for `OutsideBelow17`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean:12:`BandCertData` is the covering obligation for the normalized tuples. The per-certificate
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean:15:least reading pinned to `1`, and takes `TailBelow17` as a separate hypothesis.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean:99:def BandCertData : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean:281:/-- **The O3 composition**: band totality (`BandCertData`, [PROVISIONAL: covering]) plus
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean:283:`OutsideBelow17` — every arrangement with a normalised reading past 17 but none past 49
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean:288:theorem outsideBelow17_of_bandData (hData : BandCertData) : OutsideBelow17 := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean:292:  -- the band carries a certificate (`BandCertData`).  Claim it supports:
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean:293:  -- `OutsideBelow17` for this arrangement (the cascade lands below 17), via the schema
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean:300:/-- **The main theorem, `OutsideBelow17`'s statement verbatim** (unfolded
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean:301:statement-for-statement from `Fresh.FilterAssembly.OutsideBelow17`): the band certificates
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean:303:theorem bandNoCarve (hData : BandCertData) :
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean:393:open way-zones at `R = 1`, the fixed-R₀ schema covers the band, so `BandCertData` holds.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean:394:**[PROVISIONAL: covering]**, claim it supports: `OutsideBelow17` (via
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean:400:    BandCertData := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean:409:`OutsideBelow17` directly. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean:411:    (h : ∀ g : Fin 7 → ℝ, BandRange g → ∀ i, AvoidsZonesAtOne (g i)) : OutsideBelow17 :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean:418:    (hM4 : FilterAssemblyPerBoxV2.M4BoxNoCarvePinned)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean:419:    (hChain : FilterAssemblyPerBoxV2.ChainBoxSoundPinned)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean:420:    (hBand : BandCertData) (hTail : TailBelow17) : LonelyRunnerEight :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FrontierFamilyCapV2.lean:47:OWED: `FrontierCarveCap` — the classifier step (a carve with the end-pins forces the seam),
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FrontierFamilyCapV2.lean:211:def FrontierCarveCap : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean:4:# Spine soundness: the raw-edge conflict engine behind `OneSidedSound` / `PairwiseSound`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean:10:`Fresh.FilterAssembly.OneSidedSound` / `PairwiseSound` consume.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean:28:* OWED (named, data-side): `SpineTotalOneSided` / `SpineTotalPairwise` — the per-box
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean:167:def SpineTotalPairwise (n : Fin 7 → ℤ) (fam : Finset JoinEdge) : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean:179:def SpineTotalOneSided (n : Fin 7 → ℤ) (fam : Finset JoinEdge) : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean:190:`Fresh.FilterAssembly.OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean:192:    (_hrange : InRange17 n) (hfam : JoinFam n fam) (htotal : SpineTotalOneSided n fam)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean:207:`Fresh.FilterAssembly.PairwiseSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean:209:    (_hrange : InRange17 n) (hfam : JoinFam n fam) (htotal : SpineTotalPairwise n fam)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean:287:theorem pairwise_box_12568 (htotal : SpineTotalPairwise
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean:301:theorem pairwise_box_134556_8 (htotal : SpineTotalPairwise
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean:315:theorem pairwise_box_134456_7 (htotal : SpineTotalPairwise
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean:329:theorem pairwise_box_134567_8 (htotal : SpineTotalPairwise
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean:343:theorem pairwise_box_123456_7 (htotal : SpineTotalPairwise
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalProof.lean:8:of the OneSided branch: the three proved pieces compose to the assembly's `OneSidedSound`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalProof.lean:48:  `Fresh.FilterAssembly.OneSidedSound`, in the composed-family form the glue consumes;
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalProof.lean:58:  the OneSided kill exactly as `Fresh.FilterAssembly.OneSidedSound`'s docstring describes
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalProof.lean:74:* The verbatim `Fresh.FilterAssembly.OneSidedSound` consumption additionally needs the
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalProof.lean:146:faces.  The conclusion is verbatim `Fresh.FilterAssembly.OneSidedSound`'s conclusion shape,
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalProof.lean:149:hypothesis carries the condition, per `Fresh.FilterAssembly.OneSidedSound`'s docstring). -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalProof.lean:339:form the artifact's one-sided kill takes (per `Fresh.FilterAssembly.OneSidedSound`'s
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/LeftClosedAlone.lean:22:  `LonelyRunnerEight`; `lre_iff_leftClosed`: the two are equivalent.  `RightIsolation` is not used.
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/LeftClosedAlone.lean:341:    (h : ∀ v : ℝ → Fin 8 → ℝ, AdmissiblePath v → IsGrid (v 0) → ∀ k, LeftClosed v k) : LonelyRunnerEight := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/LeftClosedAlone.lean:351:    LonelyRunnerEight ↔ ∀ v : ℝ → Fin 8 → ℝ, AdmissiblePath v → IsGrid (v 0) → ∀ k, LeftClosed v k :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4SplitAssembly.lean:6:# `M4BoxNoCarvePinned` from the self-splitting checker (2026-11-22)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4SplitAssembly.lean:12:`check 64 1`.  `m4Pinned_of_checkT` proves `M4BoxNoCarvePinned` from `checkT` on every sorted
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4SplitAssembly.lean:92:/-- **OWED — the stall boxes.**  `M4BoxNoCarvePinned` restricted to the boxes of `stallBoxes`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4SplitAssembly.lean:119:/-- **`M4BoxNoCarvePinned` from the per-tuple verdicts.** -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4SplitAssembly.lean:123:    M4BoxNoCarvePinned := by
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FrontierFamilyCap.lean:48:OWED: `FrontierCarveCap` — the classifier step (a carve with the end-pins forces the seam),
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FrontierFamilyCap.lean:197:def FrontierCarveCap : Prop :=
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4FixBankC3.lean:91:per-box emission can reach `M4BoxNoCarvePinned`.  This rung banks the inventory, the
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4FixBankC3.lean:465:`M4BoxNoCarvePinned`.  This is the honest terminal shape of this rung. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:12:  `ComposedFamData → ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:32:  (`oneSidedSound_of_composedData`) to `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:44:DISCHARGED — no longer a hypothesis — and `Fresh.FilterAssembly.PairwiseSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:45:conclusion shape reduces to the pairwise totality OWED `SpineTotalPairwise` (`Fresh.SpineSound`).
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:63:* The verbatim `Fresh.FilterAssembly.OneSidedSound` HYPOTHESIS shape additionally needs the
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:178:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:190:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:289:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:301:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:400:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:412:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:511:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:523:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:622:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:634:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:733:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:745:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:844:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:856:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:955:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:967:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1066:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1078:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1177:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1189:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1289:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1301:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1400:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1412:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1471:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1483:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1542:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1554:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1613:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1625:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1684:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1696:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1755:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1767:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1826:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1838:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1897:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1909:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1968:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:1980:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2039:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2051:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2110:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2122:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2181:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2193:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2252:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2264:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2323:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2335:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2394:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2406:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2465:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2477:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2536:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2548:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2607:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2619:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2678:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2690:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2749:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2761:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2820:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2832:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2891:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2903:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2962:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:2974:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3033:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3045:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3104:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3116:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3175:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3187:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3246:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3258:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3317:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3329:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3388:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3400:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3459:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3471:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3530:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3542:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3601:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3613:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3672:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3684:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3743:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3755:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3814:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3826:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3885:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3897:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3956:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:3968:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4027:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4039:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4098:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4110:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4169:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4181:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4240:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4252:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4311:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4323:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4382:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4394:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4453:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4465:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4524:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4536:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4595:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4607:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4666:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4678:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4737:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4749:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4808:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4820:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4879:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4891:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4950:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:4962:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5021:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5033:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5092:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5104:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5163:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5175:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5234:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5246:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5305:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5317:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5376:ComposedTotalOneSided → oneSidedSound_of_composedData → OneSidedSound`. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5388:(`oneSidedSound_of_composedData`) — `Fresh.FilterAssembly.OneSidedSound`'s exact
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5410:`Fresh.FilterAssembly.PairwiseSound`'s exact conclusion shape reduces to the pairwise
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5411:totality OWED `SpineTotalPairwise` (`Fresh.SpineSound`) at that family. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5413:    (htotal : SpineTotalPairwise (![1, 2, 3, 4, 5, 6, 8] : Fin 7 → ℤ) fam12568)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5426:`Fresh.FilterAssembly.PairwiseSound`'s exact conclusion shape reduces to the pairwise
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5427:totality OWED `SpineTotalPairwise` (`Fresh.SpineSound`) at that family. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5429:    (htotal : SpineTotalPairwise (![1, 3, 4, 5, 5, 6, 8] : Fin 7 → ℤ) fam134556_8)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5442:`Fresh.FilterAssembly.PairwiseSound`'s exact conclusion shape reduces to the pairwise
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5443:totality OWED `SpineTotalPairwise` (`Fresh.SpineSound`) at that family. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5445:    (htotal : SpineTotalPairwise (![1, 3, 4, 4, 5, 6, 7] : Fin 7 → ℤ) fam134456_7)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5458:`Fresh.FilterAssembly.PairwiseSound`'s exact conclusion shape reduces to the pairwise
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5459:totality OWED `SpineTotalPairwise` (`Fresh.SpineSound`) at that family. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5461:    (htotal : SpineTotalPairwise (![1, 3, 4, 5, 6, 7, 8] : Fin 7 → ℤ) fam134567_8)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5474:`Fresh.FilterAssembly.PairwiseSound`'s exact conclusion shape reduces to the pairwise
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5475:totality OWED `SpineTotalPairwise` (`Fresh.SpineSound`) at that family. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5477:    (htotal : SpineTotalPairwise (![1, 2, 3, 4, 5, 6, 7] : Fin 7 → ℤ) fam123456_7)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5501:`Fresh.FilterAssembly.OneSidedSound`'s conclusion shape, for every covered box. -/
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5514:→ oneSidedSound_of_composedData → OneSidedSound`, per covered box, with the two data-side
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TotalityLifts.lean:5533:    (hrange : InRange17 n) (hfam : JoinFam n fam) (htotal : SpineTotalPairwise n fam)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/MechDataBatch.lean:46:  `Fresh.SpineSound.SpineTotalOneSided`, stated once here; the 68 boxes have no banked
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/MechDataBatch.lean:191:`Fresh.SpineSound.SpineTotalOneSided` (the 68 one-sided boxes' banked per-box families are
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/MechDataBatch.lean:23523:    (htotal : SpineTotalPairwise (![1, 2, 3, 4, 5, 6, 7] : Fin 7 → ℤ) fam123456_7)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/MechDataBatch.lean:23540:    (htotal : SpineTotalPairwise (![1, 2, 3, 4, 5, 6, 8] : Fin 7 → ℤ) fam12568)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/MechDataBatch.lean:23557:    (htotal : SpineTotalPairwise (![1, 3, 4, 4, 5, 6, 7] : Fin 7 → ℤ) fam134456_7)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/MechDataBatch.lean:23574:    (htotal : SpineTotalPairwise (![1, 3, 4, 5, 5, 6, 8] : Fin 7 → ℤ) fam134556_8)
+/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/MechDataBatch.lean:23591:    (htotal : SpineTotalPairwise (![1, 3, 4, 5, 6, 7, 8] : Fin 7 → ℤ) fam134567_8)

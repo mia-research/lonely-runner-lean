@@ -1,0 +1,327 @@
+{
+  "status": "checked scoped integration, no global coverage claim",
+  "modules": [
+    {
+      "module": "H1HullClearanceV4",
+      "source_sha256": "725858ad07450910dec80630f606602e638c4059bbc24d0ca462858af30a946f",
+      "output_sha256": "0fde3f8cba14f3b4471e1e178cef25b0919fb746b0c9fe4c4383fec6abef4c61",
+      "axiom_rows": [
+        [
+          "N8Review.H1Hull.positive_endpoint_clear",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.H1Hull.negative_endpoint_clear",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.H1Hull.hull_clear_point",
+          "propext, Classical.choice, Quot.sound"
+        ]
+      ],
+      "axiom_free_rows": []
+    },
+    {
+      "module": "H1PhysicalAdapterV2",
+      "source_sha256": "da87dbc0c846d6f5db0d9cb213d1483ce62946cd8de2a9b6396c76d050bf23ac",
+      "output_sha256": "6ac3e62d5e76eeab0eb4d822360f255b2cb5c4ed9ad8961115ac8410bdbd5693",
+      "axiom_rows": [
+        [
+          "N8Review.H1PhysicalAdapter.physical_isolation_and_cascadeFixes_of_hull",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ]
+      ],
+      "axiom_free_rows": []
+    },
+    {
+      "module": "H1Caps234JoinV2",
+      "source_sha256": "52a7cf0454935f85c3fe89276b27712084f9416f92e2de45d97873f982f8b717",
+      "output_sha256": "d016ddf5fa80c463852bd327738c3f1d39fd671cdcbee56fa332cf745bc0251e",
+      "axiom_rows": [
+        [
+          "N8Review.H1Caps234Join.storedBox_subset_Hull",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.H1Caps234Join.stored_caps234_box_physical_adapter",
+          "propext, Classical.choice, Quot.sound"
+        ]
+      ],
+      "axiom_free_rows": [
+        "N8Review.H1Caps234Join.caps234Rows_count",
+        "N8Review.H1Caps234Join.caps234Rows_leafIds_nodup",
+        "N8Review.H1Caps234Join.caps234Rows_withinHullBounds",
+        "N8Review.H1Caps234Join.caps234Rows_withinHullBounds"
+      ]
+    },
+    {
+      "module": "H1Caps234AxiomsV1",
+      "source_sha256": "7c8c09610fe4186e2f681c56a14ad6be6df99743dbd6426c37ee976ab1486140",
+      "output_sha256": "66d12064efde25d4a62d03234c81d2c870f4655f813f80127c0d7f71f1fcdb68",
+      "axiom_rows": [
+        [
+          "N8Review.H1Caps234Join.closed_interval_inside_hull",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.H1Caps234Join.stored_caps234_box_physical_adapter",
+          "propext, Classical.choice, Quot.sound"
+        ]
+      ],
+      "axiom_free_rows": []
+    },
+    {
+      "module": "Parent2529CascadeV3",
+      "source_sha256": "2ba26e14423290afb7d22a1e5cc5f18e903e8ad4a3e40adb6e8d5ace51e2bd03",
+      "output_sha256": "b34f97fc83b9c80efd57419fefaf349eff3a4484f5c88db7fe16e6b32aaf0880",
+      "axiom_rows": [
+        [
+          "N8Review.Parent2529CascadeV3.x4_opening_dominates_top",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529CascadeV3.x3_clear_after_A",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529CascadeV3.x3_clear_after_H",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529CascadeV3.parent_move_of_latest_candidate",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529CascadeV3.parent_move_of_unique_blocker",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529CascadeV3.parent_step_eq_of_move",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529CascadeV3.parent_step_eq_of_clear",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529CascadeV3.reading_mem",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529CascadeV3.reading_index_of_mem",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529CascadeV3.inWay_of_scaled_zone",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529CascadeV3.clear_of_scaled_gap",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529CascadeV3.nextOpening_scaled_lap",
+          "propext, Classical.choice, Quot.sound"
+        ]
+      ],
+      "axiom_free_rows": []
+    },
+    {
+      "module": "Parent2529StartV1",
+      "source_sha256": "7e7730ad619adb41ce31f132f78568ba7828102f4a739a276c7c7f0e69a6e376",
+      "output_sha256": "50b3d3e5e2f72cba19f76ad69d38a44f62e020a8e3b913e60baedfc48913ba49",
+      "axiom_rows": [
+        [
+          "N8Review.Parent2529Start.start_clear_except",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529Start.start_move_to_E",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529Start.start_step_to_E",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529Start.start_step_fixed",
+          "propext, Classical.choice, Quot.sound"
+        ]
+      ],
+      "axiom_free_rows": []
+    },
+    {
+      "module": "Parent2529TerminalV1",
+      "source_sha256": "2adcd7e989bc1310426c02fa4a95daa4661a02af6790eeeb97e9b3fadae6e646",
+      "output_sha256": "cd878e46d9087ba315b48ed11302456fa6cd507e4bffdacf3a13d45060e4de6f",
+      "axiom_rows": [
+        [
+          "N8Review.Parent2529Terminal.terminal_clear",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529Terminal.terminal_isMove_self",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529Terminal.terminal_step_fixed",
+          "propext, Classical.choice, Quot.sound"
+        ]
+      ],
+      "axiom_free_rows": []
+    },
+    {
+      "module": "Parent2529PhasesV1",
+      "source_sha256": "44432e8470577c5a338846c46e6f9319c23375718a1078b5bd388a42788af721",
+      "output_sha256": "84ed03009f46ae0db771bc6c624bad448053749b9040b3fa74ca752d04028786",
+      "axiom_rows": [
+        [
+          "N8Review.Parent2529Phases.ratio_clear",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529Phases.ratio_phase",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529Phases.E_clear_except",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529Phases.E_x4_clear",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529Phases.E_top_clear",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529Phases.F_clear_except",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529Phases.F_x4_clear",
+          "propext, Classical.choice, Quot.sound"
+        ]
+      ],
+      "axiom_free_rows": []
+    },
+    {
+      "module": "Parent2529MovesV1",
+      "source_sha256": "23220d83500b8c1dbe1fa2895505af59d2ebb000a56d514eff398aa222b47b9d",
+      "output_sha256": "9cdef8080149079fccf4e35709d77828b6847a82f2f1638e67e06188a2fadf7c",
+      "axiom_rows": [
+        [
+          "N8Review.Parent2529Moves.E_x4_phase",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529Moves.E_top_phase",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529Moves.E_top_zone_of_way",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529Moves.E_move_to_A",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529Moves.E_move_to_F",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529Moves.E_step_fixed",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529Moves.F_x4_phase",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529Moves.F_move_to_A",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529Moves.F_step_fixed",
+          "propext, Classical.choice, Quot.sound"
+        ]
+      ],
+      "axiom_free_rows": []
+    },
+    {
+      "module": "Parent2529AHLandingV2",
+      "source_sha256": "48b46fabff8ca652ea33f74bf6f98e5b6500e32b3ba606a8d053af234a68cb37",
+      "output_sha256": "39373b28fcb7296b9c26fee3732153768a2f50c8e6014c91d13f517bac0e8647",
+      "axiom_rows": [
+        [
+          "N8Review.Parent2529AHLanding.x4_landing_clear_except_top",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529AHLanding.top_phase_at_x4_landing",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529AHLanding.x4_landing_top_move",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529AHLanding.x4_landing_step_and_terminal",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529AHLanding.x4_landing_step_fixed",
+          "propext, Classical.choice, Quot.sound"
+        ]
+      ],
+      "axiom_free_rows": []
+    },
+    {
+      "module": "Parent2529CascadeChainsV1",
+      "source_sha256": "4f94e0029424dc7ebf1fd0ca41d76b7993a47067d1107dc0812938d6e70baed3",
+      "output_sha256": "2de193a2ff04c67a673aa73470693efa98670f48006d37a58da90b0d2f8cf763",
+      "axiom_rows": [
+        [
+          "N8Review.Parent2529CascadeChains.fixes_after_zero_moves",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529CascadeChains.fixes_after_one_move",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529CascadeChains.fixes_after_two_moves",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529CascadeChains.fixes_after_three_moves",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Parent2529CascadeChains.fixes_after_four_moves",
+          "propext, Classical.choice, Quot.sound"
+        ]
+      ],
+      "axiom_free_rows": []
+    },
+    {
+      "module": "Parent2529CascadeCompositionV1",
+      "source_sha256": "10617b94c762fa5cd34de34395eab0c69768dad545719d6ddd20376acbf181f9",
+      "output_sha256": "9dcf5074527386171cdb7e9af8870ee3d591018809a881c5da9cf466f0c21923",
+      "axiom_rows": [
+        [
+          "N8Review.Parent2529CascadeComposition.parent2529_cascade_fixes",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ]
+      ],
+      "axiom_free_rows": []
+    }
+  ],
+  "source_234_json_sha256": "8a7c037b7fa104925d6cee1f0c10ae3b7d81f7ca874104e4924749ca5fa1d7ad",
+  "literal_rows_exactly_match": 234,
+  "closed_boxes_exact": true,
+  "external_trust": "Pinned package/toolchain artifacts trusted; local source/output hashes independently validated.",
+  "scope": "Recorded234closedbox physical-isolation adapter; one saved parent full actual cascade theorem. Not whole-band/global coverage."
+}

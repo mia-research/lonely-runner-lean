@@ -1,0 +1,4 @@
+'Fresh.SplitAPArrangement.fixed_mem' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.SplitAPArrangement.translated_mem' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.SplitAPArrangement.two_block_all_of_split' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.SplitAPArrangement.twoAPBlock_isolation_of_split' depends on axioms: [propext, choice, Quot.sound]

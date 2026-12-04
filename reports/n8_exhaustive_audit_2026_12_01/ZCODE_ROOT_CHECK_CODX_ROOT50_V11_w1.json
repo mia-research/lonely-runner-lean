@@ -1,0 +1,45 @@
+{
+ "created_utc": "2026-12-04T00:56:02Z",
+ "runner": "zcode_check_modules_2026_12_04_v1.py",
+ "runner_sha256": "d628637b81244eb18a15ff7d5c380779a92276e12a3f3a14fbe106557c36092c",
+ "timeout_seconds": 180,
+ "results": {
+  "Root50XActualSelectorDec4V11": {
+   "source_sha256": "23b21e0167cf2f307c122089f7511599dd420252f47f9aa13af1afcfb53ba967",
+   "source_unchanged": true,
+   "status": "PASS",
+   "exit_code": 0,
+   "elapsed_seconds": 58.2,
+   "axiom_rows": 18,
+   "declarations": 15,
+   "unprinted_declarations": [],
+   "nonstandard_axioms": [],
+   "errors": [],
+   "output_sha256": "cd552fb84bf1fba7688da71cf1ec665f747abb27f78ecc2cccdfdeb97af4feb5",
+   "log_sha256": "71f56caf5a862fe545fcdd49e8734c8625aae331630167c971be19bfcf19bffc",
+   "record_sha256": "ff8632af31fa01fc7114c3428e9ace76dbd5a8c95edf85e767dd71184e0b732b",
+   "wall_seconds": 58.5
+  },
+  "Root50BPhaseWindowsDec4V11": {
+   "source_sha256": "1c17dbb820a188e7cbdcc573d74f4fefcb350df8b453d9455c1bdb93aca8062d",
+   "source_unchanged": true,
+   "status": "FAIL",
+   "exit_code": 1,
+   "elapsed_seconds": 34.0,
+   "axiom_rows": 17,
+   "declarations": 10,
+   "unprinted_declarations": [],
+   "nonstandard_axioms": [
+    "sorryAx"
+   ],
+   "errors": [
+    "Root50BPhaseWindowsDec4V11.lean:168:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "Root50BPhaseWindowsDec4V11.lean:173:7: error(lean.synthInstanceFailed): failed to synthesize instance of type class"
+   ],
+   "output_sha256": null,
+   "log_sha256": "6bcd331f110ffc31e92a46e2b08cde0ba1122a731e5ce00e7b6f6d70c4a7dcb5",
+   "record_sha256": "9fe7a9a8f3e4f1f2def81298a33572d99b3a28377e6b10cc7fd77adfc52b04b4",
+   "wall_seconds": 34.3
+  }
+ }
+}

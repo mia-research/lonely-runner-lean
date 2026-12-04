@@ -1,0 +1,63 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 24.593653000018094,
+  "source_sha256": "48b46fabff8ca652ea33f74bf6f98e5b6500e32b3ba606a8d053af234a68cb37",
+  "output_sha256": "39373b28fcb7296b9c26fee3732153768a2f50c8e6014c91d13f517bac0e8647",
+  "log_sha256": "1947e145f918da83011a6276726d24a0881ff4ef65d916827c11cca92aa07988",
+  "axiom_rows": [
+    [
+      "N8Review.Parent2529AHLanding.x4_landing_clear_except_top",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Parent2529AHLanding.top_phase_at_x4_landing",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Parent2529AHLanding.x4_landing_top_move",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Parent2529AHLanding.x4_landing_step_and_terminal",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Parent2529AHLanding.x4_landing_step_fixed",
+      "propext, Classical.choice, Quot.sound"
+    ]
+  ],
+  "canonical_dependencies": {
+    "Fresh.Cascade": {
+      "source_sha256": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+      "output_sha256": "465b6a9f2bfe3afee9aaa999eec51357b3c279b8b43eeea0daf6419640100435"
+    },
+    "Fresh.Framework": {
+      "source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "output_sha256": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf"
+    },
+    "Fresh.Localisation": {
+      "source_sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "output_sha256": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0"
+    }
+  },
+  "report_dependencies": {
+    "Parent2529PhasesV1": {
+      "source_sha256": "44432e8470577c5a338846c46e6f9319c23375718a1078b5bd388a42788af721",
+      "output_sha256": "84ed03009f46ae0db771bc6c624bad448053749b9040b3fa74ca752d04028786",
+      "record_sha256": "60a3423dad04532a99ded05dff677933068f3f0b29466e6fa9e1ac8b1c12a855"
+    },
+    "Parent2529CascadeV3": {
+      "source_sha256": "2ba26e14423290afb7d22a1e5cc5f18e903e8ad4a3e40adb6e8d5ace51e2bd03",
+      "output_sha256": "b34f97fc83b9c80efd57419fefaf349eff3a4484f5c88db7fe16e6b32aaf0880",
+      "record_sha256": "9dda5d0c6ef9ef991ded26cb9e4215218a2ec5e8e73b33064a84d22f54375aaf"
+    },
+    "Parent2529TerminalV1": {
+      "source_sha256": "2adcd7e989bc1310426c02fa4a95daa4661a02af6790eeeb97e9b3fadae6e646",
+      "output_sha256": "cd878e46d9087ba315b48ed11302456fa6cd507e4bffdacf3a13d45060e4de6f",
+      "record_sha256": "b6e281d34018d0500407f4c72d443e6208d0695e70a858bec26b3e5d3a41b54f"
+    }
+  },
+  "compiler_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+  "canonical_manifest_unchanged": true,
+  "trust_boundary": "Checked local sources/output hashes; external pinned package/toolchain artifacts trusted."
+}

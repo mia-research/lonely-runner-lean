@@ -1,0 +1,6 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 16 | "none of it has been compiled" | Rule 16 allows new Lean files only if "every new theorem is checked with `#print axioms`". The draft also says "There are 6 and 3 `#print axioms` lines respectively", so the lines are in the files, but nothing was compiled, so no theorem has been checked.
+
+Existence step named: n/a (no existence claim)

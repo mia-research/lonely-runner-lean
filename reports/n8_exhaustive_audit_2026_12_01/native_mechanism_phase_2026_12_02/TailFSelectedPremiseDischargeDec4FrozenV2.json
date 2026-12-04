@@ -1,0 +1,8 @@
+{
+  "status": "FINAL frozen; V4 and actualrecaptureadapter awaitrootchecks/review/integration; priorV3failedpreserved",
+  "artifacts": {
+    "TailFSelectedPremiseDischargeDec4V4.lean": "88f8e8eacb64188a41e4358447fc68a46f5e2abb70714bbb01fb750b9e1eb4ca",
+    "TailFSelectedPremiseDischargeDec4V2.md": "145ed26ba4dcdb22ee0a95f88825d952df56a4b62fdc582ef4a38a4ee095d227",
+    "TailFSelectedRecaptureAdapterDec4V1.lean": "46197e306e7a19c39db23e88d2c85001e8bb1e517f2474ba5e7712a38de901e4"
+  }
+}

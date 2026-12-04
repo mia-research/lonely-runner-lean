@@ -1,0 +1,35 @@
+{
+  "exit_code": 0,
+  "seconds": 37.966,
+  "command": [
+    "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+    "original_foundation_probe_v1.lean"
+  ],
+  "cwd": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01",
+  "source_sha256": "b21a44687f2821bc9a31caf8c42bbb3a6d5c77751db5daa4c35ba0b33082f403",
+  "local_dependency_closure": 14,
+  "axiom_footprints": [
+    [
+      "APGridView.every_arrangement_viewed",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "APGridView.clear_iff_status",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "APGridView.lonelyAt_iff_view",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "LRC.ArrangementShape.exists_shape",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "LRC.ArrangementShape.reduction_iff",
+      "propext, Classical.choice, Quot.sound"
+    ]
+  ],
+  "unexpected_axioms": [],
+  "scope": "Five named foundation results imported from fully replayed local14-module closure; external pinned dependencies remain trusted."
+}

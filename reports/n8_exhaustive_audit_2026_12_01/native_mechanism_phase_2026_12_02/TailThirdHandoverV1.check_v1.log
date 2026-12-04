@@ -1,0 +1,58 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailThirdHandoverV1.lean:70:47: error: Application type mismatch: The argument
+  hbB
+has type
+  b * nextOpening b T = ↑J + 1 / 8
+but is expected to have type
+  b * 0 = ↑J + 1 / 8
+in the application
+  recapture_past_exit hb (LT.lt.le hBC) J hbB
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailThirdHandoverV1.lean:74:2: error: 'change' tactic failed, pattern
+  3 / 4 < b * (C - B)
+is not definitionally equal to target
+  3 / 4 < b * (nextOpening c (nextOpening b T) - nextOpening b T - 0)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailThirdHandoverV1.lean:91:47: error: Application type mismatch: The argument
+  hbB
+has type
+  b * nextOpening b T = ↑J + 1 / 8
+but is expected to have type
+  b * 0 = ↑J + 1 / 8
+in the application
+  recapture_past_exit hb (LT.lt.le hBC) J hbB
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailThirdHandoverV1.lean:96:4: error: 'change' tactic failed, pattern
+  3 / 4 < b * (C - B)
+is not definitionally equal to target
+  3 / 4 < b * (nextOpening c (nextOpening b T) - nextOpening b T - 0)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailThirdHandoverV1.lean:104:33: error: Unexpected term `hphase.left`; expected single reference to variable
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailThirdHandoverV1.lean:113:28: error: Ambiguous term
+  distInt_le
+Possible interpretations:
+  Localisation.distInt_le (c * T) L : distInt (c * T) ≤ |c * T - ↑L|
+  
+  Cascade.distInt_le (c * T) L : distInt (c * T) ≤ |c * T - ↑L|
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'_private.TailThirdHandoverV1.0.N8Review.TailThirdHandover.captured_exit_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailThirdHandoverV1.0.N8Review.TailThirdHandover.recapture_past_exit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailThirdHandoverV1.0.N8Review.TailThirdHandover.captured_max' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailThirdHandover.returned_second_excludes_first' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'_private.TailThirdHandoverV1.0.N8Review.TailThirdHandover.repeated_first_late_fresh' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailThirdHandover.normalized_tail_third_handover' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,7 @@
+{
+  "exit_code": 0,
+  "comparisons": 17,
+  "script_sha256": "3e225170a37381e599de64ce2d3df518be890f9187d5dec0a3cff7015a3307f9",
+  "log_sha256": "b99387de5ba42188c9aeda8658df2b2bc701d38c2824491d77a2bae5024287e8",
+  "scope": "constant arithmetic only; interval nonemptiness NOT actual reachability; full ReachesX pruning separately owed"
+}

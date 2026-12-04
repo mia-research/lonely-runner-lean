@@ -1,0 +1,3 @@
+'Fresh.TwoSixNine.frozen_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TwoSixNine.two_six_nine_all_subjects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TwoSixNine.twoSixNine_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]

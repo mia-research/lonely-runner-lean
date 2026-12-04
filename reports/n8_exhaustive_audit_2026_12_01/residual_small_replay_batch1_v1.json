@@ -1,0 +1,59 @@
+{
+  "command": [
+    "python3",
+    "reports/n8_exhaustive_audit_2026_12_01/replay_isolated.py",
+    "Fresh.CertRR.B28993",
+    "Fresh.CertRS.B29062",
+    "--limit",
+    "2",
+    "--timeout",
+    "120"
+  ],
+  "raw_driver_exit_code": 0,
+  "target_results": {
+    "Fresh.CertRR.B28993": {
+      "status": "checked",
+      "source_sha256": "50bef68214f95cab625ab1eba5c8f326aacc07453347f746a271aaafe48ad74a",
+      "dependency_output_hashes": {
+        "Fresh.Framework": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf",
+        "Fresh.Localisation": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0",
+        "Fresh.LandingCert": "abc2796b265544c197ada67de76c679dc1a148190158eeea0e15e9f3b87b2eac"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/CertRR/B28993.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/CertRR/B28993.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 91.663,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.CertRR.B28993.log",
+      "output_sha256": "c2adbbdc96e1eaecc3e8c67cb7717580d7d8f5c39e9213f0685ea6aa1457561e"
+    },
+    "Fresh.CertRS.B29062": {
+      "status": "checked",
+      "source_sha256": "6f52f72064415537155a1b2e08227682b3d57c7d109b83c3adf932cf068f54f0",
+      "dependency_output_hashes": {
+        "Fresh.Framework": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf",
+        "Fresh.Localisation": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0",
+        "Fresh.LandingCert": "abc2796b265544c197ada67de76c679dc1a148190158eeea0e15e9f3b87b2eac"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/CertRS/B29062.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/CertRS/B29062.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 54.394,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.CertRS.B29062.log",
+      "output_sha256": "6958a94a43d7415e587232f1a7402a47da5e0af5be58a26019ea30962494fb8d"
+    }
+  },
+  "guarded_success": true,
+  "note": "v1 driver returns0 even on incomplete replay; this wrapper independently gates success on every requested target manifest status."
+}

@@ -1,0 +1,11 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearJoinDec3V3.lean:68:36: error: Type mismatch: After simplification, term
+  hmE
+ has type
+  IsMove (Finset.image g Finset.univ) (nextOpening f (nextOpening b (nextOpening c (nextOpening b 8⁻¹))))
+    (nextOpening b (nextOpening f (nextOpening b (nextOpening c (nextOpening b 8⁻¹)))))
+but is expected to have type
+  IsMove ds E (nextOpening b E)
+'N8Review.TailFreshClearJoinDec3V3.normalized_fresh_clear_branch' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

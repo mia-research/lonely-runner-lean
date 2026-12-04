@@ -1,0 +1,56 @@
+N8Review.TailThirdHandover.returned_second_excludes_first {ds : Finset ℝ} {T b c : ℝ} (hb : 0 < b) (hc : 0 < c)
+  (hcm : c ∈ ds) (hwb : Fresh.InWay b T) (hwc : Fresh.InWay c T) (hm : Fresh.IsMove ds T (Fresh.nextOpening b T))
+  (hwcB : Fresh.InWay c (Fresh.nextOpening b T)) :
+  3 * b < c ∧ ¬Fresh.InWay b (Fresh.nextOpening c (Fresh.nextOpening b T))
+N8Review.TailThirdHandover.normalized_tail_third_handover (g : Fin 7 → ℝ) (pin : g 0 = 1) (ordered : Monotone g)
+  (noBand : ¬N8Review.ComparableTailFirstMoves.SavedBandClearPoint g) :
+  ∃ b ∈ Finset.image g Finset.univ,
+    ∃ c ∈ Finset.image g Finset.univ,
+      ∃ e ∈ Finset.image g Finset.univ,
+        have ds := Finset.image g Finset.univ;
+        have B := Fresh.nextOpening b (1 / 8);
+        have C := Fresh.nextOpening c B;
+        b ≠ c ∧
+          Fresh.InWay b (1 / 8) ∧
+            Fresh.InWay c B ∧
+              Fresh.InWay e C ∧
+                Fresh.IsMove ds (1 / 8) B ∧
+                  Fresh.IsMove ds B C ∧
+                    Fresh.IsMove ds C (Fresh.nextOpening e C) ∧
+                      e ≠ c ∧
+                        (Fresh.InWay c (1 / 8) → 3 * b < c ∧ ¬Fresh.InWay b C ∧ e ≠ b) ∧
+                          (e ≠ b ∧ e ≠ c ∨
+                            e = b ∧
+                              3 * c < b ∧
+                                ¬Fresh.InWay c (1 / 8) ∧
+                                  ∃ K,
+                                    ↑K + 19 / 24 < c * (1 / 8) ∧ c * (1 / 8) ≤ ↑K + 7 / 8 ∧ |c * B - (↑K + 1)| < 1 / 8)
+N8Review.TailPairReturnResolution.normalized_tail_forces_outsider (g : Fin 7 → ℝ) (pin : g 0 = 1) (ordered : Monotone g)
+  (noBand : ¬N8Review.ComparableTailFirstMoves.SavedBandClearPoint g) :
+  ∃ b ∈ Finset.image g Finset.univ,
+    ∃ c ∈ Finset.image g Finset.univ,
+      have ds := Finset.image g Finset.univ;
+      have B := Fresh.nextOpening b (1 / 8);
+      have C := Fresh.nextOpening c B;
+      b ≠ c ∧
+        Fresh.InWay b (1 / 8) ∧
+          Fresh.InWay c B ∧
+            Fresh.IsMove ds (1 / 8) B ∧
+              Fresh.IsMove ds B C ∧
+                ((∃ e ∈ ds, e ≠ b ∧ e ≠ c ∧ Fresh.InWay e C ∧ Fresh.IsMove ds C (Fresh.nextOpening e C)) ∨
+                  have D := Fresh.nextOpening b C;
+                  Fresh.InWay b C ∧
+                    3 * c < b ∧
+                      Fresh.IsMove ds C D ∧
+                        ¬Fresh.InWay b D ∧
+                          ¬Fresh.InWay c D ∧
+                            ¬Fresh.InWay 1 D ∧
+                              C < D ∧
+                                D < 37 / 56 ∧
+                                  ∃ f ∈ ds,
+                                    f ≠ b ∧ f ≠ c ∧ f ≠ 1 ∧ Fresh.InWay f D ∧ Fresh.IsMove ds D (Fresh.nextOpening f D))
+'N8Review.TailThirdHandover.returned_second_excludes_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.TailThirdHandover.normalized_tail_third_handover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.TailPairReturnResolution.normalized_tail_forces_outsider' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

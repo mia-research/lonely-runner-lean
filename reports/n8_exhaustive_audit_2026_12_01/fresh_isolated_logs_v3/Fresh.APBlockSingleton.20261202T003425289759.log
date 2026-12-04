@@ -1,0 +1,11 @@
+Fresh/APBlockSingleton.lean:16:61: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/APBlockSingleton.lean:16:61: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.SplitAPArrangement.singleton_one_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPArrangement.singleton_seven_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPArrangement.one_mover_all_of_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPArrangement.singleton_one_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPArrangement.singleton_seven_all' depends on axioms: [propext, Classical.choice, Quot.sound]

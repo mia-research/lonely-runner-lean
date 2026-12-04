@@ -1,0 +1,1277 @@
+{
+  "rules": [
+    13,
+    17,
+    18,
+    20,
+    22
+  ],
+  "observed_utc": "2026-12-01T09:23:01.813046+00:00",
+  "method": "Bounded identifier search with rg, then comment/literal-masked declaration/body extraction. All resulting targeted relevant bodies inspected; lexical matches are not environment-resolved dependencies. No new mathematical experiment/build.",
+  "scopes": {
+    "LonelyRunnerFresh/Fresh": 21761,
+    "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh": 85,
+    "reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1": 26,
+    "reports/n8_retrospective_2026_12_01/recovered_branch": 7
+  },
+  "tokens": [
+    "retained_residual",
+    "TailResidual",
+    "SurvivingGlobalTail",
+    "ExactFourType",
+    "NearKernelType",
+    "secondDifference_kernel_clear",
+    "additive_kernel_clear",
+    "StrictSixPrefix",
+    "StrictFifthCappedPrefix",
+    "fast_append_of_open_window",
+    "large_prefix_of_failure",
+    "twoFast_cap47",
+    "four_slow_above47",
+    "fifth_cap108",
+    "comparable_top_of_failure",
+    "ClearAnyTime",
+    "positive_clear_or_exact_four_kernel"
+  ],
+  "raw_candidate_count": 16,
+  "additional_current_helper_sources": [
+    "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FiniteKernels.lean",
+    "LonelyRunnerFresh/Fresh/TailSlowWidthKernel.lean",
+    "LonelyRunnerFresh/Fresh/TailStrip49Kernel.lean",
+    "LonelyRunnerFresh/Fresh/TailCellSeparation.lean"
+  ],
+  "sources": [
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailCellSeparation.lean",
+      "sha256": "ba68ee5f19e880ad0a776622a1a27f0a3d1e0c3205a14cb43864a20ae7d87ea5",
+      "matches_current_census": true,
+      "raw_search_candidate": false,
+      "classification": "declaration code candidate",
+      "lexical_errors": [],
+      "namespace_open_variable_context": [
+        {
+          "line": 3,
+          "source": "namespace Fresh.TailStrip49"
+        },
+        {
+          "line": 5,
+          "source": "open Set"
+        }
+      ],
+      "declarations": [
+        {
+          "name": "lapDifference_of_blocksCells",
+          "line": 9,
+          "matched_tokens": [],
+          "statement": "theorem lapDifference_of_blocksCells {d a b c e : ℝ} (ha : 0 < a) (hb : 0 < b)\n    (hc : 0 < c) (he : 0 < e) (first : BlocksCell d a b) (second : BlocksCell d c e) :\n    ∃ n : ℤ, d * (e-a) < 8*(n:ℝ)+2 ∧ 8*(n:ℝ)-2 < d * (c-b)",
+          "source_body_excerpt": "theorem lapDifference_of_blocksCells {d a b c e : ℝ} (ha : 0 < a) (hb : 0 < b)\n    (hc : 0 < c) (he : 0 < e) (first : BlocksCell d a b) (second : BlocksCell d c e) :\n    ∃ n : ℤ, d * (e-a) < 8*(n:ℝ)+2 ∧ 8*(n:ℝ)-2 < d * (c-b) := by\n  obtain ⟨j,hja,hjb⟩ := first\n  obtain ⟨k,hkc,hke⟩ := second\n  refine ⟨k-j, ?_, ?_⟩ <;> push_cast\n  · have hl := (div_lt_iff₀ ha).mp hja\n    have hu := (lt_div_iff₀ he).mp hke\n    linarith only [hl,hu,mul_sub d e a]\n  · have hl := (div_lt_iff₀ hc).mp hkc\n    have hu := (lt_div_iff₀ hb).mp hjb\n    linarith only [hl,hu,mul_sub d c b]\n\n/-- [PROVISIONAL: covering] Two retained cells exclude simultaneous rejection if there is no\npossible lap difference. The closed bounds include exact endpoint contacts. -/\n"
+        },
+        {
+          "name": "not_blocksCells_of_separation",
+          "line": 24,
+          "matched_tokens": [],
+          "statement": "theorem not_blocksCells_of_separation {d a b c e : ℝ} (first : InBandCell a b)\n    (second : InBandCell c e) (m : ℤ)\n    (outer : 8*(m:ℝ)+2 ≤ d * (e-a)) (inner : d * (c-b) ≤ 8*(m:ℝ)+6) :\n    ¬ (BlocksCell d a b ∧ BlocksCell d c e)",
+          "source_body_excerpt": "theorem not_blocksCells_of_separation {d a b c e : ℝ} (first : InBandCell a b)\n    (second : InBandCell c e) (m : ℤ)\n    (outer : 8*(m:ℝ)+2 ≤ d * (e-a)) (inner : d * (c-b) ≤ 8*(m:ℝ)+6) :\n    ¬ (BlocksCell d a b ∧ BlocksCell d c e) := by\n  rintro ⟨h₁,h₂⟩\n  have ha : 0 < a := by linarith [first.1]\n  have hc : 0 < c := by linarith [second.1]\n  obtain ⟨n,hn₁,hn₂⟩ := lapDifference_of_blocksCells ha (ha.trans_le first.2.1)\n    hc (hc.trans_le second.2.1) h₁ h₂\n  have hmn : (m:ℝ) < n := by linarith\n  have hmn' : m + 1 ≤ n := by\n    have : m < n := by exact_mod_cast hmn\n    omega\n  have hcast : (m:ℝ)+1 ≤ n := by exact_mod_cast hmn'\n  linarith\n\n/-- [PROVISIONAL: covering] The two cells may lie in either normalized window. The separation\nbounds eliminate the last reading through one integer lap difference. -/\n"
+        },
+        {
+          "name": "bandClearPoint_of_cell_separation",
+          "line": 42,
+          "matched_tokens": [],
+          "statement": "theorem bandClearPoint_of_cell_separation {g : Fin 7 → ℝ} {a b c e : ℝ}\n    (fast : 0 < g 6) (first : InBandCell a b) (second : InBandCell c e)\n    (slowFirst : ∀ j, j ≠ 6 → ∀ R ∈ Icc a b, (1/8 : ℝ) ≤ distInt (g j * (R/8)))\n    (slowSecond : ∀ j, j ≠ 6 → ∀ R ∈ Icc c e, (1/8 : ℝ) ≤ distInt (g j * (R/8)))\n    (m : ℤ) (outer : 8*(m:ℝ)+2 ≤ g 6 * (e-a))\n    (inner : g 6 * (c-b) ≤ 8*(m:ℝ)+6) :\n    Fresh.BandNoCarve.BandClearPoint g",
+          "source_body_excerpt": "theorem bandClearPoint_of_cell_separation {g : Fin 7 → ℝ} {a b c e : ℝ}\n    (fast : 0 < g 6) (first : InBandCell a b) (second : InBandCell c e)\n    (slowFirst : ∀ j, j ≠ 6 → ∀ R ∈ Icc a b, (1/8 : ℝ) ≤ distInt (g j * (R/8)))\n    (slowSecond : ∀ j, j ≠ 6 → ∀ R ∈ Icc c e, (1/8 : ℝ) ≤ distInt (g j * (R/8)))\n    (m : ℤ) (outer : 8*(m:ℝ)+2 ≤ g 6 * (e-a))\n    (inner : g 6 * (c-b) ≤ 8*(m:ℝ)+6) :\n    Fresh.BandNoCarve.BandClearPoint g := by\n  by_cases blocked : BlocksCell (g 6) a b\n  · exact clear_of_unblocked second fast slowSecond\n      (fun h => not_blocksCells_of_separation first second m outer inner ⟨blocked,h⟩)\n  · exact clear_of_unblocked first fast slowFirst blocked\n\n"
+        },
+        {
+          "name": "narrowCore",
+          "line": 54,
+          "matched_tokens": [],
+          "statement": "noncomputable def narrowCore : Fin 7 → ℝ",
+          "source_body_excerpt": "noncomputable def narrowCore : Fin 7 → ℝ :=\n  ![1, 1041/256, 21489/512, 5629/128, 5757/128, 5887/128, 0]\n\n/-- [PROVISIONAL: covering] An entire neighborhood of a narrow six-reading core clears for every\nlast rate at least 51. Two nearby cells handle the lower rates and a third\ncell absorbs all higher rates by width. -/\n"
+        },
+        {
+          "name": "bandClearPoint_of_narrowCore",
+          "line": 60,
+          "matched_tokens": [],
+          "statement": "theorem bandClearPoint_of_narrowCore {g : Fin 7 → ℝ}\n    (near : ∀ j, j ≠ 6 → |g j - narrowCore j| ≤ 1/1000)\n    (fast : 51 ≤ g 6) : Fresh.BandNoCarve.BandClearPoint g",
+          "source_body_excerpt": "theorem bandClearPoint_of_narrowCore {g : Fin 7 → ℝ}\n    (near : ∀ j, j ≠ 6 → |g j - narrowCore j| ≤ 1/1000)\n    (fast : 51 ≤ g 6) : Fresh.BandNoCarve.BandClearPoint g := by\n  have retain {a b : ℝ} (aPos : 0 ≤ a) (bPos : 0 ≤ b) (laps : Fin 7 → ℤ)\n      (lo : ∀ j, j ≠ 6 → 8*(laps j:ℝ)+1 ≤ (narrowCore j - 1/1000)*a)\n      (hi : ∀ j, j ≠ 6 → (narrowCore j + 1/1000)*b ≤ 8*(laps j:ℝ)+7)\n      (j : Fin 7) (hj : j ≠ 6) (R : ℝ) (hR : R ∈ Icc a b) :\n      (1/8 : ℝ) ≤ distInt (g j * (R/8)) := by\n    have ⟨nearLo,nearHi⟩ := abs_le.mp (near j hj)\n    have hjpos : 0 ≤ g j := by\n      have hcore : (1/1000:ℝ) ≤ narrowCore j := by\n        fin_cases j <;> (norm_num [narrowCore] at hj ⊢; try exact (hj rfl).elim)\n      linarith\n    apply (Fresh.Certs.clearAt_R_iff _ _).mpr\n    refine ⟨laps j, ?_⟩\n    push_cast\n    exact ⟨(lo j hj).trans ((mul_le_mul_of_nonneg_right (by linarith) aPos).trans\n      (mul_le_mul_of_nonneg_left hR.1 hjpos)),\n      (mul_le_mul_of_nonneg_left hR.2 hjpos).trans\n        ((mul_le_mul_of_nonneg_right (by linarith) bPos).trans (hi j hj))⟩\n  by_cases top : g 6 ≤ 60\n  · refine bandClearPoint_of_cell_separation (a := 1002/1000) (b := 1021/1000)\n      (c := 1115/1000) (e := 1119/1000) (by linarith)\n      (by norm_num [InBandCell]) (by norm_num [InBandCell]) ?_ ?_ 0 ?_ ?_\n    · exact retain (by norm_num) (by norm_num) ![0,0,5,5,5,5,0]\n        (by intro j hj; fin_cases j <;> (norm_num [narrowCore] at hj ⊢; try exact (hj rfl).elim))\n        (by intro j hj; fin_cases j <;> norm_num [narrowCore] at hj ⊢)\n    · exact retain (by norm_num) (by norm_num) ![0,0,5,6,6,6,0]\n        (by intro j hj; fin_cases j <;> (norm_num [narrowCore] at hj ⊢; try exact (hj rfl).elim))\n        (by intro j hj; fin_cases j <;> norm_num [narrowCore] at hj ⊢)\n    · norm_num; linarith\n    · norm_num; linarith\n  · refine clear_of_unblocked (L := 14130/1000) (U := 14166/1000)\n      (by norm_num [InBandCell]) (by linarith) ?_ ?_\n    · exact retain (by norm_num) (by norm_num) ![1,7,74,77,79,81,0]\n        (by intro j hj; fin_cases j <;> (norm_num [narrowCore] at hj ⊢; try exact (hj rfl).elim))\n        (by intro j hj; fin_cases j <;> norm_num [narrowCore] at hj ⊢)\n    · rintro ⟨k,hL,hU⟩\n      have hl := (div_lt_iff₀ (by norm_num : (0:ℝ) < 14130/1000)).mp hL\n      have hu := (lt_div_iff₀ (by norm_num : (0:ℝ) < 14166/1000)).mp hU\n      linarith\n\n#print axioms lapDifference_of_blocksCells\n#print axioms not_blocksCells_of_separation\n#print axioms bandClearPoint_of_cell_separation\n#print axioms bandClearPoint_of_narrowCore\n\nend Fresh.TailStrip49\n"
+        }
+      ],
+      "historical_provenance": null,
+      "replay_at_batch5_start": "not_recorded",
+      "semantic_disposition": "Existing narrow-core neighbourhood theorem, boundaryincluded."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailDispatchRebuilt.lean",
+      "sha256": "44a781543615646e782f95087a3354c3b387dfe854e6f3eb4b7cca941a263b39",
+      "matches_current_census": true,
+      "raw_search_candidate": true,
+      "classification": "only comments/import-context matched; no declaration-body match",
+      "lexical_errors": [],
+      "namespace_open_variable_context": [
+        {
+          "line": 108,
+          "source": "namespace Fresh.TailDispatchRebuilt"
+        },
+        {
+          "line": 110,
+          "source": "open Fresh.TailStrip49 (narrowCore)"
+        }
+      ],
+      "declarations": [],
+      "historical_provenance": null,
+      "replay_at_batch5_start": "not_recorded",
+      "semantic_disposition": "Search target matches comments only; normalization/slot issue already audited in batch4, not an independent residual discharger."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailSlowWidthKernel.lean",
+      "sha256": "16bdfa8b761fdc8739bb5adc546f51ff0059b5c70ff0bdb98cfd402f38a9e8dd",
+      "matches_current_census": true,
+      "raw_search_candidate": false,
+      "classification": "declaration code candidate",
+      "lexical_errors": [],
+      "namespace_open_variable_context": [
+        {
+          "line": 72,
+          "source": "namespace Fresh.TailSlowWidthKernel"
+        },
+        {
+          "line": 74,
+          "source": "open Fresh Fresh.TailStrip49 Fresh.TailStrip49Cert"
+        },
+        {
+          "line": 75,
+          "source": "open Fresh.TailWidthCert Fresh.TailWidthCert.TailW.cap17 Fresh.TailWidthCert.TailW.cap51"
+        }
+      ],
+      "declarations": [
+        {
+          "name": "allSlicesCap17",
+          "line": 77,
+          "matched_tokens": [],
+          "statement": "theorem allSlicesCap17 :\n    ∀ a, 1 ≤ a → a ≤ 26 → ∀ t ∈ rootTuples a, WidthOK 0 17 25 (rootOf t)",
+          "source_body_excerpt": "theorem allSlicesCap17 :\n    ∀ a, 1 ≤ a → a ≤ 26 → ∀ t ∈ rootTuples a, WidthOK 0 17 25 (rootOf t) := by\n  intro a h1 h2\n  interval_cases a\n  exacts [cap17_slice01, cap17_slice02, cap17_slice03, cap17_slice04, cap17_slice05,\n    cap17_slice06, cap17_slice07, cap17_slice08, cap17_slice09, cap17_slice10,\n    cap17_slice11, cap17_slice12, cap17_slice13, cap17_slice14, cap17_slice15,\n    cap17_slice16, cap17_slice17, cap17_slice18, cap17_slice19, cap17_slice20,\n    cap17_slice21, cap17_slice22, cap17_slice23, cap17_slice24, cap17_slice25,\n    cap17_slice26]\n\n"
+        },
+        {
+          "name": "allSlicesCap51",
+          "line": 88,
+          "matched_tokens": [],
+          "statement": "theorem allSlicesCap51 :\n    ∀ a, 1 ≤ a → a ≤ 26 → ∀ t ∈ rootTuples a, WidthOK 0 51 64 (rootOf t)",
+          "source_body_excerpt": "theorem allSlicesCap51 :\n    ∀ a, 1 ≤ a → a ≤ 26 → ∀ t ∈ rootTuples a, WidthOK 0 51 64 (rootOf t) := by\n  intro a h1 h2\n  interval_cases a\n  exacts [cap51_slice01, cap51_slice02, cap51_slice03, cap51_slice04, cap51_slice05,\n    cap51_slice06, cap51_slice07, cap51_slice08, cap51_slice09, cap51_slice10,\n    cap51_slice11, cap51_slice12, cap51_slice13, cap51_slice14, cap51_slice15,\n    cap51_slice16, cap51_slice17, cap51_slice18, cap51_slice19, cap51_slice20,\n    cap51_slice21, cap51_slice22, cap51_slice23, cap51_slice24, cap51_slice25,\n    cap51_slice26]\n\n/-- [L; PROVISIONAL: covering] `TailSlowWidth.bandClearPoint_of_slow_cap17` without the\ncompiler-trust pathway: slow cap 17 suffices for every fastest rate at or above 50. -/\n"
+        },
+        {
+          "name": "bandClearPoint_of_slow_cap17_kernel",
+          "line": 101,
+          "matched_tokens": [],
+          "statement": "theorem bandClearPoint_of_slow_cap17_kernel {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (hslow : g 5 ≤ 17) (hfast : 50 ≤ g 6) :\n    Fresh.BandNoCarve.BandClearPoint g",
+          "source_body_excerpt": "theorem bandClearPoint_of_slow_cap17_kernel {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (hslow : g 5 ≤ 17) (hfast : 50 ≤ g 6) :\n    Fresh.BandNoCarve.BandClearPoint g := by\n  obtain ⟨L, U, hW, hwid, hcl⟩ := widthCells_of_slices (by decide) (by decide)\n    (by decide) allSlicesCap17 g pin ordered (fun i hi => False.elim hi) hslow\n  exact bandClearPoint_of_retained_cell (by decide) hW hwid hcl\n    (by exact_mod_cast hfast)\n\n/-- [L; PROVISIONAL: covering] `TailSlowWidth.bandClearPoint_of_slow_cap51` without the\ncompiler-trust pathway: with the second-fastest reading capped at 51, the last reading\ncan be absorbed at every rate at or above 128. -/\n"
+        },
+        {
+          "name": "bandClearPoint_of_slow_cap51_kernel",
+          "line": 112,
+          "matched_tokens": [],
+          "statement": "theorem bandClearPoint_of_slow_cap51_kernel {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (hslow : g 5 ≤ 51) (hfast : 128 ≤ g 6) :\n    Fresh.BandNoCarve.BandClearPoint g",
+          "source_body_excerpt": "theorem bandClearPoint_of_slow_cap51_kernel {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (hslow : g 5 ≤ 51) (hfast : 128 ≤ g 6) :\n    Fresh.BandNoCarve.BandClearPoint g := by\n  obtain ⟨L, U, hW, hwid, hcl⟩ := widthCells_of_slices (by decide) (by decide)\n    (by decide) allSlicesCap51 g pin ordered (fun i hi => False.elim hi) hslow\n  exact bandClearPoint_of_retained_cell (by decide) hW hwid hcl\n    (by exact_mod_cast hfast)\n\n/-- [L; PROVISIONAL: covering] `TailSlowWidth.bandClearPoint_above51_of_large_slow`\nwithout the compiler-trust pathway: above 51, only tuples with a second-fastest reading\nabove 17 still require a separate landing argument. -/\n"
+        },
+        {
+          "name": "bandClearPoint_above51_of_large_slow_kernel",
+          "line": 123,
+          "matched_tokens": [],
+          "statement": "theorem bandClearPoint_above51_of_large_slow_kernel\n    (largeSlow : ∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → 51 < g 6 → 17 < g 5 →\n      Fresh.BandNoCarve.BandClearPoint g)\n    {g : Fin 7 → ℝ} (pin : g 0 = 1) (ordered : Monotone g) (fast : 51 < g 6) :\n    Fresh.BandNoCarve.BandClearPoint g",
+          "source_body_excerpt": "theorem bandClearPoint_above51_of_large_slow_kernel\n    (largeSlow : ∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → 51 < g 6 → 17 < g 5 →\n      Fresh.BandNoCarve.BandClearPoint g)\n    {g : Fin 7 → ℝ} (pin : g 0 = 1) (ordered : Monotone g) (fast : 51 < g 6) :\n    Fresh.BandNoCarve.BandClearPoint g := by\n  by_cases small : g 5 ≤ 17\n  · exact bandClearPoint_of_slow_cap17_kernel pin ordered small (by linarith)\n  · exact largeSlow g pin ordered fast (lt_of_not_ge small)\n\n#print axioms allSlicesCap17\n#print axioms allSlicesCap51\n#print axioms bandClearPoint_of_slow_cap17_kernel\n#print axioms bandClearPoint_of_slow_cap51_kernel\n#print axioms bandClearPoint_above51_of_large_slow_kernel\n\nend Fresh.TailSlowWidthKernel\n"
+        }
+      ],
+      "historical_provenance": null,
+      "replay_at_batch5_start": "not_recorded",
+      "semantic_disposition": "Existing pin/bound-correct slow sector theorem calls."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Kernel.lean",
+      "sha256": "09cccdb7848282aab083a3eb18756ef55c6cb2c34dc8934df24976eb44a0d8dc",
+      "matches_current_census": true,
+      "raw_search_candidate": false,
+      "classification": "declaration code candidate",
+      "lexical_errors": [],
+      "namespace_open_variable_context": [
+        {
+          "line": 43,
+          "source": "namespace Fresh.TailStrip49Kernel"
+        },
+        {
+          "line": 45,
+          "source": "open Fresh Fresh.TailStrip49 Fresh.TailStrip49Cert Fresh.TailStrip49Cert.Strip49"
+        },
+        {
+          "line": 91,
+          "source": "open Fresh.FilterAssembly Fresh.FilterSkeleton in"
+        },
+        {
+          "line": 121,
+          "source": "open Fresh.FilterAssembly in"
+        }
+      ],
+      "declarations": [
+        {
+          "name": "allSlices",
+          "line": 47,
+          "matched_tokens": [],
+          "statement": "theorem allSlices : ∀ a, 1 ≤ a → a ≤ 26 → ∀ t ∈ rootTuples a, BoxOK (rootOf t)",
+          "source_body_excerpt": "theorem allSlices : ∀ a, 1 ≤ a → a ≤ 26 → ∀ t ∈ rootTuples a, BoxOK (rootOf t) := by\n  intro a h1 h2\n  interval_cases a\n  exacts [slice01, slice02, slice03, slice04, slice05, slice06, slice07, slice08, slice09, slice10, slice11, slice12, slice13, slice14, slice15, slice16, slice17, slice18, slice19, slice20, slice21, slice22, slice23, slice24, slice25, slice26]\n\n/-- [L; PROVISIONAL: covering] The conclusion of `cells_of_check`, from kernel-checked certificates. -/\n"
+        },
+        {
+          "name": "cells_kernel",
+          "line": 53,
+          "matched_tokens": [],
+          "statement": "theorem cells_kernel (g : Fin 7 → ℝ) (pin : g 0 = 1) (ordered : Monotone g) (hmax : g 5 ≤ 51) :\n    CellPairFor g",
+          "source_body_excerpt": "theorem cells_kernel (g : Fin 7 → ℝ) (pin : g 0 = 1) (ordered : Monotone g) (hmax : g 5 ≤ 51) :\n    CellPairFor g :=\n  cells_of_slices allSlices g pin ordered hmax\n\n"
+        },
+        {
+          "name": "bandClearPoint_kernel",
+          "line": 57,
+          "matched_tokens": [],
+          "statement": "theorem bandClearPoint_kernel\n    (g : Fin 7 → ℝ) (pin : g 0 = 1) (ordered : Monotone g)\n    (hmin : 49 ≤ g 6) (hmax : g 6 ≤ 51) : Fresh.BandNoCarve.BandClearPoint g",
+          "source_body_excerpt": "theorem bandClearPoint_kernel\n    (g : Fin 7 → ℝ) (pin : g 0 = 1) (ordered : Monotone g)\n    (hmin : 49 ≤ g 6) (hmax : g 6 ≤ 51) : Fresh.BandNoCarve.BandClearPoint g :=\n  have ho := ordered (show (5 : Fin 7) ≤ 6 by decide)\n  (cells_kernel g pin ordered (ho.trans hmax)).bandClearPoint ho hmin hmax\n\n"
+        },
+        {
+          "name": "bandClearPoint_kernel_unsorted",
+          "line": 63,
+          "matched_tokens": [],
+          "statement": "theorem bandClearPoint_kernel_unsorted\n    (g : Fin 7 → ℝ) (bounds : ∀ i, 1 ≤ g i ∧ g i ≤ 51)\n    (pin : ∃ i, g i = 1) (fast : ∃ i, 49 ≤ g i) :\n    Fresh.BandNoCarve.BandClearPoint g",
+          "source_body_excerpt": "theorem bandClearPoint_kernel_unsorted\n    (g : Fin 7 → ℝ) (bounds : ∀ i, 1 ≤ g i ∧ g i ≤ 51)\n    (pin : ∃ i, g i = 1) (fast : ∃ i, 49 ≤ g i) :\n    Fresh.BandNoCarve.BandClearPoint g := by\n  let σ := Tuple.sort g\n  let f := g ∘ σ\n  have ordered : Monotone f := Tuple.monotone_sort g\n  obtain ⟨i, hi⟩ := pin\n  obtain ⟨j, hj⟩ := fast\n  have hp : f 0 = 1 := by\n    apply le_antisymm _ (bounds (σ 0)).1\n    calc\n      f 0 ≤ f (σ.symm i) := ordered (Fin.zero_le _)\n      _ = 1 := by simpa [f] using hi\n  have hf : 49 ≤ f 6 := by\n    calc\n      49 ≤ f (σ.symm j) := by simpa [f] using hj\n      _ ≤ f 6 := ordered (by have := (σ.symm j).isLt; omega)\n  obtain ⟨R, hL, hU, hW, hclear⟩ :=\n    bandClearPoint_kernel f hp ordered hf (bounds (σ 6)).2\n  exact ⟨R, hL, hU, hW, fun i => by simpa [f] using hclear (σ.symm i)⟩\n\n/-- [L; PROVISIONAL: covering] `TailStrip49Checked.tailStrip49_clearPoint` without `native_decide`. -/\n"
+        },
+        {
+          "name": "tailStrip49_clearPoint",
+          "line": 86,
+          "matched_tokens": [],
+          "statement": "theorem tailStrip49_clearPoint (g : Fin 7 → ℝ)\n    (bounds : ∀ i, 1 ≤ g i ∧ g i ≤ 51) (pin : ∃ i, g i = 1)\n    (fast : ∃ i, 49 ≤ g i) : Fresh.BandNoCarve.BandClearPoint g",
+          "source_body_excerpt": "theorem tailStrip49_clearPoint (g : Fin 7 → ℝ)\n    (bounds : ∀ i, 1 ≤ g i ∧ g i ≤ 51) (pin : ∃ i, g i = 1)\n    (fast : ∃ i, 49 ≤ g i) : Fresh.BandNoCarve.BandClearPoint g :=\n  bandClearPoint_kernel_unsorted g bounds pin fast\n\nopen Fresh.FilterAssembly Fresh.FilterSkeleton in\n/-- [L; PROVISIONAL: covering] `TailStrip49Checked.tailStrip49_lands` without `native_decide`. -/\n"
+        },
+        {
+          "name": "tailStrip49_lands",
+          "line": 93,
+          "matched_tokens": [],
+          "statement": "theorem tailStrip49_lands {v : Fin 8 → ℝ} (hv : Fresh.IsArrangement v)\n    {k : Fin 8} {m : ℝ} (hm : Fresh.IsDmin v k m)\n    (fast : ∃ d ∈ disparitySet v k, 49 * m ≤ d)\n    (bound : ∀ d ∈ disparitySet v k, d ≤ 51 * m) :\n    CascadeLandsBelow17 (disparitySet v k) m",
+          "source_body_excerpt": "theorem tailStrip49_lands {v : Fin 8 → ℝ} (hv : Fresh.IsArrangement v)\n    {k : Fin 8} {m : ℝ} (hm : Fresh.IsDmin v k m)\n    (fast : ∃ d ∈ disparitySet v k, 49 * m ≤ d)\n    (bound : ∀ d ∈ disparitySet v k, d ≤ 51 * m) :\n    CascadeLandsBelow17 (disparitySet v k) m := by\n  let g (i : Fin 7) := |v (k.succAbove i) - v k| / m\n  have hm0 : 0 < m := Fresh.Cascade.disparitySet_pos hv k m hm.1\n  have hmem (i : Fin 7) : |v (k.succAbove i) - v k| ∈ disparitySet v k :=\n    Finset.mem_image.mpr ⟨k.succAbove i, Finset.mem_erase.mpr\n      ⟨Fin.succAbove_ne k i, Finset.mem_univ _⟩, rfl⟩\n  have read (d : ℝ) (hd : d ∈ disparitySet v k) : ∃ i, g i = d/m := by\n    obtain ⟨j,hj,rfl⟩ := Finset.mem_image.mp hd\n    obtain ⟨i,rfl⟩ := Fin.exists_succAbove_eq (Finset.mem_erase.mp hj).1\n    exact ⟨i,rfl⟩\n  have bounds (i : Fin 7) : 1 ≤ g i ∧ g i ≤ 51 := by\n    refine ⟨(le_div_iff₀ hm0).2 ?_, (div_le_iff₀ hm0).2 (bound _ (hmem i))⟩\n    simpa using hm.2 (hmem i)\n  obtain ⟨i,hi⟩ := read m hm.1\n  have pin : ∃ i, g i = 1 := ⟨i, hi.trans (div_self (ne_of_gt hm0))⟩\n  obtain ⟨d,hd,hd49⟩ := fast\n  obtain ⟨j,hj⟩ := read d hd\n  have top : ∃ j, 49 ≤ g j := ⟨j, hj.symm ▸ (le_div_iff₀ hm0).2 hd49⟩\n  obtain ⟨s,hs,hu,hw,hclear⟩ := bandClearPoint_kernel_unsorted g bounds pin top\n  apply cascadeLandsBelow17_of_clearPoint hv hm s hs hu hw\n  intro d hd\n  obtain ⟨i,hi⟩ := read d hd\n  simpa [hi] using hclear i\n\nopen Fresh.FilterAssembly in\n/-- [L; PROVISIONAL: covering] `TailStrip49Checked.tailBelow17_of_above51` without `native_decide`. -/\n"
+        },
+        {
+          "name": "tailBelow17_of_above51",
+          "line": 123,
+          "matched_tokens": [],
+          "statement": "theorem tailBelow17_of_above51\n    (above : ∀ v : Fin 8 → ℝ, Fresh.IsArrangement v →\n      ∀ (k : Fin 8) (m : ℝ), Fresh.IsDmin v k m →\n      (∃ d ∈ disparitySet v k, 51 * m < d) →\n      Fresh.FilterSkeleton.CascadeLandsBelow17 (disparitySet v k) m) :\n    TailBelow17",
+          "source_body_excerpt": "theorem tailBelow17_of_above51\n    (above : ∀ v : Fin 8 → ℝ, Fresh.IsArrangement v →\n      ∀ (k : Fin 8) (m : ℝ), Fresh.IsDmin v k m →\n      (∃ d ∈ disparitySet v k, 51 * m < d) →\n      Fresh.FilterSkeleton.CascadeLandsBelow17 (disparitySet v k) m) :\n    TailBelow17 := by\n  intro v hv k m hm h49\n  by_cases h51 : ∃ d ∈ disparitySet v k, 51 * m < d\n  · exact above v hv k m hm h51\n  · obtain ⟨d,hd,h⟩ := h49\n    exact tailStrip49_lands hv hm ⟨d,hd,h.le⟩\n      (fun e he => le_of_not_gt (fun h => h51 ⟨e,he,h⟩))\n\n#print axioms cells_kernel\n#print axioms tailStrip49_clearPoint\n#print axioms tailStrip49_lands\n#print axioms tailBelow17_of_above51\n\nend Fresh.TailStrip49Kernel\n"
+        }
+      ],
+      "historical_provenance": null,
+      "replay_at_batch5_start": "not_recorded",
+      "semantic_disposition": "Existing strip and physical above51-to-tail composition."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailTwoFast.lean",
+      "sha256": "d14426daef81e4a5c75d09e0b54fddb79478faaad8167cbb227eaa6ddc81a0f9",
+      "matches_current_census": true,
+      "raw_search_candidate": true,
+      "classification": "declaration code candidate",
+      "lexical_errors": [],
+      "namespace_open_variable_context": [
+        {
+          "line": 6,
+          "source": "namespace Fresh.TailStrip49"
+        },
+        {
+          "line": 8,
+          "source": "open Set"
+        }
+      ],
+      "declarations": [
+        {
+          "name": "bandClearPoint_above51_of_retained_residual",
+          "line": 125,
+          "matched_tokens": [
+            "retained_residual"
+          ],
+          "statement": "theorem bandClearPoint_above51_of_retained_residual\n    (residual : ∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → 51 < g 6 →\n      17 < g 5 → (g 5 ≤ 51 → g 6 < 128) →\n      (g 4 ≤ 17 → g 5 < 40) →\n      (g 3 ≤ 17 → (1/6 : ℝ) < 8 / g 5 + 2 / g 4) →\n      (∃ j, j ≠ 6 ∧ 1/1000 < |g j - narrowCore j|) →\n      Fresh.BandNoCarve.BandClearPoint g)\n    {g : Fin 7 → ℝ} (pin : g 0 = 1) (ordered : Monotone g) (fast : 51 < g 6) :\n    Fresh.BandNoCarve.BandClearPoint g",
+          "source_body_excerpt": "theorem bandClearPoint_above51_of_retained_residual\n    (residual : ∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → 51 < g 6 →\n      17 < g 5 → (g 5 ≤ 51 → g 6 < 128) →\n      (g 4 ≤ 17 → g 5 < 40) →\n      (g 3 ≤ 17 → (1/6 : ℝ) < 8 / g 5 + 2 / g 4) →\n      (∃ j, j ≠ 6 ∧ 1/1000 < |g j - narrowCore j|) →\n      Fresh.BandNoCarve.BandClearPoint g)\n    {g : Fin 7 → ℝ} (pin : g 0 = 1) (ordered : Monotone g) (fast : 51 < g 6) :\n    Fresh.BandNoCarve.BandClearPoint g := by\n  apply bandClearPoint_above51_of_large_slow _ pin ordered fast\n  intro f pinF orderedF fastF slowF\n  by_cases cap51 : f 5 ≤ 51 ∧ 128 ≤ f 6\n  · exact bandClearPoint_of_slow_cap51 pinF orderedF cap51.1 cap51.2\n  by_cases pair : f 4 ≤ 17 ∧ 40 ≤ f 5\n  · exact bandClearPoint_of_twoFast pinF orderedF pair.1 pair.2\n  by_cases triple : f 3 ≤ 17 ∧ 8 / f 5 + 2 / f 4 ≤ (1/6 : ℝ)\n  · have ha : 0 < f 4 := by\n      have h := orderedF (show (0 : Fin 7) ≤ 4 by decide)\n      linarith\n    exact bandClearPoint_of_threeFast pinF orderedF triple.1 ha triple.2\n  by_cases near : ∀ j, j ≠ 6 → |f j - narrowCore j| ≤ 1/1000\n  · exact bandClearPoint_of_narrowCore near fastF.le\n  push_neg at near\n  exact residual f pinF orderedF fastF slowF\n    (fun cap => lt_of_not_ge fun hf => cap51 ⟨cap, hf⟩)\n    (fun cap => lt_of_not_ge fun hf => pair ⟨cap, hf⟩)\n    (fun cap => lt_of_not_ge fun hw => triple ⟨cap, hw⟩) near\n\n#print axioms bandClearPoint_of_twoFast_cell\n#print axioms bandClearPoint_of_twoFast\n#print axioms bandClearPoint_of_twoFast_or_large_core\n#print axioms bandClearPoint_of_threeFast\n#print axioms bandClearPoint_of_threeFast_ge60\n#print axioms bandClearPoint_above51_of_retained_residual\n\nend Fresh.TailStrip49\n"
+        }
+      ],
+      "historical_provenance": null,
+      "replay_at_batch5_start": "not_recorded",
+      "semantic_disposition": "Current original/native conditional residual router; same ordinary domain as kernel version."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailTwoFastKernel.lean",
+      "sha256": "90db39fa918c6f0d4bf8342baacbddffd1781d5ce2226a28df7ddd52edb0f797",
+      "matches_current_census": true,
+      "raw_search_candidate": true,
+      "classification": "declaration code candidate",
+      "lexical_errors": [],
+      "namespace_open_variable_context": [
+        {
+          "line": 78,
+          "source": "namespace Fresh.TailTwoFastKernel"
+        },
+        {
+          "line": 80,
+          "source": "open Fresh Fresh.TailStrip49 Fresh.TailStrip49Cert Set"
+        },
+        {
+          "line": 81,
+          "source": "open Fresh.TailWidthCert Fresh.TailWidthCert.TailW.twofast Fresh.TailWidthCert.TailW.threefast"
+        }
+      ],
+      "declarations": [
+        {
+          "name": "bandClearPoint_above51_of_retained_residual_kernel",
+          "line": 251,
+          "matched_tokens": [
+            "retained_residual"
+          ],
+          "statement": "theorem bandClearPoint_above51_of_retained_residual_kernel\n    (residual : ∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → 51 < g 6 →\n      17 < g 5 → (g 5 ≤ 51 → g 6 < 128) →\n      (g 4 ≤ 17 → g 5 < 40) →\n      (g 3 ≤ 17 → (1/6 : ℝ) < 8 / g 5 + 2 / g 4) →\n      (∃ j, j ≠ 6 ∧ 1/1000 < |g j - Fresh.TailStrip49.narrowCore j|) →\n      Fresh.BandNoCarve.BandClearPoint g)\n    {g : Fin 7 → ℝ} (pin : g 0 = 1) (ordered : Monotone g) (fast : 51 < g 6) :\n    Fresh.BandNoCarve.BandClearPoint g",
+          "source_body_excerpt": "theorem bandClearPoint_above51_of_retained_residual_kernel\n    (residual : ∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → 51 < g 6 →\n      17 < g 5 → (g 5 ≤ 51 → g 6 < 128) →\n      (g 4 ≤ 17 → g 5 < 40) →\n      (g 3 ≤ 17 → (1/6 : ℝ) < 8 / g 5 + 2 / g 4) →\n      (∃ j, j ≠ 6 ∧ 1/1000 < |g j - Fresh.TailStrip49.narrowCore j|) →\n      Fresh.BandNoCarve.BandClearPoint g)\n    {g : Fin 7 → ℝ} (pin : g 0 = 1) (ordered : Monotone g) (fast : 51 < g 6) :\n    Fresh.BandNoCarve.BandClearPoint g := by\n  apply Fresh.TailSlowWidthKernel.bandClearPoint_above51_of_large_slow_kernel _ pin ordered fast\n  intro f pinF orderedF fastF slowF\n  by_cases cap51 : f 5 ≤ 51 ∧ 128 ≤ f 6\n  · exact Fresh.TailSlowWidthKernel.bandClearPoint_of_slow_cap51_kernel pinF orderedF\n      cap51.1 cap51.2\n  by_cases pair : f 4 ≤ 17 ∧ 40 ≤ f 5\n  · exact bandClearPoint_of_twoFast_kernel pinF orderedF pair.1 pair.2\n  by_cases triple : f 3 ≤ 17 ∧ 8 / f 5 + 2 / f 4 ≤ (1/6 : ℝ)\n  · have ha : 0 < f 4 := by\n      have h := orderedF (show (0 : Fin 7) ≤ 4 by decide)\n      linarith\n    exact bandClearPoint_of_threeFast_kernel pinF orderedF triple.1 ha triple.2\n  by_cases near : ∀ j, j ≠ 6 → |f j - Fresh.TailStrip49.narrowCore j| ≤ 1/1000\n  · exact Fresh.TailStrip49.bandClearPoint_of_narrowCore near fastF.le\n  push_neg at near\n  exact residual f pinF orderedF fastF slowF\n    (fun cap => lt_of_not_ge fun hf => cap51 ⟨cap, hf⟩)\n    (fun cap => lt_of_not_ge fun hf => pair ⟨cap, hf⟩)\n    (fun cap => lt_of_not_ge fun hw => triple ⟨cap, hw⟩) near\n\n#print axioms allSlicesTwoFast\n#print axioms allSlicesThreeFast\n#print axioms retainedCell_of_twoFast_kernel\n#print axioms bandClearPoint_of_twoFast_kernel\n#print axioms bandClearPoint_of_twoFast_or_large_core_kernel\n#print axioms bandClearPoint_of_threeFast_kernel\n#print axioms bandClearPoint_of_threeFast_ge60_kernel\n#print axioms bandClearPoint_above51_of_retained_residual_kernel\n\nend Fresh.TailTwoFastKernel\n"
+        }
+      ],
+      "historical_provenance": null,
+      "replay_at_batch5_start": "not_recorded",
+      "semantic_disposition": "Current kernel-sector conditional residual router; no supplied whole-residual proof."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/BufferedSectors.lean",
+      "sha256": "ce5f4f0289e6616efdb71d55d4d517339f940ba2f93b667fbb430ee1f519b1c5",
+      "matches_current_census": null,
+      "raw_search_candidate": true,
+      "classification": "declaration code candidate",
+      "lexical_errors": [],
+      "namespace_open_variable_context": [
+        {
+          "line": 4,
+          "source": "namespace Fresh.FiniteRelations"
+        },
+        {
+          "line": 6,
+          "source": "open Set Fresh.Harmonic"
+        },
+        {
+          "line": 7,
+          "source": "open scoped BigOperators"
+        }
+      ],
+      "declarations": [
+        {
+          "name": "NearKernelType",
+          "line": 11,
+          "matched_tokens": [
+            "NearKernelType"
+          ],
+          "statement": "def NearKernelType {n : ℕ} (N : ℕ) (E : ℝ) (v : Fin n → ℝ) : Prop",
+          "source_body_excerpt": "def NearKernelType {n : ℕ} (N : ℕ) (E : ℝ) (v : Fin n → ℝ) : Prop :=\n  ∃ A : RowTable n 4 N, ∃ w ∈ LinearMap.ker (evaluate (tableRows A)),\n    ‖v-w‖ ≤ E ∧ (∀ i, 0 < w i) ∧\n      Module.finrank ℝ (LinearMap.ker (evaluate (tableRows A))) = n-4\n\n"
+        },
+        {
+          "name": "buffered_clear_or_finite_kernels",
+          "line": 16,
+          "matched_tokens": [
+            "NearKernelType"
+          ],
+          "statement": "theorem buffered_clear_or_finite_kernels (n : ℕ) {ℓ : ℝ} (hℓ : 0 < ℓ) :\n    ∃ (N : ℕ) (E C : ℝ), 0 ≤ E ∧ 0 ≤ C ∧\n      ∀ (v : Fin n → ℝ) (a b : ℝ), ℓ ≤ b-a → (∀ i, C < v i) →\n        (∃ t ∈ Icc a b, (∀ i, (1/8:ℝ) < distInt (v i*t)) ∨\n          (∀ i, (1/8:ℝ) < distInt (2*(v i*t)))) ∨ NearKernelType N E v",
+          "source_body_excerpt": "theorem buffered_clear_or_finite_kernels (n : ℕ) {ℓ : ℝ} (hℓ : 0 < ℓ) :\n    ∃ (N : ℕ) (E C : ℝ), 0 ≤ E ∧ 0 ≤ C ∧\n      ∀ (v : Fin n → ℝ) (a b : ℝ), ℓ ≤ b-a → (∀ i, C < v i) →\n        (∃ t ∈ Icc a b, (∀ i, (1/8:ℝ) < distInt (v i*t)) ∨\n          (∀ i, (1/8:ℝ) < distInt (2*(v i*t)))) ∨ NearKernelType N E v := by\n  obtain ⟨N,D,C,hD,hC,h⟩ := buffered_clear_or_four_relations n hℓ\n  obtain ⟨B,hB,hK⟩ := four_rows_positive_kernel n N\n  refine ⟨N,B*D,max C (B*D),mul_nonneg hB hD.le,hC.trans (le_max_left _ _),\n    fun v a b hl hv => ?_⟩\n  rcases h v a b hl (fun i => (le_max_left _ _).trans_lt (hv i)) with ht | ⟨r,hr,hf,hi⟩\n  · exact Or.inl ht\n  apply Or.inr\n  apply hK v D hD.le (fun i => (le_max_right _ _).trans_lt (hv i)) r hr hf\n  change (Matrix.rank (fun j i => (r j i : ℝ) : Matrix (Fin 4) (Fin n) ℝ)) = 4\n  rw [Matrix.rank_eq_finrank_span_row]\n  change Module.finrank ℝ (Submodule.span ℝ (range (fun j i => (r j i : ℝ)))) = 4\n  rw [finrank_span_eq_card hi,Fintype.card_fin]\n\n"
+        },
+        {
+          "name": "five_fast_window_types",
+          "line": 50,
+          "matched_tokens": [
+            "NearKernelType"
+          ],
+          "statement": "theorem five_fast_window_types {A : ℝ} (hA : 1 ≤ A) :\n    ∃ (N : ℕ) (E C : ℝ), 0 ≤ E ∧ 0 ≤ C ∧\n      ∀ (a : ℝ) (v : Fin 5 → ℝ), 1 ≤ a → a ≤ A → (∀ i, C < v i) →\n        (∃ t : ℝ, InWindows t ∧ (1/8:ℝ) ≤ distInt t ∧ (1/8:ℝ) ≤ distInt (a*t) ∧\n          ∀ i, (1/8:ℝ) < distInt (v i*t)) ∨ NearKernelType N E v",
+          "source_body_excerpt": "theorem five_fast_window_types {A : ℝ} (hA : 1 ≤ A) :\n    ∃ (N : ℕ) (E C : ℝ), 0 ≤ E ∧ 0 ≤ C ∧\n      ∀ (a : ℝ) (v : Fin 5 → ℝ), 1 ≤ a → a ≤ A → (∀ i, C < v i) →\n        (∃ t : ℝ, InWindows t ∧ (1/8:ℝ) ≤ distInt t ∧ (1/8:ℝ) ≤ distInt (a*t) ∧\n          ∀ i, (1/8:ℝ) < distInt (v i*t)) ∨ NearKernelType N E v := by\n  let δ : ℝ := 1/(320*A)\n  have hδ : 0 < δ := by dsimp [δ]; positivity\n  obtain ⟨N,E,C,hE,hC,h⟩ := buffered_clear_or_finite_kernels 5 (show 0 < 2*δ by positivity)\n  refine ⟨N,E,C,hE,hC,fun a v ha haA hv => ?_⟩\n  obtain ⟨t,ht⟩ := slow125 a ha\n  have hsize : A*(2*δ) = 1/160 := by dsimp [δ]; field_simp; ring\n  have hdsmall : 2*δ ≤ 1/80 := by\n    nlinarith only [hsize,mul_nonneg (sub_nonneg.mpr hA) hδ.le]\n  have hadsmall : a*(2*δ) ≤ 1/80 :=\n    (mul_le_mul_of_nonneg_right haA (by positivity)).trans (by rw [hsize]; norm_num)\n  have hslow (q : ℕ) (hq : q ∈ [1,2,5]) (s : ℝ)\n      (hs : |s-(q:ℝ)*t| ≤ 2*δ) :\n      InWindows s ∧ (1/8:ℝ) ≤ distInt s ∧ (1/8:ℝ) ≤ distInt (a*s) := by\n    obtain ⟨hb,hb'⟩ := ht q hq\n    refine ⟨nearby_window hb (hs.trans hdsmall),?_,?_⟩\n    · simpa only [one_mul] using nearby_slow (a := 1) (by norm_num)\n        (by simpa only [one_mul] using pinned_buffer hb) (by simpa only [one_mul] using hs.trans hdsmall)\n    · exact nearby_slow (zero_le_one.trans ha) (by linarith) <|\n        (mul_le_mul_of_nonneg_left hs (zero_le_one.trans ha)).trans hadsmall\n  rcases h v (t-δ) (t+δ) (by linarith) hv with ⟨s,hs,hv'⟩ | hK\n  · have hst : |s-t| ≤ δ := abs_le.mpr ⟨by linarith [hs.1],by linarith [hs.2]⟩\n    rcases hv' with hf | hf\n    · have hs' := hst.trans (show δ ≤ 2*δ by linarith)\n      have h₁ := hslow 1 (by simp) s (by simpa only [Nat.cast_one,one_mul] using hs')\n      exact Or.inl ⟨s,h₁.1,h₁.2.1,h₁.2.2,hf⟩\n    · have h₂ := hslow 2 (by simp) (2*s) (by\n        rw [Nat.cast_ofNat,← mul_sub,abs_mul,abs_of_pos (by norm_num : (0:ℝ)<2)]\n        exact mul_le_mul_of_nonneg_left hst (by norm_num))\n      exact Or.inl ⟨2*s,h₂.1,h₂.2.1,h₂.2.2,fun i => by\n        rw [← mul_assoc, mul_comm (v i) 2, mul_assoc]; exact hf i⟩\n  · exact Or.inr hK\n\n/-- With only the pinned slow rate, the same generic proof gives a\nfinite family of plane types for six fast rates. -/\n"
+        },
+        {
+          "name": "six_fast_window_types",
+          "line": 89,
+          "matched_tokens": [
+            "NearKernelType"
+          ],
+          "statement": "theorem six_fast_window_types :\n    ∃ (N : ℕ) (E C : ℝ), 0 ≤ E ∧ 0 ≤ C ∧\n      ∀ v : Fin 6 → ℝ, (∀ i, C < v i) →\n        (∃ t : ℝ, InWindows t ∧ (1/8:ℝ) ≤ distInt t ∧\n          ∀ i, (1/8:ℝ) < distInt (v i*t)) ∨ NearKernelType N E v",
+          "source_body_excerpt": "theorem six_fast_window_types :\n    ∃ (N : ℕ) (E C : ℝ), 0 ≤ E ∧ 0 ≤ C ∧\n      ∀ v : Fin 6 → ℝ, (∀ i, C < v i) →\n        (∃ t : ℝ, InWindows t ∧ (1/8:ℝ) ≤ distInt t ∧\n          ∀ i, (1/8:ℝ) < distInt (v i*t)) ∨ NearKernelType N E v := by\n  obtain ⟨N,E,C,hE,hC,h⟩ := buffered_clear_or_finite_kernels 6 (show (0:ℝ) < 1/80 by norm_num)\n  refine ⟨N,E,C,hE,hC,fun v hv => ?_⟩\n  rcases h v (3/20-1/160) (3/20+1/160) (by norm_num) hv with ⟨s,hs,hf⟩ | hK\n  · have hst : |s-3/20| ≤ 1/160 := abs_le.mpr ⟨by linarith [hs.1],by linarith [hs.2]⟩\n    have hl (q : ℕ) (hq : q ∈ [1,2,3,4,5]) (y : ℝ)\n        (hy : |y-(q:ℝ)*(3/20)| ≤ 1/40) :\n        InWindows y ∧ (1/8:ℝ) ≤ distInt y := by\n      have hb := slow12345 q hq\n      refine ⟨nearby_window hb hy,?_⟩\n      simpa only [one_mul] using nearby_slow (a := 1) (by norm_num)\n        (by simpa only [one_mul] using pinned_buffer hb) (by simpa only [one_mul] using hy)\n    rcases hf with hf | hf\n    · have hs' := hst.trans (by norm_num : (1/160:ℝ) ≤ 1/40)\n      have h₁ := hl 1 (by simp) s (by simpa only [Nat.cast_one,one_mul] using hs')\n      exact Or.inl ⟨s,h₁.1,h₁.2,hf⟩\n    · have h₂ := hl 2 (by simp) (2*s) (by\n        rw [Nat.cast_ofNat,← mul_sub,abs_mul,abs_of_pos (by norm_num : (0:ℝ)<2)]\n        linarith)\n      exact Or.inl ⟨2*s,h₂.1,h₂.2,fun i => by rw [← mul_assoc, mul_comm (v i) 2, mul_assoc]; exact hf i⟩\n  · exact Or.inr hK\n\n/-- Sorted normalized readings enter one of the two checked fast sectors,\nor their three smallest rates are bounded. No prior speed split is needed. -/\n"
+        },
+        {
+          "name": "normalized_fast_dispatch",
+          "line": 117,
+          "matched_tokens": [
+            "NearKernelType"
+          ],
+          "statement": "theorem normalized_fast_dispatch :\n    ∃ (B : ℝ) (N₅ N₆ : ℕ) (E₅ E₆ : ℝ), 1 ≤ B ∧ 0 ≤ E₅ ∧ 0 ≤ E₆ ∧\n      ∀ (a b : ℝ) (v : Fin 4 → ℝ), 1 ≤ a → a ≤ b → (∀ i, b ≤ v i) →\n        (∃ t : ℝ, InWindows t ∧ (1/8:ℝ) ≤ distInt t ∧\n          (1/8:ℝ) ≤ distInt (a*t) ∧ (1/8:ℝ) ≤ distInt (b*t) ∧\n          ∀ i, (1/8:ℝ) ≤ distInt (v i*t)) ∨\n        NearKernelType N₅ E₅ (Fin.cons b v) ∨\n        NearKernelType N₆ E₆ (Fin.cons a (Fin.cons b v)) ∨ b ≤ B",
+          "source_body_excerpt": "theorem normalized_fast_dispatch :\n    ∃ (B : ℝ) (N₅ N₆ : ℕ) (E₅ E₆ : ℝ), 1 ≤ B ∧ 0 ≤ E₅ ∧ 0 ≤ E₆ ∧\n      ∀ (a b : ℝ) (v : Fin 4 → ℝ), 1 ≤ a → a ≤ b → (∀ i, b ≤ v i) →\n        (∃ t : ℝ, InWindows t ∧ (1/8:ℝ) ≤ distInt t ∧\n          (1/8:ℝ) ≤ distInt (a*t) ∧ (1/8:ℝ) ≤ distInt (b*t) ∧\n          ∀ i, (1/8:ℝ) ≤ distInt (v i*t)) ∨\n        NearKernelType N₅ E₅ (Fin.cons b v) ∨\n        NearKernelType N₆ E₆ (Fin.cons a (Fin.cons b v)) ∨ b ≤ B := by\n  obtain ⟨N₆,E₆,C₆,hE₆,_,h₆⟩ := six_fast_window_types\n  let A := max 1 C₆\n  obtain ⟨N₅,E₅,C₅,hE₅,_,h₅⟩ := five_fast_window_types (le_max_left 1 C₆)\n  let B := max A C₅\n  refine ⟨B,N₅,N₆,E₅,E₆,(le_max_left _ _).trans (le_max_left _ _),hE₅,hE₆,\n    fun a b v ha hab hv => ?_⟩\n  by_cases ha₆ : C₆ < a\n  · let f : Fin 6 → ℝ := Fin.cons a (Fin.cons b v)\n    have hfast (i : Fin 6) : C₆ < f i := by\n      refine Fin.cases ?_ (fun j => Fin.cases ?_ (fun k => ?_) j) i\n      · simpa [f] using ha₆\n      · simpa [f] using ha₆.trans_le hab\n      · simpa [f] using ha₆.trans_le (hab.trans (hv k))\n    rcases h₆ f hfast with ⟨t,ht,hp,hf⟩ | hK\n    · exact Or.inl ⟨t,ht,hp,(hf 0).le,(hf 1).le,fun i => (hf i.succ.succ).le⟩\n    · exact Or.inr (Or.inr (Or.inl hK))\n  have haA : a ≤ A := (le_of_not_gt ha₆).trans (le_max_right _ _)\n  by_cases hb : C₅ < b\n  · let f : Fin 5 → ℝ := Fin.cons b v\n    have hfast (i : Fin 5) : C₅ < f i := by\n      refine Fin.cases ?_ (fun j => ?_) i\n      · simpa [f] using hb\n      · simpa [f] using hb.trans_le (hv j)\n    rcases h₅ a f ha haA hfast with ⟨t,ht,hp,hs,hf⟩ | hK\n    · exact Or.inl ⟨t,ht,hp,hs,(hf 0).le,fun i => (hf i.succ).le⟩\n    · exact Or.inr (Or.inl hK)\n  exact Or.inr (Or.inr (Or.inr ((le_of_not_gt hb).trans (le_max_right _ _))))\n\n#print axioms five_fast_window_types\n#print axioms six_fast_window_types\n#print axioms normalized_fast_dispatch\n\nend Fresh.FiniteRelations\n"
+        }
+      ],
+      "historical_provenance": null,
+      "replay_at_batch5_start": "not_recorded_on_current_Fresh_surface",
+      "semantic_disposition": "Defines near-kernel predicate, supplies buffered positive-kernel and normalized dispatch reductions."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactFourReduction.lean",
+      "sha256": "bef56b4adad09d135480101abe2bb2239b51487e55d0b21ed8077e1d1e7e4c09",
+      "matches_current_census": null,
+      "raw_search_candidate": true,
+      "classification": "declaration code candidate",
+      "lexical_errors": [],
+      "namespace_open_variable_context": [
+        {
+          "line": 3,
+          "source": "namespace Fresh.FiniteRelations"
+        },
+        {
+          "line": 5,
+          "source": "open Set"
+        },
+        {
+          "line": 6,
+          "source": "open scoped BigOperators"
+        }
+      ],
+      "declarations": [
+        {
+          "name": "positive_clear_or_exact_four_kernel",
+          "line": 10,
+          "matched_tokens": [
+            "positive_clear_or_exact_four_kernel"
+          ],
+          "statement": "theorem positive_clear_or_exact_four_kernel (n : ℕ) :\n    ∃ N : ℕ, ∀ v : Fin n → ℝ, (∀ i, 0 < v i) →\n      (∃ t : ℝ, 0 < t ∧ ∀ i, (1/8:ℝ) < distInt (v i*t)) ∨\n      ∃ A : RowTable n 4 N, v ∈ LinearMap.ker (evaluate (tableRows A)) ∧\n        Module.finrank ℝ (LinearMap.range (evaluate (tableRows A))) = 4",
+          "source_body_excerpt": "theorem positive_clear_or_exact_four_kernel (n : ℕ) :\n    ∃ N : ℕ, ∀ v : Fin n → ℝ, (∀ i, 0 < v i) →\n      (∃ t : ℝ, 0 < t ∧ ∀ i, (1/8:ℝ) < distInt (v i*t)) ∨\n      ∃ A : RowTable n 4 N, v ∈ LinearMap.ker (evaluate (tableRows A)) ∧\n        Module.finrank ℝ (LinearMap.range (evaluate (tableRows A))) = 4 := by\n  classical\n  obtain ⟨N,D,C,hD,hC,h⟩ := buffered_clear_or_four_relations n (show (0:ℝ) < 1 by norm_num)\n  refine ⟨N,fun v hv => ?_⟩\n  let f (i : Fin n) := C/v i\n  let g (a : RowTable n 4 N × Fin 4) := D/|rowEval (tableRows a.1 a.2) v|\n  have hf (i : Fin n) : 0 ≤ f i := div_nonneg hC (hv i).le\n  have hg (a : RowTable n 4 N × Fin 4) : 0 ≤ g a := div_nonneg hD.le (abs_nonneg _)\n  have hF : 0 ≤ ∑ i, f i := Finset.sum_nonneg fun i _ => hf i\n  have hG : 0 ≤ ∑ a, g a := Finset.sum_nonneg fun a _ => hg a\n  let K := 1 + (∑ i, f i) + ∑ a, g a\n  have hK : 0 < K := by dsimp [K]; linarith\n  have hfi (i : Fin n) : f i < K := by\n    have hi := Finset.single_le_sum (f := f) (fun i _ => hf i) (Finset.mem_univ i)\n    dsimp [K]\n    linarith\n  have hga (a : RowTable n 4 N × Fin 4) : g a < K := by\n    have ha := Finset.single_le_sum (f := g) (fun i _ => hg i) (Finset.mem_univ a)\n    dsimp [K]\n    linarith\n  let w (i : Fin n) := K * v i\n  have hw (i : Fin n) : C < w i := (div_lt_iff₀ (hv i)).mp (hfi i)\n  rcases h w 1 2 (by norm_num) hw with ⟨t,ht,h1 | h2⟩ | ⟨r,hr,hfreq,hli⟩\n  · refine Or.inl ⟨K*t,mul_pos hK (zero_lt_one.trans_le ht.1),fun i => ?_⟩\n    convert h1 i using 2\n    dsimp [w]\n    ring\n  · refine Or.inl ⟨2*K*t,by have := ht.1; positivity,fun i => ?_⟩\n    convert h2 i using 2\n    dsimp [w]\n    ring\n  obtain ⟨A,hA⟩ := tableRows_surj r hr\n  have he (j : Fin 4) : rowEval (tableRows A j) v = 0 := by\n    by_contra hn\n    have hl := (div_lt_iff₀ (abs_pos.mpr hn)).mp (hga (A,j))\n    have hh := hfreq j\n    rw [← hA] at hh\n    have hm : rowEval (tableRows A j) w = K * rowEval (tableRows A j) v := by\n      unfold rowEval\n      rw [Finset.mul_sum]\n      apply Finset.sum_congr rfl\n      intro i _\n      dsimp [w]\n      ring\n    rw [hm,abs_mul,abs_of_pos hK] at hh\n    exact (not_lt_of_ge hh) hl\n  apply Or.inr\n  refine ⟨A,LinearMap.mem_ker.mpr (funext he),?_⟩\n  rw [hA]\n  change (Matrix.rank (fun j i => (r j i : ℝ) : Matrix (Fin 4) (Fin n) ℝ)) = 4\n  rw [Matrix.rank_eq_finrank_span_row]\n  change Module.finrank ℝ (Submodule.span ℝ (range (fun j i => (r j i : ℝ)))) = 4\n  rw [finrank_span_eq_card hli,Fintype.card_fin]\n\n/-- A finite family of exact three-dimensional kernels suffices for\nclassical eight-runner isolation. -/\n"
+        },
+        {
+          "name": "lonelyRunnerEight_iff_exact_four_kernels",
+          "line": 70,
+          "matched_tokens": [
+            "positive_clear_or_exact_four_kernel"
+          ],
+          "statement": "theorem lonelyRunnerEight_iff_exact_four_kernels :\n    ∃ N : ℕ, LonelyRunnerEight ↔\n      ∀ A : RowTable 7 4 N, Module.finrank ℝ (LinearMap.range (evaluate (tableRows A))) = 4 →\n      ∀ v : Fin 8 → ℝ, IsArrangement v → ∀ k : Fin 8,\n        (fun i => |v (k.succAbove i)-v k|) ∈ LinearMap.ker (evaluate (tableRows A)) →\n        Isolation v k",
+          "source_body_excerpt": "theorem lonelyRunnerEight_iff_exact_four_kernels :\n    ∃ N : ℕ, LonelyRunnerEight ↔\n      ∀ A : RowTable 7 4 N, Module.finrank ℝ (LinearMap.range (evaluate (tableRows A))) = 4 →\n      ∀ v : Fin 8 → ℝ, IsArrangement v → ∀ k : Fin 8,\n        (fun i => |v (k.succAbove i)-v k|) ∈ LinearMap.ker (evaluate (tableRows A)) →\n        Isolation v k := by\n  obtain ⟨N,h⟩ := positive_clear_or_exact_four_kernel 7\n  refine ⟨N,⟨fun h _ _ v hv k _ => h v hv k,?_⟩⟩\n  intro hc v hv k\n  have hp (i : Fin 7) : 0 < |v (k.succAbove i)-v k| := by\n    exact abs_pos.mpr (sub_ne_zero.mpr (fun he => Fin.succAbove_ne _ _ (hv.2 he)))\n  rcases h _ hp with ⟨t,ht,hi⟩ | ⟨A,hA,hr⟩\n  · refine ⟨t,ht,(Cascade.isolatedAt_iff_lonelyAt v k _).2 ?_⟩\n    intro d hd\n    obtain ⟨l,hl,rfl⟩ := Finset.mem_image.mp hd\n    obtain ⟨i,rfl⟩ := Fin.exists_succAbove_eq (Finset.mem_erase.mp hl).1\n    exact (hi i).le\n  · exact hc A hr v hv k hA\n\n#print axioms positive_clear_or_exact_four_kernel\n#print axioms lonelyRunnerEight_iff_exact_four_kernels\n\nend Fresh.FiniteRelations\n"
+        }
+      ],
+      "historical_provenance": null,
+      "replay_at_batch5_start": "not_recorded_on_current_Fresh_surface",
+      "semantic_disposition": "Existing finite exact rank4 reduction; byte-identical transfer/historical copy."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FiniteKernels.lean",
+      "sha256": "6a822ca624f8de933a6155b8b6c3b2db711cf55e9956d6036c937c4cad11f44c",
+      "matches_current_census": null,
+      "raw_search_candidate": false,
+      "classification": "declaration code candidate",
+      "lexical_errors": [],
+      "namespace_open_variable_context": [
+        {
+          "line": 5,
+          "source": "namespace Fresh.FiniteRelations"
+        },
+        {
+          "line": 7,
+          "source": "open scoped BigOperators"
+        }
+      ],
+      "declarations": [
+        {
+          "name": "four_rows_positive_kernel",
+          "line": 169,
+          "matched_tokens": [],
+          "statement": "theorem four_rows_positive_kernel (n bound : ℕ) :\n    ∃ C : ℝ, 0 ≤ C ∧ ∀ (v : Fin n → ℝ) (D : ℝ), 0 ≤ D →\n      (∀ j, C*D < v j) →\n      ∀ rows : Fin 4 → Fin n → ℤ, (∀ i j, |rows i j| ≤ (bound : ℤ)) →\n      (∀ i, |∑ j, (rows i j : ℝ)*v j| ≤ D) →\n      Module.finrank ℝ (LinearMap.range (evaluate rows)) = 4 →\n      ∃ A : RowTable n 4 bound,\n        ∃ w ∈ LinearMap.ker (evaluate (tableRows A)),\n          ‖v-w‖ ≤ C*D ∧ (∀ j, 0 < w j) ∧\n          Module.finrank ℝ (LinearMap.ker (evaluate (tableRows A))) = n-4",
+          "source_body_excerpt": "theorem four_rows_positive_kernel (n bound : ℕ) :\n    ∃ C : ℝ, 0 ≤ C ∧ ∀ (v : Fin n → ℝ) (D : ℝ), 0 ≤ D →\n      (∀ j, C*D < v j) →\n      ∀ rows : Fin 4 → Fin n → ℤ, (∀ i j, |rows i j| ≤ (bound : ℤ)) →\n      (∀ i, |∑ j, (rows i j : ℝ)*v j| ≤ D) →\n      Module.finrank ℝ (LinearMap.range (evaluate rows)) = 4 →\n      ∃ A : RowTable n 4 bound,\n        ∃ w ∈ LinearMap.ker (evaluate (tableRows A)),\n          ‖v-w‖ ≤ C*D ∧ (∀ j, 0 < w j) ∧\n          Module.finrank ℝ (LinearMap.ker (evaluate (tableRows A))) = n-4 := by\n  obtain ⟨C,hC,h⟩ := bounded_rows_kernel_types n 4 bound\n  refine ⟨C,hC,fun v D hD hv rows hb hr hrank => ?_⟩\n  obtain ⟨A,_,w,hw,he,hd⟩ := h v D hD rows hb hr\n  refine ⟨A,w,hw,he,fun j => ?_,?_⟩\n  · have hj := (norm_le_pi_norm (v-w) j).trans he\n    change ‖v j-w j‖ ≤ C*D at hj\n    rw [Real.norm_eq_abs] at hj\n    linarith only [hv j, (abs_le.mp hj).2]\n  · omega\n\n#print axioms four_rows_positive_kernel\n\nend Fresh.FiniteRelations\n"
+        }
+      ],
+      "historical_provenance": null,
+      "replay_at_batch5_start": "not_recorded_on_current_Fresh_surface",
+      "semantic_disposition": "Positive nearby exact-kernel representative with explicit rank/evaluation/rate premises."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/PairedSlow.lean",
+      "sha256": "b10d33cd4f0f88b23d79e0f74d70d3e8ee778aa9d1e8a8224c37beeb514aba37",
+      "matches_current_census": null,
+      "raw_search_candidate": true,
+      "classification": "declaration code candidate",
+      "lexical_errors": [],
+      "namespace_open_variable_context": [
+        {
+          "line": 5,
+          "source": "namespace Fresh.FiniteRelations"
+        },
+        {
+          "line": 7,
+          "source": "open Set MeasureTheory Fresh.Cascade Fresh.Harmonic"
+        },
+        {
+          "line": 8,
+          "source": "open scoped BigOperators"
+        }
+      ],
+      "declarations": [
+        {
+          "name": "four_fast_window",
+          "line": 401,
+          "matched_tokens": [],
+          "statement": "theorem four_fast_window (B : ℝ) :\n    ∃ C : ℝ, 0 ≤ C ∧ ∀ a b : ℝ, 1 ≤ a → a ≤ B → 1 ≤ b → b ≤ B →\n      ∀ v : Fin 4 → ℝ, (∀ i, C < v i) →\n        ∃ t : ℝ, slowOK a b t ∧ ∀ i, (1/8:ℝ) < distInt (v i*t)",
+          "source_body_excerpt": "theorem four_fast_window (B : ℝ) :\n    ∃ C : ℝ, 0 ≤ C ∧ ∀ a b : ℝ, 1 ≤ a → a ≤ B → 1 ≤ b → b ≤ B →\n      ∀ v : Fin 4 → ℝ, (∀ i, C < v i) →\n        ∃ t : ℝ, slowOK a b t ∧ ∀ i, (1/8:ℝ) < distInt (v i*t) := by\n  obtain ⟨δ,hδ,h⟩ := compact_paired_intervals B\n  obtain ⟨N,E,C,_,hC,hv⟩ := buffered_clear_or_finite_kernels 4 (show 0 < 2*δ by positivity)\n  refine ⟨C,hC,fun a b ha haB hb hbB v hf => ?_⟩\n  obtain ⟨t,ht⟩ := h a b ha haB hb hbB\n  rcases hv v (t-δ) (t+δ) (by linarith) hf with ⟨s,hs,hq⟩ | ⟨A,w,hw,_,hpos,hdim⟩\n  · rcases hq with hq | hq\n    · exact ⟨s,(ht s hs).1,hq⟩\n    · refine ⟨2*s,(ht s hs).2,fun i => ?_⟩\n      rw [← mul_assoc, mul_comm (v i) 2, mul_assoc]\n      exact hq i\n  · have hz : Module.finrank ℝ (LinearMap.ker (evaluate (tableRows A))) = 0 := hdim\n    rw [Submodule.finrank_eq_zero.mp hz,Submodule.mem_bot] at hw\n    subst w\n    exact (lt_irrefl (0:ℝ) (hpos 0)).elim\n\n/-- Every sorted normalized input either clears, enters a finite family\nof line or plane neighborhoods, or has four bounded smallest readings. -/\n"
+        },
+        {
+          "name": "normalized_four_fast_dispatch",
+          "line": 422,
+          "matched_tokens": [
+            "NearKernelType"
+          ],
+          "statement": "theorem normalized_four_fast_dispatch :\n    ∃ (B : ℝ) (N₅ N₆ : ℕ) (E₅ E₆ : ℝ), 1 ≤ B ∧ 0 ≤ E₅ ∧ 0 ≤ E₆ ∧\n      ∀ (a b : ℝ) (v : Fin 4 → ℝ), 1 ≤ a → a ≤ b → (∀ i, b ≤ v i) → Monotone v →\n        (∃ t : ℝ, slowOK a b t ∧ ∀ i, (1/8:ℝ) ≤ distInt (v i*t)) ∨\n        NearKernelType N₅ E₅ (Fin.cons b v) ∨\n        NearKernelType N₆ E₆ (Fin.cons a (Fin.cons b v)) ∨ v 0 ≤ B",
+          "source_body_excerpt": "theorem normalized_four_fast_dispatch :\n    ∃ (B : ℝ) (N₅ N₆ : ℕ) (E₅ E₆ : ℝ), 1 ≤ B ∧ 0 ≤ E₅ ∧ 0 ≤ E₆ ∧\n      ∀ (a b : ℝ) (v : Fin 4 → ℝ), 1 ≤ a → a ≤ b → (∀ i, b ≤ v i) → Monotone v →\n        (∃ t : ℝ, slowOK a b t ∧ ∀ i, (1/8:ℝ) ≤ distInt (v i*t)) ∨\n        NearKernelType N₅ E₅ (Fin.cons b v) ∨\n        NearKernelType N₆ E₆ (Fin.cons a (Fin.cons b v)) ∨ v 0 ≤ B := by\n  obtain ⟨B,N₅,N₆,E₅,E₆,hB,hE₅,hE₆,h⟩ := normalized_fast_dispatch\n  obtain ⟨C,_,hc⟩ := four_fast_window B\n  refine ⟨max B C,N₅,N₆,E₅,E₆,hB.trans (le_max_left _ _),hE₅,hE₆,\n    fun a b v ha hab hv hm => ?_⟩\n  rcases h a b v ha hab hv with ⟨t,hW,hp,ha',hb',hf⟩ | h₅ | h₆ | hb\n  · exact Or.inl ⟨t,⟨hW,hp,ha',hb'⟩,hf⟩\n  · exact Or.inr (Or.inl h₅)\n  · exact Or.inr (Or.inr (Or.inl h₆))\n  by_cases hf : C < v 0\n  · obtain ⟨t,ht,hw⟩ := hc a b ha (hab.trans hb) (ha.trans hab) hb v\n      (fun i => hf.trans_le (hm (Fin.zero_le i)))\n    exact Or.inl ⟨t,ht,fun i => (hw i).le⟩\n  · exact Or.inr (Or.inr (Or.inr ((le_of_not_gt hf).trans (le_max_right _ _))))\n\n#print axioms primitive_formula\n#print axioms discrepancy\n#print axioms three_slow_pair\n#print axioms four_fast_window\n#print axioms normalized_four_fast_dispatch\n\nend\nend Fresh.FiniteRelations\n"
+        }
+      ],
+      "historical_provenance": null,
+      "replay_at_batch5_start": "not_recorded_on_current_Fresh_surface",
+      "semantic_disposition": "Supplies normalized four-fast dispatcher using four-fast-window result, retains near-kernel alternatives."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ThreeFast.lean",
+      "sha256": "7b59a649e208bbf48e82b4ae94bba35601bea5a141decc7a03e48786f3a28688",
+      "matches_current_census": null,
+      "raw_search_candidate": true,
+      "classification": "declaration code candidate",
+      "lexical_errors": [],
+      "namespace_open_variable_context": [
+        {
+          "line": 3,
+          "source": "namespace Fresh.FiniteRelations"
+        },
+        {
+          "line": 5,
+          "source": "open Set MeasureTheory Fresh.Cascade Fresh.Harmonic"
+        },
+        {
+          "line": 6,
+          "source": "open scoped BigOperators"
+        }
+      ],
+      "declarations": [
+        {
+          "name": "fast_append_of_open_window",
+          "line": 235,
+          "matched_tokens": [
+            "fast_append_of_open_window"
+          ],
+          "statement": "theorem fast_append_of_open_window {k n : ℕ} (hn : n ≤ 3) (B : ℝ)\n    (W : Set ℝ) (hW : IsOpen W)\n    (hslow : ∀ r : Fin k → ℝ, (∀ i, 1 ≤ r i) → (∀ i, r i ≤ B) →\n      ∃ t ∈ W, ∀ i, (1/8:ℝ) < distInt (r i*t)) :\n    ∃ C : ℝ, 0 ≤ C ∧ ∀ (r : Fin k → ℝ) (v : Fin n → ℝ),\n      (∀ i, 1 ≤ r i) → (∀ i, r i ≤ B) → (∀ i, C < v i) →\n      ∃ t ∈ W, (∀ i, (1/8:ℝ) < distInt (r i*t)) ∧\n        (∀ i, (1/8:ℝ) < distInt (v i*t))",
+          "source_body_excerpt": "theorem fast_append_of_open_window {k n : ℕ} (hn : n ≤ 3) (B : ℝ)\n    (W : Set ℝ) (hW : IsOpen W)\n    (hslow : ∀ r : Fin k → ℝ, (∀ i, 1 ≤ r i) → (∀ i, r i ≤ B) →\n      ∃ t ∈ W, ∀ i, (1/8:ℝ) < distInt (r i*t)) :\n    ∃ C : ℝ, 0 ≤ C ∧ ∀ (r : Fin k → ℝ) (v : Fin n → ℝ),\n      (∀ i, 1 ≤ r i) → (∀ i, r i ≤ B) → (∀ i, C < v i) →\n      ∃ t ∈ W, (∀ i, (1/8:ℝ) < distInt (r i*t)) ∧\n        (∀ i, (1/8:ℝ) < distInt (v i*t)) := by\n  let K : Set (Fin k → ℝ) := Icc 1 (fun _ => B)\n  let G : Set ((Fin k → ℝ) × ℝ) := {p | p.2 ∈ W ∧\n    ∀ i, (1/8:ℝ) < distInt (p.1 i*p.2)}\n  have hG : IsOpen G := by\n    have he : G = (Prod.snd ⁻¹' W) ∩\n        ⋂ i : Fin k, {p : (Fin k → ℝ) × ℝ | (1/8:ℝ) < distInt (p.1 i*p.2)} := by\n      ext p\n      simp only [G, mem_setOf_eq, mem_inter_iff, mem_preimage, mem_iInter]\n    rw [he]\n    exact (hW.preimage continuous_snd).inter\n      (isOpen_iInter_of_finite fun i => isOpen_lt continuous_const\n        (continuous_clearance.comp (by fun_prop)))\n  obtain ⟨δ,hδ,h⟩ := uniform_interval_in_open (isCompact_Icc : IsCompact K) hG (by\n    intro r hr\n    exact hslow r hr.1 hr.2)\n  refine ⟨3/(2*δ),by positivity,fun r v hr hrB hv => ?_⟩\n  obtain ⟨t,ht⟩ := h r ⟨hr,hrB⟩\n  obtain ⟨s,hs,hf⟩ := at_most_three_fast_on_interval hn v (show 0 < 2*δ by positivity)\n    (u := t-δ) (v := t+δ) (by linarith) hv\n  obtain ⟨hw,hr'⟩ := ht s ⟨hs.1.le,hs.2.le⟩\n  exact ⟨s,hw,hr',hf⟩\n\n/-- Sufficiently fast triples over four bounded slow readings always\nclear inside the first window. -/\n"
+        },
+        {
+          "name": "three_fast_window",
+          "line": 267,
+          "matched_tokens": [
+            "fast_append_of_open_window"
+          ],
+          "statement": "theorem three_fast_window (B : ℝ) :\n    ∃ C : ℝ, 0 ≤ C ∧ ∀ (r v : Fin 3 → ℝ), (∀ i, 1 ≤ r i) → (∀ i, r i ≤ B) →\n      (∀ i, C < v i) →\n      ∃ t ∈ Ioo (1/8:ℝ) (7/8), (∀ i, (1/8:ℝ) < distInt (r i*t)) ∧\n        (∀ i, (1/8:ℝ) < distInt (v i*t))",
+          "source_body_excerpt": "theorem three_fast_window (B : ℝ) :\n    ∃ C : ℝ, 0 ≤ C ∧ ∀ (r v : Fin 3 → ℝ), (∀ i, 1 ≤ r i) → (∀ i, r i ≤ B) →\n      (∀ i, C < v i) →\n      ∃ t ∈ Ioo (1/8:ℝ) (7/8), (∀ i, (1/8:ℝ) < distInt (r i*t)) ∧\n        (∀ i, (1/8:ℝ) < distInt (v i*t)) :=\n  fast_append_of_open_window (by decide : 3 ≤ 3) B _ isOpen_Ioo\n    (fun r hr _ => four_slow_strict r hr)\n\n/-- The remaining unclassified tail has at most two unbounded rates.\nThe five- and six-fast alternatives retain their finite line and plane\ntypes. -/\n"
+        },
+        {
+          "name": "normalized_three_fast_dispatch",
+          "line": 278,
+          "matched_tokens": [
+            "NearKernelType",
+            "fast_append_of_open_window"
+          ],
+          "statement": "theorem normalized_three_fast_dispatch :\n    ∃ (B : ℝ) (N₅ N₆ : ℕ) (E₅ E₆ : ℝ), 1 ≤ B ∧ 0 ≤ E₅ ∧ 0 ≤ E₆ ∧\n      ∀ (a b c : ℝ) (v : Fin 3 → ℝ), 1 ≤ a → a ≤ b → b ≤ c →\n        (∀ i, c ≤ v i) → Monotone v →\n        (∃ t : ℝ, slowOK a b t ∧ (1/8:ℝ) ≤ distInt (c*t) ∧\n          ∀ i, (1/8:ℝ) ≤ distInt (v i*t)) ∨\n        NearKernelType N₅ E₅ (Fin.cons b (Fin.cons c v)) ∨\n        NearKernelType N₆ E₆ (Fin.cons a (Fin.cons b (Fin.cons c v))) ∨ v 0 ≤ B",
+          "source_body_excerpt": "theorem normalized_three_fast_dispatch :\n    ∃ (B : ℝ) (N₅ N₆ : ℕ) (E₅ E₆ : ℝ), 1 ≤ B ∧ 0 ≤ E₅ ∧ 0 ≤ E₆ ∧\n      ∀ (a b c : ℝ) (v : Fin 3 → ℝ), 1 ≤ a → a ≤ b → b ≤ c →\n        (∀ i, c ≤ v i) → Monotone v →\n        (∃ t : ℝ, slowOK a b t ∧ (1/8:ℝ) ≤ distInt (c*t) ∧\n          ∀ i, (1/8:ℝ) ≤ distInt (v i*t)) ∨\n        NearKernelType N₅ E₅ (Fin.cons b (Fin.cons c v)) ∨\n        NearKernelType N₆ E₆ (Fin.cons a (Fin.cons b (Fin.cons c v))) ∨ v 0 ≤ B := by\n  obtain ⟨B,N₅,N₆,E₅,E₆,hB,hE₅,hE₆,h⟩ := normalized_four_fast_dispatch\n  obtain ⟨C,_,hc⟩ := three_fast_window B\n  refine ⟨max B C,N₅,N₆,E₅,E₆,hB.trans (le_max_left _ _),hE₅,hE₆,\n    fun a b c v ha hab hbc hv hm => ?_⟩\n  let f : Fin 4 → ℝ := Fin.cons c v\n  have hbv (i : Fin 4) : b ≤ f i := Fin.cases hbc (fun j => hbc.trans (hv j)) i\n  have hfm : Monotone f := by\n    intro i j\n    refine Fin.cases ?_ (fun i' => ?_) i\n    · intro _\n      exact Fin.cases le_rfl (fun j' => hv j') j\n    · refine Fin.cases ?_ (fun j' => ?_) j\n      · intro hij\n        have hn : ¬ i'.succ ≤ (0:Fin 4) := by simp\n        exact (hn hij).elim\n      · intro hij\n        exact hm (Fin.succ_le_succ_iff.mp hij)\n  rcases h a b f ha hab hbv hfm with ⟨t,ht,hf⟩ | h₅ | h₆ | hb\n  · exact Or.inl ⟨t,ht,hf 0,fun i => hf i.succ⟩\n  · exact Or.inr (Or.inl h₅)\n  · exact Or.inr (Or.inr (Or.inl h₆))\n  by_cases hf : C < v 0\n  · let r : Fin 3 → ℝ := ![a,b,c]\n    have hr (i : Fin 3) : 1 ≤ r i := by\n      fin_cases i\n      · exact ha\n      · exact ha.trans hab\n      · exact ha.trans (hab.trans hbc)\n    have hrB (i : Fin 3) : r i ≤ B := by\n      fin_cases i\n      · exact (hab.trans hbc).trans hb\n      · exact hbc.trans hb\n      · exact hb\n    obtain ⟨t,ht,hslow,hfast⟩ := hc r v hr hrB (fun i => hf.trans_le (hm (Fin.zero_le i)))\n    have hpin : (1/8:ℝ) < distInt t := by\n      rw [unit_dist (by linarith [ht.1]) (by linarith [ht.2]),lt_min_iff]\n      exact ⟨ht.1,by linarith [ht.2]⟩\n    exact Or.inl ⟨t,⟨Or.inl ⟨ht.1.le,ht.2.le⟩,hpin.le,(hslow 0).le,(hslow 1).le⟩,\n      (hslow 2).le,fun i => (hfast i).le⟩\n  · exact Or.inr (Or.inr (Or.inr ((le_of_not_gt hf).trans (le_max_right _ _))))\n\n#print axioms four_slow_strict\n#print axioms three_fast_on_interval\n#print axioms fast_append_of_open_window\n#print axioms three_fast_window\n#print axioms normalized_three_fast_dispatch\n\nend\nend Fresh.FiniteRelations\n"
+        }
+      ],
+      "historical_provenance": null,
+      "replay_at_batch5_start": "not_recorded_on_current_Fresh_surface",
+      "semantic_disposition": "Existing compactness/open-window append and normalized three-fast dispatch."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/2f601c53416496958d4770fde3ba27a33d492bc1.lean",
+      "sha256": "c5211e35399ea2d6d1026a849c4f8affb96ccec627b5518bef27a1bc1cf50a12",
+      "matches_current_census": null,
+      "raw_search_candidate": true,
+      "classification": "declaration code candidate",
+      "lexical_errors": [],
+      "namespace_open_variable_context": [
+        {
+          "line": 7,
+          "source": "namespace Fresh.ChainBoxReplay"
+        },
+        {
+          "line": 9,
+          "source": "open Fresh Fresh.FilterAssembly Fresh.BandNoCarve"
+        },
+        {
+          "line": 180,
+          "source": "namespace Fresh.FiniteRelations"
+        },
+        {
+          "line": 182,
+          "source": "open Set"
+        }
+      ],
+      "declarations": [
+        {
+          "name": "TailResidual",
+          "line": 12,
+          "matched_tokens": [
+            "TailResidual"
+          ],
+          "statement": "def TailResidual (region : (Fin 7 → ℝ) → Prop",
+          "source_body_excerpt": "def TailResidual (region : (Fin 7 → ℝ) → Prop := fun _ => True) : Prop :=\n  ∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → 51 < g 6 → 17 < g 5 →\n    (g 4 ≤ 17 → g 5 < 40) →\n    (g 3 ≤ 17 → 1/6 < 8/g 5 + 2/g 4) →\n    (g 4 ≤ 47 → 1/25 < 2/g 5 + 4/g 6) →\n    (128 ≤ g 6 → 26 < g 4 ∧ 51 < g 5) →\n    (2048 ≤ g 6 → 47 < g 3 ∧ 96 < g 4 ∧ 112 < g 5) →\n    (12320 ≤ g 6 → 108 < g 4) →\n    region g → BandClearPoint g\n\n/-- The bounded replay and the checked append ranges suffice everywhere outside\n`TailResidual`. -/\n"
+        },
+        {
+          "name": "filterAssembly_of_tail_residual",
+          "line": 24,
+          "matched_tokens": [
+            "TailResidual",
+            "fifth_cap108",
+            "four_slow_above47",
+            "large_prefix_of_failure",
+            "twoFast_cap47"
+          ],
+          "statement": "theorem filterAssembly_of_tail_residual (residual : TailResidual) : LonelyRunnerEight",
+          "source_body_excerpt": "theorem filterAssembly_of_tail_residual (residual : TailResidual) : LonelyRunnerEight := by\n  apply filterAssembly_of_tail_above51\n  intro v hv j m hm hex\n  let readings (i : Fin 7) := |v (j.succAbove i) - v j| / m\n  let σ := Tuple.sort readings\n  let g := readings ∘ σ\n  have ordered : Monotone g := Tuple.monotone_sort readings\n  have himage : Finset.image g Finset.univ =\n      Finset.image (fun d => d / m) (disparitySet v j) := by\n    ext d\n    simp only [Finset.mem_image, Finset.mem_univ, true_and]\n    constructor\n    · rintro ⟨i, rfl⟩\n      exact ⟨_, Finset.mem_image_of_mem _ (Finset.mem_erase.mpr\n        ⟨Fin.succAbove_ne _ _, Finset.mem_univ _⟩), rfl⟩\n    · rintro ⟨e, he, rfl⟩\n      obtain ⟨k, hk, rfl⟩ := Finset.mem_image.mp he\n      obtain ⟨i, rfl⟩ := Fin.exists_succAbove_eq (Finset.mem_erase.mp hk).1\n      exact ⟨σ.symm i, by simp [g, readings]⟩\n  have hm0 := Cascade.disparitySet_pos hv j m hm.1\n  have lower (i : Fin 7) : 1 ≤ g i := by\n    have mem : g i ∈ Finset.image (fun d => d / m) (disparitySet v j) := by\n      rw [← himage]\n      exact Finset.mem_image_of_mem _ (Finset.mem_univ _)\n    obtain ⟨d, hd, eq⟩ := Finset.mem_image.mp mem\n    rw [← eq]\n    exact (le_div_iff₀ hm0).mpr (by simpa using hm.2 hd)\n  have pin : g 0 = 1 := by\n    obtain ⟨i, hi⟩ := FilterAssemblyPerBoxV2.pin_of_cover hv hm himage\n    exact le_antisymm ((ordered (Fin.zero_le i)).trans hi.le) (lower 0)\n  have fast : 51 < g 6 := by\n    obtain ⟨d, hd, hfast⟩ := hex\n    have mem : d / m ∈ Finset.image g Finset.univ := by\n      rw [himage]\n      exact Finset.mem_image_of_mem _ hd\n    obtain ⟨i, _, eq⟩ := Finset.mem_image.mp mem\n    have above : 51 < g i := eq ▸ (lt_div_iff₀ hm0).mpr hfast\n    exact above.trans_le (ordered (Fin.le_last i))\n  have witness : BandClearPoint g := by\n    apply TailStrip49.bandClearPoint_above51_of_large_slow _ pin ordered fast\n    intro f fpin fordered ffast fslow\n    by_contra failed\n    have positive : 0 < f 4 := by\n      have h := fordered (by decide : (0 : Fin 7) ≤ 4)\n      linarith\n    exact failed (residual f fpin fordered ffast fslow\n      (fun cap => lt_of_not_ge fun h => failed\n        (TailStrip49.bandClearPoint_of_twoFast fpin fordered cap h))\n      (fun cap => lt_of_not_ge fun h => failed\n        (TailStrip49.bandClearPoint_of_threeFast fpin fordered cap positive h))\n      (fun cap => lt_of_not_ge fun h => failed\n        (TailStrip49.bandClearPoint_of_twoFast_cap47 fpin fordered cap h))\n      (fun h => TailStrip49.large_prefix_of_failure fpin fordered h failed)\n      (fun h => ⟨FiniteRelations.four_slow_above47_of_failure fpin fordered h failed,\n        FiniteRelations.large_prefix_of_failure_above2048 fpin fordered h failed⟩)\n      (fun h => lt_of_not_ge fun cap => failed\n        (FiniteRelations.bandClearPoint_of_fifth_cap108 fpin fordered cap h)) trivial)\n  obtain ⟨s, hL, hU, hW, clear⟩ := witness\n  exact cascadeLandsBelow17_of_clearPoint hv hm s hL hU hW (clear_of_image himage clear)\n\n#print axioms filterAssembly_of_tail_residual\n\n/-- On the normalized tail, the checked dispatcher either clears, enters one\nof its finite kernel families, or bounds the fifth reading in absolute and relative terms. -/\n"
+        },
+        {
+          "name": "tail_clear_or_nearKernel_or_capped",
+          "line": 88,
+          "matched_tokens": [
+            "NearKernelType"
+          ],
+          "statement": "theorem tail_clear_or_nearKernel_or_capped :\n    ∃ (B K L : ℝ) (N₅ N₆ : ℕ) (E₅ E₆ : ℝ), 1 ≤ B ∧ 0 < K ∧ 0 ≤ L ∧ 0 ≤ E₅ ∧ 0 ≤ E₆ ∧\n      ∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g →\n        BandClearPoint g ∨\n        FiniteRelations.NearKernelType N₅ E₅ (fun i : Fin 5 => g i.succ.succ) ∨\n        FiniteRelations.NearKernelType N₆ E₆ (fun i : Fin 6 => g i.succ) ∨ (g 4 ≤ B ∧ g 4 ≤ K*g 3 ∧ g 3 ≤ L*g 2)",
+          "source_body_excerpt": "theorem tail_clear_or_nearKernel_or_capped :\n    ∃ (B K L : ℝ) (N₅ N₆ : ℕ) (E₅ E₆ : ℝ), 1 ≤ B ∧ 0 < K ∧ 0 ≤ L ∧ 0 ≤ E₅ ∧ 0 ≤ E₆ ∧\n      ∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g →\n        BandClearPoint g ∨\n        FiniteRelations.NearKernelType N₅ E₅ (fun i : Fin 5 => g i.succ.succ) ∨\n        FiniteRelations.NearKernelType N₆ E₆ (fun i : Fin 6 => g i.succ) ∨ (g 4 ≤ B ∧ g 4 ≤ K*g 3 ∧ g 3 ≤ L*g 2) := by\n  obtain ⟨B, K, L, N₅, N₆, E₅, E₆, hB, hK, hL, hE₅, hE₆, dispatch⟩ :=\n    FiniteRelations.normalized_dispatch_with_relative_gap\n  refine ⟨B, K, L, N₅, N₆, E₅, E₆, hB, hK, hL, hE₅, hE₆, fun g pin ordered => ?_⟩\n  let v : Fin 3 → ℝ := fun i => g i.succ.succ.succ.succ\n  have hv : Monotone v := by\n    intro i j hij\n    exact ordered ((Fin.succ_le_succ_iff.mpr (Fin.succ_le_succ_iff.mpr\n      (Fin.succ_le_succ_iff.mpr (Fin.succ_le_succ_iff.mpr hij)))) :\n      i.succ.succ.succ.succ ≤ j.succ.succ.succ.succ)\n  have hcv (i : Fin 3) : g 3 ≤ v i := by\n    fin_cases i <;> exact ordered (by decide)\n  rcases dispatch (g 1) (g 2) (g 3) v\n      (pin ▸ ordered (by decide : (0 : Fin 7) ≤ 1))\n      (ordered (by decide)) (ordered (by decide)) hcv hv with\n      ⟨t, ⟨hw, h₀, h₁, h₂⟩, h₃, hf⟩ | line | plane | cap\n  · left\n    refine ⟨8*t, ?_, ?_, ?_, fun i => ?_⟩\n    · rcases hw with h | h <;> linarith [h.1]\n    · rcases hw with h | h <;> linarith [h.2]\n    · rcases hw with h | h\n      · exact Or.inl (by linarith [h.2])\n      · exact Or.inr (by linarith [h.1])\n    rw [show 8*t/8 = t by ring]\n    fin_cases i\n    · simpa [pin] using h₀\n    · exact h₁\n    · exact h₂\n    · exact h₃\n    · exact hf 0\n    · exact hf 1\n    · exact hf 2\n  · right\n    left\n    have eq : (fun i : Fin 5 => g i.succ.succ) = Fin.cons (g 2) (Fin.cons (g 3) v) := by\n      funext i\n      fin_cases i <;> rfl\n    exact eq ▸ line\n  · right\n    right\n    left\n    have eq : (fun i : Fin 6 => g i.succ) = Fin.cons (g 1) (Fin.cons (g 2) (Fin.cons (g 3) v)) := by\n      funext i\n      fin_cases i <;> rfl\n    exact eq ▸ plane\n  · exact Or.inr (Or.inr (Or.inr cap))\n\n#print axioms tail_clear_or_nearKernel_or_capped\n\n/-- Three explicit residual obligations suffice for the full assembly, with\nboth near-kernel branches restricted to the surviving tail domain. -/\n"
+        },
+        {
+          "name": "tail_obligations_suffice",
+          "line": 144,
+          "matched_tokens": [
+            "NearKernelType",
+            "TailResidual"
+          ],
+          "statement": "theorem tail_obligations_suffice :\n    ∃ (B K L : ℝ) (N₅ N₆ : ℕ) (E₅ E₆ : ℝ), 1 ≤ B ∧ 0 < K ∧ 0 ≤ L ∧ 0 ≤ E₅ ∧ 0 ≤ E₆ ∧\n      (TailResidual (fun g =>\n          FiniteRelations.NearKernelType N₅ E₅ (fun i : Fin 5 => g i.succ.succ)) →\n        TailResidual (fun g =>\n          FiniteRelations.NearKernelType N₆ E₆ (fun i : Fin 6 => g i.succ)) →\n        TailResidual (fun g => g 4 ≤ B ∧ g 4 ≤ K*g 3 ∧ g 3 ≤ L*g 2) → LonelyRunnerEight)",
+          "source_body_excerpt": "theorem tail_obligations_suffice :\n    ∃ (B K L : ℝ) (N₅ N₆ : ℕ) (E₅ E₆ : ℝ), 1 ≤ B ∧ 0 < K ∧ 0 ≤ L ∧ 0 ≤ E₅ ∧ 0 ≤ E₆ ∧\n      (TailResidual (fun g =>\n          FiniteRelations.NearKernelType N₅ E₅ (fun i : Fin 5 => g i.succ.succ)) →\n        TailResidual (fun g =>\n          FiniteRelations.NearKernelType N₆ E₆ (fun i : Fin 6 => g i.succ)) →\n        TailResidual (fun g => g 4 ≤ B ∧ g 4 ≤ K*g 3 ∧ g 3 ≤ L*g 2) → LonelyRunnerEight) := by\n  obtain ⟨B, K, L, N₅, N₆, E₅, E₆, hB, hK, hL, hE₅, hE₆, dispatch⟩ := tail_clear_or_nearKernel_or_capped\n  refine ⟨B, K, L, N₅, N₆, E₅, E₆, hB, hK, hL, hE₅, hE₆, fun line plane capped => ?_⟩\n  apply filterAssembly_of_tail_residual\n  intro g pin ordered fast slow pair triple wide above128 above2048 above12320 _\n  rcases dispatch g pin ordered with clear | hl | hp | hc\n  · exact clear\n  · exact line g pin ordered fast slow pair triple wide above128 above2048 above12320 hl\n  · exact plane g pin ordered fast slow pair triple wide above128 above2048 above12320 hp\n  · exact capped g pin ordered fast slow pair triple wide above128 above2048 above12320 hc\n\n#print axioms tail_obligations_suffice\n\n/-- The capped obligation splits into strict prefix coverage at the\ndispatcher's own fifth-reading cap and coverage of a bounded residual. -/\n"
+        },
+        {
+          "name": "capped_tail_of_strict_prefix",
+          "line": 165,
+          "matched_tokens": [
+            "StrictFifthCappedPrefix",
+            "TailResidual"
+          ],
+          "statement": "theorem capped_tail_of_strict_prefix {B : ℝ} {region : (Fin 7 → ℝ) → Prop}\n    (hPrefix : FiniteRelations.StrictFifthCappedPrefix B) :\n    ∃ C : ℝ, TailResidual (fun g => region g ∧ g 4 ≤ B ∧ g 6 ≤ C) →\n      TailResidual (fun g => region g ∧ g 4 ≤ B)",
+          "source_body_excerpt": "theorem capped_tail_of_strict_prefix {B : ℝ} {region : (Fin 7 → ℝ) → Prop}\n    (hPrefix : FiniteRelations.StrictFifthCappedPrefix B) :\n    ∃ C : ℝ, TailResidual (fun g => region g ∧ g 4 ≤ B ∧ g 6 ≤ C) →\n      TailResidual (fun g => region g ∧ g 4 ≤ B) := by\n  obtain ⟨C, clear⟩ := (FiniteRelations.strictFifthCappedPrefix_iff_tail_cutoff B).mp hPrefix\n  refine ⟨C, fun bounded g pin ordered fast slow pair triple wide at128 at2048 at12320 h => ?_⟩\n  by_cases hC : C < g 6\n  · exact clear g pin ordered h.2 hC\n  · exact bounded g pin ordered fast slow pair triple wide at128 at2048 at12320\n      ⟨h.1, h.2, le_of_not_gt hC⟩\n\n#print axioms capped_tail_of_strict_prefix\n\nend Fresh.ChainBoxReplay\n\nnamespace Fresh.FiniteRelations\n\nopen Set\n\n/-- The compactness append theorem supplies the append hypothesis of the\nstructural dispatcher for both block sizes. -/\n"
+        },
+        {
+          "name": "complete_tail_dispatch_of_prefix",
+          "line": 186,
+          "matched_tokens": [
+            "StrictSixPrefix",
+            "fast_append_of_open_window"
+          ],
+          "statement": "theorem complete_tail_dispatch_of_prefix\n    {line : (Fin 5 → ℝ) → Prop} {six : (Fin 6 → ℝ) → Prop}\n    {B : ℝ} (hB : 1 ≤ B) (dispatch : TailDispatch line six B 0)\n    (prefixClear : ∀ B : ℝ, 1 ≤ B → StrictSixPrefix B) :\n    ∃ B' : ℝ, B ≤ B' ∧ TailDispatch line six B' 2",
+          "source_body_excerpt": "theorem complete_tail_dispatch_of_prefix\n    {line : (Fin 5 → ℝ) → Prop} {six : (Fin 6 → ℝ) → Prop}\n    {B : ℝ} (hB : 1 ≤ B) (dispatch : TailDispatch line six B 0)\n    (prefixClear : ∀ B : ℝ, 1 ≤ B → StrictSixPrefix B) :\n    ∃ B' : ℝ, B ≤ B' ∧ TailDispatch line six B' 2 := by\n  apply complete_tail_dispatch hB dispatch prefixClear\n  intro n hn C clear\n  obtain ⟨D, _, hD⟩ := fast_append_of_open_window (k := 5) (n := n)\n    (hn.trans (by decide : 2 ≤ 3)) C _ (isOpen_Ioo.union isOpen_Ioo) clear\n  exact ⟨D, hD⟩\n\n#print axioms complete_tail_dispatch_of_prefix\n\nend Fresh.FiniteRelations\n"
+        }
+      ],
+      "historical_provenance": {
+        "oid": "2f601c53416496958d4770fde3ba27a33d492bc1",
+        "sha256": "c5211e35399ea2d6d1026a849c4f8affb96ccec627b5518bef27a1bc1cf50a12",
+        "locations": [
+          {
+            "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+            "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+            "path": "LonelyRunnerFresh/Fresh/TailResidualAssembly.lean"
+          },
+          {
+            "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+            "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+            "path": "LonelyRunnerFresh/Fresh/TailResidualAssembly.lean"
+          }
+        ],
+        "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/2f601c53416496958d4770fde3ba27a33d492bc1.lean",
+        "disposition": "Explicit retained tail residual and near-kernel/capped reduction; compactness append supplied by fast_append_of_open_window, strict prefix premise retained.",
+        "replay": "not_run_in_this_batch",
+        "current_artifact_paths": []
+      },
+      "replay_at_batch5_start": "not_recorded_on_current_Fresh_surface",
+      "semantic_disposition": "Historical H inequalities+dispatcher+three explicit residual obligations+conditional append consumer."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/55835d2b0f0a2108b83adc60919aa4bf06152e8d.lean",
+      "sha256": "31c836b27717aeee927d59d896ae4453df0705355d1486b0b6cc6e35c154ebd9",
+      "matches_current_census": null,
+      "raw_search_candidate": true,
+      "classification": "declaration code candidate",
+      "lexical_errors": [],
+      "namespace_open_variable_context": [
+        {
+          "line": 5,
+          "source": "namespace Fresh.ChainBoxReplay"
+        },
+        {
+          "line": 7,
+          "source": "open Fresh Fresh.BandNoCarve Fresh.FilterAssembly Fresh.FiniteRelations"
+        }
+      ],
+      "declarations": [
+        {
+          "name": "anyTime_of_band",
+          "line": 9,
+          "matched_tokens": [
+            "ClearAnyTime"
+          ],
+          "statement": "private theorem anyTime_of_band {g : Fin 7 → ℝ} (clear : BandClearPoint g) :\n    ClearAnyTime g",
+          "source_body_excerpt": "private theorem anyTime_of_band {g : Fin 7 → ℝ} (clear : BandClearPoint g) :\n    ClearAnyTime g := by\n  obtain ⟨R, low, _, _, good⟩ := clear\n  exact ⟨R/8, by linarith, good⟩\n\n/-- The proved bounded part, expressed directly in the normalized\ncoordinates used by the tail dispatcher. -/\n"
+        },
+        {
+          "name": "classical_of_normalized_anyTime",
+          "line": 26,
+          "matched_tokens": [
+            "ClearAnyTime"
+          ],
+          "statement": "private theorem classical_of_normalized_anyTime\n    (clear : ∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → ClearAnyTime g) :\n    LonelyRunnerEight",
+          "source_body_excerpt": "private theorem classical_of_normalized_anyTime\n    (clear : ∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → ClearAnyTime g) :\n    LonelyRunnerEight := by\n  intro v hv j\n  obtain ⟨m, hm⟩ := Cascade.exists_dmin (v := v) j\n  have hm0 := Cascade.disparitySet_pos hv j m hm.1\n  let r (i : Fin 7) := |v (j.succAbove i) - v j| / m\n  let p := Tuple.sort r\n  let g := r ∘ p\n  have ordered : Monotone g := Tuple.monotone_sort r\n  have lower (i : Fin 7) : 1 ≤ r i := by\n    have hmem : |v (j.succAbove i) - v j| ∈ disparitySet v j :=\n      Finset.mem_image_of_mem _ (Finset.mem_erase.mpr\n        ⟨Fin.succAbove_ne _ _, Finset.mem_univ _⟩)\n    exact (le_div_iff₀ hm0).mpr (by simpa using hm.2 hmem)\n  obtain ⟨i, hi, he⟩ := Localisation.mem_disparitySet.mp hm.1\n  obtain ⟨a, rfl⟩ := Fin.exists_succAbove_eq hi\n  have ha : r a = 1 := by simp [r, he, hm0.ne']\n  have hp : g (p.symm a) = 1 := by simpa [g] using ha\n  have pin : g 0 = 1 :=\n    le_antisymm (hp ▸ ordered (Fin.zero_le (p.symm a))) (lower (p 0))\n  obtain ⟨t, ht, witness⟩ := clear g pin ordered\n  refine ⟨t/m, div_pos ht hm0, (Localisation.isolatedAt_iff v j _).mpr ?_⟩\n  intro d hd\n  obtain ⟨l, hl, rfl⟩ := Localisation.mem_disparitySet.mp hd\n  obtain ⟨b, rfl⟩ := Fin.exists_succAbove_eq hl\n  have h := witness (p.symm b)\n  simpa [g, r, div_mul_eq_mul_div, mul_div_assoc] using h\n\n/-- Every unresolved arrangement lies above the checked band, in the\ncomparable-rate range. The absence of a window witness retains all\nprevious first- and second-window exclusions. -/\n"
+        },
+        {
+          "name": "SurvivingGlobalTail",
+          "line": 58,
+          "matched_tokens": [
+            "SurvivingGlobalTail"
+          ],
+          "statement": "structure SurvivingGlobalTail (g : Fin 7 → ℝ) : Prop where\n  noBand : ¬ BandClearPoint g\n  aboveBand : 51 < g 6\n  sixthLarge : 17 < g 5\n  threeComparable : g 4 < (25 / 3 : ℝ) * g 3\n  twoComparable : g 5 < 6 * g 4\n  lastComparable : g 6 < 7 * g 5\n  topComparable : g 6 < 27 * g 4\n  fourthComparable : g 6 < 75 * g 3",
+          "source_body_excerpt": "structure SurvivingGlobalTail (g : Fin 7 → ℝ) : Prop where\n  noBand : ¬ BandClearPoint g\n  aboveBand : 51 < g 6\n  sixthLarge : 17 < g 5\n  threeComparable : g 4 < (25 / 3 : ℝ) * g 3\n  twoComparable : g 5 < 6 * g 4\n  lastComparable : g 6 < 7 * g 5\n  topComparable : g 6 < 27 * g 4\n  fourthComparable : g 6 < 75 * g 3\n\n"
+        },
+        {
+          "name": "survivingGlobalTail_of_failure",
+          "line": 68,
+          "matched_tokens": [
+            "ClearAnyTime",
+            "SurvivingGlobalTail",
+            "comparable_top_of_failure"
+          ],
+          "statement": "theorem survivingGlobalTail_of_failure {g : Fin 7 → ℝ} (pin : g 0 = 1)\n    (ordered : Monotone g) (failure : ¬ ClearAnyTime g) : SurvivingGlobalTail g",
+          "source_body_excerpt": "theorem survivingGlobalTail_of_failure {g : Fin 7 → ℝ} (pin : g 0 = 1)\n    (ordered : Monotone g) (failure : ¬ ClearAnyTime g) : SurvivingGlobalTail g := by\n  have positive (i : Fin 7) : 0 < g i :=\n    zero_lt_one.trans_le (pin ▸ ordered (Fin.zero_le i))\n  have noBand : ¬ BandClearPoint g := fun h => failure (anyTime_of_band h)\n  have fast : 51 < g 6 := lt_of_not_ge fun cap => noBand (normalized_band_through51 pin ordered cap)\n  have slow : 17 < g 5 := lt_of_not_ge fun cap =>\n    noBand (TailStrip49.bandClearPoint_of_slow_cap17 pin ordered cap (by linarith))\n  obtain ⟨a,b,c,d,e⟩ := comparable_top_of_failure positive ordered failure\n  exact ⟨noBand,fast,slow,a,b,c,d,e⟩\n\n/-- A normalized input belongs to one of the finite exact rank-four kernels. -/\n"
+        },
+        {
+          "name": "ExactFourType",
+          "line": 80,
+          "matched_tokens": [
+            "ExactFourType"
+          ],
+          "statement": "def ExactFourType (N : ℕ) (g : Fin 7 → ℝ) : Prop",
+          "source_body_excerpt": "def ExactFourType (N : ℕ) (g : Fin 7 → ℝ) : Prop :=\n  ∃ A : RowTable 7 4 N, g ∈ LinearMap.ker (evaluate (tableRows A)) ∧\n    Module.finrank ℝ (LinearMap.range (evaluate (tableRows A))) = 4\n\n/-- Combine the exact rank reduction with the original window dispatcher.\nThe capped alternative requires bounded coverage through 27 times the\ndispatch cap. The two kernel alternatives need only cover inputs that\nalso lie in an exact rank-four kernel. -/\n"
+        },
+        {
+          "name": "classical_tail_obligations_suffice",
+          "line": 88,
+          "matched_tokens": [
+            "ClearAnyTime",
+            "ExactFourType",
+            "NearKernelType",
+            "SurvivingGlobalTail",
+            "positive_clear_or_exact_four_kernel"
+          ],
+          "statement": "theorem classical_tail_obligations_suffice :\n    ∃ (B : ℝ) (N N₅ N₆ : ℕ) (E₅ E₆ : ℝ), 1 ≤ B ∧\n      ((∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → SurvivingGlobalTail g →\n          ExactFourType N g →\n          NearKernelType N₅ E₅ (fun i : Fin 5 => g i.succ.succ) → ClearAnyTime g) →\n       (∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → SurvivingGlobalTail g →\n          ExactFourType N g →\n          NearKernelType N₆ E₆ (fun i : Fin 6 => g i.succ) → ClearAnyTime g) →\n       (∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → SurvivingGlobalTail g →\n          ExactFourType N g → g 4 ≤ B → g 6 ≤ 27 * B → ClearAnyTime g) →\n       LonelyRunnerEight)",
+          "source_body_excerpt": "theorem classical_tail_obligations_suffice :\n    ∃ (B : ℝ) (N N₅ N₆ : ℕ) (E₅ E₆ : ℝ), 1 ≤ B ∧\n      ((∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → SurvivingGlobalTail g →\n          ExactFourType N g →\n          NearKernelType N₅ E₅ (fun i : Fin 5 => g i.succ.succ) → ClearAnyTime g) →\n       (∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → SurvivingGlobalTail g →\n          ExactFourType N g →\n          NearKernelType N₆ E₆ (fun i : Fin 6 => g i.succ) → ClearAnyTime g) →\n       (∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → SurvivingGlobalTail g →\n          ExactFourType N g → g 4 ≤ B → g 6 ≤ 27 * B → ClearAnyTime g) →\n       LonelyRunnerEight) := by\n  obtain ⟨B,K,L,N₅,N₆,E₅,E₆,hB,_,_,_,_,dispatch⟩ := tail_clear_or_nearKernel_or_capped\n  obtain ⟨N, exactDispatch⟩ := positive_clear_or_exact_four_kernel 7\n  refine ⟨B,N,N₅,N₆,E₅,E₆,hB,fun line plane bounded => ?_⟩\n  apply classical_of_normalized_anyTime\n  intro g pin ordered\n  by_contra failed\n  have h := survivingGlobalTail_of_failure pin ordered failed\n  have positive (i : Fin 7) : 0 < g i :=\n    zero_lt_one.trans_le (pin ▸ ordered (Fin.zero_le i))\n  rcases exactDispatch g positive with ⟨t,ht,strict⟩ | hexact\n  · exact failed ⟨t,ht,fun i => (strict i).le⟩\n  rcases dispatch g pin ordered with clear | hl | hp | hc\n  · exact h.noBand clear\n  · exact failed (line g pin ordered h hexact hl)\n  · exact failed (plane g pin ordered h hexact hp)\n  · exact failed (bounded g pin ordered h hexact hc.1\n      (h.topComparable.le.trans (mul_le_mul_of_nonneg_left hc.1 (by norm_num))))\n\n#print axioms survivingGlobalTail_of_failure\n#print axioms classical_tail_obligations_suffice\n\nend Fresh.ChainBoxReplay\n"
+        }
+      ],
+      "historical_provenance": {
+        "oid": "55835d2b0f0a2108b83adc60919aa4bf06152e8d",
+        "sha256": "31c836b27717aeee927d59d896ae4453df0705355d1486b0b6cc6e35c154ebd9",
+        "locations": [
+          {
+            "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+            "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+            "path": "LonelyRunnerFresh/Fresh/GlobalTailAssembly.lean"
+          }
+        ],
+        "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/55835d2b0f0a2108b83adc60919aa4bf06152e8d.lean",
+        "disposition": "Exact rank4 plus dispatcher/comparability reduces target to two near-kernel branches and a bounded branch; three clearance premises retained.",
+        "replay": "not_run_in_this_batch",
+        "current_artifact_paths": []
+      },
+      "replay_at_batch5_start": "not_recorded_on_current_Fresh_surface",
+      "semantic_disposition": "Historical any-time S/rank4/near branches with three residual inputs."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/7d9c2d62cc181142b719504d146bc1c1c0708fe1.lean",
+      "sha256": "0975b721dd9376ba76746fa1fb11ac2454cace62fea5b8a0a750103029e672a7",
+      "matches_current_census": null,
+      "raw_search_candidate": true,
+      "classification": "declaration code candidate",
+      "lexical_errors": [],
+      "namespace_open_variable_context": [
+        {
+          "line": 3,
+          "source": "namespace Fresh.FiniteRelations"
+        },
+        {
+          "line": 5,
+          "source": "open Set"
+        }
+      ],
+      "declarations": [
+        {
+          "name": "StrictSixPrefix",
+          "line": 9,
+          "matched_tokens": [
+            "StrictSixPrefix"
+          ],
+          "statement": "def StrictSixPrefix (B : ℝ) : Prop",
+          "source_body_excerpt": "def StrictSixPrefix (B : ℝ) : Prop :=\n  ∀ r : Fin 5 → ℝ, (∀ i, 1 ≤ r i) → (∀ i, r i ≤ B) →\n    ∃ t ∈ Ioo (1/8:ℝ) (7/8) ∪ Ioo (9/8) (15/8),\n      ∀ i, (1/8:ℝ) < distInt (r i*t)\n\n/-- The output of a dispatcher before bounding its final two rates. -/\n"
+        },
+        {
+          "name": "complete_tail_dispatch",
+          "line": 29,
+          "matched_tokens": [
+            "StrictSixPrefix"
+          ],
+          "statement": "theorem complete_tail_dispatch\n    {line : (Fin 5 → ℝ) → Prop} {six : (Fin 6 → ℝ) → Prop}\n    {B : ℝ} (hB : 1 ≤ B)\n    (dispatch : TailDispatch line six B 0)\n    (prefixClear : ∀ B : ℝ, 1 ≤ B → StrictSixPrefix B)\n    (append : ∀ (n : ℕ), n ≤ 2 → ∀ B : ℝ, StrictSixPrefix B →\n      ∃ C : ℝ, ∀ (r : Fin 5 → ℝ) (v : Fin n → ℝ),\n        (∀ i, 1 ≤ r i) → (∀ i, r i ≤ B) → (∀ i, C < v i) →\n        ∃ t ∈ Ioo (1/8:ℝ) (7/8) ∪ Ioo (9/8) (15/8),\n          (∀ i, (1/8:ℝ) < distInt (r i*t)) ∧\n          ∀ i, (1/8:ℝ) < distInt (v i*t)) :\n    ∃ B' : ℝ, B ≤ B' ∧ TailDispatch line six B' 2",
+          "source_body_excerpt": "theorem complete_tail_dispatch\n    {line : (Fin 5 → ℝ) → Prop} {six : (Fin 6 → ℝ) → Prop}\n    {B : ℝ} (hB : 1 ≤ B)\n    (dispatch : TailDispatch line six B 0)\n    (prefixClear : ∀ B : ℝ, 1 ≤ B → StrictSixPrefix B)\n    (append : ∀ (n : ℕ), n ≤ 2 → ∀ B : ℝ, StrictSixPrefix B →\n      ∃ C : ℝ, ∀ (r : Fin 5 → ℝ) (v : Fin n → ℝ),\n        (∀ i, 1 ≤ r i) → (∀ i, r i ≤ B) → (∀ i, C < v i) →\n        ∃ t ∈ Ioo (1/8:ℝ) (7/8) ∪ Ioo (9/8) (15/8),\n          (∀ i, (1/8:ℝ) < distInt (r i*t)) ∧\n          ∀ i, (1/8:ℝ) < distInt (v i*t)) :\n    ∃ B' : ℝ, B ≤ B' ∧ TailDispatch line six B' 2 := by\n  let W := Ioo (1/8:ℝ) (7/8) ∪ Ioo (9/8) (15/8)\n  obtain ⟨C₂,append₂⟩ := append 2 (by decide) B (prefixClear B hB)\n  let B₂ := max B C₂\n  have hB₂ : B ≤ B₂ := le_max_left _ _\n  obtain ⟨C₁,append₁⟩ := append 1 (by decide) B₂ (prefixClear B₂ (hB.trans hB₂))\n  refine ⟨max B₂ C₁,hB₂.trans (le_max_left _ _),\n    fun a b c v ha hab hbc hv ordered => ?_⟩\n  rcases dispatch a b c v ha hab hbc hv ordered with clear | line | plane | capped\n  · exact Or.inl clear\n  · exact Or.inr (Or.inl line)\n  · exact Or.inr (Or.inr (Or.inl plane))\n  have aLower := ha\n  have bLower := ha.trans hab\n  have cLower := bLower.trans hbc\n  have vLower (i : Fin 3) := cLower.trans (hv i)\n  have cUpper := (hv 0).trans capped\n  have bUpper := hbc.trans cUpper\n  have aUpper := hab.trans bUpper\n  have pin {t : ℝ} (ht : t ∈ W) : t ∈ Icc (1/8:ℝ) (7/8) ∪ Icc (9/8) (15/8) ∧ (1/8:ℝ) ≤ distInt t := by\n    rcases ht with h | h\n    · refine ⟨Or.inl ⟨h.1.le,h.2.le⟩,?_⟩\n      apply Fresh.Localisation.clear_of_window 0 <;> norm_num <;> linarith [h.1,h.2]\n    · refine ⟨Or.inr ⟨h.1.le,h.2.le⟩,?_⟩\n      apply Fresh.Localisation.clear_of_window 1 <;> norm_num <;> linarith [h.1,h.2]\n  by_cases fast₂ : C₂ < v 1\n  · let r : Fin 5 → ℝ := ![a,b,c,v 0,1]\n    let f : Fin 2 → ℝ := ![v 1,v 2]\n    have hrl (i : Fin 5) : 1 ≤ r i := by\n      fin_cases i\n      · exact aLower\n      · exact bLower\n      · exact cLower\n      · exact vLower 0\n      · exact le_rfl\n    have hru (i : Fin 5) : r i ≤ B := by\n      fin_cases i\n      · exact aUpper\n      · exact bUpper\n      · exact cUpper\n      · exact capped\n      · exact hB\n    have hf (i : Fin 2) : C₂ < f i := by\n      fin_cases i\n      · exact fast₂\n      · exact fast₂.trans_le (ordered (by decide))\n    obtain ⟨t,ht,slow,fast⟩ := append₂ r f hrl hru hf\n    obtain ⟨hw,hp⟩ := pin ht\n    refine Or.inl ⟨t,hw,hp,(slow 0).le,(slow 1).le,(slow 2).le,fun i => ?_⟩\n    fin_cases i\n    · exact (slow 3).le\n    · exact (fast 0).le\n    · exact (fast 1).le\n  by_cases fast₁ : C₁ < v 2\n  · let r : Fin 5 → ℝ := ![a,b,c,v 0,v 1]\n    have hrl (i : Fin 5) : 1 ≤ r i := by\n      fin_cases i\n      · exact aLower\n      · exact bLower\n      · exact cLower\n      · exact vLower 0\n      · exact vLower 1\n    have hru (i : Fin 5) : r i ≤ B₂ := by\n      fin_cases i\n      · exact aUpper.trans hB₂\n      · exact bUpper.trans hB₂\n      · exact cUpper.trans hB₂\n      · exact capped.trans hB₂\n      · exact (le_of_not_gt fast₂).trans (le_max_right _ _)\n    obtain ⟨t,ht,slow,fast⟩ := append₁ r (fun _ => v 2) hrl hru (fun _ => fast₁)\n    obtain ⟨hw,hp⟩ := pin ht\n    refine Or.inl ⟨t,hw,hp,(slow 0).le,(slow 1).le,(slow 2).le,fun i => ?_⟩\n    fin_cases i\n    · exact (slow 3).le\n    · exact (slow 4).le\n    · exact (fast 0).le\n  exact Or.inr (Or.inr (Or.inr ((le_of_not_gt fast₁).trans (le_max_right _ _))))\n\n#print axioms complete_tail_dispatch\n\nend Fresh.FiniteRelations\n"
+        }
+      ],
+      "historical_provenance": {
+        "oid": "7d9c2d62cc181142b719504d146bc1c1c0708fe1",
+        "sha256": "0975b721dd9376ba76746fa1fb11ac2454cace62fea5b8a0a750103029e672a7",
+        "locations": [
+          {
+            "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+            "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+            "path": "LonelyRunnerFresh/Fresh/TailStructuralReduction.lean"
+          },
+          {
+            "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+            "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+            "path": "LonelyRunnerFresh/Fresh/TailStructuralReduction.lean"
+          }
+        ],
+        "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/7d9c2d62cc181142b719504d146bc1c1c0708fe1.lean",
+        "disposition": "Structural dispatcher completion conditional on initial dispatch,prefixClear,append; latter already discharged conditionally in TailResidualAssembly.",
+        "replay": "not_run_in_this_batch",
+        "current_artifact_paths": []
+      },
+      "replay_at_batch5_start": "not_recorded_on_current_Fresh_surface",
+      "semantic_disposition": "Historical StrictSixPrefix and conditional dispatcher lift."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/9f8bb3c17b8edfd4e9eecd9a947797232c6e32b5.lean",
+      "sha256": "07106219f917d336c1f7f70aba0e3d4220d4ed147759bfa248c1fb4e6e4906c3",
+      "matches_current_census": null,
+      "raw_search_candidate": true,
+      "classification": "declaration code candidate",
+      "lexical_errors": [],
+      "namespace_open_variable_context": [
+        {
+          "line": 5,
+          "source": "namespace Fresh.FiniteRelations"
+        },
+        {
+          "line": 7,
+          "source": "open Fresh.BandNoCarve"
+        }
+      ],
+      "declarations": [
+        {
+          "name": "arithmeticPlane_cascade_fixed",
+          "line": 11,
+          "matched_tokens": [],
+          "statement": "theorem arithmeticPlane_cascade_fixed {c d : ℝ} (hc : 1 ≤ c) (hd : 0 ≤ d) :\n    let rates",
+          "source_body_excerpt": "theorem arithmeticPlane_cascade_fixed {c d : ℝ} (hc : 1 ≤ c) (hd : 0 ≤ d) :\n    let rates := Finset.univ.image (arithmeticPlane c d)\n    ∃ N, Cascade.cascadeSeq rates (1/8) (N+1) = Cascade.cascadeSeq rates (1/8) N ∧\n      Cascade.cascadeSeq rates (1/8) N ≤ 15/8 := by\n  let rates := Finset.univ.image (arithmeticPlane c d)\n  have positive : ∀ r ∈ rates, 0 < r := by\n    rintro r hr\n    obtain ⟨i,_,rfl⟩ := Finset.mem_image.mp hr\n    refine Fin.cases (by norm_num [arithmeticPlane,parallelDriftPlane]) (fun j => ?_) i\n    change 0 < c+(j : ℝ)*d\n    linarith [mul_nonneg (show (0:ℝ) ≤ j by positivity) hd]\n  obtain ⟨R,lo,hi,_,clear⟩ := ArithmeticPlaneReplay.arithmeticPlane_clear hc hd\n  have good : Cascade.LonelyAt rates (R/8) := by\n    rintro r hr\n    obtain ⟨i,_,rfl⟩ := Finset.mem_image.mp hr\n    exact clear i\n  have left : (1/8 : ℝ) ≤ R/8 := by linarith\n  obtain ⟨N,hN⟩ := Cascade.exists_fixed_of_lonely positive (by norm_num) good left\n  exact ⟨N,hN,((Cascade.fixed_is_first_clear_from positive hN).2.2 _ left good).trans\n    (by linarith)⟩\n\n"
+        },
+        {
+          "name": "secondDifferenceRows",
+          "line": 32,
+          "matched_tokens": [],
+          "statement": "private def secondDifferenceRows : Fin 4 → Fin 7 → ℤ",
+          "source_body_excerpt": "private def secondDifferenceRows : Fin 4 → Fin 7 → ℤ :=\n  ![![0,1,-2,1,0,0,0], ![0,0,1,-2,1,0,0],\n    ![0,0,0,1,-2,1,0], ![0,0,0,0,1,-2,1]]\n\n/-- This plane really is a pinned component of a rank-four kernel\nwith coefficients bounded by two. -/\n"
+        },
+        {
+          "name": "arithmeticPlane_exact_four",
+          "line": 38,
+          "matched_tokens": [
+            "ExactFourType"
+          ],
+          "statement": "theorem arithmeticPlane_exact_four (c d : ℝ) :\n    ChainBoxReplay.ExactFourType 2 (arithmeticPlane c d)",
+          "source_body_excerpt": "theorem arithmeticPlane_exact_four (c d : ℝ) :\n    ChainBoxReplay.ExactFourType 2 (arithmeticPlane c d) := by\n  obtain ⟨A, hA⟩ := tableRows_surj secondDifferenceRows (bound := 2)\n    (by intro i j; fin_cases i <;> fin_cases j <;> norm_num [secondDifferenceRows])\n  refine ⟨A, ?_, ?_⟩\n  · rw [hA]\n    apply LinearMap.mem_ker.mpr\n    funext i\n    rw [evaluate_apply]\n    fin_cases i <;>\n      norm_num [secondDifferenceRows, Fin.sum_univ_succ, arithmeticPlane, parallelDriftPlane] <;> ring\n  · rw [hA]\n    have onto : Function.Surjective (evaluate secondDifferenceRows) := by\n      intro v\n      refine ⟨![0,0,0,v 0,v 1+2*v 0,v 2+2*v 1+3*v 0,\n        v 3+2*v 2+3*v 1+4*v 0], ?_⟩\n      funext i\n      rw [evaluate_apply]\n      fin_cases i <;> norm_num [secondDifferenceRows, Fin.sum_univ_succ] <;> ring_nf <;> rfl\n    rw [LinearMap.range_eq_top.mpr onto, finrank_top, Module.finrank_fin_fun]\n\n/-- The whole pinned, sorted slice of the second-difference kernel\nlands. The four equations force exactly the two-parameter family. -/\n"
+        },
+        {
+          "name": "secondDifference_kernel_clear",
+          "line": 61,
+          "matched_tokens": [
+            "secondDifference_kernel_clear"
+          ],
+          "statement": "theorem secondDifference_kernel_clear {g : Fin 7 → ℝ} (hpin : g 0 = 1)\n    (ordered : Monotone g) (kernel : g ∈ LinearMap.ker (evaluate secondDifferenceRows)) :\n    BandClearPoint g",
+          "source_body_excerpt": "theorem secondDifference_kernel_clear {g : Fin 7 → ℝ} (hpin : g 0 = 1)\n    (ordered : Monotone g) (kernel : g ∈ LinearMap.ker (evaluate secondDifferenceRows)) :\n    BandClearPoint g := by\n  let differences : Fin 4 → ℝ :=\n    ![g 1-2*g 2+g 3,g 2-2*g 3+g 4,g 3-2*g 4+g 5,g 4-2*g 5+g 6]\n  have eval : evaluate secondDifferenceRows g = differences := by\n    funext i\n    rw [evaluate_apply]\n    fin_cases i <;> norm_num [secondDifferenceRows, differences, Fin.sum_univ_succ] <;>\n      ring_nf <;> rfl\n  have zeros : differences = 0 := eval.symm.trans (LinearMap.mem_ker.mp kernel)\n  have h₀ : g 1-2*g 2+g 3 = 0 := congrFun zeros 0\n  have h₁ : g 2-2*g 3+g 4 = 0 := congrFun zeros 1\n  have h₂ : g 3-2*g 4+g 5 = 0 := congrFun zeros 2\n  have h₃ : g 4-2*g 5+g 6 = 0 := congrFun zeros 3\n  have he : g = arithmeticPlane (g 1) (g 2-g 1) := by\n    funext i\n    refine Fin.cases hpin (fun j => ?_) i\n    change g j.succ = g 1+(j : ℝ)*(g 2-g 1)\n    fin_cases j\n    · change g 1 = g 1+((0:ℕ):ℝ)*(g 2-g 1)\n      ring\n    · change g 2 = g 1+((1:ℕ):ℝ)*(g 2-g 1)\n      ring\n    · change g 3 = g 1+((2:ℕ):ℝ)*(g 2-g 1)\n      norm_num\n      linarith only [h₀]\n    · change g 4 = g 1+((3:ℕ):ℝ)*(g 2-g 1)\n      norm_num\n      linarith only [h₀,h₁]\n    · change g 5 = g 1+((4:ℕ):ℝ)*(g 2-g 1)\n      norm_num\n      linarith only [h₀,h₁,h₂]\n    · change g 6 = g 1+((5:ℕ):ℝ)*(g 2-g 1)\n      norm_num\n      linarith only [h₀,h₁,h₂,h₃]\n  rw [he]\n  apply ArithmeticPlaneReplay.arithmeticPlane_clear\n  · exact hpin ▸ ordered (by decide : (0:Fin 7) ≤ 1)\n  · exact sub_nonneg.mpr (ordered (by decide : (1:Fin 7) ≤ 2))\n\n/-- Primitive integer sets whose positive real readings are a scaled\ncopy of the pinned arithmetic plane. -/\n"
+        },
+        {
+          "name": "clear_scaledArithmeticPlane",
+          "line": 111,
+          "matched_tokens": [],
+          "statement": "theorem clear_scaledArithmeticPlane {S : Finset ℕ} (h : ScaledArithmeticPlane S) :\n    ∃ t : ℝ, 0 < t ∧ ∀ d ∈ S, (8:ℝ)⁻¹ ≤ circDist ((d:ℝ)*t)",
+          "source_body_excerpt": "theorem clear_scaledArithmeticPlane {S : Finset ℕ} (h : ScaledArithmeticPlane S) :\n    ∃ t : ℝ, 0 < t ∧ ∀ d ∈ S, (8:ℝ)⁻¹ ≤ circDist ((d:ℝ)*t) := by\n  obtain ⟨m,c,d,hm,hc,hd,he⟩ := h\n  obtain ⟨R,low,_,_,clear⟩ := ArithmeticPlaneReplay.arithmeticPlane_clear hc hd\n  refine ⟨R/(8*m),div_pos (by linarith) (by positivity),fun q hq => ?_⟩\n  have hmem := Finset.mem_image_of_mem (fun x : ℕ => (x : ℝ)) hq\n  rw [he] at hmem\n  obtain ⟨i,_,hi⟩ := Finset.mem_image.mp hmem\n  change m * arithmeticPlane c d i = (q : ℝ) at hi\n  rw [← hi, show m * arithmeticPlane c d i * (R / (8 * m)) =\n    arithmeticPlane c d i * (R/8) by field_simp [hm.ne'], Fresh.NativeOrders.circDist_eq]\n  simpa only [one_div] using clear i\n\n/-- Classical isolation follows from the bounded primitive residual\nafter the arithmetic-plane cases have been discharged. The numeric\nbound is the existing explicit character-cutoff route. -/\n"
+        },
+        {
+          "name": "classical_eight_of_bounded_remaining_profiles",
+          "line": 127,
+          "matched_tokens": [
+            "secondDifference_kernel_clear"
+          ],
+          "statement": "theorem classical_eight_of_bounded_remaining_profiles\n    (cover : ∀ S : Finset ℕ, OpenResidual S → ¬ ScaledArithmeticPlane S →\n      (∀ d ∈ S, 0 < d ∧ d ≤ 47650086822417979408803447579869184) →\n      ∃ t : ℝ, 0 < t ∧ ∀ d ∈ S, (8:ℝ)⁻¹ ≤ circDist ((d : ℝ)*t)) :\n    LRC.Spec.ExistenceAt8_cascade ∧ LonelyRunnerEight",
+          "source_body_excerpt": "theorem classical_eight_of_bounded_remaining_profiles\n    (cover : ∀ S : Finset ℕ, OpenResidual S → ¬ ScaledArithmeticPlane S →\n      (∀ d ∈ S, 0 < d ∧ d ≤ 47650086822417979408803447579869184) →\n      ∃ t : ℝ, 0 < t ∧ ∀ d ∈ S, (8:ℝ)⁻¹ ≤ circDist ((d : ℝ)*t)) :\n    LRC.Spec.ExistenceAt8_cascade ∧ LonelyRunnerEight := by\n  apply classical_eight_of_bounded_open_residual\n  intro S hS hb\n  by_cases hAP : ScaledArithmeticPlane S\n  · exact clear_scaledArithmeticPlane hAP\n  · exact cover S hS hAP (by norm_num at hb ⊢; exact hb)\n\n#print axioms arithmeticPlane_cascade_fixed\n#print axioms arithmeticPlane_exact_four\n#print axioms secondDifference_kernel_clear\n#print axioms classical_eight_of_bounded_remaining_profiles\n\nend Fresh.FiniteRelations\n"
+        }
+      ],
+      "historical_provenance": {
+        "oid": "9f8bb3c17b8edfd4e9eecd9a947797232c6e32b5",
+        "sha256": "07106219f917d336c1f7f70aba0e3d4220d4ed147759bfa248c1fb4e6e4906c3",
+        "locations": [
+          {
+            "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+            "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+            "path": "LonelyRunnerFresh/Fresh/ArithmeticPlaneClassical.lean"
+          }
+        ],
+        "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/9f8bb3c17b8edfd4e9eecd9a947797232c6e32b5.lean",
+        "disposition": "Arithmetic plane isolation and exact second-difference kernel already proved; bounded nonplane residual remains explicit.",
+        "replay": "not_run_in_this_batch",
+        "current_artifact_paths": []
+      },
+      "replay_at_batch5_start": "not_recorded_on_current_Fresh_surface",
+      "semantic_disposition": "Concrete arithmetic plane exactkernel, continuous clearance, nonplaneprofile remainder."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/d9c048fb3c5076c646c9734dd3142fdc914094fa.lean",
+      "sha256": "bef56b4adad09d135480101abe2bb2239b51487e55d0b21ed8077e1d1e7e4c09",
+      "matches_current_census": null,
+      "raw_search_candidate": true,
+      "classification": "declaration code candidate",
+      "lexical_errors": [],
+      "namespace_open_variable_context": [
+        {
+          "line": 3,
+          "source": "namespace Fresh.FiniteRelations"
+        },
+        {
+          "line": 5,
+          "source": "open Set"
+        },
+        {
+          "line": 6,
+          "source": "open scoped BigOperators"
+        }
+      ],
+      "declarations": [
+        {
+          "name": "positive_clear_or_exact_four_kernel",
+          "line": 10,
+          "matched_tokens": [
+            "positive_clear_or_exact_four_kernel"
+          ],
+          "statement": "theorem positive_clear_or_exact_four_kernel (n : ℕ) :\n    ∃ N : ℕ, ∀ v : Fin n → ℝ, (∀ i, 0 < v i) →\n      (∃ t : ℝ, 0 < t ∧ ∀ i, (1/8:ℝ) < distInt (v i*t)) ∨\n      ∃ A : RowTable n 4 N, v ∈ LinearMap.ker (evaluate (tableRows A)) ∧\n        Module.finrank ℝ (LinearMap.range (evaluate (tableRows A))) = 4",
+          "source_body_excerpt": "theorem positive_clear_or_exact_four_kernel (n : ℕ) :\n    ∃ N : ℕ, ∀ v : Fin n → ℝ, (∀ i, 0 < v i) →\n      (∃ t : ℝ, 0 < t ∧ ∀ i, (1/8:ℝ) < distInt (v i*t)) ∨\n      ∃ A : RowTable n 4 N, v ∈ LinearMap.ker (evaluate (tableRows A)) ∧\n        Module.finrank ℝ (LinearMap.range (evaluate (tableRows A))) = 4 := by\n  classical\n  obtain ⟨N,D,C,hD,hC,h⟩ := buffered_clear_or_four_relations n (show (0:ℝ) < 1 by norm_num)\n  refine ⟨N,fun v hv => ?_⟩\n  let f (i : Fin n) := C/v i\n  let g (a : RowTable n 4 N × Fin 4) := D/|rowEval (tableRows a.1 a.2) v|\n  have hf (i : Fin n) : 0 ≤ f i := div_nonneg hC (hv i).le\n  have hg (a : RowTable n 4 N × Fin 4) : 0 ≤ g a := div_nonneg hD.le (abs_nonneg _)\n  have hF : 0 ≤ ∑ i, f i := Finset.sum_nonneg fun i _ => hf i\n  have hG : 0 ≤ ∑ a, g a := Finset.sum_nonneg fun a _ => hg a\n  let K := 1 + (∑ i, f i) + ∑ a, g a\n  have hK : 0 < K := by dsimp [K]; linarith\n  have hfi (i : Fin n) : f i < K := by\n    have hi := Finset.single_le_sum (f := f) (fun i _ => hf i) (Finset.mem_univ i)\n    dsimp [K]\n    linarith\n  have hga (a : RowTable n 4 N × Fin 4) : g a < K := by\n    have ha := Finset.single_le_sum (f := g) (fun i _ => hg i) (Finset.mem_univ a)\n    dsimp [K]\n    linarith\n  let w (i : Fin n) := K * v i\n  have hw (i : Fin n) : C < w i := (div_lt_iff₀ (hv i)).mp (hfi i)\n  rcases h w 1 2 (by norm_num) hw with ⟨t,ht,h1 | h2⟩ | ⟨r,hr,hfreq,hli⟩\n  · refine Or.inl ⟨K*t,mul_pos hK (zero_lt_one.trans_le ht.1),fun i => ?_⟩\n    convert h1 i using 2\n    dsimp [w]\n    ring\n  · refine Or.inl ⟨2*K*t,by have := ht.1; positivity,fun i => ?_⟩\n    convert h2 i using 2\n    dsimp [w]\n    ring\n  obtain ⟨A,hA⟩ := tableRows_surj r hr\n  have he (j : Fin 4) : rowEval (tableRows A j) v = 0 := by\n    by_contra hn\n    have hl := (div_lt_iff₀ (abs_pos.mpr hn)).mp (hga (A,j))\n    have hh := hfreq j\n    rw [← hA] at hh\n    have hm : rowEval (tableRows A j) w = K * rowEval (tableRows A j) v := by\n      unfold rowEval\n      rw [Finset.mul_sum]\n      apply Finset.sum_congr rfl\n      intro i _\n      dsimp [w]\n      ring\n    rw [hm,abs_mul,abs_of_pos hK] at hh\n    exact (not_lt_of_ge hh) hl\n  apply Or.inr\n  refine ⟨A,LinearMap.mem_ker.mpr (funext he),?_⟩\n  rw [hA]\n  change (Matrix.rank (fun j i => (r j i : ℝ) : Matrix (Fin 4) (Fin n) ℝ)) = 4\n  rw [Matrix.rank_eq_finrank_span_row]\n  change Module.finrank ℝ (Submodule.span ℝ (range (fun j i => (r j i : ℝ)))) = 4\n  rw [finrank_span_eq_card hli,Fintype.card_fin]\n\n/-- A finite family of exact three-dimensional kernels suffices for\nclassical eight-runner isolation. -/\n"
+        },
+        {
+          "name": "lonelyRunnerEight_iff_exact_four_kernels",
+          "line": 70,
+          "matched_tokens": [
+            "positive_clear_or_exact_four_kernel"
+          ],
+          "statement": "theorem lonelyRunnerEight_iff_exact_four_kernels :\n    ∃ N : ℕ, LonelyRunnerEight ↔\n      ∀ A : RowTable 7 4 N, Module.finrank ℝ (LinearMap.range (evaluate (tableRows A))) = 4 →\n      ∀ v : Fin 8 → ℝ, IsArrangement v → ∀ k : Fin 8,\n        (fun i => |v (k.succAbove i)-v k|) ∈ LinearMap.ker (evaluate (tableRows A)) →\n        Isolation v k",
+          "source_body_excerpt": "theorem lonelyRunnerEight_iff_exact_four_kernels :\n    ∃ N : ℕ, LonelyRunnerEight ↔\n      ∀ A : RowTable 7 4 N, Module.finrank ℝ (LinearMap.range (evaluate (tableRows A))) = 4 →\n      ∀ v : Fin 8 → ℝ, IsArrangement v → ∀ k : Fin 8,\n        (fun i => |v (k.succAbove i)-v k|) ∈ LinearMap.ker (evaluate (tableRows A)) →\n        Isolation v k := by\n  obtain ⟨N,h⟩ := positive_clear_or_exact_four_kernel 7\n  refine ⟨N,⟨fun h _ _ v hv k _ => h v hv k,?_⟩⟩\n  intro hc v hv k\n  have hp (i : Fin 7) : 0 < |v (k.succAbove i)-v k| := by\n    exact abs_pos.mpr (sub_ne_zero.mpr (fun he => Fin.succAbove_ne _ _ (hv.2 he)))\n  rcases h _ hp with ⟨t,ht,hi⟩ | ⟨A,hA,hr⟩\n  · refine ⟨t,ht,(Cascade.isolatedAt_iff_lonelyAt v k _).2 ?_⟩\n    intro d hd\n    obtain ⟨l,hl,rfl⟩ := Finset.mem_image.mp hd\n    obtain ⟨i,rfl⟩ := Fin.exists_succAbove_eq (Finset.mem_erase.mp hl).1\n    exact (hi i).le\n  · exact hc A hr v hv k hA\n\n#print axioms positive_clear_or_exact_four_kernel\n#print axioms lonelyRunnerEight_iff_exact_four_kernels\n\nend Fresh.FiniteRelations\n"
+        }
+      ],
+      "historical_provenance": {
+        "oid": "d9c048fb3c5076c646c9734dd3142fdc914094fa",
+        "sha256": "bef56b4adad09d135480101abe2bb2239b51487e55d0b21ed8077e1d1e7e4c09",
+        "locations": [
+          {
+            "repository": "/Users/trentpalelei/Desktop/Math Ex",
+            "tree": "c655e9be0d2662e26803f767f58412cdf5cdc668",
+            "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactFourReduction.lean"
+          },
+          {
+            "repository": "/Users/trentpalelei/Desktop/Math Ex",
+            "tree": "9734d6743fb47f61e5d09c452f60c50b9b614398",
+            "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactFourReduction.lean"
+          },
+          {
+            "repository": "/Users/trentpalelei/Desktop/Math Ex",
+            "tree": "b3854dadd392f288c4f70ecd502ccbb440266da3",
+            "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactFourReduction.lean"
+          },
+          {
+            "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+            "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+            "path": "LonelyRunnerFresh/Fresh/ExactFourReduction.lean"
+          },
+          {
+            "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+            "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+            "path": "LonelyRunnerFresh/Fresh/ExactFourReduction.lean"
+          },
+          {
+            "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+            "tree": "1cd46ee8fc2e8fa0053d1ec307b87b6eabcbac9f",
+            "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactFourReduction.lean"
+          }
+        ],
+        "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/d9c048fb3c5076c646c9734dd3142fdc914094fa.lean",
+        "disposition": "Finite exact rank4 kernel reduction for arbitrary positive real readings; isolated/nonisolated reduction complete in source, kernel instances still require isolation.",
+        "replay": "not_run_in_this_batch",
+        "current_artifact_paths": [
+          "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactFourReduction.lean"
+        ]
+      },
+      "replay_at_batch5_start": "not_recorded_on_current_Fresh_surface",
+      "semantic_disposition": "Historical copy byte-identical to existingtransferExactFourReduction."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/f5fc7e37e516d129145ff3cde88904923ba77055.lean",
+      "sha256": "5dbc1a3c644dac90de92b23df2a981dda3733a2f33760eccaa1cfd994a200e4b",
+      "matches_current_census": null,
+      "raw_search_candidate": true,
+      "classification": "declaration code candidate",
+      "lexical_errors": [],
+      "namespace_open_variable_context": [
+        {
+          "line": 4,
+          "source": "namespace Fresh.FiniteRelations"
+        },
+        {
+          "line": 6,
+          "source": "open Fresh.BandNoCarve"
+        }
+      ],
+      "declarations": [
+        {
+          "name": "additiveRows",
+          "line": 9,
+          "matched_tokens": [],
+          "statement": "def additiveRows : Fin 4 → Fin 7 → ℤ",
+          "source_body_excerpt": "def additiveRows : Fin 4 → Fin 7 → ℤ :=\n  ![![0,-1,-1,1,0,0,0], ![0,-2,-1,0,1,0,0],\n    ![0,-1,-2,0,0,1,0], ![0,-2,-2,0,0,0,1]]\n\n/-- The four additive relations are independent, with a unit minor\nin the four derived readings. -/\n"
+        },
+        {
+          "name": "additivePlane_exact_four",
+          "line": 15,
+          "matched_tokens": [
+            "ExactFourType"
+          ],
+          "statement": "theorem additivePlane_exact_four (c d : ℝ) :\n    ChainBoxReplay.ExactFourType 2 (AdditivePlane.readings c d)",
+          "source_body_excerpt": "theorem additivePlane_exact_four (c d : ℝ) :\n    ChainBoxReplay.ExactFourType 2 (AdditivePlane.readings c d) := by\n  obtain ⟨A,hA⟩ := tableRows_surj additiveRows (bound := 2)\n    (by intro i j; fin_cases i <;> fin_cases j <;> norm_num [additiveRows])\n  refine ⟨A, ?_, ?_⟩\n  · rw [hA]\n    apply LinearMap.mem_ker.mpr\n    funext i\n    rw [evaluate_apply]\n    fin_cases i <;>\n      norm_num [additiveRows,Fin.sum_univ_succ,AdditivePlane.readings] <;> ring\n  · rw [hA]\n    have onto : Function.Surjective (evaluate additiveRows) := by\n      intro v\n      refine ⟨![0,0,0,v 0,v 1,v 2,v 3],?_⟩\n      funext i\n      rw [evaluate_apply]\n      fin_cases i <;> norm_num [additiveRows,Fin.sum_univ_succ] <;> rfl\n    rw [LinearMap.range_eq_top.mpr onto,finrank_top,Module.finrank_fin_fun]\n\n/-- Every normalized, sorted reading in the additive kernel lands. -/\n"
+        },
+        {
+          "name": "additive_kernel_clear",
+          "line": 36,
+          "matched_tokens": [
+            "additive_kernel_clear"
+          ],
+          "statement": "theorem additive_kernel_clear {g : Fin 7 → ℝ} (pin : g 0 = 1)\n    (ordered : Monotone g) (kernel : g ∈ LinearMap.ker (evaluate additiveRows)) :\n    BandClearPoint g",
+          "source_body_excerpt": "theorem additive_kernel_clear {g : Fin 7 → ℝ} (pin : g 0 = 1)\n    (ordered : Monotone g) (kernel : g ∈ LinearMap.ker (evaluate additiveRows)) :\n    BandClearPoint g := by\n  let differences : Fin 4 → ℝ :=\n    ![g 3-g 2-g 1,g 4-g 2-2*g 1,g 5-2*g 2-g 1,g 6-2*g 2-2*g 1]\n  have eval : evaluate additiveRows g = differences := by\n    funext i\n    rw [evaluate_apply]\n    fin_cases i <;> norm_num [additiveRows,differences,Fin.sum_univ_succ] <;>\n      ring_nf <;> rfl\n  have zeros : differences = 0 := eval.symm.trans (LinearMap.mem_ker.mp kernel)\n  have h₀ : g 3-g 2-g 1=0 := congrFun zeros 0\n  have h₁ : g 4-g 2-2*g 1=0 := congrFun zeros 1\n  have h₂ : g 5-2*g 2-g 1=0 := congrFun zeros 2\n  have h₃ : g 6-2*g 2-2*g 1=0 := congrFun zeros 3\n  have he : g=AdditivePlane.readings (g 2) (g 1) := by\n    funext i\n    fin_cases i <;> simp [AdditivePlane.readings] <;>\n      first | exact pin | linarith only [h₀,h₁,h₂,h₃]\n  rw [he]\n  exact (AdditivePlane.clear (pin ▸ ordered (by decide : (0:Fin 7) ≤ 1))\n    (ordered (by decide : (1:Fin 7) ≤ 2))).band\n\n"
+        },
+        {
+          "name": "survivingGlobalTail_excludes_additiveKernel",
+          "line": 59,
+          "matched_tokens": [
+            "SurvivingGlobalTail",
+            "additive_kernel_clear"
+          ],
+          "statement": "theorem survivingGlobalTail_excludes_additiveKernel {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (h : ChainBoxReplay.SurvivingGlobalTail g) :\n    g ∉ LinearMap.ker (evaluate additiveRows)",
+          "source_body_excerpt": "theorem survivingGlobalTail_excludes_additiveKernel {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (h : ChainBoxReplay.SurvivingGlobalTail g) :\n    g ∉ LinearMap.ker (evaluate additiveRows) :=\n  fun member => h.noBand (additive_kernel_clear pin ordered member)\n\n/-- The cascade's first fixed point is at or before the certified opening. -/\n"
+        },
+        {
+          "name": "additivePlane_cascade_fixed",
+          "line": 65,
+          "matched_tokens": [],
+          "statement": "theorem additivePlane_cascade_fixed {c d : ℝ} (hd : 1 ≤ d) (hc : d ≤ c) :\n    let rates",
+          "source_body_excerpt": "theorem additivePlane_cascade_fixed {c d : ℝ} (hd : 1 ≤ d) (hc : d ≤ c) :\n    let rates := Finset.univ.image (AdditivePlane.readings c d)\n    ∃ N, Cascade.cascadeSeq rates (1/8) (N+1) = Cascade.cascadeSeq rates (1/8) N ∧\n      Cascade.cascadeSeq rates (1/8) N ≤ 7/8 := by\n  let rates := Finset.univ.image (AdditivePlane.readings c d)\n  have positive : ∀ r ∈ rates, 0 < r := by\n    rintro r hr\n    obtain ⟨i,_,rfl⟩ := Finset.mem_image.mp hr\n    fin_cases i <;> norm_num [AdditivePlane.readings] <;> linarith\n  obtain ⟨t,ht,clear⟩ := AdditivePlane.clear hd hc\n  have good : Cascade.LonelyAt rates t := by\n    rintro r hr\n    obtain ⟨i,_,rfl⟩ := Finset.mem_image.mp hr\n    exact clear i\n  have left : (1/8 : ℝ) ≤ t := ht.1\n  obtain ⟨N,hN⟩ := Cascade.exists_fixed_of_lonely positive (by norm_num) good left\n  exact ⟨N,hN,((Cascade.fixed_is_first_clear_from positive hN).2.2 _ left good).trans\n    ht.2⟩\n\n/-- Primitive integer sets whose positive readings are a scaled copy\nof the pinned additive plane. -/\n"
+        },
+        {
+          "name": "clear_scaledAdditivePlane",
+          "line": 91,
+          "matched_tokens": [],
+          "statement": "theorem clear_scaledAdditivePlane {S : Finset ℕ} (h : ScaledAdditivePlane S) :\n    ∃ t : ℝ, 0 < t ∧ ∀ d ∈ S, (8:ℝ)⁻¹ ≤ circDist ((d:ℝ)*t)",
+          "source_body_excerpt": "theorem clear_scaledAdditivePlane {S : Finset ℕ} (h : ScaledAdditivePlane S) :\n    ∃ t : ℝ, 0 < t ∧ ∀ d ∈ S, (8:ℝ)⁻¹ ≤ circDist ((d:ℝ)*t) := by\n  obtain ⟨m,c,d,hm,hd,hc,he⟩ := h\n  obtain ⟨R,low,_,_,clear⟩ := (AdditivePlane.clear hd hc).band\n  refine ⟨R/(8*m),div_pos (by linarith) (by positivity),fun q hq => ?_⟩\n  have hmem := Finset.mem_image_of_mem (fun x : ℕ => (x : ℝ)) hq\n  rw [he] at hmem\n  obtain ⟨i,_,hi⟩ := Finset.mem_image.mp hmem\n  change m * AdditivePlane.readings c d i = (q : ℝ) at hi\n  rw [← hi,show m*AdditivePlane.readings c d i*(R/(8*m)) =\n    AdditivePlane.readings c d i*(R/8) by field_simp [hm.ne'],Fresh.NativeOrders.circDist_eq]\n  simpa only [one_div] using clear i\n\n/-- The explicit classical residual after removing both proved pinned planes. -/\n"
+        },
+        {
+          "name": "classical_eight_of_bounded_nonplane_profiles",
+          "line": 105,
+          "matched_tokens": [],
+          "statement": "theorem classical_eight_of_bounded_nonplane_profiles\n    (cover : ∀ S : Finset ℕ, OpenResidual S → ¬ ScaledArithmeticPlane S →\n      ¬ ScaledAdditivePlane S →\n      (∀ d ∈ S, 0 < d ∧ d ≤ 47650086822417979408803447579869184) →\n      ∃ t : ℝ, 0 < t ∧ ∀ d ∈ S, (8:ℝ)⁻¹ ≤ circDist ((d:ℝ)*t)) :\n    LRC.Spec.ExistenceAt8_cascade ∧ LonelyRunnerEight",
+          "source_body_excerpt": "theorem classical_eight_of_bounded_nonplane_profiles\n    (cover : ∀ S : Finset ℕ, OpenResidual S → ¬ ScaledArithmeticPlane S →\n      ¬ ScaledAdditivePlane S →\n      (∀ d ∈ S, 0 < d ∧ d ≤ 47650086822417979408803447579869184) →\n      ∃ t : ℝ, 0 < t ∧ ∀ d ∈ S, (8:ℝ)⁻¹ ≤ circDist ((d:ℝ)*t)) :\n    LRC.Spec.ExistenceAt8_cascade ∧ LonelyRunnerEight := by\n  apply classical_eight_of_bounded_remaining_profiles\n  intro S hs hap hb\n  by_cases ha : ScaledAdditivePlane S\n  · exact clear_scaledAdditivePlane ha\n  exact cover S hs hap ha hb\n\n#print axioms additivePlane_exact_four\n#print axioms additivePlane_cascade_fixed\n#print axioms classical_eight_of_bounded_nonplane_profiles\n\nend Fresh.FiniteRelations\n"
+        }
+      ],
+      "historical_provenance": {
+        "oid": "f5fc7e37e516d129145ff3cde88904923ba77055",
+        "sha256": "5dbc1a3c644dac90de92b23df2a981dda3733a2f33760eccaa1cfd994a200e4b",
+        "locations": [
+          {
+            "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+            "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+            "path": "LonelyRunnerFresh/Fresh/AdditivePlaneClassical.lean"
+          }
+        ],
+        "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/f5fc7e37e516d129145ff3cde88904923ba77055.lean",
+        "disposition": "Additive plane isolation and rank4 kernel identification already proved; bounded nonplane residual remains explicit.",
+        "replay": "not_run_in_this_batch",
+        "current_artifact_paths": []
+      },
+      "replay_at_batch5_start": "not_recorded_on_current_Fresh_surface",
+      "semantic_disposition": "Concrete additive plane exactkernel, continuous clearance, explicitS-exclusion."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_retrospective_2026_12_01/recovered_branch/GlobalTailAssembly.lean",
+      "sha256": "31c836b27717aeee927d59d896ae4453df0705355d1486b0b6cc6e35c154ebd9",
+      "matches_current_census": null,
+      "raw_search_candidate": true,
+      "classification": "declaration code candidate",
+      "lexical_errors": [],
+      "namespace_open_variable_context": [
+        {
+          "line": 5,
+          "source": "namespace Fresh.ChainBoxReplay"
+        },
+        {
+          "line": 7,
+          "source": "open Fresh Fresh.BandNoCarve Fresh.FilterAssembly Fresh.FiniteRelations"
+        }
+      ],
+      "declarations": [
+        {
+          "name": "anyTime_of_band",
+          "line": 9,
+          "matched_tokens": [
+            "ClearAnyTime"
+          ],
+          "statement": "private theorem anyTime_of_band {g : Fin 7 → ℝ} (clear : BandClearPoint g) :\n    ClearAnyTime g",
+          "source_body_excerpt": "private theorem anyTime_of_band {g : Fin 7 → ℝ} (clear : BandClearPoint g) :\n    ClearAnyTime g := by\n  obtain ⟨R, low, _, _, good⟩ := clear\n  exact ⟨R/8, by linarith, good⟩\n\n/-- The proved bounded part, expressed directly in the normalized\ncoordinates used by the tail dispatcher. -/\n"
+        },
+        {
+          "name": "classical_of_normalized_anyTime",
+          "line": 26,
+          "matched_tokens": [
+            "ClearAnyTime"
+          ],
+          "statement": "private theorem classical_of_normalized_anyTime\n    (clear : ∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → ClearAnyTime g) :\n    LonelyRunnerEight",
+          "source_body_excerpt": "private theorem classical_of_normalized_anyTime\n    (clear : ∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → ClearAnyTime g) :\n    LonelyRunnerEight := by\n  intro v hv j\n  obtain ⟨m, hm⟩ := Cascade.exists_dmin (v := v) j\n  have hm0 := Cascade.disparitySet_pos hv j m hm.1\n  let r (i : Fin 7) := |v (j.succAbove i) - v j| / m\n  let p := Tuple.sort r\n  let g := r ∘ p\n  have ordered : Monotone g := Tuple.monotone_sort r\n  have lower (i : Fin 7) : 1 ≤ r i := by\n    have hmem : |v (j.succAbove i) - v j| ∈ disparitySet v j :=\n      Finset.mem_image_of_mem _ (Finset.mem_erase.mpr\n        ⟨Fin.succAbove_ne _ _, Finset.mem_univ _⟩)\n    exact (le_div_iff₀ hm0).mpr (by simpa using hm.2 hmem)\n  obtain ⟨i, hi, he⟩ := Localisation.mem_disparitySet.mp hm.1\n  obtain ⟨a, rfl⟩ := Fin.exists_succAbove_eq hi\n  have ha : r a = 1 := by simp [r, he, hm0.ne']\n  have hp : g (p.symm a) = 1 := by simpa [g] using ha\n  have pin : g 0 = 1 :=\n    le_antisymm (hp ▸ ordered (Fin.zero_le (p.symm a))) (lower (p 0))\n  obtain ⟨t, ht, witness⟩ := clear g pin ordered\n  refine ⟨t/m, div_pos ht hm0, (Localisation.isolatedAt_iff v j _).mpr ?_⟩\n  intro d hd\n  obtain ⟨l, hl, rfl⟩ := Localisation.mem_disparitySet.mp hd\n  obtain ⟨b, rfl⟩ := Fin.exists_succAbove_eq hl\n  have h := witness (p.symm b)\n  simpa [g, r, div_mul_eq_mul_div, mul_div_assoc] using h\n\n/-- Every unresolved arrangement lies above the checked band, in the\ncomparable-rate range. The absence of a window witness retains all\nprevious first- and second-window exclusions. -/\n"
+        },
+        {
+          "name": "SurvivingGlobalTail",
+          "line": 58,
+          "matched_tokens": [
+            "SurvivingGlobalTail"
+          ],
+          "statement": "structure SurvivingGlobalTail (g : Fin 7 → ℝ) : Prop where\n  noBand : ¬ BandClearPoint g\n  aboveBand : 51 < g 6\n  sixthLarge : 17 < g 5\n  threeComparable : g 4 < (25 / 3 : ℝ) * g 3\n  twoComparable : g 5 < 6 * g 4\n  lastComparable : g 6 < 7 * g 5\n  topComparable : g 6 < 27 * g 4\n  fourthComparable : g 6 < 75 * g 3",
+          "source_body_excerpt": "structure SurvivingGlobalTail (g : Fin 7 → ℝ) : Prop where\n  noBand : ¬ BandClearPoint g\n  aboveBand : 51 < g 6\n  sixthLarge : 17 < g 5\n  threeComparable : g 4 < (25 / 3 : ℝ) * g 3\n  twoComparable : g 5 < 6 * g 4\n  lastComparable : g 6 < 7 * g 5\n  topComparable : g 6 < 27 * g 4\n  fourthComparable : g 6 < 75 * g 3\n\n"
+        },
+        {
+          "name": "survivingGlobalTail_of_failure",
+          "line": 68,
+          "matched_tokens": [
+            "ClearAnyTime",
+            "SurvivingGlobalTail",
+            "comparable_top_of_failure"
+          ],
+          "statement": "theorem survivingGlobalTail_of_failure {g : Fin 7 → ℝ} (pin : g 0 = 1)\n    (ordered : Monotone g) (failure : ¬ ClearAnyTime g) : SurvivingGlobalTail g",
+          "source_body_excerpt": "theorem survivingGlobalTail_of_failure {g : Fin 7 → ℝ} (pin : g 0 = 1)\n    (ordered : Monotone g) (failure : ¬ ClearAnyTime g) : SurvivingGlobalTail g := by\n  have positive (i : Fin 7) : 0 < g i :=\n    zero_lt_one.trans_le (pin ▸ ordered (Fin.zero_le i))\n  have noBand : ¬ BandClearPoint g := fun h => failure (anyTime_of_band h)\n  have fast : 51 < g 6 := lt_of_not_ge fun cap => noBand (normalized_band_through51 pin ordered cap)\n  have slow : 17 < g 5 := lt_of_not_ge fun cap =>\n    noBand (TailStrip49.bandClearPoint_of_slow_cap17 pin ordered cap (by linarith))\n  obtain ⟨a,b,c,d,e⟩ := comparable_top_of_failure positive ordered failure\n  exact ⟨noBand,fast,slow,a,b,c,d,e⟩\n\n/-- A normalized input belongs to one of the finite exact rank-four kernels. -/\n"
+        },
+        {
+          "name": "ExactFourType",
+          "line": 80,
+          "matched_tokens": [
+            "ExactFourType"
+          ],
+          "statement": "def ExactFourType (N : ℕ) (g : Fin 7 → ℝ) : Prop",
+          "source_body_excerpt": "def ExactFourType (N : ℕ) (g : Fin 7 → ℝ) : Prop :=\n  ∃ A : RowTable 7 4 N, g ∈ LinearMap.ker (evaluate (tableRows A)) ∧\n    Module.finrank ℝ (LinearMap.range (evaluate (tableRows A))) = 4\n\n/-- Combine the exact rank reduction with the original window dispatcher.\nThe capped alternative requires bounded coverage through 27 times the\ndispatch cap. The two kernel alternatives need only cover inputs that\nalso lie in an exact rank-four kernel. -/\n"
+        },
+        {
+          "name": "classical_tail_obligations_suffice",
+          "line": 88,
+          "matched_tokens": [
+            "ClearAnyTime",
+            "ExactFourType",
+            "NearKernelType",
+            "SurvivingGlobalTail",
+            "positive_clear_or_exact_four_kernel"
+          ],
+          "statement": "theorem classical_tail_obligations_suffice :\n    ∃ (B : ℝ) (N N₅ N₆ : ℕ) (E₅ E₆ : ℝ), 1 ≤ B ∧\n      ((∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → SurvivingGlobalTail g →\n          ExactFourType N g →\n          NearKernelType N₅ E₅ (fun i : Fin 5 => g i.succ.succ) → ClearAnyTime g) →\n       (∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → SurvivingGlobalTail g →\n          ExactFourType N g →\n          NearKernelType N₆ E₆ (fun i : Fin 6 => g i.succ) → ClearAnyTime g) →\n       (∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → SurvivingGlobalTail g →\n          ExactFourType N g → g 4 ≤ B → g 6 ≤ 27 * B → ClearAnyTime g) →\n       LonelyRunnerEight)",
+          "source_body_excerpt": "theorem classical_tail_obligations_suffice :\n    ∃ (B : ℝ) (N N₅ N₆ : ℕ) (E₅ E₆ : ℝ), 1 ≤ B ∧\n      ((∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → SurvivingGlobalTail g →\n          ExactFourType N g →\n          NearKernelType N₅ E₅ (fun i : Fin 5 => g i.succ.succ) → ClearAnyTime g) →\n       (∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → SurvivingGlobalTail g →\n          ExactFourType N g →\n          NearKernelType N₆ E₆ (fun i : Fin 6 => g i.succ) → ClearAnyTime g) →\n       (∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → SurvivingGlobalTail g →\n          ExactFourType N g → g 4 ≤ B → g 6 ≤ 27 * B → ClearAnyTime g) →\n       LonelyRunnerEight) := by\n  obtain ⟨B,K,L,N₅,N₆,E₅,E₆,hB,_,_,_,_,dispatch⟩ := tail_clear_or_nearKernel_or_capped\n  obtain ⟨N, exactDispatch⟩ := positive_clear_or_exact_four_kernel 7\n  refine ⟨B,N,N₅,N₆,E₅,E₆,hB,fun line plane bounded => ?_⟩\n  apply classical_of_normalized_anyTime\n  intro g pin ordered\n  by_contra failed\n  have h := survivingGlobalTail_of_failure pin ordered failed\n  have positive (i : Fin 7) : 0 < g i :=\n    zero_lt_one.trans_le (pin ▸ ordered (Fin.zero_le i))\n  rcases exactDispatch g positive with ⟨t,ht,strict⟩ | hexact\n  · exact failed ⟨t,ht,fun i => (strict i).le⟩\n  rcases dispatch g pin ordered with clear | hl | hp | hc\n  · exact h.noBand clear\n  · exact failed (line g pin ordered h hexact hl)\n  · exact failed (plane g pin ordered h hexact hp)\n  · exact failed (bounded g pin ordered h hexact hc.1\n      (h.topComparable.le.trans (mul_le_mul_of_nonneg_left hc.1 (by norm_num))))\n\n#print axioms survivingGlobalTail_of_failure\n#print axioms classical_tail_obligations_suffice\n\nend Fresh.ChainBoxReplay\n"
+        }
+      ],
+      "historical_provenance": null,
+      "replay_at_batch5_start": "not_recorded_on_current_Fresh_surface",
+      "semantic_disposition": "Duplicate of saved55835d2b; exact/global conditionalassembly."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_retrospective_2026_12_01/recovered_branch/TailPrefixRelations.lean",
+      "sha256": "7873752c6586c190af3a77ff42390ba4634c79c8c6b051dfe3a0a6e09343c872",
+      "matches_current_census": null,
+      "raw_search_candidate": true,
+      "classification": "declaration code candidate",
+      "lexical_errors": [],
+      "namespace_open_variable_context": [
+        {
+          "line": 4,
+          "source": "namespace Fresh.FiniteRelations"
+        },
+        {
+          "line": 6,
+          "source": "open Set"
+        }
+      ],
+      "declarations": [
+        {
+          "name": "strict_prefix_or_short_relation",
+          "line": 12,
+          "matched_tokens": [],
+          "statement": "theorem strict_prefix_or_short_relation (r : Fin 5 → ℝ) :\n    (∃ t ∈ Ioo (1/8:ℝ) (7/8), ∀ i, (1/8:ℝ) < distInt (r i*t)) ∨\n      ∃ m ∈ catalogue 5, |frequency m r| ≤ (2*10^9:ℝ)",
+          "source_body_excerpt": "theorem strict_prefix_or_short_relation (r : Fin 5 → ℝ) :\n    (∃ t ∈ Ioo (1/8:ℝ) (7/8), ∀ i, (1/8:ℝ) < distInt (r i*t)) ∨\n      ∃ m ∈ catalogue 5, |frequency m r| ≤ (2*10^9:ℝ) := by\n  rcases clear_or_short_relation (by decide : 5 ≤ 7) r (fun _ => 0)\n    (a := 1/4) (b := 3/4) (by norm_num) with ⟨t,ht,h⟩ | ⟨m,hm,h⟩\n  · exact Or.inl ⟨t,⟨by linarith [ht.1],by linarith [ht.2]⟩,\n      fun i => by simpa only [add_zero] using h i⟩\n  · have bound : (10:ℝ)^9/((3/4:ℝ)-1/4) = 2*10^9 := by norm_num\n    rw [bound] at h\n    exact Or.inr ⟨m,(mem_catalogue m).mpr hm,h⟩\n\n/-- A bounded prefix proof only needs to handle the relation slabs.\nThe slab-specific witness may use either open pinned window. -/\n"
+        },
+        {
+          "name": "strictSixPrefix_of_short_relations",
+          "line": 25,
+          "matched_tokens": [
+            "StrictSixPrefix"
+          ],
+          "statement": "theorem strictSixPrefix_of_short_relations (B : ℝ)\n    (cover : ∀ m ∈ catalogue 5, ∀ r : Fin 5 → ℝ,\n      (∀ i, 1 ≤ r i) → (∀ i, r i ≤ B) → |frequency m r| ≤ (2*10^9:ℝ) →\n      ∃ t ∈ Ioo (1/8:ℝ) (7/8) ∪ Ioo (9/8) (15/8),\n        ∀ i, (1/8:ℝ) < distInt (r i*t)) : StrictSixPrefix B",
+          "source_body_excerpt": "theorem strictSixPrefix_of_short_relations (B : ℝ)\n    (cover : ∀ m ∈ catalogue 5, ∀ r : Fin 5 → ℝ,\n      (∀ i, 1 ≤ r i) → (∀ i, r i ≤ B) → |frequency m r| ≤ (2*10^9:ℝ) →\n      ∃ t ∈ Ioo (1/8:ℝ) (7/8) ∪ Ioo (9/8) (15/8),\n        ∀ i, (1/8:ℝ) < distInt (r i*t)) : StrictSixPrefix B := by\n  intro r low high\n  rcases strict_prefix_or_short_relation r with ⟨t,ht,clear⟩ | ⟨m,hm,bound⟩\n  · exact ⟨t,Or.inl ht,clear⟩\n  · exact cover m hm r low high bound\n\n#print axioms strict_prefix_or_short_relation\n#print axioms strictSixPrefix_of_short_relations\n\nend Fresh.FiniteRelations\n"
+        }
+      ],
+      "historical_provenance": null,
+      "replay_at_batch5_start": "not_recorded_on_current_Fresh_surface",
+      "semantic_disposition": "Existing strict-prefix relation-slab reduction, not slab clearance."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_retrospective_2026_12_01/recovered_branch/TailStructuralReduction.lean",
+      "sha256": "0975b721dd9376ba76746fa1fb11ac2454cace62fea5b8a0a750103029e672a7",
+      "matches_current_census": null,
+      "raw_search_candidate": true,
+      "classification": "declaration code candidate",
+      "lexical_errors": [],
+      "namespace_open_variable_context": [
+        {
+          "line": 3,
+          "source": "namespace Fresh.FiniteRelations"
+        },
+        {
+          "line": 5,
+          "source": "open Set"
+        }
+      ],
+      "declarations": [
+        {
+          "name": "StrictSixPrefix",
+          "line": 9,
+          "matched_tokens": [
+            "StrictSixPrefix"
+          ],
+          "statement": "def StrictSixPrefix (B : ℝ) : Prop",
+          "source_body_excerpt": "def StrictSixPrefix (B : ℝ) : Prop :=\n  ∀ r : Fin 5 → ℝ, (∀ i, 1 ≤ r i) → (∀ i, r i ≤ B) →\n    ∃ t ∈ Ioo (1/8:ℝ) (7/8) ∪ Ioo (9/8) (15/8),\n      ∀ i, (1/8:ℝ) < distInt (r i*t)\n\n/-- The output of a dispatcher before bounding its final two rates. -/\n"
+        },
+        {
+          "name": "complete_tail_dispatch",
+          "line": 29,
+          "matched_tokens": [
+            "StrictSixPrefix"
+          ],
+          "statement": "theorem complete_tail_dispatch\n    {line : (Fin 5 → ℝ) → Prop} {six : (Fin 6 → ℝ) → Prop}\n    {B : ℝ} (hB : 1 ≤ B)\n    (dispatch : TailDispatch line six B 0)\n    (prefixClear : ∀ B : ℝ, 1 ≤ B → StrictSixPrefix B)\n    (append : ∀ (n : ℕ), n ≤ 2 → ∀ B : ℝ, StrictSixPrefix B →\n      ∃ C : ℝ, ∀ (r : Fin 5 → ℝ) (v : Fin n → ℝ),\n        (∀ i, 1 ≤ r i) → (∀ i, r i ≤ B) → (∀ i, C < v i) →\n        ∃ t ∈ Ioo (1/8:ℝ) (7/8) ∪ Ioo (9/8) (15/8),\n          (∀ i, (1/8:ℝ) < distInt (r i*t)) ∧\n          ∀ i, (1/8:ℝ) < distInt (v i*t)) :\n    ∃ B' : ℝ, B ≤ B' ∧ TailDispatch line six B' 2",
+          "source_body_excerpt": "theorem complete_tail_dispatch\n    {line : (Fin 5 → ℝ) → Prop} {six : (Fin 6 → ℝ) → Prop}\n    {B : ℝ} (hB : 1 ≤ B)\n    (dispatch : TailDispatch line six B 0)\n    (prefixClear : ∀ B : ℝ, 1 ≤ B → StrictSixPrefix B)\n    (append : ∀ (n : ℕ), n ≤ 2 → ∀ B : ℝ, StrictSixPrefix B →\n      ∃ C : ℝ, ∀ (r : Fin 5 → ℝ) (v : Fin n → ℝ),\n        (∀ i, 1 ≤ r i) → (∀ i, r i ≤ B) → (∀ i, C < v i) →\n        ∃ t ∈ Ioo (1/8:ℝ) (7/8) ∪ Ioo (9/8) (15/8),\n          (∀ i, (1/8:ℝ) < distInt (r i*t)) ∧\n          ∀ i, (1/8:ℝ) < distInt (v i*t)) :\n    ∃ B' : ℝ, B ≤ B' ∧ TailDispatch line six B' 2 := by\n  let W := Ioo (1/8:ℝ) (7/8) ∪ Ioo (9/8) (15/8)\n  obtain ⟨C₂,append₂⟩ := append 2 (by decide) B (prefixClear B hB)\n  let B₂ := max B C₂\n  have hB₂ : B ≤ B₂ := le_max_left _ _\n  obtain ⟨C₁,append₁⟩ := append 1 (by decide) B₂ (prefixClear B₂ (hB.trans hB₂))\n  refine ⟨max B₂ C₁,hB₂.trans (le_max_left _ _),\n    fun a b c v ha hab hbc hv ordered => ?_⟩\n  rcases dispatch a b c v ha hab hbc hv ordered with clear | line | plane | capped\n  · exact Or.inl clear\n  · exact Or.inr (Or.inl line)\n  · exact Or.inr (Or.inr (Or.inl plane))\n  have aLower := ha\n  have bLower := ha.trans hab\n  have cLower := bLower.trans hbc\n  have vLower (i : Fin 3) := cLower.trans (hv i)\n  have cUpper := (hv 0).trans capped\n  have bUpper := hbc.trans cUpper\n  have aUpper := hab.trans bUpper\n  have pin {t : ℝ} (ht : t ∈ W) : t ∈ Icc (1/8:ℝ) (7/8) ∪ Icc (9/8) (15/8) ∧ (1/8:ℝ) ≤ distInt t := by\n    rcases ht with h | h\n    · refine ⟨Or.inl ⟨h.1.le,h.2.le⟩,?_⟩\n      apply Fresh.Localisation.clear_of_window 0 <;> norm_num <;> linarith [h.1,h.2]\n    · refine ⟨Or.inr ⟨h.1.le,h.2.le⟩,?_⟩\n      apply Fresh.Localisation.clear_of_window 1 <;> norm_num <;> linarith [h.1,h.2]\n  by_cases fast₂ : C₂ < v 1\n  · let r : Fin 5 → ℝ := ![a,b,c,v 0,1]\n    let f : Fin 2 → ℝ := ![v 1,v 2]\n    have hrl (i : Fin 5) : 1 ≤ r i := by\n      fin_cases i\n      · exact aLower\n      · exact bLower\n      · exact cLower\n      · exact vLower 0\n      · exact le_rfl\n    have hru (i : Fin 5) : r i ≤ B := by\n      fin_cases i\n      · exact aUpper\n      · exact bUpper\n      · exact cUpper\n      · exact capped\n      · exact hB\n    have hf (i : Fin 2) : C₂ < f i := by\n      fin_cases i\n      · exact fast₂\n      · exact fast₂.trans_le (ordered (by decide))\n    obtain ⟨t,ht,slow,fast⟩ := append₂ r f hrl hru hf\n    obtain ⟨hw,hp⟩ := pin ht\n    refine Or.inl ⟨t,hw,hp,(slow 0).le,(slow 1).le,(slow 2).le,fun i => ?_⟩\n    fin_cases i\n    · exact (slow 3).le\n    · exact (fast 0).le\n    · exact (fast 1).le\n  by_cases fast₁ : C₁ < v 2\n  · let r : Fin 5 → ℝ := ![a,b,c,v 0,v 1]\n    have hrl (i : Fin 5) : 1 ≤ r i := by\n      fin_cases i\n      · exact aLower\n      · exact bLower\n      · exact cLower\n      · exact vLower 0\n      · exact vLower 1\n    have hru (i : Fin 5) : r i ≤ B₂ := by\n      fin_cases i\n      · exact aUpper.trans hB₂\n      · exact bUpper.trans hB₂\n      · exact cUpper.trans hB₂\n      · exact capped.trans hB₂\n      · exact (le_of_not_gt fast₂).trans (le_max_right _ _)\n    obtain ⟨t,ht,slow,fast⟩ := append₁ r (fun _ => v 2) hrl hru (fun _ => fast₁)\n    obtain ⟨hw,hp⟩ := pin ht\n    refine Or.inl ⟨t,hw,hp,(slow 0).le,(slow 1).le,(slow 2).le,fun i => ?_⟩\n    fin_cases i\n    · exact (slow 3).le\n    · exact (slow 4).le\n    · exact (fast 0).le\n  exact Or.inr (Or.inr (Or.inr ((le_of_not_gt fast₁).trans (le_max_right _ _))))\n\n#print axioms complete_tail_dispatch\n\nend Fresh.FiniteRelations\n"
+        }
+      ],
+      "historical_provenance": null,
+      "replay_at_batch5_start": "not_recorded_on_current_Fresh_surface",
+      "semantic_disposition": "Duplicate of saved7d9c2d62; conditional dispatcher lift."
+    }
+  ],
+  "replay_snapshot_sha256": "f4794f5902d5025a225e1250d826d6f93da4a47d9c9d0073b63bbf90f1a26e63",
+  "trust_boundary": "Only rebuilt local dependencies; external package/toolchain oleans trusted. No existing campaign build fallback."
+}

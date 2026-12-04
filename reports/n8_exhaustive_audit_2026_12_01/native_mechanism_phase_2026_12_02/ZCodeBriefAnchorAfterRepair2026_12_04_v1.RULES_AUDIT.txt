@@ -1,0 +1,6 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 1 | "the actual Q→9/8 reaches the anchor opening mechanism at integer phase k = 1 with clear window [9/8, 15/8]" | The draft asserts that a clear window exists but does not name which displacement-frame step from rules 1 to 4 it rests on. Those steps are: isolation proved at the AP/grid; deviation displaces it; two neighbours bind; frozen runners keep their point; no shared speed. "same mechanism at a shifted phase, reusing the paid first, second and third-handover algebra" is not one of these steps.
+
+Existence step named: none named (a clear window at [9/8, 15/8] and "lonely at 9/8" are asserted with no rule 1-4 step cited)

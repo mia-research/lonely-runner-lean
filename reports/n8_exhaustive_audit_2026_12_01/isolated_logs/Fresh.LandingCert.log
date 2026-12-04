@@ -1,0 +1,5 @@
+'Fresh.LandingCert.landing_cert' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.LandingCert.landing_cert_alive' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.LandingCert.zone_kill_gen' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.LandingCert.iso_iff_readings' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.LandingCert.reading_dev' depends on axioms: [propext, choice, Quot.sound]

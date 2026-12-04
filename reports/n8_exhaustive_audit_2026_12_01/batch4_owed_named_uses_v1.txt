@@ -1,0 +1,293 @@
+LonelyRunnerFresh/Fresh/X24Split_S08.lean:11763:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Params_T04.lean:1672:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/M4SplitChunkDef.lean:8:(`t ∈ gen 3 x`).  `m4Pinned_of_chunks` derives `M4BoxNoCarvePinned` from all 969 chunks; the
+LonelyRunnerFresh/Fresh/M4SplitChunkDef.lean:33:/-- **`M4BoxNoCarvePinned` from the 969 chunk verdicts and the stall-box residue.** -/
+LonelyRunnerFresh/Fresh/M4SplitChunkDef.lean:35:    FilterAssemblyPerBoxV2.M4BoxNoCarvePinned := by
+LonelyRunnerFresh/Fresh/X24Split_S24.lean:10893:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Split_S31.lean:6150:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Split_S32.lean:7767:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/M4ZoneAssembly.lean:7:# `M4BoxNoCarvePinned` and `ChainBoxSoundPinned` from gap-pattern zone certificates (2026-11-22)
+LonelyRunnerFresh/Fresh/M4ZoneAssembly.lean:13:`w = 0`: a clear instant `R ∈ [1,7]`).  `m4Pinned_of_zone` proves `M4BoxNoCarvePinned` from a
+LonelyRunnerFresh/Fresh/M4ZoneAssembly.lean:38:/-- **`M4BoxNoCarvePinned` from the per-tuple zone verdicts.** -/
+LonelyRunnerFresh/Fresh/M4ZoneAssembly.lean:42:    M4BoxNoCarvePinned := by
+LonelyRunnerFresh/Fresh/M4ZoneAssembly.lean:185:/-- **`M4BoxNoCarvePinned` from the 969 chunk verdicts.** -/
+LonelyRunnerFresh/Fresh/M4ZoneAssembly.lean:187:    M4BoxNoCarvePinned := by
+LonelyRunnerFresh/Fresh/M4ZoneAssembly.lean:211:/-- **`ChainBoxSoundPinned` from the per-box zone verdicts (`w = 1`).** -/
+LonelyRunnerFresh/Fresh/M4ZoneAssembly.lean:214:    ChainBoxSoundPinned := by
+LonelyRunnerFresh/Fresh/X24Split_S12.lean:7436:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24RowCore.lean:8:`∀ gs, BandRange gs → BandSorted gs → 23 ≤ gs 6 ∧ gs 6 < 25 → BandCertData5T gs ∨
+LonelyRunnerFresh/Fresh/X24RowCore.lean:15:BandCertData5T g`.
+LonelyRunnerFresh/Fresh/X24RowCore.lean:207:kind 1 — as a `BandCertData5T` disjunct (the hX24 slot's conclusion shape). -/
+LonelyRunnerFresh/Fresh/X24RowCore.lean:210:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/PathLaws.lean:42:* The content OWED, named and not assumed: `PathLonelyBound` (a uniform bound on the lonely witnesses; cap-shaped,
+LonelyRunnerFresh/Fresh/PathLaws.lean:43:  rule 7) and `SuccessorIsolation` (isolation at `s₀` persists to a neighbourhood).  `isoSet_eq_of_owed` is the
+LonelyRunnerFresh/Fresh/PathLaws.lean:411:arrangement `s₀`: that is the content owed (`PathLonelyBound`, `SuccessorIsolation`), not a result. -/
+LonelyRunnerFresh/Fresh/PathLaws.lean:564:def PathLonelyBound (v : ℝ → Fin 8 → ℝ) (k : Fin 8) : Prop :=
+LonelyRunnerFresh/Fresh/PathLaws.lean:570:def SuccessorIsolation (v : ℝ → Fin 8 → ℝ) (k : Fin 8) : Prop :=
+LonelyRunnerFresh/Fresh/PathLaws.lean:576:below `B`).  Hypothesis `PathLonelyBound` is OWED, not proved. -/
+LonelyRunnerFresh/Fresh/PathLaws.lean:578:    (hB : PathLonelyBound v k) : IsClosed (isoSet v k) := by
+LonelyRunnerFresh/Fresh/PathLaws.lean:587:set is `[0,1]`.  Hypotheses `PathLonelyBound` and `SuccessorIsolation` are OWED.  Rule 7: the first is cap-shaped.
+LonelyRunnerFresh/Fresh/PathLaws.lean:590:    (hB : PathLonelyBound v k) (hS : SuccessorIsolation v k) (h0 : (0 : ℝ) ∈ isoSet v k) :
+LonelyRunnerFresh/Fresh/BandRepOffGrand.lean:7:# The off-plane tranche totality and the BandCertData6 wiring (E846's 1,018
+LonelyRunnerFresh/Fresh/BandRepOffGrand.lean:47:/-- **The BandCertData6 wiring**: the tranche's schema-6 slice — the
+LonelyRunnerFresh/Fresh/BandRepOffGrand.lean:48:hypothesis-carrying instance consumed by `BandCertData6`'s `BandSideWindowV`
+LonelyRunnerFresh/Fresh/X24Split_S04.lean:12572:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Params_T08.lean:1671:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/BandRepOff_2.lean:1:import Fresh.BandCertDataExt
+LonelyRunnerFresh/Fresh/X24Split_S28.lean:9576:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Tranche.lean:47:with no tier-1 row) both conclude `Fresh.BandNoCarve.BandCertData5T`.  This file
+LonelyRunnerFresh/Fresh/X24Tranche.lean:52:      BandCertData5T gs ∨ BandSideWindowV gs,
+LonelyRunnerFresh/Fresh/X24Tranche.lean:176:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Tranche.lean:218:    Fresh.BandNoCarve.BandCertData5T g :=
+LonelyRunnerFresh/Fresh/X24Tranche.lean:229:    Fresh.BandNoCarve.BandCertData5T gs ∨ Fresh.BandNoCarve.BandSideWindowV gs := by
+LonelyRunnerFresh/Fresh/X24Tranche.lean:241:    Fresh.BandNoCarve.BandCertData5T gs ∨ Fresh.BandNoCarve.BandSideWindowV gs :=
+LonelyRunnerFresh/Fresh/X24Split_S29.lean:10724:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/BandRepOff_3.lean:1:import Fresh.BandCertDataExt
+LonelyRunnerFresh/Fresh/X24Split_S05.lean:11987:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Split_S13.lean:6181:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/ChainSplitCheck.lean:5:# `ChainBoxSoundPinned` from a two-window self-splitting checker (2026-11-22)
+LonelyRunnerFresh/Fresh/ChainSplitCheck.lean:10:`NoCarve`) or in `[9,15]` (the `W₁` window, the second disjunct of `ChainBoxSoundPinned` with
+LonelyRunnerFresh/Fresh/ChainSplitCheck.lean:99:/-- **`ChainBoxSoundPinned` from the per-box verdicts.** -/
+LonelyRunnerFresh/Fresh/ChainSplitCheck.lean:102:    ChainBoxSoundPinned := by
+LonelyRunnerFresh/Fresh/X24ParamsCore.lean:198:`BandCertData5T` — the hX24 slot's conclusion shape for every arrangement in the range
+LonelyRunnerFresh/Fresh/X24ParamsCore.lean:203:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Split_S33.lean:11507:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/M4SplitFinal.lean:972:# `M4BoxNoCarvePinned`, proved (2026-11-22)
+LonelyRunnerFresh/Fresh/M4SplitFinal.lean:992:/-- **`M4BoxNoCarvePinned` is proved.** -/
+LonelyRunnerFresh/Fresh/M4SplitFinal.lean:993:theorem m4BoxNoCarvePinned_proved : Fresh.FilterAssemblyPerBoxV2.M4BoxNoCarvePinned :=
+LonelyRunnerFresh/Fresh/LandingPath.lean:18:the owed `PathLonelyBound`).  Grades: [L].
+LonelyRunnerFresh/Fresh/X24Split_S25.lean:13186:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/BandWin4149Grand.lean:21:    BandCertData5T gs ∨ BandSideWindowV gs.
+LonelyRunnerFresh/Fresh/BandWin4149Grand.lean:39:plane leaves are landed in BandCertDataExt) and are counted honestly
+LonelyRunnerFresh/Fresh/BandWin4149Grand.lean:50:(grouped by the chunks) gives `BandCertData5T ∨ BandSideWindowV` --
+LonelyRunnerFresh/Fresh/BandWin4149Grand.lean:54:    Fresh.BandNoCarve.BandCertData5T g ∨ Fresh.BandNoCarve.BandSideWindowV g := by
+LonelyRunnerFresh/Fresh/X24Split_S09.lean:11633:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Params_T05.lean:1672:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/OneSidedGlue.lean:182:word demand is realized on `g`.  (Mirrors `Fresh.SpineSound.SpineTotalOneSided`, with the
+LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean:16:the per-box totality datum `SpineTotalPairwise n fam` is the box conclusion itself
+LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean:67:    Fresh.SpineSound.SpineTotalPairwise n fam ↔
+LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean:125:point.  For a two-sided box with a valid family this is `SpineTotalPairwise` by
+LonelyRunnerFresh/Fresh/X24Split_S14.lean:7595:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/BandComp.lean:2:import Fresh.BandCertDataExt
+LonelyRunnerFresh/Fresh/BandComp.lean:7:# The band composition skeleton: from landed band tranches to `BandCertData6`
+LonelyRunnerFresh/Fresh/BandComp.lean:10:`BandCertData6` of the terminal assembly `Fresh.BandAssembly6`.  Every branch of the
+LonelyRunnerFresh/Fresh/BandComp.lean:86:      BandCertData5T gs ∨ BandSideWindowV gs) →
+LonelyRunnerFresh/Fresh/BandComp.lean:90:      BandCertData5T gs ∨ BandSideWindowV gs) →
+LonelyRunnerFresh/Fresh/BandComp.lean:92:      BandCertData5T gs ∨ BandSideWindowV gs) →
+LonelyRunnerFresh/Fresh/BandComp.lean:93:  ∀ gs, BandRange gs → BandSorted gs → BandCertData5 gs ∨ BandSideWindowV gs
+LonelyRunnerFresh/Fresh/BandComp.lean:96:∀g strength (the standing `BandCertData6`; adds the sort slot and the two
+LonelyRunnerFresh/Fresh/BandComp.lean:100:bandCertData6_of_tranches : hR1 → hSort → hPinchPerm → hSwvPerm → (the same five slots) → BandCertData6
+LonelyRunnerFresh/Fresh/BandComp.lean:130:  `BandCertData5T gs ∨ BandSideWindowV gs`; the 96 carves land in `BandW1` = schema 5,
+LonelyRunnerFresh/Fresh/BandComp.lean:131:  which is in `BandCertData5T`).
+LonelyRunnerFresh/Fresh/BandComp.lean:141:  `leafBoxes3739_noCarve`), but `NoCarve` is NOT consumable by `BandCertData6`'s
+LonelyRunnerFresh/Fresh/BandComp.lean:172:/-- The position-free (transportable) part of `BandCertData5`: schemas 1, 2, 3 and 5.
+LonelyRunnerFresh/Fresh/BandComp.lean:177:def BandCertData5T (g : Fin 7 → ℝ) : Prop :=
+LonelyRunnerFresh/Fresh/BandComp.lean:180:/-- `BandCertData5T` is the transportable strengthening of `BandCertData5`. -/
+LonelyRunnerFresh/Fresh/BandComp.lean:181:theorem bandCertData5_of_certData5T {g : Fin 7 → ℝ} (h : BandCertData5T g) :
+LonelyRunnerFresh/Fresh/BandComp.lean:182:    BandCertData5 g := by
+LonelyRunnerFresh/Fresh/BandComp.lean:281:    (h : BandCertData5T (fun i => g (σ i))) : BandCertData5T g := by
+LonelyRunnerFresh/Fresh/BandComp.lean:621:`Fresh.BandCertDataExt.leaves3739_discharged`).  `NoCarve` is not consumable by
+LonelyRunnerFresh/Fresh/BandComp.lean:622:`BandCertData6`'s schema disjunction — the 15 certificates need lifting to named
+LonelyRunnerFresh/Fresh/BandComp.lean:645:      BandCertData5T gs ∨ BandSideWindowV gs)
+LonelyRunnerFresh/Fresh/BandComp.lean:649:      BandCertData5T gs ∨ BandSideWindowV gs)
+LonelyRunnerFresh/Fresh/BandComp.lean:651:      BandCertData5T gs ∨ BandSideWindowV gs) :
+LonelyRunnerFresh/Fresh/BandComp.lean:653:      BandCertData5 gs ∨ BandSideWindowV gs := by
+LonelyRunnerFresh/Fresh/BandComp.lean:681:/-! ## The composition at `BandCertData6` strength (the standing ∀g form) -/
+LonelyRunnerFresh/Fresh/BandComp.lean:683:/-- **The band composition at the standing `BandCertData6` strength**: the same five
+LonelyRunnerFresh/Fresh/BandComp.lean:705:      BandCertData5T gs ∨ BandSideWindowV gs)
+LonelyRunnerFresh/Fresh/BandComp.lean:709:      BandCertData5T gs ∨ BandSideWindowV gs)
+LonelyRunnerFresh/Fresh/BandComp.lean:711:      BandCertData5T gs ∨ BandSideWindowV gs) :
+LonelyRunnerFresh/Fresh/BandComp.lean:712:    BandCertData6 := by
+LonelyRunnerFresh/Fresh/BandComp.lean:745:/-- **The R=1 tranche's landed consumption, at `BandCertData6` strength**: the global
+LonelyRunnerFresh/Fresh/BandComp.lean:752:    (h : ∀ g : Fin 7 → ℝ, BandRange g → ∀ i, AvoidsZonesAtOne (g i)) : BandCertData6 :=
+LonelyRunnerFresh/Fresh/BandComp.lean:774:      BandCertData5T gs ∨ BandSideWindowV gs)
+LonelyRunnerFresh/Fresh/BandComp.lean:778:      BandCertData5T gs ∨ BandSideWindowV gs)
+LonelyRunnerFresh/Fresh/BandComp.lean:780:      BandCertData5T gs ∨ BandSideWindowV gs)
+LonelyRunnerFresh/Fresh/BandRepOff_4.lean:1:import Fresh.BandCertDataExt
+LonelyRunnerFresh/Fresh/X24Split_S02.lean:12844:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/BandCertDataExt.lean:7:The band data disjunction `Fresh.BandNoCarve.BandCertData` (fixed-R0, window-type,
+LonelyRunnerFresh/Fresh/BandCertDataExt.lean:10:item 3).  `BandCertData6` adds, per tuple, the alternative that `g` lies in the side
+LonelyRunnerFresh/Fresh/BandCertDataExt.lean:13:other no-carve schemas, giving `bandNoCarve6 : BandCertData6 → OutsideBelow17`.
+LonelyRunnerFresh/Fresh/BandCertDataExt.lean:47:/-- The per-tuple reading of the five-schema disjunction `BandCertData`. -/
+LonelyRunnerFresh/Fresh/BandCertDataExt.lean:49:def BandCertData5 (g : Fin 7 → ℝ) : Prop :=
+LonelyRunnerFresh/Fresh/BandCertDataExt.lean:64:def BandCertData6 : Prop :=
+LonelyRunnerFresh/Fresh/BandCertDataExt.lean:65:  ∀ g : Fin 7 → ℝ, BandRange g → BandCertData5 g ∨ BandSideWindowV g
+LonelyRunnerFresh/Fresh/BandCertDataExt.lean:67:/-- `BandCertData` is the five-schema part of `BandCertData6`. -/
+LonelyRunnerFresh/Fresh/BandCertDataExt.lean:68:theorem bandCertData6_of_bandData (h : BandCertData) : BandCertData6 :=
+LonelyRunnerFresh/Fresh/BandCertDataExt.lean:85:    (h : BandCertData5 g ∨ BandSideWindowV g) : BandClearPoint g := by
+LonelyRunnerFresh/Fresh/BandCertDataExt.lean:92:theorem outsideBelow17_of_bandData6 (hData : BandCertData6) : OutsideBelow17 := by
+LonelyRunnerFresh/Fresh/BandCertDataExt.lean:100:theorem bandNoCarve6 (hData : BandCertData6) :
+LonelyRunnerFresh/Fresh/BandWin2941Grand.lean:48:    BandCertData5T gs ∨ BandSideWindowV gs.
+LonelyRunnerFresh/Fresh/BandWin2941Grand.lean:60:plane leaves are landed in BandCertDataExt) and are counted honestly
+LonelyRunnerFresh/Fresh/BandWin2941Grand.lean:71:(grouped by the chunks) gives `BandCertData5T ∨ BandSideWindowV` --
+LonelyRunnerFresh/Fresh/BandWin2941Grand.lean:75:    Fresh.BandNoCarve.BandCertData5T g ∨ Fresh.BandNoCarve.BandSideWindowV g := by
+LonelyRunnerFresh/Fresh/FilterSkeleton.lean:37:The bridge to the shape filter (`FilterShapeBridge`, OWED): E802's completeness statement is
+LonelyRunnerFresh/Fresh/FilterSkeleton.lean:313:def FilterShapeBridge : Prop :=
+LonelyRunnerFresh/Fresh/FilterSkeleton.lean:352:def BoxSpineCover : Prop := AllArrangementsLabelled
+LonelyRunnerFresh/Fresh/FilterSkeleton.lean:354:#print axioms BoxSpineCover
+LonelyRunnerFresh/Fresh/BandAssembly6.lean:2:import Fresh.BandCertDataExt
+LonelyRunnerFresh/Fresh/BandAssembly6.lean:9:The covering premise of the terminal assembly is upgraded from `BandCertData` (five
+LonelyRunnerFresh/Fresh/BandAssembly6.lean:10:schemas) to `BandCertData6` (five schemas ∨ the sixth, side-window-vertex class).  The
+LonelyRunnerFresh/Fresh/BandAssembly6.lean:21:this file are `BandCertData6` (the tranche composition; the per-tranche theorems are
+LonelyRunnerFresh/Fresh/BandAssembly6.lean:23:`Fresh.BandCertDataExt`) and `TailBelow17` (the above-51 dispatch; the [49,51] strip is
+LonelyRunnerFresh/Fresh/BandAssembly6.lean:30:with the band premise at `BandCertData6`. -/
+LonelyRunnerFresh/Fresh/BandAssembly6.lean:32:    (hM4 : FilterAssemblyPerBoxV2.M4BoxNoCarvePinned)
+LonelyRunnerFresh/Fresh/BandAssembly6.lean:33:    (hChain : FilterAssemblyPerBoxV2.ChainBoxSoundPinned)
+LonelyRunnerFresh/Fresh/BandAssembly6.lean:34:    (hBand : BandCertData6) (hTail : FilterAssembly.TailBelow17) : LonelyRunnerEight :=
+LonelyRunnerFresh/Fresh/BandAssembly6.lean:39:direction; at six schemas no reduction to `BandCertData` is possible (the off-plane
+LonelyRunnerFresh/Fresh/BandAssembly6.lean:42:    (hBand : BandCertData6) (hTail : FilterAssembly.TailBelow17) : LonelyRunnerEight :=
+LonelyRunnerFresh/Fresh/X24Split_S18.lean:10737:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Split_S22.lean:11412:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Params_T02.lean:1672:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Split_S34.lean:11102:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/BandPinchData.lean:60:  `Fresh.BandNoCarve.BandCertData`'s hypothesis, not this file's.
+LonelyRunnerFresh/Fresh/PerWalkHdom.lean:55:comparison (the `Fresh.BandCertDataExt` per-instance pattern).  The enumeration
+LonelyRunnerFresh/Fresh/X24Split_S35.lean:8461:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Split_S23.lean:12861:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Params_T03.lean:1672:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Split_S19.lean:13892:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/SpineTotalData.lean:7:attempt for `Fresh.SpineSound`'s two hypothesis-carrying branches (`SpineTotalPairwise`,
+LonelyRunnerFresh/Fresh/SpineTotalData.lean:8:`SpineTotalOneSided`), box by box, from `experiments/n8/j2_cycle_v12.out` (5 two-sided boxes)
+LonelyRunnerFresh/Fresh/SpineTotalData.lean:36:  `Fresh.FrontierFamilyCap.FrontierCarveCap`'s docstring).  The three rule-22 fields for
+LonelyRunnerFresh/Fresh/SpineTotalData.lean:63:chain cap forced by the box interval alone, then `SpineTotalPairwise` holds trivially —
+LonelyRunnerFresh/Fresh/SpineTotalData.lean:73:    SpineTotalPairwise n fam := by
+LonelyRunnerFresh/Fresh/SpineTotalData.lean:80:box interval alone, `SpineTotalOneSided` holds — again without using the chain, carve or
+LonelyRunnerFresh/Fresh/SpineTotalData.lean:86:    SpineTotalOneSided n fam := by
+LonelyRunnerFresh/Fresh/SpineTotalData.lean:113:(the `d·d̄ ≤ 1` law).  So any `SpineTotalOneSided` instance proved from caps alone is a
+LonelyRunnerFresh/Fresh/SpineTotalData.lean:176:`SpineTotalOneSided` (`spineTotalOneSided_of_intervalForcedDemand`) always yields an empty
+LonelyRunnerFresh/Fresh/SpineTotalData.lean:194:`SpineTotalPairwise` (whose `EdgeRealized` conclusion needs both) is never
+LonelyRunnerFresh/Fresh/SpineTotalData.lean:594:`Fresh.FrontierFamilyCap.FrontierCarveCap`'s docstring).  With (a)+(b) per box, the
+LonelyRunnerFresh/Fresh/X24Grand.lean:15:theorem: an arrangement boxed at any covered row's cell faces carries `BandCertData5T`
+LonelyRunnerFresh/Fresh/X24Grand.lean:17:`BandCertData5T gs ∨ BandSideWindowV gs` takes this half via `.imp` and leaves the
+LonelyRunnerFresh/Fresh/X24Grand.lean:50:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/ChainSplitFinal.lean:11:# `ChainBoxSoundPinned`, proved (2026-11-22)
+LonelyRunnerFresh/Fresh/ChainSplitFinal.lean:26:/-- **`ChainBoxSoundPinned` is proved.** -/
+LonelyRunnerFresh/Fresh/ChainSplitFinal.lean:27:theorem chainBoxSoundPinned_proved : Fresh.FilterAssemblyPerBoxV2.ChainBoxSoundPinned := by
+LonelyRunnerFresh/Fresh/X24Split_S03.lean:14314:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Split_S15.lean:13250:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Split_S16.lean:11966:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Split_S36.lean:12238:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/WordCoverSide.lean:57:spine carries (`Fresh.SpineSound.SpineTotalOneSided`,
+LonelyRunnerFresh/Fresh/WordCoverSide.lean:229:argument recorded as missing in `Fresh.FrontierFamilyCap.FrontierCarveCap`'s docstring):
+LonelyRunnerFresh/Fresh/X24SplitPilot.lean:18:`BandCertData5T g`.  The grand split file is this architecture scaled to the
+LonelyRunnerFresh/Fresh/X24SplitPilot.lean:161:`BandCertData5T`. -/
+LonelyRunnerFresh/Fresh/X24SplitPilot.lean:164:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24SplitPilot.lean:366:`BandCertData5T`. -/
+LonelyRunnerFresh/Fresh/X24SplitPilot.lean:369:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Split_S20.lean:14568:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/FrontierCarveCapFalse.lean:5:# `FrontierCarveCap` is false: an explicit counterexample, native
+LonelyRunnerFresh/Fresh/FrontierCarveCapFalse.lean:7:Written 2026-11-06.  New file; nothing existing is edited.  `Fresh.FrontierFamilyCapV2.FrontierCarveCap`
+LonelyRunnerFresh/Fresh/FrontierCarveCapFalse.lean:20:namespace Fresh.FrontierCarveCapFalse
+LonelyRunnerFresh/Fresh/FrontierCarveCapFalse.lean:80:/-- **`FrontierCarveCap` is false.** -/
+LonelyRunnerFresh/Fresh/FrontierCarveCapFalse.lean:81:theorem not_frontierCarveCap : ¬ FrontierCarveCap := by
+LonelyRunnerFresh/Fresh/FrontierCarveCapFalse.lean:91:end Fresh.FrontierCarveCapFalse
+LonelyRunnerFresh/Fresh/ChainZoneFinal.lean:12:# `ChainBoxSoundPinned`, proved (2026-11-22)
+LonelyRunnerFresh/Fresh/ChainZoneFinal.lean:27:theorem chainBoxSoundPinned_proved : ChainBoxSoundPinned := by
+LonelyRunnerFresh/Fresh/X24Params_T01.lean:1672:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Split_S21.lean:14710:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/ResolutionReal.lean:18:Grades: [L].  Not claimed: a bound on the lap `n` (that is the owed `PathLonelyBound` / `WindowBound`).
+LonelyRunnerFresh/Fresh/BandWin2941Tranche.lean:11:to `BandCertData5T ∨ BandSideWindowV`.  This file wraps that disjunction as
+LonelyRunnerFresh/Fresh/BandWin2941Tranche.lean:16:      BandCertData5T gs ∨ BandSideWindowV gs,
+LonelyRunnerFresh/Fresh/BandWin2941Tranche.lean:51:    Fresh.BandNoCarve.BandCertData5T g ∨ Fresh.BandNoCarve.BandSideWindowV g :=
+LonelyRunnerFresh/Fresh/BandWin2941Tranche.lean:58:      Fresh.BandNoCarve.BandCertData5T g ∨ Fresh.BandNoCarve.BandSideWindowV g)
+LonelyRunnerFresh/Fresh/BandWin2941Tranche.lean:63:    Fresh.BandNoCarve.BandCertData5T gs ∨ Fresh.BandNoCarve.BandSideWindowV gs :=
+LonelyRunnerFresh/Fresh/BandWin2941Tranche.lean:72:    Fresh.BandNoCarve.BandCertData5T gs ∨ Fresh.BandNoCarve.BandSideWindowV gs :=
+LonelyRunnerFresh/Fresh/X24Split_S37.lean:9038:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/BandAssemblyReduced.lean:11:`Fresh.BandNoCarve.filterAssembly_of_bandData` takes four premises: `M4BoxNoCarvePinned`,
+LonelyRunnerFresh/Fresh/BandAssemblyReduced.lean:12:`ChainBoxSoundPinned`, `BandCertData`, `TailBelow17`.  The first is
+LonelyRunnerFresh/Fresh/BandAssemblyReduced.lean:15:What remains is `BandCertData` and `TailBelow17`.
+LonelyRunnerFresh/Fresh/BandAssemblyReduced.lean:23:theorem lonelyRunnerEight_of_band_tail (hBand : BandCertData) (hTail : TailBelow17) :
+LonelyRunnerFresh/Fresh/X24Split_S01.lean:6750:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Split_S17.lean:11502:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/M4ZoneFinal.lean:157:# `M4BoxNoCarvePinned`, proved (2026-11-22)
+LonelyRunnerFresh/Fresh/M4ZoneFinal.lean:180:theorem m4BoxNoCarvePinned_proved : M4BoxNoCarvePinned := by
+LonelyRunnerFresh/Fresh/X24Split_S30.lean:10398:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/TwoScale.lean:33:  proof that it is EXACTLY the existence of a lonely instant of `D` (an `↔`, so nothing is easier).  `CompatAll`
+LonelyRunnerFresh/Fresh/TwoScale.lean:485:def CompatAll : Prop :=
+LonelyRunnerFresh/Fresh/PathClassify.lean:13:The two owed statements of `PathLaws` are `SuccessorIsolation` and `PathLonelyBound` (the latter is cap-shaped, rule 7).
+LonelyRunnerFresh/Fresh/PathClassify.lean:18:  arrangements gives `isoSet = [0,1]`, hence `SuccessorIsolation` (every point of `[0,1]` has the neighbourhood
+LonelyRunnerFresh/Fresh/PathClassify.lean:20:* (2) `PathLonelyBound` against the conjecture.  `pathLonelyBound_iff_localBound` (a uniform bound is the same as a
+LonelyRunnerFresh/Fresh/PathClassify.lean:55:/-! ## (1) The conjecture gives the isolation set `[0,1]`, hence `SuccessorIsolation` -/
+LonelyRunnerFresh/Fresh/PathClassify.lean:65:/-- **`LonelyRunnerEight → SuccessorIsolation`** [L].  Precisely: for every path of arrangements on `[0,1]` and every
+LonelyRunnerFresh/Fresh/PathClassify.lean:69:    (hv : ∀ s ∈ Set.Icc (0 : ℝ) 1, IsArrangement (v s)) (k : Fin 8) : SuccessorIsolation v k := by
+LonelyRunnerFresh/Fresh/PathClassify.lean:78:`SuccessorIsolation` that the real-line induction uses. -/
+LonelyRunnerFresh/Fresh/PathClassify.lean:83:/-- `SuccessorIsolation` is strictly more than `RightIsolation` in form (two-sided neighbourhood) [L]. -/
+LonelyRunnerFresh/Fresh/PathClassify.lean:84:theorem successorIsolation_imp_right {v : ℝ → Fin 8 → ℝ} {k : Fin 8} (hS : SuccessorIsolation v k) :
+LonelyRunnerFresh/Fresh/PathClassify.lean:106:/-- `SuccessorIsolation` with `0 ∈ isoSet` gives only a start interval [L]: openness at `0`.  Nothing beyond the
+LonelyRunnerFresh/Fresh/PathClassify.lean:108:theorem successorIsolation_only_openness {v : ℝ → Fin 8 → ℝ} {k : Fin 8} (hS : SuccessorIsolation v k)
+LonelyRunnerFresh/Fresh/PathClassify.lean:129:    PathLonelyBound v k ↔ ∀ s₀ ∈ Set.Icc (0 : ℝ) 1, LocalBound v k s₀ := by
+LonelyRunnerFresh/Fresh/PathClassify.lean:341:    (hB : PathLonelyBound v k) : LeftClosed v k :=
+LonelyRunnerFresh/Fresh/PathClassify.lean:379:/-- The two owed statements together (the bound on every admissible grid-start path, and `SuccessorIsolation`) imply the
+LonelyRunnerFresh/Fresh/PathClassify.lean:383:    (hB : ∀ v : ℝ → Fin 8 → ℝ, AdmissiblePath v → IsGrid (v 0) → ∀ k, PathLonelyBound v k)
+LonelyRunnerFresh/Fresh/PathClassify.lean:384:    (hS : ∀ v : ℝ → Fin 8 → ℝ, AdmissiblePath v → IsGrid (v 0) → ∀ k, SuccessorIsolation v k) :
+LonelyRunnerFresh/Fresh/PathClassify.lean:395:def ConjectureGivesBound : Prop :=
+LonelyRunnerFresh/Fresh/PathClassify.lean:396:  LonelyRunnerEight → ∀ v : ℝ → Fin 8 → ℝ, AdmissiblePath v → IsGrid (v 0) → ∀ k, PathLonelyBound v k
+LonelyRunnerFresh/Fresh/X24Params_T06.lean:1672:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/BandNoCarve.lean:12:`BandCertData` is the covering obligation for the normalized tuples. The per-certificate
+LonelyRunnerFresh/Fresh/BandNoCarve.lean:99:def BandCertData : Prop :=
+LonelyRunnerFresh/Fresh/BandNoCarve.lean:281:/-- **The O3 composition**: band totality (`BandCertData`, [PROVISIONAL: covering]) plus
+LonelyRunnerFresh/Fresh/BandNoCarve.lean:288:theorem outsideBelow17_of_bandData (hData : BandCertData) : OutsideBelow17 := by
+LonelyRunnerFresh/Fresh/BandNoCarve.lean:292:  -- the band carries a certificate (`BandCertData`).  Claim it supports:
+LonelyRunnerFresh/Fresh/BandNoCarve.lean:303:theorem bandNoCarve (hData : BandCertData) :
+LonelyRunnerFresh/Fresh/BandNoCarve.lean:393:open way-zones at `R = 1`, the fixed-R₀ schema covers the band, so `BandCertData` holds.
+LonelyRunnerFresh/Fresh/BandNoCarve.lean:400:    BandCertData := by
+LonelyRunnerFresh/Fresh/BandNoCarve.lean:418:    (hM4 : FilterAssemblyPerBoxV2.M4BoxNoCarvePinned)
+LonelyRunnerFresh/Fresh/BandNoCarve.lean:419:    (hChain : FilterAssemblyPerBoxV2.ChainBoxSoundPinned)
+LonelyRunnerFresh/Fresh/BandNoCarve.lean:420:    (hBand : BandCertData) (hTail : TailBelow17) : LonelyRunnerEight :=
+LonelyRunnerFresh/Fresh/X24Split_S26.lean:10181:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/FrontierFamilyCapV2.lean:47:OWED: `FrontierCarveCap` — the classifier step (a carve with the end-pins forces the seam),
+LonelyRunnerFresh/Fresh/FrontierFamilyCapV2.lean:211:def FrontierCarveCap : Prop :=
+LonelyRunnerFresh/Fresh/SpineSound.lean:28:* OWED (named, data-side): `SpineTotalOneSided` / `SpineTotalPairwise` — the per-box
+LonelyRunnerFresh/Fresh/SpineSound.lean:167:def SpineTotalPairwise (n : Fin 7 → ℤ) (fam : Finset JoinEdge) : Prop :=
+LonelyRunnerFresh/Fresh/SpineSound.lean:179:def SpineTotalOneSided (n : Fin 7 → ℤ) (fam : Finset JoinEdge) : Prop :=
+LonelyRunnerFresh/Fresh/SpineSound.lean:192:    (_hrange : InRange17 n) (hfam : JoinFam n fam) (htotal : SpineTotalOneSided n fam)
+LonelyRunnerFresh/Fresh/SpineSound.lean:209:    (_hrange : InRange17 n) (hfam : JoinFam n fam) (htotal : SpineTotalPairwise n fam)
+LonelyRunnerFresh/Fresh/SpineSound.lean:287:theorem pairwise_box_12568 (htotal : SpineTotalPairwise
+LonelyRunnerFresh/Fresh/SpineSound.lean:301:theorem pairwise_box_134556_8 (htotal : SpineTotalPairwise
+LonelyRunnerFresh/Fresh/SpineSound.lean:315:theorem pairwise_box_134456_7 (htotal : SpineTotalPairwise
+LonelyRunnerFresh/Fresh/SpineSound.lean:329:theorem pairwise_box_134567_8 (htotal : SpineTotalPairwise
+LonelyRunnerFresh/Fresh/SpineSound.lean:343:theorem pairwise_box_123456_7 (htotal : SpineTotalPairwise
+LonelyRunnerFresh/Fresh/BandCompBoxes.lean:24:  (E918; `Fresh.BandCertDataExt.leaves3739_discharged`).  NOTE: that tranche concludes
+LonelyRunnerFresh/Fresh/BandCompBoxes.lean:25:  `Fresh.Certs.NoCarve`, which `BandCertData6`'s schema disjunction cannot consume (there
+LonelyRunnerFresh/Fresh/BandCompBoxes.lean:26:  is no theorem `NoCarve -> BandCertData5`, and none should exist -- the schemas are the
+LonelyRunnerFresh/Fresh/X24Split_S27.lean:9885:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Split_S10.lean:10370:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean:34:def M4BoxNoCarvePinned : Prop :=
+LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean:40:def ChainBoxSoundPinned : Prop :=
+LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean:45:theorem m4_pinned_of_unpinned (h : M4BoxNoCarve) : M4BoxNoCarvePinned :=
+LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean:50:theorem chain_pinned_of_unpinned (h : ChainBoxSound) : ChainBoxSoundPinned :=
+LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean:69:theorem allLandBelow17_perBoxPinned (hM4 : M4BoxNoCarvePinned) (hCh : ChainBoxSoundPinned)
+LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean:113:theorem filterAssemblyPerBoxPinned (hM4 : M4BoxNoCarvePinned) (hCh : ChainBoxSoundPinned)
+LonelyRunnerFresh/Fresh/X24Split_S06.lean:11710:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/X24Split_S11.lean:10588:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/BandRepOff_1.lean:1:import Fresh.BandCertDataExt
+LonelyRunnerFresh/Fresh/M4SplitAssembly.lean:6:# `M4BoxNoCarvePinned` from the self-splitting checker (2026-11-22)
+LonelyRunnerFresh/Fresh/M4SplitAssembly.lean:12:`check 64 1`.  `m4Pinned_of_checkT` proves `M4BoxNoCarvePinned` from `checkT` on every sorted
+LonelyRunnerFresh/Fresh/M4SplitAssembly.lean:92:/-- **OWED — the stall boxes.**  `M4BoxNoCarvePinned` restricted to the boxes of `stallBoxes`. -/
+LonelyRunnerFresh/Fresh/M4SplitAssembly.lean:119:/-- **`M4BoxNoCarvePinned` from the per-tuple verdicts.** -/
+LonelyRunnerFresh/Fresh/M4SplitAssembly.lean:123:    M4BoxNoCarvePinned := by
+LonelyRunnerFresh/Fresh/M4FixBankC3.lean:91:per-box emission can reach `M4BoxNoCarvePinned`.  This rung banks the inventory, the
+LonelyRunnerFresh/Fresh/M4FixBankC3.lean:465:`M4BoxNoCarvePinned`.  This is the honest terminal shape of this rung. -/
+LonelyRunnerFresh/Fresh/X24Split_S07.lean:10844:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/FrontierFamilyCap.lean:48:OWED: `FrontierCarveCap` — the classifier step (a carve with the end-pins forces the seam),
+LonelyRunnerFresh/Fresh/FrontierFamilyCap.lean:197:def FrontierCarveCap : Prop :=
+LonelyRunnerFresh/Fresh/MechDataBatch.lean:46:  `Fresh.SpineSound.SpineTotalOneSided`, stated once here; the 68 boxes have no banked
+LonelyRunnerFresh/Fresh/MechDataBatch.lean:191:`Fresh.SpineSound.SpineTotalOneSided` (the 68 one-sided boxes' banked per-box families are
+LonelyRunnerFresh/Fresh/MechDataBatch.lean:23523:    (htotal : SpineTotalPairwise (![1, 2, 3, 4, 5, 6, 7] : Fin 7 → ℤ) fam123456_7)
+LonelyRunnerFresh/Fresh/MechDataBatch.lean:23540:    (htotal : SpineTotalPairwise (![1, 2, 3, 4, 5, 6, 8] : Fin 7 → ℤ) fam12568)
+LonelyRunnerFresh/Fresh/MechDataBatch.lean:23557:    (htotal : SpineTotalPairwise (![1, 3, 4, 4, 5, 6, 7] : Fin 7 → ℤ) fam134456_7)
+LonelyRunnerFresh/Fresh/MechDataBatch.lean:23574:    (htotal : SpineTotalPairwise (![1, 3, 4, 5, 5, 6, 8] : Fin 7 → ℤ) fam134556_8)
+LonelyRunnerFresh/Fresh/MechDataBatch.lean:23591:    (htotal : SpineTotalPairwise (![1, 3, 4, 5, 6, 7, 8] : Fin 7 → ℤ) fam134567_8)
+LonelyRunnerFresh/Fresh/X24Params_T07.lean:1672:    Fresh.BandNoCarve.BandCertData5T g := by
+LonelyRunnerFresh/Fresh/TotalityLifts.lean:45:conclusion shape reduces to the pairwise totality OWED `SpineTotalPairwise` (`Fresh.SpineSound`).
+LonelyRunnerFresh/Fresh/TotalityLifts.lean:5411:totality OWED `SpineTotalPairwise` (`Fresh.SpineSound`) at that family. -/
+LonelyRunnerFresh/Fresh/TotalityLifts.lean:5413:    (htotal : SpineTotalPairwise (![1, 2, 3, 4, 5, 6, 8] : Fin 7 → ℤ) fam12568)
+LonelyRunnerFresh/Fresh/TotalityLifts.lean:5427:totality OWED `SpineTotalPairwise` (`Fresh.SpineSound`) at that family. -/
+LonelyRunnerFresh/Fresh/TotalityLifts.lean:5429:    (htotal : SpineTotalPairwise (![1, 3, 4, 5, 5, 6, 8] : Fin 7 → ℤ) fam134556_8)
+LonelyRunnerFresh/Fresh/TotalityLifts.lean:5443:totality OWED `SpineTotalPairwise` (`Fresh.SpineSound`) at that family. -/
+LonelyRunnerFresh/Fresh/TotalityLifts.lean:5445:    (htotal : SpineTotalPairwise (![1, 3, 4, 4, 5, 6, 7] : Fin 7 → ℤ) fam134456_7)
+LonelyRunnerFresh/Fresh/TotalityLifts.lean:5459:totality OWED `SpineTotalPairwise` (`Fresh.SpineSound`) at that family. -/
+LonelyRunnerFresh/Fresh/TotalityLifts.lean:5461:    (htotal : SpineTotalPairwise (![1, 3, 4, 5, 6, 7, 8] : Fin 7 → ℤ) fam134567_8)
+LonelyRunnerFresh/Fresh/TotalityLifts.lean:5475:totality OWED `SpineTotalPairwise` (`Fresh.SpineSound`) at that family. -/
+LonelyRunnerFresh/Fresh/TotalityLifts.lean:5477:    (htotal : SpineTotalPairwise (![1, 2, 3, 4, 5, 6, 7] : Fin 7 → ℤ) fam123456_7)
+LonelyRunnerFresh/Fresh/TotalityLifts.lean:5533:    (hrange : InRange17 n) (hfam : JoinFam n fam) (htotal : SpineTotalPairwise n fam)

@@ -1,0 +1,118 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V1.lean:23:10: error: Function expected at
+  Root1Domain
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  g
+
+Hint: The identifier `Root1Domain` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V1.lean:34:10: error: Function expected at
+  Root1Domain
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  g
+
+Hint: The identifier `Root1Domain` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V1.lean:45:42: error: Function expected at
+  Root1Domain
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  g
+
+Hint: The identifier `Root1Domain` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V1.lean:58:10: error: Function expected at
+  Root1Domain
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  g
+
+Hint: The identifier `Root1Domain` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V1.lean:85:10: error: Function expected at
+  Root1Domain
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  g
+
+Hint: The identifier `Root1Domain` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V1.lean:85:31: error: Function expected at
+  ReachesX
+but this term has type
+  ?m.2
+
+Note: Expected a function because this term is being applied to the argument
+  g
+
+Hint: The identifier `ReachesX` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V1.lean:95:15: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.953 = ?m.953
+but is expected to have type
+  (fun i => i) ⟨1, ⋯⟩ = 4
+in the application
+  hi4 rfl
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V1.lean:110:10: error: Function expected at
+  Root1Domain
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  g
+
+Hint: The identifier `Root1Domain` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V1.lean:110:31: error: Function expected at
+  ReachesX
+but this term has type
+  ?m.2
+
+Note: Expected a function because this term is being applied to the argument
+  g
+
+Hint: The identifier `ReachesX` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V1.lean:114:48: error: unsolved goals
+x✝¹ : Sort u_1
+Root1Domain : x✝¹
+x✝ : Sort u_2
+ReachesX : x✝
+g : Fin 7 → ℝ
+hp : sorry
+hR : sorry
+hEntry : YEntry g
+h2Y : 17 * g 2 ≤ 7 * g 5
+h8 : 63 * g 5 < 17 * g 6
+h4U : 65 * g 4 ≤ 15 * g 6
+hslow1 : 7 * g 6 < 65 * g 1
+⊢ step (readings g) (9 / g 1 / 8) = 9 / g 1 / 8 ∨ IsMove (readings g) (9 / g 1 / 8) (17 / g 4 / 8)
+'N8Review.Root1USlowLandingRollingDec3V1.slow_landing_x5_clear' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1USlowLandingRollingDec3V1.slow_landing_x6_clear' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1USlowLandingRollingDec3V1.V1_x2_clear' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1USlowLandingRollingDec3V1.slow_landing_x4_clear_or_phase' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1USlowLandingRollingDec3V1.V1_clear_except_x4' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1USlowLandingRollingDec3V1.V1_actual_fixed_or_x4_move' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

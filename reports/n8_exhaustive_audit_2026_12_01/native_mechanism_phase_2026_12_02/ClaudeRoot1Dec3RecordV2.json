@@ -1,0 +1,38 @@
+{
+  "rules": [1, 13, 15, 16, 18, 22],
+  "supersedes": "ClaudeRoot1Dec3RecordV1.json (preserved)",
+  "report": "ClaudeRoot1Dec3ReportV3.md (V1, V2 preserved)",
+  "status": "[L] per root isolated checks; root owns common import, hash verification, CURRENT_STATE",
+  "lean": {
+    "ClaudeRoot1Dec3HandoverV1": {
+      "check_record": "ClaudeRoot1Dec3HandoverV1.check_v1.json",
+      "exit_code": 0,
+      "source_sha256": "d04712397177f30014471435a02560d3fe54e0880011e292ce59737f23effaad",
+      "declarations": 46,
+      "axioms": "all propext, Classical.choice, Quot.sound"
+    },
+    "ClaudeRoot1Dec3ResidualStepV1": {
+      "check_record": "ClaudeRoot1Dec3ResidualStepV1.check_v1.json",
+      "exit_code": 0,
+      "source_sha256": "ce1e2ec5fee9ca183bba692ba6f22d29c10a1b720052ba35d3d70b9cf36c5626",
+      "declarations": 4,
+      "axioms": "all propext, Classical.choice, Quot.sound"
+    }
+  },
+  "box_check": {
+    "record": "ClaudeRoot1Dec3BoxCheckRootRecordV1.json",
+    "result": "root executed, exit 0, ALL PASS",
+    "total_checks": 116,
+    "by_domain": {"BoxE": 19, "BoxAX": 21, "BoxAGX": 23, "BoxXY": 37, "Root1Domain": 16},
+    "correction": "earlier 105 in ReportV2/RecordV1 was a hand-recount error"
+  },
+  "main_result": "root1_cascade_fixes : Root1Domain g -> (ReachesX g -> XClear g) -> CascadeFixes (readings g) (1/8); conditional family on the whole Root1Domain; actual native steps; generic paid tools reused; no exists_fixed_of_lonely",
+  "guard_failure_wording": {
+    "A": "failure of 9g3<=7g4 gives 7 < 9g3/g4 <= 9; value 9 only at g3=g4=5 and is clear; active only for strict g3<g4",
+    "G": "failure of 41g3<=7g6 gives 7 < 41g3/g6 < 9"
+  },
+  "mechanism": "first-lap exit of latest-opening blocked reader; setter ladder x5 (E) -> x4 (A) -> x3 (X); BoxXY rung x5 lap 2 (Y=17/g5)",
+  "previously_paid": "V4 guarded family remains paid; new route reaches it by actual word without counting bridge",
+  "not_understood": "ReachesX and not XClear outside BoxXY, including later g1/g2 interactions at Y",
+  "not_claimed": ["whole-Root1 closure", "saved residual cell membership/coverage/counts without exact join", "population, isolation-failure or proof-gap counts", "other roots"]
+}

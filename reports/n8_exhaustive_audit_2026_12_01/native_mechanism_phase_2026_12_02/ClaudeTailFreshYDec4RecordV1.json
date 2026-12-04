@@ -1,0 +1,26 @@
+{
+  "record": "ClaudeTailFreshYDec4RecordV1",
+  "task": "RW1-FRESH-Y-HIGH",
+  "item": 1,
+  "date": "2026-12-04",
+  "report": "ClaudeTailFreshYDec4ReportV1.md",
+  "grade": "DRAFT [PROVISIONAL — rules-auditor unavailable] (not compiled, not accepted)",
+  "status": "FINAL (frozen; later edits as new versions)",
+  "word": "K -f-> L -c-> M (c own opening) -b-> N (b own opening) -y-> P; y clear at M, active and selected at N",
+  "classification": {
+    "high_facet": "b < 3y (contains y >= b): b,c,f,x,y,1 clear at P, 1/8<P<7/8, lonely or selector outside {1,b,c,f,x,y}",
+    "low_face": "3y <= b: entry feature only (y(N-M)<1/12, k-1/8-1/12 < yM <= k-1/8); mechanism different; outcome at P NOT UNDERSTOOD; explicit separate native face"
+  },
+  "local_bounds_derived": ["f>15/7", "c>45/7", "K<151/228", "L-K<7/60", "M-L<7/180", "N-M<1/76", "P-N<3/76 (b<3y), <1/76 (y>=b)", "P<0.8705<7/8"],
+  "modules": [
+    {"file": "ClaudeTailFreshYDec4CoreV1.lean", "namespace": "N8Review.ClaudeTailFreshYDec4CoreV1",
+     "imports": ["TailKFreshReaderRollingDec3V8"],
+     "declarations": ["opening_gap (private)", "own_phase (private)", "ratio_travel (private)", "gap_time (private)", "clear_after_phase (private)", "one_clear (private)", "step_or_lonely (private)", "resolve_six (private)", "chain_bounds (private)", "fresh_y_three_facet", "fresh_y_ge_b_facet", "entry_shape (private)", "fresh_low_entry"]},
+    {"file": "ClaudeTailFreshYDec4JoinV1.lean", "namespace": "N8Review.ClaudeTailFreshYDec4JoinV1",
+     "imports": ["ClaudeTailFreshYDec4CoreV1", "ClaudeTailKFReturnDec4JoinV2", "TailReturningBRollingDec3EntryV5", "TailFreshAtEGapRatioDec3V3", "TailKFreshReaderRollingDec3V4"],
+     "declarations": ["actual_prefix_fresh_y_three_join"]}
+  ],
+  "tail_state": "NoFirstClear only as a chosen conditional hypothesis of the join",
+  "complement": ["low face 3y<=b (not understood beyond entry)", "continuation after the seventh selector at P", "outsider continuations at L/M (CoreV2)", "H1 faces; ZCode; Band Parent2", "reachability not proved", "other domains / global physical n=8"],
+  "owed": ["root serial compile CoreV1 then JoinV1", "rules-auditor gate (unavailable 2026-12-04: no agent tool in this worker)", "independent maths/frame review"]
+}

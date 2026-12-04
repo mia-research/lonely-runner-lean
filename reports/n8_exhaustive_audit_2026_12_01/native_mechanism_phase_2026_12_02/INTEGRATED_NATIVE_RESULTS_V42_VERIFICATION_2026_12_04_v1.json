@@ -1,0 +1,106 @@
+{
+ "record": "INTEGRATED_NATIVE_RESULTS_V42_VERIFICATION_v1",
+ "created_utc": "2026-12-04T01:19:44Z",
+ "controller": "zcode_root",
+ "common_import": "IntegratedNativeResultsV42",
+ "imports": "IntegratedNativeResultsV41 plus the six modules below",
+ "check": {
+  "exit_code": 0,
+  "elapsed_seconds": 31.9,
+  "axiom_prints": 21,
+  "axioms_within_standard": true,
+  "source_sha256": "645a6c439bf4b8573001b8e15c8f51c581081daab5f34ef289499658b46a5a0a",
+  "check_record_sha256": "3e6ccefb665eac6a659ee14e35212d3583cd0f4ba29bd7a888ee642f624364df",
+  "runner_record": "ZCODE_ROOT_CHECK_COMMON42_w1.json"
+ },
+ "modules": [
+  {
+   "module": "TailFSelectedPremiseDischargeDec4V5",
+   "source_sha256": "71c65cccac0a876fc8dd2cc137179a1f10f70d7df80ce01986c97e97e54c0843",
+   "check_exit": 0,
+   "check_source_matches_disk": true,
+   "axiom_prints": 3,
+   "axioms_within_standard": true,
+   "check_record_sha256": "e9506e6e42e62b1287112eb8aac543098ef46f9ee798e5dcbbf5eb9a3b1cf9df",
+   "review_file": "ZCodeReviewFSelectedGuards2026_12_04_v1.md",
+   "review_verdict_first_line": "APPROVE-EXACT-SCOPE",
+   "review_sha256": "a2e888ca28f1bac1ba2a72117677847fefebb8bd7144a9844492553798d8620b"
+  },
+  {
+   "module": "TailFSelectedRecaptureAdapterDec4V3",
+   "source_sha256": "ac79167b5168563bec8dbe8129e12c720019d7224016f1851d6517130f5da148",
+   "check_exit": 0,
+   "check_source_matches_disk": true,
+   "axiom_prints": 3,
+   "axioms_within_standard": true,
+   "check_record_sha256": "b81bc060ce7a60ce0834e1183c07b0fd47ab44ae6aa39ffddaa25b9eabba888d",
+   "review_file": "ZCodeReviewFSelectedGuards2026_12_04_v1.md",
+   "review_verdict_first_line": "APPROVE-EXACT-SCOPE",
+   "review_sha256": "a2e888ca28f1bac1ba2a72117677847fefebb8bd7144a9844492553798d8620b"
+  },
+  {
+   "module": "TailFSelectedFreshFAfterCAdapterDec4V3",
+   "source_sha256": "8850a8eae089560e8623ba36fef050bdf7f5b9e73b6908302cd557079918cf79",
+   "check_exit": 0,
+   "check_source_matches_disk": true,
+   "axiom_prints": 1,
+   "axioms_within_standard": true,
+   "check_record_sha256": "0ba08f9d8b42dcc8f386d54c61293c915d07e5cd32eaf3a3492c445018cae3be",
+   "review_file": "ZCodeReviewFSelectedGuards2026_12_04_v1.md",
+   "review_verdict_first_line": "APPROVE-EXACT-SCOPE",
+   "review_sha256": "a2e888ca28f1bac1ba2a72117677847fefebb8bd7144a9844492553798d8620b"
+  },
+  {
+   "module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+   "source_sha256": "1eba28f46064fc772e81e8ae3cee5baf2aad192e848d9cde67f04dc3eaaff12f",
+   "check_exit": 0,
+   "check_source_matches_disk": true,
+   "axiom_prints": 20,
+   "axioms_within_standard": true,
+   "check_record_sha256": "0c9c5ce8757446fe664a4cdf35d266b18e1d805c72ec736b5a440506040d0f6b",
+   "review_file": "ZCodeReviewAfterXFastReturn2026_12_04_v1.md",
+   "review_verdict_first_line": "APPROVE-EXACT-SCOPE",
+   "review_sha256": "f375bea1b4699c5d3fc8c3e773ae4832ae25734188c605c8eb99fbb859ce569e"
+  },
+  {
+   "module": "ClaudeTailAfterXFastReturnDec4JoinV1",
+   "source_sha256": "b842474c96b96adc3c2e188196edb11478eeee1b92e53eb7bc4970f4848165c3",
+   "check_exit": 0,
+   "check_source_matches_disk": true,
+   "axiom_prints": 1,
+   "axioms_within_standard": true,
+   "check_record_sha256": "7b9ead1c156219e0643f3f93955b60c41c5ce0fdacdb2688fb39439442e6cb60",
+   "review_file": "ZCodeReviewAfterXFastReturn2026_12_04_v1.md",
+   "review_verdict_first_line": "APPROVE-EXACT-SCOPE",
+   "review_sha256": "f375bea1b4699c5d3fc8c3e773ae4832ae25734188c605c8eb99fbb859ce569e"
+  },
+  {
+   "module": "Root50BSelectorDec4V6",
+   "source_sha256": "b42b913ce64a6295eaf869c01f8960ac0f26f74e21ceb735e838bdb2710dee9c",
+   "check_exit": 0,
+   "check_source_matches_disk": true,
+   "axiom_prints": 4,
+   "axioms_within_standard": true,
+   "check_record_sha256": "3633cbaa57c7c82c9f0b2ac76c94a5c7c45919ee17e99322ecbc69dd2694560f",
+   "review_file": "ZCodeReviewRoot50BSelectorV6_2026_12_04_v1.md",
+   "review_verdict_first_line": "APPROVE-EXACT-SCOPE",
+   "review_sha256": "84c09a8221ead7ac639bd43fd07ade478a5db784ca5cdc82307227a9558b5ed1"
+  }
+ ],
+ "in_closure_as_dependency_only": {
+  "modules": [
+   "ClaudeTailNativeRecaptureMapDec4CoreV1",
+   "ClaudeTailNativeRecaptureMapDec4JoinV1"
+  ],
+  "reason": "the AfterX join imports them; their own independent review is pending; none of their theorems is listed in V42"
+ },
+ "review_notes_carried": {
+  "TailFSelectedPremiseDischargeDec4V5": [
+   "MINOR F1: hmTB : IsMove ds (1/8) B is a supplied premise never used (linter warning in the check log); threaded unused through the fresh-f consumer",
+   "MINOR F2: private first_b_return_ratio takes hcmem : c\u2208ds and never uses it"
+  ],
+  "disposition": "both confirmed by root against the sources and check logs; not unsound; removal is a statement change for a later version, not for this integration"
+ },
+ "scope": "Coexistence of scoped results at their recorded premises: local conditional statements about actual moves. Not an unconditional universal assembly. G1 and G2 remain open.",
+ "credit_rule_applied": "each module: root serial check exit 0 with standard axioms; independent review APPROVE-EXACT-SCOPE bound to the source hash; checked common import"
+}

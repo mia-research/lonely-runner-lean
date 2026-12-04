@@ -1,0 +1,15 @@
+'N8Review.Root1Slow12RollingDec3V1.root1_cascade_fixes_of_Uface' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1Slow12RollingDec3V1.cell2_cascade_fixes_of_Uface' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1Slow12RollingDec3V1.cell3_cascade_fixes_of_Uface' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1Slow12RollingDec3V1.cell5_cascade_fixes_of_Uface' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFreshOutsiderRollingDec3EntryV4.actual_bcf_history_b_return_forces_late_x' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

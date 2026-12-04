@@ -1,0 +1,20 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V5.lean:99:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V5.lean:99:95: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'N8Review.Root1USlowLandingRollingDec3V5.slow_landing_x5_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1USlowLandingRollingDec3V5.slow_landing_x6_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1USlowLandingRollingDec3V5.V1_x2_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1USlowLandingRollingDec3V5.slow_landing_x4_clear_or_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1USlowLandingRollingDec3V5.V1_clear_except_x4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1USlowLandingRollingDec3V5.V1_actual_fixed_or_x4_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

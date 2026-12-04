@@ -1,0 +1,9 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3JoinV6.lean:57:14: warning: unused variable `hcK`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3JoinV6.lean:57:32: warning: unused variable `hfK`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.TailKFreshReaderRollingDec3JoinV6.actual_prefix_fresh_pair_K_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

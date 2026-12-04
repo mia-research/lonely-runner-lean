@@ -1,0 +1,56 @@
+Fresh/ThreeBlockNativePhysical.lean:19:103: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockNativePhysical.lean:24:96: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockNativePhysical.lean:58:96: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockNativePhysical.lean:63:103: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockNativePhysical.lean:29:94: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/ThreeBlockNativePhysical.lean:34:94: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/ThreeBlockNativePhysical.lean:39:94: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/ThreeBlockNativePhysical.lean:44:96: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/ThreeBlockNativePhysical.lean:49:96: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/ThreeBlockNativePhysical.lean:68:94: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/ThreeBlockNativePhysical.lean:73:94: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/ThreeBlockNativePhysical.lean:78:94: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/ThreeBlockNativePhysical.lean:83:96: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/ThreeBlockNativePhysical.lean:88:96: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/ThreeBlockNativePhysical.lean:19:103: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNativePhysical.lean:24:96: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNativePhysical.lean:58:96: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNativePhysical.lean:63:103: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.ThreeBlockNativePhysical.left_disparity_eq' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreeBlockNativePhysical.physical_native_opposite_pair_bypass' depends on axioms: [propext, choice, Quot.sound]

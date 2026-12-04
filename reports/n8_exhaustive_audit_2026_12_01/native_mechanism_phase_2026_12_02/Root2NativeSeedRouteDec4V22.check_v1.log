@@ -1,0 +1,32 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V22.lean:51:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V22.lean:115:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V22.lean:134:5: warning: unused variable `hx3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V22.lean:134:27: warning: unused variable `h5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.Root2NativeSeedRouteDec4V22.A_top_clear_if_not_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V22.A3_clear_if_not_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V22.A_clear_except_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V22.A3_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V22.A3_actual_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V22.A_all_clear_if_no_active' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V22.T_direct_clear_except_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V22.Wdirect_clear_if_not_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V22.directX5_W_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V22.T_direct_actual_step_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,20 @@
+{
+  "scope": "Exact index source/face/completeness and Lean artifact integrity; not saved-domain coverage or universal cascade applicability.",
+  "positive_refs_verified": 217669,
+  "all_parents": 75897,
+  "positive_index_independent_enumeration_matches": true,
+  "modules": {
+    "Band2529ExactSplitV1": {
+      "source_sha256": "dfa2c426ad2a534c23eaca891ff07ff0b38109483ea5f190f9347557c3030703",
+      "output_sha256": "167820c695f09f8d224661c28d51702ec58bcf06398502ae3960dd8092b28649",
+      "theorems": 6,
+      "axioms": "standard three only"
+    },
+    "Band2529SplitDomainV1": {
+      "source_sha256": "0006dc38670cc182a0651e735d72d65fddc860a7176d42c177e775d53b4c5b64",
+      "output_sha256": "5692d025179e4bad157093c40ee493f4b088787951e9c0ed76d6412b3257e39a",
+      "theorems": 3,
+      "axioms": "standard three only"
+    }
+  }
+}

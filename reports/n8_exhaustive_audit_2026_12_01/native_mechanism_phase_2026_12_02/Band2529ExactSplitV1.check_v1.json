@@ -1,0 +1,38 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 41.21824433398433,
+  "source_sha256": "dfa2c426ad2a534c23eaca891ff07ff0b38109483ea5f190f9347557c3030703",
+  "output_sha256": "167820c695f09f8d224661c28d51702ec58bcf06398502ae3960dd8092b28649",
+  "log_sha256": "d09722c50052a2187171dd517f483201e37494af74a4fd7a64cdce0a232da79e",
+  "axiom_rows": [
+    [
+      "N8Review.Band2529ExactSplit.child_subset_parent",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Band2529ExactSplit.parent_has_child",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Band2529ExactSplit.exact_partition",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Band2529ExactSplit.node_division_form",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Band2529ExactSplit.old_selected_union",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Band2529ExactSplit.reset_omitted_slab",
+      "propext, Classical.choice, Quot.sound"
+    ]
+  ],
+  "canonical_dependencies": {},
+  "report_dependencies": {},
+  "compiler_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+  "canonical_manifest_unchanged": true,
+  "trust_boundary": "Checked local sources/output hashes; external pinned package/toolchain artifacts trusted."
+}

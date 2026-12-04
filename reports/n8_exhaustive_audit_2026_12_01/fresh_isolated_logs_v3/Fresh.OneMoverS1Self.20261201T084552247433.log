@@ -1,0 +1,6 @@
+'Fresh.OneMover.thm8' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.exists_nat_clear' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.s1_self' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.s1' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.oneMover_isArrangement' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.s1_all' depends on axioms: [propext, choice, Quot.sound]

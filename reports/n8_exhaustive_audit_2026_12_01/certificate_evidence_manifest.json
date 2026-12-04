@@ -1,0 +1,114 @@
+{
+  "created_utc": "2026-12-01T06:40:54.616970+00:00",
+  "files": [
+    {
+      "path": "experiments/n8/bandwin_2529_split_v1.py",
+      "sha256": "6b6c9aad82e269afe921a37862a38ef13e3b9627a2d2c5b37117be0874593160",
+      "bytes": 9131,
+      "mtime_ns": 1795929449792612739
+    },
+    {
+      "path": "experiments/n8/bandwin_2529_certify_v1.py",
+      "sha256": "f6e47c97bf08bcf99d0311ecd074c0d7e21bb856504045fa6d521073b67f89c2",
+      "bytes": 11310,
+      "mtime_ns": 1795928010146897104
+    },
+    {
+      "path": "experiments/n8/bandwin_2529_resister_emit_v1.py",
+      "sha256": "96ca2acc39df56c752588d27c1f17c6dd612276edae39a597f0f3a4d501dcaed",
+      "bytes": 12429,
+      "mtime_ns": 1795938014752206567
+    },
+    {
+      "path": "experiments/n8/ap_path_v2.py",
+      "sha256": "001378b1aa771eed5ffe8b431cbcc238b49ed853187e3bd89c0a893f0577ef84",
+      "bytes": 7557,
+      "mtime_ns": 1795663468014534777
+    },
+    {
+      "path": "experiments/n8/move_types_cells_v7.py",
+      "sha256": "e7126a653047cf20a6383f40c14265043dd880b1ebd9d963c0c395b85a1955ef",
+      "bytes": 9567,
+      "mtime_ns": 1796083700523586991
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/CarveExclusionCerts.lean",
+      "sha256": "7fc04a6be4063599ea918794002d43487e5de43925b5fed5e5a83bc136298e41",
+      "bytes": 29458,
+      "mtime_ns": 1794058020101870018
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/BandWindow1723Data.lean",
+      "sha256": "ccd74c57c32b9170580090e92918b6e9d2ab2d0ca314ddd6845410f965ea25ba",
+      "bytes": 5727,
+      "mtime_ns": 1795878575822652568
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/BandWin2529RGrand.lean",
+      "sha256": "59fa7c3dbaa7b72f829d56faf6a77c8caed6adb0a4d00c02ad3680d4f53e3de0",
+      "bytes": 8935149,
+      "mtime_ns": 1795938241601536668
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/ZoneCover.lean",
+      "sha256": "24a767814bf9f629bd3e960d2b99a00b14a833945eee6942916c4625ac240ab7",
+      "bytes": 11545,
+      "mtime_ns": 1795341268394258811
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/M4ZoneAssembly.lean",
+      "sha256": "f77149db2d8939a1777c92287818241375db0147b5dcd05987f0f87980fccc57",
+      "bytes": 12954,
+      "mtime_ns": 1795341492293329713
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/M4ZoneFinal.lean",
+      "sha256": "57c02260c8f22fd471c6e4323dd40d2f7a013ecf734e532cb79b60ab84f94fcd",
+      "bytes": 9741,
+      "mtime_ns": 1795355841309831095
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/ChainZoneFinal.lean",
+      "sha256": "7557d028e7f48e2b8fd08e375712c44ba751fac0eb14c301419fffa3429c888c",
+      "bytes": 3588,
+      "mtime_ns": 1795342379667392986
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/M4CertRung2_1_1_3_4_6_7_8.lean",
+      "sha256": "63a967501536d6f78e4c719e7a3298e0d7c7eb733390377abd561f188e039d19",
+      "bytes": 877029,
+      "mtime_ns": 1795240321045017343
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/TailWidthCertCode.lean",
+      "sha256": "6cb924435d46e777a2fae6ec5db47e9c9767598fdaf8d16fa36e6659e1f2f22f",
+      "bytes": 4804,
+      "mtime_ns": 1795873049415524762
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/TailWidthCert.lean",
+      "sha256": "1a03e19c4a68aafb942190563be903b345e1d19a3ebf58966e1b430e03e2c09b",
+      "bytes": 13183,
+      "mtime_ns": 1795886875408151016
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/TailStrip49Cover.lean",
+      "sha256": "48fea4f61058436463d2e9b086649fcbd7afa1507db90c4b39391ac11dd45d8f",
+      "bytes": 27678,
+      "mtime_ns": 1795333193515250040
+    },
+    {
+      "path": "LonelyRunnerFresh/check.sh",
+      "sha256": "ce38607c06cc7a2680300d44ed5de7d4cecbe2ec902a6c59acd988d60ab82c9d",
+      "bytes": 2701,
+      "mtime_ns": 1791347122529095595
+    },
+    {
+      "path": "experiments/n8/tail_kernel_v1/master_v1.sh",
+      "sha256": "4fe7513d8f71f200c318f18644c4c743f8f93254596847f993353028bdea2f0f",
+      "bytes": 1572,
+      "mtime_ns": 1795881278394338673
+    }
+  ],
+  "end_read_hash_drift": []
+}

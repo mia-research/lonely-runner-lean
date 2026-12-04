@@ -1,0 +1,210 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:42:2: error: unsolved goals
+case refine_4
+g : Fin 7 → ℝ
+left✝⁷ : g 0 = 1
+left✝⁶ : 2 ≤ g 1
+left✝⁵ : g 1 ≤ 3
+left✝⁴ : 2 ≤ g 2
+left✝³ : g 2 ≤ 3
+left✝² : 4 ≤ g 3
+left✝¹ : g 3 ≤ 5
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+left✝ : g 1 ≤ g 2
+right✝ : g 2 ≤ g 3
+⊢ 2 ≤ ![1, 2, 2, 3, g 4, g 5, g 6] 2
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:43:2: error: unsolved goals
+case refine_5
+g : Fin 7 → ℝ
+left✝⁷ : g 0 = 1
+left✝⁶ : 2 ≤ g 1
+left✝⁵ : g 1 ≤ 3
+left✝⁴ : 2 ≤ g 2
+left✝³ : g 2 ≤ 3
+left✝² : 4 ≤ g 3
+left✝¹ : g 3 ≤ 5
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+left✝ : g 1 ≤ g 2
+right✝ : g 2 ≤ g 3
+⊢ ![1, 2, 2, 3, g 4, g 5, g 6] 2 ≤ 3
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:44:2: error: unsolved goals
+case refine_6
+g : Fin 7 → ℝ
+left✝⁷ : g 0 = 1
+left✝⁶ : 2 ≤ g 1
+left✝⁵ : g 1 ≤ 3
+left✝⁴ : 2 ≤ g 2
+left✝³ : g 2 ≤ 3
+left✝² : 4 ≤ g 3
+left✝¹ : g 3 ≤ 5
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+left✝ : g 1 ≤ g 2
+right✝ : g 2 ≤ g 3
+⊢ 3 ≤ ![1, 2, 2, 3, g 4, g 5, g 6] 3
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:45:2: error: unsolved goals
+case refine_7
+g : Fin 7 → ℝ
+left✝⁷ : g 0 = 1
+left✝⁶ : 2 ≤ g 1
+left✝⁵ : g 1 ≤ 3
+left✝⁴ : 2 ≤ g 2
+left✝³ : g 2 ≤ 3
+left✝² : 4 ≤ g 3
+left✝¹ : g 3 ≤ 5
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+left✝ : g 1 ≤ g 2
+right✝ : g 2 ≤ g 3
+⊢ ![1, 2, 2, 3, g 4, g 5, g 6] 3 ≤ 4
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:46:2: error: unsolved goals
+case refine_8
+g : Fin 7 → ℝ
+left✝⁷ : g 0 = 1
+left✝⁶ : 2 ≤ g 1
+left✝⁵ : g 1 ≤ 3
+left✝⁴ : 2 ≤ g 2
+left✝³ : g 2 ≤ 3
+left✝² : 4 ≤ g 3
+left✝¹ : g 3 ≤ 5
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+left✝ : g 1 ≤ g 2
+right✝ : g 2 ≤ g 3
+⊢ 2 ≤ ![1, 2, 2, 3, g 4, g 5, g 6] 2
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:78:26: warning: unused variable `hG`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.Root1EndpointSlowTransfer.slow_coordinate_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1EndpointSlowTransfer.clear_of_product_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1EndpointSlowTransfer.endpoint_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1EndpointSlowTransfer.slow_clear_at_fast_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:159:55: error(lean.unknownIdentifier): Unknown identifier `hp`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:162:30: error(lean.unknownIdentifier): Unknown identifier `hp`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:164:43: error(lean.unknownIdentifier): Unknown identifier `hp`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:170:25: error(lean.unknownIdentifier): Unknown identifier `hp`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:171:56: error(lean.unknownIdentifier): Unknown identifier `hp`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:189:4: error: unsolved goals
+case «1»
+g : Fin 7 → ℝ
+hp : Root1Domain g
+hA : 9 * g 3 ≤ 7 * g 4
+hG : 41 * g 3 ≤ 7 * g 6
+R : ℝ
+hTag : FastEndpoint (reference g) R
+hStep : step (readings (reference g)) (R / 8) = R / 8
+hRlo : 1 ≤ R
+hRhi : R ≤ 7 / 4
+d : ℝ
+hd : d ∈ readings (reference g)
+h0 : reference g 0 = 1
+h1l : 2 ≤ reference g 1
+h1u : reference g 1 ≤ 3
+h2l : 2 ≤ reference g 2
+h2u : reference g 2 ≤ 3
+h3l : 3 ≤ reference g 3
+h3u : reference g 3 ≤ 4
+h4l : 5 ≤ reference g 4
+h4u : reference g 4 ≤ 6
+h5l : 7 ≤ reference g 5
+h5u : reference g 5 ≤ 8
+h6l : 25 ≤ reference g 6
+h6u : reference g 6 ≤ 26
+h12 : reference g 1 ≤ reference g 2
+hi : reference g ((fun i => i) ⟨1, ⋯⟩) = d
+⊢ 0 < reference g 1
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:190:4: error: unsolved goals
+case «2»
+g : Fin 7 → ℝ
+hp : Root1Domain g
+hA : 9 * g 3 ≤ 7 * g 4
+hG : 41 * g 3 ≤ 7 * g 6
+R : ℝ
+hTag : FastEndpoint (reference g) R
+hStep : step (readings (reference g)) (R / 8) = R / 8
+hRlo : 1 ≤ R
+hRhi : R ≤ 7 / 4
+d : ℝ
+hd : d ∈ readings (reference g)
+h0 : reference g 0 = 1
+h1l : 2 ≤ reference g 1
+h1u : reference g 1 ≤ 3
+h2l : 2 ≤ reference g 2
+h2u : reference g 2 ≤ 3
+h3l : 3 ≤ reference g 3
+h3u : reference g 3 ≤ 4
+h4l : 5 ≤ reference g 4
+h4u : reference g 4 ≤ 6
+h5l : 7 ≤ reference g 5
+h5u : reference g 5 ≤ 8
+h6l : 25 ≤ reference g 6
+h6u : reference g 6 ≤ 26
+h12 : reference g 1 ≤ reference g 2
+hi : reference g ((fun i => i) ⟨2, ⋯⟩) = d
+⊢ 0 < reference g 2
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:191:4: error: unsolved goals
+case «3»
+g : Fin 7 → ℝ
+hp : Root1Domain g
+hA : 9 * g 3 ≤ 7 * g 4
+hG : 41 * g 3 ≤ 7 * g 6
+R : ℝ
+hTag : FastEndpoint (reference g) R
+hStep : step (readings (reference g)) (R / 8) = R / 8
+hRlo : 1 ≤ R
+hRhi : R ≤ 7 / 4
+d : ℝ
+hd : d ∈ readings (reference g)
+h0 : reference g 0 = 1
+h1l : 2 ≤ reference g 1
+h1u : reference g 1 ≤ 3
+h2l : 2 ≤ reference g 2
+h2u : reference g 2 ≤ 3
+h3l : 3 ≤ reference g 3
+h3u : reference g 3 ≤ 4
+h4l : 5 ≤ reference g 4
+h4u : reference g 4 ≤ 6
+h5l : 7 ≤ reference g 5
+h5u : reference g 5 ≤ 8
+h6l : 25 ≤ reference g 6
+h6u : reference g 6 ≤ 26
+h12 : reference g 1 ≤ reference g 2
+hi : reference g ((fun i => i) ⟨3, ⋯⟩) = d
+⊢ 0 < reference g 3
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV2.lean:197:4: error: Type mismatch
+  isMove_step ?m.1158 ?m.1159
+has type
+  IsMove ?m.1158 ?m.1159 (step ?m.1158 ?m.1159)
+but is expected to have type
+  IsMove (readings (reference g)) (step (readings (reference g)) (R / 8)) (step (readings (reference g)) (R / 8))
+'N8Review.Root1EndpointSlowTransfer.reference_tagged_terminal' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1EndpointSlowTransfer.root1_reference_and_slow_clear' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

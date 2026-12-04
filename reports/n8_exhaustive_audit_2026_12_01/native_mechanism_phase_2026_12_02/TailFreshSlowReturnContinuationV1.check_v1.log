@@ -1,0 +1,65 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV1.lean:58:29: error: linarith failed to find a contradiction
+case h
+b c f B C D E : ℝ
+hb : 1 ≤ b
+hc : 1 ≤ c
+hf : 1 ≤ f
+hB : B < 9 / 56
+hBT : 1 / 8 < B
+hBC : B < C
+hCD : C < D
+hDE : D < E
+hcBC : c * (C - B) < 1 / 4
+hbCD : b * (D - C) < 1 / 4
+hwfD : InWay f D
+hE : E = nextOpening f D
+hslow : 3 * c < b
+K : ℤ
+hKlo : ↑K + 19 / 24 < c * (1 / 8)
+hKhi : c * (1 / 8) ≤ ↑K + 7 / 8
+hcpos : 0 < c
+hbpos : 0 < b
+hfpos : 0 < f
+hKnonneg : 0 ≤ K
+hKreal : 0 ≤ ↑K
+hcLarge : 19 / 3 < c
+hbLarge : 19 < b
+hCgap : C - B < 3 / 76
+hDgap : D - C < 1 / 76
+hDbound : D < 227 / 1064
+hDpos : 1 / 8 < D
+N : ℤ
+hN : |f * D - ↑N| < 1 / 8
+hNabs : -(1 / 8) < f * D - ↑N ∧ f * D - ↑N < 1 / 8
+hNlo : ↑N - 1 / 8 < f * D
+hNhi : f * D < ↑N + 1 / 8
+hn : ¬1 ≤ ↑N
+a✝ : 0 < ↑N
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV1.lean:59:45: error(lean.invalidField): Invalid field `le`: The environment does not contain `Real.le.le`, so it is not possible to project the field `le` from an expression
+  hf
+of type `Real.le✝ 1 f`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV1.lean:80:38: error: Application type mismatch: The argument
+  hfway
+has type
+  InWay f D
+but is expected to have type
+  InWay f (nextOpening f ?m.41)
+in the application
+  not_inWay_at_nextOpening hf hfway
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV1.lean:93:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'N8Review.TailFreshSlowReturnContinuation.late_phase_endpoint_bound' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFreshSlowReturnContinuation.late_phase_forces_next_max' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

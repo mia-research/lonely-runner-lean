@@ -1,0 +1,30 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1UClosureDec4V2.lean:76:23: error: Application type mismatch: The argument
+  hB1lo
+has type
+  7 * g 2 < 9 * g 1
+but is expected to have type
+  7 * g 2 < 9 * g 1 ∧ 9 * g 1 < 9 * g 2
+in the application
+  hno hB1lo
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1UClosureDec4V2.lean:80:23: error: Application type mismatch: The argument
+  hB1lo
+has type
+  7 * g 2 < 9 * g 1
+but is expected to have type
+  7 * g 2 < 9 * g 1 ∧ 9 * g 1 < 9 * g 2
+in the application
+  hno hB1lo
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1UClosureDec4V2.lean:146:11: error(lean.unknownIdentifier): Unknown identifier `rn_Z_move_to_Y`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1UClosureDec4V2.lean:149:33: error(lean.unknownIdentifier): Unknown identifier `rn_Z_step_fixed`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1UClosureDec4V2.lean:157:11: error(lean.unknownIdentifier): Unknown identifier `rn_W_move_to_Y`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1UClosureDec4V2.lean:161:33: error(lean.unknownIdentifier): Unknown identifier `rn_W_step_fixed`
+'N8Review.Root1UClosureDec4V2.actual_U_branch_fixes_from_Y' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1UClosureDec4V2.fixes_from_Y_tail_noU' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.Root1UClosureDec4V2.fixes_from_X_tail_noU' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.Root1UClosureDec4V2.root1_cascade_fixes_ext_noU' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

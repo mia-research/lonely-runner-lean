@@ -1,0 +1,3 @@
+'Fresh.MiddleStepFiveArrangementAll.low_subject_all' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.MiddleStepFiveArrangementAll.middle_five_all_subjects' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.MiddleStepFiveArrangementAll.middleFiveAllArrangement_isolation' depends on axioms: [propext, choice, Quot.sound]

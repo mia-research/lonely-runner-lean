@@ -1,0 +1,58 @@
+{
+ "ACTIVE_WORKFLOW": {
+  "zcode_root_2026_12_04": {
+   "usage_limit_event_2026_12_04": {
+    "time_aest": "2026-12-04 about 11:20",
+    "event": "ZCode five-hour usage limit reached (error 1308; stated reset 2026-12-04 10:40:06 UTC). Six subagents stopped mid-task: reviews of Root50XActualSelectorDec4V11 + Root50BPhaseWindowsDec4V12, of the H1 fresh-y V4 pair, of the NativeMap pair; the AnchorAfter V2 repair; the closed-domain classification; the AfterX case tree. A fallback rules-audit of owner_report_2026_12_04_v4 also stopped. None had written an output file except the AnchorAfter repairer, whose ZCodeTailKAnchorAfterDec4V2.lean (509 lines) sits in its scratch directory without its record.",
+    "effect_on_mathematics": "none: every check record written before the stop is on disk; IntegratedNativeResultsV42 was checked at about 11:20 before the stop; frozen manifest 570 of 570 intact afterwards",
+    "owner_action": "owner reported at about 12:40 AEST that the limit had been reset and that Claude renews at 13:30 AEST",
+    "resumption_1242_aest": {
+     "resumed_with_context": [
+      "Root50 X11/BPhaseV12 reviewer",
+      "AnchorAfter V2 repairer"
+     ],
+     "queued_paced": [
+      "NativeMap reviewer (resume)",
+      "H1 pair reviewer (resume)",
+      "AfterX case tree (resume)",
+      "closed-domain classification (resume)"
+     ],
+     "pacing": "at most three heavy subagents at a time"
+    },
+    "reviews_completed_before_the_stop": {
+     "Root50BSelectorDec4V6": "APPROVE-EXACT-SCOPE, no findings",
+     "ClaudeTailAfterXFastReturnDec4CoreV1 + JoinV1": "APPROVE-EXACT-SCOPE, no findings",
+     "TailFSelectedPremiseDischargeDec4V5 + RecaptureAdapterDec4V3 + FreshFAfterCAdapterDec4V3": "APPROVE-EXACT-SCOPE, two MINOR unused-premise notes confirmed by root"
+    }
+   }
+  }
+ },
+ "CURRENT_STATE": {
+  "zcode_root_2026_12_04": {
+   "usage_limit_event_2026_12_04": {
+    "time_aest": "2026-12-04 about 11:20",
+    "event": "ZCode five-hour usage limit reached (error 1308; stated reset 2026-12-04 10:40:06 UTC). Six subagents stopped mid-task: reviews of Root50XActualSelectorDec4V11 + Root50BPhaseWindowsDec4V12, of the H1 fresh-y V4 pair, of the NativeMap pair; the AnchorAfter V2 repair; the closed-domain classification; the AfterX case tree. A fallback rules-audit of owner_report_2026_12_04_v4 also stopped. None had written an output file except the AnchorAfter repairer, whose ZCodeTailKAnchorAfterDec4V2.lean (509 lines) sits in its scratch directory without its record.",
+    "effect_on_mathematics": "none: every check record written before the stop is on disk; IntegratedNativeResultsV42 was checked at about 11:20 before the stop; frozen manifest 570 of 570 intact afterwards",
+    "owner_action": "owner reported at about 12:40 AEST that the limit had been reset and that Claude renews at 13:30 AEST",
+    "resumption_1242_aest": {
+     "resumed_with_context": [
+      "Root50 X11/BPhaseV12 reviewer",
+      "AnchorAfter V2 repairer"
+     ],
+     "queued_paced": [
+      "NativeMap reviewer (resume)",
+      "H1 pair reviewer (resume)",
+      "AfterX case tree (resume)",
+      "closed-domain classification (resume)"
+     ],
+     "pacing": "at most three heavy subagents at a time"
+    },
+    "reviews_completed_before_the_stop": {
+     "Root50BSelectorDec4V6": "APPROVE-EXACT-SCOPE, no findings",
+     "ClaudeTailAfterXFastReturnDec4CoreV1 + JoinV1": "APPROVE-EXACT-SCOPE, no findings",
+     "TailFSelectedPremiseDischargeDec4V5 + RecaptureAdapterDec4V3 + FreshFAfterCAdapterDec4V3": "APPROVE-EXACT-SCOPE, two MINOR unused-premise notes confirmed by root"
+    }
+   }
+  }
+ }
+}

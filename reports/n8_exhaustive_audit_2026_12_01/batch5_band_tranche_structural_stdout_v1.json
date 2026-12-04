@@ -1,0 +1,73 @@
+{
+  "candidates": 57,
+  "family_counts": {
+    "1723": {
+      "sources": 20,
+      "piece_face_ids_count": 4683,
+      "unique_face_ids": 4683,
+      "contiguous_face_ids_from0": true
+    },
+    "2941": {
+      "sources": 33,
+      "piece_face_ids_count": 8395,
+      "unique_face_ids": 8395,
+      "contiguous_face_ids_from0": true
+    },
+    "4149": {
+      "sources": 6,
+      "piece_face_ids_count": 563,
+      "unique_face_ids": 563,
+      "contiguous_face_ids_from0": true
+    },
+    "X24T": {
+      "sources": 8,
+      "piece_face_ids_count": 0,
+      "unique_face_ids": 0,
+      "contiguous_face_ids_from0": null
+    },
+    "X24S": {
+      "sources": 37,
+      "piece_face_ids_count": 0,
+      "unique_face_ids": 0,
+      "contiguous_face_ids_from0": null
+    },
+    "offplane": {
+      "sources": 4,
+      "piece_face_ids_count": 0,
+      "unique_face_ids": 0,
+      "contiguous_face_ids_from0": null
+    }
+  },
+  "wrapper_membership_checks": [
+    {
+      "wrapper": "Band1723Tranche",
+      "cover": "Band1723Cover",
+      "grand": "BandWindow1723Grand",
+      "theorem": "bandWindow1723_tranche",
+      "whitespace_normalized_membership_expression_equal": true,
+      "wrapper_expression_sha256": "b23565a27a4ebaaff28bcc8963d1f6dcceef6e8be4936f70fb35d94a7451ec52",
+      "grand_expression_sha256": "b23565a27a4ebaaff28bcc8963d1f6dcceef6e8be4936f70fb35d94a7451ec52"
+    },
+    {
+      "wrapper": "BandWin2941Tranche",
+      "cover": "Band2941Cover",
+      "grand": "BandWin2941Grand",
+      "theorem": "bandWin2941_tranche",
+      "whitespace_normalized_membership_expression_equal": true,
+      "wrapper_expression_sha256": "22afc4ff36a2b315ef271de39d823e1e3cd95092291d511cc1f8c5163cb98e14",
+      "grand_expression_sha256": "22afc4ff36a2b315ef271de39d823e1e3cd95092291d511cc1f8c5163cb98e14"
+    },
+    {
+      "wrapper": "X24Tranche",
+      "cover": "X24RowCover",
+      "grand": "X24Grand",
+      "theorem": "x24_tranche_cover",
+      "whitespace_normalized_membership_expression_equal": true,
+      "wrapper_expression_sha256": "c8e4d22394ea02622a4d2139d19ecb98dd0440382d91b2a5089c407828bc57dd",
+      "grand_expression_sha256": "c8e4d22394ea02622a4d2139d19ecb98dd0440382d91b2a5089c407828bc57dd"
+    }
+  ],
+  "drift": [
+    "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/bandwin4143_41_43_refined_v1.jsonl"
+  ]
+}

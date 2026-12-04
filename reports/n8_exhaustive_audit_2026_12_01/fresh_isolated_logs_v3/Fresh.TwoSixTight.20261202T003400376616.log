@@ -1,0 +1,2 @@
+'Fresh.TwoSixTight.two_six_low_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TwoSixTight.two_six_tight_all_subjects' depends on axioms: [propext, Classical.choice, Quot.sound]

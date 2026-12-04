@@ -1,0 +1,143 @@
+import ClaudeTailKFReturnDec4JoinV2
+import ZCodeTailKOneActiveDec4CoreV2
+
+set_option maxHeartbeats 800000
+
+/-! Discharge retained numeric guards on the actual f-selected-K,
+ c-return-at-L branch. This adapter derives the lower bounds and E window
+from the incoming opening/return history before invoking the existing join;
+it does not use the time-bounded selector to establish its own hypotheses. -/
+namespace N8Review.TailFSelectedPremiseDischargeDec4V1
+open Fresh Fresh.Cascade Fresh.Localisation
+open N8Review.ZCodeTailKOneActiveDec4CoreV2
+open N8Review.ClaudeTailKFReturnDec4JoinV2
+open N8Review.TailFreshAtEGapRatioDec3V3
+
+private theorem first_opening_bound {b : ℝ} (hb : 1≤b)
+    (hw : InWay b (1/8)) : nextOpening b (1/8)<9/56 := by
+  have hp : 0<b := by linarith
+  obtain ⟨J,hJ⟩ := exists_near_int hw
+  have hj := abs_lt.mp hJ
+  have hJpos : (0:ℝ)<(J:ℝ) := by nlinarith only [hj.2,hb]
+  have hJi : (1:ℤ)≤J := by exact_mod_cast hJpos
+  have hJr : (1:ℝ)≤(J:ℝ) := by exact_mod_cast hJi
+  rw [nextOpening_eq hJ, div_lt_iff₀ hp]
+  nlinarith only [hj.1,hJr,hb]
+
+/-- The first c return after b's own B opening gives `3c<b` from the
+paid own-opening return law. This is the exact branch analogue of the
+private `repeated_first_late_fresh` calculation in TailThirdHandoverV2. -/
+private theorem first_b_return_ratio {ds : Finset ℝ} {b c B C : ℝ}
+    (hb : 0<b) (hc : 0<c) (hcmem : c∈ds)
+    (hwB : InWay b (1/8)) (hB : B=nextOpening b (1/8))
+    (hwcB : InWay c B) (hC : C=nextOpening c B)
+    (hwbC : InWay b C) : 3*c<b := by
+  obtain ⟨_,hbphase,_,_⟩ := own_opening_phase hb hwB hB
+  obtain ⟨_,_,hBC,hcBC⟩ := own_opening_phase hc hwcB hC
+  have hreturn := own_opening_return hb hBC hbphase hwbC
+  by_contra hn
+  have hle : b≤3*c := le_of_not_gt hn
+  have hmul := mul_le_mul_of_nonneg_right hle hBC.le
+  nlinarith only [hmul,hcBC,hreturn]
+
+/-- Raw actual-prefix consumer for the f-selected K / c-return-at-L word.
+It removes the retained `19<b`, `19/3<c`, `3c<b`, and `1/8<E<1/3`
+inputs: those are derived from b's actual first opening and return, f's
+actual K return of c, and the actual D→E opening chronology. The output is
+the accepted Claude join's exact outcome, including its outsider/tie cases. -/
+theorem actual_prefix_f_selected_c_active_L_discharge_guards
+    {ds : Finset ℝ} (hno : NoFirstClear ds)
+    (hmin : ∀ (u : ℝ), u∈ds → (1:ℝ)≤u)
+    {b c f x B C D E F G H J K : ℝ}
+    (hbmem : b∈ds) (hcmem : c∈ds) (hfmem : f∈ds) (hxmem : x∈ds)
+    (hxb : x≠b) (hxc : x≠c) (hxf : x≠f) (hx1 : x≠1)
+    (hwB : InWay b (1/8)) (hB : B=nextOpening b (1/8))
+    (hmTB : IsMove ds (1/8) B)
+    (hwcB : InWay c B) (hC : C=nextOpening c B)
+    (hwbC : InWay b C) (hD : D=nextOpening b C)
+    (hwfD : InWay f D) (hE : E=nextOpening f D) (hmDE : IsMove ds D E)
+    (hwbE : InWay b E) (hF : F=nextOpening b E) (hmEF : IsMove ds E F)
+    (hwcF : InWay c F)
+    (hfreshC : ¬InWay f C) (hclearcE : ¬InWay c E)
+    (hG : G=nextOpening c F) (hmFG : IsMove ds F G)
+    (hwBG : InWay b G) (hH : H=nextOpening b G) (hmGH : IsMove ds G H)
+    (hwxH : InWay x H) (hJ : J=nextOpening x H) (hmHJ : IsMove ds H J)
+    (hwBJ : InWay b J) (hK : K=nextOpening b J) (hmJK : IsMove ds J K)
+    (hcK : InWay c K) (hfK : InWay f K)
+    (hmKL : IsMove ds K (nextOpening f K))
+    (hwcL : InWay c (nextOpening f K)) :
+    7*f<3*c ∧ 3*x<b ∧ 15*x<7*f ∧ 1/8<H ∧ H<91/228 ∧
+    ∃ L M : ℝ, L=nextOpening f K ∧ M=nextOpening c L ∧ 3*f<c ∧
+      1/8<L ∧ L<7/8 ∧ InWay c L ∧ ¬InWay f L ∧ ¬InWay x L ∧ ¬InWay 1 L ∧
+      ¬InWay f M ∧
+      ((∃ q∈ds, InWay q L ∧ IsMove ds L (nextOpening q L) ∧ M≤nextOpening q L ∧
+          q≠b ∧ q≠c ∧ q≠f ∧ q≠x ∧ q≠1) ∨
+       (∃ N : ℝ, N=nextOpening b L ∧ InWay b L ∧ IsMove ds L N ∧ M≤N ∧
+          1/8<N ∧ N<7/8 ∧
+          ¬InWay b N ∧ ¬InWay c N ∧ ¬InWay f N ∧ ¬InWay x N ∧ ¬InWay 1 N ∧
+          (Fresh.Cascade.LonelyAt ds N ∨ ∃ r∈ds, InWay r N ∧
+            IsMove ds N (nextOpening r N) ∧ r≠1 ∧ r≠b ∧ r≠c ∧ r≠f ∧ r≠x)) ∨
+       (IsMove ds L M ∧ 1/8<M ∧ M<7/8 ∧ ¬InWay c M ∧ ¬InWay x M ∧ ¬InWay 1 M ∧
+          (Fresh.Cascade.LonelyAt ds M ∨
+           (∃ q∈ds, InWay q M ∧ IsMove ds M (nextOpening q M) ∧
+              q≠b ∧ q≠c ∧ q≠f ∧ q≠x ∧ q≠1) ∨
+           (∃ N : ℝ, N=nextOpening b M ∧ InWay b M ∧ IsMove ds M N ∧
+              1/8<N ∧ N<7/8 ∧
+              ¬InWay b N ∧ ¬InWay c N ∧ ¬InWay f N ∧ ¬InWay x N ∧ ¬InWay 1 N ∧
+              (Fresh.Cascade.LonelyAt ds N ∨ ∃ r∈ds, InWay r N ∧
+                IsMove ds N (nextOpening r N) ∧ r≠1 ∧ r≠b ∧ r≠c ∧ r≠f ∧ r≠x))))) := by
+  have hb0 : 0<b := by linarith [hmin b hbmem]
+  have hc0 : 0<c := by linarith [hmin c hcmem]
+  have hf0 : 0<f := by linarith [hmin f hfmem]
+  have hx1min : 1≤x := hmin x hxmem
+  have hcb : 3*c<b := first_b_return_ratio hb0 hc0 hcmem hwB hB hwcB hC hwbC
+  have hBfirst : B<9/56 := first_opening_bound (hmin b hbmem) hwB
+  have hBC : B<C := by rw [hC]; exact lt_nextOpening hc0 hwcB
+  have hCD : C<D := by rw [hD]; exact lt_nextOpening hb0 hwbC
+  have hDE : D<E := by rw [hE]; exact lt_nextOpening hf0 hwfD
+  have hCFloor : (45:ℝ)/7<c := by
+    have hratios := actual_event_ratios hb0 hc0 hf0 hwcB hC hwbC hD
+      hwfD hE hwbE hF hwcF hcb hfreshC hclearcE
+    have hsep := actual_history_f_active_K_separates_x hb0 hc0 hf0
+      (by linarith [hx1min]) hcb hratios.1 hwfD hE hwbE hF hwcF hG
+      hwBG hH hwxH hJ hwBJ hK hfK
+    have hfFloor : (15:ℝ)/7<f := by nlinarith only [hsep.2.1,hx1min]
+    have hret := returned_second_excludes_first hf0 hc0 hcmem hfK hcK hmKL hwcL
+    nlinarith only [hfFloor,hret.1]
+  have hbFloor : (135:ℝ)/7<b := by nlinarith only [hCFloor,hcb]
+  have hb19 : 19<b := by nlinarith only [hbFloor]
+  have hc19 : (19:ℝ)/3<c := by nlinarith only [hCFloor]
+  have hBPhase := own_opening_phase hb0 hwB hB
+  have hCPhase := own_opening_phase hc0 hwcB hC
+  have hDPhase := own_opening_phase hb0 hwbC hD
+  have hEPhase := own_opening_phase hf0 hwfD hE
+  have hCsmall : C-B<7/180 := by
+    have hslow : (1:ℝ)/4<(7/180)*c := by nlinarith only [hCFloor]
+    by_contra hn
+    have hm := mul_le_mul_of_nonneg_left (le_of_not_gt hn) hc0.le
+    nlinarith only [hm,hCPhase.2.2.2,hslow]
+  have hDsmall : D-C<7/540 := by
+    have hslow : (1:ℝ)/4<(7/540)*b := by nlinarith only [hbFloor]
+    by_contra hn
+    have hm := mul_le_mul_of_nonneg_left (le_of_not_gt hn) hb0.le
+    nlinarith only [hm,hDPhase.2.2.2,hslow]
+  have hEsmall : E-D<7/60 := by
+    have hslow : (1:ℝ)/4<(7/60)*f := by nlinarith only [hsepFloor]
+    by_contra hn
+    have hm := mul_le_mul_of_nonneg_left (le_of_not_gt hn) hf0.le
+    nlinarith only [hm,hEPhase.2.2.2,hslow]
+  have hElo : 1/8<E := by linarith only [hBPhase.2.2.1,hBC,hCD,hDE]
+  have hsum : (9:ℝ)/56+7/180+7/540+7/60=2489/7560 := by norm_num
+  have hEhi : E<1/3 := by
+    have heq : E=B+(C-B)+(D-C)+(E-D) := by ring
+    have hfrac : (2489:ℝ)/7560<1/3 := by norm_num
+    linarith only [hBfirst,hCsmall,hDsmall,hEsmall,hsum,heq,hfrac]
+  exact actual_prefix_f_selected_c_active_L_join hno hmin
+    hbmem hcmem hfmem hxmem hxb hxc hxf hx1 hb19 hc19 hcb hElo hEhi
+    hwcB hC hwbC hD hwfD hE hmDE hwbE hF hmEF hwcF hfreshC hclearcE
+    hG hmFG hwBG hH hmGH hwxH hJ hmHJ hwBJ hK hmJK hcK hfK hmKL hwcL
+
+#print axioms first_opening_bound
+#print axioms first_b_return_ratio
+#print axioms actual_prefix_f_selected_c_active_L_discharge_guards
+end N8Review.TailFSelectedPremiseDischargeDec4V1

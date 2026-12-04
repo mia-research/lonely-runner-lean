@@ -1,0 +1,77 @@
+'Fresh.ZeroMargin.distInt_opening' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.distInt_entry' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.not_opener_and_entry' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.crit_trichotomy' depends on axioms: [propext, choice, Quot.sound]
+Fresh/ZeroMargin.lean:129:28: warning: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.ZeroMargin.margin_pos' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.clear_iff_low' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.clear_iff_high' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.runner_exact' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.reading_expand' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.exact_touch_survival' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.reach_le' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.exact_touch_explicit' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.reach_eventually' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.exact_touch_eventually' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.touch_survives_of_strict' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.touch_fails_of_violation' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.helly_aux' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.helly_one_dim' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.free_touch_survives' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.scaling_B_obstruction' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.scaling_nonaffine_survives' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.div8_opener_iff' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.div8_entry_iff' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.div8_clear' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.div8_slack' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.ap_classes' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.ap_classes_fin' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.ap_first_order_iff' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.sigma_antisymm' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.ap_mirror_survival' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.ap_displaced' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.survival_form_is_linearisation' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.pair_law_is_survival_form' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.scale_flip' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.scale_keep' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.mirror_seven' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.conjugate_pair_exists' depends on axioms: [propext, choice, Quot.sound]
+Fresh/ZeroMargin.lean:777:51: warning: unused variable `hc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/ZeroMargin.lean:777:64: warning: unused variable `ht`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.ZeroMargin.opener_entry_relation' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.ratio_necessary' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.ratio_sufficient' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.ratio_condition' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.ratio_condition_swapped' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.ratio_condition_needs_coprime' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.reflect_roles' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.distInt_reflect' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.commensurable_mirror' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.ap_mirror_instant' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.free_example' depends on axioms: [propext, choice, Quot.sound]
+Fresh/ZeroMargin.lean:969:28: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Fresh.ZeroMargin.gordan' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.every_direction_survivor_iff' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.apForm_dot' depends on axioms: [propext, choice, Quot.sound]
+Fresh/ZeroMargin.lean:1027:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Fresh.ZeroMargin.ap_touch_positive_dependence' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.ap_every_direction_survivor' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.IsOpener.distInt_eq' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.IsEntry.distInt_eq' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.apd_pos' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.apd_val' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ZeroMargin.apd_eq' depends on axioms: [propext, choice, Quot.sound]

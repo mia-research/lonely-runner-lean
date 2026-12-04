@@ -1,0 +1,7 @@
+'_private.TailFreshAtEGapRatioDec3V3.0.N8Review.TailFreshAtEGapRatioDec3V3.own_exit_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFreshAtEGapRatioDec3V3.0.N8Review.TailFreshAtEGapRatioDec3V3.active_after_own_exit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFreshAtEGapRatioDec3V3.actual_event_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]

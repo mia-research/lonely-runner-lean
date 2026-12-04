@@ -1,0 +1,323 @@
+{
+  "rules": [
+    13,
+    17,
+    18,
+    20,
+    22
+  ],
+  "observed_utc": "2026-12-01T09:53:43.863117+00:00",
+  "scope": "Five named historical helper definitions and bounded direct checker/soundness/import provenance; no builds, active proof edits, generator execution, integration or new research route.",
+  "search": {
+    "prior_records_reused": [
+      "batch5_tail_residual_reconciliation_v1.json",
+      "target_routes_findings_manifest_v1.json",
+      "historical_only_blobs_v1.json",
+      "historical_artifact_identity_reconciliation_v1.json",
+      "historical_source_summary_v1.json",
+      "audit.sqlite"
+    ],
+    "historical_index_blobs_scanned": 558,
+    "historical_candidate_blobs": 4,
+    "actual_helper_definition_sources": 3,
+    "current_census_exact_declaration_hits": [],
+    "limits": "Existing21ref-tip identity index and exact identifiers; no claim about every historical commit/unreachable object/renamed theorem."
+  },
+  "helper_rows": [
+    {
+      "name": "Fresh.TailStrip49.bandClearPoint_of_twoFast_cap47",
+      "source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/2f49c7ce58ad3b9fc96c2249d20c9b61cb70dcb6.lean",
+      "source_sha256": "d7d66c0ea96ad9ab6f7350fe1e1cf219723aaa1c94f481b3e6517b83260e85d4",
+      "git_oid": "2f49c7ce58ad3b9fc96c2249d20c9b61cb70dcb6",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailCap51Dispatch.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/TailCap51Dispatch.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "line": 67,
+      "statement": "theorem bandClearPoint_of_twoFast_cap47 {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (cap : g 4 ≤ 47)\n    (fits : 2/g 5 + 4/g 6 ≤ 1/25) : Fresh.BandNoCarve.BandClearPoint g",
+      "ordinary_premises": "Pin g0=1; Monotone g; g4≤47; 2/g5+4/g6≤1/25. No failure or arrangement premise.",
+      "conclusion": "BandClearPoint g",
+      "actual_body_mechanism": "Uses twoFastCap47WidthCheck and generic retained-cell width soundness. Pin/order force g5,g6≥1; positive rates and the weighted two-reader delay fit the cell.",
+      "consumer_alignment": "TailResidualAssembly:75 derives g4≤47→1/25<2/g5+4/g6 by contradiction under failed BandClearPoint.",
+      "match_status": "Exact ordinary-premise/conclusion match by source inspection with historical TailResidual consumer; no newly compiled composition.",
+      "provisional_covering": true
+    },
+    {
+      "name": "Fresh.TailStrip49.large_prefix_of_failure",
+      "source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/2f49c7ce58ad3b9fc96c2249d20c9b61cb70dcb6.lean",
+      "source_sha256": "d7d66c0ea96ad9ab6f7350fe1e1cf219723aaa1c94f481b3e6517b83260e85d4",
+      "git_oid": "2f49c7ce58ad3b9fc96c2249d20c9b61cb70dcb6",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailCap51Dispatch.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/TailCap51Dispatch.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "line": 101,
+      "statement": "theorem large_prefix_of_failure {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (fast : 128 ≤ g 6)\n    (failure : ¬ Fresh.BandNoCarve.BandClearPoint g) :\n    26 < g 4 ∧ 51 < g 5",
+      "ordinary_premises": "Pin g0=1; Monotone g; 128≤g6; failure:¬BandClearPoint g.",
+      "conclusion": "26<g4 ∧51<g5",
+      "actual_body_mechanism": "Rejects cap51 slow clearance to obtain51<g5, then rejects concrete twoFast cap26 clearance ifg4≤26.",
+      "consumer_alignment": "TailResidualAssembly:76 supplies exactly the above128 H exclusion.",
+      "match_status": "Exact ordinary-premise/conclusion match by source inspection with historical TailResidual consumer; no newly compiled composition.",
+      "provisional_covering": true
+    },
+    {
+      "name": "Fresh.FiniteRelations.four_slow_above47_of_failure",
+      "source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/25b591e7e1b932fad17698162464b4441a4b4bf8.lean",
+      "source_sha256": "5d3545f57317ec5fda116a8b99fa33c32997651fac430bb4364b62d8152b3e81",
+      "git_oid": "25b591e7e1b932fad17698162464b4441a4b4bf8",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailPrefix112.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/TailPrefix112.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "line": 88,
+      "statement": "theorem four_slow_above47_of_failure {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (fast : 2048 ≤ g 6)\n    (failure : ¬ Fresh.BandNoCarve.BandClearPoint g) : 47 < g 3",
+      "ordinary_premises": "Pin g0=1; Monotone g; 2048≤g6; failure:¬BandClearPoint g.",
+      "conclusion": "47<g3",
+      "actual_body_mechanism": "First invokes large_prefix_of_failure_above2048 for96<g4,112<g5. Ifg3≤47, fourPrefix47Checked retains width1/16; weighted three-fast delay is bounded by2/96+4/112+8/2048<1/16, contradicting failure.",
+      "consumer_alignment": "TailResidualAssembly:77 supplies47<g3 in the above2048 H exclusion.",
+      "match_status": "Exact ordinary-premise/conclusion match by source inspection with historical TailResidual consumer; no newly compiled composition.",
+      "provisional_covering": true
+    },
+    {
+      "name": "Fresh.FiniteRelations.large_prefix_of_failure_above2048",
+      "source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/25b591e7e1b932fad17698162464b4441a4b4bf8.lean",
+      "source_sha256": "5d3545f57317ec5fda116a8b99fa33c32997651fac430bb4364b62d8152b3e81",
+      "git_oid": "25b591e7e1b932fad17698162464b4441a4b4bf8",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailPrefix112.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/TailPrefix112.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "line": 68,
+      "statement": "theorem large_prefix_of_failure_above2048 {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (fast : 2048 ≤ g 6)\n    (failure : ¬ Fresh.BandNoCarve.BandClearPoint g) :\n    96 < g 4 ∧ 112 < g 5",
+      "ordinary_premises": "Pin g0=1; Monotone g; 2048≤g6; failure:¬BandClearPoint g.",
+      "conclusion": "96<g4 ∧112<g5",
+      "actual_body_mechanism": "Slow cap112 clearance forces112<g5. Ifg4≤96, fivePrefix96Checked retains width1/50; weighted pair delay fits, contradicting failure.",
+      "consumer_alignment": "TailResidualAssembly:78 supplies the other two above2048 H inequalities.",
+      "match_status": "Exact ordinary-premise/conclusion match by source inspection with historical TailResidual consumer; no newly compiled composition.",
+      "provisional_covering": true
+    },
+    {
+      "name": "Fresh.FiniteRelations.bandClearPoint_of_fifth_cap108",
+      "source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/aac3574475fc6e25170ae5283f935554e25568fa.lean",
+      "source_sha256": "790237771f6a15555e92ee00e421ad3ed2f690e790b7f1f8551b191c642fa0b2",
+      "git_oid": "aac3574475fc6e25170ae5283f935554e25568fa",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/CappedTail96.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/CappedTail96.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "line": 77,
+      "statement": "theorem bandClearPoint_of_fifth_cap108 {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (cap : g 4 ≤ 108)\n    (fast : 12320 ≤ g 6) : Fresh.BandNoCarve.BandClearPoint g",
+      "ordinary_premises": "Pin g0=1; Monotone g; g4≤108; 12320≤g6. No failure or arrangement premise.",
+      "conclusion": "BandClearPoint g",
+      "actual_body_mechanism": "Ifg5≤112, use cap112 slow clearance. Otherwise fivePrefix108Checked retains width1/55, and delay2/g5+4/g6≤2/112+4/12320=1/55 fits.",
+      "consumer_alignment": "TailResidualAssembly:80 derives12320≤g6→108<g4 by contradiction under failure.",
+      "match_status": "Exact ordinary-premise/conclusion match by source inspection with historical TailResidual consumer; no newly compiled composition.",
+      "provisional_covering": true
+    }
+  ],
+  "direct_checker_assertions": [
+    {
+      "name": "Fresh.TailStrip49.twoFastCap26WidthCheck",
+      "source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/2f49c7ce58ad3b9fc96c2249d20c9b61cb70dcb6.lean",
+      "oid": "2f49c7ce58ad3b9fc96c2249d20c9b61cb70dcb6",
+      "line": 9,
+      "statement": "theorem twoFastCap26WidthCheck :\n    (List.range' 1 26).all (fun a => checkFirstAtDepth (paddedCappedWidthCover 26 1 14) a 48) = true",
+      "proof_method_in_source": "native_decide; prefix112 also rewrites checkPrefixParallel_eq",
+      "replay": "not executed in this audit"
+    },
+    {
+      "name": "Fresh.TailStrip49.twoFastCap47WidthCheck",
+      "source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/2f49c7ce58ad3b9fc96c2249d20c9b61cb70dcb6.lean",
+      "oid": "2f49c7ce58ad3b9fc96c2249d20c9b61cb70dcb6",
+      "line": 61,
+      "statement": "theorem twoFastCap47WidthCheck :\n    (List.range' 1 26).all (fun a => checkFirstAtDepth (paddedCappedWidthCover 47 1 25) a 64) = true",
+      "proof_method_in_source": "native_decide; prefix112 also rewrites checkPrefixParallel_eq",
+      "replay": "not executed in this audit"
+    },
+    {
+      "name": "Fresh.TailStrip49.prefix112Checked",
+      "source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/0d413d1266a671111df9b7198ef5df1ede4fd345.lean",
+      "oid": "0d413d1266a671111df9b7198ef5df1ede4fd345",
+      "line": 6,
+      "statement": "theorem prefix112Checked : checkPrefix 112 1024 42 = true",
+      "proof_method_in_source": "native_decide; prefix112 also rewrites checkPrefixParallel_eq",
+      "replay": "not executed in this audit"
+    },
+    {
+      "name": "Fresh.TailStrip49.fivePrefix96Checked",
+      "source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/7252f5e7ef3df2208e8e30f753c96faaf85000e0.lean",
+      "oid": "7252f5e7ef3df2208e8e30f753c96faaf85000e0",
+      "line": 6,
+      "statement": "theorem fivePrefix96Checked : checkFivePrefix 96 50 42 = true",
+      "proof_method_in_source": "native_decide; prefix112 also rewrites checkPrefixParallel_eq",
+      "replay": "not executed in this audit"
+    },
+    {
+      "name": "Fresh.TailStrip49.fivePrefix108Checked",
+      "source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/2f359523d083c19c4f20264df8295347a2285f2c.lean",
+      "oid": "2f359523d083c19c4f20264df8295347a2285f2c",
+      "line": 6,
+      "statement": "theorem fivePrefix108Checked : checkFivePrefix 108 55 36 = true",
+      "proof_method_in_source": "native_decide; prefix112 also rewrites checkPrefixParallel_eq",
+      "replay": "not executed in this audit"
+    },
+    {
+      "name": "Fresh.TailStrip49.fourPrefix47Checked",
+      "source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/ea95f831a3c702ca749f43a2c4e5898e36b28467.lean",
+      "oid": "ea95f831a3c702ca749f43a2c4e5898e36b28467",
+      "line": 6,
+      "statement": "theorem fourPrefix47Checked :\n    (List.range' 1 26).all (fun a =>\n      checkFirstAtDepth (paddedCappedWidthCover 47 2 16) a 42) = true",
+      "proof_method_in_source": "native_decide; prefix112 also rewrites checkPrefixParallel_eq",
+      "replay": "not executed in this audit"
+    }
+  ],
+  "arithmetic_checks": [
+    {
+      "name": "cap26",
+      "exact_delay": "115/1632",
+      "retained_width": "1/14",
+      "difference": "11/11424",
+      "relation": "≤",
+      "meaning": "Exact source-constant arithmetic check, not a new experiment or proof replay."
+    },
+    {
+      "name": "cap96",
+      "exact_delay": "71/3584",
+      "retained_width": "1/50",
+      "difference": "17/89600",
+      "relation": "≤",
+      "meaning": "Exact source-constant arithmetic check, not a new experiment or proof replay."
+    },
+    {
+      "name": "four47",
+      "exact_delay": "325/5376",
+      "retained_width": "1/16",
+      "difference": "11/5376",
+      "relation": "≤",
+      "meaning": "Exact source-constant arithmetic check, not a new experiment or proof replay."
+    },
+    {
+      "name": "cap108",
+      "exact_delay": "1/55",
+      "retained_width": "1/55",
+      "difference": "0",
+      "relation": "≤",
+      "meaning": "Exact source-constant arithmetic check, not a new experiment or proof replay."
+    }
+  ],
+  "compatibility": [
+    {
+      "feature": "Historical compute exports checkFirstAtDepth and paddedCappedWidthCover; current source has neither spelling as a declaration.",
+      "consequence": "Recovered checker assertions refer to an expanded historical compute API. They cannot be treated as already supplied by current compute source.",
+      "mechanism": "Same finite retained-cell checking mechanism with explicit depth/cap controls, not an unexplained failed arrangement."
+    },
+    {
+      "feature": "Historical Cover exports retainedCell_of_widthCover publicly and provides capped/padded width helpers. Current Cover marks retainedCell_of_widthCover private and lacks the same extra public helper declarations.",
+      "consequence": "TailPrefixWidth and cap47 wrappers reference historical source APIs. Their present import compatibility is not established by finding theorem bodies.",
+      "mechanism": "Existing soundness/retained-cell mathematics is credited; source accessibility and API version differ."
+    },
+    {
+      "feature": "Historical TwoFast exports retained_four_slow and bandClearPoint_of_threeFast_weighted, absent as declarations in current TwoFast source.",
+      "consequence": "The recovered above2048 helper needs that historical weighted-delay source or a separately justified current match.",
+      "mechanism": "Same retained slow cell plus weighted fast-gap insertion; no new global displacement claim."
+    },
+    {
+      "feature": "Historical BandClearPoint lives in a small standalone module; its defining source formula equals current BandNoCarve.BandClearPoint formula by inspection.",
+      "consequence": "Output window/clearance meanings align in source, while module/dependency and compiled-identity reconciliation remain separate.",
+      "mechanism": "Both use a normalized R in[1,7]∪[9,15] and weak1/8clearance."
+    }
+  ],
+  "additional_existing_results": [
+    {
+      "name": "StrictSixPrefix112",
+      "scope": "All five unpinned readings in[1,112], no order restriction after generic sorting; strict clearance in open pinned windows. Caller structural inputs are paid by existing width soundness and prefix112Checked."
+    },
+    {
+      "name": "StrictFifthCappedPrefix96 /108",
+      "scope": "Sorted r:Fin5→ℝ with1≤r0 andr3≤96/108; r4 unbounded. Strict open-window clearance from cap112 strict prefix or retained five-reading width plus strict replacement."
+    },
+    {
+      "name": "complete_tail_dispatch_cap26",
+      "scope": "Initial TailDispatch line six26index0→TailDispatch line six128index2; retains line/plane alternatives. Does not construct initial dispatcher."
+    }
+  ],
+  "reconciliation": "Batch5 five helper definition uncertainty resolved at historical source/ordinary-premise level. Their checker assertions, imported historical/current API compatibility and full dependency rebuild remain separate verification tasks. No whole residual proof supplied.",
+  "source_evidence": "batch6_tail_helper_statement_import_evidence_v1.json",
+  "source_evidence_sha256": "8bc47bb8590bd855d937d9dabeab9402d3bd73358b99d89fe013b807c1a66173",
+  "verification": "Raw source Git OIDs and SHA256 preserved; six direct checker assertions use native_decide. Selected18saved source files contain10native_decide occurrences including previously known slow/twofast dependencies, with no lexical sorry/axiom flags. This is not a transitive axiom closure or fresh replay. Every #print axioms remains an unevaluated source command in this audit."
+}

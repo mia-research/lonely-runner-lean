@@ -1,0 +1,32 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedFreshFAfterCAdapterDec4V2.lean:15:54: warning: unused variable `B`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedFreshFAfterCAdapterDec4V2.lean:15:56: warning: unused variable `C`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedFreshFAfterCAdapterDec4V2.lean:15:58: warning: unused variable `D`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedFreshFAfterCAdapterDec4V2.lean:15:60: warning: unused variable `E`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedFreshFAfterCAdapterDec4V2.lean:15:62: warning: unused variable `F`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedFreshFAfterCAdapterDec4V2.lean:15:64: warning: unused variable `G`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedFreshFAfterCAdapterDec4V2.lean:15:66: warning: unused variable `H`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedFreshFAfterCAdapterDec4V2.lean:15:68: warning: unused variable `J`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedFreshFAfterCAdapterDec4V2.lean:15:70: warning: unused variable `K`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedFreshFAfterCAdapterDec4V2.lean:80:9: error(lean.unknownIdentifier): Unknown identifier `hguards`
+'N8Review.TailFSelectedFreshFAfterCAdapterDec4V2.actual_prefix_f_selected_fresh_f_consumer' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

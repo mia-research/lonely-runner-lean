@@ -1,0 +1,22 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3JoinV4.lean:27:27: error: Function expected at
+  NoFirstClear
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  ds
+
+Hint: The identifier `NoFirstClear` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3JoinV4.lean:90:27: error: Application type mismatch: The argument
+  hmK
+has type
+  IsMove ds K (nextOpening r K)
+but is expected to have type
+  IsMove ds J K
+in the application
+  actual_history_fresh_returns_separate_from_x hmin hbmem hcmem hfmem hxmem hcb hratios.left hlate.left hwfD hE hmDE
+    hwbE hF hmEF hwcF hG hmFG hwBG hH hmGH hwxH hJ hmHJ hwBJ hK hmK
+'N8Review.TailKFreshReaderRollingDec3JoinV4.actual_prefix_fresh_pair_K_join' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

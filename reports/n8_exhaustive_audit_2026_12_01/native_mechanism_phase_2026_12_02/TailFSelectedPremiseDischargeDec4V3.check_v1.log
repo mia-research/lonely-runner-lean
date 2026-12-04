@@ -1,0 +1,152 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedPremiseDischargeDec4V3.lean:41:46: error: Application type mismatch: The argument
+  LT.lt.le hBC
+has type
+  B ≤ C
+but is expected to have type
+  0 ≤ ?m.124
+in the application
+  mul_le_mul_of_nonneg_right hle (LT.lt.le hBC)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedPremiseDischargeDec4V3.lean:50:27: error: Function expected at
+  NoFirstClear
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  ds
+
+Hint: The identifier `NoFirstClear` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedPremiseDischargeDec4V3.lean:105:15: error(lean.unknownIdentifier): Unknown identifier `returned_second_excludes_first`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedPremiseDischargeDec4V3.lean:89:84: error: unsolved goals
+x✝ : Sort u_1
+NoFirstClear : x✝
+ds : Finset ℝ
+hno : sorry
+hmin : ∀ u ∈ ds, 1 ≤ u
+b c f x B C D E F G H J K : ℝ
+hbmem : b ∈ ds
+hcmem : c ∈ ds
+hfmem : f ∈ ds
+hxmem : x ∈ ds
+hxb : x ≠ b
+hxc : x ≠ c
+hxf : x ≠ f
+hx1 : x ≠ 1
+hwB : InWay b (1 / 8)
+hB : B = nextOpening b (1 / 8)
+hmTB : IsMove ds (1 / 8) B
+hwcB : InWay c B
+hC : C = nextOpening c B
+hwbC : InWay b C
+hD : D = nextOpening b C
+hwfD : InWay f D
+hE : E = nextOpening f D
+hmDE : IsMove ds D E
+hwbE : InWay b E
+hF : F = nextOpening b E
+hmEF : IsMove ds E F
+hwcF : InWay c F
+hfreshC : ¬InWay f C
+hclearcE : ¬InWay c E
+hG : G = nextOpening c F
+hmFG : IsMove ds F G
+hwBG : InWay b G
+hH : H = nextOpening b G
+hmGH : IsMove ds G H
+hwxH : InWay x H
+hJ : J = nextOpening x H
+hmHJ : IsMove ds H J
+hwBJ : InWay b J
+hK : K = nextOpening b J
+hmJK : IsMove ds J K
+hcK : InWay c K
+hfK : InWay f K
+hmKL : IsMove ds K (nextOpening f K)
+hwcL : InWay c (nextOpening f K)
+hb0 : 0 < b
+hc0 : 0 < c
+hf0 : 0 < f
+hx1min : 1 ≤ x
+hcb : 3 * c < b
+hBfirst : B < 9 / 56
+hBC : B < C
+hCD : C < D
+hDE : D < E
+hratios : 7 * f < 3 * c ∧ 3 * f < b ∧ ¬InWay c C ∧ ¬InWay f C ∧ ¬InWay c E
+hsep : ¬InWay f H ∧ 15 * x < 7 * f ∧ 5 * x < c
+hsepFloor : 15 / 7 < f
+⊢ 7 * f < 3 * c ∧
+    3 * x < b ∧
+      15 * x < 7 * f ∧
+        1 / 8 < H ∧
+          H < 91 / 228 ∧
+            ∃ L M,
+              L = nextOpening f K ∧
+                M = nextOpening c L ∧
+                  3 * f < c ∧
+                    1 / 8 < L ∧
+                      L < 7 / 8 ∧
+                        InWay c L ∧
+                          ¬InWay f L ∧
+                            ¬InWay x L ∧
+                              ¬InWay 1 L ∧
+                                ¬InWay f M ∧
+                                  ((∃ q ∈ ds,
+                                      InWay q L ∧
+                                        IsMove ds L (nextOpening q L) ∧
+                                          M ≤ nextOpening q L ∧ q ≠ b ∧ q ≠ c ∧ q ≠ f ∧ q ≠ x ∧ q ≠ 1) ∨
+                                    (∃ N,
+                                        N = nextOpening b L ∧
+                                          InWay b L ∧
+                                            IsMove ds L N ∧
+                                              M ≤ N ∧
+                                                1 / 8 < N ∧
+                                                  N < 7 / 8 ∧
+                                                    ¬InWay b N ∧
+                                                      ¬InWay c N ∧
+                                                        ¬InWay f N ∧
+                                                          ¬InWay x N ∧
+                                                            ¬InWay 1 N ∧
+                                                              (LonelyAt ds N ∨
+                                                                ∃ r ∈ ds,
+                                                                  InWay r N ∧
+                                                                    IsMove ds N (nextOpening r N) ∧
+                                                                      r ≠ 1 ∧ r ≠ b ∧ r ≠ c ∧ r ≠ f ∧ r ≠ x)) ∨
+                                      IsMove ds L M ∧
+                                        1 / 8 < M ∧
+                                          M < 7 / 8 ∧
+                                            ¬InWay c M ∧
+                                              ¬InWay x M ∧
+                                                ¬InWay 1 M ∧
+                                                  (LonelyAt ds M ∨
+                                                    (∃ q ∈ ds,
+                                                        InWay q M ∧
+                                                          IsMove ds M (nextOpening q M) ∧
+                                                            q ≠ b ∧ q ≠ c ∧ q ≠ f ∧ q ≠ x ∧ q ≠ 1) ∨
+                                                      ∃ N,
+                                                        N = nextOpening b M ∧
+                                                          InWay b M ∧
+                                                            IsMove ds M N ∧
+                                                              1 / 8 < N ∧
+                                                                N < 7 / 8 ∧
+                                                                  ¬InWay b N ∧
+                                                                    ¬InWay c N ∧
+                                                                      ¬InWay f N ∧
+                                                                        ¬InWay x N ∧
+                                                                          ¬InWay 1 N ∧
+                                                                            (LonelyAt ds N ∨
+                                                                              ∃ r ∈ ds,
+                                                                                InWay r N ∧
+                                                                                  IsMove ds N (nextOpening r N) ∧
+                                                                                    r ≠ 1 ∧
+                                                                                      r ≠ b ∧ r ≠ c ∧ r ≠ f ∧ r ≠ x)))
+'_private.TailFSelectedPremiseDischargeDec4V3.0.N8Review.TailFSelectedPremiseDischargeDec4V3.first_opening_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFSelectedPremiseDischargeDec4V3.0.N8Review.TailFSelectedPremiseDischargeDec4V3.first_b_return_ratio' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFSelectedPremiseDischargeDec4V3.actual_prefix_f_selected_c_active_L_discharge_guards' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

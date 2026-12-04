@@ -1,0 +1,103 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKOneActiveDec4CoreV1.lean:91:28: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKOneActiveDec4CoreV1.lean:91:28: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKOneActiveDec4CoreV1.lean:171:10: error: linarith failed to find a contradiction
+case h
+b c x F G H J K : ℝ
+hb : 0 < b
+hc : 0 < c
+hx : 0 < x
+hcb : 3 * c < b
+hwCF : InWay c F
+hG : G = nextOpening c F
+hwBG : InWay b G
+hH : H = nextOpening b G
+hwxH : InWay x H
+hJ : J = nextOpening x H
+hwBJ : InWay b J
+hK : K = nextOpening b J
+hcK : InWay c K
+Nc : ℤ
+hcG : c * G = ↑Nc + 1 / 8
+left✝³ : F < G
+right✝ : c * (G - F) < 1 / 4
+w✝² : ℤ
+left✝² : b * H = ↑w✝² + 1 / 8
+hGH : G < H
+hbGH : b * (H - G) < 1 / 4
+w✝¹ : ℤ
+left✝¹ : x * J = ↑w✝¹ + 1 / 8
+hHJ : H < J
+hxHJ : x * (J - H) < 1 / 4
+w✝ : ℤ
+left✝ : b * K = ↑w✝ + 1 / 8
+hJK : J < K
+hbJK : b * (K - J) < 1 / 4
+a✝ : 1 * b ≤ 3 * ?m.170
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKOneActiveDec4CoreV1.lean:176:10: error: linarith failed to find a contradiction
+case h
+b c x F G H J K : ℝ
+hb : 0 < b
+hc : 0 < c
+hx : 0 < x
+hcb : 3 * c < b
+hwCF : InWay c F
+hG : G = nextOpening c F
+hwBG : InWay b G
+hH : H = nextOpening b G
+hwxH : InWay x H
+hJ : J = nextOpening x H
+hwBJ : InWay b J
+hK : K = nextOpening b J
+hcK : InWay c K
+Nc : ℤ
+hcG : c * G = ↑Nc + 1 / 8
+left✝³ : F < G
+right✝ : c * (G - F) < 1 / 4
+w✝² : ℤ
+left✝² : b * H = ↑w✝² + 1 / 8
+hGH : G < H
+hbGH : b * (H - G) < 1 / 4
+w✝¹ : ℤ
+left✝¹ : x * J = ↑w✝¹ + 1 / 8
+hHJ : H < J
+hxHJ : x * (J - H) < 1 / 4
+w✝ : ℤ
+left✝ : b * K = ↑w✝ + 1 / 8
+hJK : J < K
+hbJK : b * (K - J) < 1 / 4
+hcGH : c * (H - G) < 1 / 12
+a✝ : 1 * b ≤ 3 * ?m.215
+⊢ False
+failed
+'N8Review.ZCodeTailKOneActiveDec4CoreV1.own_opening_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV1.own_opening_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV1.scaled_gap_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV1.time_gap_of_speed_lb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV1.speed_ratio_from_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV1.clear_after_own_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV1.one_clear_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV1.actual_max_opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV1.actual_step_at_no_first_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV1.actual_history_c_active_K_separates_x' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV1.actual_history_f_active_K_separates_x' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV1.actual_history_f_fresh_at_M_separates_x' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV1.actual_history_f_fresh_at_N_separates_x' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

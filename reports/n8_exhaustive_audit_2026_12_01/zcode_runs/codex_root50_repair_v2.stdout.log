@@ -1,0 +1,517 @@
+OpenAI Codex v0.171.0-alpha.13.2
+--------
+workdir: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_2026_12_04
+model: gpt-6.1-sol
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: medium
+reasoning summaries: none
+session id: 01a23e88-c762-7341-a94f-8b6eaa126292
+--------
+user
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.
+FOLLOW-UP to the Root50 repair. Same contract, D/ZCodeWorkerContract2026_12_04_v1.txt; same scratch directory D/zcode_scratch_codex_2026_12_04; write nothing anywhere else. D = reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02.
+KERNEL RESULTS of your V11 files, run by root with the canonical checker:
+  Root50XActualSelectorDec4V11 — exit 0, standard axioms only. It stays as it is; do not touch it.
+  Root50BPhaseWindowsDec4V11 — exit 1, two errors; its log is D/Root50BPhaseWindowsDec4V11.check_v1.log.
+DIAGNOSTICS, from the kernel:
+  168:8, `rw [h0] at hw` fails. `hw` has type `InWay (g ((fun i => i) ⟨0, ⋯⟩)) (9 / g 2 / 8)`; the index is not syntactically `g 0`, so the rewrite finds no `g 0`. Proposed direction, not checked: `have hw0 : InWay (g 0) (9 / g 2 / 8) := hw`, then rewrite at `hw0`.
+  173:7, in `ratio_phase (d := g 1) (C := 9) (q := g 2) h2pos 1 (by norm_num; exact hband.1) (by norm_num; exact h12lt)`: `norm_num` tries to synthesize `MulRightStrictMono ℝ`, which does not exist here. The statement of `ratio_phase` is in D/Parent2529PhasesV1.lean, lines 18 to 20 (search root ran: `grep -n -A4 'theorem ratio_phase' D/Parent2529PhasesV1.lean`): `{d C q : ℝ} (hq : 0 < q) (z : ℤ) (hl : (8*(z:ℝ)-1)*q < C*d) (hu : C*d < (8*(z:ℝ)+1)*q) : InWay d (C/q/8) ∧ nextOpening d (C/q/8) = ((z:ℝ)+1/8)/d`. So the two side goals at z = 1 are `7*g 2 < 9*g 1` and `9*g 1 < 9*g 2`. Supply them by a route that does not ask for that class; proposed, not checked: `by push_cast; linarith`, or `by convert hband.2 using 1 <;> ring`. The same call shape appears at lines 184, 191, 197, 205, 211 and 217 (search root ran: `grep -n ratio_phase D/Root50BPhaseWindowsDec4V11.lean`); repair all seven the same way.
+Before you finish, read the rest of the V11 file for the same two fault shapes, so that one new version answers all of them.
+DELIVERABLES: D/zcode_scratch_codex_2026_12_04/Root50BPhaseWindowsDec4V12.lean, statements unchanged from V11, every declaration with its own `#print axioms` line, no sorry; and D/zcode_scratch_codex_2026_12_04/Root50RepairDec4V12Record.json with sha256, the changes per diagnostic with line numbers, and what is unverified without a compiler.
+FINAL message: file names, hashes, changes per diagnostic, what is unverified.
+2026-12-04T00:57:36.806363Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer realm=\"OAuth\", resource_metadata=\"https://mcp.linear.app/.well-known/oauth-protected-resource/mcp\", scope=\"read write\"" })
+codex
+I’ll read BPhase V11 and its kernel log, repair both fault shapes across the file, and write V12 plus its repair record. I’ll leave X11 untouched and won’t run a compiler.
+exec
+/bin/zsh -lc "cat '../ZCodeWorkerContract2026_12_04_v1.txt' '../Root50BPhaseWindowsDec4V11.check_v1.log' 'Root50BPhaseWindowsDec4V11.lean'" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_2026_12_04
+ succeeded in 0ms:
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.
+WORKER CONTRACT — n=8 native cascade programme, ZCode root, 2026-12-04.
+The owner handed control of this workflow to ZCode root today. The Codex-rooted workflow is wound down; its handover is the frontier.
+
+FRAME — read these three files in full before anything else (paths relative to /Users/trentpalelei/Desktop/Math Ex):
+  reports/n8_exhaustive_audit_2026_12_01/OWNER_FRAMEWORK_ANCHOR_v1.txt
+  docs/n8/RULES_n8_v5.md
+  reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt
+The module directory D is reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02 .
+
+WHAT IS PAID: D/IntegratedNativeResultsV41.lean (Common41) is the last accepted common import. The handover states what its modules prove and at what scope. Paid results are reused at their exact statements, not proved again. Two further modules are checked but not yet integrated: D/TailFSelectedPremiseDischargeDec4V5.lean and D/Root50BSelectorDec4V6.lean.
+
+HARD CONSTRAINTS
+ 1. Existing files are immutable, including whitespace. Never edit, rename, move or delete an existing file. Every deliverable is a NEW file with a unique versioned name. A fix to a failed version is a new version number; the failed file stays on disk unchanged.
+ 2. Write only inside D, or where your task names.
+ 3. Workers do not run the compiler: no lean, lake, checker script or language server. ZCode root is the sole serial Lean checker. Reason through the code; you cannot compile.
+ 4. No new vectors, populations, sweeps, trials, cascade/certifier/generator runs. No edits to active proof data, the canonical audit manifest or SQLite. No git commits.
+ 5. Exact rationals only. No floats. No slack stated as fact.
+ 6. Every theorem, lemma and private helper ends with its own `#print axioms` line. No sorry, admit, native_decide or new axiom.
+ 7. Framework objects only: boundary set, reading, opening, InWay, IsMove, actual maximum taken over ACTIVE readers only, cascade. Do not use density, coverage or supply-demand, recurrence, window floors, clock formulas, global move/time/termination budgets, caps, or a template from the literature. An exact local travel bound attached to one named actual move is allowed.
+ 8. A "selected" or "actual" move is never inferred from an opening identity. It comes from an explicit IsMove input that the theorem takes and returns.
+ 9. Physical speeds are positive and pairwise distinct; no stationary-runner convention. Normalized readings may tie. A normalized-reading result applied to the physical per-runner theorem needs its arrangement, subject, d_min, image and time-rescaling join; say where that applies.
+10. Say only what you did. A worker's FINAL means delivered, not accepted. Do not write "complete", "closed" or "full mechanism" for a partial result; mark it PARTIAL and name the complement.
+11. Routine choices and retries are authorized. Do not pause for approval. If information is truly missing, state the assumption you took and continue.
+12. The owner's standing rule on exceptions: for any exception, counterexample or outlier you meet, give (i) the feature that sets it apart, (ii) what forces its witness or its failure, (iii) whether it is the same mechanism as the rest or a different one, each with a derivation. If one of the three is missing, mark it NOT UNDERSTOOD. A count of exceptions is not an understanding of them.
+'N8Review.Root50BPhaseWindowsDec4V11.B1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V11.B4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V11.B5a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V11.B5b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V11.B6a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V11.B6b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V11.B6c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V11.B1_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V11.B1_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V11.B4_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V11.B4_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V11.B5_clear_if_not_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V11.B5_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V11.B6_clear_if_not_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V11.B6_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BPhaseWindowsDec4V11.lean:168:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  g 0
+in the target expression
+  InWay (g ((fun i => i) ⟨0, ⋯⟩)) (9 / g 2 / 8)
+
+case «0»
+g : Fin 7 → ℝ
+hp0 : Root50Domain g
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 3 ≤ g 2
+h2u : g 2 ≤ 4
+h3l : 4 ≤ g 3
+h3u : g 3 ≤ 5
+h4l : 6 ≤ g 4
+h4u : g 4 ≤ 7
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+h2pos : 0 < g 2
+hw : InWay (g ((fun i => i) ⟨0, ⋯⟩)) (9 / g 2 / 8)
+⊢ (fun i => i) ⟨0, ⋯⟩ = 1 ∧ B1 g ∧ nextOpening (g 1) (9 / g 2 / 8) = 9 / g 1 / 8 ∨
+    (fun i => i) ⟨0, ⋯⟩ = 4 ∧ B4 g ∧ nextOpening (g 4) (9 / g 2 / 8) = 17 / g 4 / 8 ∨
+      (fun i => i) ⟨0, ⋯⟩ = 5 ∧ B5a g ∧ nextOpening (g 5) (9 / g 2 / 8) = 17 / g 5 / 8 ∨
+        (fun i => i) ⟨0, ⋯⟩ = 5 ∧ B5b g ∧ nextOpening (g 5) (9 / g 2 / 8) = 25 / g 5 / 8 ∨
+          (fun i => i) ⟨0, ⋯⟩ = 6 ∧ B6a g ∧ nextOpening (g 6) (9 / g 2 / 8) = 57 / g 6 / 8 ∨
+            (fun i => i) ⟨0, ⋯⟩ = 6 ∧ B6b g ∧ nextOpening (g 6) (9 / g 2 / 8) = 65 / g 6 / 8 ∨
+              (fun i => i) ⟨0, ⋯⟩ = 6 ∧ B6c g ∧ nextOpening (g 6) (9 / g 2 / 8) = 73 / g 6 / 8
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BPhaseWindowsDec4V11.lean:173:7: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  MulRightStrictMono ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+'N8Review.Root50BPhaseWindowsDec4V11.B_phase_of_active' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V11.B_actual_maximum_phase' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+import Root50BSelectorDec4V6
+
+/-! Rules: 1, 7, 8, 9, 13, 15, 16, 18, 20, 22.
+Exact phase windows and actual maximum-setter opening at B=9/g2 for the
+existing parent-50 domain. Times remain in scaled R=8t coordinates;
+the physical time is explicitly t=R/8. -/
+namespace N8Review.Root50BPhaseWindowsDec4V11
+
+open Fresh Fresh.Cascade Fresh.Localisation
+open N8Review.Parent2529CascadeV3 N8Review.Parent2529Phases
+open N8Review.Root50BSelectorDec4V6
+
+def B1 (g : Fin 7 → ℝ) : Prop := 7*g 2 < 9*g 1 ∧ 9*g 1 < 9*g 2
+
+#print axioms B1
+
+def B4 (g : Fin 7 → ℝ) : Prop := 15*g 2 < 9*g 4 ∧ 9*g 4 < 17*g 2
+
+#print axioms B4
+
+def B5a (g : Fin 7 → ℝ) : Prop := 15*g 2 < 9*g 5 ∧ 9*g 5 < 17*g 2
+
+#print axioms B5a
+
+def B5b (g : Fin 7 → ℝ) : Prop := 23*g 2 < 9*g 5 ∧ 9*g 5 < 25*g 2
+
+#print axioms B5b
+
+def B6a (g : Fin 7 → ℝ) : Prop := 55*g 2 < 9*g 6 ∧ 9*g 6 < 57*g 2
+
+#print axioms B6a
+
+def B6b (g : Fin 7 → ℝ) : Prop := 63*g 2 < 9*g 6 ∧ 9*g 6 < 65*g 2
+
+#print axioms B6b
+
+def B6c (g : Fin 7 → ℝ) : Prop := 71*g 2 < 9*g 6 ∧ 9*g 6 < 73*g 2
+
+#print axioms B6c
+
+theorem B1_clear_if_not_band {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hnot : ¬ B1 g) : (1/8:ℝ) ≤ distInt (g 1*(9/g 2/8)) := by
+  rcases hp with ⟨_,h1l,_,h2l,h2u,_,_,_,_,_,_,_,_,h12⟩
+  have hpos : (0:ℝ)<g 2 := by linarith
+  have hlow : g 2 ≤ 9*g 1 := by nlinarith
+  have htop : 9*g 1 ≤ 9*g 2 := by nlinarith [h12]
+  by_cases h7 : 9*g 1 ≤ 7*g 2
+  · apply ratio_clear hpos 0 <;> norm_num <;> linarith
+  · have h7' : 7*g 2 < 9*g 1 := lt_of_not_ge h7
+    by_cases heq : 9*g 1 = 9*g 2
+    · apply ratio_clear hpos 1 <;> norm_num <;> nlinarith
+    · have h9 : 9*g 1 < 9*g 2 := lt_of_le_of_ne htop heq
+      exact (hnot ⟨h7',h9⟩).elim
+
+#print axioms B1_clear_if_not_band
+
+theorem B1_band_of_way {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hw : InWay (g 1) (9/g 2/8)) : B1 g := by
+  by_contra hn
+  exact (not_lt_of_ge (B1_clear_if_not_band hp hn)) hw
+
+#print axioms B1_band_of_way
+
+theorem B4_clear_if_not_band {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hnot : ¬ B4 g) : (1/8:ℝ) ≤ distInt (g 4*(9/g 2/8)) := by
+  rcases hp with ⟨_,_,_,_,h2u,_,_,h4l,h4u,_,_,_,_,_⟩
+  have hpos : (0:ℝ)<g 2 := by linarith
+  have hlow : 9*g 2 ≤ 9*g 4 := by nlinarith
+  have hhigh : 9*g 4 ≤ 23*g 2 := by nlinarith
+  by_cases h15 : 9*g 4 ≤ 15*g 2
+  · apply ratio_clear hpos 1 <;> norm_num <;> linarith
+  · have h15' : 15*g 2 < 9*g 4 := lt_of_not_ge h15
+    have h17 : 17*g 2 ≤ 9*g 4 := by
+      by_contra hh
+      exact hnot ⟨h15',lt_of_not_ge hh⟩
+    apply ratio_clear hpos 2 <;> norm_num <;> linarith
+
+#print axioms B4_clear_if_not_band
+
+theorem B4_band_of_way {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hw : InWay (g 4) (9/g 2/8)) : B4 g := by
+  by_contra hn
+  exact (not_lt_of_ge (B4_clear_if_not_band hp hn)) hw
+
+#print axioms B4_band_of_way
+
+theorem B5_clear_if_not_bands {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hnot : ¬ B5a g ∧ ¬ B5b g) :
+    (1/8:ℝ) ≤ distInt (g 5*(9/g 2/8)) := by
+  rcases hp with ⟨_,_,_,h2l,h2u,_,_,_,_,h5l,h5u,_,_,_⟩
+  have hpos : (0:ℝ)<g 2 := by linarith
+  have hlow : 15*g 2 < 9*g 5 := by nlinarith
+  have hhigh : 9*g 5 ≤ 24*g 2 := by nlinarith
+  by_cases h17 : 17*g 2 ≤ 9*g 5
+  · by_cases h23 : 9*g 5 ≤ 23*g 2
+    · apply ratio_clear hpos 2 <;> norm_num <;> linarith
+    · have h23' : 23*g 2 < 9*g 5 := lt_of_not_ge h23
+      have h25 : 9*g 5 < 25*g 2 := by linarith [hhigh]
+      exact (hnot.2 ⟨h23',h25⟩).elim
+  · have hlt17 : 9*g 5 < 17*g 2 := lt_of_not_ge h17
+    exact (hnot.1 ⟨hlow,hlt17⟩).elim
+
+#print axioms B5_clear_if_not_bands
+
+theorem B5_band_of_way {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hw : InWay (g 5) (9/g 2/8)) : B5a g ∨ B5b g := by
+  by_cases ha : B5a g
+  · exact Or.inl ha
+  · by_cases hb : B5b g
+    · exact Or.inr hb
+    · have hclear := B5_clear_if_not_bands hp ⟨ha,hb⟩
+      exact (not_lt_of_ge hclear hw).elim
+
+#print axioms B5_band_of_way
+
+theorem B6_clear_if_not_bands {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hnot : ¬ B6a g ∧ ¬ B6b g ∧ ¬ B6c g) :
+    (1/8:ℝ) ≤ distInt (g 6*(9/g 2/8)) := by
+  rcases hp with ⟨_,_,_,h2l,h2u,_,_,_,_,_,_,h6l,h6u,_⟩
+  have hpos : (0:ℝ)<g 2 := by linarith
+  have hlow : 55*g 2 < 9*g 6 := by nlinarith
+  have hhigh : 9*g 6 < 79*g 2 := by nlinarith
+  by_cases h63 : 9*g 6 ≤ 63*g 2
+  · have h57 : 57*g 2 ≤ 9*g 6 := by
+      by_contra h
+      exact (hnot.1 ⟨by linarith [hlow], by linarith⟩).elim
+    apply ratio_clear hpos 7 <;> norm_num <;> linarith
+  · have h63' : 63*g 2 < 9*g 6 := lt_of_not_ge h63
+    by_cases h71 : 9*g 6 ≤ 71*g 2
+    · have h65 : 65*g 2 ≤ 9*g 6 := by
+        by_contra h
+        exact (hnot.2.1 ⟨by linarith [h63'], by linarith⟩).elim
+      apply ratio_clear hpos 8 <;> norm_num <;> linarith
+    · have h71' : 71*g 2 < 9*g 6 := lt_of_not_ge h71
+      have h73 : 73*g 2 ≤ 9*g 6 := by
+        by_contra h
+        exact (hnot.2.2 ⟨h71', by linarith [hhigh]⟩).elim
+      apply ratio_clear hpos 9 <;> norm_num <;> linarith
+
+#print axioms B6_clear_if_not_bands
+
+theorem B6_band_of_way {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hw : InWay (g 6) (9/g 2/8)) : B6a g ∨ B6b g ∨ B6c g := by
+  by_cases ha : B6a g
+  · exact Or.inl ha
+  · by_cases hb : B6b g
+    · exact Or.inr (Or.inl hb)
+    · by_cases hc : B6c g
+      · exact Or.inr (Or.inr hc)
+      · have hclear := B6_clear_if_not_bands hp ⟨ha,hb,hc⟩
+        exact (not_lt_of_ge hclear hw).elim
+
+#print axioms B6_band_of_way
+
+theorem B_phase_of_active {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (i : Fin 7) (hw : InWay (g i) (9/g 2/8)) :
+    (i=1 ∧ B1 g ∧ nextOpening (g 1) (9/g 2/8)=9/g 1/8) ∨
+    (i=4 ∧ B4 g ∧ nextOpening (g 4) (9/g 2/8)=17/g 4/8) ∨
+    (i=5 ∧ B5a g ∧ nextOpening (g 5) (9/g 2/8)=17/g 5/8) ∨
+    (i=5 ∧ B5b g ∧ nextOpening (g 5) (9/g 2/8)=25/g 5/8) ∨
+    (i=6 ∧ B6a g ∧ nextOpening (g 6) (9/g 2/8)=57/g 6/8) ∨
+    (i=6 ∧ B6b g ∧ nextOpening (g 6) (9/g 2/8)=65/g 6/8) ∨
+    (i=6 ∧ B6c g ∧ nextOpening (g 6) (9/g 2/8)=73/g 6/8) := by
+  have hp0 := hp
+  rcases hp with ⟨h0,h1l,h1u,h2l,h2u,h3l,h3u,h4l,h4u,h5l,h5u,h6l,h6u,h12⟩
+  have h2pos : (0:ℝ)<g 2 := by linarith
+  fin_cases i
+  · rw [h0] at hw
+    exact ((not_lt_of_ge (by
+      apply ratio_clear h2pos 0 <;> norm_num <;> linarith)) hw).elim
+  · have hband := B1_band_of_way hp0 hw
+    have h12lt : g 1 < g 2 :=
+      (mul_lt_mul_left (by norm_num : (0:ℝ) < 9)).mp hband.2
+    have hph := ratio_phase (d := g 1) (C := 9) (q := g 2) h2pos 1
+      (by norm_num; exact hband.1) (by norm_num; exact h12lt)
+    left
+    refine ⟨rfl,hband, ?_⟩
+    calc
+      nextOpening (g 1) (9/g 2/8) = (((1:ℤ):ℝ)+1/8)/g 1 := hph.2
+      _ = 9/g 1/8 := by ring
+  · exact ((not_lt_of_ge (B_clear_0_2_3 hp0 2 (by decide) (by decide) (by decide) (by decide))) hw).elim
+  · exact ((not_lt_of_ge (B_clear_0_2_3 hp0 3 (by decide) (by decide) (by decide) (by decide))) hw).elim
+  · have hband := B4_band_of_way hp0 hw
+    have hph := ratio_phase (d := g 4) (C := 9) (q := g 2) h2pos 2
+      (by norm_num; exact hband.1) (by norm_num; exact hband.2)
+    exact Or.inr (Or.inl ⟨rfl,hband, by
+      calc
+        nextOpening (g 4) (9/g 2/8) = (((2:ℤ):ℝ)+1/8)/g 4 := hph.2
+        _ = 17/g 4/8 := by ring⟩)
+  · rcases B5_band_of_way hp0 hw with ha | hb
+    · have hph := ratio_phase (d := g 5) (C := 9) (q := g 2) h2pos 2
+        (by norm_num; exact ha.1) (by norm_num; exact ha.2)
+      exact Or.inr (Or.inr (Or.inl ⟨rfl,ha, by
+        calc
+          nextOpening (g 5) (9/g 2/8) = (((2:ℤ):ℝ)+1/8)/g 5 := hph.2
+          _ = 17/g 5/8 := by ring⟩))
+    · have hph := ratio_phase (d := g 5) (C := 9) (q := g 2) h2pos 3
+        (by norm_num; exact hb.1) (by norm_num; exact hb.2)
+      have hopen : nextOpening (g 5) (9/g 2/8) = 25/g 5/8 := by
+        calc
+          nextOpening (g 5) (9/g 2/8) = (((3:ℤ):ℝ)+1/8)/g 5 := hph.2
+          _ = 25/g 5/8 := by ring
+      exact Or.inr (Or.inr (Or.inr (Or.inl ⟨rfl,hb,hopen⟩)))
+  · rcases B6_band_of_way hp0 hw with ha | hb | hc
+    · have hph := ratio_phase (d := g 6) (C := 9) (q := g 2) h2pos 7
+        (by norm_num; exact ha.1) (by norm_num; exact ha.2)
+      exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inl ⟨rfl,ha, by
+        calc
+          nextOpening (g 6) (9/g 2/8) = (((7:ℤ):ℝ)+1/8)/g 6 := hph.2
+          _ = 57/g 6/8 := by ring⟩))))
+    · have hph := ratio_phase (d := g 6) (C := 9) (q := g 2) h2pos 8
+        (by norm_num; exact hb.1) (by norm_num; exact hb.2)
+      exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inl ⟨rfl,hb, by
+        calc
+          nextOpening (g 6) (9/g 2/8) = (((8:ℤ):ℝ)+1/8)/g 6 := hph.2
+          _ = 65/g 6/8 := by ring⟩)))))
+    · have hph := ratio_phase (d := g 6) (C := 9) (q := g 2) h2pos 9
+        (by norm_num; exact hc.1) (by norm_num; exact hc.2)
+      have hopen : nextOpening (g 6) (9/g 2/8) = 73/g 6/8 := by
+        calc
+          nextOpening (g 6) (9/g 2/8) = (((9:ℤ):ℝ)+1/8)/g 6 := hph.2
+          _ = 73/g 6/8 := by ring
+      exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr ⟨rfl,hc,hopen⟩)))))
+
+#print axioms B_phase_of_active
+
+/-- The actual B step has one of the exact coordinate opening phases above.
+The maximum is supplied by `isMove_step`; equal maxima are preserved because
+the conclusion reports the actual `step`, not a selected proxy. -/
+theorem B_actual_maximum_phase {g : Fin 7 → ℝ} (hp : Root50Domain g) :
+    step (readings g) (9/g 2/8)=9/g 2/8 ∨
+    ∃ i : Fin 7,
+      InWay (g i) (9/g 2/8) ∧
+      ((B1 g ∧ i=1 ∧ step (readings g) (9/g 2/8)=9/g 1/8) ∨
+       (B4 g ∧ i=4 ∧ step (readings g) (9/g 2/8)=17/g 4/8) ∨
+       (B5a g ∧ i=5 ∧ step (readings g) (9/g 2/8)=17/g 5/8) ∨
+       (B5b g ∧ i=5 ∧ step (readings g) (9/g 2/8)=25/g 5/8) ∨
+       (B6a g ∧ i=6 ∧ step (readings g) (9/g 2/8)=57/g 6/8) ∨
+       (B6b g ∧ i=6 ∧ step (readings g) (9/g 2/8)=65/g 6/8) ∨
+       (B6c g ∧ i=6 ∧ step (readings g) (9/g 2/8)=73/g 6/8)) := by
+  rcases B_actual_step_confined hp with hfix | ⟨i,hi,hway,hstep⟩
+  · exact Or.inl hfix
+  · have hph := B_phase_of_active hp i hway
+    rcases hph with h1 | h4 | h5a | h5b | h6a | h6b | h6c
+    · rcases h1 with ⟨rfl,hband,hopen⟩
+      exact Or.inr ⟨1,hway,Or.inl ⟨hband,rfl,hstep.trans hopen⟩⟩
+    · rcases h4 with ⟨rfl,hband,hopen⟩
+      exact Or.inr ⟨4,hway,Or.inr (Or.inl ⟨hband,rfl,hstep.trans hopen⟩)⟩
+    · rcases h5a with ⟨rfl,hband,hopen⟩
+      exact Or.inr ⟨5,hway,Or.inr (Or.inr (Or.inl ⟨hband,rfl,hstep.trans hopen⟩))⟩
+    · rcases h5b with ⟨rfl,hband,hopen⟩
+      exact Or.inr ⟨5,hway,Or.inr (Or.inr (Or.inr (Or.inl ⟨hband,rfl,hstep.trans hopen⟩)))⟩
+    · rcases h6a with ⟨rfl,hband,hopen⟩
+      exact Or.inr ⟨6,hway,Or.inr (Or.inr (Or.inr (Or.inr (Or.inl ⟨hband,rfl,hstep.trans hopen⟩))))⟩
+    · rcases h6b with ⟨rfl,hband,hopen⟩
+      exact Or.inr ⟨6,hway,Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inl ⟨hband,rfl,hstep.trans hopen⟩)))))⟩
+    · rcases h6c with ⟨rfl,hband,hopen⟩
+      exact Or.inr ⟨6,hway,Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr ⟨hband,rfl,hstep.trans hopen⟩)))))⟩
+
+#print axioms B_actual_maximum_phase
+
+end N8Review.Root50BPhaseWindowsDec4V11
+
+codex
+The log places the typeclass failure in V11’s `mul_lt_mul_left` cancellation. I’ll derive `g 1 < g 2` from the named multiplied inequality with arithmetic, then use `push_cast` and named-hypothesis arithmetic for all fourteen `ratio_phase` side goals. I found one index-sensitive rewrite and will normalize its hypothesis before rewriting.
+exec
+/bin/zsh -lc "python3 - <<'PY'
+from pathlib import Path
+import re
+src=Path('Root50BPhaseWindowsDec4V11.lean').read_text()
+s=src.replace('Root50BPhaseWindowsDec4V11','Root50BPhaseWindowsDec4V12')
+s=s.replace('  · rw [h0] at hw\\n    exact ((not_lt_of_ge (by\\n      apply ratio_clear h2pos 0 <;> norm_num <;> linarith)) hw).elim','  · have hw0 : InWay (g 0) (9/g 2/8) := hw\\n    rw [h0] at hw0\\n    exact ((not_lt_of_ge (by\\n      apply ratio_clear h2pos 0 <;> norm_num <;> linarith)) hw0).elim')
+s=s.replace('    have h12lt : g 1 < g 2 :=\\n      (mul_lt_mul_left (by norm_num : (0:ℝ) < 9)).mp hband.2','    have hupper : 9*g 1 < 9*g 2 := hband.2\\n    have h12lt : g 1 < g 2 := by nlinarith only [hupper]')
+s,n=re.subn(r'\\(by norm_num; exact (hband\\.[12]|h12lt|ha\\.[12]|hb\\.[12]|hc\\.[12])\\)',r'(by push_cast; nlinarith only [\\1])',s)
+assert n==14,n
+assert s.count('ratio_phase ')==7
+assert 'mul_lt_mul_left' not in s
+assert 'rw [h0] at hw\\n' not in s
+p=Path('Root50BPhaseWindowsDec4V12.lean')
+with p.open('x') as f: f.write(s)
+def signatures(t): return [re.sub(r'\\s+',' ',m.group()) for m in re.finditer(r'"'^(?:def|theorem|lemma) '"\\w+[\\s\\S]*?:=',t,re.M)]
+assert signatures(src)==signatures(s)
+assert re.findall(r'"'^(?:def|theorem|lemma) ('"\\w+)',s,re.M)==re.findall(r'"'^#print axioms ('"\\w+)',s,re.M)
+assert not re.search(r'\\b(?:sorry|admit|native_decide|axiom)\\b',s)
+for i,l in enumerate(s.splitlines(),1):
+ if any(x in l for x in ['hw0','hupper','h12lt','ratio_phase','push_cast','namespace ','end ']): print(f'{i}: {l}')
+print('Static signature/print/forbidden-token checks passed. Entire V11 source inspected for both fault shapes.')
+PY" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_2026_12_04
+ succeeded in 0ms:
+7: namespace N8Review.Root50BPhaseWindowsDec4V12
+168:   · have hw0 : InWay (g 0) (9/g 2/8) := hw
+169:     rw [h0] at hw0
+171:       apply ratio_clear h2pos 0 <;> norm_num <;> linarith)) hw0).elim
+173:     have hupper : 9*g 1 < 9*g 2 := hband.2
+174:     have h12lt : g 1 < g 2 := by nlinarith only [hupper]
+175:     have hph := ratio_phase (d := g 1) (C := 9) (q := g 2) h2pos 1
+176:       (by push_cast; nlinarith only [hband.1]) (by push_cast; nlinarith only [h12lt])
+185:     have hph := ratio_phase (d := g 4) (C := 9) (q := g 2) h2pos 2
+186:       (by push_cast; nlinarith only [hband.1]) (by push_cast; nlinarith only [hband.2])
+192:     · have hph := ratio_phase (d := g 5) (C := 9) (q := g 2) h2pos 2
+193:         (by push_cast; nlinarith only [ha.1]) (by push_cast; nlinarith only [ha.2])
+198:     · have hph := ratio_phase (d := g 5) (C := 9) (q := g 2) h2pos 3
+199:         (by push_cast; nlinarith only [hb.1]) (by push_cast; nlinarith only [hb.2])
+206:     · have hph := ratio_phase (d := g 6) (C := 9) (q := g 2) h2pos 7
+207:         (by push_cast; nlinarith only [ha.1]) (by push_cast; nlinarith only [ha.2])
+212:     · have hph := ratio_phase (d := g 6) (C := 9) (q := g 2) h2pos 8
+213:         (by push_cast; nlinarith only [hb.1]) (by push_cast; nlinarith only [hb.2])
+218:     · have hph := ratio_phase (d := g 6) (C := 9) (q := g 2) h2pos 9
+219:         (by push_cast; nlinarith only [hc.1]) (by push_cast; nlinarith only [hc.2])
+263: end N8Review.Root50BPhaseWindowsDec4V12
+Static signature/print/forbidden-token checks passed. Entire V11 source inspected for both fault shapes.
+
+exec
+/bin/zsh -lc 'shasum -a 256 Root50BPhaseWindowsDec4V12.lean' in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_2026_12_04
+ succeeded in 0ms:
+010f32eb6c6ee2ef50c3ec24899cc525ebdf833df5ee9b57029ec9e89a09a317  Root50BPhaseWindowsDec4V12.lean
+
+exec
+/bin/zsh -lc "python3 - <<'PY'
+from pathlib import Path
+import json,re
+p=Path('Root50BPhaseWindowsDec4V12.lean'); s=p.read_text()
+stack=[]
+for c in re.sub(r'/\\*[\\s\\S]*?\\*/','',s):
+ if c in '([{⟨': stack.append(c)
+ elif c in ')]}⟩': assert stack and stack.pop()=={')':'(',']':'[','}':'{','⟩':'⟨'}[c]
+assert not stack
+record={
+ 'status':'PARTIAL — delivered, uncompiled; not accepted',
+ 'file':p.name,
+ 'sha256':'010f32eb6c6ee2ef50c3ec24899cc525ebdf833df5ee9b57029ec9e89a09a317',
+ 'hash_method':'shasum -a 256 run on the final Lean source',
+ 'source':'Root50BPhaseWindowsDec4V11.lean in the same scratch directory',
+ 'diagnostic_source':'../Root50BPhaseWindowsDec4V11.check_v1.log',
+ 'changes':[
+  {'diagnostic':'V11 168:8: rw [h0] at hw cannot find syntactic g 0 after fin_cases', 'v12_lines':[168,169,170,171], 'repair':'Introduce hw0 : InWay (g 0) (9/g 2/8) := hw by definitional conversion; rewrite h0 at hw0 and use hw0 in the clearance contradiction.'},
+  {'diagnostic':'V11 173:7: failed synthesis of MulRightStrictMono ℝ', 'v12_lines':[173,174,175,176], 'repair':'The logged location is the mul_lt_mul_left cancellation. Remove that application, expose hupper : 9*g 1 < 9*g 2, and derive h12lt : g 1 < g 2 by nlinarith only [hupper]. Supply the B1 upper phase goal from h12lt after push_cast; positivity of the constant 9 is handled by exact arithmetic.'},
+  {'diagnostic':'Same ratio_phase side-goal fault shape: repair all seven calls', 'v12_lines':[175,176,185,186,192,193,198,199,206,207,212,213,218,219], 'repair':'Replace norm_num; exact in all fourteen side proofs with push_cast; nlinarith only [the named band projection], except B1 upper uses the derived h12lt. Cast normalization and arithmetic prove the original side goals without the failing ordered multiplication cancellation API.'},
+  {'diagnostic':'New immutable version requirement', 'v12_lines':[7,263], 'repair':'Rename namespace and end to N8Review.Root50BPhaseWindowsDec4V12.'}
+ ],
+ 'whole_file_review':{
+  'performed':'Read the entire V11 file and log before writing V12, including all declarations following B_phase_of_active.',
+  'index_rewrite_shape':'One rw [h0] at hw occurrence; repaired with hw0. No additional index-sensitive rewrite found.',
+  'ratio_phase_shape':'Seven calls, fourteen side proofs; all repaired. The separate mul_lt_mul_left application is removed.',
+  'other_norm_num':'Retained existing ratio_clear proofs; they are not the ratio_phase side-proof shape, and the preceding declarations have standard-axiom output in the supplied V11 log.'
+ },
+ 'static_verification':{
+  'statements':'All seven definitions and ten theorem statements unchanged from V11; no premises added or conclusions weakened.',
+  'axiom_prints':[{'name':l.removeprefix('#print axioms '),'line':i} for i,l in enumerate(s.splitlines(),1) if l.startswith('#print axioms ')],
+  'checks':['17 declaration names match 17 individual axiom-print names in order.','Lexical delimiters balanced; this is not Lean parsing.','No sorry, admit, native_decide or new axiom.','Sole import remains Root50BSelectorDec4V6; no X import.'],
+  'compiler_run':False
+ },
+ 'unverified':['Lean parsing, elaboration and execution of hw0 conversion, push_cast and nlinarith remain unverified without a compiler.','All actual printed axiom footprints must be checked by ZCode root; source-level axiom-print presence does not establish their output.','No new acceptance or integration is claimed.'],
+ 'preserved_scope':['Seven B bands over four readers are unchanged.','Physical time remains t=R/8.','Existing actual step evidence is retained; no selected move is inferred from an opening identity.','No whole-parent closure or downstream leading-return/x6/selector/tie discharge.','X11 was not modified; user reports kernel exit 0 with standard axioms. X11 remains conditional on the named actual A→X branch, on which simultaneous x2/x5 activity makes B strictly later than T and excludes the nominal tie.'],
+ 'writes':'Only Root50BPhaseWindowsDec4V12.lean and Root50RepairDec4V12Record.json in the requested scratch directory.'
+}
+with Path('Root50RepairDec4V12Record.json').open('x') as f:
+ json.dump(record,f,indent=2,ensure_ascii=False); f.write('\\n')
+json.loads(Path('Root50RepairDec4V12Record.json').read_text())
+print('Record JSON parsed; lexical delimiter check passed.')
+PY" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_2026_12_04
+ succeeded in 0ms:
+Record JSON parsed; lexical delimiter check passed.
+
+exec
+/bin/zsh -lc 'shasum -a 256 Root50BPhaseWindowsDec4V12.lean Root50RepairDec4V12Record.json' in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_2026_12_04
+ succeeded in 0ms:
+010f32eb6c6ee2ef50c3ec24899cc525ebdf833df5ee9b57029ec9e89a09a317  Root50BPhaseWindowsDec4V12.lean
+5e97979a13d5caa8d9dfacc3419f625c106c7ee0e9bc633a9d3a9878f74185c8  Root50RepairDec4V12Record.json
+
+codex
+Delivered **PARTIAL, uncompiled** in the requested scratch directory:
+
+- `Root50BPhaseWindowsDec4V12.lean`  
+  SHA256: `010f32eb6c6ee2ef50c3ec24899cc525ebdf833df5ee9b57029ec9e89a09a317`
+- `Root50RepairDec4V12Record.json`  
+  SHA256: `5e97979a13d5caa8d9dfacc3419f625c106c7ee0e9bc633a9d3a9878f74185c8`
+
+Repairs:
+
+- **168:8:** introduce explicitly typed `hw0`, then rewrite there.
+- **173:7:** replace the failing multiplication cancellation with arithmetic from named `hupper`.
+- **All seven phase calls:** replace fourteen side proofs with `push_cast` and named-hypothesis arithmetic.
+
+Reviewed the entire V11 file for both fault shapes. Statements and individual axiom prints are preserved. X11 is untouched.
+
+Static checks passed; Lean elaboration, tactic execution, and printed axioms remain unverified pending root’s compiler check.
+tokens used
+85,252
+Delivered **PARTIAL, uncompiled** in the requested scratch directory:
+
+- `Root50BPhaseWindowsDec4V12.lean`  
+  SHA256: `010f32eb6c6ee2ef50c3ec24899cc525ebdf833df5ee9b57029ec9e89a09a317`
+- `Root50RepairDec4V12Record.json`  
+  SHA256: `5e97979a13d5caa8d9dfacc3419f625c106c7ee0e9bc633a9d3a9878f74185c8`
+
+Repairs:
+
+- **168:8:** introduce explicitly typed `hw0`, then rewrite there.
+- **173:7:** replace the failing multiplication cancellation with arithmetic from named `hupper`.
+- **All seven phase calls:** replace fourteen side proofs with `push_cast` and named-hypothesis arithmetic.
+
+Reviewed the entire V11 file for both fault shapes. Statements and individual axiom prints are preserved. X11 is untouched.
+
+Static checks passed; Lean elaboration, tactic execution, and printed axioms remain unverified pending root’s compiler check.

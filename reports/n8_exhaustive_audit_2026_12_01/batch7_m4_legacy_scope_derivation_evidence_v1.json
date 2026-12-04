@@ -1,0 +1,90 @@
+{
+  "rules": [
+    13,
+    17,
+    18,
+    20,
+    22
+  ],
+  "observed_utc": "2026-12-01T10:01:56.748974+00:00",
+  "scope": "Strengthening within the current predicates and already existing pilot counterexample; no new arrangement experiment, proof source edit or compiler invocation.",
+  "sources": [
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/MechDataBatch.lean",
+      "sha256": "c33040469015b88c0d36b1105ce201715e0d1c658b16f8a668fb3da93ea70694",
+      "declarations": [
+        {
+          "name": "M4CertSound",
+          "line": 170,
+          "source": "def M4CertSound (n : Fin 7 → ℤ) : Prop :=\n  ∀ (ρ : Fin 7 → ℝ) (U0 : Fresh.UClosure.UTable) (a0 : Fin 7) (Aex0 : ℚ)\n    (steps : List Fresh.UClosure.Step),\n    (∀ k, 0 < ρ k) → Fresh.UClosure.UFine ρ U0 →\n      Fresh.UClosure.ChainRealized ρ U0 a0 Aex0 steps → False\n\n/-- **The M4 admission consumption** (composes the two OWED links, both stated exactly\nonce): certificate no-chain (`M4CertSound`) + link-5 compactness\n(`Fresh.UClosure.ChainlessClear`) give every arrangement in the box a clear point\n`R₀ ∈ [1,7]` — the M4 kill's assembly-facing conclusion. -/\n"
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4CertSound.lean",
+      "sha256": "586c1367a4980610e8feb177f5a29daad79a65e626008e9b216fa253979ed15e",
+      "declarations": [
+        {
+          "name": "dfsZone",
+          "line": 132,
+          "source": "def dfsZone (n : Fin 7 → ℤ) (U : UTable) (b : Fin 7) (A B : ℚ) : Prop :=\n  ∃ j : ℕ, 1 ≤ j ∧ A = ((8 * j - 1 : ℕ) : ℚ) ∧ B = ((8 * j + 1 : ℕ) : ℚ) ∧\n    ((A : ℝ) / (dfsHi n U b : ℝ)) < 7\n\n/-- The soft filters of a candidate child step at a node (verbatim: zone of the tightened\nfamily, entry below the frontier sup `P`, zone fresh) — the part the E810 monotone side\nsupplies for real chains; the seam-feasibility part is derived from the machinery. -/\n-- STANDING: DEFINITION\n"
+        },
+        {
+          "name": "DfsSoft",
+          "line": 140,
+          "source": "def DfsSoft (n : Fin 7 → ℤ) (st : DfsNode) (b : Fin 7) (A B : ℚ) : Prop :=\n  dfsZone n st.U b A B ∧ ((A : ℝ) / (dfsHi n st.U b : ℝ)) < (st.P : ℝ) ∧\n    (b, B) ∉ st.seen\n\n/-- The full child filters at a node (verbatim): soft filters + both seam bounds feasible on\nthe node table (the two `gt` calls = `uStep` surviving). -/\n-- STANDING: DEFINITION\n"
+        },
+        {
+          "name": "DfsSoftAdm",
+          "line": 205,
+          "source": "def DfsSoftAdm (n : Fin 7 → ℤ) : DfsNode → List Step → Prop\n  | _, [] => True\n  | st, s :: rest =>\n    DfsSoft n st s.b s.A s.B ∧\n      ∀ V : UTable, uStep st.U st.a s.b st.Aex s.A s.B = some V →\n        DfsSoftAdm n (childState n st s.b s.B V) rest\n\n/-- **OWED — the root-admissibility closure (the E810 side of the DFS enumeration).**  Every\nreal chain's opening matches a tree root whose table it realizes, and the chain's steps pass\nthe soft filters along the induced path.  Discharges from: the start-zone enumeration of the\nDFS roots (a W₀ chain's first zone straddles 1, so it is a start zone the DFS tried) + the\nstrict-monotone reading of E810's covering chains (entry below the frontier sup, zones\nfresh).  Same hypothesis status as `EnvChain`'s envelope conditions inside\n`Fresh.UClosure.E810ChainCover`. -/\n-- STANDING: OWED\n"
+        },
+        {
+          "name": "DfsRootAdm",
+          "line": 220,
+          "source": "def DfsRootAdm (n : Fin 7 → ℤ) (T : List DfsCert) : Prop :=\n  ∀ (ρ : Fin 7 → ℝ) (U0 : UTable) (a0 : Fin 7) (Aex0 : ℚ) (steps : List Step),\n    (∀ k, 0 < ρ k) → UFine ρ U0 → ChainRealized ρ U0 a0 Aex0 steps →\n      ∃ t ∈ T, t.root.a = a0 ∧ t.root.Aex = Aex0 ∧ UFine ρ t.root.U ∧\n        DfsSoftAdm n t.root steps\n\n/-! ## 3. The conversion lemma (the \"any realized opening\" quantifier) -/\n\n/-- A chain realized from ANY opening table is realized from ANY OTHER table realized by the\nsame readings: each step's two seam bounds are satisfied by `ρ` (carried by `ChainRealized`,\ntable-independent), so the step's two `add`s survive on the new table\n(`uAdd_none_of_fine_sat`) and propagate it realized (`uAdd_fine_some`), and the continuation\nre-projects onto the reconstructed table (the induction re-bases the target per step). -/\n"
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ReachUtcProof.lean",
+      "sha256": "e46fe79e65f041eaa7f2b51bd7c2c23612160dcde7d8d15ad5962849bcf20541",
+      "declarations": [
+        {
+          "name": "unrestricted_false",
+          "line": 2047,
+          "source": "theorem unrestricted_false :\n    ∃ ρ : Fin 7 → ℝ, (∀ k, 0 < ρ k) ∧ UFine ρ tbl2 ∧\n      ChainRealized ρ tbl2 (3 : Fin 7) (9 : ℚ) [⟨(1 : Fin 7), (2 : ℚ), (8 : ℚ)⟩] := by\n  refine ⟨ρbad, ?_, ?_, ?_⟩\n  · intro k\n    fin_cases k <;> simp only [ρbad] <;> norm_num\n  · intro i j\n    fin_cases i <;> fin_cases j <;>\n      first\n        | exact bhof_none_of rfl\n        | exact bhof_some (by norm_num [BHolds, ρbad])\n  · refine ⟨tbl2, ?_, by norm_num, by norm_num, ?_, ?_, ?_⟩\n    · exact uStep_eq_some' (by norm_num) (by norm_num) (by norm_num)\n        (uAdd_eq_some_self (by simp [uKeepCur, tbl2_c_3_1] <;> norm_num))\n        (uAdd_eq_some_self (by simp [uKeepCur, tbl2_c_1_3] <;> norm_num))\n    · show ((ρbad 3 / ρbad 1 : ℝ)) < (((9 / 2 : ℚ) : ℝ))\n      norm_num [ρbad]\n    · show ((ρbad 1 / ρbad 3 : ℝ)) < (((8 / 9 : ℚ) : ℝ))\n      norm_num [ρbad]\n    · show ((ρbad 1 / ρbad 0 : ℝ)) < (((8 / 7 : ℚ) : ℝ))\n      norm_num [ρbad]\n\n#print axioms unrestricted_false\n\n/-! The pilot consumption note: the leaf's zone-form domination `no_zone_chain_leaf2` IS the\n`DfsPruneDomZone`-condition of the transcribed tree `tree2` up to the definitional\nunfolding `tree2 = DfsCert.prune node2` and `node2 = ⟨tbl2, 3, 9, 18/7, _⟩` (the\n`DfsPruneDomZone.prune` case's statement is exactly `no_zone_chain_leaf2`'s conclusion;\nthe wrapper definition is omitted here because Lean's codegen linter rejects the\n`Real`-dependent proof term for a theorem-shaped def — the composition\n`m4CertSound_of_forest_zone` consumes it directly). -/\n\n\n\nend Fresh.M4Cert\n"
+        }
+      ]
+    }
+  ],
+  "derivations": [
+    {
+      "id": "M4CERTSOUND-ANY-N",
+      "statement": "For arbitrary n:Fin7→ℤ, ¬Fresh.MechDataBatch.M4CertSound n, relative to current definitions and existing pilot theorem.",
+      "steps": [
+        "Fresh.M4Cert.unrestricted_false:2047 suppliesρ,hpos,hfine,hchain with U0=Fresh.M4CertRung2_1_1_3_4_5_5_7.tbl2,a0=3,Aex0=9,steps=[⟨1,2,8⟩].",
+        "The body of M4CertSound n atMechDataBatch:170 has no occurrence ofn and quantifies everyρ,U0,a0,Aex0,steps with exactlyhpos,hfine,hchain as its inputs.",
+        "Apply an assumed M4CertSound n to those five arguments and three proofs; its conclusion isFalse. No particular box faces,forest,prune or certificate data is needed."
+      ],
+      "verification": "Exact mathematical instantiation by source inspection; not a new compiled theorem or newly replayed pilot."
+    },
+    {
+      "id": "ROOTADM-ANY-N-FOREST",
+      "statement": "For arbitrary n:Fin7→ℤ andT:List DfsCert, ¬DfsRootAdm n T, relative to current definitions and existing pilot theorem.",
+      "steps": [
+        "Use exactly the positive realized pilot witness above. DfsRootAdm n T:220 quantifies it without requiring a box/zone guard,so an assumed instance must return a matchingt∈T andDfsSoftAdm n t.root [⟨1,2,8⟩].",
+        "Unfold the first cons case ofDfsSoftAdm:205. Its first conjunct isDfsSoft n t.root 1 2 8. The first conjunct ofDfsSoft:140 isdfsZone n t.root.U 1 2 8.",
+        "UnfolddfsZone:132. In particular it suppliesj:Nat with1≤j and(8:ℚ)=((8*j+1:Nat):ℚ).",
+        "From1≤j,8*j+1≥9. Casting intoℚ contradicts8=8*j+1. Thus no such root/soft path exists,regardless ofn,T or table bounds."
+      ],
+      "verification": "Explicit source-level arithmetic derivation; no generated certificate or new Lean build. No claim that any individual zone prune premise is false follows from this."
+    }
+  ],
+  "exception_understanding": {
+    "feature": "Legacy M4CertSound forbids every realized chain globally,independently ofboxn; RootAdm requests a soft zone path for every realized chain,including non-tooth ones.",
+    "forced_failure": "The existing positiveUFine pilot continuation hasA2,B8. It directly contradicts global chain exclusion and cannot satisfy requiredB=8*j+1 withj≥1.",
+    "mechanism_comparison": "An overbroad legacy interface/guard mismatch; the repaired zone prune theorem itself is not refuted. Independent pinned M4 zone assembly remains paid. This supplies no counterexample to physical isolation."
+  },
+  "not_done": "No current-source kernel replay/refutation theorem generated. Imported pilot/body identities beyond recorded current source hashes remain in root verification scope."
+}

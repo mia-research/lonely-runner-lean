@@ -1,0 +1,7 @@
+'Fresh.MixedStepFourParamArrangement.high_subject_param' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.MixedStepFourParamArrangement.gap_properties' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.MixedStepFourParamArrangement.low_subject_param' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.MixedStepFourParamArrangement.mixed_four_param_all' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.MixedStepFourParamArrangement.mixedFourParamArrangement_isolation' depends on axioms: [propext,
+ choice,
+ Quot.sound]

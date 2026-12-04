@@ -1,0 +1,322 @@
+{
+ "ACTIVE_WORKFLOW": {
+  "zcode_root_2026_12_04": {
+   "resume_queue_status": [
+    {
+     "module": "TailFSelectedPremiseDischargeDec4V5",
+     "status": "checked (handover)",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "Root50BSelectorDec4V6",
+     "status": "checked (handover)",
+     "next": "reviewed APPROVE-EXACT-SCOPE, no findings (ZCodeReviewRoot50BSelectorV6_2026_12_04_v1.md)",
+     "integration": "ready for Common42"
+    },
+    {
+     "module": "TailFSelectedRecaptureAdapterDec4V2",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedRecaptureAdapterDec4V3",
+     "status": "root-authored; checked exit 0",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V1",
+     "status": "never checked",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V2",
+     "status": "root rebase; FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V3",
+     "status": "checked exit 0",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNDec4V3",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNDec4V4",
+     "status": "Claude repair; checked exit 0, 6 axiom prints",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V3",
+     "status": "never checked",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V4",
+     "status": "Claude rebase (also rebinds the N-step selector witness); checked exit 0, 3 axiom prints",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "ClaudeTailNativeRecaptureMapDec4CoreV1",
+     "status": "checked exit 0, 14 axiom prints",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "ClaudeTailNativeRecaptureMapDec4JoinV1",
+     "status": "checked exit 0, 1 axiom print",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+     "status": "checked exit 0, 20 axiom prints",
+     "next": "reviewed APPROVE-EXACT-SCOPE, no findings (ZCodeReviewAfterXFastReturn2026_12_04_v1.md)",
+     "integration": "ready for Common42"
+    },
+    {
+     "module": "ClaudeTailAfterXFastReturnDec4JoinV1",
+     "status": "checked exit 0, 1 axiom print",
+     "next": "reviewed APPROVE-EXACT-SCOPE, no findings (same file)",
+     "integration": "ready for Common42"
+    },
+    {
+     "module": "ZCodeTailKAnchorAfterDec4V1",
+     "status": "FAILED (retained): 328:63, 329:63, 331:62",
+     "next": "V2 repair by ZCode subagent, running",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50XActualSelectorDec4V10",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50XActualSelectorDec4V11",
+     "status": "codex repair, statements unchanged; checked exit 0",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V10",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V11",
+     "status": "codex repair; FAILED (retained): 168:8, 173:7",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V12",
+     "status": "codex repair; checked exit 0",
+     "next": "review running",
+     "integration": "not integrated"
+    }
+   ],
+   "wave_1_updates_1100_aest": {
+    "returned": [
+     "codex round 1 (2 min): Root50XActualSelectorDec4V11, Root50BPhaseWindowsDec4V11; X11 passed, BPhaseV11 failed with two new errors",
+     "codex round 2 (1.5 min, resumed session): Root50BPhaseWindowsDec4V12; passed",
+     "Claude (8.5 min, fresh session): TailFreshOutsiderYClearMActiveNDec4V4 and RawJoinDec4V4; both passed at first check",
+     "reviews: Root50BSelectorDec4V6 APPROVE-EXACT-SCOPE (ZCodeReviewRoot50BSelectorV6_2026_12_04_v1.md); AfterX pair APPROVE-EXACT-SCOPE (ZCodeReviewAfterXFastReturn2026_12_04_v1.md)"
+    ],
+    "check_records": [
+     "ZCODE_ROOT_CHECK_CODX_ROOT50_V11_w1.json",
+     "ZCODE_ROOT_CHECK_CODX_ROOT50_BPHASE_V12_w1.json",
+     "ZCODE_ROOT_CHECK_CLAUDE_H1_FRESHY_V4_w1.json"
+    ],
+    "immutability": "manifest re-verified after every external return: 570 of 570 match"
+   },
+   "worker_availability": {
+    "claude": "5-hour usage limit reached at about 11:12 AEST on 2026-12-04 (resets 13:30 AEST). One run lost: the AfterX case-tree launch returned the limit message. Slot empty until the reset.",
+    "codex": "available; bounded tasks only; session 01a23e88-c762-7341-a94f-8b6eaa126292",
+    "zcode_subagents": "unaffected"
+   },
+   "owed_gates": {
+    "rules_auditor_claude_agent": "OWED. The rules-auditor agent runs on Claude Code and returned the limit message for owner_report_2026_12_04_v2 at about 11:12 AEST. Until 13:30 AEST new briefs and owner reports are checked by an isolated ZCode subagent running the same agent definition (.claude/agents/rules-auditor.md); outputs carry [PROVISIONAL \u2014 rules-auditor unavailable]. Re-check with the Claude agent after 13:30 AEST."
+   },
+   "wave_2": {
+    "afterx_case_tree": "ZCode subagent drafting ClaudeTailAfterXFastReturnDec4CasesV1 on ZCodeBriefClaudeAfterXCaseTree2026_12_04_v2.txt (rules-auditor: Breaches NONE before the limit); scratch D/claude_scratch_2026_12_04",
+    "codex_root50_leading_return": "HELD until the Root50 review returns; brief ZCodeBriefCodexRoot50LeadingReturn2026_12_04_v1.txt (rules-auditor: Breaches NONE)",
+    "arw2_classification": "ZCode subagent writing D/ZCodeClosedDomainMechanismClasses2026_12_04_v1.md on ZCodeBriefClosedDomainMechanismClasses2026_12_04_v1.txt (rules-auditor: Breaches NONE)"
+   }
+  },
+  "status": "active_zcode_root_wave_1_reviews_running"
+ },
+ "CURRENT_STATE": {
+  "zcode_root_2026_12_04": {
+   "resume_queue_status": [
+    {
+     "module": "TailFSelectedPremiseDischargeDec4V5",
+     "status": "checked (handover)",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "Root50BSelectorDec4V6",
+     "status": "checked (handover)",
+     "next": "reviewed APPROVE-EXACT-SCOPE, no findings (ZCodeReviewRoot50BSelectorV6_2026_12_04_v1.md)",
+     "integration": "ready for Common42"
+    },
+    {
+     "module": "TailFSelectedRecaptureAdapterDec4V2",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedRecaptureAdapterDec4V3",
+     "status": "root-authored; checked exit 0",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V1",
+     "status": "never checked",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V2",
+     "status": "root rebase; FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V3",
+     "status": "checked exit 0",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNDec4V3",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNDec4V4",
+     "status": "Claude repair; checked exit 0, 6 axiom prints",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V3",
+     "status": "never checked",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V4",
+     "status": "Claude rebase (also rebinds the N-step selector witness); checked exit 0, 3 axiom prints",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "ClaudeTailNativeRecaptureMapDec4CoreV1",
+     "status": "checked exit 0, 14 axiom prints",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "ClaudeTailNativeRecaptureMapDec4JoinV1",
+     "status": "checked exit 0, 1 axiom print",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+     "status": "checked exit 0, 20 axiom prints",
+     "next": "reviewed APPROVE-EXACT-SCOPE, no findings (ZCodeReviewAfterXFastReturn2026_12_04_v1.md)",
+     "integration": "ready for Common42"
+    },
+    {
+     "module": "ClaudeTailAfterXFastReturnDec4JoinV1",
+     "status": "checked exit 0, 1 axiom print",
+     "next": "reviewed APPROVE-EXACT-SCOPE, no findings (same file)",
+     "integration": "ready for Common42"
+    },
+    {
+     "module": "ZCodeTailKAnchorAfterDec4V1",
+     "status": "FAILED (retained): 328:63, 329:63, 331:62",
+     "next": "V2 repair by ZCode subagent, running",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50XActualSelectorDec4V10",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50XActualSelectorDec4V11",
+     "status": "codex repair, statements unchanged; checked exit 0",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V10",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V11",
+     "status": "codex repair; FAILED (retained): 168:8, 173:7",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V12",
+     "status": "codex repair; checked exit 0",
+     "next": "review running",
+     "integration": "not integrated"
+    }
+   ],
+   "wave_1_updates_1100_aest": {
+    "returned": [
+     "codex round 1 (2 min): Root50XActualSelectorDec4V11, Root50BPhaseWindowsDec4V11; X11 passed, BPhaseV11 failed with two new errors",
+     "codex round 2 (1.5 min, resumed session): Root50BPhaseWindowsDec4V12; passed",
+     "Claude (8.5 min, fresh session): TailFreshOutsiderYClearMActiveNDec4V4 and RawJoinDec4V4; both passed at first check",
+     "reviews: Root50BSelectorDec4V6 APPROVE-EXACT-SCOPE (ZCodeReviewRoot50BSelectorV6_2026_12_04_v1.md); AfterX pair APPROVE-EXACT-SCOPE (ZCodeReviewAfterXFastReturn2026_12_04_v1.md)"
+    ],
+    "check_records": [
+     "ZCODE_ROOT_CHECK_CODX_ROOT50_V11_w1.json",
+     "ZCODE_ROOT_CHECK_CODX_ROOT50_BPHASE_V12_w1.json",
+     "ZCODE_ROOT_CHECK_CLAUDE_H1_FRESHY_V4_w1.json"
+    ],
+    "immutability": "manifest re-verified after every external return: 570 of 570 match"
+   },
+   "worker_availability": {
+    "claude": "5-hour usage limit reached at about 11:12 AEST on 2026-12-04 (resets 13:30 AEST). One run lost: the AfterX case-tree launch returned the limit message. Slot empty until the reset.",
+    "codex": "available; bounded tasks only; session 01a23e88-c762-7341-a94f-8b6eaa126292",
+    "zcode_subagents": "unaffected"
+   },
+   "owed_gates": {
+    "rules_auditor_claude_agent": "OWED. The rules-auditor agent runs on Claude Code and returned the limit message for owner_report_2026_12_04_v2 at about 11:12 AEST. Until 13:30 AEST new briefs and owner reports are checked by an isolated ZCode subagent running the same agent definition (.claude/agents/rules-auditor.md); outputs carry [PROVISIONAL \u2014 rules-auditor unavailable]. Re-check with the Claude agent after 13:30 AEST."
+   },
+   "wave_2": {
+    "afterx_case_tree": "ZCode subagent drafting ClaudeTailAfterXFastReturnDec4CasesV1 on ZCodeBriefClaudeAfterXCaseTree2026_12_04_v2.txt (rules-auditor: Breaches NONE before the limit); scratch D/claude_scratch_2026_12_04",
+    "codex_root50_leading_return": "HELD until the Root50 review returns; brief ZCodeBriefCodexRoot50LeadingReturn2026_12_04_v1.txt (rules-auditor: Breaches NONE)",
+    "arw2_classification": "ZCode subagent writing D/ZCodeClosedDomainMechanismClasses2026_12_04_v1.md on ZCodeBriefClosedDomainMechanismClasses2026_12_04_v1.txt (rules-auditor: Breaches NONE)"
+   }
+  },
+  "status": "active_zcode_root_wave_1_reviews_running"
+ }
+}

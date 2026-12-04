@@ -1,0 +1,12 @@
+{
+  "observed_at_utc": "2026-12-01T09:25:29.594782+00:00",
+  "artifact": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/bandwin4143_41_43_refined_v1.jsonl",
+  "baseline_bytes": 503251,
+  "baseline_sha256": "35fa4b5c83d03d0926c861a8a6ba50eac80b2bba9a94da6ede9fb946585d4f3b",
+  "current_bytes": 628451,
+  "current_sha256": "7a20e07f19ff37e79cf402ef9d3d7955113a85a7a8dca0aeeef5f78f2dbd16ab",
+  "changed_during_read": false,
+  "baseline_is_exact_current_prefix": true,
+  "saved_baseline_prefix": "reports/n8_exhaustive_audit_2026_12_01/batch5_band4143_refined_baseline_prefix_v1.jsonl",
+  "boundary": "Preserves recoverable original bytes; current append does not establish passBcompletion or bank coverage."
+}

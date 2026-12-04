@@ -1,0 +1,40 @@
+{
+  "trust_boundary": "Only rebuilt local dependencies; external package/toolchain oleans trusted. No existing campaign build fallback.",
+  "modules": {},
+  "lean_version": "Lean (version 4.29.1, arm64-apple-darwin24.6.0, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)",
+  "external_paths": [
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/Cli/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/batteries/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/Qq/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/aesop/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/proofwidgets/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/importGraph/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/plausible/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/mathlib/.lake/build/lib/lean",
+    "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/lib/lean"
+  ],
+  "requested_targets": [
+    "Fresh.Framework"
+  ],
+  "surface": "nested_fresh",
+  "closure_size": 1,
+  "closure_checked": 0,
+  "context": {
+    "compiler_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+    "lake_manifest_sha256": "4e82765d31334ab5d2f20d9ccaa097ef0c4e1b3986b806aba3adaf37b11396d5",
+    "external_paths": [
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/Cli/.lake/build/lib/lean",
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/batteries/.lake/build/lib/lean",
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/Qq/.lake/build/lib/lean",
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/aesop/.lake/build/lib/lean",
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/proofwidgets/.lake/build/lib/lean",
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/importGraph/.lake/build/lib/lean",
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/plausible/.lake/build/lib/lean",
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/mathlib/.lake/build/lib/lean",
+      "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/lib/lean"
+    ]
+  },
+  "cache_provenance": "v1 trust-boundary manifest checked against current compiler, pins and package HEADs; each source/output/dependency hash revalidated below."
+}

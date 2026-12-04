@@ -1,0 +1,834 @@
+Fresh/ThreeBlockEndpointSingleton.lean:95:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:96:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:124:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:128:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:131:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:134:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:137:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:149:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:152:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:156:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:159:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:162:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:174:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:177:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:180:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:184:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:187:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:199:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:202:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:205:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:208:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:212:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:224:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:227:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:230:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:233:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:236:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:54:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:59:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:63:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:67:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:71:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:75:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:79:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:86:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:90:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:95:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:96:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:99:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:103:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:107:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:111:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:124:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:128:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:131:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:134:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:137:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:149:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:152:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:156:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:159:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:162:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:174:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:177:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:180:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:184:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:187:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:199:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:202:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:205:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:208:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:212:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:224:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:227:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:230:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:233:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:236:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:287:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:288:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:359:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:360:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:387:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:391:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:394:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:397:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:412:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:415:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:419:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:422:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:437:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:440:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:443:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:447:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:462:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:465:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:468:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:471:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:282:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:287:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:288:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:291:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:295:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:299:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:303:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:307:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:314:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:318:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:323:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:327:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:331:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:335:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:339:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:346:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:350:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:354:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:359:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:360:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:363:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:367:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:371:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:387:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:391:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:394:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:397:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:412:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:415:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:419:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:422:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:437:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:440:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:443:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:447:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:462:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:465:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:468:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:471:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:522:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:523:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:552:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:556:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:623:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:624:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:650:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:654:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:657:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:675:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:678:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:682:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:700:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:703:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:706:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:517:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:522:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:523:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:526:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:530:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:534:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:538:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:542:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:552:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:556:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:574:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:578:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:582:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:587:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:591:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:595:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:599:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:606:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:610:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:614:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:618:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:623:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:624:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:627:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:631:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:650:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:654:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:657:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:675:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:678:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:682:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:700:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:703:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:706:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:757:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:758:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:787:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:791:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:794:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:812:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:815:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:819:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:887:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:888:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:913:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:917:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:938:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:941:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:752:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:757:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:758:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:761:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:765:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:769:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:773:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:777:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:787:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:791:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:794:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:812:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:815:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:819:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:834:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:838:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:842:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:846:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:851:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:855:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:859:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:866:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:870:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:874:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:878:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:882:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:887:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:888:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:891:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:913:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:917:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:938:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:941:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:992:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:993:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1022:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1026:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1029:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1032:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1047:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1050:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1054:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1057:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1072:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1075:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1078:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1082:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1151:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1152:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1176:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:987:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:992:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:993:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:996:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1000:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1004:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1008:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1012:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1022:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1026:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1029:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1032:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1047:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1050:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1054:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1057:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1072:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1075:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1078:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1082:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1094:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1098:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1102:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1106:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1110:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1115:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1119:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1126:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1130:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1134:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1138:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1142:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1146:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1151:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1152:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockEndpointSingleton.lean:1176:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.ThreeBlockEndpointSingleton.endpoint_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.ThreeBlockEndpointSingleton.endpoint_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.ThreeBlockEndpointSingleton.endpoint_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.ThreeBlockEndpointSingleton.endpoint_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.ThreeBlockEndpointSingleton.endpoint_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.ThreeBlockEndpointSingleton.endpoint_all_subjects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.ThreeBlockEndpointSingleton.endpointSingleton_isolation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

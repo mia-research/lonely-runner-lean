@@ -1,0 +1,17 @@
+PASS :: g4 upper under B4: 17/3
+PASS :: X4 x0 lap0: 6 <= 17 and 17 <= 7*5
+PASS :: X4 x2 lap1 upper: 17*3 <= 15*5
+PASS :: X4 x3 lap1 lower: 9*6 <= 17*4
+PASS :: X4 x3 direct entry: 17*(153*9/15)/105 <= 15
+PASS :: X4 x3 W entry: 17*234/55 < 15*5
+PASS :: X4 x3 Z entry excluded: 375/49 > 51/7
+PASS :: X4 x1 lap0 lower: 6 <= 17*2
+PASS :: X4 x1 lap1 upper: 17*3 <= 15*5
+PASS :: X4 x5 lap2 lower: 6 < 7
+PASS :: X4 x5 lap3 upper: 17*8 <= 31*5
+PASS :: X4 x6 lap9 lower: 73*(17/3) <= 17*25
+PASS :: X4 x6 lap11 upper: 17*26 <= 95*5
+PASS :: fresh x1 beats x5: 25*(7/3) < 9*7
+PASS :: fresh x1 beats x6 lap10: 81*(7/3) <= 9*25
+PASS :: fresh x1 beats x6 lap11: 89*(7/3) <= 9*25
+ALL PASS

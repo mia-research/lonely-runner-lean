@@ -1,0 +1,103 @@
+{
+  "title": "Parent 50 exact X selector and B actual phase-family checkpoint",
+  "rules": [
+    1,
+    7,
+    8,
+    9,
+    13,
+    15,
+    16,
+    18,
+    20,
+    22
+  ],
+  "status": "[Lean drafts uncompiled; downstream B landing remains NOT UNDERSTOOD]",
+  "scope": "Existing parent ordinal 50 only, with its eight saved open residual records. No new vectors, samples, population, cascade run, or generator run.",
+  "parent_ordinal_zero_based": 50,
+  "parent_tuple": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    25
+  ],
+  "normalization": "R=8t; each named opening R=q/d corresponds to physical time t=R/8. All inequalities below use R coordinates.",
+  "A_to_X_branch": "On the branch x3 is InWay at A=9/g4, the actual A selector is x3, and X=9/g3. A-active x3 phase is 7g4<9g3. The x3 and x6 A-active bands are disjoint. The branch does not claim the start reaches A.",
+  "X_actual_selector": {
+    "clear_readers": "At X, x1, x3, x4 are clear under the parent bounds plus x3-active-at-A.",
+    "x2": "InWay iff 7g3<9g2<9g3; opening B=9/g2.",
+    "x5": "InWay iff 15g3<9g5<17g3; opening T=17/g5.",
+    "x6": "InWay iff 47g3<9g6<49g3; opening Y=49/g6.",
+    "actual_maximum": "Y<B and Y<T throughout the closed parent. Thus if x2 and x5 are both active, actual step is max(B,T), with equality/tie exactly 9g5=17g2. If only x2 is active among x2/x5, B wins even if x6 active. If x2 clear and x5 active, T beats Y. If x2/x5 clear but x6 active, Y is selected. If no candidate is active, X is fixed."
+  },
+  "B_actual_continuation": {
+    "clear": "At B=9/g2, g0, g2, g3 are clear throughout the closed parent.",
+    "actual_setter": "If B is reached, its actual step is fixed or set by x1,x4,x5,x6, with all simultaneous blockers and ties retained.",
+    "seven_exact_active_bands": [
+      {
+        "reader": "x1",
+        "condition": "7*g2<9*g1<9*g2",
+        "opening_R": "9/g1"
+      },
+      {
+        "reader": "x4",
+        "condition": "15*g2<9*g4<17*g2",
+        "opening_R": "17/g4"
+      },
+      {
+        "reader": "x5",
+        "condition": "15*g2<9*g5<17*g2",
+        "opening_R": "17/g5"
+      },
+      {
+        "reader": "x5",
+        "condition": "23*g2<9*g5<25*g2",
+        "opening_R": "25/g5"
+      },
+      {
+        "reader": "x6",
+        "condition": "55*g2<9*g6<57*g2",
+        "opening_R": "57/g6"
+      },
+      {
+        "reader": "x6",
+        "condition": "63*g2<9*g6<65*g2",
+        "opening_R": "65/g6"
+      },
+      {
+        "reader": "x6",
+        "condition": "71*g2<9*g6<73*g2",
+        "opening_R": "73/g6"
+      }
+    ],
+    "remaining": "The B phase module drafts exact reader-to-opening classification and actual maximum selection. Pairwise max-order regions among these seven windows, downstream handover, and clearance are not proved; mark this branch NOT UNDERSTOOD."
+  },
+  "paid_mechanism_fit": "Root2 V8 X arithmetic is reusable for the clear x1/x3/x4 and x5/x6 band reasoning, but its Root2Domain consumer requires g2<=3. Parent50 open cells have g2>3. Root1/SlowCore boxes require g4<=6, while these open cells have g4>6. No paid whole-parent clearance applies to the saved open cells.",
+  "provisional_geometry_claim": "[PROVISIONAL: covering] applies only to the exact parent/cell row transcription retained in the V1 JSON. No new whole-cell coverage claim is made.",
+  "source_hashes": {
+    "parent_roots": "23cc06640db3726e1d96bfffe760596997cb196f986a7ac491eba72a973b9040",
+    "parent_status": "b8859f68d5e9c839b3469935e893ba9b6f8135ec81b326b0b69daee95d47ce88",
+    "residual_cells": "6a50f9fa1251629cfd8d60fb9e5fa543a15925ff56bdd470aa7e7de2a356def5",
+    "root50_B_selector": "89abc052285c3e966748afe1aaf4ea562cf860f7e7d9cdb504c93d21d8e8edb9",
+    "root50_X_actual_selector": "344894f11923377e868bc765826c4f1d71117077595ed59d2024f46e0276302e",
+    "root50_B_phase_windows": "7b1fb9ef7f60c8fbd228c5ed9a70830a25376bea32c9e1cb9ea13e70128bec96",
+    "root2_domain": "8f62635ade13a1f18a2fc5aba994acdab8079c823bc50214eada11a8fff0e2e4",
+    "root2_X_phase": "4e6a7b541eed9ad1c8a1fff69fb8dfe448d9591399f7629c82d9ef91245f2ef2",
+    "rules": "62cd5b6cf837ea422f9eb9fd68f4a4b44ba8577340d70b81e4a2d3c77af62c27"
+  },
+  "stable_read_hashes_after": {
+    "parent_roots": "23cc06640db3726e1d96bfffe760596997cb196f986a7ac491eba72a973b9040",
+    "parent_status": "b8859f68d5e9c839b3469935e893ba9b6f8135ec81b326b0b69daee95d47ce88",
+    "residual_cells": "6a50f9fa1251629cfd8d60fb9e5fa543a15925ff56bdd470aa7e7de2a356def5",
+    "root50_B_selector": "89abc052285c3e966748afe1aaf4ea562cf860f7e7d9cdb504c93d21d8e8edb9",
+    "root50_X_actual_selector": "344894f11923377e868bc765826c4f1d71117077595ed59d2024f46e0276302e",
+    "root50_B_phase_windows": "7b1fb9ef7f60c8fbd228c5ed9a70830a25376bea32c9e1cb9ea13e70128bec96",
+    "root2_domain": "8f62635ade13a1f18a2fc5aba994acdab8079c823bc50214eada11a8fff0e2e4",
+    "root2_X_phase": "4e6a7b541eed9ad1c8a1fff69fb8dfe448d9591399f7629c82d9ef91245f2ef2",
+    "rules": "62cd5b6cf837ea422f9eb9fd68f4a4b44ba8577340d70b81e4a2d3c77af62c27"
+  },
+  "draft_status": "BSelectorV4, XActualSelectorV6, and BPhaseWindowsV6 are report-only drafts pending root compilation and independent review.",
+  "lean_phase_declaration": "N8Review.Root50BPhaseWindowsDec4V6.B_actual_maximum_phase"
+}

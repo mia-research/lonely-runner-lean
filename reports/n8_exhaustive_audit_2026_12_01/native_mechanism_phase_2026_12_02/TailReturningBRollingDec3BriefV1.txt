@@ -1,0 +1,21 @@
+Rules: 1,7,8,9,13,15,16,17,18,20,22.
+{
+  "id": "RW1-B-RETURN-RESOLUTION",
+  "item": 1,
+  "status": "working",
+  "owner": "/root/h1_handover_mechanism",
+  "output_prefix": "TailReturningBRollingDec3",
+  "priority": 1,
+  "started_at_utc": "2026-12-03T13:03:18.400433+00:00",
+  "frame_contract": {
+    "remaining_work_item": 1,
+    "actual_cascade_entry_and_hypotheses": "ActualG->H(b)->J(x),bactiveJ,andnextq=b.",
+    "forced_move_opening_clearance_or_applicability": "ExplainK=nextOpeningbJ,retainxandoldreadersorforcegenuinenextoutsider.",
+    "paid_reuse_and_consumer_connection": "PaidV4latexsignature,returned-secondlaws,actualb/c/b/fprefix.",
+    "unproved_premises_and_exceptions": "bclearJ/otherqandfreshc/fatKremainexplicit;notwhole-tailclosure."
+  },
+  "frame_review": {
+    "status": "root native-frame gate passed; independent review requested"
+  }
+}
+No newvectors/points/sweeps/cascade/certifier/generator runs. No activeproof/data/canonicalmanifest/SQLiteedits/commits. Rootsolecompiler. Uniqueversioned reportartifacts only. #printaxioms alltheorems. IndependentmathandFRAMEreviewbeforecredit. No physicaluniversalclaim withoutimage/subject/rescalingjoins. Actualmaximaonlyactivereaders,retainties. Readpaidworkbeforereprove. No importedclock/density/coverage/terminationbudgetproofshape.

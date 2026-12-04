@@ -1,0 +1,70 @@
+{
+  "scope": "source manifest for comparable-tail actual trajectory bridge v3",
+  "method": "read-only exact source inspection; algebraic derivation uses rational inequalities; no Lean invocation",
+  "sources": [
+    {
+      "path": "reports/n8_retrospective_2026_12_01/recovered_branch/GlobalTailAssembly.lean",
+      "sha256": "31c836b27717aeee927d59d896ae4453df0705355d1486b0b6cc6e35c154ebd9"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/NativeAnchorBranchIff.lean",
+      "sha256": "8bb32246be5455cf80b40fe65562615b3487f71365816b1ff9de2951744f171f"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/NativeRelativeAnchorStep.lean",
+      "sha256": "a3a49562bd20d7834767815987eccf0444ff0a4cb1cec9d861129bd8d0049af9"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/NativeOneReaderDeformation.lean",
+      "sha256": "d4a2fe528a093eba0976937b5065bbaff94d9b0b4fa17d0c6901ff82a5d83a0c"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/NativeEntryLabels.lean",
+      "sha256": "8945648d96b4b1dc973f94f2ca8b7ed4df32316cd88ead3a472252f6523c74b3"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/NativeReturnSinceExit.lean",
+      "sha256": "ecfc7f462748cbb7e85c4a69c4aad0c736f78820eade4de67361f9adff3bcfa3"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/NativeTwoSetterPacket.lean",
+      "sha256": "343ded2546f6b5bdb4a879bd23400e7d4bf765f75e80584ce73195d5ecb72c8b"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/Localisation.lean",
+      "sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/BandNoCarve.lean",
+      "sha256": "15eae968eefa52f39fdbc0a7bedf136629f6212a7edea29fbc6e88d053ae7233"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/NativeArbitraryFourthArrangement.lean",
+      "sha256": "5a1faea585b33c08a685f7b9fedc13b924bdcb6cdba7e3f7b81a0e658fd24c09"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/NativeFastSecondResetArrangement.lean",
+      "sha256": "584943a4998cc7a6b7e0a2f5ee8171f05e699d740c69795450f014cc31d5dd9a"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/NativeFastSecondReturnArrangement.lean",
+      "sha256": "8ec72870584466cbb84ba3946382528a42693a320feb9a79f0419b5b8deb43c9"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/NativeFastSecondFourthArrangement.lean",
+      "sha256": "bb80956151f8194aa013e5f79e09bbece8cd1331e5d47820d8ff6ceeeaaeeb49"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/NativeLargeFourthTail.lean",
+      "sha256": "f4bc5d8f9df4f406203aec16e812b8678f76d4323c13fac6b60660a8130e3ae3"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/NativeComparablePair.lean",
+      "sha256": "bd9164d801849be9754fa08a63121e45aedac913bd33ebfd101310d1aad1fcdb"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/NativeCanonicalReturn.lean",
+      "sha256": "21a8be766c68e0ed243ebcdd71a50925eff2146aada68857b75a2e3e60c65cb8"
+    }
+  ]
+}

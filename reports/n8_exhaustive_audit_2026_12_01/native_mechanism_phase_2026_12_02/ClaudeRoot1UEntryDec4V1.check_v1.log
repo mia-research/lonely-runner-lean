@@ -1,0 +1,6 @@
+'N8Review.ClaudeRoot1UEntry.ue_U_not_X5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UEntry.ue_U_not_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UEntry.ue_U_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UEntry.ue_slow_x4_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UEntry.ue_V1_x4_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UEntry.ue_V2_x4_clear' depends on axioms: [propext, Classical.choice, Quot.sound]

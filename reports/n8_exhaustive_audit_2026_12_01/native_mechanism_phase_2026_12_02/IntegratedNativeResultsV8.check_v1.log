@@ -1,0 +1,15 @@
+'N8Review.ClaudeRoot1NextAssemblyV2.rn_root1_cascade_fixes_ext' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeRoot1NextReachability.rn_root1_cascade_fixes_ext_R' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeRoot1NextReachability.rn_residual_Z_branch_fixes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailOutsiderDec3EntryV6.actual_prefix_active_G_forces_second_outsider' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1ResidualJoinDec3ExtendedV2.saved_cell_extended_reduced_consumer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

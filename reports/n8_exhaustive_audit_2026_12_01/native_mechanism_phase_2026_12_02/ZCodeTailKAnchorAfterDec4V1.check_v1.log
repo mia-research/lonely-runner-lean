@@ -1,0 +1,68 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKAnchorAfterDec4V1.lean:328:63: error: Application type mismatch: The argument
+  hw2
+has type
+  InWay 1 (9 / 8)
+but is expected to have type
+  InWay 1 V1
+in the application
+  hclV1_1 hw2
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKAnchorAfterDec4V1.lean:329:63: error: Application type mismatch: The argument
+  hw2
+has type
+  InWay v1 (9 / 8)
+but is expected to have type
+  InWay v1 V1
+in the application
+  hclV1_v1 hw2
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKAnchorAfterDec4V1.lean:331:62: error: Application type mismatch: The argument
+  hV2
+has type
+  V2 = nextOpening v2 V1
+but is expected to have type
+  ?m.643 = nextOpening v2 (9 / 8)
+in the application
+  own_opening_phase hv2pos hw2 hV2
+Error in Linarith.normalizeDenominatorsLHS: Expr.rewrite may not produce subgoals.
+'N8Review.ZCodeTailKAnchorAfterDec4V1.saved_noBand_supplies_second_clear_exclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V1.one_clear_at_nine_eighths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V1.anchor_label_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V1.anchor_clear_label_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V1.anchor_clear_at_own_opening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V1.active_at_Q_and_9_8_forces_gt_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V1.c_lap_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V1.b_lap_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V1.anchor_step_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V1.reader_label_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V1.x_phase_ledger_at_anchor_opening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V1.anchor_step_or_isolation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V1.actual_step_at_no_second_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V1.repeated_first_late_fresh_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V1.second_window_forced_three_handovers' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V1.anchor_return_continues_after_leaves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V1.anchor_return_normalized_second_window_continuation' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

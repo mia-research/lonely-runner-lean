@@ -1,0 +1,30 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV7.lean:18:13: error: unexpected token ')'; expected term
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV7.lean:65:41: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV7.lean:51:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV7.lean:116:41: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV7.lean:99:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'_private.TailFreshSlowReturnResolutionV7.0.N8Review.TailFreshSlowReturnResolutionV7.opening_gap_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV7.lean:207:14: error(lean.unknownIdentifier): Unknown constant `clear_after_own_exit`
+'_private.TailFreshSlowReturnResolutionV7.0.N8Review.TailFreshSlowReturnResolutionV7.choose_outsider' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFreshSlowReturnResolutionV7.b_selected_at_E_forces_outsider' does not depend on any axioms
+'N8Review.TailFreshSlowReturnResolutionV7.c_selected_intervene_or_resolve' does not depend on any axioms

@@ -1,0 +1,3 @@
+'N8Review.H1PhysicalAdapter.physical_isolation_and_cascadeFixes_of_hull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

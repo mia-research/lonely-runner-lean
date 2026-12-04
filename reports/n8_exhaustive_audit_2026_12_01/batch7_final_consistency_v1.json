@@ -1,0 +1,48 @@
+{
+  "status": "passed_scoped_consistency_checks",
+  "observed_at_utc": "2026-12-01T10:19:12.229215+00:00",
+  "replay_verification": "batch7_verification_v1.json",
+  "baseline_source_files": 23249,
+  "baseline_sources_unchanged_at_snapshot": true,
+  "observed_source_additions": 7,
+  "same_six_semantically_classified_versions": 6,
+  "new_or_changed_additions_pending_admission": 1,
+  "additions_pending": [
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4CertRung2_1_6_8_10_12_13_15.lean",
+      "sha256": "c9be11605897df791f1689e3f97cb0af1363f73a6d205d4df8d3114865a3d943",
+      "bytes": 3760859,
+      "mtime_ns": 1796118560336134137,
+      "changed_during_read": false,
+      "status": "observed_addition_pending_admission"
+    }
+  ],
+  "source_admission_is_not_compiler_acceptance": true,
+  "baseline_replay_counts": {
+    "checked": 233,
+    "queued": 23016
+  },
+  "closed_stored_roots_accounted": 4194,
+  "source_matched_pieces": 8395,
+  "whole_face_statement_matches": 8395,
+  "existing_plane_domains": 234,
+  "reference_import_counts": [
+    696,
+    9
+  ],
+  "reference_named_footprints": 19,
+  "manual_existing_signature_matches": 18,
+  "derived_M4_refutation_standard_axioms_reference_only": true,
+  "legacy_RootAdm_refutation": "source-level derivation only",
+  "live4143_data": {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/bandwin4143_41_43_refined_v1.jsonl",
+    "observed_bytes": 755272,
+    "observed_sha256": "e24998cec55fe04906140633e691e4fc651fe1cfdaf80d559c28f451df9bc4be",
+    "preserved_frozen_prefix": true,
+    "passBcompletion_inferred": false
+  },
+  "active_audit_compiler_sessions": [],
+  "full_audit_complete": false,
+  "integration_implemented": false,
+  "boundary": "Dated frozen-baseline/delta distinction; fixed4194population only, not arbitrary band tuples. Reference inspection and audit-only derivation not counted as fresh campaign source replay."
+}

@@ -1,0 +1,7 @@
+{
+  "exit_code": 0,
+  "comparisons": 19,
+  "script_sha256": "fb8c26ba33686ad779402548bab24647ec7490d5f58f404f125a9832011b9af8",
+  "log_sha256": "97d274d20dab2bddf08801935f0ab036942a9807bb6708615942a55d8c0a94bf",
+  "scope": "exact constants only; SURVIVES rows intervalnonemptiness,NOTactualreachability"
+}

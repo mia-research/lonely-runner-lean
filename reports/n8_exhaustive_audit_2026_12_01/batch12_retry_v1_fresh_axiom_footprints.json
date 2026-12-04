@@ -1,0 +1,12 @@
+{
+  "scope": "Textual printed axiom footprints in this single retry compile log only. No matching `declaration depends on axioms` lines were emitted; this is not evidence of an empty axiom dependency set.",
+  "module": "Fresh.Nv_OrderSixPropElevenN",
+  "module_status": "checked",
+  "printed_footprints": 0,
+  "footprints": [],
+  "unexpected_axioms": [],
+  "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/fresh_isolated_logs_v3/Fresh.Nv_OrderSixPropElevenN.20261202T071259990637.log",
+  "prior_attempt_statuses": [
+    "timeout"
+  ]
+}

@@ -1,0 +1,9 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3EntryV5.lean:41:5: warning: unused variable `hwbT`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'_private.TailReturningBRollingDec3EntryV5.0.N8Review.TailReturningBRollingDec3EntryV5.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailReturningBRollingDec3EntryV5.actual_prefix_qb_resolves_at_K' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

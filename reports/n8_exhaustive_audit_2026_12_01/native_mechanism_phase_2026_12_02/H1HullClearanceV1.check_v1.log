@@ -1,0 +1,435 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:29:47: error: linarith failed to find a contradiction
+case «2».h
+g : Fin 7 → ℝ
+hside : 7 * g 4 ≤ g 6
+h0 : g 0 = 1
+h1l : 99 / 32 ≤ g 1
+h1u : g 1 ≤ 201 / 64
+h2l : 237 / 64 ≤ g 2
+h2u : g 2 ≤ 15 / 4
+h3l : 67 / 16 ≤ g 3
+h3u : g 3 ≤ 17 / 4
+h4l : 167 / 32 ≤ g 4
+h4u : g 4 ≤ 21 / 4
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 225 / 32
+h6l : 2339 / 64 ≤ g 6
+h6u : g 6 ≤ 1175 / 32
+hp : 0 < g 6
+a✝ : 49 * g ⟨2, ⋯⟩ < 1 / 8 * (8 * g 6)
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:29:47: error: linarith failed to find a contradiction
+case «3».h
+g : Fin 7 → ℝ
+hside : 7 * g 4 ≤ g 6
+h0 : g 0 = 1
+h1l : 99 / 32 ≤ g 1
+h1u : g 1 ≤ 201 / 64
+h2l : 237 / 64 ≤ g 2
+h2u : g 2 ≤ 15 / 4
+h3l : 67 / 16 ≤ g 3
+h3u : g 3 ≤ 17 / 4
+h4l : 167 / 32 ≤ g 4
+h4u : g 4 ≤ 21 / 4
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 225 / 32
+h6l : 2339 / 64 ≤ g 6
+h6u : g 6 ≤ 1175 / 32
+hp : 0 < g 6
+a✝ : 49 * g ⟨3, ⋯⟩ < 1 / 8 * (8 * g 6)
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:29:47: error: linarith failed to find a contradiction
+case «4».h
+g : Fin 7 → ℝ
+hside : 7 * g 4 ≤ g 6
+h0 : g 0 = 1
+h1l : 99 / 32 ≤ g 1
+h1u : g 1 ≤ 201 / 64
+h2l : 237 / 64 ≤ g 2
+h2u : g 2 ≤ 15 / 4
+h3l : 67 / 16 ≤ g 3
+h3u : g 3 ≤ 17 / 4
+h4l : 167 / 32 ≤ g 4
+h4u : g 4 ≤ 21 / 4
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 225 / 32
+h6l : 2339 / 64 ≤ g 6
+h6u : g 6 ≤ 1175 / 32
+hp : 0 < g 6
+a✝ : 49 * g ⟨4, ⋯⟩ < 1 / 8 * (8 * g 6)
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:29:47: error: linarith failed to find a contradiction
+case «5».h
+g : Fin 7 → ℝ
+hside : 7 * g 4 ≤ g 6
+h0 : g 0 = 1
+h1l : 99 / 32 ≤ g 1
+h1u : g 1 ≤ 201 / 64
+h2l : 237 / 64 ≤ g 2
+h2u : g 2 ≤ 15 / 4
+h3l : 67 / 16 ≤ g 3
+h3u : g 3 ≤ 17 / 4
+h4l : 167 / 32 ≤ g 4
+h4u : g 4 ≤ 21 / 4
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 225 / 32
+h6l : 2339 / 64 ≤ g 6
+h6u : g 6 ≤ 1175 / 32
+hp : 0 < g 6
+a✝ : 49 * g ⟨5, ⋯⟩ < 9 / 8 * (8 * g 6)
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:29:47: error: linarith failed to find a contradiction
+case «6».h
+g : Fin 7 → ℝ
+hside : 7 * g 4 ≤ g 6
+h0 : g 0 = 1
+h1l : 99 / 32 ≤ g 1
+h1u : g 1 ≤ 201 / 64
+h2l : 237 / 64 ≤ g 2
+h2u : g 2 ≤ 15 / 4
+h3l : 67 / 16 ≤ g 3
+h3u : g 3 ≤ 17 / 4
+h4l : 167 / 32 ≤ g 4
+h4u : g 4 ≤ 21 / 4
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 225 / 32
+h6l : 2339 / 64 ≤ g 6
+h6u : g 6 ≤ 1175 / 32
+hp : 0 < g 6
+a✝ : 49 * g ⟨6, ⋯⟩ < 49 / 8 * (8 * g 6)
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:32:47: error: linarith failed to find a contradiction
+case «2».h
+g : Fin 7 → ℝ
+hside : 7 * g 4 ≤ g 6
+h0 : g 0 = 1
+h1l : 99 / 32 ≤ g 1
+h1u : g 1 ≤ 201 / 64
+h2l : 237 / 64 ≤ g 2
+h2u : g 2 ≤ 15 / 4
+h3l : 67 / 16 ≤ g 3
+h3u : g 3 ≤ 17 / 4
+h4l : 167 / 32 ≤ g 4
+h4u : g 4 ≤ 21 / 4
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 225 / 32
+h6l : 2339 / 64 ≤ g 6
+h6u : g 6 ≤ 1175 / 32
+hp : 0 < g 6
+hl : ↑(positiveLap ((fun i => i) ⟨2, ⋯⟩)) + 1 / 8 ≤ 49 * g ((fun i => i) ⟨2, ⋯⟩) / (8 * g 6)
+a✝ : 7 / 8 * (8 * g 6) < 49 * g ⟨2, ⋯⟩
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:32:47: error: linarith failed to find a contradiction
+case «3».h
+g : Fin 7 → ℝ
+hside : 7 * g 4 ≤ g 6
+h0 : g 0 = 1
+h1l : 99 / 32 ≤ g 1
+h1u : g 1 ≤ 201 / 64
+h2l : 237 / 64 ≤ g 2
+h2u : g 2 ≤ 15 / 4
+h3l : 67 / 16 ≤ g 3
+h3u : g 3 ≤ 17 / 4
+h4l : 167 / 32 ≤ g 4
+h4u : g 4 ≤ 21 / 4
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 225 / 32
+h6l : 2339 / 64 ≤ g 6
+h6u : g 6 ≤ 1175 / 32
+hp : 0 < g 6
+hl : ↑(positiveLap ((fun i => i) ⟨3, ⋯⟩)) + 1 / 8 ≤ 49 * g ((fun i => i) ⟨3, ⋯⟩) / (8 * g 6)
+a✝ : 7 / 8 * (8 * g 6) < 49 * g ⟨3, ⋯⟩
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:32:47: error: linarith failed to find a contradiction
+case «4».h
+g : Fin 7 → ℝ
+hside : 7 * g 4 ≤ g 6
+h0 : g 0 = 1
+h1l : 99 / 32 ≤ g 1
+h1u : g 1 ≤ 201 / 64
+h2l : 237 / 64 ≤ g 2
+h2u : g 2 ≤ 15 / 4
+h3l : 67 / 16 ≤ g 3
+h3u : g 3 ≤ 17 / 4
+h4l : 167 / 32 ≤ g 4
+h4u : g 4 ≤ 21 / 4
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 225 / 32
+h6l : 2339 / 64 ≤ g 6
+h6u : g 6 ≤ 1175 / 32
+hp : 0 < g 6
+hl : ↑(positiveLap ((fun i => i) ⟨4, ⋯⟩)) + 1 / 8 ≤ 49 * g ((fun i => i) ⟨4, ⋯⟩) / (8 * g 6)
+a✝ : 7 / 8 * (8 * g 6) < 49 * g ⟨4, ⋯⟩
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:32:47: error: linarith failed to find a contradiction
+case «5».h
+g : Fin 7 → ℝ
+hside : 7 * g 4 ≤ g 6
+h0 : g 0 = 1
+h1l : 99 / 32 ≤ g 1
+h1u : g 1 ≤ 201 / 64
+h2l : 237 / 64 ≤ g 2
+h2u : g 2 ≤ 15 / 4
+h3l : 67 / 16 ≤ g 3
+h3u : g 3 ≤ 17 / 4
+h4l : 167 / 32 ≤ g 4
+h4u : g 4 ≤ 21 / 4
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 225 / 32
+h6l : 2339 / 64 ≤ g 6
+h6u : g 6 ≤ 1175 / 32
+hp : 0 < g 6
+hl : ↑(positiveLap ((fun i => i) ⟨5, ⋯⟩)) + 1 / 8 ≤ 49 * g ((fun i => i) ⟨5, ⋯⟩) / (8 * g 6)
+a✝ : 15 / 8 * (8 * g 6) < 49 * g ⟨5, ⋯⟩
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:32:47: error: linarith failed to find a contradiction
+case «6».h
+g : Fin 7 → ℝ
+hside : 7 * g 4 ≤ g 6
+h0 : g 0 = 1
+h1l : 99 / 32 ≤ g 1
+h1u : g 1 ≤ 201 / 64
+h2l : 237 / 64 ≤ g 2
+h2u : g 2 ≤ 15 / 4
+h3l : 67 / 16 ≤ g 3
+h3u : g 3 ≤ 17 / 4
+h4l : 167 / 32 ≤ g 4
+h4u : g 4 ≤ 21 / 4
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 225 / 32
+h6l : 2339 / 64 ≤ g 6
+h6u : g 6 ≤ 1175 / 32
+hp : 0 < g 6
+hl : ↑(positiveLap ((fun i => i) ⟨6, ⋯⟩)) + 1 / 8 ≤ 49 * g ((fun i => i) ⟨6, ⋯⟩) / (8 * g 6)
+a✝ : 55 / 8 * (8 * g 6) < 49 * g ⟨6, ⋯⟩
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:33:64: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:45:47: error: linarith failed to find a contradiction
+case «2».h
+g : Fin 7 → ℝ
+hside : g 6 ≤ 7 * g 4
+h0 : g 0 = 1
+h1l : 99 / 32 ≤ g 1
+h1u : g 1 ≤ 201 / 64
+h2l : 237 / 64 ≤ g 2
+h2u : g 2 ≤ 15 / 4
+h3l : 67 / 16 ≤ g 3
+h3u : g 3 ≤ 17 / 4
+h4l : 167 / 32 ≤ g 4
+h4u : g 4 ≤ 21 / 4
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 225 / 32
+h6l : 2339 / 64 ≤ g 6
+h6u : g 6 ≤ 1175 / 32
+hp : 0 < g 4
+a✝ : 17 * g ⟨2, ⋯⟩ < 9 / 8 * (8 * g 4)
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:45:47: error: linarith failed to find a contradiction
+case «3».h
+g : Fin 7 → ℝ
+hside : g 6 ≤ 7 * g 4
+h0 : g 0 = 1
+h1l : 99 / 32 ≤ g 1
+h1u : g 1 ≤ 201 / 64
+h2l : 237 / 64 ≤ g 2
+h2u : g 2 ≤ 15 / 4
+h3l : 67 / 16 ≤ g 3
+h3u : g 3 ≤ 17 / 4
+h4l : 167 / 32 ≤ g 4
+h4u : g 4 ≤ 21 / 4
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 225 / 32
+h6l : 2339 / 64 ≤ g 6
+h6u : g 6 ≤ 1175 / 32
+hp : 0 < g 4
+a✝ : 17 * g ⟨3, ⋯⟩ < 9 / 8 * (8 * g 4)
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:45:47: error: linarith failed to find a contradiction
+case «4».h
+g : Fin 7 → ℝ
+hside : g 6 ≤ 7 * g 4
+h0 : g 0 = 1
+h1l : 99 / 32 ≤ g 1
+h1u : g 1 ≤ 201 / 64
+h2l : 237 / 64 ≤ g 2
+h2u : g 2 ≤ 15 / 4
+h3l : 67 / 16 ≤ g 3
+h3u : g 3 ≤ 17 / 4
+h4l : 167 / 32 ≤ g 4
+h4u : g 4 ≤ 21 / 4
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 225 / 32
+h6l : 2339 / 64 ≤ g 6
+h6u : g 6 ≤ 1175 / 32
+hp : 0 < g 4
+a✝ : 17 * g ⟨4, ⋯⟩ < 17 / 8 * (8 * g 4)
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:45:47: error: linarith failed to find a contradiction
+case «5».h
+g : Fin 7 → ℝ
+hside : g 6 ≤ 7 * g 4
+h0 : g 0 = 1
+h1l : 99 / 32 ≤ g 1
+h1u : g 1 ≤ 201 / 64
+h2l : 237 / 64 ≤ g 2
+h2u : g 2 ≤ 15 / 4
+h3l : 67 / 16 ≤ g 3
+h3u : g 3 ≤ 17 / 4
+h4l : 167 / 32 ≤ g 4
+h4u : g 4 ≤ 21 / 4
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 225 / 32
+h6l : 2339 / 64 ≤ g 6
+h6u : g 6 ≤ 1175 / 32
+hp : 0 < g 4
+a✝ : 17 * g ⟨5, ⋯⟩ < 17 / 8 * (8 * g 4)
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:45:47: error: linarith failed to find a contradiction
+case «6».h
+g : Fin 7 → ℝ
+hside : g 6 ≤ 7 * g 4
+h0 : g 0 = 1
+h1l : 99 / 32 ≤ g 1
+h1u : g 1 ≤ 201 / 64
+h2l : 237 / 64 ≤ g 2
+h2u : g 2 ≤ 15 / 4
+h3l : 67 / 16 ≤ g 3
+h3u : g 3 ≤ 17 / 4
+h4l : 167 / 32 ≤ g 4
+h4u : g 4 ≤ 21 / 4
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 225 / 32
+h6l : 2339 / 64 ≤ g 6
+h6u : g 6 ≤ 1175 / 32
+hp : 0 < g 4
+a✝ : 17 * g ⟨6, ⋯⟩ < 113 / 8 * (8 * g 4)
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:48:47: error: linarith failed to find a contradiction
+case «2».h
+g : Fin 7 → ℝ
+hside : g 6 ≤ 7 * g 4
+h0 : g 0 = 1
+h1l : 99 / 32 ≤ g 1
+h1u : g 1 ≤ 201 / 64
+h2l : 237 / 64 ≤ g 2
+h2u : g 2 ≤ 15 / 4
+h3l : 67 / 16 ≤ g 3
+h3u : g 3 ≤ 17 / 4
+h4l : 167 / 32 ≤ g 4
+h4u : g 4 ≤ 21 / 4
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 225 / 32
+h6l : 2339 / 64 ≤ g 6
+h6u : g 6 ≤ 1175 / 32
+hp : 0 < g 4
+hl : ↑(negativeLap ((fun i => i) ⟨2, ⋯⟩)) + 1 / 8 ≤ 17 * g ((fun i => i) ⟨2, ⋯⟩) / (8 * g 4)
+a✝ : 15 / 8 * (8 * g 4) < 17 * g ⟨2, ⋯⟩
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:48:47: error: linarith failed to find a contradiction
+case «3».h
+g : Fin 7 → ℝ
+hside : g 6 ≤ 7 * g 4
+h0 : g 0 = 1
+h1l : 99 / 32 ≤ g 1
+h1u : g 1 ≤ 201 / 64
+h2l : 237 / 64 ≤ g 2
+h2u : g 2 ≤ 15 / 4
+h3l : 67 / 16 ≤ g 3
+h3u : g 3 ≤ 17 / 4
+h4l : 167 / 32 ≤ g 4
+h4u : g 4 ≤ 21 / 4
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 225 / 32
+h6l : 2339 / 64 ≤ g 6
+h6u : g 6 ≤ 1175 / 32
+hp : 0 < g 4
+hl : ↑(negativeLap ((fun i => i) ⟨3, ⋯⟩)) + 1 / 8 ≤ 17 * g ((fun i => i) ⟨3, ⋯⟩) / (8 * g 4)
+a✝ : 15 / 8 * (8 * g 4) < 17 * g ⟨3, ⋯⟩
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:48:47: error: linarith failed to find a contradiction
+case «4».h
+g : Fin 7 → ℝ
+hside : g 6 ≤ 7 * g 4
+h0 : g 0 = 1
+h1l : 99 / 32 ≤ g 1
+h1u : g 1 ≤ 201 / 64
+h2l : 237 / 64 ≤ g 2
+h2u : g 2 ≤ 15 / 4
+h3l : 67 / 16 ≤ g 3
+h3u : g 3 ≤ 17 / 4
+h4l : 167 / 32 ≤ g 4
+h4u : g 4 ≤ 21 / 4
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 225 / 32
+h6l : 2339 / 64 ≤ g 6
+h6u : g 6 ≤ 1175 / 32
+hp : 0 < g 4
+hl : ↑(negativeLap ((fun i => i) ⟨4, ⋯⟩)) + 1 / 8 ≤ 17 * g ((fun i => i) ⟨4, ⋯⟩) / (8 * g 4)
+a✝ : 23 / 8 * (8 * g 4) < 17 * g ⟨4, ⋯⟩
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:48:47: error: linarith failed to find a contradiction
+case «5».h
+g : Fin 7 → ℝ
+hside : g 6 ≤ 7 * g 4
+h0 : g 0 = 1
+h1l : 99 / 32 ≤ g 1
+h1u : g 1 ≤ 201 / 64
+h2l : 237 / 64 ≤ g 2
+h2u : g 2 ≤ 15 / 4
+h3l : 67 / 16 ≤ g 3
+h3u : g 3 ≤ 17 / 4
+h4l : 167 / 32 ≤ g 4
+h4u : g 4 ≤ 21 / 4
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 225 / 32
+h6l : 2339 / 64 ≤ g 6
+h6u : g 6 ≤ 1175 / 32
+hp : 0 < g 4
+hl : ↑(negativeLap ((fun i => i) ⟨5, ⋯⟩)) + 1 / 8 ≤ 17 * g ((fun i => i) ⟨5, ⋯⟩) / (8 * g 4)
+a✝ : 23 / 8 * (8 * g 4) < 17 * g ⟨5, ⋯⟩
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:48:47: error: linarith failed to find a contradiction
+case «6».h
+g : Fin 7 → ℝ
+hside : g 6 ≤ 7 * g 4
+h0 : g 0 = 1
+h1l : 99 / 32 ≤ g 1
+h1u : g 1 ≤ 201 / 64
+h2l : 237 / 64 ≤ g 2
+h2u : g 2 ≤ 15 / 4
+h3l : 67 / 16 ≤ g 3
+h3u : g 3 ≤ 17 / 4
+h4l : 167 / 32 ≤ g 4
+h4u : g 4 ≤ 21 / 4
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 225 / 32
+h6l : 2339 / 64 ≤ g 6
+h6u : g 6 ≤ 1175 / 32
+hp : 0 < g 4
+hl : ↑(negativeLap ((fun i => i) ⟨6, ⋯⟩)) + 1 / 8 ≤ 17 * g ((fun i => i) ⟨6, ⋯⟩) / (8 * g 4)
+a✝ : 119 / 8 * (8 * g 4) < 17 * g ⟨6, ⋯⟩
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV1.lean:49:64: error: No goals to be solved
+'N8Review.H1Hull.positive_endpoint_clear' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.H1Hull.negative_endpoint_clear' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.H1Hull.hull_clear_point' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

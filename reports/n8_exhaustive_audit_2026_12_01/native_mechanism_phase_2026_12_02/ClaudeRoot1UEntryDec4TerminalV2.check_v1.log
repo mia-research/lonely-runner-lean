@@ -1,0 +1,12 @@
+'N8Review.ClaudeRoot1UEntryTerminal.ue_V1_step_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UEntryTerminal.ue_U_fixes_V1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UEntryTerminal.ue_Y_fixes_U_V1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UEntryTerminal.ue_tailFU_of_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UEntryTerminal.ue_fixes_from_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UEntryTerminal.ue_fixes_from_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UEntryTerminal.ue_residual_cascade_fixes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeRoot1UEntryTerminal.ue_root1_cascade_fixes_ext' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,5 @@
+{
+  "author": "root",
+  "reason": "Remove unused import of failed X selector. Exact B phase/max theorem depends only on accepted BSelectorV6 and its existing imports; math and hypotheses unchanged. Does not derive upstream A/X/B reachability. Original V9 immutable.",
+  "source_sha256": "962a7d91b0d37491a3d6396374dedf558c39c9d44fcd573317086035cbab639c"
+}

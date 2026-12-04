@@ -1,0 +1,66 @@
+{
+ "record": "INTEGRATED_NATIVE_RESULTS_V43_VERIFICATION_2026_12_04_v1",
+ "created_utc": "2026-12-04T03:00:07Z",
+ "controller": "zcode_root",
+ "common_import": "IntegratedNativeResultsV43",
+ "imports": "IntegratedNativeResultsV42 plus the four modules below",
+ "check": {
+  "exit_code": 0,
+  "axiom_prints": 31,
+  "axioms_within_standard": true,
+  "source_sha256": "be715eeaf413d600e8628ac32be9bfa32cc94a19a5a1f1acb50fd8a242ee6856",
+  "check_record_sha256": "7c7715850149de16877f520113963a661442c8efc7cab8c0f28e3a296e1543bb",
+  "runner_record": "ZCODE_ROOT_CHECK_COMMON43_w1.json"
+ },
+ "modules": [
+  {
+   "module": "Root50XActualSelectorDec4V11",
+   "source_sha256": "23b21e0167cf2f307c122089f7511599dd420252f47f9aa13af1afcfb53ba967",
+   "check_exit": 0,
+   "check_source_matches_disk": true,
+   "axiom_prints": 18,
+   "review_file": "ZCodeReviewRoot50X11BPhaseV12_2026_12_04_v1.md",
+   "review_verdict_first_line": "APPROVE-EXACT-SCOPE",
+   "review_sha256": "574b883368f12d82b8a8fa204863d78c522cb6f4d80e6c976180dd8ca9e40161"
+  },
+  {
+   "module": "Root50BPhaseWindowsDec4V12",
+   "source_sha256": "010f32eb6c6ee2ef50c3ec24899cc525ebdf833df5ee9b57029ec9e89a09a317",
+   "check_exit": 0,
+   "check_source_matches_disk": true,
+   "axiom_prints": 17,
+   "review_file": "ZCodeReviewRoot50X11BPhaseV12_2026_12_04_v1.md",
+   "review_verdict_first_line": "APPROVE-EXACT-SCOPE",
+   "review_sha256": "574b883368f12d82b8a8fa204863d78c522cb6f4d80e6c976180dd8ca9e40161"
+  },
+  {
+   "module": "ClaudeTailNativeRecaptureMapDec4CoreV1",
+   "source_sha256": "ed37f3e058132401f0aa1da4ec0cbc8569e6bffe59646b3825ac8f68649407e3",
+   "check_exit": 0,
+   "check_source_matches_disk": true,
+   "axiom_prints": 14,
+   "review_file": "ZCodeReviewNativeRecaptureMap2026_12_04_v1.md",
+   "review_verdict_first_line": "APPROVE-EXACT-SCOPE",
+   "review_sha256": "1db834a4c15c7048812ed6fe72f423e5271ec36e2e963a6d6f2b533680f31d54"
+  },
+  {
+   "module": "ClaudeTailNativeRecaptureMapDec4JoinV1",
+   "source_sha256": "9dea39ff647570767bec38670cc48d3cf890563edb9c344ea2a41382500bdc29",
+   "check_exit": 0,
+   "check_source_matches_disk": true,
+   "axiom_prints": 1,
+   "review_file": "ZCodeReviewNativeRecaptureMap2026_12_04_v1.md",
+   "review_verdict_first_line": "APPROVE-EXACT-SCOPE",
+   "review_sha256": "1db834a4c15c7048812ed6fe72f423e5271ec36e2e963a6d6f2b533680f31d54"
+  }
+ ],
+ "review_observations_not_findings": {
+  "ClaudeTailNativeRecaptureMapDec4CoreV1": "unused hypothesis hf at line 148; in the check log; no mathematical effect",
+  "Root50XActualSelectorDec4V11": "doc comment 'With the actual A\u2192X history' sits on a theorem whose only branch input is hA : 7*g 4 < 9*g 3; conditionality disclosed in the same block"
+ },
+ "scope": "Coexistence of scoped results at their recorded premises. Not an unconditional universal assembly. G1 and G2 remain open.",
+ "not_yet_integrated": [
+  "TailFreshOutsiderYClearMActiveNDec4V4 + RawJoinDec4V4 (kernel-clean; review owed)",
+  "ZCodeTailKAnchorAfterDec4V3 (kernel-clean; review owed)"
+ ]
+}

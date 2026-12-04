@@ -1,0 +1,60 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1ResidualJoinDec3V2.lean:80:18: error: Function expected at
+  readings
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  g
+
+Hint: The identifier `readings` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1ResidualJoinDec3V2.lean:87:42: error: Function expected at
+  readings
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  g
+
+Hint: The identifier `readings` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1ResidualJoinDec3V2.lean:103:50: error: Function expected at
+  readings
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  g
+
+Hint: The identifier `readings` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1ResidualJoinDec3V2.lean:121:33: error: Function expected at
+  readings
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  g
+
+Hint: The identifier `readings` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+'N8Review.Root1ResidualJoinDec3V2.root1_domain_of_parent1_open_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1ResidualJoinDec3V2.root1_domain_of_saved_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1ResidualJoinDec3V2.saved_cell_main_consumer' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1ResidualJoinDec3V2.saved_cell_old_guard_consumer' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1ResidualJoinDec3V2.boxXY_inside_saved_cell3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1ResidualJoinDec3V2.boxXY_saved_cell_cascade' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1ResidualJoinDec3V2.old_slice_inside_saved_cell2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1ResidualJoinDec3V2.old_slice_saved_cell_cascade' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

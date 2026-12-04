@@ -1,0 +1,5 @@
+{
+  "author": "root",
+  "reason": "V6 line92 used proofterm hV10 as leftProp of And. V7 states conjunction of CSelectedOutcome and YPostprocessed directly; existing pairproof matches. No mathematical branch premise added. V6 andallsubmittedfiles unchanged.",
+  "source_sha256": "95fcc5829f29e06eead8ab43911da296a6a12a30576742328261c045dbb55efc"
+}

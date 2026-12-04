@@ -1,0 +1,42 @@
+'N8Review.ZCodeTailKAnchorAfterDec4V3.NoSecondClear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V3.saved_noBand_supplies_second_clear_exclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V3.one_clear_at_nine_eighths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_label_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_clear_label_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_clear_at_own_opening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V3.active_at_Q_and_9_8_forces_gt_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V3.c_lap_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V3.b_lap_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_step_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V3.reader_label_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V3.x_phase_ledger_at_anchor_opening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_step_or_isolation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V3.actual_step_at_no_second_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V3.repeated_first_late_fresh_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V3.second_window_forced_three_handovers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_return_continues_after_leaves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKAnchorAfterDec4V3.anchor_return_normalized_second_window_continuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

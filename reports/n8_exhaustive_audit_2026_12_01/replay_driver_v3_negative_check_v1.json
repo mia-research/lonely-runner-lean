@@ -1,0 +1,19 @@
+{
+  "command": [
+    "python3",
+    "reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+    "--surface",
+    "nested_fresh",
+    "Fresh.Framework",
+    "--limit",
+    "0",
+    "--timeout",
+    "1"
+  ],
+  "exit_code": 2,
+  "closure_checked": 0,
+  "closure_size": 1,
+  "stdout": "",
+  "stderr": "",
+  "passed": true
+}

@@ -1,0 +1,5 @@
+'Fresh.TrainFlankPair.same_wrap_pair_train_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TrainFlankPair.pairTrainOpening_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TrainFlankPair.clear_in_pair_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TrainFlankPair.pair_train_opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TrainFlankPair.same_wrap_pair_train' depends on axioms: [propext, Classical.choice, Quot.sound]

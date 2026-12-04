@@ -1,0 +1,98 @@
+Fresh/UnitAPPacketThreeCells.lean:19:53: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/UnitAPPacketThreeCells.lean:24:53: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/UnitAPPacketThreeCells.lean:29:53: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/UnitAPPacketThreeCells.lean:19:53: warning: 'linarith [h.1, h.2]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/UnitAPPacketThreeCells.lean:24:53: warning: 'linarith [h.1, h.2]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/UnitAPPacketThreeCells.lean:29:53: warning: 'linarith [h.1, h.2]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/UnitAPPacketThreeCells.lean:69:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/UnitAPPacketThreeCells.lean:69:15: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/UnitAPPacketThreeCells.lean:69:6: warning: 'exfalso' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/UnitAPPacketThreeCells.lean:69:15: warning: 'linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/UnitAPPacketThreeCells.lean:82:53: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/UnitAPPacketThreeCells.lean:87:53: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/UnitAPPacketThreeCells.lean:92:53: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/UnitAPPacketThreeCells.lean:82:53: warning: 'linarith [h.1, h.2]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/UnitAPPacketThreeCells.lean:87:53: warning: 'linarith [h.1, h.2]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/UnitAPPacketThreeCells.lean:92:53: warning: 'linarith [h.1, h.2]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/UnitAPPacketThreeCells.lean:131:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/UnitAPPacketThreeCells.lean:131:15: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/UnitAPPacketThreeCells.lean:131:6: warning: 'exfalso' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/UnitAPPacketThreeCells.lean:131:15: warning: 'linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/UnitAPPacketThreeCells.lean:145:53: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/UnitAPPacketThreeCells.lean:150:53: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/UnitAPPacketThreeCells.lean:155:53: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/UnitAPPacketThreeCells.lean:145:53: warning: 'linarith [h.1, h.2]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/UnitAPPacketThreeCells.lean:150:53: warning: 'linarith [h.1, h.2]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/UnitAPPacketThreeCells.lean:155:53: warning: 'linarith [h.1, h.2]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/UnitAPPacketThreeCells.lean:193:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/UnitAPPacketThreeCells.lean:193:15: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/UnitAPPacketThreeCells.lean:193:6: warning: 'exfalso' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/UnitAPPacketThreeCells.lean:193:15: warning: 'linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.UnitAPPacketThreeCells.cell0_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.UnitAPPacketThreeCells.clear0_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.UnitAPPacketThreeCells.cell1_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.UnitAPPacketThreeCells.clear1_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.UnitAPPacketThreeCells.cell2_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.UnitAPPacketThreeCells.clear2_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.UnitAPPacketThreeCells.cell_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.UnitAPPacketThreeCells.lifted_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

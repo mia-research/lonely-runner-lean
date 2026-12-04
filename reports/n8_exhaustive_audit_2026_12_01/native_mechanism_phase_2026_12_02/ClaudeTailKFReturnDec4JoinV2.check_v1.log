@@ -1,0 +1,13 @@
+'_private.ClaudeTailKFReturnDec4JoinV2.0.N8Review.ClaudeTailKFReturnDec4JoinV2.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailKFReturnDec4JoinV2.0.N8Review.ClaudeTailKFReturnDec4JoinV2.gap_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailKFReturnDec4JoinV2.tail_state_excludes_lonely' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailKFReturnDec4JoinV2.actual_H_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeTailKFReturnDec4JoinV2.actual_prefix_f_selected_c_active_L_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

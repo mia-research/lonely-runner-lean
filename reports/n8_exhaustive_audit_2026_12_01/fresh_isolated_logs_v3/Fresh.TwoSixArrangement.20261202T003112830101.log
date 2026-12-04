@@ -1,0 +1,1 @@
+'Fresh.TwoSixArrangement.two_six_all_subjects' depends on axioms: [propext, Classical.choice, Quot.sound]

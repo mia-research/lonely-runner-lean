@@ -1,0 +1,6 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 13 | "D/TailFreshOutsiderYClearMActiveNRawJoinDec4V3.lean — no check record exists for it" | a claim about what exists in the Lean record with no search shown (the searches listed cover declarations, imports and opens, not check logs)
+
+Existence step named: n/a (no existence claim)

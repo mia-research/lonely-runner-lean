@@ -1,0 +1,6 @@
+'Fresh.StepFourAll.short_phase_opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.StepFourAll.quarter_cycle_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.StepFourAll.five_twelfths_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.StepFourAll.five_eighths_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.StepFourAll.step_four_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.StepFourAll.step_four_all_readings' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,15 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV7.lean:32:21: warning: unused variable `hwbT`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV7.lean:35:5: warning: unused variable `hmBC`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV7.lean:42:5: warning: unused variable `hmDE`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'_private.TailFreshSlowReturnContinuationV7.0.N8Review.TailFreshSlowReturnContinuationV7.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFreshSlowReturnContinuationV7.slow_c_return_forces_small_actual_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

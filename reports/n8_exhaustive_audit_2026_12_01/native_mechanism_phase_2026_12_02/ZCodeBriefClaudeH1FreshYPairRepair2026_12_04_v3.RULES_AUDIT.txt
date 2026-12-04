@@ -1,0 +1,7 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 13 | "D/TailKCSelectedDec4V10.lean opens both V3 and V8 and uses it" | claim about what exists in Lean with no search shown: the greps shown cover only where the theorem is declared and the `^open` lines of V10, not its use in V10
+- Rule 13 | "never compiled, it imports the failed V3" | claim about what exists in Lean with no search shown: no `^import` grep is shown for TailFreshOutsiderYClearMActiveNRawJoinDec4V3.lean
+
+Existence step named: n/a (no existence claim)

@@ -1,0 +1,9 @@
+{
+  "status": "FINAL terminalCLI200events; frozenuncompiled, no feasibility/globalclaim",
+  "artifacts": {
+    "ClaudeTailNativeRecaptureMapDec4CoreV1.lean": "ed37f3e058132401f0aa1da4ec0cbc8569e6bffe59646b3825ac8f68649407e3",
+    "ClaudeTailNativeRecaptureMapDec4JoinV1.lean": "9dea39ff647570767bec38670cc48d3cf890563edb9c344ea2a41382500bdc29",
+    "ClaudeTailNativeRecaptureMapDec4ReportV1.md": "e89b9f84d23d02aa2dcffdf43d31968ffa73f8b50eeec74a8ae299bb254aad43",
+    "ClaudeTailNativeRecaptureMapDec4RecordV1.json": "7d1c621abf07635539b4a4b908bc826fa2ae3d3167f7472d941cfd91aac07d71"
+  }
+}

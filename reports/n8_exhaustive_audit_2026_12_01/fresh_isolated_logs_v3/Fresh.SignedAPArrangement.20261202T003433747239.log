@@ -1,0 +1,2 @@
+'Fresh.SplitAPArrangement.two_block_all_of_signed' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.SplitAPArrangement.nonintegerTwoAPBlock_isolation_of_signed' depends on axioms: [propext, choice, Quot.sound]

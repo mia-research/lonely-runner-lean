@@ -1,0 +1,8 @@
+{
+  "author": "root",
+  "reason": "V1 terminalfailed syntax k<m at integer label step (spaces inserted) and restrictedlinarith missing existing hf positivity when weakening9f<b to7f<b. Namespace/import rebound, no new mathematical hypotheses. V1 remains unchanged and uncredited.",
+  "sources": {
+    "ClaudeTailFreshYRecaptureDec4CoreV2.lean": "e199f49353841004a30ac733213d672765ffa40af9d651628a0a56988a270c07",
+    "ClaudeTailFreshYRecaptureDec4JoinV2.lean": "084c37b41638fba5714756d4555c5272b192865b2c973876ae1768bf4edc59c0"
+  }
+}

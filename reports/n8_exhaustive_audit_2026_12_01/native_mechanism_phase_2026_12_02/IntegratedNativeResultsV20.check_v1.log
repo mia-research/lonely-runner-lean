@@ -1,0 +1,7 @@
+'N8Review.TailKFreshReaderRollingDec3V3.actual_fresh_return_speed_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/IntegratedNativeResultsV20.lean:8:14: error(lean.unknownIdentifier): Unknown constant `N8Review.TailKFreshReaderRollingDec3V4.actual_history_fresh_returns_separate_from_x`
+'N8Review.TailKFreshReaderRollingDec3V5.fresh_pair_actual_K_resolution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

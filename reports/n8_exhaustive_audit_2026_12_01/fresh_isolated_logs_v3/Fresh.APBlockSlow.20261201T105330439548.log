@@ -1,0 +1,2 @@
+'Fresh.APBlockSlow.ap_block_slow' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.APBlockSlow.apBlockSlow_isolation' depends on axioms: [propext, choice, Quot.sound]

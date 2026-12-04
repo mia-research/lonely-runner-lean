@@ -1,0 +1,81 @@
+N8Review.TailFreshSlowReturnContinuationV7.slow_c_return_forces_small_actual_next (g : Fin 7 → ℝ) (pin : g 0 = 1)
+  (ordered : Monotone g) (noBand : ¬N8Review.ComparableTailFirstMoves.SavedBandClearPoint g) {b c f : ℝ}
+  (hbmem : b ∈ Finset.image g Finset.univ) (hcmem : c ∈ Finset.image g Finset.univ)
+  (hfmem : f ∈ Finset.image g Finset.univ) (hphase : ∃ K, ↑K + 19 / 24 < c * (1 / 8) ∧ c * (1 / 8) ≤ ↑K + 7 / 8)
+  (hslow : 3 * c < b) (hwbT : Fresh.InWay b (1 / 8))
+  (hmTB : Fresh.IsMove (Finset.image g Finset.univ) (1 / 8) (Fresh.nextOpening b (1 / 8)))
+  (hwcB : Fresh.InWay c (Fresh.nextOpening b (1 / 8)))
+  (hmBC :
+    Fresh.IsMove (Finset.image g Finset.univ) (Fresh.nextOpening b (1 / 8))
+      (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8))))
+  (hwbC : Fresh.InWay b (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8))))
+  (hmCD :
+    Fresh.IsMove (Finset.image g Finset.univ) (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8)))
+      (Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8)))))
+  (hwfD : Fresh.InWay f (Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8)))))
+  (hmDE :
+    Fresh.IsMove (Finset.image g Finset.univ) (Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8))))
+      (Fresh.nextOpening f (Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8))))))
+  (hret :
+    Fresh.InWay c (Fresh.nextOpening f (Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8)))))) :
+  have B := Fresh.nextOpening b (1 / 8);
+  have C := Fresh.nextOpening c B;
+  have D := Fresh.nextOpening b C;
+  have E := Fresh.nextOpening f D;
+  8 * f < 3 * c ∧
+    ¬Fresh.InWay f C ∧
+      19 / 3 < c ∧
+        19 < b ∧
+          D < 227 / 1064 ∧
+            E < 1 / 3 ∧
+              ∃ h ∈ Finset.image g Finset.univ,
+                h ≠ f ∧ h ≠ 1 ∧ Fresh.InWay h E ∧ Fresh.IsMove (Finset.image g Finset.univ) E (Fresh.nextOpening h E)
+N8Review.TailFreshSlowReturnResolutionV12.b_selected_at_E_forces_outsider {ds : Finset ℝ}
+  (hno : N8Review.ComparableTailFirstMoves.NoFirstClear ds) {b c f E F : ℝ} (hbmem : b ∈ ds) (hcmem : c ∈ ds)
+  (hb : 0 < b) (hc : 0 < c) (hf : 0 < f) (hwbE : Fresh.InWay b E) (hwcE : Fresh.InWay c E) (hmEF : Fresh.IsMove ds E F)
+  (hF : F = Fresh.nextOpening b E) (N : ℤ) (hopenF : f * E = ↑N + 1 / 8) (hslow : 8 * f < 3 * c) (hcb : 3 * c < b)
+  (hb19 : 19 < b) (hElo : 1 / 8 < E) (hEhi : E < 1 / 3) :
+  ∃ x ∈ ds, x ≠ b ∧ x ≠ c ∧ x ≠ f ∧ x ≠ 1 ∧ Fresh.InWay x F ∧ Fresh.IsMove ds F (Fresh.nextOpening x F)
+N8Review.TailFreshSlowReturnResolutionV12.c_selected_intervene_or_resolve {ds : Finset ℝ}
+  (hno : N8Review.ComparableTailFirstMoves.NoFirstClear ds) {b c f E F : ℝ} (hbmem : b ∈ ds) (hcmem : c ∈ ds)
+  (hb : 0 < b) (hc : 0 < c) (hf : 0 < f) (hwcE : Fresh.InWay c E) (hmEF : Fresh.IsMove ds E F)
+  (hF : F = Fresh.nextOpening c E) (N : ℤ) (hopenF : f * E = ↑N + 1 / 8) (hslow : 8 * f < 3 * c) (hcb : 3 * c < b)
+  (hc19 : 19 / 3 < c) (hb19 : 19 < b) (hElo : 1 / 8 < E) (hEhi : E < 1 / 3) :
+  (∃ x ∈ ds, x ≠ b ∧ x ≠ c ∧ x ≠ f ∧ x ≠ 1 ∧ Fresh.InWay x F ∧ Fresh.IsMove ds F (Fresh.nextOpening x F)) ∨
+    Fresh.InWay b F ∧
+      ∃ q ∈ ds,
+        q ≠ c ∧
+          q ≠ f ∧
+            q ≠ 1 ∧
+              Fresh.InWay q F ∧
+                Fresh.IsMove ds F (Fresh.nextOpening q F) ∧
+                  (q ≠ b ∨
+                    ∃ x ∈ ds,
+                      x ≠ b ∧
+                        x ≠ c ∧
+                          x ≠ f ∧
+                            x ≠ 1 ∧
+                              Fresh.InWay x (Fresh.nextOpening b F) ∧
+                                Fresh.IsMove ds (Fresh.nextOpening b F) (Fresh.nextOpening x (Fresh.nextOpening b F)))
+N8Review.Root1EndpointSlowTransfer.root1_guarded_cascade_fixes {g : Fin 7 → ℝ}
+  (hp : N8Review.Root1EndpointSlowTransfer.Root1Domain g) (hA : 9 * g 3 ≤ 7 * g 4) (hG : 41 * g 3 ≤ 7 * g 6) :
+  Fresh.CascadeFixes (N8Review.Parent2529CascadeV3.readings g) (1 / 8)
+N8Review.Root1EndpointSlowTransfer.root1_residual_slice_cascade_fixes {g : Fin 7 → ℝ}
+  (hs : N8Review.Root1EndpointSlowTransfer.Root1ResidualSlice g) :
+  Fresh.CascadeFixes (N8Review.Parent2529CascadeV3.readings g) (1 / 8)
+'N8Review.TailFreshSlowReturnContinuationV7.slow_c_return_forces_small_actual_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFreshSlowReturnResolutionV12.b_selected_at_E_forces_outsider' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFreshSlowReturnResolutionV12.c_selected_intervene_or_resolve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1EndpointSlowTransfer.reference_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1EndpointSlowTransfer.root1_guarded_cascade_fixes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1EndpointSlowTransfer.root1_residual_slice_cascade_fixes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

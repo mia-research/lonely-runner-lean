@@ -1,0 +1,601 @@
+{
+  "status": "exact affine inequalities; conditional logic independently reviewed separately; not Lean checked",
+  "source": "../batch6_caps_plane_record_v1.json",
+  "hull": {
+    "lo": [
+      "1",
+      "99/32",
+      "237/64",
+      "67/16",
+      "167/32",
+      "7",
+      "2339/64"
+    ],
+    "hi": [
+      "1",
+      "201/64",
+      "15/4",
+      "17/4",
+      "21/4",
+      "225/32",
+      "1175/32"
+    ],
+    "type_domain_audits": "omitted"
+  },
+  "unconditional_bounds": [
+    {
+      "stage": "E=9/g2",
+      "C": 9,
+      "setter": 2,
+      "reader": 0,
+      "L": 1,
+      "U": 7,
+      "lower_numerator_bounds": [
+        "21/4",
+        "339/64"
+      ],
+      "upper_numerator_bounds": [
+        "1083/64",
+        "69/4"
+      ]
+    },
+    {
+      "stage": "E=9/g2",
+      "C": 9,
+      "setter": 2,
+      "reader": 1,
+      "L": 7,
+      "U": 9,
+      "lower_numerator_bounds": [
+        "51/32",
+        "75/32"
+      ],
+      "upper_numerator_bounds": [
+        "81/16",
+        "189/32"
+      ]
+    },
+    {
+      "stage": "E=9/g2",
+      "C": 9,
+      "setter": 2,
+      "reader": 2,
+      "L": 9,
+      "U": 15,
+      "lower_numerator_bounds": [
+        "0",
+        "0"
+      ],
+      "upper_numerator_bounds": [
+        "711/32",
+        "45/2"
+      ]
+    },
+    {
+      "stage": "E=9/g2",
+      "C": 9,
+      "setter": 2,
+      "reader": 3,
+      "L": 9,
+      "U": 15,
+      "lower_numerator_bounds": [
+        "63/16",
+        "315/64"
+      ],
+      "upper_numerator_bounds": [
+        "1107/64",
+        "297/16"
+      ]
+    },
+    {
+      "stage": "E=9/g2",
+      "C": 9,
+      "setter": 2,
+      "reader": 4,
+      "L": 9,
+      "U": 15,
+      "lower_numerator_bounds": [
+        "423/32",
+        "891/64"
+      ],
+      "upper_numerator_bounds": [
+        "531/64",
+        "297/32"
+      ]
+    },
+    {
+      "stage": "E=9/g2",
+      "C": 9,
+      "setter": 2,
+      "reader": 5,
+      "L": 15,
+      "U": 23,
+      "lower_numerator_bounds": [
+        "27/4",
+        "495/64"
+      ],
+      "upper_numerator_bounds": [
+        "1401/64",
+        "93/4"
+      ]
+    },
+    {
+      "stage": "E=9/g2",
+      "C": 9,
+      "setter": 2,
+      "reader": 6,
+      "L": 87,
+      "U": 95,
+      "lower_numerator_bounds": [
+        "171/64",
+        "531/64"
+      ],
+      "upper_numerator_bounds": [
+        "1365/64",
+        "1749/64"
+      ]
+    },
+    {
+      "stage": "E=17/g5",
+      "C": 17,
+      "setter": 5,
+      "reader": 0,
+      "L": 1,
+      "U": 7,
+      "lower_numerator_bounds": [
+        "319/32",
+        "10"
+      ],
+      "upper_numerator_bounds": [
+        "32",
+        "1031/32"
+      ]
+    },
+    {
+      "stage": "E=17/g5",
+      "C": 17,
+      "setter": 5,
+      "reader": 1,
+      "L": 7,
+      "U": 9,
+      "lower_numerator_bounds": [
+        "27/8",
+        "281/64"
+      ],
+      "upper_numerator_bounds": [
+        "615/64",
+        "171/16"
+      ]
+    },
+    {
+      "stage": "E=17/g5",
+      "C": 17,
+      "setter": 5,
+      "reader": 2,
+      "L": 7,
+      "U": 15,
+      "lower_numerator_bounds": [
+        "879/64",
+        "59/4"
+      ],
+      "upper_numerator_bounds": [
+        "165/4",
+        "2721/64"
+      ]
+    },
+    {
+      "stage": "E=17/g5",
+      "C": 17,
+      "setter": 5,
+      "reader": 3,
+      "L": 9,
+      "U": 15,
+      "lower_numerator_bounds": [
+        "253/32",
+        "37/4"
+      ],
+      "upper_numerator_bounds": [
+        "131/4",
+        "1097/32"
+      ]
+    },
+    {
+      "stage": "E=17/g5",
+      "C": 17,
+      "setter": 5,
+      "reader": 4,
+      "L": 9,
+      "U": 15,
+      "lower_numerator_bounds": [
+        "407/16",
+        "105/4"
+      ],
+      "upper_numerator_bounds": [
+        "63/4",
+        "67/4"
+      ]
+    },
+    {
+      "stage": "E=17/g5",
+      "C": 17,
+      "setter": 5,
+      "reader": 5,
+      "L": 17,
+      "U": 23,
+      "lower_numerator_bounds": [
+        "0",
+        "0"
+      ],
+      "upper_numerator_bounds": [
+        "42",
+        "675/16"
+      ]
+    },
+    {
+      "stage": "E=17/g5",
+      "C": 17,
+      "setter": 5,
+      "reader": 6,
+      "L": 87,
+      "U": 95,
+      "lower_numerator_bounds": [
+        "613/64",
+        "487/32"
+      ],
+      "upper_numerator_bounds": [
+        "1305/32",
+        "2987/64"
+      ]
+    },
+    {
+      "stage": "F=9/g1",
+      "C": 9,
+      "setter": 1,
+      "reader": 0,
+      "L": 1,
+      "U": 7,
+      "lower_numerator_bounds": [
+        "375/64",
+        "189/32"
+      ],
+      "upper_numerator_bounds": [
+        "405/32",
+        "831/64"
+      ]
+    },
+    {
+      "stage": "F=9/g1",
+      "C": 9,
+      "setter": 1,
+      "reader": 1,
+      "L": 9,
+      "U": 15,
+      "lower_numerator_bounds": [
+        "0",
+        "0"
+      ],
+      "upper_numerator_bounds": [
+        "297/16",
+        "603/32"
+      ]
+    },
+    {
+      "stage": "F=9/g1",
+      "C": 9,
+      "setter": 1,
+      "reader": 2,
+      "L": 9,
+      "U": 15,
+      "lower_numerator_bounds": [
+        "81/16",
+        "189/32"
+      ],
+      "upper_numerator_bounds": [
+        "405/32",
+        "441/32"
+      ]
+    },
+    {
+      "stage": "F=9/g1",
+      "C": 9,
+      "setter": 1,
+      "reader": 3,
+      "L": 9,
+      "U": 15,
+      "lower_numerator_bounds": [
+        "603/64",
+        "333/32"
+      ],
+      "upper_numerator_bounds": [
+        "261/32",
+        "603/64"
+      ]
+    },
+    {
+      "stage": "F=9/g1",
+      "C": 9,
+      "setter": 1,
+      "reader": 4,
+      "L": 9,
+      "U": 17,
+      "lower_numerator_bounds": [
+        "1197/64",
+        "621/32"
+      ],
+      "upper_numerator_bounds": [
+        "171/32",
+        "411/64"
+      ]
+    },
+    {
+      "stage": "F=9/g1",
+      "C": 9,
+      "setter": 1,
+      "reader": 5,
+      "L": 17,
+      "U": 23,
+      "lower_numerator_bounds": [
+        "615/64",
+        "171/16"
+      ],
+      "upper_numerator_bounds": [
+        "63/8",
+        "591/64"
+      ]
+    },
+    {
+      "stage": "F=9/g1",
+      "C": 9,
+      "setter": 1,
+      "reader": 6,
+      "L": 103,
+      "U": 111,
+      "lower_numerator_bounds": [
+        "87/16",
+        "189/16"
+      ],
+      "upper_numerator_bounds": [
+        "207/16",
+        "315/16"
+      ]
+    },
+    {
+      "stage": "G=105/g6",
+      "C": 105,
+      "setter": 6,
+      "reader": 0,
+      "L": 1,
+      "U": 7,
+      "lower_numerator_bounds": [
+        "2185/32",
+        "4381/64"
+      ],
+      "upper_numerator_bounds": [
+        "9653/64",
+        "4865/32"
+      ]
+    },
+    {
+      "stage": "G=105/g6",
+      "C": 105,
+      "setter": 6,
+      "reader": 1,
+      "L": 7,
+      "U": 15,
+      "lower_numerator_bounds": [
+        "1085/16",
+        "1183/16"
+      ],
+      "upper_numerator_bounds": [
+        "3495/16",
+        "3615/16"
+      ]
+    },
+    {
+      "stage": "G=105/g6",
+      "C": 105,
+      "setter": 6,
+      "reader": 2,
+      "L": 9,
+      "U": 15,
+      "lower_numerator_bounds": [
+        "3735/64",
+        "4149/64"
+      ],
+      "upper_numerator_bounds": [
+        "9885/64",
+        "10365/64"
+      ]
+    },
+    {
+      "stage": "G=105/g6",
+      "C": 105,
+      "setter": 6,
+      "reader": 3,
+      "L": 9,
+      "U": 15,
+      "lower_numerator_bounds": [
+        "3495/32",
+        "7509/64"
+      ],
+      "upper_numerator_bounds": [
+        "6525/64",
+        "3555/32"
+      ]
+    },
+    {
+      "stage": "G=105/g6",
+      "C": 105,
+      "setter": 6,
+      "reader": 4,
+      "L": 9,
+      "U": 17,
+      "lower_numerator_bounds": [
+        "435/2",
+        "14229/64"
+      ],
+      "upper_numerator_bounds": [
+        "4483/64",
+        "305/4"
+      ]
+    },
+    {
+      "stage": "G=105/g6",
+      "C": 105,
+      "setter": 6,
+      "reader": 5,
+      "L": 17,
+      "U": 23,
+      "lower_numerator_bounds": [
+        "3545/32",
+        "7487/64"
+      ],
+      "upper_numerator_bounds": [
+        "6547/64",
+        "3505/32"
+      ]
+    },
+    {
+      "stage": "G=105/g6",
+      "C": 105,
+      "setter": 6,
+      "reader": 6,
+      "L": 105,
+      "U": 111,
+      "lower_numerator_bounds": [
+        "0",
+        "0"
+      ],
+      "upper_numerator_bounds": [
+        "7017/32",
+        "3525/16"
+      ]
+    },
+    {
+      "stage": "terminal=17/g4",
+      "C": 17,
+      "setter": 4,
+      "reader": 0,
+      "L": 1,
+      "U": 7,
+      "lower_numerator_bounds": [
+        "47/4",
+        "377/32"
+      ],
+      "upper_numerator_bounds": [
+        "625/32",
+        "79/4"
+      ]
+    },
+    {
+      "stage": "terminal=17/g4",
+      "C": 17,
+      "setter": 4,
+      "reader": 1,
+      "L": 9,
+      "U": 15,
+      "lower_numerator_bounds": [
+        "171/32",
+        "411/64"
+      ],
+      "upper_numerator_bounds": [
+        "1593/64",
+        "837/32"
+      ]
+    },
+    {
+      "stage": "terminal=17/g4",
+      "C": 17,
+      "setter": 4,
+      "reader": 2,
+      "L": 9,
+      "U": 15,
+      "lower_numerator_bounds": [
+        "1005/64",
+        "537/32"
+      ],
+      "upper_numerator_bounds": [
+        "465/32",
+        "1011/64"
+      ]
+    },
+    {
+      "stage": "terminal=17/g4",
+      "C": 17,
+      "setter": 4,
+      "reader": 3,
+      "L": 9,
+      "U": 15,
+      "lower_numerator_bounds": [
+        "383/16",
+        "809/32"
+      ],
+      "upper_numerator_bounds": [
+        "193/32",
+        "121/16"
+      ]
+    },
+    {
+      "stage": "terminal=17/g4",
+      "C": 17,
+      "setter": 4,
+      "reader": 4,
+      "L": 17,
+      "U": 23,
+      "lower_numerator_bounds": [
+        "0",
+        "0"
+      ],
+      "upper_numerator_bounds": [
+        "501/16",
+        "63/2"
+      ]
+    },
+    {
+      "stage": "terminal=17/g4",
+      "C": 17,
+      "setter": 4,
+      "reader": 5,
+      "L": 17,
+      "U": 23,
+      "lower_numerator_bounds": [
+        "119/4",
+        "493/16"
+      ],
+      "upper_numerator_bounds": [
+        "1/2",
+        "7/4"
+      ]
+    },
+    {
+      "stage": "terminal=17/g4",
+      "C": 17,
+      "setter": 4,
+      "reader": 6,
+      "L": 113,
+      "U": 121,
+      "lower_numerator_bounds": [
+        "1795/64",
+        "69/2"
+      ],
+      "upper_numerator_bounds": [
+        "29/4",
+        "893/64"
+      ]
+    }
+  ],
+  "opening_comparisons": {
+    "9/g1 > 17/g5": [
+      "615/64",
+      "171/16"
+    ],
+    "9/g1 > 89/g6": [
+      "1581/32",
+      "441/8"
+    ],
+    "17/g4 > 105/g6": [
+      "4483/64",
+      "305/4"
+    ]
+  }
+}

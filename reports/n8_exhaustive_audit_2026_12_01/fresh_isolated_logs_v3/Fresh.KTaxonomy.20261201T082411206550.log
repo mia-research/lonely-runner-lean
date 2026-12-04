@@ -1,0 +1,86 @@
+Fresh/KTaxonomy.lean:78:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Fresh/KTaxonomy.lean:96:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Fresh/KTaxonomy.lean:108:53: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.KTaxonomy.distInt_ge_eighth_iff' depends on axioms: [propext, choice, Quot.sound]
+Fresh/KTaxonomy.lean:142:32: warning: unused variable `hd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.KTaxonomy.nextEntry_eq' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.le_nextEntry' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.stabilizesAtMin_imp_cascadeFixes' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.exists_stabilizesAtMin_of_cascadeFixes' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.stabilizesAtMin_unique' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.cascadeSeq_mono' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.stabilizesAtMin_lonely' depends on axioms: [propext, choice, Quot.sound]
+Fresh/KTaxonomy.lean:241:28: warning: unused variable `hpos`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.KTaxonomy.openersAt_nonempty' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.openerOf_mem_openers' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.openerOf_le' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.opening_eq' depends on axioms: [propext, choice, Quot.sound]
+Fresh/KTaxonomy.lean:303:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Fresh/KTaxonomy.lean:296:5: warning: unused variable `hS`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.KTaxonomy.openersAt_lap_ge_one' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.landing_is_opener_exit' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.tied_opener_entry' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.openerLapTwo_not_lapOne' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.opener_lap_cases' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.kTagOf_zero' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.kTagOf_one' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.kTagOf_two' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.kTagOf_of_N0' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.kTagOf_of_N1' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.kTagOf_of_N2' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.kClass_iff_tag' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.kClass_exclusive' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.kClass_exactlyOne' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.faster_closes_before_opener' depends on axioms: [propext, choice, Quot.sound]
+Fresh/KTaxonomy.lean:1052:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'Fresh.KTaxonomy.opener_fastest_of_ownCloser' depends on axioms: [propext, choice, Quot.sound]
+Fresh/KTaxonomy.lean:1083:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'Fresh.KTaxonomy.k2a_empty' depends on axioms: [propext, choice, Quot.sound]
+Fresh/KTaxonomy.lean:1142:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'Fresh.KTaxonomy.k2s1_empty' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.disparitySet_lower' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.KTaxonomy.arrangement_classified' depends on axioms: [propext, choice, Quot.sound]

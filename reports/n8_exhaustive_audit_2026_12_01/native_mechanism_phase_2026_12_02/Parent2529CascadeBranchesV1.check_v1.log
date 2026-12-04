@@ -1,0 +1,298 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:16:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:17:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:18:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:19:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:20:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:48:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?m.235 < ?m.236 / (8 * g 5)
+in the target expression
+  -(1 / 8) < 9 * g 4 / (8 * g 5) - 1
+
+case left
+g : Fin 7 → ℝ
+hblock : 7 * g 5 < 9 * g 4
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 2 ≤ g 2
+h2u : g 2 ≤ 3
+h3l : 3 ≤ g 3
+h3u : g 3 ≤ 4
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+h5pos : 0 < g 5
+he : g 4 * (E g / 8) = 9 * g 4 / (8 * g 5)
+⊢ -(1 / 8) < 9 * g 4 / (8 * g 5) - 1
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:54:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?m.294 / (8 * g 5) < ?m.293
+in the target expression
+  9 * g 4 / (8 * g 5) - 1 < 1 / 8
+
+case right
+g : Fin 7 → ℝ
+hblock : 7 * g 5 < 9 * g 4
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 2 ≤ g 2
+h2u : g 2 ≤ 3
+h3l : 3 ≤ g 3
+h3u : g 3 ≤ 4
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+h5pos : 0 < g 5
+he : g 4 * (E g / 8) = 9 * g 4 / (8 * g 5)
+⊢ 9 * g 4 / (8 * g 5) - 1 < 1 / 8
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:57:29: error: Application type mismatch: The argument
+  hphase
+has type
+  |g 4 * (E g / 8) - 1| < 1 / 8
+but is expected to have type
+  |g 4 * (E g / 8) - ↑?m.311| < 1 / 8
+in the application
+  nextOpening_scaled_lap hphase
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:72:14: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?m.253 < ?m.254 / (8 * g 5)
+in the target expression
+  -(1 / 8) < 9 * g 6 / (8 * g 5) - 4
+
+case left
+g : Fin 7 → ℝ
+hblock : 31 * g 5 < 9 * g 6
+hupper : 9 * g 6 < 33 * g 5
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 2 ≤ g 2
+h2u : g 2 ≤ 3
+h3l : 3 ≤ g 3
+h3u : g 3 ≤ 4
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+h5pos : 0 < g 5
+he : g 6 * (E g / 8) = 9 * g 6 / (8 * g 5)
+⊢ -(1 / 8) < 9 * g 6 / (8 * g 5) - 4
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:76:14: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?m.312 / (8 * g 5) < ?m.311
+in the target expression
+  9 * g 6 / (8 * g 5) - 4 < 1 / 8
+
+case right
+g : Fin 7 → ℝ
+hblock : 31 * g 5 < 9 * g 6
+hupper : 9 * g 6 < 33 * g 5
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 2 ≤ g 2
+h2u : g 2 ≤ 3
+h3l : 3 ≤ g 3
+h3u : g 3 ≤ 4
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+h5pos : 0 < g 5
+he : g 6 * (E g / 8) = 9 * g 6 / (8 * g 5)
+⊢ 9 * g 6 / (8 * g 5) - 4 < 1 / 8
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:97:16: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?m.261 < ?m.262 / (8 * g 4)
+in the target expression
+  -(1 / 8) < 9 * g 6 / (8 * g 4) - 5
+
+case left
+g : Fin 7 → ℝ
+hblock : 39 * g 4 < 9 * g 6
+hupper : 9 * g 6 < 41 * g 4
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 2 ≤ g 2
+h2u : g 2 ≤ 3
+h3l : 3 ≤ g 3
+h3u : g 3 ≤ 4
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+he : g 6 * (A g / 8) = 9 * g 6 / (8 * g 4)
+⊢ -(1 / 8) < 9 * g 6 / (8 * g 4) - 5
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:101:16: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?m.320 / (8 * g 4) < ?m.319
+in the target expression
+  9 * g 6 / (8 * g 4) - 5 < 1 / 8
+
+case right
+g : Fin 7 → ℝ
+hblock : 39 * g 4 < 9 * g 6
+hupper : 9 * g 6 < 41 * g 4
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 2 ≤ g 2
+h2u : g 2 ≤ 3
+h3l : 3 ≤ g 3
+h3u : g 3 ≤ 4
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+he : g 6 * (A g / 8) = 9 * g 6 / (8 * g 4)
+⊢ 9 * g 6 / (8 * g 4) - 5 < 1 / 8
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:112:16: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?m.429 < ?m.430 / (8 * g 4)
+in the target expression
+  -(1 / 8) < 9 * g 6 / (8 * g 4) - 5
+
+case left
+g : Fin 7 → ℝ
+hblock : 39 * g 4 < 9 * g 6
+hupper : 9 * g 6 < 41 * g 4
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 2 ≤ g 2
+h2u : g 2 ≤ 3
+h3l : 3 ≤ g 3
+h3u : g 3 ≤ 4
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+he : g 6 * (H g / 8) = 9 * g 6 / (8 * g 4)
+⊢ -(1 / 8) < 9 * g 6 / (8 * g 4) - 5
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:116:16: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?m.488 / (8 * g 4) < ?m.487
+in the target expression
+  9 * g 6 / (8 * g 4) - 5 < 1 / 8
+
+case right
+g : Fin 7 → ℝ
+hblock : 39 * g 4 < 9 * g 6
+hupper : 9 * g 6 < 41 * g 4
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 2 ≤ g 2
+h2u : g 2 ≤ 3
+h3l : 3 ≤ g 3
+h3u : g 3 ≤ 4
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+he : g 6 * (H g / 8) = 9 * g 6 / (8 * g 4)
+⊢ 9 * g 6 / (8 * g 4) - 5 < 1 / 8
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:164:14: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?m.270 < ?m.271 / (8 * g 6)
+in the target expression
+  -(1 / 8) < 33 * g 4 / (8 * g 6) - 1
+
+case left
+g : Fin 7 → ℝ
+hp : Parent g
+h4way : InWay (g 4) (F g / 8)
+hmax : ∀ d ∈ readings g, InWay d (F g / 8) → nextOpening d (F g / 8) ≤ H g / 8
+hzone : 7 * g 6 < 33 * g 4
+h4pos : 0 < g 4
+he : g 4 * (F g / 8) = 33 * g 4 / (8 * g 6)
+⊢ -(1 / 8) < 33 * g 4 / (8 * g 6) - 1
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:164:30: error: failed to prove positivity/nonnegativity/nonzeroness
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:168:14: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?m.329 / (8 * g 6) < ?m.328
+in the target expression
+  33 * g 4 / (8 * g 6) - 1 < 1 / 8
+
+case right
+g : Fin 7 → ℝ
+hp : Parent g
+h4way : InWay (g 4) (F g / 8)
+hmax : ∀ d ∈ readings g, InWay d (F g / 8) → nextOpening d (F g / 8) ≤ H g / 8
+hzone : 7 * g 6 < 33 * g 4
+h4pos : 0 < g 4
+he : g 4 * (F g / 8) = 33 * g 4 / (8 * g 6)
+⊢ 33 * g 4 / (8 * g 6) - 1 < 1 / 8
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:168:30: error: failed to prove positivity/nonnegativity/nonzeroness
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:172:31: error: Application type mismatch: The argument
+  hphase
+has type
+  |g 4 * (F g / 8) - 1| < 1 / 8
+but is expected to have type
+  |?m.344 * (?m.345 / 8) - ↑?m.346| < 1 / 8
+in the application
+  nextOpening_scaled_lap hphase
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:185:60: error: linarith failed to find a contradiction
+case h
+g : Fin 7 → ℝ
+hp : Parent g
+R : ℝ
+hR : R = A g ∨ R = H g
+hway : InWay (g 6) (R / 8)
+hmax : ∀ d ∈ readings g, InWay d (R / 8) → nextOpening d (R / 8) ≤ G g / 8
+hzoneLo : 39 * g 4 < 9 * g 6
+hguard : 9 * g 6 ≤ 41 * g 4
+a✝ : 41 * g 4 ≤ 9 * g 6
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529CascadeBranchesV1.lean:201:2: error: Type mismatch
+  not_inWay_iff.mpr (clear_of_scaled_gap hlo hhi)
+has type
+  ¬InWay (g i) (R / 8)
+but is expected to have type
+  False
+'N8Review.Parent2529CascadeBranchesV1.clear_of_scaled_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Parent2529CascadeBranchesV1.x4_opening_at_E' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Parent2529CascadeBranchesV1.top_opening_at_E' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Parent2529CascadeBranchesV1.top_opening_at_x4_landing' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Parent2529CascadeBranchesV1.E_to_A_isMove' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.Parent2529CascadeBranchesV1.E_to_F_isMove' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.Parent2529CascadeBranchesV1.F_to_H_isMove' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.Parent2529CascadeBranchesV1.top_handover_reaches_terminal' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Parent2529CascadeBranchesV1.parent_clear_windows_fix_step' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

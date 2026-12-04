@@ -1,0 +1,31 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1X4RollingDec3MoveV1.lean:31:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1X4RollingDec3MoveV1.lean:31:72: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1X4RollingDec3MoveV1.lean:41:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1X4RollingDec3MoveV1.lean:41:72: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1X4RollingDec3MoveV1.lean:51:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1X4RollingDec3MoveV1.lean:51:73: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1X4RollingDec3MoveV1.lean:61:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1X4RollingDec3MoveV1.lean:61:73: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'N8Review.ClaudeRoot1X4Move.rx_x1_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1X4Move.rx_x5_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1X4Move.rx_x6a_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1X4Move.rx_x6b_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1X4Move.rx_x5_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1X4Move.rx_x6_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1X4Move.rx_X4_move_to_x1' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,175 @@
+Fresh/Cert/G124S2.lean:76:124: warning: This simp argument is unused:
+  aV_0
+
+Hint: Omit it from the simp argument list.
+  simp [a̵b̲V_0,
+  ̲ b̵V̵_̵0̵,̵  ̲ ̲dV_0, TV_0, ZV_0, aV_1, bV_1, dV_1, TV_1, ZV_1, aV_2, bV_2, dV_2, TV_2, ZV_2, aV_3, bV_3, dV_3,
+  ̲  ̲ ̲ ̲TV_3, ZV_3] at h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Cert/G124S2.lean:76:130: warning: This simp argument is unused:
+  bV_0
+
+Hint: Omit it from the simp argument list.
+  simp [aV_0,
+  ̲ b̵V̵_̵0̵,̵  ̲ ̲dV_0, TV_0, ZV_0, aV_1, bV_1, dV_1, TV_1, ZV_1, aV_2, bV_2, dV_2, TV_2, ZV_2, aV_3, bV_3, dV_3,
+  ̲  ̲ ̲ ̲TV_3, ZV_3] at h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Cert/G124S2.lean:76:136: warning: This simp argument is unused:
+  dV_0
+
+Hint: Omit it from the simp argument list.
+  simp [aV_0,
+  ̲  ̲ ̲ ̲bV_0, d̵V̵_̵0̵,̵ ̵TV_0, ZV_0, aV_1, bV_1, dV_1, TV_1, ZV_1, aV_2, bV_2, dV_2, TV_2, ZV_2, aV_3, bV_3, dV_3,
+  ̲  ̲ ̲ ̲TV_3, ZV_3] at h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Cert/G124S2.lean:76:142: warning: This simp argument is unused:
+  TV_0
+
+Hint: Omit it from the simp argument list.
+  simp [aV_0,
+  ̲  ̲ ̲ ̲bV_0, dV_0, T̵V̵_̵0̵,̵ ̵ZV_0, aV_1, bV_1, dV_1, TV_1, ZV_1, aV_2, bV_2, dV_2, TV_2, ZV_2, aV_3, bV_3, dV_3,
+  ̲  ̲ ̲ ̲TV_3, ZV_3] at h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Cert/G124S2.lean:76:154: warning: This simp argument is unused:
+  aV_1
+
+Hint: Omit it from the simp argument list.
+  simp [aV_0,
+  ̲  ̲ ̲ ̲bV_0, dV_0, TV_0, ZV_0, a̵V̵_̵1̵,̵ ̵bV_1, dV_1, TV_1, ZV_1, aV_2, bV_2, dV_2, TV_2, ZV_2, aV_3, bV_3, dV_3,
+  ̲  ̲ ̲ ̲TV_3, ZV_3] at h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Cert/G124S2.lean:76:160: warning: This simp argument is unused:
+  bV_1
+
+Hint: Omit it from the simp argument list.
+  simp [aV_0,
+  ̲  ̲ ̲ ̲bV_0, dV_0, TV_0, ZV_0, aV_1, b̵V̵_̵1̵,̵ ̵dV_1, TV_1, ZV_1, aV_2, bV_2, dV_2, TV_2, ZV_2, aV_3, bV_3, dV_3,
+  ̲  ̲ ̲ ̲TV_3, ZV_3] at h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Cert/G124S2.lean:76:166: warning: This simp argument is unused:
+  dV_1
+
+Hint: Omit it from the simp argument list.
+  simp [aV_0,
+  ̲  ̲ ̲ ̲bV_0, dV_0, TV_0, ZV_0, aV_1, bV_1, d̵V̵_̵1̵,̵ ̵TV_1, ZV_1, aV_2, bV_2, dV_2, TV_2, ZV_2, aV_3, bV_3, dV_3,
+  ̲  ̲ ̲ ̲TV_3, ZV_3] at h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Cert/G124S2.lean:76:172: warning: This simp argument is unused:
+  TV_1
+
+Hint: Omit it from the simp argument list.
+  simp [aV_0,
+  ̲  ̲ ̲ ̲bV_0, dV_0, TV_0, ZV_0, aV_1, bV_1, dV_1, T̵V̵_̵1̵,̵ ̵ZV_1, aV_2, bV_2, dV_2, TV_2, ZV_2, aV_3, bV_3, dV_3,
+  ̲  ̲ ̲ ̲TV_3, ZV_3] at h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Cert/G124S2.lean:76:184: warning: This simp argument is unused:
+  aV_2
+
+Hint: Omit it from the simp argument list.
+  simp [aV_0,
+  ̲  ̲ ̲ ̲bV_0, dV_0, TV_0, ZV_0, aV_1, bV_1, dV_1, TV_1, ZV_1, a̵V̵_̵2̵,̵ ̵bV_2, dV_2, TV_2, ZV_2, aV_3, bV_3, dV_3,
+  ̲  ̲ ̲ ̲TV_3, ZV_3] at h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Cert/G124S2.lean:76:190: warning: This simp argument is unused:
+  bV_2
+
+Hint: Omit it from the simp argument list.
+  simp [aV_0,
+  ̲  ̲ ̲ ̲bV_0, dV_0, TV_0, ZV_0, aV_1, bV_1, dV_1, TV_1, ZV_1, aV_2, b̵V̵_̵2̵,̵ ̵dV_2, TV_2, ZV_2, aV_3, bV_3, dV_3,
+  ̲  ̲ ̲ ̲TV_3, ZV_3] at h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Cert/G124S2.lean:76:196: warning: This simp argument is unused:
+  dV_2
+
+Hint: Omit it from the simp argument list.
+  simp [aV_0,
+  ̲  ̲ ̲ ̲bV_0, dV_0, TV_0, ZV_0, aV_1, bV_1, dV_1, TV_1, ZV_1, aV_2, bV_2, d̵V̵_̵2̵,̵ ̵TV_2, ZV_2, aV_3, bV_3, dV_3,
+  ̲  ̲ ̲ ̲TV_3, ZV_3] at h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Cert/G124S2.lean:76:202: warning: This simp argument is unused:
+  TV_2
+
+Hint: Omit it from the simp argument list.
+  simp [aV_0,
+  ̲  ̲ ̲ ̲bV_0, dV_0, TV_0, ZV_0, aV_1, bV_1, dV_1, TV_1, ZV_1, aV_2, bV_2, dV_2, T̵V̵_̵2̵,̵ ̵ZV_2, aV_3, bV_3, dV_3,
+  ̲  ̲ ̲ ̲TV_3, ZV_3] at h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Cert/G124S2.lean:76:214: warning: This simp argument is unused:
+  aV_3
+
+Hint: Omit it from the simp argument list.
+  simp [aV_0,
+  ̲  ̲ ̲ ̲bV_0, dV_0, TV_0, ZV_0, aV_1, bV_1, dV_1, TV_1, ZV_1, aV_2, bV_2, dV_2, TV_2, ZV_2, a̵V̵_̵3̵,̵ ̵bV_3, dV_3,
+  ̲  ̲ ̲ ̲TV_3, ZV_3] at h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Cert/G124S2.lean:76:220: warning: This simp argument is unused:
+  bV_3
+
+Hint: Omit it from the simp argument list.
+  simp [aV_0,
+  ̲  ̲ ̲ ̲bV_0, dV_0, TV_0, ZV_0, aV_1, bV_1, dV_1, TV_1, ZV_1, aV_2, bV_2, dV_2, TV_2, ZV_2, aV_3, b̵d̲V_3,
+  ̲ d̵V̵_̵3̵,̵  ̲ ̲TV_3, ZV_3] at h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Cert/G124S2.lean:76:226: warning: This simp argument is unused:
+  dV_3
+
+Hint: Omit it from the simp argument list.
+  simp [aV_0,
+  ̲  ̲ ̲ ̲bV_0, dV_0, TV_0, ZV_0, aV_1, bV_1, dV_1, TV_1, ZV_1, aV_2, bV_2, dV_2, TV_2, ZV_2, aV_3, bV_3,
+  ̲ d̵V̵_̵3̵,̵  ̲ ̲TV_3, ZV_3] at h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Cert/G124S2.lean:76:232: warning: This simp argument is unused:
+  TV_3
+
+Hint: Omit it from the simp argument list.
+  simp [aV_0,
+  ̲  ̲ ̲ ̲bV_0, dV_0, TV_0, ZV_0, aV_1, bV_1, dV_1, TV_1, ZV_1, aV_2, bV_2, dV_2, TV_2, ZV_2, aV_3, bV_3,
+  ̲  ̲ ̲ ̲dV_3, T̵V̵_̵3̵,̵ ̵ZV_3] at h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Cert/G124S2.lean:80:49: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/Cert/G124S2.lean:81:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/Cert/G124S2.lean:82:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/Cert/G124S2.lean:83:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/Cert/G124S2.lean:80:49: warning: 'norm_num' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/Cert/G124S2.lean:87:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/Cert/G124S2.lean:88:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/Cert/G124S2.lean:89:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/Cert/G124S2.lean:90:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/Cert/G124S2.lean:105:20: warning: unused variable `h1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.Cert.G124S2.inst_arr' depends on axioms: [propext, choice, Quot.sound]

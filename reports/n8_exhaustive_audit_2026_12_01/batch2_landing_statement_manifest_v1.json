@@ -1,0 +1,507 @@
+{
+  "verification": "source statements and proof-body inspection; root replay records quoted separately",
+  "sources": [
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/LandingRule.lean",
+      "sha256": "699f73d529219431d391e021f0b39a0c16e5f95ffb5eea454ff5ce40a4b01f45",
+      "bytes": 3928,
+      "matches_lean_census": true,
+      "source_variable_include_lines": [
+        {
+          "line": 22,
+          "code": "variable {\u03b9 : Type*} [LinearOrder \u03b9]"
+        }
+      ],
+      "lexer_errors": [],
+      "declarations": [
+        {
+          "name": "Alive",
+          "line": 26,
+          "statement": "def Alive (mx mn : \u03b9 \u2192 \u211d) (c : \u03b9) : Prop",
+          "body_sha256": "966c5df8725d7fe1fca29edd2de1023543d0c4c49ecd5e4bb85c7c8282a893b3",
+          "source_excerpt": "def Alive (mx mn : \u03b9 \u2192 \u211d) (c : \u03b9) : Prop := mx c \u2264 mn c\n\n"
+        },
+        {
+          "name": "landing_rule",
+          "line": 28,
+          "statement": "theorem landing_rule (lonely : \u211d \u2192 Prop) (A B mx mn : \u03b9 \u2192 \u211d)\n    (hsep : \u2200 c c', c < c' \u2192 B c < A c')\n    (hwin : \u2200 c t, A c \u2264 t \u2192 t \u2264 B c \u2192 (lonely t \u2194 mx c \u2264 t \u2227 t \u2264 mn c))\n    -- [PROVISIONAL: covering] `hcov` supports: the first lonely instant is the largest exit of the first alive component\n    (hcov : \u2200 t, lonely t \u2192 \u2203 c, A c \u2264 t \u2227 t \u2264 B c)\n    (hmxw : \u2200 c, Alive mx mn c \u2192 A c \u2264 mx c \u2227 mx c \u2264 B c)\n    (c\u2080 : \u03b9) (h\u2080 : Alive mx mn c\u2080) (hbefore : \u2200 c, c < c\u2080 \u2192 \u00ac Alive mx mn c) :\n    lonely (mx c\u2080) \u2227 \u2200 t, lonely t \u2192 mx c\u2080 \u2264 t",
+          "body_sha256": "18d7e5c104d336d0711521ae43578d1cc5979cfe2fa97f568089b3253ee7c3da",
+          "source_excerpt": "theorem landing_rule (lonely : \u211d \u2192 Prop) (A B mx mn : \u03b9 \u2192 \u211d)\n    (hsep : \u2200 c c', c < c' \u2192 B c < A c')\n    (hwin : \u2200 c t, A c \u2264 t \u2192 t \u2264 B c \u2192 (lonely t \u2194 mx c \u2264 t \u2227 t \u2264 mn c))\n    -- [PROVISIONAL: covering] `hcov` supports: the first lonely instant is the largest exit of the first alive component\n    (hcov : \u2200 t, lonely t \u2192 \u2203 c, A c \u2264 t \u2227 t \u2264 B c)\n    (hmxw : \u2200 c, Alive mx mn c \u2192 A c \u2264 mx c \u2227 mx c \u2264 B c)\n    (c\u2080 : \u03b9) (h\u2080 : Alive mx mn c\u2080) (hbefore : \u2200 c, c < c\u2080 \u2192 \u00ac Alive mx mn c) :\n    lonely (mx c\u2080) \u2227 \u2200 t, lonely t \u2192 mx c\u2080 \u2264 t := by\n  obtain \u27e8hA, hB\u27e9 := hmxw c\u2080 h\u2080\n  refine \u27e8(hwin c\u2080 _ hA hB).2 \u27e8le_rfl, h\u2080\u27e9, fun t ht => ?_\u27e9\n  obtain \u27e8c, h1, h2\u27e9 := hcov t ht\n  rcases lt_trichotomy c c\u2080 with hc | hc | hc\n  \u00b7 exact absurd (show Alive mx mn c from le_trans ((hwin c t h1 h2).1 ht).1 ((hwin c t h1 h2).1 ht).2) (hbefore c hc)\n  \u00b7 subst hc; exact ((hwin c t h1 h2).1 ht).1\n  \u00b7 exact le_trans hB (le_trans (le_of_lt (hsep c\u2080 c hc)) h1)\n\n/-- The first lonely instant, as a least element. -/\n"
+        },
+        {
+          "name": "landing_isLeast",
+          "line": 45,
+          "statement": "theorem landing_isLeast (lonely : \u211d \u2192 Prop) (A B mx mn : \u03b9 \u2192 \u211d)\n    (hsep : \u2200 c c', c < c' \u2192 B c < A c')\n    (hwin : \u2200 c t, A c \u2264 t \u2192 t \u2264 B c \u2192 (lonely t \u2194 mx c \u2264 t \u2227 t \u2264 mn c))\n    (hcov : \u2200 t, lonely t \u2192 \u2203 c, A c \u2264 t \u2227 t \u2264 B c)\n    (hmxw : \u2200 c, Alive mx mn c \u2192 A c \u2264 mx c \u2227 mx c \u2264 B c)\n    (c\u2080 : \u03b9) (h\u2080 : Alive mx mn c\u2080) (hbefore : \u2200 c, c < c\u2080 \u2192 \u00ac Alive mx mn c) :\n    IsLeast {t | lonely t} (mx c\u2080)",
+          "body_sha256": "7ebaf605557e182b7ca0cf66303190c2069a4c482017c25486cf278b8e946e85",
+          "source_excerpt": "theorem landing_isLeast (lonely : \u211d \u2192 Prop) (A B mx mn : \u03b9 \u2192 \u211d)\n    (hsep : \u2200 c c', c < c' \u2192 B c < A c')\n    (hwin : \u2200 c t, A c \u2264 t \u2192 t \u2264 B c \u2192 (lonely t \u2194 mx c \u2264 t \u2227 t \u2264 mn c))\n    (hcov : \u2200 t, lonely t \u2192 \u2203 c, A c \u2264 t \u2227 t \u2264 B c)\n    (hmxw : \u2200 c, Alive mx mn c \u2192 A c \u2264 mx c \u2227 mx c \u2264 B c)\n    (c\u2080 : \u03b9) (h\u2080 : Alive mx mn c\u2080) (hbefore : \u2200 c, c < c\u2080 \u2192 \u00ac Alive mx mn c) :\n    IsLeast {t | lonely t} (mx c\u2080) := by\n  obtain \u27e8a, b\u27e9 := landing_rule lonely A B mx mn hsep hwin hcov hmxw c\u2080 h\u2080 hbefore\n  exact \u27e8a, fun t ht => b t ht\u27e9\n\n/-- Non-vacuity: one window `[1, 2]` with exit `1` and entry `2` (alive), lonely set `[1, 2]`. -/\n"
+        },
+        {
+          "name": "landing_nonvacuous",
+          "line": 56,
+          "statement": "theorem landing_nonvacuous :\n    IsLeast {t : \u211d | 1 \u2264 t \u2227 t \u2264 2} 1",
+          "body_sha256": "6e0f744816cc3d8d3234432b3484fa55c9a07ec44c1e8d91c227138a41cab754",
+          "source_excerpt": "theorem landing_nonvacuous :\n    IsLeast {t : \u211d | 1 \u2264 t \u2227 t \u2264 2} 1 := by\n  refine landing_isLeast (\u03b9 := Unit) (fun t => 1 \u2264 t \u2227 t \u2264 2) (fun _ => 1) (fun _ => 2) (fun _ => 1) (fun _ => 2)\n    (fun c c' h => absurd h (by simp)) (fun c t h1 h2 => by simp) (fun t ht => \u27e8(), ht\u27e9)\n    (fun c _ => \u27e8le_rfl, by norm_num\u27e9) () (by simp [Alive]) (fun c hc => absurd hc (by simp))\n\n#print axioms landing_rule\n#print axioms landing_isLeast\n#print axioms landing_nonvacuous\n\nend Fresh.LandingRule\n"
+        }
+      ],
+      "requested_names_not_found": [],
+      "root_replay_record": {
+        "status": "checked",
+        "source_sha256": "699f73d529219431d391e021f0b39a0c16e5f95ffb5eea454ff5ce40a4b01f45",
+        "exit_code": 0,
+        "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.LandingRule.log",
+        "output_sha256": "2441483e7724daa8bf349bcfea37c2937b87b4928daba6ad513f72e0b48dd1da"
+      }
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Localisation.lean",
+      "sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "bytes": 14302,
+      "matches_lean_census": true,
+      "source_variable_include_lines": [],
+      "lexer_errors": [],
+      "declarations": [
+        {
+          "name": "distInt_le",
+          "line": 37,
+          "statement": "theorem distInt_le (x : \u211d) (z : \u2124) : distInt x \u2264 |x - z|",
+          "body_sha256": "1311a507d295ec47f330d19d9a31fea1e4aeed3a347c930ac722e2308c2a5128",
+          "source_excerpt": "theorem distInt_le (x : \u211d) (z : \u2124) : distInt x \u2264 |x - z| := round_le x z\n\n#print axioms distInt_le\n\n"
+        },
+        {
+          "name": "isolatedAt_iff",
+          "line": 162,
+          "statement": "theorem isolatedAt_iff (v : Fin 8 \u2192 \u211d) (k : Fin 8) (t : \u211d) :\n    IsolatedAt v k t \u2194 \u2200 d \u2208 disparitySet v k, (1 / 8 : \u211d) \u2264 distInt (d * t)",
+          "body_sha256": "4147485bd2fce16223c660c11b786db50a8bc69d27ef61035198209745c48281",
+          "source_excerpt": "theorem isolatedAt_iff (v : Fin 8 \u2192 \u211d) (k : Fin 8) (t : \u211d) :\n    IsolatedAt v k t \u2194 \u2200 d \u2208 disparitySet v k, (1 / 8 : \u211d) \u2264 distInt (d * t) := by\n  constructor\n  \u00b7 intro h d hd\n    obtain \u27e8i, hik, rfl\u27e9 := mem_disparitySet.mp hd\n    rw [distInt_abs_mul]; exact h i hik\n  \u00b7 intro h i hik\n    have := h _ (mem_disparitySet.mpr \u27e8i, hik, rfl\u27e9)\n    rwa [distInt_abs_mul] at this\n\n#print axioms isolatedAt_iff\n\n/-! ## Theorem 7: the bound -/\n\n/-- **Theorem 7** (v9 section 4).  A lonely instant `t > 0` satisfies `t \u2265 1/(8 d_min)`.  Only the nearest runner\nis used: before `1/(8 d_min)` it has not yet left the subject's eighth. -/\n"
+        },
+        {
+          "name": "exists_opening_of_lonely",
+          "line": 228,
+          "statement": "theorem exists_opening_of_lonely {ds : Finset \u211d} (hpos : \u2200 d \u2208 ds, 0 < d) (hne : ds.Nonempty)\n    {t : \u211d} (ht : 0 < t) (hl : \u2200 d \u2208 ds, (1 / 8 : \u211d) \u2264 distInt (d * t)) :\n    \u2203 e \u2208 ds, \u2203 n : \u2115, \u2200 d \u2208 ds, (1 / 8 : \u211d) \u2264 distInt (d * (((n : \u211d) + 1 / 8) / e))",
+          "body_sha256": "d96c18957c33646908d10bb4df33123a4c080a4a617a9b244f09061b45125aea",
+          "source_excerpt": "theorem exists_opening_of_lonely {ds : Finset \u211d} (hpos : \u2200 d \u2208 ds, 0 < d) (hne : ds.Nonempty)\n    {t : \u211d} (ht : 0 < t) (hl : \u2200 d \u2208 ds, (1 / 8 : \u211d) \u2264 distInt (d * t)) :\n    \u2203 e \u2208 ds, \u2203 n : \u2115, \u2200 d \u2208 ds, (1 / 8 : \u211d) \u2264 distInt (d * (((n : \u211d) + 1 / 8) / e)) := by\n  obtain \u27e8e, he, hmax\u27e9 := Finset.exists_max_image ds (fun e => lastOpening e t) hne\n  have he0 := hpos e he\n  have hfl : (0 : \u2124) \u2264 \u230ae * t\u230b := Int.floor_nonneg.mpr (by positivity)\n  refine \u27e8e, he, \u230ae * t\u230b.toNat, fun d hd => ?_\u27e9\n  have hcast : ((\u230ae * t\u230b.toNat : \u2115) : \u211d) = ((\u230ae * t\u230b : \u2124) : \u211d) := by\n    exact_mod_cast Int.toNat_of_nonneg hfl\n  rw [hcast]\n  exact clear_between (hpos d hd) (hl d hd) (hmax d hd) (lastOpening_le he0 (hl e he))\n\n#print axioms exists_opening_of_lonely\n\n/-- **Theorem 9 (Localisation)** (v9 section 5).  For an arrangement, the subject is isolated at some positive instant\niff some flank `e` (a disparity) has an isolated opening `(n + 1/8)/e`. -/\n"
+        },
+        {
+          "name": "localisation",
+          "line": 244,
+          "statement": "theorem localisation {v : Fin 8 \u2192 \u211d} (hv : IsArrangement v) (k : Fin 8) :\n    Isolation v k \u2194\n      \u2203 e \u2208 disparitySet v k, \u2203 n : \u2115, IsolatedAt v k (((n : \u211d) + 1 / 8) / e)",
+          "body_sha256": "b3e37862f17ed3f101b736b3fb69494b98a00f1d93371d8658632d2b87be90c4",
+          "source_excerpt": "theorem localisation {v : Fin 8 \u2192 \u211d} (hv : IsArrangement v) (k : Fin 8) :\n    Isolation v k \u2194\n      \u2203 e \u2208 disparitySet v k, \u2203 n : \u2115, IsolatedAt v k (((n : \u211d) + 1 / 8) / e) := by\n  constructor\n  \u00b7 rintro \u27e8t, ht, hiso\u27e9\n    obtain \u27e8e, he, n, hn\u27e9 := exists_opening_of_lonely (fun d hd => disparity_pos hv hd)\n      (disparitySet_nonempty v k) ht ((isolatedAt_iff v k t).mp hiso)\n    exact \u27e8e, he, n, (isolatedAt_iff v k _).mpr hn\u27e9\n  \u00b7 rintro \u27e8e, he, n, hiso\u27e9\n    refine \u27e8_, ?_, hiso\u27e9\n    have := disparity_pos hv he\n    positivity\n\n#print axioms localisation\n\n/-! ## Candidate (c) -/\n\n/-- On an arrangement, a clear candidate scale is the same as an isolated flank opening. -/\n"
+        },
+        {
+          "name": "certificate_clear_iff",
+          "line": 301,
+          "statement": "theorem certificate_clear_iff (d e : \u2124) (he : 0 < e) (j : \u2115) :\n    (1 / 8 : \u211d) \u2264 distInt ((d : \u211d) * (((j : \u211d) + 1 / 8) / e)) \u2194\n      e \u2264 d * (8 * j + 1) % (8 * e) \u2227 d * (8 * j + 1) % (8 * e) \u2264 7 * e",
+          "body_sha256": "f335a3a748ba9eac70179185d51fec576e3699918d54361c45f9032c32dda37d",
+          "source_excerpt": "theorem certificate_clear_iff (d e : \u2124) (he : 0 < e) (j : \u2115) :\n    (1 / 8 : \u211d) \u2264 distInt ((d : \u211d) * (((j : \u211d) + 1 / 8) / e)) \u2194\n      e \u2264 d * (8 * j + 1) % (8 * e) \u2227 d * (8 * j + 1) % (8 * e) \u2264 7 * e := by\n  have he8 : (0 : \u2124) < 8 * e := by omega\n  have her : (0 : \u211d) < e := by exact_mod_cast he\n  have hx : (d : \u211d) * (((j : \u211d) + 1 / 8) / e) = ((d * (8 * j + 1) : \u2124) : \u211d) / ((8 * e : \u2124) : \u211d) := by\n    push_cast; field_simp\n  rw [hx, clear_iff_fract, fract_int_div he8]\n  set r := d * (8 * j + 1) % (8 * e)\n  have h8e : ((8 * e : \u2124) : \u211d) = 8 * (e : \u211d) := by push_cast; ring\n  rw [h8e, le_div_iff\u2080 (by positivity), div_le_iff\u2080 (by positivity)]\n  constructor\n  \u00b7 rintro \u27e8h1, h2\u27e9\n    constructor\n    \u00b7 have : (e : \u211d) \u2264 r := by linarith\n      exact_mod_cast this\n    \u00b7 have : (r : \u211d) \u2264 7 * e := by linarith\n      exact_mod_cast this\n  \u00b7 rintro \u27e8h1, h2\u27e9\n    have h1' : (e : \u211d) \u2264 r := by exact_mod_cast h1\n    have h2' : (r : \u211d) \u2264 7 * e := by exact_mod_cast h2\n    constructor <;> linarith\n\n#print axioms certificate_clear_iff\n\n/-- **Theorem 10 (certificate)** (v9 section 5).  For a set of integer disparities and an integer flank `e > 0`,\nopening `j` of `e` is lonely iff `d (8j+1) mod 8e \u2208 [e, 7e]` for every disparity `d`. -/\n"
+        },
+        {
+          "name": "certificate_iff",
+          "line": 328,
+          "statement": "theorem certificate_iff (D : Finset \u2124) (e : \u2124) (he : 0 < e) (j : \u2115) :\n    (\u2200 d \u2208 D, (1 / 8 : \u211d) \u2264 distInt ((d : \u211d) * (((j : \u211d) + 1 / 8) / e))) \u2194\n      \u2200 d \u2208 D, e \u2264 d * (8 * j + 1) % (8 * e) \u2227 d * (8 * j + 1) % (8 * e) \u2264 7 * e",
+          "body_sha256": "acce16c578959435f0055c56988bb775caddfa9e77c31c647ea92cdb873c7969",
+          "source_excerpt": "theorem certificate_iff (D : Finset \u2124) (e : \u2124) (he : 0 < e) (j : \u2115) :\n    (\u2200 d \u2208 D, (1 / 8 : \u211d) \u2264 distInt ((d : \u211d) * (((j : \u211d) + 1 / 8) / e))) \u2194\n      \u2200 d \u2208 D, e \u2264 d * (8 * j + 1) % (8 * e) \u2227 d * (8 * j + 1) % (8 * e) \u2264 7 * e := by\n  exact forall\u2082_congr fun d _ => certificate_clear_iff d e he j\n\n#print axioms certificate_iff\n\n/-- The certificate is periodic in `j` with period `e`: opening `j + e` has the same residues as opening `j`. -/\n"
+        },
+        {
+          "name": "certificate_periodic",
+          "line": 336,
+          "statement": "theorem certificate_periodic (d : \u2124) (e : \u2115) (j : \u2115) :\n    d * (8 * ((j + e : \u2115) : \u2124) + 1) % (8 * (e : \u2124)) = d * (8 * (j : \u2124) + 1) % (8 * (e : \u2124))",
+          "body_sha256": "d5c3af4427eecfe688355dc8c74a5398bf69a985520162e87d8888d6db16fd0f",
+          "source_excerpt": "theorem certificate_periodic (d : \u2124) (e : \u2115) (j : \u2115) :\n    d * (8 * ((j + e : \u2115) : \u2124) + 1) % (8 * (e : \u2124)) = d * (8 * (j : \u2124) + 1) % (8 * (e : \u2124)) := by\n  have : d * (8 * ((j + e : \u2115) : \u2124) + 1) = d * (8 * j + 1) + (8 * (e : \u2124)) * d := by push_cast; ring\n  rw [this, Int.add_mul_emod_self_left]\n\n#print axioms certificate_periodic\n\nend Fresh.Localisation\n"
+        }
+      ],
+      "requested_names_not_found": [],
+      "root_replay_record": {
+        "status": "checked",
+        "source_sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+        "exit_code": 0,
+        "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log",
+        "output_sha256": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0"
+      }
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/LandingCert.lean",
+      "sha256": "9251895f11801bbbdf90effdf5e36c7a256b8770807cdf8e4a7ecb21e61f7c43",
+      "bytes": 18887,
+      "matches_lean_census": true,
+      "source_variable_include_lines": [],
+      "lexer_errors": [],
+      "declarations": [
+        {
+          "name": "mxOf",
+          "line": 28,
+          "statement": "noncomputable def mxOf {m : \u2115} (x : Fin 7 \u2192 \u211d) (EX : Fin m \u2192 Finset (Fin 7 \u00d7 \u2124)) (hEX : \u2200 c, (EX c).Nonempty) (c : Fin m) : \u211d",
+          "body_sha256": "911541a11284afcb886a5cef1eca018501dd1193f55f29da1ef922156f6043d0",
+          "source_excerpt": "noncomputable def mxOf {m : \u2115} (x : Fin 7 \u2192 \u211d) (EX : Fin m \u2192 Finset (Fin 7 \u00d7 \u2124)) (hEX : \u2200 c, (EX c).Nonempty) (c : Fin m) : \u211d :=\n  (EX c).sup' (hEX c) (fun q => ((q.2 : \u211d) + 1 / 8) / x q.1)\n\n/-- The least entry of component `c`: the minimum of `(z - 1/8)/x i` over its entry cluster. -/\n"
+        },
+        {
+          "name": "mnOf",
+          "line": 32,
+          "statement": "noncomputable def mnOf {m : \u2115} (x : Fin 7 \u2192 \u211d) (EN : Fin m \u2192 Finset (Fin 7 \u00d7 \u2124)) (hEN : \u2200 c, (EN c).Nonempty) (c : Fin m) : \u211d",
+          "body_sha256": "e639582e97b440822dfd49241afa142242b31cc22ad9d73945bb06ce13b5fca6",
+          "source_excerpt": "noncomputable def mnOf {m : \u2115} (x : Fin 7 \u2192 \u211d) (EN : Fin m \u2192 Finset (Fin 7 \u00d7 \u2124)) (hEN : \u2200 c, (EN c).Nonempty) (c : Fin m) : \u211d :=\n  (EN c).inf' (hEN c) (fun q => ((q.2 : \u211d) - 1 / 8) / x q.1)\n\n"
+        },
+        {
+          "name": "landing_cert",
+          "line": 35,
+          "statement": "theorem landing_cert (m : \u2115) (P : \u211d) (hP : 1 \u2264 P) (p x : Fin 7 \u2192 \u211d) (hp : \u2200 i, 1 \u2264 p i \u2227 p i \u2264 P) (\u03b5 : \u211d)\n    (hdev : \u2200 i, |x i - p i| \u2264 \u03b5)\n    (a b \u03b4 T : Fin m \u2192 \u211d) (Z0 : Fin m \u2192 \u2124)\n    (hab : \u2200 c, a c \u2264 b c) (h\u03b40 : \u2200 c, 0 < \u03b4 c) (h\u03b4 : \u2200 c, \u03b4 c \u2264 1 / (4 * P)) (ha : \u2200 c, \u03b4 c < a c)\n    (hT : \u2200 c, b c + \u03b4 c \u2264 T c) (hZ : \u2200 c, (P + 1) * T c + 1 \u2264 (Z0 c : \u211d))\n    (h\u03b5 : \u2200 c, 8 * ((Z0 c : \u211d) + 1) * \u03b5 \u2264 \u03b4 c)\n    (hcls : \u2200 c i, \u2200 z : \u2124, 0 \u2264 z \u2192 z \u2264 Z0 c \u2192\n      ((z : \u211d) + 1 / 8) / p i \u2264 a c - \u03b4 c \u2228 b c + \u03b4 c \u2264 ((z : \u211d) - 1 / 8) / p i \u2228\n        ((z : \u211d) + 1 / 8) / p i = a c \u2228 ((z : \u211d) - 1 / 8) / p i = b c)\n    (EX EN : Fin m \u2192 Finset (Fin 7 \u00d7 \u2124)) (hEX : \u2200 c, (EX c).Nonempty) (hEN : \u2200 c, (EN c).Nonempty)\n    (hEXdef : \u2200 c, \u2200 q : Fin 7 \u00d7 \u2124, q \u2208 EX c \u2194 0 \u2264 q.2 \u2227 q.2 \u2264 Z0 c \u2227 ((q.2 : \u211d) + 1 / 8) / p q.1 = a c)\n    (hENdef : \u2200 c, \u2200 q : Fin 7 \u00d7 \u2124, q \u2208 EN c \u2194 0 \u2264 q.2 \u2227 q.2 \u2264 Z0 c \u2227 ((q.2 : \u211d) - 1 / 8) / p q.1 = b c)\n    (hsep : \u2200 c c' : Fin m, c < c' \u2192 b c + \u03b4 c / 2 < a c' - \u03b4 c' / 2)\n    (H : \u211d) (hH : \u2200 c, b c + \u03b4 c / 2 \u2264 H)\n    -- [PROVISIONAL: covering] `hcov` supports: the first lonely instant is the largest exit of the first alive component\n    (hcov : \u2200 t : \u211d, 0 < t \u2192 t \u2264 H \u2192 (\u2200 c, \u00ac (a c - \u03b4 c / 2 \u2264 t \u2227 t \u2264 b c + \u03b4 c / 2)) \u2192\n      \u00ac (\u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t)))\n    (cw : Fin m) (hwide : \u03b4 cw / 2 \u2264 b cw - a cw) :\n    \u2203 c\u2080 : Fin m, Alive (mxOf x EX hEX) (mnOf x EN hEN) c\u2080 \u2227 (\u2200 c, c < c\u2080 \u2192 \u00ac Alive (mxOf x EX hEX) (mnOf x EN hEN) c) \u2227\n      IsLeast {t : \u211d | 0 < t \u2227 \u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t)} (mxOf x EX hEX c\u2080)",
+          "body_sha256": "bc73fbdbe43de00e90d7bda41d1d09b302b8405b5d4d9677983a9f7a13b489c6",
+          "source_excerpt": "theorem landing_cert (m : \u2115) (P : \u211d) (hP : 1 \u2264 P) (p x : Fin 7 \u2192 \u211d) (hp : \u2200 i, 1 \u2264 p i \u2227 p i \u2264 P) (\u03b5 : \u211d)\n    (hdev : \u2200 i, |x i - p i| \u2264 \u03b5)\n    (a b \u03b4 T : Fin m \u2192 \u211d) (Z0 : Fin m \u2192 \u2124)\n    (hab : \u2200 c, a c \u2264 b c) (h\u03b40 : \u2200 c, 0 < \u03b4 c) (h\u03b4 : \u2200 c, \u03b4 c \u2264 1 / (4 * P)) (ha : \u2200 c, \u03b4 c < a c)\n    (hT : \u2200 c, b c + \u03b4 c \u2264 T c) (hZ : \u2200 c, (P + 1) * T c + 1 \u2264 (Z0 c : \u211d))\n    (h\u03b5 : \u2200 c, 8 * ((Z0 c : \u211d) + 1) * \u03b5 \u2264 \u03b4 c)\n    (hcls : \u2200 c i, \u2200 z : \u2124, 0 \u2264 z \u2192 z \u2264 Z0 c \u2192\n      ((z : \u211d) + 1 / 8) / p i \u2264 a c - \u03b4 c \u2228 b c + \u03b4 c \u2264 ((z : \u211d) - 1 / 8) / p i \u2228\n        ((z : \u211d) + 1 / 8) / p i = a c \u2228 ((z : \u211d) - 1 / 8) / p i = b c)\n    (EX EN : Fin m \u2192 Finset (Fin 7 \u00d7 \u2124)) (hEX : \u2200 c, (EX c).Nonempty) (hEN : \u2200 c, (EN c).Nonempty)\n    (hEXdef : \u2200 c, \u2200 q : Fin 7 \u00d7 \u2124, q \u2208 EX c \u2194 0 \u2264 q.2 \u2227 q.2 \u2264 Z0 c \u2227 ((q.2 : \u211d) + 1 / 8) / p q.1 = a c)\n    (hENdef : \u2200 c, \u2200 q : Fin 7 \u00d7 \u2124, q \u2208 EN c \u2194 0 \u2264 q.2 \u2227 q.2 \u2264 Z0 c \u2227 ((q.2 : \u211d) - 1 / 8) / p q.1 = b c)\n    (hsep : \u2200 c c' : Fin m, c < c' \u2192 b c + \u03b4 c / 2 < a c' - \u03b4 c' / 2)\n    (H : \u211d) (hH : \u2200 c, b c + \u03b4 c / 2 \u2264 H)\n    -- [PROVISIONAL: covering] `hcov` supports: the first lonely instant is the largest exit of the first alive component\n    (hcov : \u2200 t : \u211d, 0 < t \u2192 t \u2264 H \u2192 (\u2200 c, \u00ac (a c - \u03b4 c / 2 \u2264 t \u2227 t \u2264 b c + \u03b4 c / 2)) \u2192\n      \u00ac (\u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t)))\n    (cw : Fin m) (hwide : \u03b4 cw / 2 \u2264 b cw - a cw) :\n    \u2203 c\u2080 : Fin m, Alive (mxOf x EX hEX) (mnOf x EN hEN) c\u2080 \u2227 (\u2200 c, c < c\u2080 \u2192 \u00ac Alive (mxOf x EX hEX) (mnOf x EN hEN) c) \u2227\n      IsLeast {t : \u211d | 0 < t \u2227 \u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t)} (mxOf x EX hEX c\u2080) := by\n  set mx : Fin m \u2192 \u211d := fun c => (EX c).sup' (hEX c) (fun q => ((q.2 : \u211d) + 1 / 8) / x q.1) with hmx\n  set mn : Fin m \u2192 \u211d := fun c => (EN c).inf' (hEN c) (fun q => ((q.2 : \u211d) - 1 / 8) / x q.1) with hmn\n  have h\u03b50 : 0 \u2264 \u03b5 := by\n    have := hdev 0\n    exact le_trans (abs_nonneg _) this\n  have hP4 : 0 < 1 / (4 * P) := by positivity\n  have h\u03b5half : \u2200 c : Fin m, \u03b5 \u2264 1 / 2 := by\n    intro c\n    have h1 := h\u03b5 c\n    have h2 := h\u03b4 c\n    have hZ1 : (1 : \u211d) \u2264 (Z0 c : \u211d) := by\n      have := hZ c\n      have hTpos : 0 < T c := by linarith [hT c, h\u03b40 c, ha c, hab c]\n      have : 0 \u2264 (P + 1) * T c := by positivity\n      linarith\n    have : (1 / (4 * P)) \u2264 1 / 4 := by\n      rw [div_le_div_iff\u2080 (by positivity) (by norm_num)]; linarith\n    nlinarith\n  -- every exit and entry lies within \u03b4/4 of its baseline point\n  have hexit : \u2200 c : Fin m, \u2200 q \u2208 EX c, |((q.2 : \u211d) + 1 / 8) / x q.1 - a c| \u2264 \u03b4 c / 4 := by\n    intro c q hq\n    obtain \u27e8h0, h1, h2\u27e9 := (hEXdef c q).1 hq\n    have hedge := edge_pert (c := (q.2 : \u211d) + 1 / 8) (hp q.1).1 (h\u03b5half c) (hdev q.1)\n    rw [h2] at hedge\n    have hq0 : (0 : \u211d) \u2264 q.2 := by exact_mod_cast h0\n    have hqZ : (q.2 : \u211d) \u2264 Z0 c := by exact_mod_cast h1\n    have habs : |(q.2 : \u211d) + 1 / 8| \u2264 (Z0 c : \u211d) + 1 := by\n      rw [abs_of_nonneg (by linarith)]; linarith\n    have : 2 * |(q.2 : \u211d) + 1 / 8| * \u03b5 \u2264 \u03b4 c / 4 := by\n      have := h\u03b5 c\n      nlinarith [mul_le_mul_of_nonneg_right habs h\u03b50]\n    linarith\n  have hentry : \u2200 c : Fin m, \u2200 q \u2208 EN c, |((q.2 : \u211d) - 1 / 8) / x q.1 - b c| \u2264 \u03b4 c / 4 := by\n    intro c q hq\n    obtain \u27e8h0, h1, h2\u27e9 := (hENdef c q).1 hq\n    have hedge := edge_pert (c := (q.2 : \u211d) - 1 / 8) (hp q.1).1 (h\u03b5half c) (hdev q.1)\n    rw [h2] at hedge\n    have hq0 : (0 : \u211d) \u2264 q.2 := by exact_mod_cast h0\n    have hqZ : (q.2 : \u211d) \u2264 Z0 c := by exact_mod_cast h1\n    have habs : |(q.2 : \u211d) - 1 / 8| \u2264 (Z0 c : \u211d) + 1 := by\n      rw [abs_le]; constructor <;> linarith\n    have : 2 * |(q.2 : \u211d) - 1 / 8| * \u03b5 \u2264 \u03b4 c / 4 := by\n      have := h\u03b5 c\n      nlinarith [mul_le_mul_of_nonneg_right habs h\u03b50]\n    linarith\n  have hmx_bd : \u2200 c : Fin m, a c - \u03b4 c / 4 \u2264 mx c \u2227 mx c \u2264 a c + \u03b4 c / 4 := by\n    intro c\n    obtain \u27e8q0, hq0\u27e9 := hEX c\n    constructor\n    \u00b7 have := Finset.le_sup' (fun q : Fin 7 \u00d7 \u2124 => ((q.2 : \u211d) + 1 / 8) / x q.1) hq0\n      have h := abs_le.1 (hexit c q0 hq0)\n      simp only [hmx]; linarith [h.1]\n    \u00b7 simp only [hmx]\n      rw [Finset.sup'_le_iff]\n      intro q hq\n      have h := abs_le.1 (hexit c q hq)\n      linarith [h.2]\n  have hmn_bd : \u2200 c : Fin m, b c - \u03b4 c / 4 \u2264 mn c \u2227 mn c \u2264 b c + \u03b4 c / 4 := by\n    intro c\n    obtain \u27e8q0, hq0\u27e9 := hEN c\n    constructor\n    \u00b7 simp only [hmn]\n      rw [Finset.le_inf'_iff]\n      intro q hq\n      have h := abs_le.1 (hentry c q hq)\n      linarith [h.1]\n    \u00b7 have := Finset.inf'_le (fun q : Fin 7 \u00d7 \u2124 => ((q.2 : \u211d) - 1 / 8) / x q.1) hq0\n      have h := abs_le.1 (hentry c q0 hq0)\n      simp only [hmn]; linarith [h.2]\n  have hApos : \u2200 c : Fin m, 0 < a c - \u03b4 c / 2 := fun c => by linarith [ha c, h\u03b40 c]\n  -- the window description\n  have hwin : \u2200 (c : Fin m) (t : \u211d), a c - \u03b4 c / 2 \u2264 t \u2192 t \u2264 b c + \u03b4 c / 2 \u2192\n      ((0 < t \u2227 t \u2264 H \u2227 \u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t)) \u2194 mx c \u2264 t \u2227 t \u2264 mn c) := by\n    intro c t h1 h2\n    have hW := window_iff_maxminP P hP p x hp \u03b5 hdev (a c) (b c) (\u03b4 c) (T c) (Z0 c) (hab c) (h\u03b40 c) (h\u03b4 c) (ha c) (hT c)\n      (hZ c) (h\u03b5 c) (fun i z h0 h1 => hcls c i z h0 h1) (EX c) (EN c) (hEX c) (hEN c) (hEXdef c) (hENdef c) t h1 h2\n    constructor\n    \u00b7 rintro \u27e8_, _, h\u27e9; exact hW.1 h\n    \u00b7 intro h\n      exact \u27e8by linarith [hApos c], le_trans h2 (hH c), hW.2 h\u27e9\n  have hmxw : \u2200 c : Fin m, Alive mx mn c \u2192 (a c - \u03b4 c / 2 \u2264 mx c \u2227 mx c \u2264 b c + \u03b4 c / 2) := by\n    intro c _\n    have := hmx_bd c\n    have := hab c\n    have := h\u03b40 c\n    constructor <;> linarith [(hmx_bd c).1, (hmx_bd c).2]\n  have hcov' : \u2200 t : \u211d, (0 < t \u2227 t \u2264 H \u2227 \u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t)) \u2192\n      \u2203 c : Fin m, a c - \u03b4 c / 2 \u2264 t \u2227 t \u2264 b c + \u03b4 c / 2 := by\n    rintro t \u27e8h0, hH', hl\u27e9\n    by_contra hne\n    push Not at hne\n    exact hcov t h0 hH' (fun c hc => absurd (hne c hc.1) (not_lt.2 hc.2)) hl\n  have halive : Alive mx mn cw := by\n    unfold Alive\n    have := (hmx_bd cw).2\n    have := (hmn_bd cw).1\n    linarith\n  obtain \u27e8c\u2080, hc\u2080, hmin\u27e9 := (wellFounded_lt (\u03b1 := Fin m)).has_min {c | Alive mx mn c} \u27e8cw, halive\u27e9\n  have hL := landing_rule (fun t => 0 < t \u2227 t \u2264 H \u2227 \u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t))\n    (fun c => a c - \u03b4 c / 2) (fun c => b c + \u03b4 c / 2) mx mn hsep hwin hcov' hmxw c\u2080 hc\u2080 (fun c hc ha => hmin c ha hc)\n  obtain \u27e8\u27e8hp0, hpH, hpl\u27e9, hlow\u27e9 := hL\n  refine \u27e8c\u2080, hc\u2080, fun c hc ha => hmin c ha hc, \u27e8hp0, hpl\u27e9, fun t ht => ?_\u27e9\n  by_cases htH : t \u2264 H\n  \u00b7 exact hlow t \u27e8ht.1, htH, ht.2\u27e9\n  \u00b7 push Not at htH\n    show mx c\u2080 \u2264 t\n    have := (hmx_bd c\u2080).2\n    have := hab c\u2080\n    have := hH c\u2080\n    have := h\u03b40 c\u2080\n    linarith\n\n"
+        },
+        {
+          "name": "landing_cert_alive",
+          "line": 179,
+          "statement": "theorem landing_cert_alive (m : \u2115) (P : \u211d) (hP : 1 \u2264 P) (p x : Fin 7 \u2192 \u211d) (hp : \u2200 i, 1 \u2264 p i \u2227 p i \u2264 P) (\u03b5 : \u211d)\n    (hdev : \u2200 i, |x i - p i| \u2264 \u03b5)\n    (a b \u03b4 T : Fin m \u2192 \u211d) (Z0 : Fin m \u2192 \u2124)\n    (hab : \u2200 c, a c \u2264 b c) (h\u03b40 : \u2200 c, 0 < \u03b4 c) (h\u03b4 : \u2200 c, \u03b4 c \u2264 1 / (4 * P)) (ha : \u2200 c, \u03b4 c < a c)\n    (hT : \u2200 c, b c + \u03b4 c \u2264 T c) (hZ : \u2200 c, (P + 1) * T c + 1 \u2264 (Z0 c : \u211d))\n    (h\u03b5 : \u2200 c, 8 * ((Z0 c : \u211d) + 1) * \u03b5 \u2264 \u03b4 c)\n    (hcls : \u2200 c i, \u2200 z : \u2124, 0 \u2264 z \u2192 z \u2264 Z0 c \u2192\n      ((z : \u211d) + 1 / 8) / p i \u2264 a c - \u03b4 c \u2228 b c + \u03b4 c \u2264 ((z : \u211d) - 1 / 8) / p i \u2228\n        ((z : \u211d) + 1 / 8) / p i = a c \u2228 ((z : \u211d) - 1 / 8) / p i = b c)\n    (EX EN : Fin m \u2192 Finset (Fin 7 \u00d7 \u2124)) (hEX : \u2200 c, (EX c).Nonempty) (hEN : \u2200 c, (EN c).Nonempty)\n    (hEXdef : \u2200 c, \u2200 q : Fin 7 \u00d7 \u2124, q \u2208 EX c \u2194 0 \u2264 q.2 \u2227 q.2 \u2264 Z0 c \u2227 ((q.2 : \u211d) + 1 / 8) / p q.1 = a c)\n    (hENdef : \u2200 c, \u2200 q : Fin 7 \u00d7 \u2124, q \u2208 EN c \u2194 0 \u2264 q.2 \u2227 q.2 \u2264 Z0 c \u2227 ((q.2 : \u211d) - 1 / 8) / p q.1 = b c)\n    (hsep : \u2200 c c' : Fin m, c < c' \u2192 b c + \u03b4 c / 2 < a c' - \u03b4 c' / 2)\n    (H : \u211d) (hH : \u2200 c, b c + \u03b4 c / 2 \u2264 H)\n    -- [PROVISIONAL: covering] `hcov` supports: the first lonely instant is the largest exit of the first alive component\n    (hcov : \u2200 t : \u211d, 0 < t \u2192 t \u2264 H \u2192 (\u2200 c, \u00ac (a c - \u03b4 c / 2 \u2264 t \u2227 t \u2264 b c + \u03b4 c / 2)) \u2192\n      \u00ac (\u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t)))\n    (hex : \u2203 c : Fin m, Alive (mxOf x EX hEX) (mnOf x EN hEN) c) :\n    \u2203 c\u2080 : Fin m, Alive (mxOf x EX hEX) (mnOf x EN hEN) c\u2080 \u2227 (\u2200 c, c < c\u2080 \u2192 \u00ac Alive (mxOf x EX hEX) (mnOf x EN hEN) c) \u2227\n      IsLeast {t : \u211d | 0 < t \u2227 \u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t)} (mxOf x EX hEX c\u2080)",
+          "body_sha256": "1395045d26674a6a40d31c70e08ce584e1dce48fc9ffa8a3dc18784e94ac366b",
+          "source_excerpt": "theorem landing_cert_alive (m : \u2115) (P : \u211d) (hP : 1 \u2264 P) (p x : Fin 7 \u2192 \u211d) (hp : \u2200 i, 1 \u2264 p i \u2227 p i \u2264 P) (\u03b5 : \u211d)\n    (hdev : \u2200 i, |x i - p i| \u2264 \u03b5)\n    (a b \u03b4 T : Fin m \u2192 \u211d) (Z0 : Fin m \u2192 \u2124)\n    (hab : \u2200 c, a c \u2264 b c) (h\u03b40 : \u2200 c, 0 < \u03b4 c) (h\u03b4 : \u2200 c, \u03b4 c \u2264 1 / (4 * P)) (ha : \u2200 c, \u03b4 c < a c)\n    (hT : \u2200 c, b c + \u03b4 c \u2264 T c) (hZ : \u2200 c, (P + 1) * T c + 1 \u2264 (Z0 c : \u211d))\n    (h\u03b5 : \u2200 c, 8 * ((Z0 c : \u211d) + 1) * \u03b5 \u2264 \u03b4 c)\n    (hcls : \u2200 c i, \u2200 z : \u2124, 0 \u2264 z \u2192 z \u2264 Z0 c \u2192\n      ((z : \u211d) + 1 / 8) / p i \u2264 a c - \u03b4 c \u2228 b c + \u03b4 c \u2264 ((z : \u211d) - 1 / 8) / p i \u2228\n        ((z : \u211d) + 1 / 8) / p i = a c \u2228 ((z : \u211d) - 1 / 8) / p i = b c)\n    (EX EN : Fin m \u2192 Finset (Fin 7 \u00d7 \u2124)) (hEX : \u2200 c, (EX c).Nonempty) (hEN : \u2200 c, (EN c).Nonempty)\n    (hEXdef : \u2200 c, \u2200 q : Fin 7 \u00d7 \u2124, q \u2208 EX c \u2194 0 \u2264 q.2 \u2227 q.2 \u2264 Z0 c \u2227 ((q.2 : \u211d) + 1 / 8) / p q.1 = a c)\n    (hENdef : \u2200 c, \u2200 q : Fin 7 \u00d7 \u2124, q \u2208 EN c \u2194 0 \u2264 q.2 \u2227 q.2 \u2264 Z0 c \u2227 ((q.2 : \u211d) - 1 / 8) / p q.1 = b c)\n    (hsep : \u2200 c c' : Fin m, c < c' \u2192 b c + \u03b4 c / 2 < a c' - \u03b4 c' / 2)\n    (H : \u211d) (hH : \u2200 c, b c + \u03b4 c / 2 \u2264 H)\n    -- [PROVISIONAL: covering] `hcov` supports: the first lonely instant is the largest exit of the first alive component\n    (hcov : \u2200 t : \u211d, 0 < t \u2192 t \u2264 H \u2192 (\u2200 c, \u00ac (a c - \u03b4 c / 2 \u2264 t \u2227 t \u2264 b c + \u03b4 c / 2)) \u2192\n      \u00ac (\u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t)))\n    (hex : \u2203 c : Fin m, Alive (mxOf x EX hEX) (mnOf x EN hEN) c) :\n    \u2203 c\u2080 : Fin m, Alive (mxOf x EX hEX) (mnOf x EN hEN) c\u2080 \u2227 (\u2200 c, c < c\u2080 \u2192 \u00ac Alive (mxOf x EX hEX) (mnOf x EN hEN) c) \u2227\n      IsLeast {t : \u211d | 0 < t \u2227 \u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t)} (mxOf x EX hEX c\u2080) := by\n  set mx : Fin m \u2192 \u211d := fun c => (EX c).sup' (hEX c) (fun q => ((q.2 : \u211d) + 1 / 8) / x q.1) with hmx\n  set mn : Fin m \u2192 \u211d := fun c => (EN c).inf' (hEN c) (fun q => ((q.2 : \u211d) - 1 / 8) / x q.1) with hmn\n  have h\u03b50 : 0 \u2264 \u03b5 := by\n    have := hdev 0\n    exact le_trans (abs_nonneg _) this\n  have hP4 : 0 < 1 / (4 * P) := by positivity\n  have h\u03b5half : \u2200 c : Fin m, \u03b5 \u2264 1 / 2 := by\n    intro c\n    have h1 := h\u03b5 c\n    have h2 := h\u03b4 c\n    have hZ1 : (1 : \u211d) \u2264 (Z0 c : \u211d) := by\n      have := hZ c\n      have hTpos : 0 < T c := by linarith [hT c, h\u03b40 c, ha c, hab c]\n      have : 0 \u2264 (P + 1) * T c := by positivity\n      linarith\n    have : (1 / (4 * P)) \u2264 1 / 4 := by\n      rw [div_le_div_iff\u2080 (by positivity) (by norm_num)]; linarith\n    nlinarith\n  -- every exit and entry lies within \u03b4/4 of its baseline point\n  have hexit : \u2200 c : Fin m, \u2200 q \u2208 EX c, |((q.2 : \u211d) + 1 / 8) / x q.1 - a c| \u2264 \u03b4 c / 4 := by\n    intro c q hq\n    obtain \u27e8h0, h1, h2\u27e9 := (hEXdef c q).1 hq\n    have hedge := edge_pert (c := (q.2 : \u211d) + 1 / 8) (hp q.1).1 (h\u03b5half c) (hdev q.1)\n    rw [h2] at hedge\n    have hq0 : (0 : \u211d) \u2264 q.2 := by exact_mod_cast h0\n    have hqZ : (q.2 : \u211d) \u2264 Z0 c := by exact_mod_cast h1\n    have habs : |(q.2 : \u211d) + 1 / 8| \u2264 (Z0 c : \u211d) + 1 := by\n      rw [abs_of_nonneg (by linarith)]; linarith\n    have : 2 * |(q.2 : \u211d) + 1 / 8| * \u03b5 \u2264 \u03b4 c / 4 := by\n      have := h\u03b5 c\n      nlinarith [mul_le_mul_of_nonneg_right habs h\u03b50]\n    linarith\n  have hentry : \u2200 c : Fin m, \u2200 q \u2208 EN c, |((q.2 : \u211d) - 1 / 8) / x q.1 - b c| \u2264 \u03b4 c / 4 := by\n    intro c q hq\n    obtain \u27e8h0, h1, h2\u27e9 := (hENdef c q).1 hq\n    have hedge := edge_pert (c := (q.2 : \u211d) - 1 / 8) (hp q.1).1 (h\u03b5half c) (hdev q.1)\n    rw [h2] at hedge\n    have hq0 : (0 : \u211d) \u2264 q.2 := by exact_mod_cast h0\n    have hqZ : (q.2 : \u211d) \u2264 Z0 c := by exact_mod_cast h1\n    have habs : |(q.2 : \u211d) - 1 / 8| \u2264 (Z0 c : \u211d) + 1 := by\n      rw [abs_le]; constructor <;> linarith\n    have : 2 * |(q.2 : \u211d) - 1 / 8| * \u03b5 \u2264 \u03b4 c / 4 := by\n      have := h\u03b5 c\n      nlinarith [mul_le_mul_of_nonneg_right habs h\u03b50]\n    linarith\n  have hmx_bd : \u2200 c : Fin m, a c - \u03b4 c / 4 \u2264 mx c \u2227 mx c \u2264 a c + \u03b4 c / 4 := by\n    intro c\n    obtain \u27e8q0, hq0\u27e9 := hEX c\n    constructor\n    \u00b7 have := Finset.le_sup' (fun q : Fin 7 \u00d7 \u2124 => ((q.2 : \u211d) + 1 / 8) / x q.1) hq0\n      have h := abs_le.1 (hexit c q0 hq0)\n      simp only [hmx]; linarith [h.1]\n    \u00b7 simp only [hmx]\n      rw [Finset.sup'_le_iff]\n      intro q hq\n      have h := abs_le.1 (hexit c q hq)\n      linarith [h.2]\n  have hmn_bd : \u2200 c : Fin m, b c - \u03b4 c / 4 \u2264 mn c \u2227 mn c \u2264 b c + \u03b4 c / 4 := by\n    intro c\n    obtain \u27e8q0, hq0\u27e9 := hEN c\n    constructor\n    \u00b7 simp only [hmn]\n      rw [Finset.le_inf'_iff]\n      intro q hq\n      have h := abs_le.1 (hentry c q hq)\n      linarith [h.1]\n    \u00b7 have := Finset.inf'_le (fun q : Fin 7 \u00d7 \u2124 => ((q.2 : \u211d) - 1 / 8) / x q.1) hq0\n      have h := abs_le.1 (hentry c q0 hq0)\n      simp only [hmn]; linarith [h.2]\n  have hApos : \u2200 c : Fin m, 0 < a c - \u03b4 c / 2 := fun c => by linarith [ha c, h\u03b40 c]\n  -- the window description\n  have hwin : \u2200 (c : Fin m) (t : \u211d), a c - \u03b4 c / 2 \u2264 t \u2192 t \u2264 b c + \u03b4 c / 2 \u2192\n      ((0 < t \u2227 t \u2264 H \u2227 \u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t)) \u2194 mx c \u2264 t \u2227 t \u2264 mn c) := by\n    intro c t h1 h2\n    have hW := window_iff_maxminP P hP p x hp \u03b5 hdev (a c) (b c) (\u03b4 c) (T c) (Z0 c) (hab c) (h\u03b40 c) (h\u03b4 c) (ha c) (hT c)\n      (hZ c) (h\u03b5 c) (fun i z h0 h1 => hcls c i z h0 h1) (EX c) (EN c) (hEX c) (hEN c) (hEXdef c) (hENdef c) t h1 h2\n    constructor\n    \u00b7 rintro \u27e8_, _, h\u27e9; exact hW.1 h\n    \u00b7 intro h\n      exact \u27e8by linarith [hApos c], le_trans h2 (hH c), hW.2 h\u27e9\n  have hmxw : \u2200 c : Fin m, Alive mx mn c \u2192 (a c - \u03b4 c / 2 \u2264 mx c \u2227 mx c \u2264 b c + \u03b4 c / 2) := by\n    intro c _\n    have := hmx_bd c\n    have := hab c\n    have := h\u03b40 c\n    constructor <;> linarith [(hmx_bd c).1, (hmx_bd c).2]\n  have hcov' : \u2200 t : \u211d, (0 < t \u2227 t \u2264 H \u2227 \u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t)) \u2192\n      \u2203 c : Fin m, a c - \u03b4 c / 2 \u2264 t \u2227 t \u2264 b c + \u03b4 c / 2 := by\n    rintro t \u27e8h0, hH', hl\u27e9\n    by_contra hne\n    push Not at hne\n    exact hcov t h0 hH' (fun c hc => absurd (hne c hc.1) (not_lt.2 hc.2)) hl\n  obtain \u27e8c\u2080, hc\u2080, hmin\u27e9 := (wellFounded_lt (\u03b1 := Fin m)).has_min {c | Alive mx mn c} hex\n  have hL := landing_rule (fun t => 0 < t \u2227 t \u2264 H \u2227 \u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t))\n    (fun c => a c - \u03b4 c / 2) (fun c => b c + \u03b4 c / 2) mx mn hsep hwin hcov' hmxw c\u2080 hc\u2080 (fun c hc ha => hmin c ha hc)\n  obtain \u27e8\u27e8hp0, hpH, hpl\u27e9, hlow\u27e9 := hL\n  refine \u27e8c\u2080, hc\u2080, fun c hc ha => hmin c ha hc, \u27e8hp0, hpl\u27e9, fun t ht => ?_\u27e9\n  by_cases htH : t \u2264 H\n  \u00b7 exact hlow t \u27e8ht.1, htH, ht.2\u27e9\n  \u00b7 push Not at htH\n    show mx c\u2080 \u2264 t\n    have := (hmx_bd c\u2080).2\n    have := hab c\u2080\n    have := hH c\u2080\n    have := h\u03b40 c\u2080\n    linarith\n\n/-- A baseline zone with margin `\u03bc` kills every `t \u2264 H` strictly inside it, for readings within `\u03b5` with `\u03b5 H \u2264 \u03bc / 2`. -/\n"
+        },
+        {
+          "name": "zone_kill_gen",
+          "line": 307,
+          "statement": "theorem zone_kill_gen (p x : Fin 7 \u2192 \u211d) (\u03b5 H \u03bc : \u211d) (hp : \u2200 i, 1 \u2264 p i) (hdev : \u2200 i, |x i - p i| \u2264 \u03b5)\n    (h\u03b5H : \u03b5 * H \u2264 \u03bc / 2) (h\u03bc : 0 < \u03bc) (i : Fin 7) (z : \u2124) (t : \u211d) (h0 : 0 \u2264 t) (htH : t \u2264 H)\n    (h1 : (8 * (z : \u211d) - 1) / (8 * p i) + \u03bc \u2264 t) (h2 : t \u2264 (8 * (z : \u211d) + 1) / (8 * p i) - \u03bc) :\n    \u00ac ((1 / 8 : \u211d) \u2264 distInt (x i * t))",
+          "body_sha256": "73d76e7faedd20a151fb2774759f37632d9f2d859c9ea03025d6bb8dbca7cc28",
+          "source_excerpt": "theorem zone_kill_gen (p x : Fin 7 \u2192 \u211d) (\u03b5 H \u03bc : \u211d) (hp : \u2200 i, 1 \u2264 p i) (hdev : \u2200 i, |x i - p i| \u2264 \u03b5)\n    (h\u03b5H : \u03b5 * H \u2264 \u03bc / 2) (h\u03bc : 0 < \u03bc) (i : Fin 7) (z : \u2124) (t : \u211d) (h0 : 0 \u2264 t) (htH : t \u2264 H)\n    (h1 : (8 * (z : \u211d) - 1) / (8 * p i) + \u03bc \u2264 t) (h2 : t \u2264 (8 * (z : \u211d) + 1) / (8 * p i) - \u03bc) :\n    \u00ac ((1 / 8 : \u211d) \u2264 distInt (x i * t)) := by\n  intro hk\n  have hpi := hp i\n  have hpos : (0 : \u211d) < p i := by linarith\n  have hd := abs_le.1 (hdev i)\n  have h\u03b50 : 0 \u2264 \u03b5 := le_trans (abs_nonneg _) (hdev i)\n  have e1 : (8 * (z : \u211d) - 1) / (8 * p i) = ((z : \u211d) - 1 / 8) / p i := by field_simp\n  have e2 : (8 * (z : \u211d) + 1) / (8 * p i) = ((z : \u211d) + 1 / 8) / p i := by field_simp\n  rw [e1] at h1\n  rw [e2] at h2\n  have l1 := (div_le_iff\u2080 hpos).mp (by linarith : ((z : \u211d) - 1 / 8) / p i \u2264 t - \u03bc)\n  have l2 := (le_div_iff\u2080 hpos).mp (by linarith : t + \u03bc \u2264 ((z : \u211d) + 1 / 8) / p i)\n  have a1 : (x i - p i) * t \u2264 \u03b5 * t := mul_le_mul_of_nonneg_right hd.2 h0\n  have a2 : -(\u03b5 * t) \u2264 (x i - p i) * t := by nlinarith [hd.1]\n  have a3 : \u03b5 * t \u2264 \u03b5 * H := mul_le_mul_of_nonneg_left htH h\u03b50\n  have hlt : |x i * t - z| < 1 / 8 := by\n    rw [abs_lt]\n    constructor <;> nlinarith\n  have := Fresh.Localisation.distInt_le (x i * t) z\n  linarith\n\n/-- Isolation read on the seven disparities (signs do not matter). -/\n"
+        },
+        {
+          "name": "iso_iff_readings",
+          "line": 332,
+          "statement": "theorem iso_iff_readings (v : Fin 8 \u2192 \u211d) (k : Fin 8) (\u03c3 : Fin 7 \u2192 Fin 8) (h\u03c3k : \u2200 i, \u03c3 i \u2260 k)\n    (h\u03c3 : \u2200 j, j \u2260 k \u2192 \u2203 i, \u03c3 i = j) (t : \u211d) :\n    IsolatedAt v k t \u2194 \u2200 i, (1 / 8 : \u211d) \u2264 distInt (|v (\u03c3 i) - v k| * t)",
+          "body_sha256": "b8dc90bdc49e7b18ed0af5a240123e81868d9f5d964ed6c259a2d149a7e243ec",
+          "source_excerpt": "theorem iso_iff_readings (v : Fin 8 \u2192 \u211d) (k : Fin 8) (\u03c3 : Fin 7 \u2192 Fin 8) (h\u03c3k : \u2200 i, \u03c3 i \u2260 k)\n    (h\u03c3 : \u2200 j, j \u2260 k \u2192 \u2203 i, \u03c3 i = j) (t : \u211d) :\n    IsolatedAt v k t \u2194 \u2200 i, (1 / 8 : \u211d) \u2264 distInt (|v (\u03c3 i) - v k| * t) := by\n  constructor\n  \u00b7 intro h i\n    rw [Fresh.Localisation.distInt_abs_mul]; exact h (\u03c3 i) (h\u03c3k i)\n  \u00b7 intro h j hj\n    obtain \u27e8i, rfl\u27e9 := h\u03c3 j hj\n    have := h i\n    rwa [Fresh.Localisation.distInt_abs_mul] at this\n\n"
+        },
+        {
+          "name": "reading_dev",
+          "line": 343,
+          "statement": "theorem reading_dev (v : Fin 8 \u2192 \u211d) (s : Fin 8 \u2192 \u211d) (\u03b7 : \u211d) (hv : \u2200 j, |v j - s j| \u2264 \u03b7) (j k : Fin 8) :\n    |(|v j - v k| - |s j - s k|)| \u2264 2 * \u03b7",
+          "body_sha256": "603d1e67a90c6c54e3edc9bf39dab06b1efd3cebcf43d27c820ebbd655da88d0",
+          "source_excerpt": "theorem reading_dev (v : Fin 8 \u2192 \u211d) (s : Fin 8 \u2192 \u211d) (\u03b7 : \u211d) (hv : \u2200 j, |v j - s j| \u2264 \u03b7) (j k : Fin 8) :\n    |(|v j - v k| - |s j - s k|)| \u2264 2 * \u03b7 := by\n  have h1 := abs_le.1 (hv j)\n  have h2 := abs_le.1 (hv k)\n  have := abs_abs_sub_abs_le_abs_sub (v j - v k) (s j - s k)\n  have h3 : |(v j - v k) - (s j - s k)| \u2264 2 * \u03b7 := by\n    rw [abs_le]; constructor <;> linarith\n  linarith\n\n#print axioms landing_cert\n#print axioms landing_cert_alive\n#print axioms zone_kill_gen\n#print axioms iso_iff_readings\n#print axioms reading_dev\n\nend Fresh.LandingCert\n"
+        }
+      ],
+      "requested_names_not_found": [],
+      "root_replay_record": {
+        "status": "checked",
+        "source_sha256": "9251895f11801bbbdf90effdf5e36c7a256b8770807cdf8e4a7ecb21e61f7c43",
+        "exit_code": 0,
+        "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.LandingCert.log",
+        "output_sha256": "abc2796b265544c197ada67de76c679dc1a148190158eeea0e15e9f3b87b2eac"
+      }
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WindowGeneral.lean",
+      "sha256": "d1a4c8991518cdf14491523d4664222ca1ea965ee38a09ce4ee0c464bdde68a6",
+      "bytes": 8638,
+      "matches_lean_census": true,
+      "source_variable_include_lines": [],
+      "lexer_errors": [],
+      "declarations": [
+        {
+          "name": "window_iffP",
+          "line": 55,
+          "statement": "theorem window_iffP {\u03b9 : Type*} (P : \u211d) (hP : 1 \u2264 P) (p x : \u03b9 \u2192 \u211d) (hp : \u2200 i, 1 \u2264 p i \u2227 p i \u2264 P) (\u03b5 : \u211d) (hdev : \u2200 i, |x i - p i| \u2264 \u03b5)\n    (a b \u03b4 T : \u211d) (Z0 : \u2124) (hab : a \u2264 b) (h\u03b40 : 0 < \u03b4) (h\u03b4 : \u03b4 \u2264 1 / (4 * P)) (ha : \u03b4 < a) (hT : b + \u03b4 \u2264 T)\n    (hZ : (P + 1) * T + 1 \u2264 (Z0 : \u211d)) (h\u03b5 : 8 * ((Z0 : \u211d) + 1) * \u03b5 \u2264 \u03b4)\n    (hcls : \u2200 i, \u2200 z : \u2124, 0 \u2264 z \u2192 z \u2264 Z0 \u2192\n      ((z : \u211d) + 1 / 8) / p i \u2264 a - \u03b4 \u2228 b + \u03b4 \u2264 ((z : \u211d) - 1 / 8) / p i \u2228\n        ((z : \u211d) + 1 / 8) / p i = a \u2228 ((z : \u211d) - 1 / 8) / p i = b)\n    (t : \u211d) (ht1 : a - \u03b4 / 2 \u2264 t) (ht2 : t \u2264 b + \u03b4 / 2) :\n    (\u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t)) \u2194\n      (\u2200 i, \u2200 z : \u2124, 0 \u2264 z \u2192 z \u2264 Z0 \u2192 ((z : \u211d) + 1 / 8) / p i = a \u2192 ((z : \u211d) + 1 / 8) / x i \u2264 t) \u2227\n      (\u2200 i, \u2200 z : \u2124, 0 \u2264 z \u2192 z \u2264 Z0 \u2192 ((z : \u211d) - 1 / 8) / p i = b \u2192 t \u2264 ((z : \u211d) - 1 / 8) / x i)",
+          "body_sha256": "06c1d794c208cb84cc98ef5f9636fdbbc761a6b4fb460672ea3c1acff4eae2ac",
+          "source_excerpt": "theorem window_iffP {\u03b9 : Type*} (P : \u211d) (hP : 1 \u2264 P) (p x : \u03b9 \u2192 \u211d) (hp : \u2200 i, 1 \u2264 p i \u2227 p i \u2264 P) (\u03b5 : \u211d) (hdev : \u2200 i, |x i - p i| \u2264 \u03b5)\n    (a b \u03b4 T : \u211d) (Z0 : \u2124) (hab : a \u2264 b) (h\u03b40 : 0 < \u03b4) (h\u03b4 : \u03b4 \u2264 1 / (4 * P)) (ha : \u03b4 < a) (hT : b + \u03b4 \u2264 T)\n    (hZ : (P + 1) * T + 1 \u2264 (Z0 : \u211d)) (h\u03b5 : 8 * ((Z0 : \u211d) + 1) * \u03b5 \u2264 \u03b4)\n    (hcls : \u2200 i, \u2200 z : \u2124, 0 \u2264 z \u2192 z \u2264 Z0 \u2192\n      ((z : \u211d) + 1 / 8) / p i \u2264 a - \u03b4 \u2228 b + \u03b4 \u2264 ((z : \u211d) - 1 / 8) / p i \u2228\n        ((z : \u211d) + 1 / 8) / p i = a \u2228 ((z : \u211d) - 1 / 8) / p i = b)\n    (t : \u211d) (ht1 : a - \u03b4 / 2 \u2264 t) (ht2 : t \u2264 b + \u03b4 / 2) :\n    (\u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t)) \u2194\n      (\u2200 i, \u2200 z : \u2124, 0 \u2264 z \u2192 z \u2264 Z0 \u2192 ((z : \u211d) + 1 / 8) / p i = a \u2192 ((z : \u211d) + 1 / 8) / x i \u2264 t) \u2227\n      (\u2200 i, \u2200 z : \u2124, 0 \u2264 z \u2192 z \u2264 Z0 \u2192 ((z : \u211d) - 1 / 8) / p i = b \u2192 t \u2264 ((z : \u211d) - 1 / 8) / x i) := by\n  have hT0 : 0 < T := by linarith\n  have hPT : 0 \u2264 (P + 1) * T := by positivity\n  have hZ1 : (1 : \u211d) \u2264 (Z0 : \u211d) := by linarith\n  have h\u03b50 : \u2200 i : \u03b9, 0 \u2264 \u03b5 := fun i => le_trans (abs_nonneg _) (hdev i)\n  have h\u03b5le : \u2200 i : \u03b9, \u03b5 \u2264 1 / 2 := by\n    intro i\n    have := h\u03b50 i\n    nlinarith\n  have hxpos : \u2200 i : \u03b9, 0 < x i := by\n    intro i\n    have h := abs_le.1 (hdev i); have := (hp i).1; have := h\u03b5le i; linarith\n  have ht0 : 0 < t := by linarith\n  have hxle : \u2200 i : \u03b9, x i \u2264 P + 1 := by\n    intro i\n    have h := abs_le.1 (hdev i); have := (hp i).2; have := h\u03b5le i; linarith\n  have key : \u2200 i, \u2200 z : \u2124, 0 \u2264 z \u2192 z \u2264 Z0 \u2192\n      (((z : \u211d) + 1 / 8) / p i \u2264 a - \u03b4 \u2192 \u00ac (((z : \u211d) - 1 / 8) / x i < t \u2227 t < ((z : \u211d) + 1 / 8) / x i)) \u2227\n      (b + \u03b4 \u2264 ((z : \u211d) - 1 / 8) / p i \u2192 \u00ac (((z : \u211d) - 1 / 8) / x i < t \u2227 t < ((z : \u211d) + 1 / 8) / x i)) \u2227\n      (((z : \u211d) + 1 / 8) / p i = a \u2192 ((z : \u211d) - 1 / 8) / x i < t) \u2227\n      (((z : \u211d) - 1 / 8) / p i = b \u2192 t < ((z : \u211d) + 1 / 8) / x i) := by\n    intro i z hz0 hzZ\n    have hz0' : (0 : \u211d) \u2264 z := by exact_mod_cast hz0\n    have hzZ' : (z : \u211d) \u2264 Z0 := by exact_mod_cast hzZ\n    refine zone_factsP (P := P) (K := (Z0 : \u211d) + 1) (hp i).1 (hp i).2 (hdev i) (h\u03b5le i) ?_ ?_ ?_ h\u03b4 h\u03b40 hab ht1 ht2\n    \u00b7 rw [abs_le]; constructor <;> linarith\n    \u00b7 rw [abs_le]; constructor <;> linarith\n    \u00b7 have := h\u03b50 i; nlinarith\n  have hnoz : \u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t) \u2194 \u2200 z : \u2124, \u00ac (((z : \u211d) - 1 / 8) / x i < t \u2227 t < ((z : \u211d) + 1 / 8) / x i) :=\n    fun i => lonely_iff_nozone (hxpos i)\n  constructor\n  \u00b7 intro h\n    refine \u27e8fun i z hz0 hzZ hEq => ?_, fun i z hz0 hzZ hEq => ?_\u27e9\n    \u00b7 by_contra hlt\n      push Not at hlt\n      exact (hnoz i).1 (h i) z \u27e8((key i z hz0 hzZ).2.2.1 hEq), hlt\u27e9\n    \u00b7 by_contra hgt\n      push Not at hgt\n      exact (hnoz i).1 (h i) z \u27e8hgt, ((key i z hz0 hzZ).2.2.2 hEq)\u27e9\n  \u00b7 rintro \u27e8hE, hB\u27e9 i\n    rw [hnoz i]\n    intro z \u27e8hl, hh\u27e9\n    by_cases hz0 : 0 \u2264 z\n    \u00b7 by_cases hzZ : z \u2264 Z0\n      \u00b7 rcases hcls i z hz0 hzZ with h1 | h2 | h3 | h4\n        \u00b7 exact (key i z hz0 hzZ).1 h1 \u27e8hl, hh\u27e9\n        \u00b7 exact (key i z hz0 hzZ).2.1 h2 \u27e8hl, hh\u27e9\n        \u00b7 have := hE i z hz0 hzZ h3; linarith\n        \u00b7 have := hB i z hz0 hzZ h4; linarith\n      \u00b7 push Not at hzZ\n        have hz1 : (Z0 : \u211d) + 1 \u2264 z := by exact_mod_cast hzZ\n        have h8 := hxle i\n        have hxp := hxpos i\n        have : t * x i < (z : \u211d) - 1 / 8 := by nlinarith\n        rw [div_lt_iff\u2080 hxp] at hl\n        linarith\n    \u00b7 push Not at hz0\n      have hz1 : (z : \u211d) \u2264 -1 := by exact_mod_cast (by omega : z \u2264 -1)\n      have hxp := hxpos i\n      rw [lt_div_iff\u2080 hxp] at hh\n      nlinarith\n\n/-- The max/min form: finite exit and entry index sets (exactly the AP exit and entry zones at `a` and `b`), both nonempty:\ninside the window, lonely for every reading iff `max exits \u2264 t \u2264 min entries`. -/\n"
+        },
+        {
+          "name": "window_iff_maxminP",
+          "line": 128,
+          "statement": "theorem window_iff_maxminP {\u03b9 : Type*} (P : \u211d) (hP : 1 \u2264 P) (p x : \u03b9 \u2192 \u211d) (hp : \u2200 i, 1 \u2264 p i \u2227 p i \u2264 P) (\u03b5 : \u211d) (hdev : \u2200 i, |x i - p i| \u2264 \u03b5)\n    (a b \u03b4 T : \u211d) (Z0 : \u2124) (hab : a \u2264 b) (h\u03b40 : 0 < \u03b4) (h\u03b4 : \u03b4 \u2264 1 / (4 * P)) (ha : \u03b4 < a) (hT : b + \u03b4 \u2264 T)\n    (hZ : (P + 1) * T + 1 \u2264 (Z0 : \u211d)) (h\u03b5 : 8 * ((Z0 : \u211d) + 1) * \u03b5 \u2264 \u03b4)\n    (hcls : \u2200 i, \u2200 z : \u2124, 0 \u2264 z \u2192 z \u2264 Z0 \u2192\n      ((z : \u211d) + 1 / 8) / p i \u2264 a - \u03b4 \u2228 b + \u03b4 \u2264 ((z : \u211d) - 1 / 8) / p i \u2228\n        ((z : \u211d) + 1 / 8) / p i = a \u2228 ((z : \u211d) - 1 / 8) / p i = b)\n    (EX EN : Finset (\u03b9 \u00d7 \u2124)) (hEX : EX.Nonempty) (hEN : EN.Nonempty)\n    (hEXdef : \u2200 q : \u03b9 \u00d7 \u2124, q \u2208 EX \u2194 0 \u2264 q.2 \u2227 q.2 \u2264 Z0 \u2227 ((q.2 : \u211d) + 1 / 8) / p q.1 = a)\n    (hENdef : \u2200 q : \u03b9 \u00d7 \u2124, q \u2208 EN \u2194 0 \u2264 q.2 \u2227 q.2 \u2264 Z0 \u2227 ((q.2 : \u211d) - 1 / 8) / p q.1 = b)\n    (t : \u211d) (ht1 : a - \u03b4 / 2 \u2264 t) (ht2 : t \u2264 b + \u03b4 / 2) :\n    (\u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t)) \u2194\n      EX.sup' hEX (fun q => ((q.2 : \u211d) + 1 / 8) / x q.1) \u2264 t \u2227 t \u2264 EN.inf' hEN (fun q => ((q.2 : \u211d) - 1 / 8) / x q.1)",
+          "body_sha256": "38b622c674afb40d8fc3362df89f5bcf04f36f7cc237c82c544266d82dcd69a7",
+          "source_excerpt": "theorem window_iff_maxminP {\u03b9 : Type*} (P : \u211d) (hP : 1 \u2264 P) (p x : \u03b9 \u2192 \u211d) (hp : \u2200 i, 1 \u2264 p i \u2227 p i \u2264 P) (\u03b5 : \u211d) (hdev : \u2200 i, |x i - p i| \u2264 \u03b5)\n    (a b \u03b4 T : \u211d) (Z0 : \u2124) (hab : a \u2264 b) (h\u03b40 : 0 < \u03b4) (h\u03b4 : \u03b4 \u2264 1 / (4 * P)) (ha : \u03b4 < a) (hT : b + \u03b4 \u2264 T)\n    (hZ : (P + 1) * T + 1 \u2264 (Z0 : \u211d)) (h\u03b5 : 8 * ((Z0 : \u211d) + 1) * \u03b5 \u2264 \u03b4)\n    (hcls : \u2200 i, \u2200 z : \u2124, 0 \u2264 z \u2192 z \u2264 Z0 \u2192\n      ((z : \u211d) + 1 / 8) / p i \u2264 a - \u03b4 \u2228 b + \u03b4 \u2264 ((z : \u211d) - 1 / 8) / p i \u2228\n        ((z : \u211d) + 1 / 8) / p i = a \u2228 ((z : \u211d) - 1 / 8) / p i = b)\n    (EX EN : Finset (\u03b9 \u00d7 \u2124)) (hEX : EX.Nonempty) (hEN : EN.Nonempty)\n    (hEXdef : \u2200 q : \u03b9 \u00d7 \u2124, q \u2208 EX \u2194 0 \u2264 q.2 \u2227 q.2 \u2264 Z0 \u2227 ((q.2 : \u211d) + 1 / 8) / p q.1 = a)\n    (hENdef : \u2200 q : \u03b9 \u00d7 \u2124, q \u2208 EN \u2194 0 \u2264 q.2 \u2227 q.2 \u2264 Z0 \u2227 ((q.2 : \u211d) - 1 / 8) / p q.1 = b)\n    (t : \u211d) (ht1 : a - \u03b4 / 2 \u2264 t) (ht2 : t \u2264 b + \u03b4 / 2) :\n    (\u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t)) \u2194\n      EX.sup' hEX (fun q => ((q.2 : \u211d) + 1 / 8) / x q.1) \u2264 t \u2227 t \u2264 EN.inf' hEN (fun q => ((q.2 : \u211d) - 1 / 8) / x q.1) := by\n  rw [window_iffP P hP p x hp \u03b5 hdev a b \u03b4 T Z0 hab h\u03b40 h\u03b4 ha hT hZ h\u03b5 hcls t ht1 ht2]\n  rw [Finset.sup'_le_iff, Finset.le_inf'_iff]\n  constructor\n  \u00b7 rintro \u27e8hE, hB\u27e9\n    exact \u27e8fun q hq => by\n        obtain \u27e8h0, h1, h2\u27e9 := (hEXdef q).1 hq\n        exact hE q.1 q.2 h0 h1 h2,\n      fun q hq => by\n        obtain \u27e8h0, h1, h2\u27e9 := (hENdef q).1 hq\n        exact hB q.1 q.2 h0 h1 h2\u27e9\n  \u00b7 rintro \u27e8hE, hB\u27e9\n    exact \u27e8fun i z h0 h1 h2 => hE (i, z) ((hEXdef (i, z)).2 \u27e8h0, h1, h2\u27e9),\n      fun i z h0 h1 h2 => hB (i, z) ((hENdef (i, z)).2 \u27e8h0, h1, h2\u27e9)\u27e9\n\n\n#print axioms window_iffP\n#print axioms window_iff_maxminP\n\nend Fresh.WindowFO\n"
+        }
+      ],
+      "requested_names_not_found": [],
+      "root_replay_record": {
+        "status": "checked",
+        "source_sha256": "d1a4c8991518cdf14491523d4664222ca1ea965ee38a09ce4ee0c464bdde68a6",
+        "exit_code": 0,
+        "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.WindowGeneral.log",
+        "output_sha256": "4011981d1fbe8da566f60266815d321a2d41471ece3dd2ed01f4e9c2b6a6f4a3"
+      }
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/CarveExclusionCerts.lean",
+      "sha256": "7fc04a6be4063599ea918794002d43487e5de43925b5fed5e5a83bc136298e41",
+      "bytes": 29458,
+      "matches_lean_census": true,
+      "source_variable_include_lines": [],
+      "lexer_errors": [],
+      "declarations": [
+        {
+          "name": "clearAt_R_iff",
+          "line": 95,
+          "statement": "theorem clearAt_R_iff (\u03c1 R : \u211d) :\n    (1 / 8 : \u211d) \u2264 distInt (\u03c1 * (R / 8)) \u2194\n      \u2203 j : \u2124, \u03c1 * R \u2208 Set.Icc (((8 * j : \u2124) : \u211d) + 1) (((8 * j : \u2124) : \u211d) + 7)",
+          "body_sha256": "b9698c9750e0ec55810e68a0d4e8b83b3a7d13e7387bce43bc7758d700219a51",
+          "source_excerpt": "theorem clearAt_R_iff (\u03c1 R : \u211d) :\n    (1 / 8 : \u211d) \u2264 distInt (\u03c1 * (R / 8)) \u2194\n      \u2203 j : \u2124, \u03c1 * R \u2208 Set.Icc (((8 * j : \u2124) : \u211d) + 1) (((8 * j : \u2124) : \u211d) + 7) := by\n  have e : ((8 : \u211d)) * (\u03c1 * (R / 8)) = \u03c1 * R := by ring\n  constructor\n  \u00b7 intro h\n    obtain \u27e8k, hk1, hk2\u27e9 := (Fresh.KTaxonomy.distInt_ge_eighth_iff (\u03c1 * (R / 8))).mp h\n    refine \u27e8k, ?_\u27e9\n    have hphase := Fresh.FilterSkeleton.window_R_of_phase (x := \u03c1 * (R / 8)) (j := k) hk1 hk2\n    rw [e] at hphase\n    exact hphase\n  \u00b7 rintro \u27e8j, hj\u27e9\n    have h8in : ((8 : \u211d)) * (\u03c1 * (R / 8)) \u2208 Set.Icc (((8 * j : \u2124) : \u211d) + 1) (((8 * j : \u2124) : \u211d) + 7) := by\n      rw [e]; exact hj\n    have hphase := Fresh.FilterSkeleton.phase_of_window_R (x := \u03c1 * (R / 8)) (j := j) h8in\n    exact (Fresh.KTaxonomy.distInt_ge_eighth_iff (\u03c1 * (R / 8))).mpr \u27e8j, hphase.1, hphase.2\u27e9\n\n#print axioms clearAt_R_iff\n\n/-- A strict zone `(8j\u22121, 8j+1)` at `R` puts the reading in the way at the instant `R/8`. -/\n"
+        },
+        {
+          "name": "FixedClearCert",
+          "line": 148,
+          "statement": "structure FixedClearCert where\n  lo : Fin 7 \u2192 \u211d\n  hi : Fin 7 \u2192 \u211d\n  R\u2080 : \u211d\n  j : Fin 7 \u2192 \u2124\n  hR\u2081 : 1 \u2264 R\u2080\n  hR\u2087 : R\u2080 \u2264 7\n  hface : \u2200 i, lo i \u2264 hi i\n  hgap : \u2200 i, (((8 * j i : \u2124) : \u211d) + 1) \u2264 R\u2080 * lo i \u2227 R\u2080 * hi i \u2264 (((8 * j i : \u2124) : \u211d) + 7)\n\n/-- **Soundness of the fixed-clear-point certificate**: every arrangement whose readings lie\nin the faces has `g i\u00b7R\u2080 \u2208 [8j_i+1, 8j_i+7]` for every reading.  The certificate holds over\nthe FULL closed box; nothing is clipped. -/",
+          "body_sha256": "4e84db2d1905ff35a8f1144787da9950699746355114f1cbfdfe2d97df9f8d3c",
+          "source_excerpt": "structure FixedClearCert where\n  lo : Fin 7 \u2192 \u211d\n  hi : Fin 7 \u2192 \u211d\n  R\u2080 : \u211d\n  j : Fin 7 \u2192 \u2124\n  hR\u2081 : 1 \u2264 R\u2080\n  hR\u2087 : R\u2080 \u2264 7\n  hface : \u2200 i, lo i \u2264 hi i\n  hgap : \u2200 i, (((8 * j i : \u2124) : \u211d) + 1) \u2264 R\u2080 * lo i \u2227 R\u2080 * hi i \u2264 (((8 * j i : \u2124) : \u211d) + 7)\n\n/-- **Soundness of the fixed-clear-point certificate**: every arrangement whose readings lie\nin the faces has `g i\u00b7R\u2080 \u2208 [8j_i+1, 8j_i+7]` for every reading.  The certificate holds over\nthe FULL closed box; nothing is clipped. -/\n"
+        },
+        {
+          "name": "fixedClear_clear",
+          "line": 161,
+          "statement": "theorem fixedClear_clear (c : FixedClearCert) (g : Fin 7 \u2192 \u211d)\n    (hbox : \u2200 i, c.lo i \u2264 g i \u2227 g i \u2264 c.hi i) :\n    \u2200 i, (1 / 8 : \u211d) \u2264 distInt (g i * (c.R\u2080 / 8))",
+          "body_sha256": "94555379824b326766a9560eed36710fbfff19175f729825f986c05859925ccf",
+          "source_excerpt": "theorem fixedClear_clear (c : FixedClearCert) (g : Fin 7 \u2192 \u211d)\n    (hbox : \u2200 i, c.lo i \u2264 g i \u2227 g i \u2264 c.hi i) :\n    \u2200 i, (1 / 8 : \u211d) \u2264 distInt (g i * (c.R\u2080 / 8)) := by\n  intro i\n  have hR\u2081 := c.hR\u2081\n  have hR\u2087 := c.hR\u2087\n  have hgap1 := (c.hgap i).1\n  have hgap2 := (c.hgap i).2\n  have hpos : (0 : \u211d) \u2264 c.R\u2080 := by linarith\n  have hstep1 : c.R\u2080 * c.lo i \u2264 c.R\u2080 * g i := mul_le_mul_of_nonneg_left (hbox i).1 hpos\n  have hstep2 : c.R\u2080 * g i \u2264 c.R\u2080 * c.hi i := mul_le_mul_of_nonneg_left (hbox i).2 hpos\n  have hmem1 : (((8 * c.j i : \u2124) : \u211d) + 1) \u2264 g i * c.R\u2080 := by linarith\n  have hmem2 : g i * c.R\u2080 \u2264 (((8 * c.j i : \u2124) : \u211d) + 7) := by linarith\n  rw [clearAt_R_iff (g i) c.R\u2080]\n  exact \u27e8c.j i, Set.mem_Icc.mpr \u27e8hmem1, hmem2\u27e9\u27e9\n\n#print axioms fixedClear_clear\n\n/-- **The lonely instant of `W\u2080`**: `R\u2080/8 \u2208 [1/8, 7/8]` is lonely for every arrangement in\nthe box. -/\n"
+        },
+        {
+          "name": "fixedClear_noCarve",
+          "line": 198,
+          "statement": "theorem fixedClear_noCarve (c : FixedClearCert) (g : Fin 7 \u2192 \u211d)\n    (hbox : \u2200 i, c.lo i \u2264 g i \u2227 g i \u2264 c.hi i) : NoCarve g",
+          "body_sha256": "5c984ef8d53d61e7694557c900fc901bd3e85d57007cc7f3cd4fc1f574d32f63",
+          "source_excerpt": "theorem fixedClear_noCarve (c : FixedClearCert) (g : Fin 7 \u2192 \u211d)\n    (hbox : \u2200 i, c.lo i \u2264 g i \u2227 g i \u2264 c.hi i) : NoCarve g := by\n  intro hcarve\n  obtain \u27e8\u03c1, h\u03c1mem, j, hz1, hz2\u27e9 := hcarve c.R\u2080 c.hR\u2081 c.hR\u2087\n  obtain \u27e8i, _, rfl\u27e9 := Finset.mem_image.mp h\u03c1mem\n  have hz1' : (((8 * j - 1 : \u2124) : \u211d)) < g i * c.R\u2080 := by push_cast; linarith\n  have hz2' : g i * c.R\u2080 < (((8 * j + 1 : \u2124) : \u211d)) := by push_cast; linarith\n  have hway := inWay_of_zone (\u03c1 := g i) (R := c.R\u2080) hz1' hz2'\n  have hclear := fixedClear_clear c g hbox i\n  unfold Fresh.InWay at hway\n  linarith\n\n#print axioms fixedClear_noCarve\n\n/-- The integer data-level check (E832 item 1's `(8j+1)\u00b7base \u2264 r\u00b7n`, `r\u00b7(n+1) \u2264 (8j+7)\u00b7base`,\nwith the box-scale factor `D` explicit).  All quantities are integers, so the check is\ndecidable (`FixedClearIntCond` carries a `Decidable` instance). -/\n-- STANDING: DEFINITION\n"
+        }
+      ],
+      "requested_names_not_found": [],
+      "root_replay_record": {}
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean",
+      "sha256": "15eae968eefa52f39fdbc0a7bedf136629f6212a7edea29fbc6e88d053ae7233",
+      "bytes": 20655,
+      "matches_lean_census": true,
+      "source_variable_include_lines": [],
+      "lexer_errors": [],
+      "declarations": [
+        {
+          "name": "BandRange",
+          "line": 30,
+          "statement": "def BandRange (g : Fin 7 \u2192 \u211d) : Prop",
+          "body_sha256": "478dccb960507e1cfaa38216b3bed3e3cb1de730ece4c5789971788d10609c2a",
+          "source_excerpt": "def BandRange (g : Fin 7 \u2192 \u211d) : Prop :=\n  (\u2200 i, 1 \u2264 g i \u2227 g i \u2264 49) \u2227 (\u2203 i, 17 < g i) \u2227 (\u2203 i, g i = 1)\n\n/-- The band certificates produce a clear point `s \u2208 [1,15]` with\n`s \u2264 7` or `9 \u2264 s` (i.e. `s` in the closed window range of `W\u2080 \u222a W\u2081`), clear for every\nreading \u2014 exactly `cascadeLandsBelow17_of_clearPoint`'s input shape. -/\n-- STANDING: DEFINITION\n"
+        },
+        {
+          "name": "BandClearPoint",
+          "line": 37,
+          "statement": "def BandClearPoint (g : Fin 7 \u2192 \u211d) : Prop",
+          "body_sha256": "7466efc6952c694998a98a6b73ed718890468b82cbc1c4d7085cca6f42ed25a3",
+          "source_excerpt": "def BandClearPoint (g : Fin 7 \u2192 \u211d) : Prop :=\n  \u2203 s : \u211d, 1 \u2264 s \u2227 s \u2264 15 \u2227 (s \u2264 7 \u2228 9 \u2264 s) \u2227\n    \u2200 i, (1 / 8 : \u211d) \u2264 distInt (g i * (s / 8))\n\n/-! ## The band certificates -/\n\n/-- **Schema class 1 (fixed-R\u2080)**: `g` lies in the faces of a `Fresh.Certs.FixedClearCert`\n(schema (a) of E832 item 1): a rational `R\u2080 \u2208 [1,7]` whose scaled faces sit in closed\ngaps.  Soundness: `fixedClear_clear`/`fixedClear_noCarve`. -/\n-- STANDING: DEFINITION\n"
+        },
+        {
+          "name": "BandCertData",
+          "line": 99,
+          "statement": "def BandCertData : Prop",
+          "body_sha256": "f6e7969ed27a7cbf2b611af550184f6a4b7ec35663e0375a9aca2207906c9c00",
+          "source_excerpt": "def BandCertData : Prop :=\n  \u2200 g : Fin 7 \u2192 \u211d, BandRange g \u2192\n    BandFixedR0 g \u2228 BandWindowType g \u2228 BandSeamPlane g \u2228 BandPinch g \u2228 BandW1 g\n\n/-! ## Stage 1: the per-schema wiring to the uniform clear point -/\n\n/-- The no-carve route to the clear point: `NoCarve g` gives a lonely instant\n`t \u2208 [1/8, 7/8]` (`notCarve_witness`), hence the clear point `s = 8t \u2208 [1,7]` (the same\ntransport as `allLandBelow17_of_coverData`'s no-carve branches). -/\n"
+        },
+        {
+          "name": "clearPoint_of_bandCert",
+          "line": 178,
+          "statement": "theorem clearPoint_of_bandCert {g : Fin 7 \u2192 \u211d}\n    (h : BandFixedR0 g \u2228 BandWindowType g \u2228 BandSeamPlane g \u2228 BandPinch g \u2228 BandW1 g) :\n    BandClearPoint g",
+          "body_sha256": "21b70b1231e29f5985e8d12db4f2a210435ae2f0700537265dfcf1e9f2ee3c9e",
+          "source_excerpt": "theorem clearPoint_of_bandCert {g : Fin 7 \u2192 \u211d}\n    (h : BandFixedR0 g \u2228 BandWindowType g \u2228 BandSeamPlane g \u2228 BandPinch g \u2228 BandW1 g) :\n    BandClearPoint g := by\n  rcases h with h | h | h | h | h\n  \u00b7 exact clearPoint_of_fixedR0 h\n  \u00b7 exact clearPoint_of_windowType h\n  \u00b7 exact clearPoint_of_noCarve (noCarve_of_seamPlane h)\n  \u00b7 exact clearPoint_of_noCarve (noCarve_of_pinch h)\n  \u00b7 exact clearPoint_of_w1 h\n\n#print axioms clearPoint_of_bandCert\n\n/-! ## The arrangement-to-tuple construction (the band analogue of `coverTuple`) -/\n\n/-- Every band arrangement's normalised disparity set is enumerated by a `Fin 7 \u2192 \u211d`\nreading tuple in the band (`coverTuple`'s construction with the bound 49 and the past-17\nwitness: the sorted normalised set, padded with `1`, which lies in the set). -/\n"
+        },
+        {
+          "name": "outsideBelow17_of_bandData",
+          "line": 288,
+          "statement": "theorem outsideBelow17_of_bandData (hData : BandCertData) : OutsideBelow17",
+          "body_sha256": "cf77dbe7159c767f0526f5e5b0a8d340fe9238cedea439fc701bc6031db6f05f",
+          "source_excerpt": "theorem outsideBelow17_of_bandData (hData : BandCertData) : OutsideBelow17 := by\n  intro v hv k m hm hex hmax\n  obtain \u27e8g, hrange, himage\u27e9 := bandTuple hv hm hex hmax\n  -- [PROVISIONAL: covering] \u2014 the band-totality step: every normalized reading-tuple of\n  -- the band carries a certificate (`BandCertData`).  Claim it supports:\n  -- `OutsideBelow17` for this arrangement (the cascade lands below 17), via the schema\n  -- soundness wired above and the core bridge (rule 7(b)).\n  obtain \u27e8s, hs1, hs2, hsw, hcl\u27e9 := clearPoint_of_bandCert (hData g hrange)\n  exact cascadeLandsBelow17_of_clearPoint hv hm s hs1 hs2 hsw (clear_of_image himage hcl)\n\n#print axioms outsideBelow17_of_bandData\n\n/-- **The main theorem, `OutsideBelow17`'s statement verbatim** (unfolded\nstatement-for-statement from `Fresh.FilterAssembly.OutsideBelow17`): the band certificates\ngive the outside branch of the n=8 filter assembly. -/\n"
+        }
+      ],
+      "requested_names_not_found": [],
+      "root_replay_record": {}
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/LandingGeneral.lean",
+      "sha256": "e78df5e7c06fd77f69e4059a7c3be354c5f6383445e6242a43ea6c091511260c",
+      "bytes": 13902,
+      "matches_lean_census": true,
+      "source_variable_include_lines": [
+        {
+          "line": 28,
+          "code": "variable {P H : \u211d} {p : Fin 7 \u2192 \u211d}"
+        }
+      ],
+      "lexer_errors": [],
+      "declarations": [
+        {
+          "name": "AliveG",
+          "line": 37,
+          "statement": "def AliveG (P H : \u211d) (p x : Fin 7 \u2192 \u211d) (a : \u211d) : Prop",
+          "body_sha256": "ec1ae705f2a2c8971cd39f6d22b72ea0925a04bba0fca6a4c7e4e32a6a630ef8",
+          "source_excerpt": "def AliveG (P H : \u211d) (p x : Fin 7 \u2192 \u211d) (a : \u211d) : Prop := \u2200 q \u2208 ExS P H p a, \u2200 q' \u2208 MnS P H p a, xhi x q \u2264 xlo x q'\n\n"
+        },
+        {
+          "name": "landing_general",
+          "line": 176,
+          "statement": "theorem landing_general (hp : \u2200 i, 1 \u2264 p i \u2227 p i \u2264 P) (hH : 2 \u2264 H) :\n    \u2203 \u03b50 : \u211d, 0 < \u03b50 \u2227 \u2200 (x : Fin 7 \u2192 \u211d) (\u03b5 : \u211d), (\u2200 i, |x i - p i| \u2264 \u03b5) \u2192 \u03b5 \u2264 \u03b50 \u2192\n      (\u2203 a\u2080 \u2208 Aset P H p, a\u2080 \u2264 H - 2 \u2227 (AliveG P H p x a\u2080 \u2228 a\u2080 < bOf P H p a\u2080)) \u2192\n      \u2203 a \u2208 Aset P H p, AliveG P H p x a \u2227\n        IsLeast {t : \u211d | 0 < t \u2227 \u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t)} (mxOf P H p x a) \u2227\n        \u2200 a' \u2208 Aset P H p, AliveG P H p x a' \u2192 mxOf P H p x a \u2264 mxOf P H p x a'",
+          "body_sha256": "a291bfb882cbcd4b2977563d97d6542cf0769b139389bf775466adb2651e48db",
+          "source_excerpt": "theorem landing_general (hp : \u2200 i, 1 \u2264 p i \u2227 p i \u2264 P) (hH : 2 \u2264 H) :\n    \u2203 \u03b50 : \u211d, 0 < \u03b50 \u2227 \u2200 (x : Fin 7 \u2192 \u211d) (\u03b5 : \u211d), (\u2200 i, |x i - p i| \u2264 \u03b5) \u2192 \u03b5 \u2264 \u03b50 \u2192\n      (\u2203 a\u2080 \u2208 Aset P H p, a\u2080 \u2264 H - 2 \u2227 (AliveG P H p x a\u2080 \u2228 a\u2080 < bOf P H p a\u2080)) \u2192\n      \u2203 a \u2208 Aset P H p, AliveG P H p x a \u2227\n        IsLeast {t : \u211d | 0 < t \u2227 \u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t)} (mxOf P H p x a) \u2227\n        \u2200 a' \u2208 Aset P H p, AliveG P H p x a' \u2192 mxOf P H p x a \u2264 mxOf P H p x a' := by\n  have hP1 : 1 \u2264 P := by linarith [(hp 0).1, (hp 0).2]\n  have hP0 : 0 < P := by linarith\n  obtain \u27e8g, hg0, hg\u27e9 := Fresh.RealWindow.exists_sep (Eset P H p)\n  set \u03b4 : \u211d := min (min g (1 / (16 * P))) 1 with h\u03b4\n  have h\u03b40 : 0 < \u03b4 := lt_min (lt_min hg0 (by positivity)) one_pos\n  have h\u03b4g : \u03b4 \u2264 g := le_trans (min_le_left _ _) (min_le_left _ _)\n  have h\u03b4P : \u03b4 \u2264 1 / (16 * P) := le_trans (min_le_left _ _) (min_le_right _ _)\n  have h\u03b41 : \u03b4 \u2264 1 := min_le_right _ _\n  have hZ1 : (1 : \u211d) \u2264 (Zmax P H : \u211d) := by\n    have hc : (P + 1) * (H + 3) + 2 \u2264 (Zmax P H : \u211d) := Int.le_ceil _\n    nlinarith\n  refine \u27e8\u03b4 / (8 * ((Zmax P H : \u211d) + 1)), by positivity, fun x \u03b5 hdev h\u03b5 hal => ?_\u27e9\n  have h\u03b5' : 8 * ((Zmax P H : \u211d) + 1) * \u03b5 \u2264 \u03b4 := by\n    have := (le_div_iff\u2080 (by positivity : (0 : \u211d) < 8 * ((Zmax P H : \u211d) + 1))).mp h\u03b5\n    linarith\n  have h\u03b50 : 0 \u2264 \u03b5 := le_trans (abs_nonneg _) (hdev 0)\n  have h\u03b52 : \u03b5 \u2264 1 / 2 := by nlinarith\n  obtain \u27e8a\u2080, ha\u2080, ha\u2080H, hal\u2080'\u27e9 := hal\n  have hal\u2080 : AliveG P H p x a\u2080 := by\n    rcases hal\u2080' with h | h\n    \u00b7 exact h\n    \u00b7 exact alive_of_wide hp hg h\u03b40 h\u03b4g hdev h\u03b5' h\u03b50 h\u03b52 ha\u2080 h\n  set Al : Finset \u211d := (Aset P H p).filter (AliveG P H p x) with hAl\n  have hAlne : Al.Nonempty := \u27e8a\u2080, Finset.mem_filter.2 \u27e8ha\u2080, hal\u2080\u27e9\u27e9\n  obtain \u27e8as, hasAl, hmin\u27e9 := Finset.exists_min_image Al (mxOf P H p x) hAlne\n  obtain \u27e8has, halas\u27e9 := Finset.mem_filter.1 hasAl\n  obtain \u27e8\u27e8qs, hqs, hqse\u27e9, hsup\u27e9 := mxOf_spec has x\n  have hT_dev : |mxOf P H p x as - as| \u2264 \u03b4 / 4 := by\n    rw [\u2190 hqse]; exact exit_dev hp hdev h\u03b5' h\u03b50 h\u03b52 hqs\n  have hasge := exit_ge hp has\n  have hasH : as \u2264 H := (Finset.mem_filter.1 has).2.1\n  have hasb : as \u2264 bOf P H p as := bOf_ge hasH\n  have h\u03b4small : \u03b4 / 4 < 1 / (8 * P) := by\n    have : 1 / (16 * P) < 1 / (8 * P) := by\n      rw [div_lt_div_iff\u2080 (by positivity) (by positivity)]; linarith\n    linarith [abs_nonneg (mxOf P H p x as - as)]\n  have hTpos : 0 < mxOf P H p x as := by\n    have := (abs_le.1 hT_dev).1\n    have : 0 < 1 / (8 * P) := by positivity\n    linarith\n  -- T is lonely\n  have hTlon : \u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * mxOf P H p x as) := by\n    have hW := window_at hp hH hg h\u03b40 h\u03b4g h\u03b4P h\u03b41 hdev h\u03b5' has (t := mxOf P H p x as)\n      (by linarith [(abs_le.1 hT_dev).1]) (by linarith [(abs_le.1 hT_dev).2])\n    rw [hW]\n    refine \u27e8hsup, fun q' hq' => ?_\u27e9\n    exact halas qs hqs q' hq' |> fun h => by rw [\u2190 hqse] at *; exact h\n  refine \u27e8as, has, halas, \u27e8\u27e8hTpos, hTlon\u27e9, fun t ht => ?_\u27e9, fun a' ha' hal' => ?_\u27e9\n  \u00b7 obtain \u27e8ht0, htl\u27e9 := ht\n    by_cases htH : t \u2264 H - 1\n    \u00b7 by_cases hwex : \u2203 a \u2208 Aset P H p, a - \u03b4 / 2 \u2264 t \u2227 t \u2264 bOf P H p a + \u03b4 / 2\n      \u00b7 obtain \u27e8a, haA, h1, h2\u27e9 := hwex\n        have hW := (window_at hp hH hg h\u03b40 h\u03b4g h\u03b4P h\u03b41 hdev h\u03b5' haA h1 h2).1 htl\n        have halive : AliveG P H p x a := fun q hq q' hq' => le_trans (hW.1 q hq) (hW.2 q' hq')\n        obtain \u27e8\u27e8qm, hqm, hqme\u27e9, _\u27e9 := mxOf_spec haA x\n        have : mxOf P H p x a \u2264 t := by rw [\u2190 hqme]; exact hW.1 qm hqm\n        exact le_trans (hmin a (Finset.mem_filter.2 \u27e8haA, halive\u27e9)) this\n      \u00b7 exfalso\n        push Not at hwex\n        exact cover_general hp hH hg h\u03b40 h\u03b4g h\u03b4P h\u03b41 hdev h\u03b5' h\u03b50 h\u03b52 ht0 htH\n          (fun a haA \u27e8h1, h2\u27e9 => absurd h2 (not_le.2 (hwex a haA h1))) htl\n    \u00b7 push Not at htH\n      have h0 := hmin a\u2080 (Finset.mem_filter.2 \u27e8ha\u2080, hal\u2080\u27e9)\n      obtain \u27e8\u27e8q0, hq0, hq0e\u27e9, _\u27e9 := mxOf_spec ha\u2080 x\n      have : mxOf P H p x a\u2080 \u2264 a\u2080 + \u03b4 / 4 := by\n        rw [\u2190 hq0e]; have := (abs_le.1 (exit_dev hp hdev h\u03b5' h\u03b50 h\u03b52 hq0)).2; linarith\n      linarith\n  \u00b7 exact hmin a' (Finset.mem_filter.2 \u27e8ha', hal'\u27e9)\n\n#print axioms landing_general\n\nend Fresh.LandingGeneral\n"
+        }
+      ],
+      "requested_names_not_found": [],
+      "root_replay_record": {}
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/LocalDisplacement.lean",
+      "sha256": "229253373edd1c11a572c9122a10445d0f5092b657a157b6c6f73acdc2504c86",
+      "bytes": 5693,
+      "matches_lean_census": true,
+      "source_variable_include_lines": [
+        {
+          "line": 25,
+          "code": "variable {P H : \u211d} {p : Fin 7 \u2192 \u211d}"
+        }
+      ],
+      "lexer_errors": [],
+      "declarations": [
+        {
+          "name": "LDC",
+          "line": 56,
+          "statement": "def LDC (P H : \u211d) (p : Fin 7 \u2192 \u211d) : Prop",
+          "body_sha256": "74aa1c59d4dc3788463290e6bc40a7c64db4d6223e97ba215b132bbb86e4fc6d",
+          "source_excerpt": "def LDC (P H : \u211d) (p : Fin 7 \u2192 \u211d) : Prop :=\n  \u2200 \u03c1 : Fin 7 \u2192 \u211d, (\u2200 k, 0 < \u03c1 k) \u2192 \u2203 a \u2208 Aset P H p, a \u2264 H - 2 \u2227\n    (a < bOf P H p a \u2228 (bOf P H p a = a \u2227 \u2200 q \u2208 ExS P H p a, \u2200 q' \u2208 MnS P H p a, \u03c1 q'.1 \u2264 \u03c1 q.1))\n\n/-- **The landing law under the local displacement condition.** -/\n"
+        },
+        {
+          "name": "landing_general_ldc",
+          "line": 61,
+          "statement": "theorem landing_general_ldc (hp : \u2200 i, 1 \u2264 p i \u2227 p i \u2264 P) (hH : 2 \u2264 H) (hL : LDC P H p) :\n    \u2203 \u03b50 : \u211d, 0 < \u03b50 \u2227 \u2200 (x : Fin 7 \u2192 \u211d) (\u03b5 : \u211d), (\u2200 i, |x i - p i| \u2264 \u03b5) \u2192 \u03b5 \u2264 \u03b50 \u2192\n      \u2203 a \u2208 Aset P H p, AliveG P H p x a \u2227\n        IsLeast {t : \u211d | 0 < t \u2227 \u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t)} (mxOf P H p x a) \u2227\n        \u2200 a' \u2208 Aset P H p, AliveG P H p x a' \u2192 mxOf P H p x a \u2264 mxOf P H p x a'",
+          "body_sha256": "91c0349843fa0ec125bc51802733579633573d41cef3fff31039311fb35c9bd2",
+          "source_excerpt": "theorem landing_general_ldc (hp : \u2200 i, 1 \u2264 p i \u2227 p i \u2264 P) (hH : 2 \u2264 H) (hL : LDC P H p) :\n    \u2203 \u03b50 : \u211d, 0 < \u03b50 \u2227 \u2200 (x : Fin 7 \u2192 \u211d) (\u03b5 : \u211d), (\u2200 i, |x i - p i| \u2264 \u03b5) \u2192 \u03b5 \u2264 \u03b50 \u2192\n      \u2203 a \u2208 Aset P H p, AliveG P H p x a \u2227\n        IsLeast {t : \u211d | 0 < t \u2227 \u2200 i, (1 / 8 : \u211d) \u2264 distInt (x i * t)} (mxOf P H p x a) \u2227\n        \u2200 a' \u2208 Aset P H p, AliveG P H p x a' \u2192 mxOf P H p x a \u2264 mxOf P H p x a' := by\n  obtain \u27e8\u03b50, h\u03b50, hmain\u27e9 := landing_general hp hH\n  refine \u27e8min \u03b50 (1 / 2), lt_min h\u03b50 (by norm_num), fun x \u03b5 hdev h\u03b5 => ?_\u27e9\n  have h\u03b5' : \u03b5 \u2264 \u03b50 := le_trans h\u03b5 (min_le_left _ _)\n  have h\u03b52 : \u03b5 \u2264 1 / 2 := le_trans h\u03b5 (min_le_right _ _)\n  have hx : \u2200 k, 0 < x k := by\n    intro k; have h := abs_le.1 (hdev k); linarith [(hp k).1]\n  have hpi : \u2200 k, 0 < p k := fun k => by linarith [(hp k).1]\n  apply hmain x \u03b5 hdev h\u03b5'\n  obtain \u27e8a, ha, haH, h\u27e9 := hL (fun k => x k / p k) (fun k => div_pos (hx k) (hpi k))\n  rcases h with hw | \u27e8hba, h\u03c1\u27e9\n  \u00b7 exact \u27e8a, ha, haH, Or.inr hw\u27e9\n  \u00b7 exact \u27e8a, ha, haH, Or.inl ((alive_iff_rho hp ha hba hx).2 h\u03c1)\u27e9\n\n#print axioms alive_iff_rho\n#print axioms landing_general_ldc\n\n/-- A baseline lonely exit of positive width gives `LDC`. -/\n"
+        }
+      ],
+      "requested_names_not_found": [],
+      "root_replay_record": {}
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/LandingArrangement.lean",
+      "sha256": "e4f082b1346ed9a57bb702759ebc0b002547dbcce8a905e5332702a3d00cd38d",
+      "bytes": 5841,
+      "matches_lean_census": true,
+      "source_variable_include_lines": [],
+      "lexer_errors": [],
+      "declarations": [
+        {
+          "name": "ordered_nbhd",
+          "line": 24,
+          "statement": "theorem ordered_nbhd (v : Fin 8 \u2192 \u211d) (hv : StrictMono v) (hpos : \u2200 j, 0 < v j) :\n    \u2203 \u03b7 : \u211d, 0 < \u03b7 \u2227 \u2200 v' : Fin 8 \u2192 \u211d, (\u2200 j, |v' j - v j| \u2264 \u03b7) \u2192 StrictMono v' \u2227 \u2200 j, 0 < v' j",
+          "body_sha256": "e2dd089f3bb9c657a850dd980e4f07f0f76f7faa542aa5f89b9c70f18068b65d",
+          "source_excerpt": "theorem ordered_nbhd (v : Fin 8 \u2192 \u211d) (hv : StrictMono v) (hpos : \u2200 j, 0 < v j) :\n    \u2203 \u03b7 : \u211d, 0 < \u03b7 \u2227 \u2200 v' : Fin 8 \u2192 \u211d, (\u2200 j, |v' j - v j| \u2264 \u03b7) \u2192 StrictMono v' \u2227 \u2200 j, 0 < v' j := by\n  set \u03b3 : \u211d := Finset.univ.inf' \u27e80, Finset.mem_univ _\u27e9 (fun i : Fin 7 => v i.succ - v i.castSucc) with h\u03b3\n  have h\u03b3pos : 0 < \u03b3 := by\n    rw [h\u03b3, Finset.lt_inf'_iff]\n    intro i _\n    have := hv (Fin.castSucc_lt_succ (i := i))\n    linarith\n  have h\u03b3le : \u2200 i : Fin 7, \u03b3 \u2264 v i.succ - v i.castSucc := fun i => Finset.inf'_le _ (Finset.mem_univ i)\n  refine \u27e8min (\u03b3 / 4) (v 0 / 2), lt_min (by positivity) (by linarith [hpos 0]), fun v' hv' => ?_\u27e9\n  have h\u03b71 : min (\u03b3 / 4) (v 0 / 2) \u2264 \u03b3 / 4 := min_le_left _ _\n  have h\u03b72 : min (\u03b3 / 4) (v 0 / 2) \u2264 v 0 / 2 := min_le_right _ _\n  constructor\n  \u00b7 rw [Fin.strictMono_iff_lt_succ]\n    intro i\n    have h1 := abs_le.1 (hv' i.castSucc)\n    have h2 := abs_le.1 (hv' i.succ)\n    have := h\u03b3le i\n    simp only [Fin.castSucc_lt_succ_iff] at *\n    have hi : v' i.castSucc < v' i.succ := by linarith [h1.1, h1.2, h2.1, h2.2]\n    exact hi\n  \u00b7 intro j\n    have h := abs_le.1 (hv' j)\n    have : v 0 \u2264 v j := hv.monotone (Fin.zero_le j)\n    linarith [h.1, hpos 0]\n\n#print axioms ordered_nbhd\n\n/-- The subject's disparities scaled by `c`, in the order of `k.succAbove`. -/\n"
+        },
+        {
+          "name": "pOf",
+          "line": 53,
+          "statement": "noncomputable def pOf (v : Fin 8 \u2192 \u211d) (k : Fin 8) (c : \u211d) : Fin 7 \u2192 \u211d",
+          "body_sha256": "4cf8658a6c6d0efb2f01e4f8befdbe36b73054337a743fc720292af6a8649f39",
+          "source_excerpt": "noncomputable def pOf (v : Fin 8 \u2192 \u211d) (k : Fin 8) (c : \u211d) : Fin 7 \u2192 \u211d := fun i => |v (k.succAbove i) - v k| / c\n\n/-- **The landing law for an arbitrary ordered arrangement of real speeds.** -/\n"
+        },
+        {
+          "name": "landing_arrangement",
+          "line": 56,
+          "statement": "theorem landing_arrangement (v : Fin 8 \u2192 \u211d) (hv : StrictMono v) (hpos : \u2200 j, 0 < v j) (k : Fin 8) (c P H : \u211d)\n    (hc : 0 < c) (hP : 1 \u2264 P) (hH : 2 \u2264 H)\n    (hlow : \u2200 j, j \u2260 k \u2192 c \u2264 |v j - v k|) (hhigh : \u2200 j, j \u2260 k \u2192 |v j - v k| \u2264 P * c) :\n    \u2203 \u03b7 : \u211d, 0 < \u03b7 \u2227 \u2200 v' : Fin 8 \u2192 \u211d, (\u2200 j, |v' j - v j| \u2264 \u03b7) \u2192\n      StrictMono v' \u2227 (\u2200 j, 0 < v' j) \u2227\n      ((\u2203 a\u2080 \u2208 Aset P H (pOf v k c), a\u2080 \u2264 H - 2 \u2227 a\u2080 < bOf P H (pOf v k c) a\u2080) \u2192\n        \u2203 a \u2208 Aset P H (pOf v k c),\n          IsLeast {t : \u211d | 0 < t \u2227 IsolatedAt v' k t} (mxOf P H (pOf v k c) (pOf v' k c) a / c))",
+          "body_sha256": "e0e8cf0e4ce1fa099a38d02bf8121b0bab35f997f21fef352d8ee72cc1f081d4",
+          "source_excerpt": "theorem landing_arrangement (v : Fin 8 \u2192 \u211d) (hv : StrictMono v) (hpos : \u2200 j, 0 < v j) (k : Fin 8) (c P H : \u211d)\n    (hc : 0 < c) (hP : 1 \u2264 P) (hH : 2 \u2264 H)\n    (hlow : \u2200 j, j \u2260 k \u2192 c \u2264 |v j - v k|) (hhigh : \u2200 j, j \u2260 k \u2192 |v j - v k| \u2264 P * c) :\n    \u2203 \u03b7 : \u211d, 0 < \u03b7 \u2227 \u2200 v' : Fin 8 \u2192 \u211d, (\u2200 j, |v' j - v j| \u2264 \u03b7) \u2192\n      StrictMono v' \u2227 (\u2200 j, 0 < v' j) \u2227\n      ((\u2203 a\u2080 \u2208 Aset P H (pOf v k c), a\u2080 \u2264 H - 2 \u2227 a\u2080 < bOf P H (pOf v k c) a\u2080) \u2192\n        \u2203 a \u2208 Aset P H (pOf v k c),\n          IsLeast {t : \u211d | 0 < t \u2227 IsolatedAt v' k t} (mxOf P H (pOf v k c) (pOf v' k c) a / c)) := by\n  have hp : \u2200 i, 1 \u2264 pOf v k c i \u2227 pOf v k c i \u2264 P := by\n    intro i\n    have hne : k.succAbove i \u2260 k := Fin.succAbove_ne k i\n    constructor\n    \u00b7 simp only [pOf]; rw [le_div_iff\u2080 hc]; linarith [hlow _ hne]\n    \u00b7 simp only [pOf]; rw [div_le_iff\u2080 hc]; linarith [hhigh _ hne]\n  obtain \u27e8\u03b50, h\u03b50, hmain\u27e9 := landing_general (p := pOf v k c) hp hH\n  obtain \u27e8\u03b71, h\u03b71, hord\u27e9 := ordered_nbhd v hv hpos\n  refine \u27e8min \u03b71 (c * \u03b50 / 2), lt_min h\u03b71 (by positivity), fun v' hv' => ?_\u27e9\n  have h\u03b71' : \u2200 j, |v' j - v j| \u2264 \u03b71 := fun j => le_trans (hv' j) (min_le_left _ _)\n  have h\u03b72 : min \u03b71 (c * \u03b50 / 2) \u2264 c * \u03b50 / 2 := min_le_right _ _\n  obtain \u27e8hmono, hposv\u27e9 := hord v' h\u03b71'\n  refine \u27e8hmono, hposv, fun hbase => ?_\u27e9\n  have hdev : \u2200 i, |pOf v' k c i - pOf v k c i| \u2264 2 * min \u03b71 (c * \u03b50 / 2) / c := by\n    intro i\n    have := reading_dev v' v (min \u03b71 (c * \u03b50 / 2)) hv' (k.succAbove i) k\n    simp only [pOf]\n    rw [\u2190 sub_div, abs_div, abs_of_pos hc]\n    exact div_le_div_of_nonneg_right this hc.le\n  have h\u03b5le : 2 * min \u03b71 (c * \u03b50 / 2) / c \u2264 \u03b50 := by\n    rw [div_le_iff\u2080 hc]; nlinarith\n  obtain \u27e8a, haA, hal, hleast, hmin\u27e9 := hmain (pOf v' k c) _ hdev h\u03b5le\n    (by obtain \u27e8a\u2080, ha\u2080, h1, h2\u27e9 := hbase; exact \u27e8a\u2080, ha\u2080, h1, Or.inr h2\u27e9)\n  refine \u27e8a, haA, ?_\u27e9\n  have h\u03c3k : \u2200 i, k.succAbove i \u2260 k := fun i => Fin.succAbove_ne k i\n  have h\u03c3 : \u2200 j, j \u2260 k \u2192 \u2203 i, k.succAbove i = j := fun j hj => Fin.exists_succAbove_eq hj\n  have key : \u2200 t, IsolatedAt v' k t \u2194 \u2200 i, (1 / 8 : \u211d) \u2264 distInt (pOf v' k c i * (c * t)) := by\n    intro t\n    rw [iso_iff_readings v' k k.succAbove h\u03c3k h\u03c3 t]\n    refine forall_congr' fun i => ?_\n    have : pOf v' k c i * (c * t) = |v' (k.succAbove i) - v' k| * t := by\n      simp only [pOf]; field_simp\n    rw [this]\n  obtain \u27e8\u27e8hT0, hTl\u27e9, hlow'\u27e9 := hleast\n  refine \u27e8\u27e8by positivity, ?_\u27e9, fun t ht => ?_\u27e9\n  \u00b7 rw [key]\n    have : c * (mxOf P H (pOf v k c) (pOf v' k c) a / c) = mxOf P H (pOf v k c) (pOf v' k c) a := by\n      field_simp\n    rw [this]; exact hTl\n  \u00b7 obtain \u27e8ht0, htl\u27e9 := ht\n    have := hlow' \u27e8by positivity, (key t).1 htl\u27e9\n    rw [div_le_iff\u2080 hc]; linarith\n\n#print axioms landing_arrangement\n\nend Fresh.LandingArrangement\n"
+        }
+      ],
+      "requested_names_not_found": [],
+      "root_replay_record": {}
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/LandingPath.lean",
+      "sha256": "370542b0aeb81cf6e5470995f62df1a8db4bc2d59a65c01a3016d676b1fb04cb",
+      "bytes": 6308,
+      "matches_lean_census": true,
+      "source_variable_include_lines": [],
+      "lexer_errors": [],
+      "declarations": [
+        {
+          "name": "landing_arrangement_ldc",
+          "line": 27,
+          "statement": "theorem landing_arrangement_ldc (v : Fin 8 \u2192 \u211d) (hv : StrictMono v) (hpos : \u2200 j, 0 < v j) (k : Fin 8) (c P H : \u211d)\n    (hc : 0 < c) (hP : 1 \u2264 P) (hH : 2 \u2264 H)\n    (hlow : \u2200 j, j \u2260 k \u2192 c \u2264 |v j - v k|) (hhigh : \u2200 j, j \u2260 k \u2192 |v j - v k| \u2264 P * c)\n    (hL : LDC P H (pOf v k c)) :\n    \u2203 \u03b7 : \u211d, 0 < \u03b7 \u2227 \u2200 v' : Fin 8 \u2192 \u211d, (\u2200 j, |v' j - v j| \u2264 \u03b7) \u2192\n      StrictMono v' \u2227 (\u2200 j, 0 < v' j) \u2227\n        \u2203 a \u2208 Aset P H (pOf v k c),\n          IsLeast {t : \u211d | 0 < t \u2227 IsolatedAt v' k t} (mxOf P H (pOf v k c) (pOf v' k c) a / c)",
+          "body_sha256": "6805552550f6a87af488ccb83b07bd736e8c62ceb38f320f64c1641abbe245ba",
+          "source_excerpt": "theorem landing_arrangement_ldc (v : Fin 8 \u2192 \u211d) (hv : StrictMono v) (hpos : \u2200 j, 0 < v j) (k : Fin 8) (c P H : \u211d)\n    (hc : 0 < c) (hP : 1 \u2264 P) (hH : 2 \u2264 H)\n    (hlow : \u2200 j, j \u2260 k \u2192 c \u2264 |v j - v k|) (hhigh : \u2200 j, j \u2260 k \u2192 |v j - v k| \u2264 P * c)\n    (hL : LDC P H (pOf v k c)) :\n    \u2203 \u03b7 : \u211d, 0 < \u03b7 \u2227 \u2200 v' : Fin 8 \u2192 \u211d, (\u2200 j, |v' j - v j| \u2264 \u03b7) \u2192\n      StrictMono v' \u2227 (\u2200 j, 0 < v' j) \u2227\n        \u2203 a \u2208 Aset P H (pOf v k c),\n          IsLeast {t : \u211d | 0 < t \u2227 IsolatedAt v' k t} (mxOf P H (pOf v k c) (pOf v' k c) a / c) := by\n  have hp : \u2200 i, 1 \u2264 pOf v k c i \u2227 pOf v k c i \u2264 P := by\n    intro i\n    have hne : k.succAbove i \u2260 k := Fin.succAbove_ne k i\n    constructor\n    \u00b7 simp only [pOf]; rw [le_div_iff\u2080 hc]; linarith [hlow _ hne]\n    \u00b7 simp only [pOf]; rw [div_le_iff\u2080 hc]; linarith [hhigh _ hne]\n  obtain \u27e8\u03b50, h\u03b50, hmain\u27e9 := landing_general_ldc hp hH hL\n  obtain \u27e8\u03b71, h\u03b71, hord\u27e9 := ordered_nbhd v hv hpos\n  refine \u27e8min \u03b71 (c * \u03b50 / 2), lt_min h\u03b71 (by positivity), fun v' hv' => ?_\u27e9\n  have h\u03b71' : \u2200 j, |v' j - v j| \u2264 \u03b71 := fun j => le_trans (hv' j) (min_le_left _ _)\n  have h\u03b72 : min \u03b71 (c * \u03b50 / 2) \u2264 c * \u03b50 / 2 := min_le_right _ _\n  obtain \u27e8hmono, hposv\u27e9 := hord v' h\u03b71'\n  refine \u27e8hmono, hposv, ?_\u27e9\n  have hdev : \u2200 i, |pOf v' k c i - pOf v k c i| \u2264 2 * min \u03b71 (c * \u03b50 / 2) / c := by\n    intro i\n    have := reading_dev v' v (min \u03b71 (c * \u03b50 / 2)) hv' (k.succAbove i) k\n    simp only [pOf]\n    rw [\u2190 sub_div, abs_div, abs_of_pos hc]\n    exact div_le_div_of_nonneg_right this hc.le\n  have h\u03b5le : 2 * min \u03b71 (c * \u03b50 / 2) / c \u2264 \u03b50 := by\n    rw [div_le_iff\u2080 hc]; nlinarith\n  obtain \u27e8a, haA, hal, hleast, hmin\u27e9 := hmain (pOf v' k c) _ hdev h\u03b5le\n  refine \u27e8a, haA, ?_\u27e9\n  have h\u03c3k : \u2200 i, k.succAbove i \u2260 k := fun i => Fin.succAbove_ne k i\n  have h\u03c3 : \u2200 j, j \u2260 k \u2192 \u2203 i, k.succAbove i = j := fun j hj => Fin.exists_succAbove_eq hj\n  have key : \u2200 t, IsolatedAt v' k t \u2194 \u2200 i, (1 / 8 : \u211d) \u2264 distInt (pOf v' k c i * (c * t)) := by\n    intro t\n    rw [iso_iff_readings v' k k.succAbove h\u03c3k h\u03c3 t]\n    refine forall_congr' fun i => ?_\n    have : pOf v' k c i * (c * t) = |v' (k.succAbove i) - v' k| * t := by\n      simp only [pOf]; field_simp\n    rw [this]\n  obtain \u27e8\u27e8hT0, hTl\u27e9, hlow'\u27e9 := hleast\n  refine \u27e8\u27e8by positivity, ?_\u27e9, fun t ht => ?_\u27e9\n  \u00b7 rw [key]\n    have : c * (mxOf P H (pOf v k c) (pOf v' k c) a / c) = mxOf P H (pOf v k c) (pOf v' k c) a := by\n      field_simp\n    rw [this]; exact hTl\n  \u00b7 obtain \u27e8ht0, htl\u27e9 := ht\n    have := hlow' \u27e8by positivity, (key t).1 htl\u27e9\n    rw [div_le_iff\u2080 hc]; linarith\n\n#print axioms landing_arrangement_ldc\n\n/-- **Openness of the isolation set along a path at a point whose baseline satisfies `LDC`** (both sides). -/\n"
+        },
+        {
+          "name": "isoSet_nbhd_of_ldc",
+          "line": 80,
+          "statement": "theorem isoSet_nbhd_of_ldc (\u03b3 : \u211d \u2192 Fin 8 \u2192 \u211d) (h\u03b3 : ContinuousOn \u03b3 (Set.Icc 0 1)) {s\u2080 : \u211d} (hs\u2080 : s\u2080 \u2208 Set.Icc (0 : \u211d) 1)\n    (hv : StrictMono (\u03b3 s\u2080)) (hpos : \u2200 j, 0 < \u03b3 s\u2080 j) (k : Fin 8) (c P H : \u211d)\n    (hc : 0 < c) (hP : 1 \u2264 P) (hH : 2 \u2264 H)\n    (hlow : \u2200 j, j \u2260 k \u2192 c \u2264 |\u03b3 s\u2080 j - \u03b3 s\u2080 k|) (hhigh : \u2200 j, j \u2260 k \u2192 |\u03b3 s\u2080 j - \u03b3 s\u2080 k| \u2264 P * c)\n    (hL : LDC P H (pOf (\u03b3 s\u2080) k c)) :\n    \u2203 e : \u211d, 0 < e \u2227 \u2200 s \u2208 Set.Icc (0 : \u211d) 1, |s - s\u2080| < e \u2192 s \u2208 PathLaws.isoSet \u03b3 k",
+          "body_sha256": "4afe4a0896b11d517367bc61eff1a72d8a62039aa129cfc6e5ab9560b66989f9",
+          "source_excerpt": "theorem isoSet_nbhd_of_ldc (\u03b3 : \u211d \u2192 Fin 8 \u2192 \u211d) (h\u03b3 : ContinuousOn \u03b3 (Set.Icc 0 1)) {s\u2080 : \u211d} (hs\u2080 : s\u2080 \u2208 Set.Icc (0 : \u211d) 1)\n    (hv : StrictMono (\u03b3 s\u2080)) (hpos : \u2200 j, 0 < \u03b3 s\u2080 j) (k : Fin 8) (c P H : \u211d)\n    (hc : 0 < c) (hP : 1 \u2264 P) (hH : 2 \u2264 H)\n    (hlow : \u2200 j, j \u2260 k \u2192 c \u2264 |\u03b3 s\u2080 j - \u03b3 s\u2080 k|) (hhigh : \u2200 j, j \u2260 k \u2192 |\u03b3 s\u2080 j - \u03b3 s\u2080 k| \u2264 P * c)\n    (hL : LDC P H (pOf (\u03b3 s\u2080) k c)) :\n    \u2203 e : \u211d, 0 < e \u2227 \u2200 s \u2208 Set.Icc (0 : \u211d) 1, |s - s\u2080| < e \u2192 s \u2208 PathLaws.isoSet \u03b3 k := by\n  obtain \u27e8\u03b7, h\u03b7, hlaw\u27e9 := landing_arrangement_ldc (\u03b3 s\u2080) hv hpos k c P H hc hP hH hlow hhigh hL\n  have hcont : ContinuousWithinAt \u03b3 (Set.Icc 0 1) s\u2080 := h\u03b3 s\u2080 hs\u2080\n  have hnear : \u2200\u1da0 s in nhdsWithin s\u2080 (Set.Icc (0 : \u211d) 1), \u2200 j, |\u03b3 s j - \u03b3 s\u2080 j| \u2264 \u03b7 := by\n    have h1 : \u2200 j, ContinuousWithinAt (fun s => \u03b3 s j) (Set.Icc 0 1) s\u2080 := fun j =>\n      (continuousWithinAt_pi.mp hcont) j\n    have h2 : \u2200 j, \u2200\u1da0 s in nhdsWithin s\u2080 (Set.Icc (0 : \u211d) 1), |\u03b3 s j - \u03b3 s\u2080 j| \u2264 \u03b7 := by\n      intro j\n      have := (h1 j).tendsto\n      have hb : Metric.closedBall (\u03b3 s\u2080 j) \u03b7 \u2208 nhds (\u03b3 s\u2080 j) := Metric.closedBall_mem_nhds _ h\u03b7\n      filter_upwards [this hb] with s hs\n      simpa [Metric.mem_closedBall, Real.dist_eq] using hs\n    exact (Filter.eventually_all.2 h2)\n  rw [Filter.Eventually, mem_nhdsWithin] at hnear\n  obtain \u27e8U, hU, hsU, hUsub\u27e9 := hnear\n  obtain \u27e8e, he, hball\u27e9 := Metric.isOpen_iff.1 hU s\u2080 hsU\n  refine \u27e8e, he, fun s hs hse => ?_\u27e9\n  have hsmem : s \u2208 U := hball (by simpa [Metric.mem_ball, Real.dist_eq] using hse)\n  have hnear' : \u2200 j, |\u03b3 s j - \u03b3 s\u2080 j| \u2264 \u03b7 := hUsub \u27e8hsmem, hs\u27e9\n  obtain \u27e8_, _, a, haA, hleast\u27e9 := hlaw (\u03b3 s) hnear'\n  exact \u27e8hs, _, hleast.1.1, hleast.1.2\u27e9\n\n#print axioms isoSet_nbhd_of_ldc\n\nend Fresh.LandingPath\n"
+        }
+      ],
+      "requested_names_not_found": [],
+      "root_replay_record": {}
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/EndLanding.lean",
+      "sha256": "40c7b5edb38885017e55586011f4671ed9dabc165245bedae58949c6ed6954db",
+      "bytes": 16915,
+      "matches_lean_census": true,
+      "source_variable_include_lines": [
+        {
+          "line": 27,
+          "code": "section arr"
+        },
+        {
+          "line": 28,
+          "code": "variable (v : Fin 8 \u2192 \u211d) (\u03b7 : \u211d) (h\u03b7 : \u03b7 \u2264 1 / 8960) (hv : \u2200 i : Fin 8, |v i - (((i : \u2115) : \u211d) + 1)| \u2264 \u03b7)"
+        },
+        {
+          "line": 29,
+          "code": "include h\u03b7 hv"
+        },
+        {
+          "line": 166,
+          "code": "section arr2"
+        },
+        {
+          "line": 167,
+          "code": "variable (v : Fin 8 \u2192 \u211d) (\u03b7 : \u211d) (h\u03b7 : \u03b7 \u2264 1 / 8960) (hv : \u2200 i : Fin 8, |v i - (((i : \u2115) : \u211d) + 1)| \u2264 \u03b7)"
+        },
+        {
+          "line": 168,
+          "code": "include h\u03b7 hv"
+        }
+      ],
+      "lexer_errors": [],
+      "declarations": [
+        {
+          "name": "end0_first_lonely",
+          "line": 245,
+          "statement": "theorem end0_first_lonely (c\u2080 : Fin 4) (h\u2080 : Alive (mxE v) (mnE v) c\u2080)\n    (hbefore : \u2200 c, c < c\u2080 \u2192 \u00ac Alive (mxE v) (mnE v) c) :\n    IsolatedAt v 0 (mxE v c\u2080) \u2227 \u2200 t : \u211d, 0 < t \u2192 t \u2264 1 \u2192 IsolatedAt v 0 t \u2192 mxE v c\u2080 \u2264 t",
+          "body_sha256": "437619dd82b0c9e3069acf278fbe368353c79960d12ea113ecf8e4f38e6250b1",
+          "source_excerpt": "theorem end0_first_lonely (c\u2080 : Fin 4) (h\u2080 : Alive (mxE v) (mnE v) c\u2080)\n    (hbefore : \u2200 c, c < c\u2080 \u2192 \u00ac Alive (mxE v) (mnE v) c) :\n    IsolatedAt v 0 (mxE v c\u2080) \u2227 \u2200 t : \u211d, 0 < t \u2192 t \u2264 1 \u2192 IsolatedAt v 0 t \u2192 mxE v c\u2080 \u2264 t := by\n  have := landing_rule (fun t => 0 < t \u2227 t \u2264 1 \u2227 IsolatedAt v 0 t) winA winB (mxE v) (mnE v) hsep_end\n    (fun c t h1 h2 => hwin_end v \u03b7 h\u03b7 hv c t h1 h2) (fun t h => hcov_end v \u03b7 h\u03b7 hv t h)\n    (fun c _ => hmxw_end v \u03b7 h\u03b7 hv c) c\u2080 h\u2080 hbefore\n  obtain \u27e8\u27e8_, _, h\u27e9, h2\u27e9 := this\n  exact \u27e8h, fun t a b c => h2 t \u27e8a, b, c\u27e9\u27e9\n\n/-- At least one of windows `c = 0` (point `1/8`) and `c = 3` (point `7/8`) is alive: the pair law in these terms. -/\n"
+        },
+        {
+          "name": "alive_or",
+          "line": 255,
+          "statement": "theorem alive_or (hu : True) : Alive (mxE v) (mnE v) 0 \u2228 Alive (mxE v) (mnE v) 3",
+          "body_sha256": "9b3a091056c90b59d575025aec1e5c2a2fbd329c829dff348514923b75ae1745",
+          "source_excerpt": "theorem alive_or (hu : True) : Alive (mxE v) (mnE v) 0 \u2228 Alive (mxE v) (mnE v) 3 := by\n  have d1 : |(v 1 - v 0) - 1| \u2264 1 / 4480 := by simpa using dev_read v \u03b7 h\u03b7 hv 1\n  have d7 : |(v 7 - v 0) - 7| \u2264 1 / 4480 := by simpa using dev_read v \u03b7 h\u03b7 hv 7\n  have u1 := abs_le.mp d1\n  have u7 := abs_le.mp d7\n  have p1 : 0 < v 1 - v 0 := by linarith\n  have p7 : 0 < v 7 - v 0 := by linarith\n  unfold Alive\n  rw [mxE_0, mnE_0, mxE_3, mnE_3]\n  rcases le_total (v 7 - v 0) (7 * (v 1 - v 0)) with h | h\n  \u00b7 left\n    rw [div_le_div_iff\u2080 (by positivity) (by positivity)]\n    nlinarith\n  \u00b7 right\n    rw [div_le_div_iff\u2080 (by positivity) (by positivity)]\n    nlinarith\n\n/-- **The end runner has a first isolation in `(0, 1]`, as a least element.** -/\n"
+        },
+        {
+          "name": "end0_exists_first_lonely",
+          "line": 273,
+          "statement": "theorem end0_exists_first_lonely : \u2203 T : \u211d, IsLeast {t : \u211d | 0 < t \u2227 t \u2264 1 \u2227 IsolatedAt v 0 t} T",
+          "body_sha256": "13005ba1a989ab2b526d14798f56fffffd6b1a51f1bb0a49df1cf1eeb04cc8b5",
+          "source_excerpt": "theorem end0_exists_first_lonely : \u2203 T : \u211d, IsLeast {t : \u211d | 0 < t \u2227 t \u2264 1 \u2227 IsolatedAt v 0 t} T := by\n  have hex : \u2203 c : Fin 4, Alive (mxE v) (mnE v) c := by\n    rcases alive_or v \u03b7 h\u03b7 hv trivial with h | h\n    \u00b7 exact \u27e80, h\u27e9\n    \u00b7 exact \u27e83, h\u27e9\n  obtain \u27e8c\u2080, hc\u2080, hmin\u27e9 := (wellFounded_lt (\u03b1 := Fin 4)).has_min {c | Alive (mxE v) (mnE v) c} hex\n  obtain \u27e8hl, hlow\u27e9 := end0_first_lonely v \u03b7 h\u03b7 hv c\u2080 hc\u2080 (fun c hc ha => hmin c ha hc)\n  obtain \u27e8hA, hB\u27e9 := hmxw_end v \u03b7 h\u03b7 hv c\u2080\n  obtain \u27e8a0, a1, a2, a3\u27e9 := winA_val\n  obtain \u27e8b0, b1, b2, b3\u27e9 := winB_val\n  have hpos : 0 < mxE v c\u2080 \u2227 mxE v c\u2080 \u2264 1 := by\n    rcases fin4_cases c\u2080 with rfl | rfl | rfl | rfl\n    \u00b7 rw [a0] at hA; rw [b0] at hB; constructor <;> linarith\n    \u00b7 rw [a1] at hA; rw [b1] at hB; constructor <;> linarith\n    \u00b7 rw [a2] at hA; rw [b2] at hB; constructor <;> linarith\n    \u00b7 rw [a3] at hA; rw [b3] at hB; constructor <;> linarith\n  exact \u27e8mxE v c\u2080, \u27e8hpos.1, hpos.2, hl\u27e9, fun t ht => hlow t ht.1 ht.2.1 ht.2.2\u27e9\n\nend arr2\n\n#print axioms Fresh.EndLanding.end0_exists_first_lonely\n#print axioms Fresh.EndLanding.zone_kill\n#print axioms Fresh.EndLanding.hcov_end\n#print axioms Fresh.EndLanding.hwin_end\n#print axioms Fresh.EndLanding.hmxw_end\n#print axioms Fresh.EndLanding.end0_first_lonely\n\nend Fresh.EndLanding\n"
+        }
+      ],
+      "requested_names_not_found": [],
+      "root_replay_record": {}
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/obligation_audit_2026_11_11/BandCertSemantics.lean",
+      "sha256": "85dbae67005f0f6ac315c6c9663d84bb29444eb061614d7ee8e07b77a141647f",
+      "bytes": 870,
+      "matches_lean_census": null,
+      "source_variable_include_lines": [],
+      "lexer_errors": [],
+      "declarations": [
+        {
+          "name": "bandCertData_iff_clear",
+          "line": 8,
+          "statement": "theorem bandCertData_iff_clear :\n    BandCertData \u2194 \u2200 g : Fin 7 \u2192 \u211d, BandRange g \u2192 BandClearPoint g",
+          "body_sha256": "e0195276fa7b4290561044f8f5d0a7cb7610582b2bcc045b5d42e6c114bdf8a0",
+          "source_excerpt": "theorem bandCertData_iff_clear :\n    BandCertData \u2194 \u2200 g : Fin 7 \u2192 \u211d, BandRange g \u2192 BandClearPoint g := by\n  constructor\n  \u00b7 intro h g hrange\n    exact clearPoint_of_bandCert (h g hrange)\n  \u00b7 intro h g hrange\n    obtain \u27e8s, hs1, hs15, hw, hc\u27e9 := h g hrange\n    have hgap := fun i => (clearAt_R_iff (g i) s).mp (hc i)\n    rcases hw with hs7 | hs9\n    \u00b7 choose j hj using hgap\n      refine Or.inl \u27e8\u27e8g, g, s, j, hs1, hs7, fun _ => le_rfl, ?_\u27e9,\n        fun _ => \u27e8le_rfl, le_rfl\u27e9\u27e9\n      intro i\n      simpa only [mul_comm] using (hj i : _ \u2227 _)\n    \u00b7 exact Or.inr (Or.inr (Or.inr (Or.inr \u27e8s, hs9, hs15, hgap\u27e9)))\n\n#print axioms bandCertData_iff_clear\n\nend Fresh.ObligationAudit\n"
+        }
+      ],
+      "requested_names_not_found": [],
+      "root_replay_record": {}
+    }
+  ]
+}

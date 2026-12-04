@@ -1,0 +1,7 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529StartV1.lean:40:15: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'N8Review.Parent2529Start.start_clear_except' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Parent2529Start.start_move_to_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Parent2529Start.start_step_to_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Parent2529Start.start_step_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

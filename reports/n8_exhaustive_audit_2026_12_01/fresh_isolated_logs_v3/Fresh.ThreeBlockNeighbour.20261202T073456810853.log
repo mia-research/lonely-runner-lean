@@ -1,0 +1,56 @@
+Fresh/ThreeBlockNeighbour.lean:32:65: warning: This simp argument is unused:
+  hR
+
+Hint: Omit it from the simp argument list.
+  simp [phase, ̲wholeLap, ̲speeds, ̲Fin.val_succ, ̲Fin.val_castSucc, ̲hL, ̲hR,̵h̵R̵q, ̲hA, ̲hq0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/ThreeBlockNeighbour.lean:32:68: warning: This simp argument is unused:
+  hRq
+
+Hint: Omit it from the simp argument list.
+  simp [phase, ̲wholeLap, ̲speeds, ̲Fin.val_succ, ̲Fin.val_castSucc, ̲hL, ̲hR, ̲hR̵q̵,̵h̵A, ̲hq0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/ThreeBlockNeighbour.lean:41:71: warning: This simp argument is unused:
+  hR
+
+Hint: Omit it from the simp argument list.
+  simp [phase, ̲wholeLap, ̲speeds, ̲Fin.val_succ, ̲Fin.val_castSucc, ̲hL, ̲hLq, ̲hR,̵h̵R̵q, ̲hA, ̲hB, ̲hqne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/ThreeBlockNeighbour.lean:41:74: warning: This simp argument is unused:
+  hRq
+
+Hint: Omit it from the simp argument list.
+  simp [̵p̵h̵a̵s̵e̵,̵w̵h̵o̵l̵e̵L̵a̵p̵,̵s̵p̵e̵e̵d̵s̵,̵F̵i̵n̵.̵v̵a̵l̵_̵s̵u̵c̵c̵,̵F̵i̵n̵.̵v̵a̵l̵_̵c̵a̵s̵t̵S̵u̵c̵c̵,̵h̵L̵,̵h̵L̵q̵,̵h̵R̵,̵h̵R̵q̵,̵h̵A̵,̵h̵B̵,̵h̵q̵n̵e̵]̵[̲p̲h̲a̲s̲e̲,̲ ̲w̲h̲o̲l̲e̲L̲a̲p̲,̲ ̲s̲p̲e̲e̲d̲s̲,̲ ̲F̲i̲n̲.̲v̲a̲l̲_̲s̲u̲c̲c̲,̲ ̲F̲i̲n̲.̲v̲a̲l̲_̲c̲a̲s̲t̲S̲u̲c̲c̲,̲ ̲h̲L̲,̲ ̲h̲L̲q̲,̲ ̲h̲R̲,̲ ̲h̲A̲,̲ ̲h̲B̲,̲ ̲h̲q̲n̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/ThreeBlockNeighbour.lean:41:78: warning: This simp argument is unused:
+  hA
+
+Hint: Omit it from the simp argument list.
+  simp [phase, ̲wholeLap, ̲speeds, ̲Fin.val_succ, ̲Fin.val_castSucc, ̲hL, ̲hLq, ̲hR, ̲hRq, ̲hA̵,̵h̵B, ̲hqne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/ThreeBlockNeighbour.lean:33:4: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNeighbour.lean:42:6: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNeighbour.lean:47:8: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNeighbour.lean:53:10: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNeighbour.lean:58:10: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.ThreeBlockNeighbour.adjacent_phase_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.ThreeBlockNeighbour.phase_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.ThreeBlockNeighbour.internal_at_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.ThreeBlockNeighbour.threeBlockInternal_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.ThreeBlockNeighbour.all_subjects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.ThreeBlockNeighbour.threeBlockNeighbour_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]

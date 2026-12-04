@@ -1,0 +1,3 @@
+'Fresh.APPhaseOpening.packet_phase_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.APPhaseOpening.ap_packet_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.APPhaseOpening.phase_opening' depends on axioms: [propext, Classical.choice, Quot.sound]

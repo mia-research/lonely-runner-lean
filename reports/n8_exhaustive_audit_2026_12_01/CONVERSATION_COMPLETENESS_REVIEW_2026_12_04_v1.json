@@ -1,0 +1,355 @@
+{
+  "created_at_utc": "2026-12-04T00:11:14.768102+00:00",
+  "review_scope": "Complete available user/assistant message history plus targeted document reconciliation; excludes private reasoning and fresh proof replay",
+  "pagination": {
+    "turnPages": 5,
+    "turns": 46,
+    "olderItemPages": 38,
+    "allTurnAndItemCursorsExhausted": true,
+    "userMessages": 45,
+    "assistantMessages": 281
+  },
+  "owner_request_trace": [
+    {
+      "number": 1,
+      "message_id": "01a23023-f211-7d70-8307-65d1e96590fa",
+      "turn_id": "01a23023-ec71-7711-b278-24a3efa923ae",
+      "request": "Lots of work has been done on the n=8 proof attempt.  Please update yourself on how the skeleton of proof is going, read the latest handoff/over descriptions so you understand the cascade, framework, what is owed, what gaps we have etc etc\n",
+      "disposition": "Proof skeleton and latest accepted/pending frontier: v13 main body; original catalogue restored in review addition5."
+    },
+    {
+      "number": 2,
+      "message_id": "01a23028-c159-7931-aa0f-35d4100acaaf",
+      "turn_id": "01a23028-c0e9-7d80-ad6c-f7e3026a6f8d",
+      "request": "\n# Files pasted by the user:\n\n## \"n=8 Framework: Ok I want to try and collate my ideas about proving n=8 through \u2026\": /Users/trentpalelei/.codex/attachments/5069d3e5-697c-4661-b801-d6b15f1b5313/Pasted text.txt\n\n## My request:\nHere is an older document to help orientate:\n\n\n",
+      "disposition": "Older framework retained as anchor; attachment copy and controlling rules retained."
+    },
+    {
+      "number": 3,
+      "message_id": "01a2302b-4902-7963-9a57-1d9aa4b1c8e8",
+      "turn_id": "01a2302b-48b7-77d1-8661-ae212ac27f13",
+      "request": "Global isolation is displaced by varying the speed but can be located with the cascade.  The cascade has never not instantly shown where the isolation is moved to.  So if we can explain what forces the global isolation to individual location we have a proof \n",
+      "disposition": "Forced global-to-individual displacement is the governing objective, not generic existence by another template."
+    },
+    {
+      "number": 4,
+      "message_id": "01a2302d-dbfa-7c63-815f-3b5d3230b3d1",
+      "turn_id": "01a2302d-dba8-74c3-8f28-b732b4e85ba9",
+      "request": "OK great, now take a look at planning the next phase of either research and experiments or lean work to formalise portions and create a plan that the next weeks sessions can work towards\n",
+      "disposition": "Original weekly plans were superseded and explicitly suspended; no scheduled plan is reactivated."
+    },
+    {
+      "number": 5,
+      "message_id": "01a2302f-e565-7ee2-8575-e9294e0122c2",
+      "turn_id": "01a2302d-dba8-74c3-8f28-b732b4e85ba9",
+      "request": "AP/Grid proves existence of isolation, cascade types needs to prove a reduction of arbitrary arrangements to a finite set and then we show the displacement.\n",
+      "disposition": "AP/grid \u2192 mechanism reduction \u2192 forced displacement; G1/G2 both retained."
+    },
+    {
+      "number": 6,
+      "message_id": "01a23035-c122-7fb1-85eb-619a4c41583a",
+      "turn_id": "01a23035-c0c4-76c3-8f4d-cc332a7c5220",
+      "request": "\"The reduction must account for every admissible arrangement and its continuous parameters. Then each type needs a displacement rule valid throughout its domain.\"\nI agree, but we have already done a lot of work on that.  Once you realise that the conjecture itself restricts some arrangement already with speeds being positive and different.  We have a logical reduction because each speed is bound by its neighbours, it can't go faster or slower without becoming that runner and simply being a restatement of another set.  AP is scale invariant and grid in infinite this further reduces what can be an arrangement.  Finally we ahve dmin and dmax with take care of transitions speed. &#x20;\nPlease dig deep to understand what we have already done in this area\n",
+      "disposition": "Precise paid ordering, neighbour/end, scale/grid and d_min/d_max reductions restored by addition2."
+    },
+    {
+      "number": 7,
+      "message_id": "01a2303c-0eb3-7320-8920-294441c664f2",
+      "turn_id": "01a2303c-0e69-7272-b96a-45b9ec94aa24",
+      "request": "Hmmmm the lack of what you understood makes me think instead of moving forward with the plan, we need a retrospective of the work.  Not just a review of the titles but actually make sure we aren't starting to re do work that has already been don\n",
+      "disposition": "Substantive retrospective reuse/recovery map restored; title-only review rejected."
+    },
+    {
+      "number": 8,
+      "message_id": "01a2304a-6698-7ac3-9750-a591397afbdf",
+      "turn_id": "01a2304a-6645-75d0-aace-0b4575fad755",
+      "request": "\"It does **not** claim an exhaustive audit of every generated certificate or that the universal proof is closed.\"\nMaybe we should conduct an exhaustive audit?\n",
+      "disposition": "Exhaustive audit is still incomplete; four audit questions and last stop restored in addition6."
+    },
+    {
+      "number": 9,
+      "message_id": "01a2304f-808f-79c2-a259-61e3bb08ce2e",
+      "turn_id": "01a2304a-6645-75d0-aace-0b4575fad755",
+      "request": "\"The current Fresh source tree alone is about 2.8 GB, with over 21,000 files. I\u2019m separating four audit questions: source integrity, proof assumptions and dependencies, certificate coverage, and whether the assembled statements prove the intended claim.\"\nThere is one large file in the tree causing most of that size but trhat is a lot of files so perhaps you need a plan with subagents, as I have just seen you compact and this is where you normally see some drift... \n",
+      "disposition": "Durable role/ledger separation retained; file-size/census facts live in AUDIT_CONTROL/CHECKPOINT, not a proof gap."
+    },
+    {
+      "number": 10,
+      "message_id": "01a23057-bd85-7ad2-bc78-900cfb2d7ca7",
+      "turn_id": "01a23057-bd62-7220-aabb-a84b63ded210",
+      "request": "Let start the plan then\n",
+      "disposition": "Audit execution occurred; Batch1\u201313 evidence preserved; no unfinished replay silently called complete."
+    },
+    {
+      "number": 11,
+      "message_id": "01a23097-6537-72b0-92bb-cafbd5081829",
+      "turn_id": "01a23097-64d5-7650-b4af-91a5877a1562",
+      "request": "Good work lets continue with the next batch of audit\n",
+      "disposition": "Batch2 source/domain/replay findings retained through evidence pointers and addition6."
+    },
+    {
+      "number": 12,
+      "message_id": "01a230ae-d29c-7b13-907f-faa32fcec6a8",
+      "turn_id": "01a230ae-d255-7e62-a7bf-b625c424cef6",
+      "request": "Ok good, lets continue on with the next batch\n",
+      "disposition": "Batch3 checker/port findings retained through evidence pointers and addition6."
+    },
+    {
+      "number": 13,
+      "message_id": "01a230c5-f473-7c51-8c1b-cbc06863bb25",
+      "turn_id": "01a230c5-f445-7531-a24a-060d0e63f80d",
+      "request": "I won't pre-empt the audit outcome but this makes me think maybe we need an integration phase after the audit.  It seems like we've done our best to avoid drift but with so many files we might have lost sight of what we had actually achieved while focusing too much on what we hadn't.  I don't expect we have a full proof, but I suspect we might have less gaps than we keep thinking.\n\nLets keep the batches going\n",
+      "disposition": "Integration and credit for already paid work is a standing requirement; v4 and Common checkpoints implement it."
+    },
+    {
+      "number": 14,
+      "message_id": "01a230e2-3b47-7ba3-a89d-5ae1865d289c",
+      "turn_id": "01a230e2-3b1f-7132-8da7-e2bd3c62a63c",
+      "request": "Lets continue the audit\n",
+      "disposition": "Continued audit recorded; source replay distinct from theorem-premise reconciliation."
+    },
+    {
+      "number": 15,
+      "message_id": "01a23100-1bb7-7273-a98f-28a52d029d66",
+      "turn_id": "01a23100-1b7a-7761-9423-7bb1cfb6dbde",
+      "request": "Ok next couple of batches\n",
+      "disposition": "Caps and historical helpers recovered/accounted for; findings preserved at exact scope."
+    },
+    {
+      "number": 16,
+      "message_id": "01a23121-0b25-7600-92c8-ca2a02dc1efb",
+      "turn_id": "01a23121-0ace-7530-988a-4afc1c532ade",
+      "request": "Any chance of setting the rest of audit batches to lower or local models?\n",
+      "disposition": "Cheaper/local worker policy retained in MODEL_ROUTING; no unrequested model startup now."
+    },
+    {
+      "number": 17,
+      "message_id": "01a23127-9b91-7190-ab13-aebfd311e6e8",
+      "turn_id": "01a23127-9b65-7341-90fc-e336e04fc83b",
+      "request": "ok then out source that and lets get to the meat and potatoes of this.  Bascially the initial audit revealed we had been chasing shadows a bit, trying to reprove parts of our proof we had already done.  But where are we and what actually needs to be done.  We'ver prooved 3-7 two different ways, we've had a skeleton of a proof for a fair while, what actually remains outstanding.  Not just what a suface look says to be helpful but actualy remains so we can focus on it\n",
+      "disposition": "Actual consumer-scoped remaining work retained; exact lower-order qualification and fast-ladder correction restored."
+    },
+    {
+      "number": 18,
+      "message_id": "01a2334c-235a-7a31-8256-5fb27b40c98e",
+      "turn_id": "01a2334c-2270-7ad3-bc7d-8fe94ae5de6f",
+      "request": "\n# Files pasted by the user:\n\n## \"n=8 Framework: Ok I want to try and collate my ideas about proving n=8 through \u2026\": /Users/trentpalelei/.codex/attachments/a622fcd6-520a-49b4-a992-7d115bcebc49/Pasted text.txt\n\n## My request:\nThis actual remaining work looks good, can you please review it again with the old document and double check there is no drift\n",
+      "disposition": "V2-to-V3 framework drift correction retained; one formal route is not the governing programme."
+    },
+    {
+      "number": 19,
+      "message_id": "01a23420-0321-7a33-a715-6eee4bbc4d66",
+      "turn_id": "01a23420-00f3-7f13-814e-67c15688b9e4",
+      "request": "Do you have tasks still running in the background, and how are they?\n",
+      "disposition": "Historical assigned vs other-session worker status distinguished; present external pipelines unconfirmed."
+    },
+    {
+      "number": 20,
+      "message_id": "01a234c3-aac6-77c1-93d5-abc4ac562d7a",
+      "turn_id": "01a234c3-aa69-76c2-94ec-2ab8e4d1f4c5",
+      "request": "Any update?\n",
+      "disposition": "Audit progress is historical; current acceptance status and terminal records govern."
+    },
+    {
+      "number": 21,
+      "message_id": "01a23596-a63a-7741-81ba-5455fcfc8be4",
+      "turn_id": "01a23596-a5c9-7353-927d-27b8cb88774a",
+      "request": "And now?\n",
+      "disposition": "Different N and EN timeout/retry dependencies now explicitly distinguished."
+    },
+    {
+      "number": 22,
+      "message_id": "01a23599-f4f7-75e1-985f-49ff43b932a0",
+      "turn_id": "01a23599-f49c-7fd2-a52a-2537cf2c43f6",
+      "request": "Ok we've had token reset, lets spin up some subagents to work on the remaining work we identified\n",
+      "disposition": "Delegated work produced scoped native results; audit stopped at Batch13 and is not silently restarted."
+    },
+    {
+      "number": 23,
+      "message_id": "01a235b1-fb93-7051-829a-52db75393820",
+      "turn_id": "01a235b1-fa7a-7160-96d3-e82f92bf62af",
+      "request": "We had a compaction, please review the cascade, the framework and read all 3 actual remaining work v1-3\n",
+      "disposition": "ARW v1\u20133 progression explained explicitly; v4/current overlays govern accepted progress."
+    },
+    {
+      "number": 24,
+      "message_id": "01a235ba-4c4b-7f11-9621-dc165399a844",
+      "turn_id": "01a235ba-4c04-7532-b4fe-0770fa1e31ca",
+      "request": "Great.  Pick the \"hardest\" or most valuable steps, set up some subagents to work on it and then review their work\n",
+      "disposition": "High-value native mechanisms plus independent review retained; no worker drafts upgraded on delivery alone."
+    },
+    {
+      "number": 25,
+      "message_id": "01a235ca-5174-7451-abd4-58a80abe57b7",
+      "turn_id": "01a235ca-5145-7412-b26f-5e7a7ae53a39",
+      "request": "Continue on with the biggest ROI\n",
+      "disposition": "h1/parent consumer joins integrated and remain paid."
+    },
+    {
+      "number": 26,
+      "message_id": "01a23619-67bf-7e12-8db7-6ea0e56a8a15",
+      "turn_id": "01a23619-6779-7070-afbc-4cda2d3493b3",
+      "request": "Excellent, lets work on the next two biggest item identified in our remaining work\n",
+      "disposition": "First-two actual tail moves and full fixed-domain reconciliation integrated and remain paid."
+    },
+    {
+      "number": 27,
+      "message_id": "01a23638-040b-7da2-9958-e681f11ddcae",
+      "turn_id": "01a23638-03d2-7b70-ab5d-f221c9a0205e",
+      "request": "OK yes it looks like we need to integrate these advancements before we continue on working on the remaining work\n",
+      "disposition": "ARW v4 integration and immutable earlier versions retained."
+    },
+    {
+      "number": 28,
+      "message_id": "01a2363f-2db6-7390-9fd6-b3723ca66545",
+      "turn_id": "01a2363f-2d7e-7c90-be69-bc4542dfe932",
+      "request": "Ok great, lets work on the biggest something that will progress the work (even if it is a guess)\n",
+      "disposition": "Third-handover/repeated-first result integrated; new-reader continuation remains the substantive frontier."
+    },
+    {
+      "number": 29,
+      "message_id": "01a2364f-0bd3-7241-942d-fc61294ea29b",
+      "turn_id": "01a2364f-0b90-7582-9a25-d249d74e175c",
+      "request": "The next concrete barrier is the newly involved reader: explaining its interaction with the cleared pair and remaining outsiders.\nShould we look at that or something else on the remaining work list.  Go with your gut about what is first but do both\n",
+      "disposition": "Both strands retained: actual reader interaction and residual-domain mechanism matching."
+    },
+    {
+      "number": 30,
+      "message_id": "01a2366e-4554-72c0-8a37-57ec5620e7e1",
+      "turn_id": "01a2366e-4521-7571-9871-a45f57d456e4",
+      "request": "Ok what is next?  And do 2 of them via subagents so you don't compact as early\n",
+      "disposition": "Parallel-tail/domain results retained; unknown exceptions are not checked-off items."
+    },
+    {
+      "number": 31,
+      "message_id": "01a23869-2979-79b2-a081-29dd4bcc6c66",
+      "turn_id": "01a23869-28ea-74f0-8c4b-5646c876eefc",
+      "request": "Ok on to the next target\n",
+      "disposition": "c-clear-at-E continuation integrated; later still-open interactions kept explicit."
+    },
+    {
+      "number": 32,
+      "message_id": "01a23878-0fe5-7832-b4a4-8065cfa041a6",
+      "turn_id": "01a23869-28ea-74f0-8c4b-5646c876eefc",
+      "request": "Claude has had its tokens renewed too.  Can you please delegate it some work from the remaining work list.  You'll need to keep an eye on it as it like pause and get approval a lot. \n",
+      "disposition": "Claude task scope, monitoring, no routine approval pauses, root serial compilation preserved."
+    },
+    {
+      "number": 33,
+      "message_id": "01a23a51-5b34-75a3-8f8d-e65937548901",
+      "turn_id": "01a23a51-5a67-79e3-ae1b-09ddb3a056a2",
+      "request": "Great, lets stay focused on working through the Actual Remaining Work list we have, please provide claude another.  If you feel what is not understood means we have not checked off that item on our list please give it to a sub agent.  Please also give another subagent something on the list to work on\n",
+      "disposition": "Individual refill and independent review governed named ARW items while active; now disabled by wind-down."
+    },
+    {
+      "number": 34,
+      "message_id": "01a23aab-72de-7743-b04e-d5f899b4a783",
+      "turn_id": "01a23aab-7269-75c1-a933-1e0151e4b6ba",
+      "request": "how are we going?\n",
+      "disposition": "Reports separated delivery, successful checks and final integration; historical statuses superseded explicitly."
+    },
+    {
+      "number": 35,
+      "message_id": "01a23ad9-62bc-78e1-bcb7-0ef6cb0a504c",
+      "turn_id": "01a23ad9-626e-79c1-9581-b36ed8ed1062",
+      "request": "Can you please set up an dynamic workflow for this?\n",
+      "disposition": "Dynamic lifecycle and durable ledger documented, with its original lack of automatic wakeups acknowledged."
+    },
+    {
+      "number": 36,
+      "message_id": "01a23ad9-eedd-7fe1-a740-cfcedd6519b5",
+      "turn_id": "01a23ad9-626e-79c1-9581-b36ed8ed1062",
+      "request": "<send_user_message_question_reply>\n[{\"questionItemId\":\"[\\\"request_user_input_async\\\",\\\"call_1a118c7311824f83b51e63e0e0174e3c\\\",0]\",\"question\":\"Should this workflow run while we\u2019re actively working in this chat, or also start work automatically on a schedule? I\u2019ll set up the active-chat workflow now.\",\"answer\":\"Active chat\"}]\n</send_user_message_question_reply>\n",
+      "disposition": "Active chat preference preserved; no scheduled automation created."
+    },
+    {
+      "number": 37,
+      "message_id": "01a23bdc-727e-7661-a8c4-8a9b5335b4c2",
+      "turn_id": "01a23bdc-723d-7d20-a193-47d62d65ef9b",
+      "request": "How is it going?\n",
+      "disposition": "Status prompt exposed waiting coordinator; not retroactively described as autonomous."
+    },
+    {
+      "number": 38,
+      "message_id": "01a23bde-43ad-79f2-ac5c-d0b42abc0426",
+      "turn_id": "01a23bdc-723d-7d20-a193-47d62d65ef9b",
+      "request": "Did my prompt asking \"how is it going?\" move things or were they already underway and if not, what can we do to make sure things tick along automatically?\n",
+      "disposition": "Goal activation later supplied continuation; queue alone never claimed to be an OS scheduler."
+    },
+    {
+      "number": 39,
+      "message_id": "01a23be2-e133-7ae1-bbc4-8e5ef1c33acc",
+      "turn_id": "01a23be2-e0fa-7e83-8cbf-c562af906e4c",
+      "request": "Maybe it should be keep advancing the n=8 actual remaining work list towards a lean proof of n=8.... then the rest.  Also I am worried about drift away from the cascade and framework... I would hate to come back in 8 hours and its trying to use density or coverage that doesn't naturally arise becasue we reverted to the training data while doing novel mathematics\n",
+      "disposition": "Mandatory native-cascade drift gate preserved before assignment, after compaction and before acceptance."
+    },
+    {
+      "number": 40,
+      "message_id": "01a23be7-b557-7602-aed0-ee7698092615",
+      "turn_id": "01a23be7-b508-78d1-ad9d-8fd4b8d0bf9f",
+      "request": "Activate it the work flow, the continuous automation and lets get this going\n",
+      "disposition": "Explicit Goal activation historical; latest explicit wind-down pauses it."
+    },
+    {
+      "number": 41,
+      "message_id": "01a23dd8-451d-7691-b1fc-6dbaea45e911",
+      "turn_id": "01a23d9e-1e76-7ca1-9f1f-5b87df16bb5c",
+      "request": "zcode has just had its tokens refreshed.  Can you allocate it some work too?\n",
+      "disposition": "User-authorized ZCode task/results retained; no new assignment now."
+    },
+    {
+      "number": 42,
+      "message_id": "01a23df8-5d50-72c2-be2a-e6e111734a7c",
+      "turn_id": "01a23de4-f82a-7922-8df7-765e255ff09f",
+      "request": "Interesting results from zcode\n",
+      "disposition": "General f-selected reuse and actual composition integrated in Commons34/41."
+    },
+    {
+      "number": 43,
+      "message_id": "01a23e3a-2780-7981-b26b-86ee9d5d12db",
+      "turn_id": "01a23e33-2f90-7d42-9bda-7faf46718a38",
+      "request": "Zcode looks idle, could they be doing something?\n",
+      "disposition": "Idle detection/refill incident documented; terminal AnchorAfter draft remains uncompiled."
+    },
+    {
+      "number": 44,
+      "message_id": "01a23e52-4172-7090-a566-f716e8c6d54f",
+      "turn_id": "01a23e3e-40fb-76e1-a7fe-815b8ce2868e",
+      "request": "Ok we are getting reasonably close to our token limit in codex for the week.  Let things run if they ahve started but As things finish up, do not start new process.  Once everything has reported back we will want to document what we have done and how the workflow has been work as a comprehensive handover document for another session\n",
+      "disposition": "All assigned workers drained; no new research/check jobs; handover written; Goal paused."
+    },
+    {
+      "number": 45,
+      "message_id": "01a23e5f-868b-7bf2-9f71-5f4e951b0513",
+      "turn_id": "01a23e5f-8619-7bd3-b755-1fc70b327d2e",
+      "request": "Please now review this whole conversation from the begining and double check there isn't anything missing\n",
+      "disposition": "Full available user/assistant message history paginated and reviewed; v13 plus this trace/evidence saved."
+    }
+  ],
+  "new_handoff": "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt",
+  "goal_status": "paused",
+  "math_acceptance_changed": false,
+  "new_research_jobs_started": false,
+  "evidence_files": {
+    "reports/n8_exhaustive_audit_2026_12_01/CONVERSATION_REVIEW_MESSAGE_EVIDENCE_2026_12_04_v1.json": "d2ac3cccc7ceb6a0bc36da70afc8a99ebcc4454d355a373b9a2fd675a735b3fe",
+    "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v12.txt": "87fe0aa2cd1f959e39d49e07060099fa70928e27a2c3b7c9ec7f44ae3b538bac",
+    "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt": "e9b9fff47c79a681bd370908ec329f0306b7797521170a5d395c9ca718e92145",
+    "reports/n8_exhaustive_audit_2026_12_01/CONVERSATION_COMPLETENESS_REVIEW_2026_12_04_v1.txt": "0c13a5b6076b3313a326f3903ea36357082971648e8974c19f5874e9b3b158d4",
+    "docs/n8/RETROSPECTIVE_2026_12_01_v1.md": "9fa9f479d56f9671f8b5a73ec6ef35916ea727c9553153c9857c936d3ef3185c",
+    "docs/n8/SMALL_N_TERMINATION_STATUS_v6.md": "b81a1126658d22137195c4d2111807d01729177c1c5ccd926759accff89ed0e1",
+    "reports/n8_retrospective_2026_12_01/verification_summary.json": "a3df97c18da7ffffa844b6d81d90c72787a51efd8646eec6fbbc35e678f712a4",
+    "reports/n8_retrospective_2026_12_01/recovered_manifest.json": "87615b835e5b1e7a1fed987dccb499c36b752e2d59ade60ef81c930ad2b46735",
+    "reports/n8_exhaustive_audit_2026_12_01/ACTUAL_REMAINING_WORK_v1.md": "31921d7ffe408dfbe43ba1bc7468321d6ca07603eef462dfc22d62ece1226dd1",
+    "reports/n8_exhaustive_audit_2026_12_01/ACTUAL_REMAINING_WORK_v2.md": "ebdacb5df7d1a521f016fcfea6b0d4b8c8707c9a66d05a332e77da1fe449a121",
+    "reports/n8_exhaustive_audit_2026_12_01/ACTUAL_REMAINING_WORK_v3.md": "6e05bd7dd062f3e0e919f99b999c48ce5f74d9683fdb95a1454139f6342c7f61",
+    "reports/n8_exhaustive_audit_2026_12_01/ACTUAL_REMAINING_WORK_v4.md": "79ed68c39f2678f9681e0259f176f5349b135b2d60d4059d0cd10c800c792a15",
+    "reports/n8_exhaustive_audit_2026_12_01/BATCH13_RESULTS_v1.md": "e0da79777692835aa27054c34717beb912ec8defa5f05b48dcc4a636dff6d16c",
+    "reports/n8_exhaustive_audit_2026_12_01/small_n_bridge_reconciliation_v2.md": "35983e1532d72ebc299a4204cb2370ca45d6302b2ce84fef5770690e31756122",
+    "reports/n8_exhaustive_audit_2026_12_01/historical_cap49_gate_reconciliation_v1.md": "99593d05aba96f479609a0e21ab0954024dc44b3dcd9f3050b8e97de0fc7b8f1",
+    "reports/n8_exhaustive_audit_2026_12_01/MODEL_ROUTING_v1.md": "3a65f9b3eeeb508c86d69b9e4ffc3d5ea90ff0eedf365cf9110feea8e9956eb7",
+    "reports/n8_exhaustive_audit_2026_12_01/MODEL_ROUTING_v1.json": "fce377caf15e293204d06608d93e071c2c2f2fc485d1e61b0e5f21f29ba94aca",
+    "reports/n8_exhaustive_audit_2026_12_01/batch4_obligation_integration_evidence_v1.md": "dbe7c856015d393c55c5bbc27012226d69cc5bf2916abece059aeda82e6d8988",
+    "reports/n8_exhaustive_audit_2026_12_01/CHECKPOINT.md": "fe7362045f02508c1615f9921a2fdbfec3cf056faf323897eb664063c515e839",
+    "reports/n8_exhaustive_audit_2026_12_01/WINDDOWN_ARTIFACT_MANIFEST_2026_12_04_v1.json": "23fb6fd444020d274e951e0a40fc70afb5e2f24f8c3cc7f5c94c67caca40e809"
+  }
+}

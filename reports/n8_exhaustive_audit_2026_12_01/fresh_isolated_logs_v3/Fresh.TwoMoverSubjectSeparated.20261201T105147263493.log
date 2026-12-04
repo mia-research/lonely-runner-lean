@@ -1,0 +1,2 @@
+'Fresh.OneMover.subject_other_separated_isolation' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.subject_end_all_separated' depends on axioms: [propext, choice, Quot.sound]

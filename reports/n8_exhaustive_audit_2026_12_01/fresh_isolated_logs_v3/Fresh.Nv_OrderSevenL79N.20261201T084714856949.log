@@ -1,0 +1,46 @@
+Fresh/Nv_OrderSevenL79N.lean:45:5: warning: unused variable `hd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenL79N.lean:45:26: warning: unused variable `hd'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenL79N.lean:46:5: warning: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenL79N.lean:86:21: warning: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenL79N.lean:87:26: warning: unused variable `hd'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenL79N.lean:88:5: warning: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenL79N.lean:101:25: warning: This simp argument is unused:
+  pow_one
+
+Hint: Omit it from the simp argument list.
+  simp only [pow_succ,̵ ̵p̵o̵w̵_̵o̵n̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL79N.lean:179:5: warning: unused variable `hs1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenL79N.lean:179:43: warning: unused variable `hs2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenL79N.lean:181:36: warning: unused variable `hy'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenL79N.lean:322:5: warning: unused variable `hs1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenL79N.lean:322:43: warning: unused variable `hs2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenL79N.lean:324:36: warning: unused variable `hy'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenL79N.lean:732:8: warning: Try `simp at this` instead of `simpa using this`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`

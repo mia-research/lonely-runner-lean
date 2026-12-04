@@ -1,0 +1,16 @@
+Fresh/UniformStepFourArrangementAll.lean:17:36: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/UniformStepFourArrangementAll.lean:17:38: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/UniformStepFourArrangementAll.lean:21:43: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/UniformStepFourArrangementAll.lean:21:45: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.UniformStepFourArrangement.uniform_four_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.UniformStepFourArrangement.uniformFourArrangement_isolation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

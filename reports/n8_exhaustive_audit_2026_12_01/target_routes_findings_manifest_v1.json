@@ -1,0 +1,826 @@
+{
+  "scope": "25 current literal candidates and 26 lexical target/assembly historical candidates from all 558 historical-only blobs; source inspection only",
+  "current": [
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/PathForm.lean",
+      "sha256": "d29d36922d5c2030cc5abdcdd0442930037bea42c802d1a594836f62e33b12f6",
+      "matches_census": true,
+      "disposition": "Proves path form equivalent to target via ordered AP-to-arrangement line path; still requires DisplacementPath."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Framework.lean",
+      "sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "matches_census": true,
+      "disposition": "Defines the physical target; proves target implies path form. No unconditional target theorem."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/PathClassify.lean",
+      "sha256": "1b6fd81e18c86cfe4f12d33a67f66cd9cf406845f323f6a94aad37d48008d67e",
+      "matches_census": true,
+      "disposition": "Proves target equivalence with left closedness plus right isolation; bound-plus-successor sufficiency has two explicit premises."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Doors.lean",
+      "sha256": "4d87324f16c848f54b6deb6f32aa05f4d915708bbe22f83c162fcff91924ccd7",
+      "matches_census": true,
+      "disposition": "Proves five per-arrangement equivalences and global bounded/finitely-in-way equivalences; does not supply a door universally."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Where.lean",
+      "sha256": "adbe6a5c07f3144d7fbc980e829e4092db83528dd3d3303dd4f9db3469072c1b",
+      "matches_census": true,
+      "disposition": "Literal target occurs in comments only; code contains candidate Prop definitions, not a target proof."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Localisation.lean",
+      "sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "matches_census": true,
+      "disposition": "CandidateScaleForm iff target; its proof uses localisation equivalence, no universal witness supplied."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Cascade.lean",
+      "sha256": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+      "matches_census": true,
+      "disposition": "CascadeForm iff target; both directions transfer fixing/isolation, no proof of CascadeForm supplied."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean",
+      "sha256": "9798203b805b9a0cf90918f9489f2d3ed72977837c525c950bbe43c8e736d983",
+      "matches_census": true,
+      "disposition": "Conditional original cover/soundness/outside/tail assembly; original box-family defects are already diagnosed elsewhere."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean",
+      "sha256": "adbe6a5c07f3144d7fbc980e829e4092db83528dd3d3303dd4f9db3469072c1b",
+      "matches_census": true,
+      "disposition": "Literal target occurs in comments only; code contains candidate Prop definitions, not a target proof."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Localisation.lean",
+      "sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "matches_census": true,
+      "disposition": "CandidateScaleForm iff target; its proof uses localisation equivalence, no universal witness supplied."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean",
+      "sha256": "3a9ef57caa5335bba6ff6ae57fe3c83f25303f48c44b19e8fa36357c661294d7",
+      "matches_census": true,
+      "disposition": "Proves original empty-family defect; fixed unpinned per-box assembly retains M4,chain,outside,tail premises."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandComp.lean",
+      "sha256": "227636e53001b6ac6acd2b43095a1fc706d09ecd15fb64694808e368003d370c",
+      "matches_census": true,
+      "disposition": "Tranche/permutation premise composition, including previously identified false unused global hR1; no unconditional target."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterSkeleton.lean",
+      "sha256": "771c235903212ac48d2e04ca53c0acd7071c6450cca3dde8672e08b45ce28bd4",
+      "matches_census": true,
+      "disposition": "Universal land-below17 implies target; label-completeness equivalence contains landing; shape bridge remains Prop."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean",
+      "sha256": "047dc8253f43578c9eae92dbacd0747094928c7262f59be0e0e6eef70c43c0c0",
+      "matches_census": true,
+      "disposition": "Six-schema band data and tail imply target with zone M4/chain theorems paid."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Doors.lean",
+      "sha256": "4d87324f16c848f54b6deb6f32aa05f4d915708bbe22f83c162fcff91924ccd7",
+      "matches_census": true,
+      "disposition": "Proves five per-arrangement equivalences and global bounded/finitely-in-way equivalences; does not supply a door universally."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/RouteAssembly.lean",
+      "sha256": "65381a4aa34dcffab0229cf5ae2386f4322c26b5ef5e185be78c7f30ed008aac",
+      "matches_census": true,
+      "disposition": "Ordered residual isolation premise implies and is equivalent to target; sorting/grid-view foundations already supplied."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathForm.lean",
+      "sha256": "d29d36922d5c2030cc5abdcdd0442930037bea42c802d1a594836f62e33b12f6",
+      "matches_census": true,
+      "disposition": "Proves path form equivalent to target via ordered AP-to-arrangement line path; still requires DisplacementPath."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Framework.lean",
+      "sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "matches_census": true,
+      "disposition": "Defines the physical target; proves target implies path form. No unconditional target theorem."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Cascade.lean",
+      "sha256": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+      "matches_census": true,
+      "disposition": "CascadeForm iff target; both directions transfer fixing/isolation, no proof of CascadeForm supplied."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean",
+      "sha256": "8d67692e6d1d82b6636ed144a481fee524894e8ad940a0998f4b6fb7c2a0e01d",
+      "matches_census": true,
+      "disposition": "Pinned per-box assembly retains M4,chain,outside,tail; later zone finals pay first two."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/RouteAssemblyNat.lean",
+      "sha256": "8337eb81e87838d93b043a7a3a187d98625d86087cb42842cf3605ac94772600",
+      "matches_census": true,
+      "disposition": "NatLonely8 or ResidualRest6 implies real target through existing transfer; integer premise remains explicit."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssemblyReduced.lean",
+      "sha256": "6b7f30957a00091dd87816928733b52c53bee9e71071394387af96fe6dca3326",
+      "matches_census": true,
+      "disposition": "Five-schema band data plus tail implies target with M4/chain supplied."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean",
+      "sha256": "1b6fd81e18c86cfe4f12d33a67f66cd9cf406845f323f6a94aad37d48008d67e",
+      "matches_census": true,
+      "disposition": "Proves target equivalence with left closedness plus right isolation; bound-plus-successor sufficiency has two explicit premises."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean",
+      "sha256": "15eae968eefa52f39fdbc0a7bedf136629f6212a7edea29fbc6e88d053ae7233",
+      "matches_census": true,
+      "disposition": "Five-schema data soundness and conditional assembly retain band-data and tail inputs."
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/LeftClosedAlone.lean",
+      "sha256": "6d8f464d943940f8fa6310b7e73191ac2e2f0c0d5b7660219e85e2be54751df3",
+      "matches_census": true,
+      "disposition": "Grid-start path left closedness alone equivalent to target; right-isolation premise unnecessary in this stronger construction."
+    }
+  ],
+  "historical_candidates": [
+    {
+      "oid": "b2fa50a8c5959e4519f89248eb5b09c946a85acf",
+      "sha256": "a02f863f81e2a0b7b3e623e34ba927cd856f185616c5824703965d378e873acf",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "c655e9be0d2662e26803f767f58412cdf5cdc668",
+          "path": "LonelyRunnerFresh/ports/RealFromNatFree.hand.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "9734d6743fb47f61e5d09c452f60c50b9b614398",
+          "path": "LonelyRunnerFresh/ports/RealFromNatFree.hand.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "b3854dadd392f288c4f70ecd502ccbb440266da3",
+          "path": "LonelyRunnerFresh/ports/RealFromNatFree.hand.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "1cd46ee8fc2e8fa0053d1ec307b87b6eabcbac9f",
+          "path": "LonelyRunnerFresh/ports/RealFromNatFree.hand.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/b2fa50a8c5959e4519f89248eb5b09c946a85acf.lean",
+      "disposition": "Conditional NatLonely8-to-real transfer hand source; existing transfer credit.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": []
+    },
+    {
+      "oid": "0d1173c7bc77128f38ba2041c2abf03f884a77b5",
+      "sha256": "e0b05bbdc63d98be7122be4f795faafcd0a407ae2c852623f0672c9978d9e898",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "c655e9be0d2662e26803f767f58412cdf5cdc668",
+          "path": "docs/n8/transfer_2026_11_11/lean_kernel/Fresh/BandNoCarve.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "9734d6743fb47f61e5d09c452f60c50b9b614398",
+          "path": "docs/n8/transfer_2026_11_11/lean_kernel/Fresh/BandNoCarve.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "b3854dadd392f288c4f70ecd502ccbb440266da3",
+          "path": "docs/n8/transfer_2026_11_11/lean_kernel/Fresh/BandNoCarve.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "1cd46ee8fc2e8fa0053d1ec307b87b6eabcbac9f",
+          "path": "docs/n8/transfer_2026_11_11/lean_kernel/Fresh/BandNoCarve.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/0d1173c7bc77128f38ba2041c2abf03f884a77b5.lean",
+      "disposition": "Earlier transferred band schema soundness and conditional data-to-outside bridge; no final target theorem.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": [
+        "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/BandNoCarve.lean"
+      ]
+    },
+    {
+      "oid": "9087cf771feb4e99e4332a43c42e294399f296c7",
+      "sha256": "2469358fd298b91d06ea8ef2c2b04c6b99156ead78e1cca4a401cba44f238bbe",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "c655e9be0d2662e26803f767f58412cdf5cdc668",
+          "path": "docs/n8/transfer_2026_11_11/lean_kernel/Fresh/FilterAssembly.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "9734d6743fb47f61e5d09c452f60c50b9b614398",
+          "path": "docs/n8/transfer_2026_11_11/lean_kernel/Fresh/FilterAssembly.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "b3854dadd392f288c4f70ecd502ccbb440266da3",
+          "path": "docs/n8/transfer_2026_11_11/lean_kernel/Fresh/FilterAssembly.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "1cd46ee8fc2e8fa0053d1ec307b87b6eabcbac9f",
+          "path": "docs/n8/transfer_2026_11_11/lean_kernel/Fresh/FilterAssembly.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/9087cf771feb4e99e4332a43c42e294399f296c7.lean",
+      "disposition": "Earlier transfer copy of conditional original filter assembly, retaining six named inputs.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": [
+        "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/FilterAssembly.lean"
+      ]
+    },
+    {
+      "oid": "e6afbcab930df1d4e09b8a722cd2b91ba85caf0f",
+      "sha256": "7fc2c65569f95ae69c1d285ff1726c987e97259ef0343ee9ace46a24746c4fa0",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "c655e9be0d2662e26803f767f58412cdf5cdc668",
+          "path": "docs/n8/transfer_2026_11_11/lean_kernel/Fresh/FilterSkeleton.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "c655e9be0d2662e26803f767f58412cdf5cdc668",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FilterSkeleton.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "9734d6743fb47f61e5d09c452f60c50b9b614398",
+          "path": "docs/n8/transfer_2026_11_11/lean_kernel/Fresh/FilterSkeleton.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "9734d6743fb47f61e5d09c452f60c50b9b614398",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FilterSkeleton.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "b3854dadd392f288c4f70ecd502ccbb440266da3",
+          "path": "docs/n8/transfer_2026_11_11/lean_kernel/Fresh/FilterSkeleton.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "b3854dadd392f288c4f70ecd502ccbb440266da3",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FilterSkeleton.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "1cd46ee8fc2e8fa0053d1ec307b87b6eabcbac9f",
+          "path": "docs/n8/transfer_2026_11_11/lean_kernel/Fresh/FilterSkeleton.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "1cd46ee8fc2e8fa0053d1ec307b87b6eabcbac9f",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FilterSkeleton.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/e6afbcab930df1d4e09b8a722cd2b91ba85caf0f.lean",
+      "disposition": "Earlier transferred universal land-below17 implication; no universal landing premise supplied.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": [
+        "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/FilterSkeleton.lean",
+        "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FilterSkeleton.lean"
+      ]
+    },
+    {
+      "oid": "04901b0fb88bc136f551c07200cc2000b581f5e4",
+      "sha256": "ea702f867834d629e7fd5a49e140886df3b609d764da6dab5f01e3303f0483f6",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "c655e9be0d2662e26803f767f58412cdf5cdc668",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactClassicalBridge.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "9734d6743fb47f61e5d09c452f60c50b9b614398",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactClassicalBridge.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "b3854dadd392f288c4f70ecd502ccbb440266da3",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactClassicalBridge.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/ExactClassicalBridge.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/ExactClassicalBridge.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "1cd46ee8fc2e8fa0053d1ec307b87b6eabcbac9f",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactClassicalBridge.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/04901b0fb88bc136f551c07200cc2000b581f5e4.lean",
+      "disposition": "Finite positive integer profile and modular-certificate sufficiency, using merged_phase already proved via order7; certificate premise retained.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": [
+        "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactClassicalBridge.lean"
+      ]
+    },
+    {
+      "oid": "9a595930a3f617ef13d383fbb6192afcc8b248de",
+      "sha256": "bf959c2cd744e74472a1fda1fb0000a6f63f7c933c2cf9bb92898c5c77b116b4",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "c655e9be0d2662e26803f767f58412cdf5cdc668",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactClassicalResidual.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "9734d6743fb47f61e5d09c452f60c50b9b614398",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactClassicalResidual.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "b3854dadd392f288c4f70ecd502ccbb440266da3",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactClassicalResidual.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/ExactClassicalResidual.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/ExactClassicalResidual.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "1cd46ee8fc2e8fa0053d1ec307b87b6eabcbac9f",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactClassicalResidual.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/9a595930a3f617ef13d383fbb6192afcc8b248de.lean",
+      "disposition": "Finite/bounded primitive open-residual sufficiency after existing arithmetic dispatch; residual witnesses remain inputs.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": [
+        "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactClassicalResidual.lean"
+      ]
+    },
+    {
+      "oid": "d9c048fb3c5076c646c9734dd3142fdc914094fa",
+      "sha256": "bef56b4adad09d135480101abe2bb2239b51487e55d0b21ed8077e1d1e7e4c09",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "c655e9be0d2662e26803f767f58412cdf5cdc668",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactFourReduction.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "9734d6743fb47f61e5d09c452f60c50b9b614398",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactFourReduction.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "b3854dadd392f288c4f70ecd502ccbb440266da3",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactFourReduction.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/ExactFourReduction.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/ExactFourReduction.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "1cd46ee8fc2e8fa0053d1ec307b87b6eabcbac9f",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactFourReduction.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/d9c048fb3c5076c646c9734dd3142fdc914094fa.lean",
+      "disposition": "Finite exact rank4 kernel reduction for arbitrary positive real readings; isolated/nonisolated reduction complete in source, kernel instances still require isolation.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": [
+        "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactFourReduction.lean"
+      ]
+    },
+    {
+      "oid": "f0fe51793bdcf1911446d664cf5dd40b92fd1880",
+      "sha256": "11927171c6b05c3c60f588a9eabfab4a87f8605b50ad23c9c0e3fb4c644a2ab2",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "c655e9be0d2662e26803f767f58412cdf5cdc668",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FilterShortcuts.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "9734d6743fb47f61e5d09c452f60c50b9b614398",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FilterShortcuts.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "b3854dadd392f288c4f70ecd502ccbb440266da3",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FilterShortcuts.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "1cd46ee8fc2e8fa0053d1ec307b87b6eabcbac9f",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FilterShortcuts.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/f0fe51793bdcf1911446d664cf5dd40b92fd1880.lean",
+      "disposition": "Conditional joint-carve exclusion assembly with inside,band,tail premises.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": [
+        "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FilterShortcuts.lean"
+      ]
+    },
+    {
+      "oid": "0598762090922f64f49d010f9a1a31a0514ef58f",
+      "sha256": "1df659b455192cb2e8d33c863e6e2812205bfd75791ba803c109515cf0c72290",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "c655e9be0d2662e26803f767f58412cdf5cdc668",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FiniteRelations.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "9734d6743fb47f61e5d09c452f60c50b9b614398",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FiniteRelations.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "b3854dadd392f288c4f70ecd502ccbb440266da3",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FiniteRelations.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "1cd46ee8fc2e8fa0053d1ec307b87b6eabcbac9f",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FiniteRelations.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/0598762090922f64f49d010f9a1a31a0514ef58f.lean",
+      "disposition": "Finite exact nonzero relation-type equivalence and bounded-window relation-slab reduction, earlier version.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": [
+        "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FiniteRelations.lean"
+      ]
+    },
+    {
+      "oid": "ece1ccb08e4584a31c3d411bbad5c0a5e2e7b854",
+      "sha256": "243c19ec4972a33e0103fc73f5bf962c8c3a6de2e2894a5e67b88d91b5fed66d",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "c655e9be0d2662e26803f767f58412cdf5cdc668",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/TransferChecks.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "9734d6743fb47f61e5d09c452f60c50b9b614398",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/TransferChecks.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "b3854dadd392f288c4f70ecd502ccbb440266da3",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/TransferChecks.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "1cd46ee8fc2e8fa0053d1ec307b87b6eabcbac9f",
+          "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/TransferChecks.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/ece1ccb08e4584a31c3d411bbad5c0a5e2e7b854.lean",
+      "disposition": "One exact X24 second-window instance and print command for assembly; no universal target.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": [
+        "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/TransferChecks.lean"
+      ]
+    },
+    {
+      "oid": "d2ee88c7ce14347810e400f66a08c0ad3ffbdced",
+      "sha256": "797375a3eeccc9c9114706082d5486494766aa27ab8b4287d08f5cf0f195e466",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "b3854dadd392f288c4f70ecd502ccbb440266da3",
+          "path": "LonelyRunnerFresh/Fresh/BandZoneAssembly.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/d2ee88c7ce14347810e400f66a08c0ad3ffbdced.lean",
+      "disposition": "Consumer-level sorted-band clear-point route avoids schema transport; retains BandClearSorted and tail.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": []
+    },
+    {
+      "oid": "417141bd670edc49a0dcb870079ecfde4c4efec2",
+      "sha256": "7f3665e4326eea45942c5091403f2abec5b5be9a31385bc7b69e09d6ae13a412",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "b3854dadd392f288c4f70ecd502ccbb440266da3",
+          "path": "LonelyRunnerFresh/Fresh/HandoffFootprint_v1.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/417141bd670edc49a0dcb870079ecfde4c4efec2.lean",
+      "disposition": "Check/axiom-print footprint commands only, not another theorem.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": []
+    },
+    {
+      "oid": "92051dad2d67097b970fef94cad4801e930f3ce7",
+      "sha256": "476f274a199940c8d5de6e208b89b85e25c4985033e636e287de36e5964c14ff",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "b3854dadd392f288c4f70ecd502ccbb440266da3",
+          "path": "LonelyRunnerFresh/Fresh/TailClearAssembly.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/92051dad2d67097b970fef94cad4801e930f3ce7.lean",
+      "disposition": "Sorted unbounded-tail clear-point sufficiency plus outside branch; retains TailClearSorted and OutsideBelow17.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": []
+    },
+    {
+      "oid": "d06b4e9f5e8930fabef37ba58b3d156f4cd826b2",
+      "sha256": "2a8d46f33cc6a7d5f9f71c1e017b2a82bf95d65f62d47917ae08aa34b7470eda",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex",
+          "tree": "07ccbfb9c2353fb25937c95dbbf8424444c26164",
+          "path": "experiments/nN/native_seven/streamlining_audit.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "experiments/n7_native/optimization/streamlining_audit_v1.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "07ccbfb9c2353fb25937c95dbbf8424444c26164",
+          "path": "experiments/nN/native_seven/streamlining_audit.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "b63e017b381ee8c8b27dd3f2704b74f76d30b735",
+          "path": "experiments/n7_native/optimization/streamlining_audit_v1.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "experiments/n7_native/optimization/streamlining_audit_v1.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/d06b4e9f5e8930fabef37ba58b3d156f4cd826b2.lean",
+      "disposition": "Order3\u20137 merge/transfer regression examples and axiom-print commands; generic transfer symbol match only.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": []
+    },
+    {
+      "oid": "d017607d835b3eaeedcde4ece20371a70282a0c2",
+      "sha256": "1cc4c474a9772c88ce95e7f5b9710aa3def4266bf1c5336fe33e4a026ab4775c",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunner/experiments/nN/suspect_audit_2026_10_20/audit.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "b63e017b381ee8c8b27dd3f2704b74f76d30b735",
+          "path": "LonelyRunner/experiments/nN/suspect_audit_2026_10_20/audit.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunner/experiments/nN/suspect_audit_2026_10_20/audit.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/d017607d835b3eaeedcde4ece20371a70282a0c2.lean",
+      "disposition": "Order3\u20137 regression/dependency audit script; generic transfer symbol match only.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": []
+    },
+    {
+      "oid": "f5fc7e37e516d129145ff3cde88904923ba77055",
+      "sha256": "5dbc1a3c644dac90de92b23df2a981dda3733a2f33760eccaa1cfd994a200e4b",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/AdditivePlaneClassical.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/f5fc7e37e516d129145ff3cde88904923ba77055.lean",
+      "disposition": "Additive plane isolation and rank4 kernel identification already proved; bounded nonplane residual remains explicit.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": []
+    },
+    {
+      "oid": "9f8bb3c17b8edfd4e9eecd9a947797232c6e32b5",
+      "sha256": "07106219f917d336c1f7f70aba0e3d4220d4ed147759bfa248c1fb4e6e4906c3",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/ArithmeticPlaneClassical.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/9f8bb3c17b8edfd4e9eecd9a947797232c6e32b5.lean",
+      "disposition": "Arithmetic plane isolation and exact second-difference kernel already proved; bounded nonplane residual remains explicit.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": []
+    },
+    {
+      "oid": "5b6f4a6ada81a0a8af83e198a1ca375b47625ebd",
+      "sha256": "5ec4497fa55658e64132181645c01bf08c4a99335df504b11ca53d28cd7995b0",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/BandBoxChecked.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/BandBoxChecked.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/5b6f4a6ada81a0a8af83e198a1ca375b47625ebd.lean",
+      "disposition": "Bounded cap49 and cap17 checks via native_decide reduce target to tail/above51; no unconditional tail closure.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": []
+    },
+    {
+      "oid": "de6b43b4dd173b3e206f6fb967bd88e186f63bad",
+      "sha256": "45488a2ebfe5a936909ec15f4389c9716e9f1e716aeafbe0c96a7baa65e2bcb5",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/BandNoCarve.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/BandNoCarve.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/de6b43b4dd173b3e206f6fb967bd88e186f63bad.lean",
+      "disposition": "Historical five-schema BandNoCarve variant with explicit band-data/tail conditional assembly.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": []
+    },
+    {
+      "oid": "0606f076c6415d9d66f1976db2a8659267edf00c",
+      "sha256": "01a6970b01ed4073dd1b7b27f20b9f990b4503c3824ae823aef12fdd9e532143",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/CascadeCoverage.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/CascadeCoverage.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/0606f076c6415d9d66f1976db2a8659267edf00c.lean",
+      "disposition": "Bounded-window-coverage plus tail suffices; opening-candidate equivalence does not provide coverage.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": []
+    },
+    {
+      "oid": "6fde48e2874f9ee43dccee59921bdc6e42946891",
+      "sha256": "aa4e08ded604f27e9501e232912602f2d7f0cf8e897432a7d0fa6af650a2c96c",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/ChainBoxChecked.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/ChainBoxChecked.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/6fde48e2874f9ee43dccee59921bdc6e42946891.lean",
+      "disposition": "Checked pinned chain/cap17 route with native_decide, then explicit band+tail target composition.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": []
+    },
+    {
+      "oid": "583361f87a6941bbe848e972858cf0495297a074",
+      "sha256": "0f6520f7eb5c513ff81a46f13570f7f7d166833343560a5c5dc6d5839ad87265",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/FiniteRelations.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/583361f87a6941bbe848e972858cf0495297a074.lean",
+      "disposition": "Extended Fourier/progression/cyclic version of finite exact relation-type and window-slab reduction.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": []
+    },
+    {
+      "oid": "55835d2b0f0a2108b83adc60919aa4bf06152e8d",
+      "sha256": "31c836b27717aeee927d59d896ae4453df0705355d1486b0b6cc6e35c154ebd9",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/GlobalTailAssembly.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/55835d2b0f0a2108b83adc60919aa4bf06152e8d.lean",
+      "disposition": "Exact rank4 plus dispatcher/comparability reduces target to two near-kernel branches and a bounded branch; three clearance premises retained.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": []
+    },
+    {
+      "oid": "2f601c53416496958d4770fde3ba27a33d492bc1",
+      "sha256": "c5211e35399ea2d6d1026a849c4f8affb96ccec627b5518bef27a1bc1cf50a12",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailResidualAssembly.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/TailResidualAssembly.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/2f601c53416496958d4770fde3ba27a33d492bc1.lean",
+      "disposition": "Explicit retained tail residual and near-kernel/capped reduction; compactness append supplied by fast_append_of_open_window, strict prefix premise retained.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": []
+    },
+    {
+      "oid": "7d9c2d62cc181142b719504d146bc1c1c0708fe1",
+      "sha256": "0975b721dd9376ba76746fa1fb11ac2454cace62fea5b8a0a750103029e672a7",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailStructuralReduction.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/TailStructuralReduction.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/7d9c2d62cc181142b719504d146bc1c1c0708fe1.lean",
+      "disposition": "Structural dispatcher completion conditional on initial dispatch,prefixClear,append; latter already discharged conditionally in TailResidualAssembly.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": []
+    },
+    {
+      "oid": "8410e4fd02c33bc1d6b921546879106da9a2968e",
+      "sha256": "f356df0ae198cc39a467e079ba50a5872da257bd0b3b28ab401360f0c3a44a6f",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/FiniteRelations.lean"
+        }
+      ],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/8410e4fd02c33bc1d6b921546879106da9a2968e.lean",
+      "disposition": "Intermediate Fourier/progression finite exact relation-type and window-slab reduction version.",
+      "replay": "not_run_in_this_batch",
+      "current_artifact_paths": []
+    }
+  ]
+}

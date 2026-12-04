@@ -1,0 +1,8 @@
+{
+  "author": "root",
+  "reason": "Frozen V2 core had a private opening_gap theorem without its required explicit axiom print. New V3 adds that print and rebinds namespace/imports only; no proof or mathematical assumption changed. V2 files preserved.",
+  "sources": {
+    "TailFreshOutsiderYClearMActiveNDec4V3.lean": "dfca826f96c6a332d1397db191588ffa80a956a993ad303295f179d6baa38951",
+    "TailFreshOutsiderYClearMActiveNRawJoinDec4V3.lean": "6ebcf461411d42bf6920c7161863193e31003570dce8dd06b9b64f2abb14cf2d"
+  }
+}

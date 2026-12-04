@@ -1,0 +1,9 @@
+Fresh/ThreeBlockComparableGaps.lean:34:57: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockComparableGaps.lean:34:57: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.ThreeBlockComparableGaps.canonical_grid' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreeBlockComparableGaps.comparable_all_subjects' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreeBlockComparableGaps.threeBlockComparableGaps_isolation' depends on axioms: [propext, choice, Quot.sound]

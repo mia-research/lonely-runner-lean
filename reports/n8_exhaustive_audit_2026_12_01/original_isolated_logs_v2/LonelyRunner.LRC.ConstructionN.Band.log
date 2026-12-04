@@ -1,0 +1,3 @@
+LonelyRunner/LRC/ConstructionN/Band.lean:85:26: warning: unused variable `hn`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

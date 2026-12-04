@@ -1,0 +1,152 @@
+Fresh/ThreeBlockNearGrid.lean:35:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockNearGrid.lean:100:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockNearGrid.lean:101:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockNearGrid.lean:129:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockNearGrid.lean:133:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockNearGrid.lean:136:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockNearGrid.lean:154:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockNearGrid.lean:157:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockNearGrid.lean:161:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockNearGrid.lean:230:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockNearGrid.lean:231:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockNearGrid.lean:255:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockNearGrid.lean:35:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:59:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:64:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:68:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:72:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:76:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:80:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:84:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:91:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:95:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:100:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:101:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:104:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:108:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:112:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:116:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:129:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:133:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:136:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:154:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:157:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:161:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:173:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:177:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:181:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:185:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:189:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:194:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:198:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:205:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:209:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:213:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:217:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:221:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:225:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:230:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:231:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNearGrid.lean:255:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.ThreeBlockNearGrid.grid_all_subjects' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreeBlockNearGrid.threeBlockNearGrid_isolation' depends on axioms: [propext, choice, Quot.sound]

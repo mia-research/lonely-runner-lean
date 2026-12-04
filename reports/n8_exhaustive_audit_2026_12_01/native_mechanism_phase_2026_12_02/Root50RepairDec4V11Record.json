@@ -1,0 +1,332 @@
+{
+  "status": "PARTIAL — delivered, uncompiled; not accepted",
+  "compiler_run": false,
+  "verification_owner": "ZCode root is the sole serial Lean checker.",
+  "hash_method": "shasum -a 256, executed on both final Lean sources",
+  "files": [
+    {
+      "file": "Root50XActualSelectorDec4V11.lean",
+      "sha256": "23b21e0167cf2f307c122089f7511599dd420252f47f9aa13af1afcfb53ba967",
+      "changes": [
+        {
+          "lines": [
+            6,
+            272
+          ],
+          "diagnostic": "Versioned delivery requirement",
+          "change": "Namespace/end renamed to N8Review.Root50XActualSelectorDec4V11."
+        },
+        {
+          "lines": [
+            136,
+            137,
+            138
+          ],
+          "diagnostic": "X10 113:49: linarith failure in X2_phase",
+          "change": "Expose h.2 as hupper : 9*g 2 < 9*g 3; normalize the phase goal and derive it with nlinarith only [hupper]. No additional premise."
+        },
+        {
+          "lines": [
+            150,
+            151,
+            152
+          ],
+          "diagnostic": "X10 124:49: linarith failure in X5_phase",
+          "change": "Expose h.2 as hupper : 9*g 5 < 17*g 3; normalize the phase goal and derive it with nlinarith only [hupper]. No additional premise."
+        },
+        {
+          "lines": [
+            164,
+            165,
+            166
+          ],
+          "diagnostic": "X10 135:49: linarith failure in Z_phase",
+          "change": "Expose h.2 as hupper : 9*g 6 < 49*g 3; normalize the phase goal and derive it with nlinarith only [hupper]. No additional premise."
+        },
+        {
+          "lines": [
+            14,
+            18,
+            22,
+            29,
+            56,
+            75,
+            82,
+            98,
+            105,
+            123,
+            130,
+            144,
+            158,
+            172,
+            177,
+            184,
+            198,
+            270
+          ],
+          "diagnostic": "Per-declaration axiom-print requirement",
+          "change": "Place an individual #print axioms directly after every declaration, including band definitions; no private helpers added."
+        }
+      ],
+      "statements": "All 3 definitions and 15 theorem statements unchanged from V10; no weakened conclusion or missing hypothesis identified for these diagnostics.",
+      "unverified": [
+        "Lean parsing/elaboration and tactic execution, especially normalized ratio_phase upper-bound goals.",
+        "Actual printed axiom dependencies and absence of inherited disallowed axioms require ZCode kernel checking.",
+        "No independent proof acceptance or integration."
+      ],
+      "axiom_prints": [
+        {
+          "declaration": "X2AtX",
+          "line": 14
+        },
+        {
+          "declaration": "X5AtX",
+          "line": 18
+        },
+        {
+          "declaration": "ZAtX",
+          "line": 22
+        },
+        {
+          "declaration": "x3_after_A_bounds",
+          "line": 29
+        },
+        {
+          "declaration": "X_clear_except_2_5_6",
+          "line": 56
+        },
+        {
+          "declaration": "X2_clear_if_not_band",
+          "line": 75
+        },
+        {
+          "declaration": "X2_band_of_way",
+          "line": 82
+        },
+        {
+          "declaration": "X5_clear_if_not_band",
+          "line": 98
+        },
+        {
+          "declaration": "X5_band_of_way",
+          "line": 105
+        },
+        {
+          "declaration": "Z_clear_if_not_band",
+          "line": 123
+        },
+        {
+          "declaration": "Z_band_of_way",
+          "line": 130
+        },
+        {
+          "declaration": "X2_phase",
+          "line": 144
+        },
+        {
+          "declaration": "X5_phase",
+          "line": 158
+        },
+        {
+          "declaration": "Z_phase",
+          "line": 172
+        },
+        {
+          "declaration": "B_after_Y",
+          "line": 177
+        },
+        {
+          "declaration": "T_after_Y",
+          "line": 184
+        },
+        {
+          "declaration": "B_later_than_T_when_X2_X5",
+          "line": 198
+        },
+        {
+          "declaration": "X_actual_step_cases",
+          "line": 270
+        }
+      ]
+    },
+    {
+      "file": "Root50BPhaseWindowsDec4V11.lean",
+      "sha256": "1c17dbb820a188e7cbdcc573d74f4fefcb350df8b453d9455c1bdb93aca8062d",
+      "changes": [
+        {
+          "lines": [
+            7,
+            262
+          ],
+          "diagnostic": "Versioned delivery requirement",
+          "change": "Namespace/end renamed to N8Review.Root50BPhaseWindowsDec4V11."
+        },
+        {
+          "lines": [
+            5,
+            6
+          ],
+          "diagnostic": "Scaling preservation requirement",
+          "change": "Make physical time t=R/8 explicit alongside R=8t."
+        },
+        {
+          "lines": [
+            172,
+            173,
+            174,
+            175
+          ],
+          "diagnostic": "BPhaseV10 136:49: multiplied strict inequality supplied to consumer",
+          "change": "Derive h12lt : g 1 < g 2 by cancelling the positive factor 9 using mul_lt_mul_left; supply h12lt after norm_num. B1 definition unchanged."
+        },
+        {
+          "lines": [
+            199,
+            200,
+            201,
+            202,
+            203
+          ],
+          "diagnostic": "BPhaseV10 160:35: anonymous constructor used for an Or",
+          "change": "Name the B5b opening proof hopen and inject the conjunction with three Or.inr and an explicit Or.inl."
+        },
+        {
+          "lines": [
+            219,
+            220,
+            221,
+            222,
+            223
+          ],
+          "diagnostic": "BPhaseV10 182:38: missing terminator before doc comment",
+          "change": "Name the B6c opening proof hopen and supply all six balanced Or.inr applications, closing B_phase_of_active before its axiom print and following doc comment."
+        },
+        {
+          "lines": [
+            15,
+            19,
+            23,
+            27,
+            31,
+            35,
+            39,
+            55,
+            62,
+            78,
+            85,
+            103,
+            114,
+            140,
+            153,
+            225,
+            260
+          ],
+          "diagnostic": "Per-declaration axiom-print requirement",
+          "change": "Place an individual #print axioms directly after every declaration, including band definitions; no private helpers added."
+        }
+      ],
+      "statements": "All 7 band definitions and 10 theorem statements unchanged from V10. Seven B bands over readers 1,4,5,6 retained.",
+      "imports": [
+        "Root50BSelectorDec4V6"
+      ],
+      "dependency_scope": "Only accepted BSelectorV6 and its transitive dependencies; no X import.",
+      "unverified": [
+        "Lean parsing/elaboration, positivity cancellation API application, disjunction elaboration and all tactics require ZCode checking.",
+        "Actual printed axiom dependencies and absence of inherited disallowed axioms require ZCode kernel checking.",
+        "No independent proof acceptance or integration."
+      ],
+      "axiom_prints": [
+        {
+          "declaration": "B1",
+          "line": 15
+        },
+        {
+          "declaration": "B4",
+          "line": 19
+        },
+        {
+          "declaration": "B5a",
+          "line": 23
+        },
+        {
+          "declaration": "B5b",
+          "line": 27
+        },
+        {
+          "declaration": "B6a",
+          "line": 31
+        },
+        {
+          "declaration": "B6b",
+          "line": 35
+        },
+        {
+          "declaration": "B6c",
+          "line": 39
+        },
+        {
+          "declaration": "B1_clear_if_not_band",
+          "line": 55
+        },
+        {
+          "declaration": "B1_band_of_way",
+          "line": 62
+        },
+        {
+          "declaration": "B4_clear_if_not_band",
+          "line": 78
+        },
+        {
+          "declaration": "B4_band_of_way",
+          "line": 85
+        },
+        {
+          "declaration": "B5_clear_if_not_bands",
+          "line": 103
+        },
+        {
+          "declaration": "B5_band_of_way",
+          "line": 114
+        },
+        {
+          "declaration": "B6_clear_if_not_bands",
+          "line": 140
+        },
+        {
+          "declaration": "B6_band_of_way",
+          "line": 153
+        },
+        {
+          "declaration": "B_phase_of_active",
+          "line": 225
+        },
+        {
+          "declaration": "B_actual_maximum_phase",
+          "line": 260
+        }
+      ]
+    }
+  ],
+  "static_checks": [
+    "Whitespace-normalized declaration signatures and definition headers compare equal to V10; bodies of all band definitions unchanged.",
+    "Balanced lexical parentheses, brackets, braces and anonymous-constructor delimiters in both final sources; this is not a Lean parser check.",
+    "No sorry, admit, native_decide or new axiom in either source.",
+    "Declaration and axiom-print names agree in declaration order: 18 in X11 and 17 in BPhaseV11."
+  ],
+  "preserved_scope": {
+    "time": "All opening coordinates R use physical time t=R/8.",
+    "X11": "Conditional on the named actual A→X branch, represented by hA : 7*g 4 < 9*g 3 in these retained fixed-domain statements. No proof of traversal from the start to A or X is added.",
+    "actual_maximum": "Existing actual step/IsMove evidence is retained; no selected move is inferred from an opening identity.",
+    "B_T_unreachable_tie": {
+      "feature": "Actual A→X guard with simultaneous X2 and X5 activity.",
+      "forcing": "g4 >= 6 and 7*g4 < 9*g3 force g3 > 14/3; X5 activity forces 9*g5 > 15*g3 > 70; g2 <= 4 gives 17*g2 <= 68. Positive denominators yield T=17/g5 < B=9/g2.",
+      "classification": "The nominal B/T equality and T-selected outcome with x2 active are unreachable on this branch, not new mechanisms or cases."
+    },
+    "complement": [
+      "No whole-parent closure.",
+      "X11 remains conditional on the named actual A→X branch; no start-to-A/X visitation established.",
+      "History-refined leading-return corollaries, downstream x6/max/tie interactions and global/physical joins are not discharged.",
+      "Normalized results do not supply the physical arrangement, subject, d_min, image or time-rescaling joins."
+    ]
+  }
+}

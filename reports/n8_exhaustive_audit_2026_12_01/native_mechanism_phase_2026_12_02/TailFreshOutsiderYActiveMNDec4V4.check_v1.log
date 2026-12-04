@@ -1,0 +1,483 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:20:22: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:20:22: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:101:67: error: Application type mismatch: The argument
+  hmMN
+has type
+  IsMove ds M N
+but is expected to have type
+  IsMove ds M (nextOpening b M)
+in the application
+  returned_second_excludes_first hb hy hymem hwbM hyM hmMN
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:129:55: error: Application type mismatch: The argument
+  hyNP
+has type
+  y * (P - N) < 1 / 4
+but is expected to have type
+  b * (P - N) < 1 / 4
+in the application
+  scaled_gap hb hNP ?m.923 ?m.924 hyNP
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:129:42: error: unsolved goals
+ds : Finset ℝ
+hno : NoFirstClear ds
+hmin : ∀ u ∈ ds, 1 ≤ u
+b c f x y H J K M N P : ℝ
+hbmem : b ∈ ds
+hcmem : c ∈ ds
+hfmem : f ∈ ds
+hxmem : x ∈ ds
+hymem : y ∈ ds
+hb19 : 19 < b
+hcb : 3 * c < b
+hfc : 7 * f < 3 * c
+hcx : 7 * x < 3 * c
+hxb : 3 * x < b
+hHlo : 1 / 8 < H
+hHhi : H < 91 / 228
+hwxH : InWay x H
+hJ : J = nextOpening x H
+hwBJ : InWay b J
+hK : K = nextOpening b J
+hcK : InWay c K
+hfK : InWay f K
+hmK : IsMove ds K (nextOpening c K)
+hM : M = nextOpening c K
+hwbM : InWay b M
+hN : N = nextOpening b M
+hmMN : IsMove ds M N
+hyM : InWay y M
+hyN : InWay y N
+hP : P = nextOpening y N
+hmNP : IsMove ds N P
+hb : 0 < b
+hc : 0 < c
+hf : 0 < f
+hx : 0 < x
+hy : 0 < y
+hxlower : 1 ≤ x
+hKbounds : 1 / 8 < K ∧ K < 2869 / 4332
+hJK : J < K
+hKM : K < M
+hMN : M < N
+hNP : N < P
+hret : 3 * b < y ∧ ¬InWay b (nextOpening y (nextOpening b M))
+h3by : 3 * b < y
+hgapbJK : 0 < nextOpening b J - J ∧ b * (nextOpening b J - J) < 1 / 4
+hgapcKM : 0 < nextOpening c K - K ∧ c * (nextOpening c K - K) < 1 / 4
+hgapbMN : 0 < nextOpening b M - M ∧ b * (nextOpening b M - M) < 1 / 4
+hgapyNP : 0 < nextOpening y N - N ∧ y * (nextOpening y N - N) < 1 / 4
+hbJK : b * (K - J) < 1 / 4
+hcKM : c * (M - K) < 1 / 4
+hbMN : b * (N - M) < 1 / 4
+hyNP : y * (P - N) < 1 / 4
+hcBig : 7 / 3 < c
+hcSmall : 1 / 4 / c < 3 / 28
+hcMKtime : M - K < 3 / 28
+hbMNtime : N - M < 1 / 76
+hMbound : M < 2869 / 4332 + 3 / 28
+hNbound : N < 1249 / 1596
+hbyRatio : b / y < 1 / 3
+⊢ 0 < ?m.922
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:129:32: error: Application type mismatch: The argument
+  hbyRatio
+has type
+  b / y < 1 / 3
+but is expected to have type
+  ?m.918 / b < ?m.922
+in the application
+  scaled_gap hb hNP hbyRatio
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:160:55: error: Application type mismatch: The argument
+  hyNP
+has type
+  y * (P - N) < 1 / 4
+but is expected to have type
+  c * (P - N) < 1 / 4
+in the application
+  scaled_gap hc hNP ?m.1633 ?m.1634 hyNP
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:160:42: error: unsolved goals
+ds : Finset ℝ
+hno : NoFirstClear ds
+hmin : ∀ u ∈ ds, 1 ≤ u
+b c f x y H J K M N P : ℝ
+hbmem : b ∈ ds
+hcmem : c ∈ ds
+hfmem : f ∈ ds
+hxmem : x ∈ ds
+hymem : y ∈ ds
+hb19 : 19 < b
+hcb : 3 * c < b
+hfc : 7 * f < 3 * c
+hcx : 7 * x < 3 * c
+hxb : 3 * x < b
+hHlo : 1 / 8 < H
+hHhi : H < 91 / 228
+hwxH : InWay x H
+hJ : J = nextOpening x H
+hwBJ : InWay b J
+hK : K = nextOpening b J
+hcK : InWay c K
+hfK : InWay f K
+hmK : IsMove ds K (nextOpening c K)
+hM : M = nextOpening c K
+hwbM : InWay b M
+hN : N = nextOpening b M
+hmMN : IsMove ds M N
+hyM : InWay y M
+hyN : InWay y N
+hP : P = nextOpening y N
+hmNP : IsMove ds N P
+hb : 0 < b
+hc : 0 < c
+hf : 0 < f
+hx : 0 < x
+hy : 0 < y
+hxlower : 1 ≤ x
+hKbounds : 1 / 8 < K ∧ K < 2869 / 4332
+hJK : J < K
+hKM : K < M
+hMN : M < N
+hNP : N < P
+hret : 3 * b < y ∧ ¬InWay b (nextOpening y (nextOpening b M))
+h3by : 3 * b < y
+hgapbJK : 0 < nextOpening b J - J ∧ b * (nextOpening b J - J) < 1 / 4
+hgapcKM : 0 < nextOpening c K - K ∧ c * (nextOpening c K - K) < 1 / 4
+hgapbMN : 0 < nextOpening b M - M ∧ b * (nextOpening b M - M) < 1 / 4
+hgapyNP : 0 < nextOpening y N - N ∧ y * (nextOpening y N - N) < 1 / 4
+hbJK : b * (K - J) < 1 / 4
+hcKM : c * (M - K) < 1 / 4
+hbMN : b * (N - M) < 1 / 4
+hyNP : y * (P - N) < 1 / 4
+hcBig : 7 / 3 < c
+hcSmall : 1 / 4 / c < 3 / 28
+hcMKtime : M - K < 3 / 28
+hbMNtime : N - M < 1 / 76
+hMbound : M < 2869 / 4332 + 3 / 28
+hNbound : N < 1249 / 1596
+hbyRatio : b / y < 1 / 3
+hbNP : b * (P - N) < 1 / 12
+hPbound : P < 314 / 399
+hPlo : 1 / 8 < P
+hPhi : P < 7 / 8
+hcratio : c / b < 1 / 3
+hfratioB : f / b < 1 / 7
+hfratioC : f / c < 3 / 7
+hxratioB : x / b < 1 / 3
+hxratioC : x / c < 3 / 7
+hcRatioY : c / y < 1 / 9
+hfRatioY : f / y < 1 / 21
+hxRatioY : x / y < 1 / 9
+hbRatioY : b / y < 1 / 3
+⊢ 0 < ?m.1632
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:160:32: error: Application type mismatch: The argument
+  hcRatioY
+has type
+  c / y < 1 / 9
+but is expected to have type
+  ?m.1628 / c < ?m.1632
+in the application
+  scaled_gap hc hNP hcRatioY
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:164:55: error: Application type mismatch: The argument
+  hyNP
+has type
+  y * (P - N) < 1 / 4
+but is expected to have type
+  f * (P - N) < 1 / 4
+in the application
+  scaled_gap hf hNP ?m.1664 ?m.1665 hyNP
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:164:42: error: unsolved goals
+ds : Finset ℝ
+hno : NoFirstClear ds
+hmin : ∀ u ∈ ds, 1 ≤ u
+b c f x y H J K M N P : ℝ
+hbmem : b ∈ ds
+hcmem : c ∈ ds
+hfmem : f ∈ ds
+hxmem : x ∈ ds
+hymem : y ∈ ds
+hb19 : 19 < b
+hcb : 3 * c < b
+hfc : 7 * f < 3 * c
+hcx : 7 * x < 3 * c
+hxb : 3 * x < b
+hHlo : 1 / 8 < H
+hHhi : H < 91 / 228
+hwxH : InWay x H
+hJ : J = nextOpening x H
+hwBJ : InWay b J
+hK : K = nextOpening b J
+hcK : InWay c K
+hfK : InWay f K
+hmK : IsMove ds K (nextOpening c K)
+hM : M = nextOpening c K
+hwbM : InWay b M
+hN : N = nextOpening b M
+hmMN : IsMove ds M N
+hyM : InWay y M
+hyN : InWay y N
+hP : P = nextOpening y N
+hmNP : IsMove ds N P
+hb : 0 < b
+hc : 0 < c
+hf : 0 < f
+hx : 0 < x
+hy : 0 < y
+hxlower : 1 ≤ x
+hKbounds : 1 / 8 < K ∧ K < 2869 / 4332
+hJK : J < K
+hKM : K < M
+hMN : M < N
+hNP : N < P
+hret : 3 * b < y ∧ ¬InWay b (nextOpening y (nextOpening b M))
+h3by : 3 * b < y
+hgapbJK : 0 < nextOpening b J - J ∧ b * (nextOpening b J - J) < 1 / 4
+hgapcKM : 0 < nextOpening c K - K ∧ c * (nextOpening c K - K) < 1 / 4
+hgapbMN : 0 < nextOpening b M - M ∧ b * (nextOpening b M - M) < 1 / 4
+hgapyNP : 0 < nextOpening y N - N ∧ y * (nextOpening y N - N) < 1 / 4
+hbJK : b * (K - J) < 1 / 4
+hcKM : c * (M - K) < 1 / 4
+hbMN : b * (N - M) < 1 / 4
+hyNP : y * (P - N) < 1 / 4
+hcBig : 7 / 3 < c
+hcSmall : 1 / 4 / c < 3 / 28
+hcMKtime : M - K < 3 / 28
+hbMNtime : N - M < 1 / 76
+hMbound : M < 2869 / 4332 + 3 / 28
+hNbound : N < 1249 / 1596
+hbyRatio : b / y < 1 / 3
+hbNP : b * (P - N) < 1 / 12
+hPbound : P < 314 / 399
+hPlo : 1 / 8 < P
+hPhi : P < 7 / 8
+hcratio : c / b < 1 / 3
+hfratioB : f / b < 1 / 7
+hfratioC : f / c < 3 / 7
+hxratioB : x / b < 1 / 3
+hxratioC : x / c < 3 / 7
+hcRatioY : c / y < 1 / 9
+hfRatioY : f / y < 1 / 21
+hxRatioY : x / y < 1 / 9
+hbRatioY : b / y < 1 / 3
+hbcNP : c * (P - N) < 1 / 36
+⊢ 0 < ?m.1663
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:164:32: error: Application type mismatch: The argument
+  hfRatioY
+has type
+  f / y < 1 / 21
+but is expected to have type
+  ?m.1659 / f < ?m.1663
+in the application
+  scaled_gap hf hNP hfRatioY
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:168:55: error: Application type mismatch: The argument
+  hyNP
+has type
+  y * (P - N) < 1 / 4
+but is expected to have type
+  x * (P - N) < 1 / 4
+in the application
+  scaled_gap hx hNP ?m.1695 ?m.1696 hyNP
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:168:42: error: unsolved goals
+ds : Finset ℝ
+hno : NoFirstClear ds
+hmin : ∀ u ∈ ds, 1 ≤ u
+b c f x y H J K M N P : ℝ
+hbmem : b ∈ ds
+hcmem : c ∈ ds
+hfmem : f ∈ ds
+hxmem : x ∈ ds
+hymem : y ∈ ds
+hb19 : 19 < b
+hcb : 3 * c < b
+hfc : 7 * f < 3 * c
+hcx : 7 * x < 3 * c
+hxb : 3 * x < b
+hHlo : 1 / 8 < H
+hHhi : H < 91 / 228
+hwxH : InWay x H
+hJ : J = nextOpening x H
+hwBJ : InWay b J
+hK : K = nextOpening b J
+hcK : InWay c K
+hfK : InWay f K
+hmK : IsMove ds K (nextOpening c K)
+hM : M = nextOpening c K
+hwbM : InWay b M
+hN : N = nextOpening b M
+hmMN : IsMove ds M N
+hyM : InWay y M
+hyN : InWay y N
+hP : P = nextOpening y N
+hmNP : IsMove ds N P
+hb : 0 < b
+hc : 0 < c
+hf : 0 < f
+hx : 0 < x
+hy : 0 < y
+hxlower : 1 ≤ x
+hKbounds : 1 / 8 < K ∧ K < 2869 / 4332
+hJK : J < K
+hKM : K < M
+hMN : M < N
+hNP : N < P
+hret : 3 * b < y ∧ ¬InWay b (nextOpening y (nextOpening b M))
+h3by : 3 * b < y
+hgapbJK : 0 < nextOpening b J - J ∧ b * (nextOpening b J - J) < 1 / 4
+hgapcKM : 0 < nextOpening c K - K ∧ c * (nextOpening c K - K) < 1 / 4
+hgapbMN : 0 < nextOpening b M - M ∧ b * (nextOpening b M - M) < 1 / 4
+hgapyNP : 0 < nextOpening y N - N ∧ y * (nextOpening y N - N) < 1 / 4
+hbJK : b * (K - J) < 1 / 4
+hcKM : c * (M - K) < 1 / 4
+hbMN : b * (N - M) < 1 / 4
+hyNP : y * (P - N) < 1 / 4
+hcBig : 7 / 3 < c
+hcSmall : 1 / 4 / c < 3 / 28
+hcMKtime : M - K < 3 / 28
+hbMNtime : N - M < 1 / 76
+hMbound : M < 2869 / 4332 + 3 / 28
+hNbound : N < 1249 / 1596
+hbyRatio : b / y < 1 / 3
+hbNP : b * (P - N) < 1 / 12
+hPbound : P < 314 / 399
+hPlo : 1 / 8 < P
+hPhi : P < 7 / 8
+hcratio : c / b < 1 / 3
+hfratioB : f / b < 1 / 7
+hfratioC : f / c < 3 / 7
+hxratioB : x / b < 1 / 3
+hxratioC : x / c < 3 / 7
+hcRatioY : c / y < 1 / 9
+hfRatioY : f / y < 1 / 21
+hxRatioY : x / y < 1 / 9
+hbRatioY : b / y < 1 / 3
+hbcNP : c * (P - N) < 1 / 36
+hbfNP : f * (P - N) < 1 / 84
+⊢ 0 < ?m.1694
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:168:32: error: Application type mismatch: The argument
+  hxRatioY
+has type
+  x / y < 1 / 9
+but is expected to have type
+  ?m.1690 / x < ?m.1694
+in the application
+  scaled_gap hx hNP hxRatioY
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:211:6: error: linarith failed to find a contradiction
+case h1.h
+ds : Finset ℝ
+hno : NoFirstClear ds
+hmin : ∀ u ∈ ds, 1 ≤ u
+b c f x y H J K M N P : ℝ
+hbmem : b ∈ ds
+hcmem : c ∈ ds
+hfmem : f ∈ ds
+hxmem : x ∈ ds
+hymem : y ∈ ds
+hb19 : 19 < b
+hcb : 3 * c < b
+hfc : 7 * f < 3 * c
+hcx : 7 * x < 3 * c
+hxb : 3 * x < b
+hHlo : 1 / 8 < H
+hHhi : H < 91 / 228
+hwxH : InWay x H
+hJ : J = nextOpening x H
+hwBJ : InWay b J
+hK : K = nextOpening b J
+hcK : InWay c K
+hfK : InWay f K
+hmK : IsMove ds K (nextOpening c K)
+hM : M = nextOpening c K
+hwbM : InWay b M
+hN : N = nextOpening b M
+hmMN : IsMove ds M N
+hyM : InWay y M
+hyN : InWay y N
+hP : P = nextOpening y N
+hmNP : IsMove ds N P
+hb : 0 < b
+hc : 0 < c
+hf : 0 < f
+hx : 0 < x
+hy : 0 < y
+hxlower : 1 ≤ x
+hKbounds : 1 / 8 < K ∧ K < 2869 / 4332
+hJK : J < K
+hKM : K < M
+hMN : M < N
+hNP : N < P
+hret : 3 * b < y ∧ ¬InWay b (nextOpening y (nextOpening b M))
+h3by : 3 * b < y
+hgapbJK : 0 < nextOpening b J - J ∧ b * (nextOpening b J - J) < 1 / 4
+hgapcKM : 0 < nextOpening c K - K ∧ c * (nextOpening c K - K) < 1 / 4
+hgapbMN : 0 < nextOpening b M - M ∧ b * (nextOpening b M - M) < 1 / 4
+hgapyNP : 0 < nextOpening y N - N ∧ y * (nextOpening y N - N) < 1 / 4
+hbJK : b * (K - J) < 1 / 4
+hcKM : c * (M - K) < 1 / 4
+hbMN : b * (N - M) < 1 / 4
+hyNP : y * (P - N) < 1 / 4
+hcBig : 7 / 3 < c
+hcSmall : 1 / 4 / c < 3 / 28
+hcMKtime : M - K < 3 / 28
+hbMNtime : N - M < 1 / 76
+hMbound : M < 2869 / 4332 + 3 / 28
+hNbound : N < 1249 / 1596
+hbyRatio : b / y < 1 / 3
+hbNP : b * (P - N) < 1 / 12
+hPbound : P < 314 / 399
+hPlo : 1 / 8 < P
+hPhi : P < 7 / 8
+hcratio : c / b < 1 / 3
+hfratioB : f / b < 1 / 7
+hfratioC : f / c < 3 / 7
+hxratioB : x / b < 1 / 3
+hxratioC : x / c < 3 / 7
+hcRatioY : c / y < 1 / 9
+hfRatioY : f / y < 1 / 21
+hxRatioY : x / y < 1 / 9
+hbRatioY : b / y < 1 / 3
+hbcNP : c * (P - N) < 1 / 36
+hbfNP : f * (P - N) < 1 / 84
+hbxNP : x * (P - N) < 1 / 36
+hbcNM : c * (N - M) < 1 / 12
+hbfNM : f * (N - M) < 1 / 28
+hbxJK : x * (K - J) < 1 / 12
+hbxKM : x * (M - K) < 3 / 28
+NB : ℤ
+hNB : |b * M - ↑NB| < 1 / 8
+hbNphase : b * N = ↑NB + 1 / 8
+hbPphase : b * P = ↑NB + 1 / 8 + b * (P - N)
+hbclearP : ¬InWay b P
+NC : ℤ
+hNC : |c * K - ↑NC| < 1 / 8
+hcMphase : c * M = ↑NC + 1 / 8
+hcPphase : c * P = ↑NC + 1 / 8 + c * (N - M) + c * (P - N)
+hpos : 0 < c * (P - K)
+a✝ : c * P < ↑NC + 1 / 8
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V4.lean:218:34: error: Type mismatch
+  hmaxK.right
+has type
+  nextOpening f K ≤ nextOpening c K
+but is expected to have type
+  nextOpening f K ≤ M
+'_private.TailFreshOutsiderYActiveMNDec4V4.0.N8Review.TailFreshOutsiderYActiveMNDec4V4.ratio_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFreshOutsiderYActiveMNDec4V4.0.N8Review.TailFreshOutsiderYActiveMNDec4V4.scaled_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFreshOutsiderYActiveMNDec4V4.0.N8Review.TailFreshOutsiderYActiveMNDec4V4.phase_at_next_opening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFreshOutsiderYActiveMNDec4V4.0.N8Review.TailFreshOutsiderYActiveMNDec4V4.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFreshOutsiderYActiveMNDec4V4.0.N8Review.TailFreshOutsiderYActiveMNDec4V4.actual_step_at_no_first_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFreshOutsiderYActiveMNDec4V4.active_y_at_MN_forces_new_at_P' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

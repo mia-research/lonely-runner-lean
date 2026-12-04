@@ -1,0 +1,23 @@
+{
+  "trust_boundary": "Rebuilt local dependencies for this surface only; external package/toolchain oleans trusted. No existing campaign build fallback.",
+  "modules": {},
+  "lean_version": "Lean (version 4.29.1, arm64-apple-darwin24.6.0, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)",
+  "external_paths": [
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/Cli/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/batteries/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/Qq/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/aesop/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/proofwidgets/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/importGraph/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/plausible/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/mathlib/.lake/build/lib/lean",
+    "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/lib/lean"
+  ],
+  "requested_targets": [
+    "Fresh.Framework"
+  ],
+  "surface": "nested_fresh",
+  "closure_size": 1,
+  "closure_checked": 0
+}

@@ -1,0 +1,22 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV2.lean:15:5: warning: unused variable `hb`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV2.lean:16:65: warning: unused variable `hDE`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV2.lean:99:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV2.lean:82:35: warning: unused variable `hfway`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.TailFreshSlowReturnContinuation.late_phase_endpoint_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFreshSlowReturnContinuation.late_phase_forces_next_max' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

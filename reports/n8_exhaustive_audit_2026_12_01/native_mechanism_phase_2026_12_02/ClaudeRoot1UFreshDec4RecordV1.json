@@ -1,0 +1,25 @@
+{
+  "record": "ClaudeRoot1UFreshDec4RecordV1",
+  "item": 2,
+  "date": "2026-12-04",
+  "report": "ClaudeRoot1UFreshDec4ReportV1.md",
+  "grade": "DRAFT (not compiled, not accepted)",
+  "context": "Root1Domain, ReachesX, YEntry, U 63g5<17g6, 17g2<=7g5, 7g6<65g2, 65g1<=7g6, B1 7g2<9g1 and g1<g2; W/A-direct/E from [L] ue_U_entry",
+  "not_used": ["old Y-active-g2 history", "X4 fresh phases", "U x4 face"],
+  "modules": [
+    {"file": "ClaudeRoot1UFreshDec4PhaseV1.lean", "namespace": "N8Review.ClaudeRoot1UFresh", "imports": ["ClaudeRoot1UEntryDec4V1"],
+     "defs": ["UFCtx"],
+     "theorems": ["uf_ctx", "uf_derived", "uf_V1_core", "uf_V1_x3_inway", "uf_V1_x5_inway", "uf_V1_x6_inway", "uf_x6a_forces_x5", "uf_x6b_forces_x3", "uf_V1_next_le"]},
+    {"file": "ClaudeRoot1UFreshDec4LandingV1.lean", "namespace": "N8Review.ClaudeRoot1UFreshLanding", "imports": ["ClaudeRoot1UFreshDec4PhaseV1"],
+     "theorems": ["uf_105_fixed", "uf_17_clear_except6", "uf_17_move", "uf_25_clear_except3", "uf_25_move", "uf_V1_move_105", "uf_V1_move_17", "uf_V1_move_25", "uf_V1_fixed", "uf_fixes_17", "uf_fixes_25", "uf_fixes_V1", "uf_fresh_landing_fixes", "uf_V2_fixes_of_move"]}
+  ],
+  "script": {"file": "ClaudeRoot1UFreshDec4CheckV1.py", "rows": 43, "status": "owed: root run"},
+  "results": {
+    "landing": "CascadeFixes (readings g) (9/g1/8) on the whole actual context; chain sub-word of 25/g5 -> 17/g3 -> 105/g6",
+    "guidance": "root guidance verified; refinement: at 105/g6 the x4 upper face uses A/W (105*81/385<23), the U face alone gives 105*15/65>23",
+    "adapter": "uf_V2_fixes_of_move: band V2 move to 9/g1 -> CascadeFixes at 9/g2 (move not proved here)"
+  },
+  "complement": "none inside the landing; V2 selector and hE join owned by band worker; any V2 outcome other than fixed or 9/g1 NOT UNDERSTOOD",
+  "scope": "conditional on composition with band V2 selector; NOT Root1 closure; no covering or counting claim",
+  "owed": ["root compile PhaseV1 then LandingV1", "root run of check script", "root math and frame review"]
+}

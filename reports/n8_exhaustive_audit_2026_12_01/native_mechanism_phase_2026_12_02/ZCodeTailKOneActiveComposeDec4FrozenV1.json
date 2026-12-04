@@ -1,0 +1,9 @@
+{
+  "at_utc": "2026-12-03T23:27:49.187732+00:00",
+  "status": "FINAL UI and checkpoint observed; expected hashes verified; uncredited pending serialcheck/review/integration",
+  "artifacts": {
+    "ZCodeTailKOneActiveComposeDec4V1.lean": "33ef8eb713f0cef7190de0109508566f9028b595e86d82024c2faf898590927b",
+    "ZCodeTailKOneActiveComposeDec4ReportV1.md": "27f3a3244d7f250b4a78726b5e9247bf871bdce5d4160474c9c442d4a7b4d7d8",
+    "ZCodeTailKOneActiveDec4CheckpointFinalV1.txt": "a7e622b94045bb34bfcbfe050829e73d58765e591a35d7c68c7ef7aaeb0f8d74"
+  }
+}

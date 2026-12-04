@@ -1,0 +1,57 @@
+[
+  {
+    "surface": "fresh",
+    "module": "Fresh.TailSlowWidth",
+    "flag": "native_decide",
+    "source_import_dependents_including_self": [
+      "Fresh.TailDispatchRebuilt",
+      "Fresh.TailSlowWidth",
+      "Fresh.TailTwoFast"
+    ],
+    "note": "Module import reachability, not theorem-level axiom dependency."
+  },
+  {
+    "surface": "fresh",
+    "module": "Fresh.TailStrip49Checked",
+    "flag": "native_decide",
+    "source_import_dependents_including_self": [
+      "Fresh.TailStrip49Checked"
+    ],
+    "note": "Module import reachability, not theorem-level axiom dependency."
+  },
+  {
+    "surface": "fresh",
+    "module": "Fresh.TailTwoFast",
+    "flag": "native_decide",
+    "source_import_dependents_including_self": [
+      "Fresh.TailDispatchRebuilt",
+      "Fresh.TailTwoFast"
+    ],
+    "note": "Module import reachability, not theorem-level axiom dependency."
+  },
+  {
+    "surface": "original",
+    "module": "LonelyRunner.LRC.Theorem121_Main",
+    "flag": "sorry",
+    "source_import_dependents_including_self": [
+      "LonelyRunner.Basic",
+      "LonelyRunner.LRC",
+      "LonelyRunner.LRC.Theorem121_Main"
+    ],
+    "note": "Module import reachability, not theorem-level axiom dependency."
+  },
+  {
+    "surface": "original",
+    "module": "LonelyRunner.LRC.Theorem52_Weyl",
+    "flag": "sorry",
+    "source_import_dependents_including_self": [
+      "LonelyRunner.Basic",
+      "LonelyRunner.LRC",
+      "LonelyRunner.LRC.Theorem101_DI",
+      "LonelyRunner.LRC.Theorem111_ModDI",
+      "LonelyRunner.LRC.Theorem121_Main",
+      "LonelyRunner.LRC.Theorem52_Weyl"
+    ],
+    "note": "Module import reachability, not theorem-level axiom dependency."
+  }
+]

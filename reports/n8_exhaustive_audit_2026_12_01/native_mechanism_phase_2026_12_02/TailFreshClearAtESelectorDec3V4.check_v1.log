@@ -1,0 +1,48 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V4.lean:84:5: warning: unused variable `hb19`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V4.lean:89:24: warning: unused variable `hmEF`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V4.lean:112:70: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V4.lean:145:74: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V4.lean:176:78: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V4.lean:185:78: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V4.lean:112:70: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V4.lean:145:74: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V4.lean:176:78: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V4.lean:185:78: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'_private.TailFreshClearAtESelectorDec3V4.0.N8Review.TailFreshClearAtESelectorDec3V4.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFreshClearAtESelectorDec3V4.0.N8Review.TailFreshClearAtESelectorDec3V4.active_after_own_exit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFreshClearAtESelectorDec3V4.0.N8Review.TailFreshClearAtESelectorDec3V4.clear_from_opening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFreshClearAtESelectorDec3V4.0.N8Review.TailFreshClearAtESelectorDec3V4.anchor_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFreshClearAtESelectorDec3V4.0.N8Review.TailFreshClearAtESelectorDec3V4.actual_step_at_no_first_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFreshClearAtESelectorDec3V4.b_selected_at_E_clear_c_forces_outsider' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

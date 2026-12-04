@@ -1,0 +1,3 @@
+'N8Review.ClaudeTailNativeRecaptureMapDec4JoinV1.actual_word_fresh_x_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

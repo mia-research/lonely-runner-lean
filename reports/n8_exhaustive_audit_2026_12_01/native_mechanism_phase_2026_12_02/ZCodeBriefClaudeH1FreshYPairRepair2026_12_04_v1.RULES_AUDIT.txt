@@ -1,0 +1,8 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 7 | "high b<3y clears the old six at P<328/399<7/8" | an existence (clearing) step rests on a bound with slack (328/399 < 7/8) and carries no [PROVISIONAL: covering] or [PROVISIONAL: counting tool] tag at the step
+- Rule 1 | "high b<3y clears the old six at P<328/399<7/8" | the existence step does not name which step of the displacement frame it uses
+- Rule 13 | "it is stated in N8Review.TailKFreshReaderRollingDec3V3 (also V1), and this module opens only V8 — D/TailKCSelectedDec4V10.lean opens both V3 and V8 and uses it" | claim about what exists in the Lean library with no search shown
+
+Existence step named: none (the draft makes an existence claim, "clears the old six", but names no step of rule 1)

@@ -1,0 +1,20 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowReturnRollingDec3V2.lean:71:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowReturnRollingDec3V2.lean:157:5: warning: unused variable `hslo`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.Root1USlowReturnRollingDec3V2.U_x1_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1USlowReturnRollingDec3V2.U_x2_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1USlowReturnRollingDec3V2.U_clear_except_slow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1USlowReturnRollingDec3V2.U_move_to_V1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1USlowReturnRollingDec3V2.U_move_to_V2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1USlowReturnRollingDec3V2.y_core_clear_from_actual_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1USlowReturnRollingDec3V2.actual_Y_to_U_then_slow_handover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1USlowReturnRollingDec3V2.x3_clear_at_slow_landing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

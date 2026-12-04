@@ -1,0 +1,8 @@
+Fresh/AdmissibleFlank.lean:69:4: warning: The namespace 'AdmissibleFlank' is duplicated in the declaration 'Fresh.AdmissibleFlank.AdmissibleFlank'
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+'Fresh.AdmissibleFlank.firstLap_isolation' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.AdmissibleFlank.ratio_imp_firstLap' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.AdmissibleFlank.flankProved_or_admissible' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.AdmissibleFlank.FirstLapClass_smul' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.AdmissibleFlank.firstLap_iff_not_old_field' depends on axioms: [propext, choice, Quot.sound]

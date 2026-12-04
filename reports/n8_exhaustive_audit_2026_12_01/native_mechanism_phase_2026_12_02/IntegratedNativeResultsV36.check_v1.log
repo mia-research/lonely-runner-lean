@@ -1,0 +1,4 @@
+'N8Review.ClaudeTailFreshYDec4CoreV2.fresh_y_three_facet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeTailFreshYDec4JoinV2.actual_prefix_fresh_y_three_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

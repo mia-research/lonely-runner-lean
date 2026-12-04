@@ -1,0 +1,5 @@
+Fresh/ThreeBlockBypassKernel.lean:12:18: warning: unused variable `hh`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.ThreeBlockBypassKernel.shape_output_clear' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreeBlockBypassKernel.native_shape_bypass' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,3 @@
+'Fresh.PhaseNeighbour.phase_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.PhaseNeighbour.phase_neighbour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.PhaseNeighbour.internal_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]

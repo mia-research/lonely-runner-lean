@@ -1,0 +1,31 @@
+{
+  "method": "literal target identifier occurrence; candidate consumer/root search, not semantic verdict",
+  "paths": [
+    "LonelyRunner/LonelyRunnerFresh/Fresh/PathForm.lean",
+    "LonelyRunner/LonelyRunnerFresh/Fresh/Framework.lean",
+    "LonelyRunner/LonelyRunnerFresh/Fresh/PathClassify.lean",
+    "LonelyRunner/LonelyRunnerFresh/Fresh/Doors.lean",
+    "LonelyRunner/LonelyRunnerFresh/Fresh/Where.lean",
+    "LonelyRunner/LonelyRunnerFresh/Fresh/Localisation.lean",
+    "LonelyRunner/LonelyRunnerFresh/Fresh/Cascade.lean",
+    "LonelyRunnerFresh/Fresh/FilterAssembly.lean",
+    "LonelyRunnerFresh/Fresh/Where.lean",
+    "LonelyRunnerFresh/Fresh/Localisation.lean",
+    "LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean",
+    "LonelyRunnerFresh/Fresh/BandComp.lean",
+    "LonelyRunnerFresh/Fresh/FilterSkeleton.lean",
+    "LonelyRunnerFresh/Fresh/BandAssembly6.lean",
+    "LonelyRunnerFresh/Fresh/Doors.lean",
+    "LonelyRunnerFresh/Fresh/RouteAssembly.lean",
+    "LonelyRunnerFresh/Fresh/PathForm.lean",
+    "LonelyRunnerFresh/Fresh/Framework.lean",
+    "LonelyRunnerFresh/Fresh/Cascade.lean",
+    "LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean",
+    "LonelyRunnerFresh/Fresh/RouteAssemblyNat.lean",
+    "LonelyRunnerFresh/Fresh/BandAssemblyReduced.lean",
+    "LonelyRunnerFresh/Fresh/PathClassify.lean",
+    "LonelyRunnerFresh/Fresh/BandNoCarve.lean",
+    "LonelyRunnerFresh/Fresh/LeftClosedAlone.lean"
+  ],
+  "rg_exit": 0
+}

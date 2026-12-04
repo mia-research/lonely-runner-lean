@@ -1,0 +1,49 @@
+N8Review.TailFreshClearJoinDec3V4.normalized_fresh_clear_branch (g : Fin 7 → ℝ) (pin : g 0 = 1) (ordered : Monotone g)
+  (noBand : ¬N8Review.ComparableTailFirstMoves.SavedBandClearPoint g) {b c f : ℝ}
+  (hbmem : b ∈ Finset.image g Finset.univ) (hcmem : c ∈ Finset.image g Finset.univ)
+  (hfmem : f ∈ Finset.image g Finset.univ)
+  (hfreshC : ¬Fresh.InWay f (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8))))
+  (hphase : ∃ K, ↑K + 19 / 24 < c * (1 / 8) ∧ c * (1 / 8) ≤ ↑K + 7 / 8) (hslow : 3 * c < b)
+  (hwbT : Fresh.InWay b (1 / 8))
+  (hmTB : Fresh.IsMove (Finset.image g Finset.univ) (1 / 8) (Fresh.nextOpening b (1 / 8)))
+  (hwcB : Fresh.InWay c (Fresh.nextOpening b (1 / 8)))
+  (hmBC :
+    Fresh.IsMove (Finset.image g Finset.univ) (Fresh.nextOpening b (1 / 8))
+      (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8))))
+  (hwbC : Fresh.InWay b (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8))))
+  (hmCD :
+    Fresh.IsMove (Finset.image g Finset.univ) (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8)))
+      (Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8)))))
+  (hwfD : Fresh.InWay f (Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8)))))
+  (hmDE :
+    Fresh.IsMove (Finset.image g Finset.univ) (Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8))))
+      (Fresh.nextOpening f (Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8))))))
+  (hclearcE :
+    ¬Fresh.InWay c (Fresh.nextOpening f (Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8)))))) :
+  have B := Fresh.nextOpening b (1 / 8);
+  have C := Fresh.nextOpening c B;
+  have D := Fresh.nextOpening b C;
+  have E := Fresh.nextOpening f D;
+  N8Review.TailFreshClearAtESelectorDec3V4.OutsiderAt (Finset.image g Finset.univ) b c f E ∨
+    ∃ F,
+      F = Fresh.nextOpening b E ∧
+        Fresh.IsMove (Finset.image g Finset.univ) E F ∧
+          (N8Review.TailFreshClearAtESelectorDec3V4.OutsiderAt (Finset.image g Finset.univ) b c f F ∨
+            Fresh.InWay c F ∧
+              ∃ G,
+                G = Fresh.nextOpening c F ∧
+                  Fresh.IsMove (Finset.image g Finset.univ) F G ∧
+                    (N8Review.TailFreshClearAtESelectorDec3V4.OutsiderAt (Finset.image g Finset.univ) b c f G ∨
+                      ∃ H,
+                        H = Fresh.nextOpening b G ∧
+                          Fresh.IsMove (Finset.image g Finset.univ) G H ∧
+                            N8Review.TailFreshClearAtESelectorDec3V4.OutsiderAt (Finset.image g Finset.univ) b c f H))
+'N8Review.TailFreshAtEGapRatioDec3V1.ratio_from_return_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.TailFreshAtEGapRatioDec3V3.actual_event_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.TailFreshClearEntryDec3V2.fresh_clear_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.TailFreshClearAtESelectorDec3V4.b_selected_at_E_clear_c_forces_outsider' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFreshClearJoinDec3V4.normalized_fresh_clear_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,5 @@
+Fresh/FixedRClass.lean:24:4: warning: The namespace 'FixedRClass' is duplicated in the declaration 'Fresh.FixedRClass.FixedRClass'
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+'Fresh.FixedRClass.fixedR_isolation' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.FixedRClass.fixedRList_isolation' depends on axioms: [propext, choice, Quot.sound]

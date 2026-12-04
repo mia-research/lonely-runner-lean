@@ -1,0 +1,14 @@
+'_private.TailThirdHandoverV2.0.N8Review.TailThirdHandover.captured_exit_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailThirdHandoverV2.0.N8Review.TailThirdHandover.recapture_past_exit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailThirdHandoverV2.0.N8Review.TailThirdHandover.captured_max' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailThirdHandover.returned_second_excludes_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.TailThirdHandoverV2.0.N8Review.TailThirdHandover.repeated_first_late_fresh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailThirdHandover.normalized_tail_third_handover' depends on axioms: [propext, Classical.choice, Quot.sound]

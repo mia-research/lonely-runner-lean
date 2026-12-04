@@ -1,0 +1,291 @@
+{
+  "trust_boundary": "Rebuilt local dependencies for this surface only; external package/toolchain oleans trusted. No existing campaign build fallback.",
+  "modules": {
+    "LonelyRunner.LRC.Defs": {
+      "status": "checked",
+      "source_sha256": "343656c38558cc5a03f2c6d12d46837fe8ece21b26a4dda727aaad8da133d565",
+      "dependency_output_hashes": {},
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "LonelyRunner/LRC/Defs.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_build_v2/LonelyRunner/LRC/Defs.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 11.395,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_logs_v2/LonelyRunner.LRC.Defs.log",
+      "output_sha256": "c904384378573f15ff4e8da22340e1b198ba42105b2d9ad03756b89b904e689d"
+    },
+    "LonelyRunner.LRC.ConstructionN.Parts": {
+      "status": "checked",
+      "source_sha256": "59ae3e07ae9771c4ada1ca13312af23d3b3112a7412c531e13ed2e82c6a5ed74",
+      "dependency_output_hashes": {
+        "LonelyRunner.LRC.Defs": "c904384378573f15ff4e8da22340e1b198ba42105b2d9ad03756b89b904e689d"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "LonelyRunner/LRC/ConstructionN/Parts.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_build_v2/LonelyRunner/LRC/ConstructionN/Parts.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 2.457,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_logs_v2/LonelyRunner.LRC.ConstructionN.Parts.log",
+      "output_sha256": "a4b47b4d8de03cfa7e974c89088f69b0794e9f772a2bd266d3dd6126211cd70f"
+    },
+    "LonelyRunner.LRC.ConstructionN.LemmaPass": {
+      "status": "checked",
+      "source_sha256": "39e1088ed3615700d6e1c89dba6e517499d34660c51df8cf6dd1ac79f9daf8fc",
+      "dependency_output_hashes": {
+        "LonelyRunner.LRC.ConstructionN.Parts": "a4b47b4d8de03cfa7e974c89088f69b0794e9f772a2bd266d3dd6126211cd70f"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "LonelyRunner/LRC/ConstructionN/LemmaPass.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_build_v2/LonelyRunner/LRC/ConstructionN/LemmaPass.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 4.191,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_logs_v2/LonelyRunner.LRC.ConstructionN.LemmaPass.log",
+      "output_sha256": "cd69c28fd784a518e17a63fc36663bf81b01b42fae2354ec4bbf55c30be2d913"
+    },
+    "LonelyRunner.LRC.ConstructionN.Reference": {
+      "status": "checked",
+      "source_sha256": "2dde9883a40c07ac4676d381c69e9ab8ac512e04596cb5754d8888c3d0fdec5b",
+      "dependency_output_hashes": {
+        "LonelyRunner.LRC.ConstructionN.LemmaPass": "cd69c28fd784a518e17a63fc36663bf81b01b42fae2354ec4bbf55c30be2d913"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "LonelyRunner/LRC/ConstructionN/Reference.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_build_v2/LonelyRunner/LRC/ConstructionN/Reference.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 2.399,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_logs_v2/LonelyRunner.LRC.ConstructionN.Reference.log",
+      "output_sha256": "ba7b083e2585558f213eda1ae887368915686d192fee06ece1da46170154299d"
+    },
+    "LonelyRunner.LRC.ConstructionN.Gaps": {
+      "status": "checked",
+      "source_sha256": "2f942fe1471f4a227f18feb16f92c71849314278e1b47f4d2fd0fbc738e4f7ee",
+      "dependency_output_hashes": {
+        "LonelyRunner.LRC.ConstructionN.Reference": "ba7b083e2585558f213eda1ae887368915686d192fee06ece1da46170154299d"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "LonelyRunner/LRC/ConstructionN/Gaps.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_build_v2/LonelyRunner/LRC/ConstructionN/Gaps.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 3.185,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_logs_v2/LonelyRunner.LRC.ConstructionN.Gaps.log",
+      "output_sha256": "60ba1598012ea478e392ba4c486e6dc1c0250b8e160dc8756798cd62f04d4e3b"
+    },
+    "LonelyRunner.LRC.ConstructionN.Sorted": {
+      "status": "checked",
+      "source_sha256": "47d6f927945c29279d56ce9eccb6267c5cfd314ef89155ce8faaa658f2dc1eda",
+      "dependency_output_hashes": {
+        "LonelyRunner.LRC.ConstructionN.Gaps": "60ba1598012ea478e392ba4c486e6dc1c0250b8e160dc8756798cd62f04d4e3b"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "LonelyRunner/LRC/ConstructionN/Sorted.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_build_v2/LonelyRunner/LRC/ConstructionN/Sorted.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 3.367,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_logs_v2/LonelyRunner.LRC.ConstructionN.Sorted.log",
+      "output_sha256": "0d0b06d143a36b685c8bed378544bf6f4ed92ef6724ac633fb9e1371336e0a1d"
+    },
+    "LonelyRunner.LRC.ConstructionN.Grid": {
+      "status": "checked",
+      "source_sha256": "2a6371c374b4da0803ca8be53f4e18c7546bf482a4e21c0e1c54c0ee3e7aa99b",
+      "dependency_output_hashes": {
+        "LonelyRunner.LRC.ConstructionN.Sorted": "0d0b06d143a36b685c8bed378544bf6f4ed92ef6724ac633fb9e1371336e0a1d"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "LonelyRunner/LRC/ConstructionN/Grid.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_build_v2/LonelyRunner/LRC/ConstructionN/Grid.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 3.329,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_logs_v2/LonelyRunner.LRC.ConstructionN.Grid.log",
+      "output_sha256": "87c795307afb82f9397178bf5356fec45c4f300e0800a69b25b24ef740d74bd6"
+    },
+    "LonelyRunner.LRC.ConstructionN.Integrality": {
+      "status": "checked",
+      "source_sha256": "a7bf66e26ba22a9ad07b843f67d0637cf3af9ef932a9835c94e06d8b97693f7d",
+      "dependency_output_hashes": {
+        "LonelyRunner.LRC.ConstructionN.Grid": "87c795307afb82f9397178bf5356fec45c4f300e0800a69b25b24ef740d74bd6"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "LonelyRunner/LRC/ConstructionN/Integrality.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_build_v2/LonelyRunner/LRC/ConstructionN/Integrality.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 3.262,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_logs_v2/LonelyRunner.LRC.ConstructionN.Integrality.log",
+      "output_sha256": "9a3bb5f42630e82a34d4a7b11be2d5956ea1bd05591067d7748c052e38630614"
+    },
+    "LonelyRunner.LRC.ConstructionN.Band": {
+      "status": "checked",
+      "source_sha256": "5b87c96ba5ea299fda1cf8dc2234c98408673d0e1800c40b4dbcad035566e180",
+      "dependency_output_hashes": {
+        "LonelyRunner.LRC.ConstructionN.Integrality": "9a3bb5f42630e82a34d4a7b11be2d5956ea1bd05591067d7748c052e38630614"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "LonelyRunner/LRC/ConstructionN/Band.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_build_v2/LonelyRunner/LRC/ConstructionN/Band.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 4.357,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_logs_v2/LonelyRunner.LRC.ConstructionN.Band.log",
+      "output_sha256": "d7da47c2a0672e852657a91c7c2bd2d18173c7e9bc7c681c7af323f78a29212a"
+    },
+    "LonelyRunner.LRC.Cascade.Iteration": {
+      "status": "checked",
+      "source_sha256": "f39dae264df8c22150fe789294a3bbbaa5ed180fcd5368f2d658c7f2705235c8",
+      "dependency_output_hashes": {
+        "LonelyRunner.LRC.ConstructionN.Band": "d7da47c2a0672e852657a91c7c2bd2d18173c7e9bc7c681c7af323f78a29212a"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "LonelyRunner/LRC/Cascade/Iteration.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_build_v2/LonelyRunner/LRC/Cascade/Iteration.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 8.441,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_logs_v2/LonelyRunner.LRC.Cascade.Iteration.log",
+      "output_sha256": "d86373d5490fe8c98b20eb43deacd3d7db65658ec309011ddbb56228ea25cb0d"
+    },
+    "LonelyRunner.LRC.Cascade.Flanks": {
+      "status": "checked",
+      "source_sha256": "df30a35feebd60057dd005d2e904dcaa5672e0ad2c1ed3a5252983e7a4b07c66",
+      "dependency_output_hashes": {
+        "LonelyRunner.LRC.Cascade.Iteration": "d86373d5490fe8c98b20eb43deacd3d7db65658ec309011ddbb56228ea25cb0d",
+        "LonelyRunner.LRC.ConstructionN.LemmaPass": "cd69c28fd784a518e17a63fc36663bf81b01b42fae2354ec4bbf55c30be2d913"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "LonelyRunner/LRC/Cascade/Flanks.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_build_v2/LonelyRunner/LRC/Cascade/Flanks.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 10.669,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_logs_v2/LonelyRunner.LRC.Cascade.Flanks.log",
+      "output_sha256": "a5fb8480051277202788ada2964a1e0f46fb6867bc56861cdac9201762405e5a"
+    },
+    "LonelyRunner.LRC.Cascade.Arrangement": {
+      "status": "checked",
+      "source_sha256": "9aad5318cd965f706dad81bb8a449ff99972d78b1e4d0f2df5d650198558cde6",
+      "dependency_output_hashes": {
+        "LonelyRunner.LRC.Cascade.Flanks": "a5fb8480051277202788ada2964a1e0f46fb6867bc56861cdac9201762405e5a"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "LonelyRunner/LRC/Cascade/Arrangement.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_build_v2/LonelyRunner/LRC/Cascade/Arrangement.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 3.64,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_logs_v2/LonelyRunner.LRC.Cascade.Arrangement.log",
+      "output_sha256": "e091de9545b64e61a830f91ec291caf872837822f8aa83d2ad45f77293a2ad15"
+    },
+    "LonelyRunner.LRC.Spec.APGridView": {
+      "status": "checked",
+      "source_sha256": "a9685547a9806dbb1c93d4df1e71285996f038fe71cb4277ccae5d6913f5f350",
+      "dependency_output_hashes": {
+        "LonelyRunner.LRC.Defs": "c904384378573f15ff4e8da22340e1b198ba42105b2d9ad03756b89b904e689d",
+        "LonelyRunner.LRC.Cascade.Arrangement": "e091de9545b64e61a830f91ec291caf872837822f8aa83d2ad45f77293a2ad15"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "LonelyRunner/LRC/Spec/APGridView.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_build_v2/LonelyRunner/LRC/Spec/APGridView.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 32.932,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_logs_v2/LonelyRunner.LRC.Spec.APGridView.log",
+      "output_sha256": "3097e6acb49421913a682141096eb536629ad4f354df14bce8d8c488878d246c"
+    },
+    "LonelyRunner.LRC.Spec.ArrangementShapeN": {
+      "status": "checked",
+      "source_sha256": "93b6dde804b2c0a5d57a5cfb8f73e3b4a24b5277c4e037f6017e6846a46b1e66",
+      "dependency_output_hashes": {
+        "LonelyRunner.LRC.Cascade.Arrangement": "e091de9545b64e61a830f91ec291caf872837822f8aa83d2ad45f77293a2ad15"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "LonelyRunner/LRC/Spec/ArrangementShapeN.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_build_v2/LonelyRunner/LRC/Spec/ArrangementShapeN.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 5.236,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/original_isolated_logs_v2/LonelyRunner.LRC.Spec.ArrangementShapeN.log",
+      "output_sha256": "6c38e4bb8c8b01ef370bab56f5127baa39b8aaacd56828ede3a0cb65204af7f9"
+    }
+  },
+  "lean_version": "Lean (version 4.29.1, arm64-apple-darwin24.6.0, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)",
+  "external_paths": [
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/Cli/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/batteries/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/Qq/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/aesop/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/proofwidgets/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/importGraph/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/plausible/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/mathlib/.lake/build/lib/lean",
+    "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/lib/lean"
+  ],
+  "requested_targets": [
+    "LonelyRunner.LRC.Spec.APGridView",
+    "LonelyRunner.LRC.Spec.ArrangementShapeN"
+  ],
+  "surface": "original",
+  "closure_size": 14,
+  "closure_checked": 14
+}

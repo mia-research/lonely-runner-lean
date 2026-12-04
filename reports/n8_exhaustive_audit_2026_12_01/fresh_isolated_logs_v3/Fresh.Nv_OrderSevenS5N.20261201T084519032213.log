@@ -1,0 +1,9 @@
+Fresh/Nv_OrderSevenS5N.lean:196:38: warning: unused variable `hnd_e`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenS5N.lean:253:38: warning: unused variable `hnd_e1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenS5N.lean:253:66: warning: unused variable `hnd_e2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

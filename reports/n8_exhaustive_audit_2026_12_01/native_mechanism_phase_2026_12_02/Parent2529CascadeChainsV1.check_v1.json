@@ -1,0 +1,43 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 37.62699670798611,
+  "source_sha256": "4f94e0029424dc7ebf1fd0ca41d76b7993a47067d1107dc0812938d6e70baed3",
+  "output_sha256": "2de193a2ff04c67a673aa73470693efa98670f48006d37a58da90b0d2f8cf763",
+  "log_sha256": "ee1af3e1aa19f051ca191e9bb850154dd0a2d2115683f6900adbac7bceea543f",
+  "axiom_rows": [
+    [
+      "N8Review.Parent2529CascadeChains.fixes_after_zero_moves",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Parent2529CascadeChains.fixes_after_one_move",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Parent2529CascadeChains.fixes_after_two_moves",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Parent2529CascadeChains.fixes_after_three_moves",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Parent2529CascadeChains.fixes_after_four_moves",
+      "propext, Classical.choice, Quot.sound"
+    ]
+  ],
+  "canonical_dependencies": {
+    "Fresh.Cascade": {
+      "source_sha256": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+      "output_sha256": "465b6a9f2bfe3afee9aaa999eec51357b3c279b8b43eeea0daf6419640100435"
+    },
+    "Fresh.Framework": {
+      "source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "output_sha256": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf"
+    }
+  },
+  "report_dependencies": {},
+  "compiler_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+  "canonical_manifest_unchanged": true,
+  "trust_boundary": "Checked local sources/output hashes; external pinned package/toolchain artifacts trusted."
+}

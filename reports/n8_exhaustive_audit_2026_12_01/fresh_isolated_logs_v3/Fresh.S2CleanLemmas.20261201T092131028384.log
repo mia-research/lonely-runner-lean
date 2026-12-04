@@ -1,0 +1,4 @@
+'Fresh.OneMover.clear2_symm' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.wit_pt' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.r1_rect' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.big_both' depends on axioms: [propext, choice, Quot.sound]

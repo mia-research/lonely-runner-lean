@@ -1,0 +1,9 @@
+'N8Review.Root1USlowLandingRollingDec3V5.slow_landing_x5_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1USlowLandingRollingDec3V5.slow_landing_x6_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1USlowLandingRollingDec3V5.V1_actual_fixed_or_x4_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

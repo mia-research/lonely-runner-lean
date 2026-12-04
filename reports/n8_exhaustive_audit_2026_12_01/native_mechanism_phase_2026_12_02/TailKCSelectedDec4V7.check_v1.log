@@ -1,0 +1,219 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V7.lean:162:6: error: Tactic `simp` failed with a nested error:
+(deterministic) timeout at `whnf`, maximum number of heartbeats (800000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V7.lean:96:2: error: unsolved goals
+case pos
+ds : Finset ℝ
+hno : NoFirstClear ds
+hmin : ∀ u ∈ ds, 1 ≤ u
+b c f x H J K : ℝ
+hbmem : b ∈ ds
+hcmem : c ∈ ds
+hfmem : f ∈ ds
+hxmem : x ∈ ds
+hb19 : 19 < b
+hcb : 3 * c < b
+hfc : 7 * f < 3 * c
+hcx : 7 * x < 3 * c
+hxb : 3 * x < b
+hHlo : 1 / 8 < H
+hHhi : H < 91 / 228
+hwxH : InWay x H
+hJ : J = nextOpening x H
+hwBJ : InWay b J
+hK : K = nextOpening b J
+hcK : InWay c K
+hfK : InWay f K
+hmK : IsMove ds K (nextOpening c K)
+hb : 0 < b
+hc : 0 < c
+hf : 0 < f
+hx : 0 < x
+hxlower : 1 ≤ x
+hKbounds : 1 / 8 < K ∧ K < 2869 / 4332
+hJK : J < K
+hgapB : 0 < nextOpening b J - J ∧ b * (nextOpening b J - J) < 1 / 4
+hBKprod : b * (K - J) < 1 / 4
+hxbRatio : x / b < 1 / 3
+hxbpos : 0 < b * (K - J)
+hp1 : x / b * (b * (K - J)) < 1 / 3 * (b * (K - J))
+hp2 : 1 / 3 * (b * (K - J)) < 1 / 12
+hmulx : x / b * (b * (K - J)) = x * (K - J)
+hxgapJK : x * (K - J) < 1 / 12
+NX : ℤ
+hNX : |x * H - ↑NX| < 1 / 8
+hxJphase : x * J = ↑NX + 1 / 8
+M : ℝ
+hM : M = nextOpening c K
+hMlo : 1 / 8 < M
+hMhi : M < 7 / 8
+hcMclear : ¬InWay c M
+hfMclear : ¬InWay f M
+hxMclear : ¬InWay x M
+h1Mclear : ¬InWay 1 M
+hq : b ∈ ds
+hwq : InWay b M
+hmq : IsMove ds M (nextOpening b M)
+hqc : b ≠ c
+hqf : b ≠ f
+hqx : b ≠ x
+hq1 : b ≠ 1
+N : ℝ := nextOpening b M
+hMN : M < N
+hbclearN : ¬InWay b N
+hgapcK : 0 < nextOpening c K - K ∧ c * (nextOpening c K - K) < 1 / 4
+hcBig : 7 / 3 < c
+hcsmall : 1 / 4 / c < 3 / 28
+hcprodMK : c * (M - K) < 1 / 4
+hcgapMK : M - K < 3 / 28
+hMbound : M < 2869 / 4332 + 3 / 28
+hgapBN : 0 < nextOpening b M - M ∧ b * (nextOpening b M - M) < 1 / 4
+hbprodMN : b * (N - M) < 1 / 4
+hbsmall : 1 / 4 / b < 1 / 76
+hNgap : N - M < 1 / 76
+hNhi : N < 7 / 8
+hNlo : 1 / 8 < N
+hmoveMN : IsMove ds M N
+hcratio : c / b < 1 / 3
+hcfRatio : f / c < 3 / 7
+hfbRatio : f / b < 1 / 7
+hxbRatio' : x / b < 1 / 3
+hxcRatio : x / c < 3 / 7
+hcprodMN : c * (N - M) < 1 / 12
+NC : ℤ
+hNC : |c * K - ↑NC| < 1 / 8
+hcMphase : c * M = ↑NC + 1 / 8
+hcNphase : c * N = ↑NC + 1 / 8 + c * (N - M)
+hcNclear : ¬InWay c N
+hfKopenmax : nextOpening c K ≤ nextOpening c K ∧ nextOpening f K ≤ nextOpening c K
+L : ℝ := nextOpening f K
+hKL : K < L
+hLM : L ≤ M
+NF : ℤ
+hNF : |f * K - ↑NF| < 1 / 8
+hfLphase : f * L = ↑NF + 1 / 8
+⊢ (∃ M q,
+      M = nextOpening c K ∧
+        1 / 8 < M ∧
+          M < 7 / 8 ∧
+            ¬InWay c M ∧
+              ¬InWay f M ∧
+                ¬InWay x M ∧
+                  ¬InWay 1 M ∧
+                    q ∈ ds ∧ InWay q M ∧ IsMove ds M (nextOpening q M) ∧ q ≠ b ∧ q ≠ c ∧ q ≠ f ∧ q ≠ x ∧ q ≠ 1) ∨
+    ∃ M N q,
+      M = nextOpening c K ∧
+        N = nextOpening b M ∧
+          1 / 8 < M ∧
+            M < 7 / 8 ∧
+              q = b ∧
+                InWay b M ∧
+                  IsMove ds M N ∧
+                    1 / 8 < N ∧
+                      N < 7 / 8 ∧
+                        ¬InWay b N ∧
+                          ¬InWay c N ∧
+                            ¬InWay f N ∧
+                              ¬InWay x N ∧
+                                ¬InWay 1 N ∧
+                                  ∃ r ∈ ds,
+                                    InWay r N ∧ IsMove ds N (nextOpening r N) ∧ r ≠ 1 ∧ r ≠ b ∧ r ≠ c ∧ r ≠ f ∧ r ≠ x
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V7.lean:66:41: error: unsolved goals
+case neg
+ds : Finset ℝ
+hno : NoFirstClear ds
+hmin : ∀ u ∈ ds, 1 ≤ u
+b c f x H J K : ℝ
+hbmem : b ∈ ds
+hcmem : c ∈ ds
+hfmem : f ∈ ds
+hxmem : x ∈ ds
+hb19 : 19 < b
+hcb : 3 * c < b
+hfc : 7 * f < 3 * c
+hcx : 7 * x < 3 * c
+hxb : 3 * x < b
+hHlo : 1 / 8 < H
+hHhi : H < 91 / 228
+hwxH : InWay x H
+hJ : J = nextOpening x H
+hwBJ : InWay b J
+hK : K = nextOpening b J
+hcK : InWay c K
+hfK : InWay f K
+hmK : IsMove ds K (nextOpening c K)
+hb : 0 < b
+hc : 0 < c
+hf : 0 < f
+hx : 0 < x
+hxlower : 1 ≤ x
+hKbounds : 1 / 8 < K ∧ K < 2869 / 4332
+hJK : J < K
+hgapB : 0 < nextOpening b J - J ∧ b * (nextOpening b J - J) < 1 / 4
+hBKprod : b * (K - J) < 1 / 4
+hxbRatio : x / b < 1 / 3
+hxbpos : 0 < b * (K - J)
+hp1 : x / b * (b * (K - J)) < 1 / 3 * (b * (K - J))
+hp2 : 1 / 3 * (b * (K - J)) < 1 / 12
+hmulx : x / b * (b * (K - J)) = x * (K - J)
+hxgapJK : x * (K - J) < 1 / 12
+NX : ℤ
+hNX : |x * H - ↑NX| < 1 / 8
+hxJphase : x * J = ↑NX + 1 / 8
+M : ℝ
+hM : M = nextOpening c K
+hMlo : 1 / 8 < M
+hMhi : M < 7 / 8
+hcMclear : ¬InWay c M
+hfMclear : ¬InWay f M
+hxMclear : ¬InWay x M
+h1Mclear : ¬InWay 1 M
+q : ℝ
+hq : q ∈ ds
+hwq : InWay q M
+hmq : IsMove ds M (nextOpening q M)
+hqc : q ≠ c
+hqf : q ≠ f
+hqx : q ≠ x
+hq1 : q ≠ 1
+hqb : ¬q = b
+⊢ (∃ M q,
+      M = nextOpening c K ∧
+        1 / 8 < M ∧
+          M < 7 / 8 ∧
+            ¬InWay c M ∧
+              ¬InWay f M ∧
+                ¬InWay x M ∧
+                  ¬InWay 1 M ∧
+                    q ∈ ds ∧ InWay q M ∧ IsMove ds M (nextOpening q M) ∧ q ≠ b ∧ q ≠ c ∧ q ≠ f ∧ q ≠ x ∧ q ≠ 1) ∨
+    ∃ M N q,
+      M = nextOpening c K ∧
+        N = nextOpening b M ∧
+          1 / 8 < M ∧
+            M < 7 / 8 ∧
+              q = b ∧
+                InWay b M ∧
+                  IsMove ds M N ∧
+                    1 / 8 < N ∧
+                      N < 7 / 8 ∧
+                        ¬InWay b N ∧
+                          ¬InWay c N ∧
+                            ¬InWay f N ∧
+                              ¬InWay x N ∧
+                                ¬InWay 1 N ∧
+                                  ∃ r ∈ ds,
+                                    InWay r N ∧ IsMove ds N (nextOpening r N) ∧ r ≠ 1 ∧ r ≠ b ∧ r ≠ c ∧ r ≠ f ∧ r ≠ x
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V7.lean:162:17: error: unexpected identifier; expected command
+'_private.TailKCSelectedDec4V7.0.N8Review.TailKCSelectedDec4V7.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailKCSelectedDec4V7.0.N8Review.TailKCSelectedDec4V7.actual_step_at_no_first_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailKCSelectedDec4V7.c_selected_K_forces_outsider_by_b_return' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,1433 @@
+{
+  "scope": "224 experimental/document Lean files in artifact baseline; exact SHA256 identity only, no heuristic role discharged",
+  "files": [
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/BandNoCarve.lean",
+      "sha256": "e0b05bbdc63d98be7122be4f795faafcd0a407ae2c852623f0672c9978d9e898",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/BandPinchData.lean",
+      "sha256": "d14186f029ef45e8bc924099c8d7995980b0751a42fdfd5fc227a9d9134a985a",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandPinchData.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/CarveExclusionCerts.lean",
+      "sha256": "7fc04a6be4063599ea918794002d43487e5de43925b5fed5e5a83bc136298e41",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/CarveExclusionCerts.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/Cascade.lean",
+      "sha256": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Cascade.lean",
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Cascade.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/CascadeLanding.lean",
+      "sha256": "262a0478915a03b9413f6b15da5ca8d9b2cf8194787c0f3dd964bc6224d9b88c",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/CascadeLanding.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/FilterAssembly.lean",
+      "sha256": "2469358fd298b91d06ea8ef2c2b04c6b99156ead78e1cca4a401cba44f238bbe",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/FilterSkeleton.lean",
+      "sha256": "7fc2c65569f95ae69c1d285ff1726c987e97259ef0343ee9ace46a24746c4fa0",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/Framework.lean",
+      "sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Framework.lean",
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Framework.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/FrontierFamilyCap.lean",
+      "sha256": "df5f800d2acee32e01d9a31880c3611e8ccf2965b4e669f9cb9c8fe32524bef7",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FrontierFamilyCap.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/KTaxonomy.lean",
+      "sha256": "808c0bcbc3fbe45e1240ecc6c07fb2225e41b794158d5643eefa3c441ea13a51",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/KTaxonomy.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/KernelProbe.lean",
+      "sha256": "42ae035dfd33c3a4fc3464bba9faa4bf6c97fe70ae3b03ac07d1b483257b9779",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/Localisation.lean",
+      "sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Localisation.lean",
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Localisation.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/OneMoverA.lean",
+      "sha256": "d424f3439e07bc45c40e72e153fbec772d5b898be5407bc12f2e85ea7a829ed6",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/OneMoverA.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/PinchCert.lean",
+      "sha256": "6e0b0962d486b3b63503a124ee676cc9fbcd00f111959de905a926af3c2a1dfa",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PinchCert.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/SpineSound.lean",
+      "sha256": "0e30e5f42fd989bd8f125a6948b5ff075682101e99cbf8f43c572feab7a9b701",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/lean_kernel/Fresh/SpineTotalData.lean",
+      "sha256": "a18301a7b03c7f040c3a7d5fefa333ad3c9323713990bf5ff86e875114b25afb",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalData.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/BandNoCarve.lean",
+      "sha256": "15eae968eefa52f39fdbc0a7bedf136629f6212a7edea29fbc6e88d053ae7233",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/BandPinchData.lean",
+      "sha256": "d14186f029ef45e8bc924099c8d7995980b0751a42fdfd5fc227a9d9134a985a",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandPinchData.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/BoundedClassicalProfiles.lean",
+      "sha256": "66abcfea32339dfec0ba8527e4fe70f1cee23f9142ba7b6da199df74dc9bcf6e",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/BufferedFast.lean",
+      "sha256": "821220b3f5ec63ebdef7012e560920a8aab8ebbe9159e07bbfdbeea37112c340",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/BufferedSectors.lean",
+      "sha256": "ce5f4f0289e6616efdb71d55d4d517339f940ba2f93b667fbb430ee1f519b1c5",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/CarveExclusionCerts.lean",
+      "sha256": "7fc04a6be4063599ea918794002d43487e5de43925b5fed5e5a83bc136298e41",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/CarveExclusionCerts.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/Cascade.lean",
+      "sha256": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Cascade.lean",
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Cascade.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/CascadeAnchor.lean",
+      "sha256": "8a2acfe32c6a2d160052d255fac8e2e22bfef434f53a4e1b99a62bfb92ee1606",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/CascadeFifthReading.lean",
+      "sha256": "4edc6e830e54183f7deee81572af5550693cdac92eff97ff53a1e7390669d0e3",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/CascadeFourthReading.lean",
+      "sha256": "9a6470c7f714486e4cd99297ae10b4fcb2f83b7547a2ba6408c6ee3576b49209",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/CascadeLanding.lean",
+      "sha256": "262a0478915a03b9413f6b15da5ca8d9b2cf8194787c0f3dd964bc6224d9b88c",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/CascadeLanding.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/CascadeNeighbours.lean",
+      "sha256": "3e5e736da55fd3dc524e6b8183ecf144add194bf0354eae25839c0ad8cf0b3bd",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/CascadeRadiusGrowth.lean",
+      "sha256": "9beb86f46d8aef37856b219346dcfd3d7a62baf993000b866e11d9d826f1e169",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/CascadeRejection.lean",
+      "sha256": "0524eb482a5935cb3add45766984a4b3ce76dd2e4638c9481fa4b1baff22f9d2",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/CascadeReplacementCell.lean",
+      "sha256": "8071e92f3280149534b636df6cf68d9102412c03bd2e4532d3f42773e2b719db",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/CascadeTwoDeviations.lean",
+      "sha256": "800e1e14b7edcb9ce4f9ea5ed618268d5b2b9d1155e27b2c99dfd941b2ced24d",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/CircuitProjection.lean",
+      "sha256": "09c8c3b03b0bb0f43296619d2d86d97eb95ec3843d2dd46cf1ad030b2a7fe856",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/Dilation.lean",
+      "sha256": "4595c27509404a63b68d0cd9d3987c6257016cd691da90342ac5214bcb01a5f6",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Dilation.lean",
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Dilation.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/Dmax.lean",
+      "sha256": "98db5b197627eb6d86ead1afb2c399c88a4b355355003a77ef42fa37f39cf241",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/DMax.lean",
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/DMax.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactCellRestoration.lean",
+      "sha256": "3b793d39d1e788b3a0564af1423830593cda21d90de5abf8df8a3ef93dd9e07f",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactClassicalBridge.lean",
+      "sha256": "ea702f867834d629e7fd5a49e140886df3b609d764da6dab5f01e3303f0483f6",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactClassicalReduction.lean",
+      "sha256": "0d54eb1f310614fa51ce136aaf03896863079fa9638289f9c68099f8dd40a153",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactClassicalResidual.lean",
+      "sha256": "bf959c2cd744e74472a1fda1fb0000a6f63f7c933c2cf9bb92898c5c77b116b4",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactFourReduction.lean",
+      "sha256": "bef56b4adad09d135480101abe2bb2239b51487e55d0b21ed8077e1d1e7e4c09",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExplicitFourierKernel.lean",
+      "sha256": "dfd51d440844fdcaad573494239daa9d0e825fa049b65eb373aeed2248406753",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FibreMargin.lean",
+      "sha256": "66598b43bf157a60901454b1e55b457b602d4e4198ac17ec58b0f6738a3bc688",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FibreTest.lean",
+      "sha256": "f2d72f0d08614ada739acd1032e290a744c41664b2472e38ac9145325a151533",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FilterAssembly.lean",
+      "sha256": "9798203b805b9a0cf90918f9489f2d3ed72977837c525c950bbe43c8e736d983",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FilterAssemblyPerBox.lean",
+      "sha256": "3a9ef57caa5335bba6ff6ae57fe3c83f25303f48c44b19e8fa36357c661294d7",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FilterAssemblyPerBoxV2.lean",
+      "sha256": "8d67692e6d1d82b6636ed144a481fee524894e8ad940a0998f4b6fb7c2a0e01d",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FilterShortcuts.lean",
+      "sha256": "11927171c6b05c3c60f588a9eabfab4a87f8605b50ad23c9c0e3fb4c644a2ab2",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FilterSkeleton.lean",
+      "sha256": "7fc2c65569f95ae69c1d285ff1726c987e97259ef0343ee9ace46a24746c4fa0",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FiniteKernels.lean",
+      "sha256": "6a822ca624f8de933a6155b8b6c3b2db711cf55e9956d6036c937c4cad11f44c",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FiniteRelations.lean",
+      "sha256": "1df659b455192cb2e8d33c863e6e2812205bfd75791ba803c109515cf0c72290",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FourCircleComplete.lean",
+      "sha256": "a2ae6b7bb8ee0ec27ea159fe604aa9785feecf26afdf189fe82ca9b6689985bf",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FourCircleGeometry.lean",
+      "sha256": "c4e793a6a0e0219a06e0389ec70d0dfe1f69b5837abc9e6f14a4fcaeb6ba98b7",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/Framework.lean",
+      "sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Framework.lean",
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Framework.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/FrontierFamilyCap.lean",
+      "sha256": "df5f800d2acee32e01d9a31880c3611e8ccf2965b4e669f9cb9c8fe32524bef7",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FrontierFamilyCap.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/GapPairs.lean",
+      "sha256": "d3a9c1f62fb59c13541778abf8f8437c39be60d033833ca76248a129e60232d8",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/GapSplice.lean",
+      "sha256": "b725c516fd77e8c1df1fe99217485a544cbb21a38ee042d1c39d4641cc0d035c",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/Grid.lean",
+      "sha256": "e3f71619f3414782e6634b9a6887fa2170d9b71120776d416fbc4008f5673ddb",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Grid.lean",
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Grid.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/GridNearFails.lean",
+      "sha256": "150d5a053a2043ecc9760970c4eff73a57deb14547105f28d1fa7330d5761597",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/GridNearFails.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/HarmonicArcs.lean",
+      "sha256": "e899ed06faadc8eda921cc982a9cd8a49d18e3cde3f8391cd811e4d3cef639d0",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/HarmonicChecked.lean",
+      "sha256": "9fe6a47115d2492426a86a6cb499a0f6273d20f7bba97ae647c2e79d6d0fd9fa",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/HarmonicCutoff.lean",
+      "sha256": "7d41911cad5616e0deb34a573a4f9ec72b2107e387615fceb64c71cf2a8c7fc9",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/HarmonicDBM.lean",
+      "sha256": "0ca08f2d44f31237e8c333de4f5754799973390daefc7beb8888b4dba7e08615",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/HarmonicFinite.lean",
+      "sha256": "8d6eb996628479370dd2adfce86f8c17d8f7ba439768ab3d6c918f9ad7ddaf49",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/HarmonicFrontier.lean",
+      "sha256": "8adc30b28562060534b27fbd57484c1cc8510df301fe5708042d40ce2eed6065",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/HarmonicFrontierChecked.lean",
+      "sha256": "26286392004f58f25a5d8ee821ca51e3ace5f320fbcaa7de6a20d4be88ed424a",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/HarmonicFrontierVerified.lean",
+      "sha256": "2d32357b6a3b262597a38aeaa75af31a313099b5411504326f34e9d94de4e0a7",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/HarmonicLift.lean",
+      "sha256": "9d4a3273ce547f8775384187ee63c7dbceeb90783d865ada774d5684c3aa647f",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/HarmonicPhase.lean",
+      "sha256": "d3bc7c11ea0898e75ae81f51984b8a8a6fca6acd746e14bb7d7180ff8cb8cc85",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/HarmonicRates.lean",
+      "sha256": "3667e2af5679dde8ee470ec9494a05bb8e12b08c629b23520203c7c8a7a807a4",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/HarmonicSlow.lean",
+      "sha256": "f74c396c931e367e5c81f419bd37a6ee792c6c90e27b8ab6f82787b05d4469a1",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/KTaxonomy.lean",
+      "sha256": "808c0bcbc3fbe45e1240ecc6c07fb2225e41b794158d5643eefa3c441ea13a51",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/KTaxonomy.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/LatticeRounding.lean",
+      "sha256": "8e9d527e8f7627f0d06c8d614a6d80ddcc4c5238f086e25ca1d0fbcff0eb021a",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/Localisation.lean",
+      "sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Localisation.lean",
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Localisation.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/LowRankFibres.lean",
+      "sha256": "11f8586381742f3a2724c57e286457463845c673af201609fc75d05b67ec9f42",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/OneMoverA.lean",
+      "sha256": "d424f3439e07bc45c40e72e153fbec772d5b898be5407bc12f2e85ea7a829ed6",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/OneMoverA.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/PairedSlow.lean",
+      "sha256": "b10d33cd4f0f88b23d79e0f74d70d3e8ee778aa9d1e8a8224c37beeb514aba37",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/PathForm.lean",
+      "sha256": "d29d36922d5c2030cc5abdcdd0442930037bea42c802d1a594836f62e33b12f6",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathForm.lean",
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/PathForm.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/PhaseFibres.lean",
+      "sha256": "789f2c6ea7096bb1f4ab6abac1766f2c4b89d0e0dbe75e2bdb6da8a49d46b02c",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/PinchCert.lean",
+      "sha256": "6e0b0962d486b3b63503a124ee676cc9fbcd00f111959de905a926af3c2a1dfa",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PinchCert.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ProjectedTest.lean",
+      "sha256": "4d57c83908c484fd1374a2b6e7ea290bd96fa6d23d698e1e18d0475681ecdf73",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/RankFour.lean",
+      "sha256": "0b1bd12954be4252083a601f7f2cc20c4b9180a0871c6df4ca0c076007470428",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/RankFourTransfer.lean",
+      "sha256": "e11cb5393add9be2da296f1d99b0760a570dd59a6f6e37d331f0501fc3a865a2",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/RankLadder.lean",
+      "sha256": "c1bde0ffacccba6500ea6cff388915ac431a8e3963f9de05401bd9e738125164",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/RationalAnnihilator.lean",
+      "sha256": "c6fedd8ca0132a67174420375380f1c2fabe962f54b648425361ba99f3d65bd5",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/SlowFiveReduction.lean",
+      "sha256": "f2ff7586b388ca32adef22e70f5366ae59be7149d7fdaa30cd2298cfd42f6320",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/SmallCircuits.lean",
+      "sha256": "bdacece4311b202f2861f4bb5210dd9e73249271ba39c9fbaad60918b01b48ac",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/SpineSound.lean",
+      "sha256": "0e30e5f42fd989bd8f125a6948b5ff075682101e99cbf8f43c572feab7a9b701",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/SpineTotalData.lean",
+      "sha256": "a18301a7b03c7f040c3a7d5fefa333ad3c9323713990bf5ff86e875114b25afb",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalData.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/SymbolicWindow.lean",
+      "sha256": "c9c357013ee7549e7bd03201e43f8faaa12195f50545a9443578eccb1c929590",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/TailFast.lean",
+      "sha256": "36ce3198b4d26d8f3cdf27068c70739465bdbc8c9014d422bd0c4f58d0525feb",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailFast.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/TailFastLadder.lean",
+      "sha256": "a24e9bd6f9778ecee8e6eaea54e70ef8192487d66e0c75238b460799d15ab729",
+      "identical_current_proof_sources": [
+        "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailFastLadder.lean"
+      ],
+      "status": "exact_current_duplicate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ThreeFast.lean",
+      "sha256": "7b59a649e208bbf48e82b4ae94bba35601bea5a141decc7a03e48786f3a28688",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/TorusAverage.lean",
+      "sha256": "0caf0895e7b892211ddbaaaf93b459e6fcf7726322b4858369e8f457d8e25475",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/TorusPolynomial.lean",
+      "sha256": "84555a7edc134bbae43d8b4ca6899c3ea6c7326c0d8ec6ec1faddd125f5b685b",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/TransferChecks.lean",
+      "sha256": "243c19ec4972a33e0103fc73f5bf962c8c3a6de2e2894a5e67b88d91b5fed66d",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/UniformPhaseAverage.lean",
+      "sha256": "d1abfdd63b86c1a1ce599bd876b729dcab9896249395beb756ab966f13f5913d",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/WindowObstruction.lean",
+      "sha256": "c14c63cef8694da3fc0e884f8532dff3bf3420ab743aac86d967f85aa47e8ce9",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/X24Checked.lean",
+      "sha256": "33096b52484d2c9d704f2848f33100e5508c33572b368ce780c32ae5459a2c96",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/X24Sound.lean",
+      "sha256": "005eeb06632f6f856dd03d409a0e66244a7dc3e65df6a9a340348798a6ef2be9",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/X24Theorem.lean",
+      "sha256": "42d0d534017a3b9c5b3164c5cab915358e531bc7cdcbba097859fb37a3497833",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/X24Total.lean",
+      "sha256": "4ad3614b833c3ca32848adb052074fa097d84ab0fedd285f2e771061bae0550a",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/HarmonicCompute.lean",
+      "sha256": "eb7c33eccf97d2e8719069a50e56209ac158928556ccce3a89b8ef1d94c163a6",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/X24Compute.lean",
+      "sha256": "1c255b0ad1f0ecdde19aa9f814915ea00fdb46a2a09cc4fc138d7423e807463d",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/ArithForm_v1.lean",
+      "sha256": "7443e8f460a093dcfe81c47e5b06e18805cdb197e3593f10ce2db39b0d62cdd8",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/Assembly_v1.lean",
+      "sha256": "b203349797c0f7d37b2409701a3c3bdb7075d3306e5e04d5f560e9b9b10af7cd",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/BlockerCount_v1.lean",
+      "sha256": "675ff72d27657ff988d1fd1089bbbeafeb35d21cea39bfe1ec1e7bd520ac1076",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/Bridge_v1.lean",
+      "sha256": "fe7b9a2996bb8df29e6f5eb785c772a41ae86e39124173371dcb5cc61d3dc70b",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/BufferRoom_v1.lean",
+      "sha256": "85487b69342156cdcc8fa1ee3fb4d1f5d3f95e04d63b82a41ecbe3d265ddac14",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/CanonicalCandidate_v1.lean",
+      "sha256": "a64b78db4355320bdb579c0c311393d04e31728825e24946d1998c59af7ae269",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/CardFour_v1.lean",
+      "sha256": "feeeaf1c419838f1a82481f62791b8c17e9302cc9712f00b84e3e88ebc65edec",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/CardSix_v1.lean",
+      "sha256": "3ec768e07adc5e12dfcb9ce7ac14f5500c67e2dfdd727bd9b18c04873aa8a026",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/CascadeRule_v1.lean",
+      "sha256": "45ea41b1e26cdd48cadd8a06523004ed3523be6813da866303b843b75cbf84c0",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/ChoiceProbe_v1.lean",
+      "sha256": "28aa4ded320dccbabb5544da093749842181bf2e7a3af472238791cd5eb99dd4",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/ChoiceProbe_v2.lean",
+      "sha256": "e85a35b8e3b86118e302be74ace9b24b11f5794bffb5b150f7933e105e3957a5",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/CoverCount_v1.lean",
+      "sha256": "f95fb862c593edb3c17fc15ae340fed956a2f5a8fe87d971a2dad1c22b3add8b",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/Degenerate2_v1.lean",
+      "sha256": "7ac5b31290f8ec66a933785d2153b735094fc763dad06e5200894d1f38d33ed5",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/Derestricted_v1.lean",
+      "sha256": "de3383b15eec5f28e98a25b05109999c5c94c2eb16f53fd76089c76e97c1042a",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/DilationBound_v1.lean",
+      "sha256": "ed82703a3d9071b69a08cd643577ac0bfc7a616bb804ba61038ed8c1dbeaa4d2",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/DivisorOrder6_v1.lean",
+      "sha256": "5b961c4c8956dbdf5de6907d0f0d5ffa3e730216d388f7df389850bd377e52f0",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/DminClearance_v1.lean",
+      "sha256": "7fe593ce64325144b8209d9e40823b9d9a0f583de7211f0c61621e5708af290b",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/EdgeWitness_v1.lean",
+      "sha256": "269b60e7d01164cb5ec5c1bc2b5a8c22c5a7870fb9569f46ffe0939243c117f4",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/ExactBlock_v1.lean",
+      "sha256": "1fb1e49fb833d4c329bdf6549da589b0d13845d252b2493e6ac913d922e48c37",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/FirstLap_v1.lean",
+      "sha256": "a9e3c94218b5dce8673e17aa2a309b3d554679e3342fe0677317f249c68cc91a",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/FlankBridge_v1.lean",
+      "sha256": "3efa49b33c12308ecf27f28db68c09c55c9e45f2bc1d58ea7f5a8d7b10d81fd8",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/FourResidues_v1.lean",
+      "sha256": "5abcce05633664922a26fcec1807c872f8acccefcc14e279c0922103515a280c",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/GapRule_v1.lean",
+      "sha256": "35be8fc9398bd8e9b9e114765e47a35095de3f888abf745b1742c9b472748e92",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/GapThreshold_v1.lean",
+      "sha256": "d6b508ee60cd765c4d40faa91ea70fd4efab27503ba4d83c055de47c88b6c716",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/GeneralOrder_v1.lean",
+      "sha256": "1a481b6f423dfcd17306e977fcd0a1cb4f781874d519d137a8be2c02cec88b6b",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/GeneralReflect_v1.lean",
+      "sha256": "f0a07c50ac53f8167e23b4c2bd49fe20ca434916554afd20d14bd4c9aac488c9",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/GridNeighbour_v1.lean",
+      "sha256": "a464411edebd15d44bd01e69b2a6390eb3fd2cb9bf59ee22eeee77350c4222e5",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/Guard_v1.lean",
+      "sha256": "abf3e727c5eaf58e7f97f46cb48a7bb3a17afd0376aaaef7c3fdefc7c4ed2cb9",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/Involution_v1.lean",
+      "sha256": "d1c26755bbc4532a2f2f87b734137866fab1accbbed8e246b4f46957018ca284",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/IrrationalCascade_v1.lean",
+      "sha256": "2520f2dcf9b08fb3a45d8204a39a08556a6263b0d66bb12d7d0da791a4052a0d",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/IrrationalDemo_v1.lean",
+      "sha256": "f9913c851b74457abc95b3df95608c2ae8cde1e0ab5c031f82f1f8e46270f2a3",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/IsolatingPair_v1.lean",
+      "sha256": "7fb60fdd9abacdd4cc05308b8ec9b85c9662ab1b3494c0ee20662f6844d1d7d3",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/LastClass_v1.lean",
+      "sha256": "fcc7093d1c1556d8cfc803c7f62c02efd3ee0c0225c10f4c32a96764a254c3b4",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/MinusSeven_v1.lean",
+      "sha256": "04b2f9cea2ea3bd19c58d8817ca3df7a995d68da0cd9c985dfeef165acbdde0a",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/MomentIterationN_v1.lean",
+      "sha256": "2e953229295e205ab472906f2f7bcc9bdb453079d7c2f254f68888338c8bda9c",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/MomentIterationN_v14.lean",
+      "sha256": "750a696f161bab9770d55d9406773a0c9d114be9f4c3f2e0c8c6b1c70e95bc0b",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/MomentIterationN_v2.lean",
+      "sha256": "c9ee609d8045864b119d64ababf6431224057e3f58a97fb37eaa287dedfafaef",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/MomentIterationN_v3.lean",
+      "sha256": "b7d262f49c95ff83f82b3e2dc4f2a5cbc914f739b6c87bd96a1fada29eac61bb",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/MomentIterationN_v4.lean",
+      "sha256": "9c6d5a6801a03484431f2302b6b46f4db9b11b8a4eca9fc456dc3404a9e31889",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/MomentIterationN_v5.lean",
+      "sha256": "769a7b23a8e8ef36473c72ddf92aa681e88251f13f923ee72deb8790bccba1f1",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/MomentIterationN_v6.lean",
+      "sha256": "20a610e87786c13777d40069c0351054c1f5fe8d1027ce5c2110370ec9ba1dc7",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/MomentIterationN_v7.lean",
+      "sha256": "e9c48f66258d5fb55e6eab4c482a72c211cf6d61986a19f2e7cf43ac9c39d23c",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/MomentIteration_v1.lean",
+      "sha256": "eb5214fe5a93054deba7f21bbd318ac8c9b467d86becc61ec5ef3245250e3063",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/MomentIteration_v2.lean",
+      "sha256": "d146dc831ec1d5246c07423a80386589fd395a39a3e2bb6734ffb3f62b835eb3",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/MomentIteration_v3.lean",
+      "sha256": "b6e542aaef9b4d891092f66cc42da60622705f9e9e421ac8d7f3df1caa6b8bb8",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/MomentIteration_v4.lean",
+      "sha256": "e513c0129545250c1795acbb35c5072e50f8aa4853a766db419d737e06dddba1",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/MomentIteration_v5.lean",
+      "sha256": "9139823f9e939bd05e12f26a775ccdc2e32d9cc1c34b395b6f7a590fc741806f",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/MomentIteration_v6.lean",
+      "sha256": "042330a5216d1cc44283e74cc1b1d67d71f3a3e7c2911a0e0d611fbf79e2168c",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/MoveRule_v1.lean",
+      "sha256": "c569aa4f0851bdb257e445fa321e3d5ba8ed1d79a803c23efa53f3c33ed53051",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/NoFinitePoints_v1.lean",
+      "sha256": "1aed487a03d92f5f3980c9561026937414e6cebe31f3ffe4ebe6d15116ed9a97",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/OddSublattice_v1.lean",
+      "sha256": "f1562f070f19281cb8386da8a6f062000ffdb51b4d25fc16c0fe2c489d8caa19",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/Openings_v1.lean",
+      "sha256": "12d8eb08d92c45c60496c0c6a29561134acc05a6ab89e0cc64a5de6fe671cfe1",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/RBand_v1.lean",
+      "sha256": "2cdf1463ec725f9c743829e6cfebe8c5a8ba860d0beb2e3bbca2356e2ecae917",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/RCapObligation_v1.lean",
+      "sha256": "4b95130a87d304cd50b69e751e8143489c7a147beac682d7619d9a5270a82a94",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/ReachRule_v1.lean",
+      "sha256": "3f8f9fff8c1a211d0966f67f70ddca840c38f51a2c1795538648ec9109d906fb",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/RealDoor_v1.lean",
+      "sha256": "4bedd40f94ac9ad7ce5912b14819924db1f9ebe8d4c6e6f31971bbb48d223d92",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/ReducedOpen_v1.lean",
+      "sha256": "c5a075726fec616fe4804d4a3ad30017caa7f924ed0eb0be03614c6f3288fe7c",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/Rescale_v1.lean",
+      "sha256": "60cea7abfd611cb4e6764a6c33d503019870395a61311a607f6220da8c63786c",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/ResiduePartition_v1.lean",
+      "sha256": "06807053dd5fbb226e3bf10b8c7fe6f022091a0c9a494005c98ec1fcb1ff7206",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/SingleLevelGeneral_v1.lean",
+      "sha256": "1541190dc8050832e8ff1de78cb23927ad10132ba0787f9ceb9df42de1ab0a13",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/SmallModuli_v1.lean",
+      "sha256": "3655d3fb42f38557ab63a1ff50cbe895c595a9155546a2cf1d042e77594e6c11",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/SmallQFlank_v1.lean",
+      "sha256": "658c94933adf8b5815d3c655448ee795a0ccf06a0dbb32a550d7e9218bc194ac",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/SolutionPair_v1.lean",
+      "sha256": "72303460299f21174f56042c09e840b2db691c8ec6ce9277f73e981b1c0304a8",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/SplitLaw_v1.lean",
+      "sha256": "dfcf29b3736d04b453d94e01d532358e5b892af6fa12db8bc81a128e0219756f",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/TimeReversal_v1.lean",
+      "sha256": "7f49c3de5d55b761c779d2e8edf35b183439d2ac3d14571cb6b1f480f281195f",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/TwoMover_v1.lean",
+      "sha256": "2aba1629ef69fc7135324a2fd90310f2880f865bf8a8c2df83f964a96c40f749",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/TwoPatterns_v1.lean",
+      "sha256": "6f48dddb3157d01da12aff574cf94ae50bb84e0d944326f27433674c4658a84c",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/TwoWalker_v1.lean",
+      "sha256": "9b59e09937c05301f03eb4ff5d2605234554e047d7ecb51a6a4c903d00b2a3c4",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/WindowGeometry_v1.lean",
+      "sha256": "9968a0f124d97317c816c607b38475e61d17fcd798514f4727c73bf5076d7e3a",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/WitnessFamily_v1.lean",
+      "sha256": "7c04e7093c6288de8a5072deb5e78440ad973181c3450a3a5683692f15b0cf0f",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/doorsN_check_v1.lean",
+      "sha256": "e012c91906269cb8ae794fe204f52a6885f828ebcae7fc099eea408f3ec8de38",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/doorsN_full_check_v1.lean",
+      "sha256": "52dafa30750a15ff4196156ea4db547453288029bab9850f2b4fd62fdd15aa65",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/e925_item2_memtest_v1/Mem_import.lean",
+      "sha256": "46933e830cace0078c73064cf7fa1bf253c1909f92c6f9b2f24e45a8b8d88c98",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/e925_item2_memtest_v1/Mem_k1.lean",
+      "sha256": "f927fbca093ecaf9194280f0f7d92569e17e81bce510c12f819528752fab6e4b",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/e925_item2_memtest_v1/Mem_k2.lean",
+      "sha256": "dc74b036ddbf4ffc71d059f7ec05eb26a56a7a62be67b20377e9b6f94aac7935",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/e925_item2_memtest_v1/Mem_one2.lean",
+      "sha256": "cafcd49bf33eb32d91da6dea3b870efa2394b2c07ec35ec73a2a6c2022bd3d95",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/e925_item2_memtest_v1/Mem_two.lean",
+      "sha256": "3e61ac0c7a7a5921901ac1a95a1dc2cca17613267f4ed3da1610daa6236583cf",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/fiveint_axioms_v1.lean",
+      "sha256": "101fb8775b6f10af0e6fa07eb06cd6bb52f5528dbc28eed20c6ce1bf938afd8b",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/flankfinite_axioms_v1.lean",
+      "sha256": "102193d4598d50dbe36d20bf60a54a56d2c201f0126b5e08188ae35ec5f668f2",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/full_audit_v1.lean",
+      "sha256": "554530ae05bd9d0b58060db0e5bb0b3c31770bbb4946387db2653336d6228b64",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/full_audit_v2.lean",
+      "sha256": "fce6827493078e8a395a6f2feb84a7a6446919c1851d3760cfe6bf58a07d156a",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/full_audit_v3.lean",
+      "sha256": "8c63ac97eb46ef4112461b9e1f88dbf513f248613877ad25c8be78cf95424d87",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/lap_growth_v1/try_cap.lean",
+      "sha256": "875ecbe63e9fddd70f6428f86b13ea1835b92fca17c11ae20ff2e5d65d46caf0",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_payload_00000_00120.lean",
+      "sha256": "d3b7cba9534780871e6c23b7c3bd292f84e290e7a074ca159e0a3fdcad1250e0",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_payload_00120_00240.lean",
+      "sha256": "70a055d322ae9226b1dfc3bd92a3ea968b5d9c4f02811f19e6a6dbe4fad2a6c4",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_payload_00240_00360.lean",
+      "sha256": "97de6171f5fb208fe79c1653b67ef34e5616d7a0dfae5ff699fef4b7ebf811a3",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_payload_00360_00480.lean",
+      "sha256": "ba09a0fce23b247b8dd124e6c2bf26f7a27ac9c595b1c8833cb85485ee2bb7f5",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_payload_00480_00600.lean",
+      "sha256": "9ff987c58f36b6930cb14d386933d1bddf273a239c465e7b7fe85b44a65177f5",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_payload_00600_00720.lean",
+      "sha256": "1579f1df4b53b7d1ab1e842a0263d78462e3add7da563b982745d1ad35d75682",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_payload_00720_00840.lean",
+      "sha256": "b0d5e908a17a1b377fefcf6f5cb8828ffd62050e1baacf684963849122840924",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_payload_00840_00960.lean",
+      "sha256": "eaa499e9a91a842785d230583ba62159954c1c8a86230f32c1d4f088ec9aa2ad",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_payload_00960_01080.lean",
+      "sha256": "bfd21de636aa633cd59eda84a862afdb9ca56110ba165f1495d2242d5f79e250",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_payload_01080_01200.lean",
+      "sha256": "4aa5b9b956fe2da13d42df3d51d498db011acceb50b5da80cc7cc3040fa5b9db",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_payload_01200_01320.lean",
+      "sha256": "4aa094cfbeb37fca4f734c5f9af9d4e5cac5b1225b033597a00ce38b1c7f14c6",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_payload_01320_01440.lean",
+      "sha256": "4c69283d8578a4f42f4a9d4a7eeddfdaab3e2c5713c3939942ec854e0c59de1c",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_payload_01440_01560.lean",
+      "sha256": "0058113fb0d2de115a94b9e45190b9fae8df75a5b509d550cf09c25188a06b09",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_payload_01560_01680.lean",
+      "sha256": "d822d894d02d26f3d7e50bcc52c9fbf277ca089ec76fdfe56c6587e67adb1f94",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_payload_01680_01800.lean",
+      "sha256": "1322b51dc03ddce777282347ed1d0c3019b9daac05b8990b3062fc3598db5673",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_payload_01800_01920.lean",
+      "sha256": "8d4bdf4dba014696a42c09364b0bc38c8f9c864285495b8ffe3d6c9c4b4bcd73",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_payload_01920_02040.lean",
+      "sha256": "dccb2c1ec8b9a30f4cde047c55b330eac9dcf960266810db6f16eb762f10dca4",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_payload_02040_02160.lean",
+      "sha256": "c4673b8ca168c5045d1c72daa75f63db2ceee9f84ed7260c99e975f15a5c51c4",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_payload_02160_02280.lean",
+      "sha256": "f9bc881d8da97745f363e62535c18e56cbfe4c8abbc1542699409792b6822da7",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_payload_02280_02400.lean",
+      "sha256": "b4e33c3df44047a2f0b2f0633f05acc052643c8449881876198adb1f6242358e",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/mechbatch_bridge_pilot.lean",
+      "sha256": "8ad468de8537ff19262e1f1a35ac9e076353799c405888c00c80e4d8107ca6a7",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/obligation_audit_2026_11_11/BandCertSemantics.lean",
+      "sha256": "85dbae67005f0f6ac315c6c9663d84bb29444eb061614d7ee8e07b77a141647f",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/one_multiple_odd_data_template_v2.lean",
+      "sha256": "0a54b8302a7065ceacbe4fdc65a39b5926f4117f8b63a0940f32b24e3a337562",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/one_multiple_twice_odd_data_template_v2.lean",
+      "sha256": "d01ebe4a4e1638c68e014cdb110a802ebf6154ea707b7b1f5e5a43a7ba3c727f",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/onefast_audit/CascadeRejection.lean",
+      "sha256": "1bc010dc7e75709ec912ea6cdc39e234a84b5a3333c836c470051e22e392da5b",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/onefast_audit/compfam_bridge_mirror.lean",
+      "sha256": "03831027b2e2c30e1894d49a64644f53d22d67472a21bf97454a3ad606c079d3",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/onefast_audit/dumpdom_bridge_mirror_v1.lean",
+      "sha256": "a8ef71d954d67d21bc8a3585bc23f8eb3f663d15518bb41991a8212374705cd2",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/onefast_audit/totlift_bridge_mirror_v1.lean",
+      "sha256": "1022d6315cc51721052f377e5ac11a67cf0ecadd4c23557e26da6c3d12d04c8a",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/onefast_audit/totlift_bridge_mirror_v1_batch.lean",
+      "sha256": "d4ea6f0e4bd928c5243a0da824e26c1b18aa7fc3d372cd9594a9dc4e8ab0dbe9",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/resonance_axioms_v1.lean",
+      "sha256": "2881a053b9edccf4d4d87bc6a36dcbb6af4ec1b2227654e10d4e20f89eeae375",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/tail_kernel_v1/gate3_v1.lean",
+      "sha256": "105c542163787b8976cce885000be7fd3388ac0fb790f540cb977d3d7ca0d802",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/tail_kernel_v1/gate_v1.lean",
+      "sha256": "b4b4eb229c0b0f10fc78798bf39938e5c0dab37aefb5bc4c0459f57e3e3b69d4",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/v8_axiom_check_v1.lean",
+      "sha256": "c6853bcb46224bd96e49edc78d5f9f8c45060dbb7fa39b4849e52d99cc91ea4c",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/v9_2_spec_axioms_v1.lean",
+      "sha256": "587fcfcffee81daf38a4a2cf1847655be3d15d4ddfaef9e4400b2d0d4714cb60",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/v9_6_door_dependency_audit_v1.lean",
+      "sha256": "268fae5669bf280f0f2d11deaf08a1aac6ca1bb419a24c15df0014a24332de84",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/v9_6_doors_axioms_v1.lean",
+      "sha256": "377fb0db5c7e2bc4b51b9e894a0b1ddb1fad0773f2e98a0c153c1fc05c98c9a4",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/v9_6_spec_axioms_v1.lean",
+      "sha256": "8cd07661689d4c312654184ab30b95b0515250d7a6a1611086f0df81ad085c28",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/v9_construction8_all_axioms_v1.lean",
+      "sha256": "bc383b8c91102bb1010c4f4c304b14a270cc38cd5d7f3a43e7b354067f0d96ad",
+      "identical_current_proof_sources": [],
+      "status": "distinct_artifact_source_requires_role_review"
+    }
+  ],
+  "status_counts": {
+    "distinct_artifact_source_requires_role_review": 189,
+    "exact_current_duplicate": 35
+  }
+}

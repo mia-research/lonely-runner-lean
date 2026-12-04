@@ -1,0 +1,4 @@
+'Fresh.MixedStepFourArrangement.high_subject' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.MixedStepFourArrangement.low_subject' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.MixedStepFourArrangement.mixed_four_two_all' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.MixedStepFourArrangement.mixedFourTwoArrangement_isolation' depends on axioms: [propext, choice, Quot.sound]

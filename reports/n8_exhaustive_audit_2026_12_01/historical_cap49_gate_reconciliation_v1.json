@@ -1,0 +1,31 @@
+{
+  "status": "unverified_historical_acceptance_gate",
+  "scope": "Read-only provenance and source-body audit for checkRoots 49 42 and its cap-domain soundness/callers. No compilation, replay, generator, data generation, proof edit, or audit database write.",
+  "source_level": {
+    "band_box_checked_git_blob": "5b6f4a6ada81a0a8af83e198a1ca375b47625ebd",
+    "chain_box_checked_git_blob": "6fde48e2874f9ee43dccee59921bdc6e42946891",
+    "chain_box_compute_git_blob": "092eae643a58f776dbe66aff4ed8125d0f9a4525",
+    "check_declaration": "bandRootsChecked : checkRoots 49 42 = true; proof rewrites to checkRootsParallel_eq then invokes native_decide.",
+    "coverage_domain": "checkRoots enumerates every nondecreasing six-tuple of positive centers from 1 through cap inclusive; depth-bounded cover recursively tests both widest-face halves; cap-49 caller maps every ordered pinned real tuple g with g0=1 and all coordinates in [1,49] into root faces using min cap floor(g_i+1/2).",
+    "soundness": ["accept_sound: accepted box -> BandClearPoint via window_sound/face_sound", "cover_sound: induction over recursive split", "root_sound: face bounds", "clearPoint_of_checked_cap: arbitrary real tuple within cap -> BandClearPoint"],
+    "consumer": "outsideBelow17_of_checked_cap49 obtains normalized BandRange tuple, sorts/pins it, calls clearPoint_of_checked_cap with bandRootsChecked, transports clearance back and applies cascadeLandsBelow17_of_clearPoint.",
+    "global_tail_consumer": "normalized_band_through51 calls checked cap49 in g6<=49 branch and TailStrip49 clearPoint in 49<g6<=51 branch; failure then implies g6>51 in SurvivingGlobalTail."
+  },
+  "historical_provenance": {
+    "trees": ["a5a3f3e4ad76d79a747c6e4132e05eb93fc90414", "f2c6adeaaf708901e43565a04f51a89367e8b9e2"],
+    "commit": "1be1611b71bd49c03f52ae66d201e9e6aed44ca4",
+    "commit_date": "2026-11-13",
+    "commit_subject": "Verify the bounded n=8 cascade and assemble the tail obligations",
+    "log_artifact": "LonelyRunnerFresh/ports/build.out (zero bytes in that tree)",
+    "compiled_olean_or_acceptance_transcript": "not found in inspected historical commit tree/workspace"
+  },
+  "evidence_status": {
+    "source_bodies": "inspected",
+    "recorded_acceptance_for_bandRootsChecked": "not found",
+    "recorded_axiom_output_for_bandRootsChecked_or_outsideBelow17_of_checked_cap49": "not found",
+    "clean_replay": "not performed",
+    "conclusion": "Unverified, not pass and not fail. Source code proves the conditional real-domain soundness route if replay=true; source text and commit subject do not prove the native_decide declaration was accepted."
+  },
+  "separate_related_result": "E937's later kernel-clean TailStrip49Kernel covers the adjacent 49-51 strip and is not evidence for the cap49 checkRoots gate.",
+  "audit_cross_reference": "reports/n8_exhaustive_audit_2026_12_01/target_routes_reconciliation_v1.md explicitly says raw historical source/native_decide presence is not completed current replay and that replay was not attempted."
+}

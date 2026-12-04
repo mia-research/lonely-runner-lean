@@ -1,0 +1,7 @@
+Fresh/AdmissibleMoreLink.lean:26:13: warning: unused variable `hu`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.AdmissibleMoreLink.unit_inv' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.AdmissibleMoreLink.noMultiple_of_old' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.AdmissibleMoreLink.not_noMultiple_of_fields' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.AdmissibleMoreLink.fastPair_imp_old' depends on axioms: [propext, choice, Quot.sound]

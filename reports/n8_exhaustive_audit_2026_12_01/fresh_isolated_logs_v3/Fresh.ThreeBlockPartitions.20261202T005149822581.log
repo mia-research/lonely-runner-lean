@@ -1,0 +1,920 @@
+Fresh/ThreeBlockPartitions.lean:39:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:104:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:105:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:176:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:177:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:203:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:207:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:210:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:228:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:231:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:235:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:253:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:256:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:259:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:39:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:63:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:68:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:72:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:76:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:80:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:84:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:88:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:95:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:99:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:104:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:105:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:108:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:112:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:116:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:120:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:127:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:131:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:135:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:140:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:144:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:148:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:152:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:159:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:163:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:167:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:171:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:176:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:177:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:180:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:184:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:203:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:207:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:210:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:228:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:231:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:235:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:253:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:256:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:259:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:281:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:346:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:347:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:375:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:379:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:447:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:448:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:473:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:477:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:498:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:501:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:281:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:305:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:310:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:314:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:318:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:322:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:326:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:330:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:337:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:341:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:346:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:347:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:350:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:354:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:358:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:362:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:375:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:379:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:394:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:398:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:402:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:406:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:411:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:415:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:419:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:426:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:430:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:434:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:438:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:442:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:447:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:448:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:451:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:473:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:477:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:498:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:501:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:523:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:588:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:589:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:617:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:621:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:624:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:642:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:645:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:649:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:718:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:719:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:743:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:523:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:547:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:552:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:556:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:560:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:564:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:568:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:572:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:579:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:583:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:588:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:589:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:592:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:596:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:600:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:604:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:617:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:621:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:624:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:642:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:645:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:649:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:661:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:665:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:669:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:673:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:677:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:682:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:686:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:693:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:697:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:701:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:705:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:709:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:713:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:718:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:719:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:743:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:765:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:768:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:789:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:793:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:859:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:860:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:931:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:932:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:957:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:961:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:982:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:985:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:765:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:768:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:789:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:793:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:814:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:818:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:823:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:827:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:831:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:835:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:839:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:846:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:850:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:854:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:859:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:860:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:863:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:867:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:871:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:878:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:882:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:886:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:890:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:895:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:899:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:903:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:910:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:914:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:918:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:922:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:926:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:931:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:932:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:935:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:957:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:961:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:982:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:985:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1007:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1010:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1031:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1035:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1101:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1102:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1129:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1133:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1202:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1203:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1227:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1007:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1010:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1031:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1035:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1056:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1060:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1065:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1069:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1073:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1077:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1081:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1088:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1092:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1096:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1101:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1102:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1105:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1109:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1113:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1129:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1133:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1145:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1149:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1153:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1157:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1161:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1166:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1170:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1177:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1181:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1185:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1189:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1193:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1197:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1202:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1203:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1227:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1249:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1252:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1255:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1273:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1277:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1280:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1298:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1301:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1305:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1372:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1373:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1444:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1445:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1469:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPartitions.lean:1249:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1252:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1255:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1273:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1277:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1280:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1298:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1301:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1305:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1323:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1327:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1331:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1336:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1340:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1344:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1348:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1355:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1359:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1363:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1367:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1372:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1373:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1376:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1380:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1387:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1391:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1395:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1399:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1403:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1408:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1412:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1419:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1423:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1427:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1431:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1435:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1439:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1444:6: warning: 'all_goals push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1445:6: warning: 'all_goals nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPartitions.lean:1469:6: warning: 'all_goals linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.ThreeBlockPartitions.partition_224' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreeBlockPartitions.partition_233' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreeBlockPartitions.partition_242' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreeBlockPartitions.partition_323' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreeBlockPartitions.partition_332' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreeBlockPartitions.partition_422' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreeBlockPartitions.partitions_all_subjects' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreeBlockPartitions.threeBlockPartitions_isolation' depends on axioms: [propext, choice, Quot.sound]

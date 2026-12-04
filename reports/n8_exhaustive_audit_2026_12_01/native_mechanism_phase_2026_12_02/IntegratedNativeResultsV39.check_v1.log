@@ -1,0 +1,6 @@
+'N8Review.TailFreshOutsiderYActiveMNDec4V6.active_y_at_MN_forces_new_at_P' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFreshOutsiderYActiveMNRawJoinDec4V7.actual_raw_prefix_y_active_MN_continuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

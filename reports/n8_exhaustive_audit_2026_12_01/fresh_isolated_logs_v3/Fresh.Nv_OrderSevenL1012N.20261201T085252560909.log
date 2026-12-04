@@ -1,0 +1,319 @@
+Fresh/Nv_OrderSevenL1012N.lean:148:74: warning: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_c̵o̵m̵m̵,̵ ̵o̵r̵_̵left_comm, or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:148:97: warning: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:160:74: warning: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_c̵o̵m̵m̵,̵ ̵o̵r̵_̵left_comm, or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:160:83: warning: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:160:97: warning: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:201:78: warning: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, o̵r̵_̵c̵o̵m̵m̵,̵ ̵or_left_comm,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:201:87: warning: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:201:101: warning: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲o̵r̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]̵o̲r̲_̲l̲e̲f̲t̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:206:78: warning: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, o̵r̵_̵c̵o̵m̵m̵,̵ ̵or_left_comm,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:206:101: warning: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲o̵r̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]̵o̲r̲_̲l̲e̲f̲t̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:211:87: warning: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:211:101: warning: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲o̵r̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]̵o̲r̲_̲l̲e̲f̲t̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:216:87: warning: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:221:101: warning: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲o̵r̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]̵o̲r̲_̲l̲e̲f̲t̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:226:87: warning: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:230:83: warning: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:230:97: warning: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:266:74: warning: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_c̵o̵m̵m̵,̵ ̵o̵r̵_̵left_comm, or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:266:97: warning: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:278:74: warning: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_c̵o̵m̵m̵,̵ ̵o̵r̵_̵left_comm, or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:278:83: warning: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:278:97: warning: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:319:78: warning: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, o̵r̵_̵c̵o̵m̵m̵,̵ ̵or_left_comm,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:319:87: warning: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:319:101: warning: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲o̵r̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]̵o̲r̲_̲l̲e̲f̲t̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:324:78: warning: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, o̵r̵_̵c̵o̵m̵m̵,̵ ̵or_left_comm,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:324:101: warning: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲o̵r̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]̵o̲r̲_̲l̲e̲f̲t̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:329:87: warning: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:329:101: warning: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲o̵r̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]̵o̲r̲_̲l̲e̲f̲t̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:334:87: warning: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:339:101: warning: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲o̵r̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]̵o̲r̲_̲l̲e̲f̲t̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:344:87: warning: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:348:83: warning: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:348:97: warning: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:417:76: warning: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_c̵o̵m̵m̵,̵ ̵o̵r̵_̵left_comm, or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:417:99: warning: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:495:83: warning: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:495:97: warning: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:498:72: warning: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_c̵o̵m̵m̵,̵ ̵o̵r̵_̵left_comm, or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:498:81: warning: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:498:95: warning: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_singleton, or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenL1012N.lean:487:14: warning: 'push_cast at hr2' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/Nv_OrderSevenL1012N.lean:490:16: warning: 'push_cast at h' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/Nv_OrderSevenL1012N.lean:492:16: warning: 'push_cast at h' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/Nv_OrderSevenL1012N.lean:559:56: warning: Try `simp at this` instead of `simpa using this`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Fresh/Nv_OrderSevenL1012N.lean:644:14: warning: `Int.emod_add_ediv` has been deprecated: Use `Int.emod_add_mul_ediv` instead
+Fresh/Nv_OrderSevenL1012N.lean:701:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```

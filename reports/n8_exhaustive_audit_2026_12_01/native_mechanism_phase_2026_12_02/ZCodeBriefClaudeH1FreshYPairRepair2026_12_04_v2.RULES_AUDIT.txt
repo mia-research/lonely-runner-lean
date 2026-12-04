@@ -1,0 +1,6 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 13 | "this module opens only V8" | claim about what a Lean file contains with no search shown (the grep output given covers `D/TailKCSelectedDec4V10.lean` and the theorem's location, not the `open` lines of `TailFreshOutsiderYClearMActiveNDec4V3.lean`)
+
+Existence step named: n/a (no existence claim)

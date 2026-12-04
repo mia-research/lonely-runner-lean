@@ -1,0 +1,609 @@
+{
+  "title": "Parent 2 saved residual-cell join to the checked whole-parent cascade and explicit physical transport",
+  "claim_status": "[PROVISIONAL: covering]",
+  "scope": {
+    "parent_ordinal_zero_based": 2,
+    "parent_tuple": [
+      2,
+      2,
+      4,
+      6,
+      7,
+      25
+    ],
+    "saved_domains": "seven existing open denominator-16 cells, each intersected with strict g1<g2<g3<g4<g5<g6",
+    "whole_parent_mechanism": "Root2NativeSeedRouteDec4V24 proves CascadeFixes for every point in the closed Root2Domain",
+    "saved_cell_faces": "The cell join covers only each open cell interior plus its strict-order condition; it does not add cell boundary faces. Such points are covered only when they separately satisfy the closed Root2Domain hypothesis of the parent theorem.",
+    "physical_membership": "No universal physical membership claimed; physical arrangement, least-subject disparity, and normalized-image equality are explicit consumer premises."
+  },
+  "source_hashes": {
+    "parents": "23cc06640db3726e1d96bfffe760596997cb196f986a7ac491eba72a973b9040",
+    "residual_cells": "6a50f9fa1251629cfd8d60fb9e5fa543a15925ff56bdd470aa7e7de2a356def5",
+    "parent_status": "b8859f68d5e9c839b3469935e893ba9b6f8135ec81b326b0b69daee95d47ce88",
+    "root2_proof": "283f935c0bcd7128136dead6ee55a32511246b29c59359fbf29986cd406617f9",
+    "physical_transport": "d2df38225fbbe760e415ea0277b5ce1fb56e2073103df00c3a2d2db412639933",
+    "physical_consumer": "ad234f9c82f1a8ee9e21e295ff86ac2aab39f4a1684bfc5f8dfff53b95367eda",
+    "lean_join": "89b929852fc3f8d35a242e0f90c8c4734848e07a2723d361accef104bb16856a"
+  },
+  "stable_read_hashes_after": {
+    "parents": "23cc06640db3726e1d96bfffe760596997cb196f986a7ac491eba72a973b9040",
+    "residual_cells": "6a50f9fa1251629cfd8d60fb9e5fa543a15925ff56bdd470aa7e7de2a356def5",
+    "parent_status": "b8859f68d5e9c839b3469935e893ba9b6f8135ec81b326b0b69daee95d47ce88",
+    "root2_proof": "283f935c0bcd7128136dead6ee55a32511246b29c59359fbf29986cd406617f9",
+    "physical_transport": "d2df38225fbbe760e415ea0277b5ce1fb56e2073103df00c3a2d2db412639933",
+    "physical_consumer": "ad234f9c82f1a8ee9e21e295ff86ac2aab39f4a1684bfc5f8dfff53b95367eda",
+    "lean_join": "89b929852fc3f8d35a242e0f90c8c4734848e07a2723d361accef104bb16856a"
+  },
+  "encoding": "Each source row is [parent_id, lo_tick_g1..g6, hi_tick_g1..g6], with integer ticks in sixteenths of the parent unit interval. Source cell endpoints are open.",
+  "cells": [
+    {
+      "ordinal": 0,
+      "source_row": [
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        4,
+        4,
+        16,
+        16,
+        16,
+        16
+      ],
+      "coordinates": {
+        "g1": {
+          "lo_open": [
+            2,
+            1
+          ],
+          "hi_open": [
+            9,
+            4
+          ]
+        },
+        "g2": {
+          "lo_open": [
+            2,
+            1
+          ],
+          "hi_open": [
+            9,
+            4
+          ]
+        },
+        "g3": {
+          "lo_open": [
+            33,
+            8
+          ],
+          "hi_open": [
+            5,
+            1
+          ]
+        },
+        "g4": {
+          "lo_open": [
+            6,
+            1
+          ],
+          "hi_open": [
+            7,
+            1
+          ]
+        },
+        "g5": {
+          "lo_open": [
+            7,
+            1
+          ],
+          "hi_open": [
+            8,
+            1
+          ]
+        },
+        "g6": {
+          "lo_open": [
+            25,
+            1
+          ],
+          "hi_open": [
+            26,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "ordinal": 1,
+      "source_row": [
+        2,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        4,
+        16,
+        2,
+        16,
+        16,
+        16
+      ],
+      "coordinates": {
+        "g1": {
+          "lo_open": [
+            2,
+            1
+          ],
+          "hi_open": [
+            9,
+            4
+          ]
+        },
+        "g2": {
+          "lo_open": [
+            9,
+            4
+          ],
+          "hi_open": [
+            3,
+            1
+          ]
+        },
+        "g3": {
+          "lo_open": [
+            4,
+            1
+          ],
+          "hi_open": [
+            33,
+            8
+          ]
+        },
+        "g4": {
+          "lo_open": [
+            6,
+            1
+          ],
+          "hi_open": [
+            7,
+            1
+          ]
+        },
+        "g5": {
+          "lo_open": [
+            7,
+            1
+          ],
+          "hi_open": [
+            8,
+            1
+          ]
+        },
+        "g6": {
+          "lo_open": [
+            25,
+            1
+          ],
+          "hi_open": [
+            26,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "ordinal": 2,
+      "source_row": [
+        2,
+        0,
+        4,
+        2,
+        0,
+        0,
+        0,
+        4,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "coordinates": {
+        "g1": {
+          "lo_open": [
+            2,
+            1
+          ],
+          "hi_open": [
+            9,
+            4
+          ]
+        },
+        "g2": {
+          "lo_open": [
+            9,
+            4
+          ],
+          "hi_open": [
+            3,
+            1
+          ]
+        },
+        "g3": {
+          "lo_open": [
+            33,
+            8
+          ],
+          "hi_open": [
+            5,
+            1
+          ]
+        },
+        "g4": {
+          "lo_open": [
+            6,
+            1
+          ],
+          "hi_open": [
+            7,
+            1
+          ]
+        },
+        "g5": {
+          "lo_open": [
+            7,
+            1
+          ],
+          "hi_open": [
+            8,
+            1
+          ]
+        },
+        "g6": {
+          "lo_open": [
+            25,
+            1
+          ],
+          "hi_open": [
+            26,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "ordinal": 3,
+      "source_row": [
+        2,
+        4,
+        4,
+        2,
+        0,
+        0,
+        0,
+        8,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "coordinates": {
+        "g1": {
+          "lo_open": [
+            9,
+            4
+          ],
+          "hi_open": [
+            5,
+            2
+          ]
+        },
+        "g2": {
+          "lo_open": [
+            9,
+            4
+          ],
+          "hi_open": [
+            3,
+            1
+          ]
+        },
+        "g3": {
+          "lo_open": [
+            33,
+            8
+          ],
+          "hi_open": [
+            5,
+            1
+          ]
+        },
+        "g4": {
+          "lo_open": [
+            6,
+            1
+          ],
+          "hi_open": [
+            7,
+            1
+          ]
+        },
+        "g5": {
+          "lo_open": [
+            7,
+            1
+          ],
+          "hi_open": [
+            8,
+            1
+          ]
+        },
+        "g6": {
+          "lo_open": [
+            25,
+            1
+          ],
+          "hi_open": [
+            26,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "ordinal": 4,
+      "source_row": [
+        2,
+        8,
+        4,
+        2,
+        0,
+        0,
+        0,
+        12,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "coordinates": {
+        "g1": {
+          "lo_open": [
+            5,
+            2
+          ],
+          "hi_open": [
+            11,
+            4
+          ]
+        },
+        "g2": {
+          "lo_open": [
+            9,
+            4
+          ],
+          "hi_open": [
+            3,
+            1
+          ]
+        },
+        "g3": {
+          "lo_open": [
+            33,
+            8
+          ],
+          "hi_open": [
+            5,
+            1
+          ]
+        },
+        "g4": {
+          "lo_open": [
+            6,
+            1
+          ],
+          "hi_open": [
+            7,
+            1
+          ]
+        },
+        "g5": {
+          "lo_open": [
+            7,
+            1
+          ],
+          "hi_open": [
+            8,
+            1
+          ]
+        },
+        "g6": {
+          "lo_open": [
+            25,
+            1
+          ],
+          "hi_open": [
+            26,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "ordinal": 5,
+      "source_row": [
+        2,
+        12,
+        4,
+        0,
+        0,
+        0,
+        0,
+        16,
+        16,
+        2,
+        16,
+        16,
+        16
+      ],
+      "coordinates": {
+        "g1": {
+          "lo_open": [
+            11,
+            4
+          ],
+          "hi_open": [
+            3,
+            1
+          ]
+        },
+        "g2": {
+          "lo_open": [
+            9,
+            4
+          ],
+          "hi_open": [
+            3,
+            1
+          ]
+        },
+        "g3": {
+          "lo_open": [
+            4,
+            1
+          ],
+          "hi_open": [
+            33,
+            8
+          ]
+        },
+        "g4": {
+          "lo_open": [
+            6,
+            1
+          ],
+          "hi_open": [
+            7,
+            1
+          ]
+        },
+        "g5": {
+          "lo_open": [
+            7,
+            1
+          ],
+          "hi_open": [
+            8,
+            1
+          ]
+        },
+        "g6": {
+          "lo_open": [
+            25,
+            1
+          ],
+          "hi_open": [
+            26,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "ordinal": 6,
+      "source_row": [
+        2,
+        12,
+        4,
+        2,
+        0,
+        0,
+        0,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "coordinates": {
+        "g1": {
+          "lo_open": [
+            11,
+            4
+          ],
+          "hi_open": [
+            3,
+            1
+          ]
+        },
+        "g2": {
+          "lo_open": [
+            9,
+            4
+          ],
+          "hi_open": [
+            3,
+            1
+          ]
+        },
+        "g3": {
+          "lo_open": [
+            33,
+            8
+          ],
+          "hi_open": [
+            5,
+            1
+          ]
+        },
+        "g4": {
+          "lo_open": [
+            6,
+            1
+          ],
+          "hi_open": [
+            7,
+            1
+          ]
+        },
+        "g5": {
+          "lo_open": [
+            7,
+            1
+          ],
+          "hi_open": [
+            8,
+            1
+          ]
+        },
+        "g6": {
+          "lo_open": [
+            25,
+            1
+          ],
+          "hi_open": [
+            26,
+            1
+          ]
+        }
+      }
+    }
+  ],
+  "lean_declarations": {
+    "mechanism": "N8Review.Root2NativeSeedRouteDec4V24.root2_native_cascade_fixes",
+    "closed_domain": "N8Review.Root2NativeSeedRouteDec4V24.Root2Domain",
+    "physical_consumer": "N8Review.Root2PhysicalConsumerDec4V1.root2_physical_isolation_of_normalized",
+    "cell_domain_join": "N8Review.Root2ResidualJoinDec4V1.root2_domain_of_saved_cell",
+    "cell_cascade": "N8Review.Root2ResidualJoinDec4V1.root2_saved_cell_cascade",
+    "cell_physical_consumer": "N8Review.Root2ResidualJoinDec4V1.root2_saved_cell_physical"
+  },
+  "proof_status": "Parent2 producer V24 accepted. Physical and residual join modules are report-only drafts awaiting root compilation/review."
+}

@@ -1,0 +1,29 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1RollingDec3V2SelectV1.lean:41:26: error: Ambiguous term
+  not_imp.mp
+Possible interpretations:
+  _root_.not_imp.mp c16 : B6 g ∧ ¬9 * g 1 ≤ g 6
+  
+  Classical.not_imp.mp c16 : B6 g ∧ ¬9 * g 1 ≤ g 6
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1RollingDec3V2SelectV1.lean:41:15: error: Tactic `rcases` failed: `x✝ : ?m.71` is not an inductive datatype
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1RollingDec3V2SelectV1.lean:46:24: error: Ambiguous term
+  not_imp.mp
+Possible interpretations:
+  _root_.not_imp.mp c14 : B4 g ∧ ¬17 * g 1 ≤ 9 * g 4
+  
+  Classical.not_imp.mp c14 : B4 g ∧ ¬17 * g 1 ≤ 9 * g 4
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1RollingDec3V2SelectV1.lean:46:13: error: Tactic `rcases` failed: `x✝ : ?m.79` is not an inductive datatype
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1RollingDec3V2SelectV1.lean:57:26: error: Ambiguous term
+  not_imp.mp
+Possible interpretations:
+  _root_.not_imp.mp c46 : B6 g ∧ ¬81 * g 4 ≤ 17 * g 6
+  
+  Classical.not_imp.mp c46 : B6 g ∧ ¬81 * g 4 ≤ 17 * g 6
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1RollingDec3V2SelectV1.lean:57:15: error: Tactic `rcases` failed: `x✝ : ?m.133` is not an inductive datatype
+'N8Review.ClaudeRoot1RollingV2Select.rv_V2_selector' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1RollingV2Select.rv_V2_move_to_V1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1RollingV2Select.rv_V2_move_to_X4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1RollingV2Select.rv_V2_move_to_X6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1RollingV2Select.rv_fixes_from_V2' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

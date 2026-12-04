@@ -1,0 +1,18 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3V2.lean:32:8: error(lean.unknownIdentifier): Unknown identifier `clear_of_window`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3V2.lean:33:2: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3V2.lean:127:10: error(lean.unknownIdentifier): Unknown identifier `clear_of_window`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3V2.lean:128:4: error: No goals to be solved
+'_private.TailOutsiderDec3V2.0.N8Review.TailOutsiderDec3V1.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailOutsiderDec3V2.0.N8Review.TailOutsiderDec3V1.clear_from_opening' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'_private.TailOutsiderDec3V2.0.N8Review.TailOutsiderDec3V1.actual_step_at_no_first_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailOutsiderDec3V1.active_at_G_forces_second_outsider' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,74 @@
+{
+  "status": "authoritative_qualified_v2; prior v1 was already revised before v2 request and its earlier bytes were not preserved",
+  "created_files": [
+    "small_n_bridge_reconciliation_v2.md",
+    "small_n_bridge_named_hashed_excerpts_v2.md",
+    "small_n_bridge_reconciliation_v2.json",
+    "historical_cap49_gate_reconciliation_v1.md",
+    "historical_cap49_gate_reconciliation_v1.json"
+  ],
+  "findings": {
+    "broad_order_3_to_7": "ExistenceAtN for at most n-1 positive real disparities; n=3,4 direct cascade; n=5,6,7 integer theorem plus exact real transfer and preceding order.",
+    "separate_full_order7_route": "OrderSevenNativeN assembles three finite kernel-checked certificate obligations into a full real order-seven theorem; this is independent of the Barajas-Serra port but only covers order seven.",
+    "cascade_termination": "At most 2 differences for n>=3; at most 3 for n>=4; 4 differences for n>=6; generic 2k<n scope. This does not provide a second full proof for orders 5-7.",
+    "n8_consumer": "StrictSixPrefix B quantifies five positive real rates in [1,B], seeking strict 1/8 clearance in the open first-two windows. Existing append consumes it for every B>=1 with initial cap-B index-0 dispatch. Lower-order existence gives arbitrary-time clearance but no stated first-two-window localization.",
+    "remaining_bridge_step": "A direct source-backed implication from any broad small-n theorem to uniform StrictSixPrefix was not identified. All-B first-two-window localization is unpaid only as an input to this optional historical consumer; it is not a necessary global n=8 obligation. The existing normalized-dispatch/relative-gap and GlobalTailAssembly route leaves line/plane/capped-clearance premises instead.",
+    "historical_cap49_gate": "See historical_cap49_gate_reconciliation_v1.md/json: source-level checker soundness and cap-domain caller inspected; historical native_decide acceptance output and clean replay not found, so status remains unverified, not pass or fail.",
+    "axioms": "Recorded 2026-10-05 named theorem scan reports standard axioms only for five ExistenceAtN top theorems; no fresh replay and no import-closure rebuild was performed.",
+    "theorem121": "Excluded as unrelated to broad real small-n source lineage; IntLRC_3 says H_three was isolated so small-n proofs do not depend on Theorem121_Main/lean-density branch.",
+    "global_scale_separation_reuse": "The recovered GlobalScaleSeparation clearAnyTime_of_last_gap calls NativeOrders.clear_seven under 7*g5<=g6; appendPair/clearAnyTime_of_pair_gap calls clear_six under 6*g4<=g5. comparable_top_of_failure derives the strict opposites from failure. This is actual source-body use of lower-order results on the surviving route, not proof that ClearAnyTime/global n=8 is closed; remaining comparable-rate and tail obligations remain at actual consumers.",
+    "strict_six_prefix_qualification": "The optional all-B StrictSixPrefix remains stronger than these arbitrary-time lower-order consequences and is not a necessary premise of GlobalScaleSeparation; complete_tail_dispatch_of_prefix is only an optional assembly consumer."
+  },
+  "strict_six_prefix": {
+    "quantifiers": "forall r : Fin 5 -> Real; all 1<=r_i<=B; exists t in (1/8,7/8) union (9/8,15/8); all distInt(r_i*t)>1/8",
+    "consumer": "complete_tail_dispatch needs forall B>=1 StrictSixPrefix B, plus initial TailDispatch line six B 0; complete_tail_dispatch_of_prefix supplies generic append conditionally",
+    "credited_bounds": "StrictSixPrefix112 and StrictFifthCappedPrefix96/108 as recorded in batch6_tail_helper_provenance_v1.md; not the all-B strict-six-prefix theorem"
+  },
+  "n7_actual_n8_call_paths": [
+    {
+      "path": "LonelyRunner/LonelyRunner/LRC/Spec/OrderEightNativeMarginN.lean",
+      "sha256": "6f2d716f7679498ad3b514538b8ec2c6d31a1f85e60e9612b03fe373b2681353",
+      "body_calls": [
+        "existenceAtN_eight_of_nat passes OrderSevenNative.existenceAtN_seven to RealTransferN.existenceAtN_of_nat",
+        "lonely_of_base_card_le_five directly invokes OrderSevenNative.existenceAtN_seven"
+      ],
+      "scope": "arbitrary-time real existence transfer; module explicitly does not assert integer order-eight existence"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/RealFromNat.lean",
+      "sha256": "fdbc32a3f5ee086d3a93e208539a5720b424e8bfc051b3d10645c45d015f7c83",
+      "body_calls": [
+        "existence8_of_nat passes OrderSevenN.existenceAtN_seven to RealTransferN.existenceAtN_of_nat"
+      ],
+      "scope": "conditional on NatLonely8; uses the Barajas-Serra order-seven route"
+    }
+  ],
+  "axiom_log": {
+    "path": "docs/n8/ORDERS_3_7_AXIOMS_v1.out",
+    "recorded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "limitations": "scans named theorem only, not imports; dated result, not current clean replay"
+  },
+  "global_scale_separation_sources": [
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/critical_path_GlobalScaleSeparation_028b723f_v1.lean",
+      "sha256": "b3b2dbebfd12f3b9d6adbf49d0c4510d21d496e1ad93aab3fadfc388c4084127",
+      "bodies": [
+        "clearAnyTime_of_last_gap lines 45-61 calls NativeOrders.clear_seven for the six-member core under 7*g5<=g6",
+        "appendPair lines 63-77 calls NativeOrders.clear_six for five-member core; clearAnyTime_of_pair_gap lines 79-83 applies under 6*g4<=g5",
+        "comparable_top_of_failure lines 174-182 derives strict opposite gap inequalities from failure"
+      ]
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/NativeOrders.lean",
+      "sha256": "98d0f86666c48cd6ebec6b3465fc2b759c1ce470f264c133c2bed2717506b400",
+      "bodies": [
+        "clear_six lines 45-49 delegates to OrderSixN.existenceAtN_six with cardinality <=5",
+        "clear_seven lines 52-53 delegates to OrderSevenN.existenceAtN_seven with cardinality <=6"
+      ]
+    }
+  ]
+}

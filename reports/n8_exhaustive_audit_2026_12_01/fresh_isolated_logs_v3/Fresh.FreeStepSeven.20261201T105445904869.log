@@ -1,0 +1,17 @@
+Fresh/FreeStepSeven.lean:49:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Fresh/FreeStepSeven.lean:72:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'Fresh.FreeStep.exists_clear_step' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.FreeStep.oneFree_isolation' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.FreeStep.blockSplit_isolation' depends on axioms: [propext, choice, Quot.sound]

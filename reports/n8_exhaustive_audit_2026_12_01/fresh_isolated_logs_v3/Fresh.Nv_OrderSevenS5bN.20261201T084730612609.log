@@ -1,0 +1,9 @@
+Fresh/Nv_OrderSevenS5bN.lean:85:5: warning: unused variable `hres`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenS5bN.lean:103:29: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/Nv_OrderSevenS5bN.lean:103:29: warning: 'simp [sel2]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

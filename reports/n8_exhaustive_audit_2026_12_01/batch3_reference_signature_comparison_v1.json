@@ -1,0 +1,352 @@
+{
+  "rules": [
+    13,
+    18,
+    20,
+    22
+  ],
+  "observed_utc": "2026-12-01T08:38:45.218163+00:00",
+  "method": "Human explicit signature comparison; formatting/qualification/coercion notation resolved by source context inspection. Not definitional machine proof, source-binary identity, clean replay, or imported definition identity verification.",
+  "input_manifest_sha256": {
+    "batch3_reference_core_probe_v2.json": "5863bc3b26c5cc0c9c22e1f7d2493bac893e88ec5905e9cb306907bf34a21632",
+    "batch3_reference_selected_types_v2.json": "0d825581285bf0f246ae5e66aa05adf720c6d28bc4bb64ea83d0089bc3fca5b6",
+    "batch3_checker_core_public_probe_targets_v1.json": "ea2d31e8d6c2b9c408771c9f6edea28107e31a7a4a01d1c93802e94fcbed2cec",
+    "batch3_checker_core_source_statements_v1.json": "043ae691df448816e898dbaf01585952c293a008a604ad7013de0ed6dc2be9d4"
+  },
+  "artifact_provenance": {
+    "status": "inspected_reference",
+    "recorded_at_utc": "2026-12-01T08:36:16.547656+00:00",
+    "seconds": 32.433,
+    "compiler_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+    "input_drift": [],
+    "source_baseline_drift": [],
+    "local_reference_declarations": 264,
+    "selected_reference_signatures": 12,
+    "boundary": "REFERENCE EXISTING BINARIES ONLY. Source hashes recorded for comparison; no claim those binaries correspond to current source. External pinned compiler/package artifacts trusted. Not added to clean replay counts."
+  },
+  "reference_input_hashes_location": "batch3_reference_core_probe_v2.json:reference_inputs_before/reference_inputs_after",
+  "source_context": {
+    "Fresh.TailStrip49Cover": "namespace Fresh.TailStrip49; open Fresh Fresh.Certs Set; local open Fresh.FilterAssembly Fresh.FilterSkeleton for tailStrip49_lands_of_check",
+    "Fresh.TailStrip49Cert": "namespace Fresh.TailStrip49Cert; open Classical Set then Fresh Fresh.TailStrip49",
+    "Fresh.TailWidthCert": "namespace Fresh.TailWidthCert; open Fresh Fresh.TailStrip49 Fresh.TailStrip49Cert Set",
+    "section_assumptions": "No variable/include/section declarations in the three inspected current core sources. Namespace/open directives only resolve names."
+  },
+  "notation_correspondences": [
+    "Nat=ℕ",
+    "i.val for i:Fin5 is displayed as ↑i into Nat",
+    "g5≤cap in source elaborates with Nat-to-Real cap coercion",
+    "den:ℝ is displayed as ↑den",
+    "Icc resolved as Set.Icc",
+    "distInt resolved as Fresh.distInt",
+    "CascadeLandsBelow17 resolved as Fresh.FilterSkeleton.CascadeLandsBelow17",
+    "Theorem named hypotheses display as implication arrows, preserving forall dependency/order"
+  ],
+  "count": 12,
+  "matched": 12,
+  "mismatched": 0,
+  "rows": [
+    {
+      "name": "Fresh.TailStrip49.roots_cover",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Cover.lean",
+      "line": 341,
+      "source_sha256": "48fea4f61058436463d2e9b086649fcbd7afa1507db90c4b39391ac11dd45d8f",
+      "statement": "theorem roots_cover {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (hmax : g 5 ≤ 51) :\n    ∃ a b c d e : Nat, 1 ≤ a ∧ a ≤ b ∧ b ≤ c ∧ c ≤ d ∧ d ≤ e ∧ e ≤ 26 ∧\n      inBox (root a b c d e) g",
+      "public_source_declaration": true,
+      "source_unchanged_at_comparison": true,
+      "reference_printed_type": "∀ {g : Fin 7 → ℝ},\n  g 0 = 1 →\n    Monotone g →\n      g 5 ≤ 51 →\n        ∃ a b c d e,\n          1 ≤ a ∧ a ≤ b ∧ b ≤ c ∧ c ≤ d ∧ d ≤ e ∧ e ≤ 26 ∧ Fresh.TailStrip49.inBox (Fresh.TailStrip49.root a b c d e) g",
+      "reference_reported_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "comparison": "match by explicit inspection of full binders, ordinary premises and conclusion",
+      "binders": "g:Fin7→ℝ (implicit)",
+      "ordinary_premises_complete": [
+        "g0=1",
+        "Monotone g",
+        "g5≤51"
+      ],
+      "conclusion": "∃a b c d e:Nat, 1≤a≤b≤c≤d≤e≤26 and inBox(root a b c d e) g",
+      "additional_section_assumptions": []
+    },
+    {
+      "name": "Fresh.TailStrip49.of_checkFirstWith",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Cover.lean",
+      "line": 362,
+      "source_sha256": "48fea4f61058436463d2e9b086649fcbd7afa1507db90c4b39391ac11dd45d8f",
+      "statement": "theorem of_checkFirstWith {accept : Box → Bool} {P : Prop}\n    (checked : (List.range' 1 26).all (checkFirstWith accept) = true)\n    (g : Fin 7 → ℝ) (pin : g 0 = 1) (ordered : Monotone g)\n    (hmax : g 5 ≤ 51)\n    (sound : ∀ box, accept box = true → inBox box g → P) : P",
+      "public_source_declaration": true,
+      "source_unchanged_at_comparison": true,
+      "reference_printed_type": "∀ {accept : Fresh.TailStrip49.Box → Bool} {P : Prop},\n  (List.range' 1 26).all (Fresh.TailStrip49.checkFirstWith accept) = true →\n    ∀ (g : Fin 7 → ℝ),\n      g 0 = 1 →\n        Monotone g →\n          g 5 ≤ 51 → (∀ (box : Fresh.TailStrip49.Box), accept box = true → Fresh.TailStrip49.inBox box g → P) → P",
+      "reference_reported_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "comparison": "match by explicit inspection of full binders, ordinary premises and conclusion",
+      "binders": "accept:Box→Bool and P:Prop (implicit); g:Fin7→ℝ (explicit after checked)",
+      "ordinary_premises_complete": [
+        "all26 checkFirstWith accept=true",
+        "g0=1",
+        "Monotone g",
+        "g5≤51",
+        "∀box,accept box=true→inBox box g→P"
+      ],
+      "conclusion": "P",
+      "additional_section_assumptions": []
+    },
+    {
+      "name": "Fresh.TailStrip49.bandClearPoint_of_check",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Cover.lean",
+      "line": 528,
+      "source_sha256": "48fea4f61058436463d2e9b086649fcbd7afa1507db90c4b39391ac11dd45d8f",
+      "statement": "theorem bandClearPoint_of_check (checked : (List.range' 1 26).all checkFirst = true)\n    (g : Fin 7 → ℝ) (pin : g 0 = 1) (ordered : Monotone g)\n    (hmin : 49 ≤ g 6) (hmax : g 6 ≤ 51) : Fresh.BandNoCarve.BandClearPoint g",
+      "public_source_declaration": true,
+      "source_unchanged_at_comparison": true,
+      "reference_printed_type": "(List.range' 1 26).all Fresh.TailStrip49.checkFirst = true →\n  ∀ (g : Fin 7 → ℝ), g 0 = 1 → Monotone g → 49 ≤ g 6 → g 6 ≤ 51 → Fresh.BandNoCarve.BandClearPoint g",
+      "reference_reported_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "comparison": "match by explicit inspection of full binders, ordinary premises and conclusion",
+      "binders": "g:Fin7→ℝ (explicit after checked)",
+      "ordinary_premises_complete": [
+        "all26 checkFirst=true",
+        "g0=1",
+        "Monotone g",
+        "49≤g6",
+        "g6≤51"
+      ],
+      "conclusion": "BandClearPoint g",
+      "additional_section_assumptions": []
+    },
+    {
+      "name": "Fresh.TailStrip49.tailStrip49_lands_of_check",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Cover.lean",
+      "line": 564,
+      "source_sha256": "48fea4f61058436463d2e9b086649fcbd7afa1507db90c4b39391ac11dd45d8f",
+      "statement": "theorem tailStrip49_lands_of_check\n    (stripCheck : (List.range' 1 26).all checkFirst = true)\n    {v : Fin 8 → ℝ} (hv : Fresh.IsArrangement v)\n    {k : Fin 8} {m : ℝ} (hm : Fresh.IsDmin v k m)\n    (fast : ∃ d ∈ disparitySet v k, 49 * m ≤ d)\n    (bound : ∀ d ∈ disparitySet v k, d ≤ 51 * m) :\n    CascadeLandsBelow17 (disparitySet v k) m",
+      "public_source_declaration": true,
+      "source_unchanged_at_comparison": true,
+      "reference_printed_type": "(List.range' 1 26).all Fresh.TailStrip49.checkFirst = true →\n  ∀ {v : Fin 8 → ℝ},\n    Fresh.IsArrangement v →\n      ∀ {k : Fin 8} {m : ℝ},\n        Fresh.IsDmin v k m →\n          (∃ d ∈ Fresh.disparitySet v k, 49 * m ≤ d) →\n            (∀ d ∈ Fresh.disparitySet v k, d ≤ 51 * m) →\n              Fresh.FilterSkeleton.CascadeLandsBelow17 (Fresh.disparitySet v k) m",
+      "reference_reported_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "comparison": "match by explicit inspection of full binders, ordinary premises and conclusion",
+      "binders": "v:Fin8→ℝ, k:Fin8, m:ℝ (implicit)",
+      "ordinary_premises_complete": [
+        "all26 checkFirst=true",
+        "IsArrangement v",
+        "IsDmin v k m",
+        "∃d∈disparitySet v k,49m≤d",
+        "∀d∈disparitySet v k,d≤51m"
+      ],
+      "conclusion": "FilterSkeleton.CascadeLandsBelow17(disparitySet v k) m",
+      "additional_section_assumptions": []
+    },
+    {
+      "name": "Fresh.TailStrip49Cert.pairN_sound",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Cert.lean",
+      "line": 151,
+      "source_sha256": "678477608e8ac1ce260f3966458e693730a2908c6f9cebdbad563716ee1f939f",
+      "statement": "theorem pairN_sound {box : Box} {c d : Cell} {g : Fin 7 → ℝ}\n    (check : pairCheckN box c d = true) (hbox : inBox box g) (pin : g 0 = 1) :\n    CellPairFor g",
+      "public_source_declaration": true,
+      "source_unchanged_at_comparison": true,
+      "reference_printed_type": "∀ {box : Fresh.TailStrip49.Box} {c d : Fresh.TailStrip49.Cell} {g : Fin 7 → ℝ},\n  Fresh.TailStrip49Cert.pairCheckN box c d = true →\n    Fresh.TailStrip49.inBox box g → g 0 = 1 → Fresh.TailStrip49.CellPairFor g",
+      "reference_reported_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "comparison": "match by explicit inspection of full binders, ordinary premises and conclusion",
+      "binders": "box:Box,c d:Cell,g:Fin7→ℝ (implicit)",
+      "ordinary_premises_complete": [
+        "pairCheckN box c d=true",
+        "inBox box g",
+        "g0=1"
+      ],
+      "conclusion": "CellPairFor g",
+      "additional_section_assumptions": []
+    },
+    {
+      "name": "Fresh.TailStrip49Cert.chunkOK_mem",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Cert.lean",
+      "line": 230,
+      "source_sha256": "678477608e8ac1ce260f3966458e693730a2908c6f9cebdbad563716ee1f939f",
+      "statement": "theorem chunkOK_mem {ts : List (Nat × Nat × Nat × Nat × Nat)} {cs : List CertL}\n    (h : chunkOK ts cs = true) {a b c d e : Nat} (hm : (a,b,c,d,e) ∈ ts) : RootOK a b c d e",
+      "public_source_declaration": true,
+      "source_unchanged_at_comparison": true,
+      "reference_printed_type": "∀ {ts : List (ℕ × ℕ × ℕ × ℕ × ℕ)} {cs : List Fresh.TailStrip49Cert.CertL},\n  Fresh.TailStrip49Cert.chunkOK ts cs = true →\n    ∀ {a b c d e : ℕ}, (a, b, c, d, e) ∈ ts → Fresh.TailStrip49Cert.RootOK a b c d e",
+      "reference_reported_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "comparison": "match by explicit inspection of full binders, ordinary premises and conclusion",
+      "binders": "ts:List(Nat×Nat×Nat×Nat×Nat),cs:List CertL,a b c d e:Nat (implicit; tuple binders follow checked)",
+      "ordinary_premises_complete": [
+        "chunkOK ts cs=true",
+        "(a,b,c,d,e)∈ts"
+      ],
+      "conclusion": "RootOK a b c d e",
+      "additional_section_assumptions": []
+    },
+    {
+      "name": "Fresh.TailStrip49Cert.checkCode_sound",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Cert.lean",
+      "line": 301,
+      "source_sha256": "678477608e8ac1ce260f3966458e693730a2908c6f9cebdbad563716ee1f939f",
+      "statement": "theorem checkCode_sound : ∀ (d : Nat) (box : Box) (code : Nat), checkCode d box code = true → BoxOK box",
+      "public_source_declaration": true,
+      "source_unchanged_at_comparison": true,
+      "reference_printed_type": "∀ (d : ℕ) (box : Fresh.TailStrip49.Box) (code : ℕ),\n  Fresh.TailStrip49Cert.checkCode d box code = true → Fresh.TailStrip49Cert.BoxOK box",
+      "reference_reported_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "comparison": "match by explicit inspection of full binders, ordinary premises and conclusion",
+      "binders": "d:Nat,box:Box,code:Nat (explicit)",
+      "ordinary_premises_complete": [
+        "checkCode d box code=true"
+      ],
+      "conclusion": "BoxOK box",
+      "additional_section_assumptions": []
+    },
+    {
+      "name": "Fresh.TailStrip49Cert.cells_of_slices",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Cert.lean",
+      "line": 370,
+      "source_sha256": "678477608e8ac1ce260f3966458e693730a2908c6f9cebdbad563716ee1f939f",
+      "statement": "theorem cells_of_slices (hs : ∀ a, 1 ≤ a → a ≤ 26 → ∀ t ∈ rootTuples a, BoxOK (rootOf t))\n    (g : Fin 7 → ℝ) (pin : g 0 = 1) (ordered : Monotone g) (hmax : g 5 ≤ 51) : CellPairFor g",
+      "public_source_declaration": true,
+      "source_unchanged_at_comparison": true,
+      "reference_printed_type": "(∀ (a : ℕ),\n    1 ≤ a →\n      a ≤ 26 → ∀ t ∈ Fresh.TailStrip49Cert.rootTuples a, Fresh.TailStrip49Cert.BoxOK (Fresh.TailStrip49Cert.rootOf t)) →\n  ∀ (g : Fin 7 → ℝ), g 0 = 1 → Monotone g → g 5 ≤ 51 → Fresh.TailStrip49.CellPairFor g",
+      "reference_reported_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "comparison": "match by explicit inspection of full binders, ordinary premises and conclusion",
+      "binders": "a:Nat,t:Nat×Nat×Nat×Nat×Nat universally quantified in hs; g:Fin7→ℝ explicit",
+      "ordinary_premises_complete": [
+        "∀a,1≤a→a≤26→∀t∈rootTuples a,BoxOK(rootOf t)",
+        "g0=1",
+        "Monotone g",
+        "g5≤51"
+      ],
+      "conclusion": "CellPairFor g",
+      "additional_section_assumptions": []
+    },
+    {
+      "name": "Fresh.TailWidthCert.widthLeafOK_sound",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailWidthCert.lean",
+      "line": 63,
+      "source_sha256": "1a03e19c4a68aafb942190563be903b345e1d19a3ebf58966e1b430e03e2c09b",
+      "statement": "theorem widthLeafOK_sound {copies cap den : Nat} (hcap1 : 1 ≤ cap) (hden : 0 < den)\n    {box : Box} {k : Nat} {g : Fin 7 → ℝ}\n    (hbox : inBox box g) (pin : g 0 = 1) (ordered : Monotone g)\n    (fixed : ∀ i : Fin 5, i.val < copies → g (coordinate i) = 1) (hcap : g 5 ≤ cap)\n    (h : widthLeafOK copies cap den box k = true) :\n    ∃ L U : ℝ, InBandCell L U ∧ (1 / (den : ℝ)) ≤ U - L ∧\n      ∀ j : Fin 7, j ≠ 6 → ∀ R ∈ Icc L U, (1 / 8 : ℝ) ≤ distInt (g j * (R / 8))",
+      "public_source_declaration": true,
+      "source_unchanged_at_comparison": true,
+      "reference_printed_type": "∀ {copies cap den : ℕ},\n  1 ≤ cap →\n    0 < den →\n      ∀ {box : Fresh.TailStrip49.Box} {k : ℕ} {g : Fin 7 → ℝ},\n        Fresh.TailStrip49.inBox box g →\n          g 0 = 1 →\n            Monotone g →\n              (∀ (i : Fin 5), ↑i < copies → g (Fresh.TailStrip49.coordinate i) = 1) →\n                g 5 ≤ ↑cap →\n                  Fresh.TailWidthCert.widthLeafOK copies cap den box k = true →\n                    ∃ L U,\n                      Fresh.TailStrip49.InBandCell L U ∧\n                        1 / ↑den ≤ U - L ∧\n                          ∀ (j : Fin 7), j ≠ 6 → ∀ R ∈ Set.Icc L U, 1 / 8 ≤ Fresh.distInt (g j * (R / 8))",
+      "reference_reported_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "comparison": "match by explicit inspection of full binders, ordinary premises and conclusion",
+      "binders": "copies cap den:Nat,box:Box,k:Nat,g:Fin7→ℝ (implicit)",
+      "ordinary_premises_complete": [
+        "1≤cap",
+        "0<den",
+        "inBox box g",
+        "g0=1",
+        "Monotone g",
+        "∀i:Fin5,i.val<copies→g(coordinate i)=1",
+        "g5≤(cap:ℝ)",
+        "widthLeafOK copies cap den box k=true"
+      ],
+      "conclusion": "∃L U:ℝ,InBandCell L U ∧1/(den:ℝ)≤U−L ∧∀j:Fin7,j≠6→∀R∈Icc L U,1/8≤distInt(gj*(R/8))",
+      "additional_section_assumptions": []
+    },
+    {
+      "name": "Fresh.TailWidthCert.checkWCode_sound",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailWidthCert.lean",
+      "line": 134,
+      "source_sha256": "1a03e19c4a68aafb942190563be903b345e1d19a3ebf58966e1b430e03e2c09b",
+      "statement": "theorem checkWCode_sound {copies cap den : Nat} (hcap1 : 1 ≤ cap) (hden : 0 < den) :\n    ∀ (d : Nat) (box : Box) (code : Nat), checkWCode copies cap den d box code = true →\n      WidthOK copies cap den box",
+      "public_source_declaration": true,
+      "source_unchanged_at_comparison": true,
+      "reference_printed_type": "∀ {copies cap den : ℕ},\n  1 ≤ cap →\n    0 < den →\n      ∀ (d : ℕ) (box : Fresh.TailStrip49.Box) (code : ℕ),\n        Fresh.TailWidthCert.checkWCode copies cap den d box code = true → Fresh.TailWidthCert.WidthOK copies cap den box",
+      "reference_reported_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "comparison": "match by explicit inspection of full binders, ordinary premises and conclusion",
+      "binders": "copies cap den:Nat (implicit); d:Nat,box:Box,code:Nat (explicit after numeric premises)",
+      "ordinary_premises_complete": [
+        "1≤cap",
+        "0<den",
+        "checkWCode copies cap den d box code=true"
+      ],
+      "conclusion": "WidthOK copies cap den box",
+      "additional_section_assumptions": []
+    },
+    {
+      "name": "Fresh.TailWidthCert.widthCells_of_slices",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailWidthCert.lean",
+      "line": 234,
+      "source_sha256": "1a03e19c4a68aafb942190563be903b345e1d19a3ebf58966e1b430e03e2c09b",
+      "statement": "theorem widthCells_of_slices {copies cap den : Nat} (hcap1 : 1 ≤ cap) (hden : 0 < den)\n    (hcap51 : cap ≤ 51)\n    (hs : ∀ a, 1 ≤ a → a ≤ 26 → ∀ t ∈ rootTuples a, WidthOK copies cap den (rootOf t))\n    (g : Fin 7 → ℝ) (pin : g 0 = 1) (ordered : Monotone g)\n    (fixed : ∀ i : Fin 5, i.val < copies → g (coordinate i) = 1) (hcap : g 5 ≤ cap) :\n    ∃ L U : ℝ, InBandCell L U ∧ (1 / (den : ℝ)) ≤ U - L ∧\n      ∀ j : Fin 7, j ≠ 6 → ∀ R ∈ Icc L U, (1 / 8 : ℝ) ≤ distInt (g j * (R / 8))",
+      "public_source_declaration": true,
+      "source_unchanged_at_comparison": true,
+      "reference_printed_type": "∀ {copies cap den : ℕ},\n  1 ≤ cap →\n    0 < den →\n      cap ≤ 51 →\n        (∀ (a : ℕ),\n            1 ≤ a →\n              a ≤ 26 →\n                ∀ t ∈ Fresh.TailStrip49Cert.rootTuples a,\n                  Fresh.TailWidthCert.WidthOK copies cap den (Fresh.TailStrip49Cert.rootOf t)) →\n          ∀ (g : Fin 7 → ℝ),\n            g 0 = 1 →\n              Monotone g →\n                (∀ (i : Fin 5), ↑i < copies → g (Fresh.TailStrip49.coordinate i) = 1) →\n                  g 5 ≤ ↑cap →\n                    ∃ L U,\n                      Fresh.TailStrip49.InBandCell L U ∧\n                        1 / ↑den ≤ U - L ∧\n                          ∀ (j : Fin 7), j ≠ 6 → ∀ R ∈ Set.Icc L U, 1 / 8 ≤ Fresh.distInt (g j * (R / 8))",
+      "reference_reported_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "comparison": "match by explicit inspection of full binders, ordinary premises and conclusion",
+      "binders": "copies cap den:Nat (implicit); g:Fin7→ℝ (explicit); a,t universal within hs",
+      "ordinary_premises_complete": [
+        "1≤cap",
+        "0<den",
+        "cap≤51",
+        "∀a,1≤a→a≤26→∀t∈rootTuples a,WidthOK copies cap den(rootOf t)",
+        "g0=1",
+        "Monotone g",
+        "∀i:Fin5,i.val<copies→g(coordinate i)=1",
+        "g5≤(cap:ℝ)"
+      ],
+      "conclusion": "∃L U:ℝ,InBandCell L U ∧1/(den:ℝ)≤U−L ∧∀j:Fin7,j≠6→∀R∈Icc L U,1/8≤distInt(gj*(R/8))",
+      "additional_section_assumptions": []
+    },
+    {
+      "name": "Fresh.TailWidthCert.bandClearPoint_of_retained_cell",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailWidthCert.lean",
+      "line": 249,
+      "source_sha256": "1a03e19c4a68aafb942190563be903b345e1d19a3ebf58966e1b430e03e2c09b",
+      "statement": "theorem bandClearPoint_of_retained_cell {den : Nat} {g : Fin 7 → ℝ} {L U : ℝ}\n    (hden : 0 < den) (hW : InBandCell L U) (hwidth : (1 / (den : ℝ)) ≤ U - L)\n    (hs : ∀ j : Fin 7, j ≠ 6 → ∀ R ∈ Icc L U, (1 / 8 : ℝ) ≤ distInt (g j * (R / 8)))\n    (hfast : 2 * (den : ℝ) ≤ g 6) :\n    Fresh.BandNoCarve.BandClearPoint g",
+      "public_source_declaration": true,
+      "source_unchanged_at_comparison": true,
+      "reference_printed_type": "∀ {den : ℕ} {g : Fin 7 → ℝ} {L U : ℝ},\n  0 < den →\n    Fresh.TailStrip49.InBandCell L U →\n      1 / ↑den ≤ U - L →\n        (∀ (j : Fin 7), j ≠ 6 → ∀ R ∈ Set.Icc L U, 1 / 8 ≤ Fresh.distInt (g j * (R / 8))) →\n          2 * ↑den ≤ g 6 → Fresh.BandNoCarve.BandClearPoint g",
+      "reference_reported_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "comparison": "match by explicit inspection of full binders, ordinary premises and conclusion",
+      "binders": "den:Nat,g:Fin7→ℝ,L U:ℝ (implicit)",
+      "ordinary_premises_complete": [
+        "0<den",
+        "InBandCell L U",
+        "1/(den:ℝ)≤U−L",
+        "∀j:Fin7,j≠6→∀R∈Icc L U,1/8≤distInt(gj*(R/8))",
+        "2*(den:ℝ)≤g6"
+      ],
+      "conclusion": "BandClearPoint g",
+      "additional_section_assumptions": []
+    }
+  ]
+}

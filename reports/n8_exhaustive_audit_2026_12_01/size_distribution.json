@@ -1,0 +1,92 @@
+{
+  "root": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh",
+  "files": 21858,
+  "bytes": 2797843188,
+  "largest_files": [
+    {
+      "bytes": 11428521,
+      "path": "LonelyRunnerFresh/Fresh/TailW/cap51/manifest_cap51_01.json"
+    },
+    {
+      "bytes": 8935149,
+      "path": "LonelyRunnerFresh/Fresh/BandWin2529RGrand.lean"
+    },
+    {
+      "bytes": 6062117,
+      "path": "LonelyRunnerFresh/Fresh/M4CertRung2_1_4_6_7_10_16_16_t25856_p0.lean"
+    },
+    {
+      "bytes": 5866542,
+      "path": "LonelyRunnerFresh/Fresh/M4CertRung2_1_3_6_8_9_10_11.lean"
+    },
+    {
+      "bytes": 5816447,
+      "path": "LonelyRunnerFresh/Fresh/M4CertRung2_1_6_7_9_11_12_15.lean"
+    },
+    {
+      "bytes": 5575896,
+      "path": "LonelyRunnerFresh/Fresh/M4CertRung2_1_4_6_7_10_16_16_t0.lean"
+    },
+    {
+      "bytes": 5503765,
+      "path": "LonelyRunnerFresh/Fresh/M4CertRung2_1_2_5_6_7_8_15.lean"
+    },
+    {
+      "bytes": 5482204,
+      "path": "LonelyRunnerFresh/Fresh/M4CertRung2_1_4_6_7_10_16_16_t12908.lean"
+    },
+    {
+      "bytes": 5460523,
+      "path": "LonelyRunnerFresh/Fresh/M4CertRung2_1_8_9_11_12_13_14.lean"
+    },
+    {
+      "bytes": 5404072,
+      "path": "LonelyRunnerFresh/Fresh/M4CertRung2_1_3_5_7_8_10_17.lean"
+    },
+    {
+      "bytes": 5252374,
+      "path": "LonelyRunnerFresh/Fresh/M4CertRung2_1_4_12_13_14_16_17.lean"
+    },
+    {
+      "bytes": 5194869,
+      "path": "LonelyRunnerFresh/Fresh/M4CertRung2_1_6_7_9_11_12_14.lean"
+    },
+    {
+      "bytes": 5181857,
+      "path": "LonelyRunnerFresh/Fresh/M4CertRung2_1_2_4_5_6_6_15.lean"
+    },
+    {
+      "bytes": 5150468,
+      "path": "LonelyRunnerFresh/Fresh/M4CertRung2_1_6_8_9_12_14_17.lean"
+    },
+    {
+      "bytes": 5044199,
+      "path": "LonelyRunnerFresh/Fresh/M4CertRung2_1_3_6_8_10_13_14.lean"
+    },
+    {
+      "bytes": 5030013,
+      "path": "LonelyRunnerFresh/Fresh/M4CertRung2_1_1_5_6_7_8_16.lean"
+    },
+    {
+      "bytes": 5009593,
+      "path": "LonelyRunnerFresh/Fresh/M4CertRung2_1_5_6_7_10_10_12.lean"
+    },
+    {
+      "bytes": 4915794,
+      "path": "LonelyRunnerFresh/Fresh/M4CertRung2_1_2_4_5_6_15_16.lean"
+    },
+    {
+      "bytes": 4891501,
+      "path": "LonelyRunnerFresh/Fresh/M4CertRung2_1_4_6_8_9_12_14.lean"
+    },
+    {
+      "bytes": 4872478,
+      "path": "LonelyRunnerFresh/Fresh/M4CertRung2_1_3_4_6_10_13_15.lean"
+    }
+  ],
+  "largest_fraction": 0.0040847610934798394,
+  "top_10_fraction": 0.023423484304296183,
+  "top_100_fraction": 0.13922833190606965,
+  "recorded_at_utc": "2026-12-01T06:37:04.236638+00:00",
+  "note": "Live filesystem measurement; concurrent-session drift remains possible."
+}

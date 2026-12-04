@@ -1,0 +1,23 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3V7.lean:98:51: error: Invalid projection: Projection operates on structure-like types with fields. The expression
+  hcGap
+has type
+  Real.lt✝ (c * (nextOpening c K - K)) (1 / 4)
+which does not have fields.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3V7.lean:112:53: error: Invalid projection: Projection operates on structure-like types with fields. The expression
+  hcGap
+has type
+  Real.lt✝ (c * (nextOpening c K - K)) (1 / 4)
+which does not have fields.
+'_private.TailKFreshReaderRollingDec3V7.0.N8Review.TailKFreshReaderRollingDec3V7.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailKFreshReaderRollingDec3V7.0.N8Review.TailKFreshReaderRollingDec3V7.actual_step_at_no_first_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailKFreshReaderRollingDec3V7.actual_HJK_endpoint_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailKFreshReaderRollingDec3V7.c_selected_fresh_pair_forces_next_move' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

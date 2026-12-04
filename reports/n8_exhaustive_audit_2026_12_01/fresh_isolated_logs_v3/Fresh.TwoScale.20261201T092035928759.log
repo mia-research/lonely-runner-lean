@@ -1,0 +1,32 @@
+'Fresh.TwoScale.m8_add_int' depends on axioms: [propext, choice, Quot.sound]
+Fresh/TwoScale.lean:86:22: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.TwoScale.window_iff' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.eighth_le_distInt_iff_m8' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.lonely_iff_split' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.lonely_iff_shift' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.m8_residue' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.residue_window' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.lonely_iff_windows' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.multiple_window' depends on axioms: [propext, choice, Quot.sound]
+Fresh/TwoScale.lean:246:45: warning: unused variable `hr7`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.TwoScale.residue_slack' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.residue_blocked' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.r7_blocked_small' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.r7_clear_from_two' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.r1_clear' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.r1_blocked_small' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.explicit_instant_plus' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.explicit_instant_minus' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.residue_avoid_one' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.residue_avoid_seven' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.residue_ne_zero' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.explicit_instant' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.blocked_at_zero' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.clear_at_zero' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.compat_iff_exists_lonely' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.tower_two' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TwoScale.reading_shift_real' depends on axioms: [propext, choice, Quot.sound]

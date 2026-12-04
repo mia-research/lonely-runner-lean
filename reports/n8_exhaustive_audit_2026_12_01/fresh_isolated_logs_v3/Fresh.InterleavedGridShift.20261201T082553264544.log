@@ -1,0 +1,4 @@
+'Fresh.InterleavedGridShift.integer_grid_clear' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.InterleavedGridShift.packet_positive' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.InterleavedGridShift.packet_negative' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.InterleavedGridShift.signed_packet_grid' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,58 @@
+'joint_fine_cell_exists' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+joint_fine_cell_exists {kG kA : ℕ} (G_speeds : Fin kG → ℕ) (A_speeds : Fin kA → ℕ) (n L_G L_A p : ℕ) (hn : 3 ≤ n)
+  (hLG : L_G = lcmSpeeds G_speeds) (hLG_pos : 0 < L_G) (hLA : L_A = lcmSpeeds A_speeds) (hLA_pos : 0 < L_A)
+  (hcop : p.Coprime L_G) (hp : 1 < p) (hposG : ∀ (j : Fin kG), 0 < G_speeds j) (hposA : ∀ (k : Fin kA), 0 < A_speeds k)
+  (hG_idx : (goodCellIdx G_speeds n L_G).Nonempty) (hA_idx : (goodCellIdx A_speeds n L_A).Nonempty) :
+  ∃ m'' < n * L_G * L_A * p, isJointGoodFineCell G_speeds A_speeds n L_G L_A p m''
+'theorem52_nonempty_structured' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+theorem52_nonempty_structured {kG kA : ℕ} (G_speeds : Fin kG → ℕ) (A_speeds : Fin kA → ℕ) (n L_G L_A p : ℕ) (hn : 3 ≤ n)
+  (hLG : L_G = lcmSpeeds G_speeds) (hLG_pos : 0 < L_G) (hLA : L_A = lcmSpeeds A_speeds) (hLA_pos : 0 < L_A)
+  (hcop : p.Coprime L_G) (hp : 1 < p) (hposG : ∀ (j : Fin kG), 0 < G_speeds j) (hposA : ∀ (k : Fin kA), 0 < A_speeds k)
+  (hG_unit_pos : 0 < MeasureTheory.volume (jointGoodSet G_speeds n ∩ Set.Ico 0 1))
+  (hA_unit_pos : 0 < MeasureTheory.volume (jointGoodSet A_speeds n ∩ Set.Ico 0 1)) :
+  ∃ t₀ ∈ jointGoodSet G_speeds n, Int.fract (↑p * t₀) ∈ jointGoodSet A_speeds n
+'theorem52_nonempty_DI' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+theorem52_nonempty_DI {kG : ℕ} (G_speeds : Fin kG → ℕ) (n L_G q p : ℕ) (hn : 3 ≤ n) (hLG : L_G = lcmSpeeds G_speeds)
+  (hLG_pos : 0 < L_G) (hq_pos : 0 < q) (hcop : p.Coprime L_G) (hp : 1 < p) (hposG : ∀ (j : Fin kG), 0 < G_speeds j)
+  (hG_unit_pos : 0 < MeasureTheory.volume (jointGoodSet G_speeds n ∩ Set.Ico 0 1))
+  (hA_unit_pos : 0 < MeasureTheory.volume (goodSet q n ∩ Set.Ico 0 1)) :
+  ∃ t₀ ∈ jointGoodSet G_speeds n, Int.fract (↑p * t₀) ∈ goodSet q n
+'theorem52_nonempty_ModDI' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+theorem52_nonempty_ModDI {kG r : ℕ} (G_speeds : Fin kG → ℕ) (w : Fin r → ℕ) (q n L_G L_A p : ℕ) (hn : 3 ≤ n)
+  (hLG : L_G = lcmSpeeds G_speeds) (hLG_pos : 0 < L_G) (hLA_def : L_A = lcmSpeeds (Fin.snoc w q)) (hLA_pos : 0 < L_A)
+  (hcop : p.Coprime L_G) (hp : 1 < p) (hposG : ∀ (j : Fin kG), 0 < G_speeds j) (hpos_w : ∀ (k : Fin r), 0 < w k)
+  (hq_pos : 0 < q) (hG_unit_pos : 0 < MeasureTheory.volume (jointGoodSet G_speeds n ∩ Set.Ico 0 1))
+  (hA_unit_pos : 0 < MeasureTheory.volume (jointGoodSet (Fin.snoc w q) n ∩ Set.Ico 0 1)) :
+  ∃ t₀ ∈ jointGoodSet G_speeds n, Int.fract (↑p * t₀) ∈ jointGoodSet (Fin.snoc w q) n
+'theorem101_DI' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+theorem101_DI (n : ℕ) (hn : 3 ≤ n) (slowSpeeds : Fin (n - 2) → ℕ) (V : ℕ) (hpos : ∀ (i : Fin (n - 2)), 0 < slowSpeeds i)
+  (hmono : StrictMono slowSpeeds) (hV_hard_lo : (n - 1) * slowSpeeds ⟨0, ⋯⟩ < V)
+  (hV_hard_hi : V ≤ (n - 1) * slowSpeeds ⟨n - 3, ⋯⟩) (p q : ℕ) (hp : Nat.Prime p) (hpq : V = p * q)
+  (hcop : p.Coprime (Finset.univ.lcm slowSpeeds)) (Hn : H n) :
+  ∃ t₀, (∀ (i : Fin (n - 2)), circDist (↑(slowSpeeds i) * t₀) ≥ 1 / ↑n) ∧ circDist (↑V * t₀) ≥ 1 / ↑n
+'theorem111_ModDI' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+theorem111_ModDI (n : ℕ) (hn : 3 ≤ n) (slowSpeeds : Fin (n - 2) → ℕ) (V : ℕ)
+  (hpos : ∀ (i : Fin (n - 2)), 0 < slowSpeeds i) (hmono : StrictMono slowSpeeds)
+  (hV_hard_lo : (n - 1) * slowSpeeds ⟨0, ⋯⟩ < V) (hV_hard_hi : V ≤ (n - 1) * slowSpeeds ⟨n - 3, ⋯⟩) (p q : ℕ)
+  (hp : Nat.Prime p) (hpq : V = p * q) (r : ℕ) (hr_pos : 0 < r) (hr_le : r ≤ n - 3) (pDiv : Fin r → Fin (n - 2))
+  (hpDiv_dvd : ∀ (k : Fin r), p ∣ slowSpeeds (pDiv k)) (indRun : Fin (n - 2 - r) → Fin (n - 2))
+  (hind_not_dvd : ∀ (j : Fin (n - 2 - r)), ¬p ∣ slowSpeeds (indRun j))
+  (hind_part : ∀ (i : Fin (n - 2)), (∃ k, pDiv k = i) ∨ ∃ j, indRun j = i) (w : Fin r → ℕ)
+  (hw_def : ∀ (k : Fin r), slowSpeeds (pDiv k) = p * w k) (hmono_w : StrictMono w) (hwq : ∀ (k : Fin r), w k ≠ q)
+  (hindSpeeds : Fin (n - 2 - r) → ℕ) (hindSpeeds_def : ∀ (j : Fin (n - 2 - r)), hindSpeeds j = slowSpeeds (indRun j))
+  (hmono_hind : StrictMono hindSpeeds) (Hn1r : H (n - r)) (Hr3 : H (r + 3)) :
+  ∃ t₀, (∀ (i : Fin (n - 2)), circDist (↑(slowSpeeds i) * t₀) ≥ 1 / ↑n) ∧ circDist (↑V * t₀) ≥ 1 / ↑n
+'theorem121_LRC' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+theorem121_LRC (n : ℕ) : 3 ≤ n → intLRC n
+'theorem121_LRC_real' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+theorem121_LRC_real (n : ℕ) (hn : 3 ≤ n) (speeds : Fin (n - 1) → ℝ) (hpos : ∀ (i : Fin (n - 1)), 0 < speeds i)
+  (hdist : Function.Injective speeds) : ∃ t, ∀ (i : Fin (n - 1)), circDist (speeds i * t) ≥ 1 / ↑n
+AUDIT_IMPORT {"module":"LonelyRunner.LRC.Defs"}
+AUDIT_IMPORT {"module":"LonelyRunner.LRC.Theorem61_BSR"}
+AUDIT_IMPORT {"module":"LonelyRunner.LRC.Lemma41_PositiveMeasure"}
+AUDIT_IMPORT {"module":"LonelyRunner.LRC.Theorem71_LargeSR"}
+AUDIT_IMPORT {"module":"LonelyRunner.LRC.Lemma21_FundamentalIdentity"}
+AUDIT_IMPORT {"module":"LonelyRunner.LRC.Theorem52_Weyl"}
+AUDIT_IMPORT {"module":"LonelyRunner.LRC.Theorem101_DI"}
+AUDIT_IMPORT {"module":"LonelyRunner.LRC.Theorem111_ModDI"}
+AUDIT_IMPORT {"module":"LonelyRunner.LRC.Theorem121_Main"}

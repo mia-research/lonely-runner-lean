@@ -1,0 +1,657 @@
+{
+  "existing_types": [
+    {
+      "name": "existing_h1_positive",
+      "stored_path": [
+        [
+          0,
+          "+"
+        ]
+      ],
+      "na": 49,
+      "ka": 6,
+      "nb": 7,
+      "kb": 4,
+      "j": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        6
+      ],
+      "side_a": [
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        -1
+      ],
+      "side_hv2_multiplier": 7,
+      "window": "[49/g6,7/g4]",
+      "source_record_count": 290
+    },
+    {
+      "name": "existing_h1_negative",
+      "stored_path": [
+        [
+          0,
+          "-"
+        ]
+      ],
+      "na": 17,
+      "ka": 4,
+      "nb": 119,
+      "kb": 6,
+      "j": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        14
+      ],
+      "side_a": [
+        0,
+        0,
+        0,
+        0,
+        -7,
+        0,
+        1
+      ],
+      "side_hv2_multiplier": 17,
+      "window": "[17/g4,119/g6]",
+      "source_record_count": 290
+    }
+  ],
+  "hull": {
+    "lo": [
+      "1",
+      "99/32",
+      "237/64",
+      "67/16",
+      "167/32",
+      "7",
+      "2339/64"
+    ],
+    "hi": [
+      "1",
+      "201/64",
+      "15/4",
+      "17/4",
+      "21/4",
+      "225/32",
+      "1175/32"
+    ],
+    "type_domain_audits": {
+      "existing_h1_positive": {
+        "positive_denominator_lower_faces": "2339/64, 167/32",
+        "hp0": true,
+        "hlo": true,
+        "hposlo": true,
+        "hposka": true,
+        "hposkb": true,
+        "fields": [
+          {
+            "field": "hv1",
+            "linear_coefficients": [
+              -49,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "exact_box_max": "-393/32",
+            "margin": "393/32",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv3",
+            "linear_coefficients": [
+              7,
+              0,
+              0,
+              0,
+              -7,
+              0,
+              0
+            ],
+            "exact_box_max": "-945/32",
+            "margin": "945/32",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv4_0",
+            "linear_coefficients": [
+              -49,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "exact_box_max": "-393/32",
+            "margin": "393/32",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv4_1",
+            "linear_coefficients": [
+              0,
+              -49,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "exact_box_max": "-919/8",
+            "margin": "919/8",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv4_2",
+            "linear_coefficients": [
+              0,
+              0,
+              -49,
+              0,
+              0,
+              0,
+              1
+            ],
+            "exact_box_max": "-9263/64",
+            "margin": "9263/64",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv4_3",
+            "linear_coefficients": [
+              0,
+              0,
+              0,
+              -49,
+              0,
+              0,
+              1
+            ],
+            "exact_box_max": "-5391/32",
+            "margin": "5391/32",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv4_4",
+            "linear_coefficients": [
+              0,
+              0,
+              0,
+              0,
+              -49,
+              0,
+              1
+            ],
+            "exact_box_max": "-219",
+            "margin": "219",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv4_5",
+            "linear_coefficients": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              -49,
+              9
+            ],
+            "exact_box_max": "-401/32",
+            "margin": "401/32",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv4_6",
+            "linear_coefficients": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "exact_box_max": "0",
+            "margin": "0",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv5_0",
+            "linear_coefficients": [
+              7,
+              0,
+              0,
+              0,
+              -7,
+              0,
+              0
+            ],
+            "exact_box_max": "-945/32",
+            "margin": "945/32",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv5_1",
+            "linear_coefficients": [
+              0,
+              7,
+              0,
+              0,
+              -7,
+              0,
+              0
+            ],
+            "exact_box_max": "-931/64",
+            "margin": "931/64",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv5_2",
+            "linear_coefficients": [
+              0,
+              0,
+              7,
+              0,
+              -7,
+              0,
+              0
+            ],
+            "exact_box_max": "-329/32",
+            "margin": "329/32",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv5_3",
+            "linear_coefficients": [
+              0,
+              0,
+              0,
+              7,
+              -7,
+              0,
+              0
+            ],
+            "exact_box_max": "-217/32",
+            "margin": "217/32",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv5_4",
+            "linear_coefficients": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "exact_box_max": "0",
+            "margin": "0",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv5_5",
+            "linear_coefficients": [
+              0,
+              0,
+              0,
+              0,
+              -15,
+              7,
+              0
+            ],
+            "exact_box_max": "-465/16",
+            "margin": "465/16",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv5_6",
+            "linear_coefficients": [
+              0,
+              0,
+              0,
+              0,
+              -55,
+              0,
+              7
+            ],
+            "exact_box_max": "-30",
+            "margin": "30",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv2",
+            "linear_coefficients": [
+              0,
+              0,
+              0,
+              0,
+              49,
+              0,
+              -7
+            ],
+            "derivation": "exactly 7 times side_a dot g <=0; hence holds on closed side",
+            "holds_for_entire_closed_side": true
+          }
+        ],
+        "conclusion": "existing SideWindowCertV field inequalities hold mathematically; no Lean record instantiated/replayed"
+      },
+      "existing_h1_negative": {
+        "positive_denominator_lower_faces": "167/32, 2339/64",
+        "hp0": true,
+        "hlo": true,
+        "hposlo": true,
+        "hposka": true,
+        "hposkb": true,
+        "fields": [
+          {
+            "field": "hv1",
+            "linear_coefficients": [
+              -17,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "exact_box_max": "-47/4",
+            "margin": "47/4",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv3",
+            "linear_coefficients": [
+              119,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -7
+            ],
+            "exact_box_max": "-8757/64",
+            "margin": "8757/64",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv4_0",
+            "linear_coefficients": [
+              -17,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "exact_box_max": "-47/4",
+            "margin": "47/4",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv4_1",
+            "linear_coefficients": [
+              0,
+              -17,
+              0,
+              0,
+              9,
+              0,
+              0
+            ],
+            "exact_box_max": "-171/32",
+            "margin": "171/32",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv4_2",
+            "linear_coefficients": [
+              0,
+              0,
+              -17,
+              0,
+              9,
+              0,
+              0
+            ],
+            "exact_box_max": "-1005/64",
+            "margin": "1005/64",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv4_3",
+            "linear_coefficients": [
+              0,
+              0,
+              0,
+              -17,
+              9,
+              0,
+              0
+            ],
+            "exact_box_max": "-383/16",
+            "margin": "383/16",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv4_4",
+            "linear_coefficients": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "exact_box_max": "0",
+            "margin": "0",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv4_5",
+            "linear_coefficients": [
+              0,
+              0,
+              0,
+              0,
+              17,
+              -17,
+              0
+            ],
+            "exact_box_max": "-119/4",
+            "margin": "119/4",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv4_6",
+            "linear_coefficients": [
+              0,
+              0,
+              0,
+              0,
+              113,
+              0,
+              -17
+            ],
+            "exact_box_max": "-1795/64",
+            "margin": "1795/64",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv5_0",
+            "linear_coefficients": [
+              119,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -7
+            ],
+            "exact_box_max": "-8757/64",
+            "margin": "8757/64",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv5_1",
+            "linear_coefficients": [
+              0,
+              119,
+              0,
+              0,
+              0,
+              0,
+              -15
+            ],
+            "exact_box_max": "-5583/32",
+            "margin": "5583/32",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv5_2",
+            "linear_coefficients": [
+              0,
+              0,
+              119,
+              0,
+              0,
+              0,
+              -15
+            ],
+            "exact_box_max": "-6525/64",
+            "margin": "6525/64",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv5_3",
+            "linear_coefficients": [
+              0,
+              0,
+              0,
+              119,
+              0,
+              0,
+              -15
+            ],
+            "exact_box_max": "-2717/64",
+            "margin": "2717/64",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv5_4",
+            "linear_coefficients": [
+              0,
+              0,
+              0,
+              0,
+              119,
+              0,
+              -23
+            ],
+            "exact_box_max": "-13813/64",
+            "margin": "13813/64",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv5_5",
+            "linear_coefficients": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              119,
+              -23
+            ],
+            "exact_box_max": "-247/64",
+            "margin": "247/64",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv5_6",
+            "linear_coefficients": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "exact_box_max": "0",
+            "margin": "0",
+            "holds_for_entire_closed_box": true
+          },
+          {
+            "field": "hv2",
+            "linear_coefficients": [
+              0,
+              0,
+              0,
+              0,
+              -119,
+              0,
+              17
+            ],
+            "derivation": "exactly 17 times side_a dot g <=0; hence holds on closed side",
+            "holds_for_entire_closed_side": true
+          }
+        ],
+        "conclusion": "existing SideWindowCertV field inequalities hold mathematically; no Lean record instantiated/replayed"
+      }
+    }
+  },
+  "rival": {
+    "positive_candidate_when_h1_negative": {
+      "point": "R=49/g6",
+      "feature": "7<g4*R<9, so reading g4 lies in its lap1 open bad zone",
+      "upper_bound_coefficients": [
+        0,
+        0,
+        0,
+        0,
+        49,
+        0,
+        -9
+      ],
+      "exact_max": "-4587/64",
+      "lower_bound_derivation": "h1<0 means 7*g4>g6, hence49*g4>7*g6"
+    },
+    "negative_candidate_when_h1_positive": {
+      "point": "R=17/g4",
+      "feature": "119<g6*R<121, so reading g6 lies in its lap15 open bad zone",
+      "upper_bound_coefficients": [
+        0,
+        0,
+        0,
+        0,
+        -121,
+        0,
+        17
+      ],
+      "exact_max": "-29/4",
+      "lower_bound_derivation": "h1>0 means g6>7*g4, hence17*g6>119*g4"
+    }
+  },
+  "status": "audit arithmetic only, not generated Lean certificate"
+}

@@ -1,0 +1,387 @@
+{
+  "Fresh.APNeighbourhood": [
+    "Fresh.Framework",
+    "Fresh.Localisation"
+  ],
+  "Fresh.AcrossN": [
+    "Fresh.Framework"
+  ],
+  "Fresh.BlockLanding": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Localisation",
+    "Fresh.LonelyCells",
+    "Fresh.Carving",
+    "Fresh.WhereProofs"
+  ],
+  "Fresh.BlockLanding2": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.LonelyCells",
+    "Fresh.Carving",
+    "Fresh.BlockLanding"
+  ],
+  "Fresh.Boundaries": [
+    "Fresh.Grid"
+  ],
+  "Fresh.Carving": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Localisation",
+    "Fresh.LonelyCells"
+  ],
+  "Fresh.CarvingLineage": [
+    "Fresh.Framework",
+    "Fresh.LonelyCells",
+    "Fresh.Carving"
+  ],
+  "Fresh.Cascade": [
+    "Fresh.Framework"
+  ],
+  "Fresh.ChainCell": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.DispCell",
+    "Fresh.NormalForm",
+    "Fresh.QuotientReduction",
+    "Fresh.DisplacedLanding",
+    "Fresh.Doors"
+  ],
+  "Fresh.ChainLaws": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Dilation"
+  ],
+  "Fresh.Cycle": [
+    "Fresh.Framework",
+    "Fresh.Grid",
+    "Fresh.DMax"
+  ],
+  "Fresh.CycleReturn": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Grid",
+    "Fresh.DMax",
+    "Fresh.Dilation",
+    "Fresh.OneMultiple",
+    "Fresh.Types"
+  ],
+  "Fresh.DMax": [
+    "Fresh.Framework",
+    "Fresh.Grid"
+  ],
+  "Fresh.Dilation": [
+    "Fresh.Framework",
+    "Fresh.Cascade"
+  ],
+  "Fresh.DispCell": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.LonelyCells",
+    "Fresh.Carving",
+    "Fresh.BlockLanding",
+    "Fresh.BlockLanding2",
+    "Fresh.TwoScale",
+    "Fresh.OneMultiple"
+  ],
+  "Fresh.DisplacedLanding": [
+    "Fresh.Framework",
+    "Fresh.NormalForm",
+    "Fresh.QuotientReduction",
+    "Fresh.DispCell",
+    "Fresh.RealCase",
+    "Fresh.LonelyCells",
+    "Fresh.Doors"
+  ],
+  "Fresh.Doors": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Localisation",
+    "Fresh.WhereProofs",
+    "Fresh.ChainLaws"
+  ],
+  "Fresh.FiveHigh": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Dilation",
+    "Fresh.ChainLaws",
+    "Fresh.FiveReach",
+    "Fresh.Ladder5",
+    "Fresh.FourDistinct",
+    "Fresh.LadderScale"
+  ],
+  "Fresh.FiveLow": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Dilation",
+    "Fresh.ChainLaws",
+    "Fresh.Ladder",
+    "Fresh.Ladder5",
+    "Fresh.FourDistinct",
+    "Fresh.LadderScale",
+    "Fresh.TimeBudget",
+    "Fresh.Gate"
+  ],
+  "Fresh.FiveReach": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Dilation",
+    "Fresh.ChainLaws",
+    "Fresh.LonelyCells",
+    "Fresh.Carving",
+    "Fresh.Gate",
+    "Fresh.Types",
+    "Fresh.StrongGateStudy"
+  ],
+  "Fresh.FourDistinct": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Dilation",
+    "Fresh.ChainLaws",
+    "Fresh.FiveReach",
+    "Fresh.Ladder",
+    "Fresh.Ladder5",
+    "Fresh.Gate"
+  ],
+  "Fresh.Framework": [],
+  "Fresh.Gate": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Dilation",
+    "Fresh.ChainLaws",
+    "Fresh.Doors",
+    "Fresh.LonelyCells"
+  ],
+  "Fresh.Grid": [
+    "Fresh.Framework"
+  ],
+  "Fresh.GridPairLaw": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Localisation",
+    "Fresh.LonelyCells",
+    "Fresh.PairLaw"
+  ],
+  "Fresh.GridToGrid": [
+    "Fresh.Framework",
+    "Fresh.Grid",
+    "Fresh.DMax",
+    "Fresh.Cycle"
+  ],
+  "Fresh.Ladder": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Dilation",
+    "Fresh.ChainLaws",
+    "Fresh.LonelyCells",
+    "Fresh.Carving",
+    "Fresh.Gate",
+    "Fresh.Doors",
+    "Fresh.OneMultiple",
+    "Fresh.FiveReach"
+  ],
+  "Fresh.Ladder5": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Dilation",
+    "Fresh.ChainLaws",
+    "Fresh.FiveReach",
+    "Fresh.Ladder",
+    "Fresh.Gate"
+  ],
+  "Fresh.LadderScale": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Dilation",
+    "Fresh.ChainLaws",
+    "Fresh.FiveReach",
+    "Fresh.Ladder",
+    "Fresh.Ladder5",
+    "Fresh.FourDistinct",
+    "Fresh.QuotientReduction",
+    "Fresh.ScaleHierarchy",
+    "Fresh.DispCell"
+  ],
+  "Fresh.LandingExceptions": [
+    "Fresh.Framework"
+  ],
+  "Fresh.LawOfPosition": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Dilation",
+    "Fresh.ChainLaws",
+    "Fresh.Ladder5"
+  ],
+  "Fresh.Localisation": [
+    "Fresh.Framework"
+  ],
+  "Fresh.LonelyCells": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Dilation",
+    "Fresh.Localisation",
+    "Fresh.WhereProofs"
+  ],
+  "Fresh.NormalForm": [
+    "Fresh.Framework",
+    "Fresh.Gate",
+    "Fresh.RealCase",
+    "Fresh.DispCell",
+    "Fresh.TwoScale",
+    "Fresh.Boundaries"
+  ],
+  "Fresh.Octagon": [
+    "Fresh.Framework",
+    "Fresh.Grid",
+    "Fresh.Localisation"
+  ],
+  "Fresh.OneMultiple": [
+    "Fresh.Framework",
+    "Fresh.TwoScale",
+    "Fresh.Boundaries",
+    "Fresh.BlockLanding",
+    "Fresh.BlockLanding2",
+    "Fresh.LonelyCells",
+    "Fresh.Carving"
+  ],
+  "Fresh.PairLaw": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Localisation",
+    "Fresh.LonelyCells",
+    "Fresh.APNeighbourhood"
+  ],
+  "Fresh.PathClassify": [
+    "Fresh.Framework",
+    "Fresh.PathLaws",
+    "Fresh.PathForm"
+  ],
+  "Fresh.PathForm": [
+    "Fresh.Framework"
+  ],
+  "Fresh.PathLaws": [
+    "Fresh.Framework",
+    "Fresh.Grid",
+    "Fresh.Localisation",
+    "Fresh.LonelyCells",
+    "Fresh.Gate"
+  ],
+  "Fresh.Protection": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Dilation"
+  ],
+  "Fresh.QuotientReduction": [
+    "Fresh.Framework",
+    "Fresh.NormalForm",
+    "Fresh.RealCase",
+    "Fresh.TwoScale",
+    "Fresh.Gate"
+  ],
+  "Fresh.RealCase": [
+    "Fresh.Framework",
+    "Fresh.Gate",
+    "Fresh.TwoScale",
+    "Fresh.BlockLanding",
+    "Fresh.PathLaws",
+    "Fresh.ZeroMargin"
+  ],
+  "Fresh.ScaleHierarchy": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.LonelyCells",
+    "Fresh.Carving",
+    "Fresh.DispCell",
+    "Fresh.NormalForm",
+    "Fresh.RealCase",
+    "Fresh.FourDistinct"
+  ],
+  "Fresh.SecondStage": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.LonelyCells",
+    "Fresh.DispCell",
+    "Fresh.TwoScale",
+    "Fresh.OneMultiple"
+  ],
+  "Fresh.SevenEight": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Gate",
+    "Fresh.Types",
+    "Fresh.OneMultiple"
+  ],
+  "Fresh.SixDisparities": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Dilation",
+    "Fresh.ChainLaws",
+    "Fresh.FiveReach",
+    "Fresh.Ladder",
+    "Fresh.Ladder5",
+    "Fresh.FourDistinct",
+    "Fresh.LadderScale",
+    "Fresh.LawOfPosition"
+  ],
+  "Fresh.SmallDmin": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Dilation",
+    "Fresh.Gate",
+    "Fresh.Types",
+    "Fresh.StrongGateStudy"
+  ],
+  "Fresh.StrongGateStudy": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Dilation",
+    "Fresh.ChainLaws",
+    "Fresh.LonelyCells",
+    "Fresh.Gate",
+    "Fresh.Types"
+  ],
+  "Fresh.TimeBudget": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.DispCell",
+    "Fresh.Ladder5",
+    "Fresh.LawOfPosition",
+    "Fresh.ChainLaws",
+    "Fresh.Dilation"
+  ],
+  "Fresh.TouchTheory": [
+    "Fresh.Framework",
+    "Fresh.ZeroMargin",
+    "Fresh.Cycle",
+    "Fresh.PairLaw"
+  ],
+  "Fresh.TwoScale": [
+    "Fresh.Framework",
+    "Fresh.Boundaries",
+    "Fresh.Cascade",
+    "Fresh.BlockLanding"
+  ],
+  "Fresh.Types": [
+    "Fresh.Framework",
+    "Fresh.Cascade",
+    "Fresh.Dilation",
+    "Fresh.ChainLaws",
+    "Fresh.LonelyCells"
+  ],
+  "Fresh.Where": [
+    "Fresh.Framework"
+  ],
+  "Fresh.WhereProofs": [
+    "Fresh.Framework",
+    "Fresh.Where",
+    "Fresh.Cascade",
+    "Fresh.Localisation"
+  ],
+  "Fresh.ZeroMargin": [
+    "Fresh.Framework",
+    "Fresh.Grid",
+    "Fresh.LonelyCells",
+    "Fresh.PairLaw",
+    "Fresh.PathClassify"
+  ]
+}

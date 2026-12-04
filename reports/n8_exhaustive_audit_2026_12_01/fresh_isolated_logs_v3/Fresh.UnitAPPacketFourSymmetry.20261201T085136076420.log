@@ -1,0 +1,3 @@
+'Fresh.UnitAPPacketFourSymmetry.outer_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.UnitAPPacketFourSymmetry.inner_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.UnitAPPacketFourSymmetry.canonical_roles' depends on axioms: [propext, Classical.choice, Quot.sound]

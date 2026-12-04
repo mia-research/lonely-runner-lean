@@ -1,0 +1,6 @@
+'Fresh.OneMover.landL12367_0' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.landL12367_1' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.landL12367_2' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.landL12367_3' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.exists_union_12367' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.land2_later_12367' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,11 @@
+Fresh/AdmissiblePlus.lean:26:33: warning: unused variable `hd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/AdmissiblePlus.lean:54:4: warning: The namespace 'AdmissiblePlus' is duplicated in the declaration 'Fresh.AdmissiblePlus.AdmissiblePlus'
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+'Fresh.AdmissiblePlus.provedPlus_isolation' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.AdmissiblePlus.provedPlus_or_admissiblePlus' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.AdmissiblePlus.APNbhdClass_smul' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.AdmissiblePlus.OneMoverClass_smul' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.AdmissiblePlus.admissiblePlus_iff' depends on axioms: [propext, choice, Quot.sound]

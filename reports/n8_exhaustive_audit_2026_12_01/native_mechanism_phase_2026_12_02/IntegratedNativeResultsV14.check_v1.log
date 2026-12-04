@@ -1,0 +1,6 @@
+'N8Review.Root1USlowReturnRollingDec3V2.actual_Y_to_U_then_slow_handover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1USlowReturnRollingDec3V2.x3_clear_at_slow_landing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

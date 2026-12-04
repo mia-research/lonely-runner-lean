@@ -1,0 +1,137 @@
+{
+ "created_utc": "2026-12-04T00:44:48Z",
+ "runner": "zcode_root_check_queue_2026_12_04_v1.py",
+ "runner_sha256": "0dad6b65bf02e64b7e0e40a5662816ab1489affb39f125d9ca46f825204a1d1e",
+ "timeout_seconds": 180,
+ "results": {
+  "TailFreshOutsiderYClearMActiveNDec4V3": {
+   "source_sha256": "dfca826f96c6a332d1397db191588ffa80a956a993ad303295f179d6baa38951",
+   "source_unchanged": true,
+   "status": "FAIL",
+   "exit_code": 1,
+   "elapsed_seconds": 38.1,
+   "axiom_rows": 6,
+   "declarations": 6,
+   "unprinted_declarations": [],
+   "nonstandard_axioms": [
+    "propext,\n Classical.choice,\n Quot.sound",
+    "propext,\n sorryAx,\n Classical.choice,\n Quot.sound"
+   ],
+   "errors": [
+    "TailFreshOutsiderYClearMActiveNDec4V3.lean:46:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "TailFreshOutsiderYClearMActiveNDec4V3.lean:49:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "TailFreshOutsiderYClearMActiveNDec4V3.lean:94:45: error: unsolved goals"
+   ],
+   "output_sha256": null,
+   "log_sha256": "f53ef644eea6b0a98cef6479a4d645cc92bfb263f425a5145470e56e6d1dea4a",
+   "record_sha256": "33df4ff5df098faa367719144435cc936410d98b2a6fb47a08af756d17f95a09",
+   "wall_seconds": 38.6
+  },
+  "Root50BPhaseWindowsDec4V10": {
+   "source_sha256": "962a7d91b0d37491a3d6396374dedf558c39c9d44fcd573317086035cbab639c",
+   "source_unchanged": true,
+   "status": "FAIL",
+   "exit_code": 1,
+   "elapsed_seconds": 22.3,
+   "axiom_rows": 10,
+   "declarations": 10,
+   "unprinted_declarations": [],
+   "nonstandard_axioms": [
+    "propext,\n sorryAx,\n Classical.choice,\n Quot.sound",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   "errors": [
+    "--'; expected ')', ',' or ':'",
+    "Root50BPhaseWindowsDec4V10.lean:136:49: error: Type mismatch",
+    "Root50BPhaseWindowsDec4V10.lean:160:35: error: Invalid `\u27e8...\u27e9` notation: The expected type"
+   ],
+   "output_sha256": null,
+   "log_sha256": "198bd2e67dbb736bea563b07cf9c2945e95cf5f8c0ffd53b8947c48ae78b234a",
+   "record_sha256": "94d2ffed10293fb3e0cc362eabb581f77ebdd13169a7b164cb153f8fc4357dd3",
+   "wall_seconds": 22.7
+  },
+  "Root50XActualSelectorDec4V10": {
+   "source_sha256": "6421d16ea495b4f14beed0efbced6e56f0945c46d57dcec48b9504b95f2f20db",
+   "source_unchanged": true,
+   "status": "FAIL",
+   "exit_code": 1,
+   "elapsed_seconds": 25.8,
+   "axiom_rows": 15,
+   "declarations": 15,
+   "unprinted_declarations": [],
+   "nonstandard_axioms": [
+    "propext,\n Classical.choice,\n Quot.sound",
+    "propext,\n sorryAx,\n Classical.choice,\n Quot.sound",
+    "propext, Classical.choice, Quot.sound",
+    "propext, sorryAx, Classical.choice, Quot.sound"
+   ],
+   "errors": [
+    "Root50XActualSelectorDec4V10.lean:113:49: error: linarith failed to find a contradiction",
+    "Root50XActualSelectorDec4V10.lean:124:49: error: linarith failed to find a contradiction",
+    "Root50XActualSelectorDec4V10.lean:135:49: error: linarith failed to find a contradiction"
+   ],
+   "output_sha256": null,
+   "log_sha256": "f43881de8875fad99ec86a23d905415339f18f9c14a6030023ba86f6b55fc3df",
+   "record_sha256": "a48296ed510261c11d4a9af0e420a55d3f6dd2288fc05d844861164ece76bc1d",
+   "wall_seconds": 26.2
+  },
+  "ZCodeTailKAnchorAfterDec4V1": {
+   "source_sha256": "ba717b100cbda5b0eab16eb350664de08d52714ba031f013f25e1a8cc5881a6e",
+   "source_unchanged": true,
+   "status": "FAIL",
+   "exit_code": 1,
+   "elapsed_seconds": 23.2,
+   "axiom_rows": 17,
+   "declarations": 17,
+   "unprinted_declarations": [],
+   "nonstandard_axioms": [
+    "propext,\n Classical.choice,\n Quot.sound",
+    "propext,\n sorryAx,\n Classical.choice,\n Quot.sound",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   "errors": [
+    "ZCodeTailKAnchorAfterDec4V1.lean:328:63: error: Application type mismatch: The argument",
+    "ZCodeTailKAnchorAfterDec4V1.lean:329:63: error: Application type mismatch: The argument",
+    "ZCodeTailKAnchorAfterDec4V1.lean:331:62: error: Application type mismatch: The argument"
+   ],
+   "output_sha256": null,
+   "log_sha256": "8a569f6255570bbc7c9fe11c74a25bff27b2b892bdaba6c1c2b4ccc2f53e8de3",
+   "record_sha256": "405a9b9f405500ef2f4fa7822d8a258564c8d4d75720ad4dbefd6919c6039434",
+   "wall_seconds": 23.7
+  },
+  "ClaudeTailNativeRecaptureMapDec4CoreV1": {
+   "source_sha256": "ed37f3e058132401f0aa1da4ec0cbc8569e6bffe59646b3825ac8f68649407e3",
+   "source_unchanged": true,
+   "status": "FAIL",
+   "exit_code": 0,
+   "elapsed_seconds": 27.7,
+   "axiom_rows": 14,
+   "declarations": 14,
+   "unprinted_declarations": [],
+   "nonstandard_axioms": [
+    "propext,\n Classical.choice,\n Quot.sound"
+   ],
+   "errors": [],
+   "output_sha256": "16dc728a0d4c0e6cd88cf8264172bc64a4374c93678dd2d6cb01bc410047b62d",
+   "log_sha256": "d86e77ac2febe55684e2d3347027c3c397eadc99e48f521c7dc0c2eead3474fe",
+   "record_sha256": "37f02ed319c2c01179374eb2a19607df9c52a53a025f4e65ef1e4adc3dbb9de4",
+   "wall_seconds": 28.1
+  },
+  "ClaudeTailNativeRecaptureMapDec4JoinV1": {
+   "status": "SKIPPED",
+   "reason": "chain predecessor ClaudeTailNativeRecaptureMapDec4CoreV1 did not pass"
+  },
+  "ClaudeTailAfterXFastReturnDec4CoreV1": {
+   "status": "SKIPPED",
+   "reason": "chain predecessor ClaudeTailNativeRecaptureMapDec4JoinV1 did not pass"
+  },
+  "ClaudeTailAfterXFastReturnDec4JoinV1": {
+   "status": "SKIPPED",
+   "reason": "chain predecessor ClaudeTailAfterXFastReturnDec4CoreV1 did not pass"
+  },
+  "TailFreshOutsiderYClearMActiveNRawJoinDec4V3": {
+   "status": "SKIPPED",
+   "reason": "chain predecessor TailFreshOutsiderYClearMActiveNDec4V3 did not pass"
+  }
+ }
+}

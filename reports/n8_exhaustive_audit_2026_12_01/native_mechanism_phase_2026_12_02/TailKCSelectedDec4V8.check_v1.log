@@ -1,0 +1,25 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V8.lean:169:56: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (800000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V8.lean:182:4: error: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (800000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedDec4V8.lean:47:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (800000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'_private.TailKCSelectedDec4V8.0.N8Review.TailKCSelectedDec4V8.phase_at_next_opening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailKCSelectedDec4V8.0.N8Review.TailKCSelectedDec4V8.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailKCSelectedDec4V8.0.N8Review.TailKCSelectedDec4V8.actual_step_at_no_first_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailKCSelectedDec4V8.c_selected_K_forces_outsider_by_b_return' does not depend on any axioms

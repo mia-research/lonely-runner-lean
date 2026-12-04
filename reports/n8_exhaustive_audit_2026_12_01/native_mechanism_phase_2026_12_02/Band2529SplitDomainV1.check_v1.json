@@ -1,0 +1,32 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 27.34521312499419,
+  "source_sha256": "0006dc38670cc182a0651e735d72d65fddc860a7176d42c177e775d53b4c5b64",
+  "output_sha256": "5692d025179e4bad157093c40ee493f4b088787951e9c0ed76d6412b3257e39a",
+  "log_sha256": "b91fae05f6e65539091d846d448071d707f99cbd7533d599513c6f4ed8f2a515",
+  "axiom_rows": [
+    [
+      "N8Review.Band2529SplitDomain.constrained_partition",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Band2529SplitDomain.assemble_children",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Band2529SplitDomain.diagonal_mixed_omitted",
+      "propext, Classical.choice, Quot.sound"
+    ]
+  ],
+  "canonical_dependencies": {},
+  "report_dependencies": {
+    "Band2529ExactSplitV1": {
+      "source_sha256": "dfa2c426ad2a534c23eaca891ff07ff0b38109483ea5f190f9347557c3030703",
+      "output_sha256": "167820c695f09f8d224661c28d51702ec58bcf06398502ae3960dd8092b28649",
+      "record_sha256": "340e0de085d7c6e9001f828a87d0a224735ac29e63664ca0bdec07d56330f7be"
+    }
+  },
+  "compiler_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+  "canonical_manifest_unchanged": true,
+  "trust_boundary": "Checked local sources/output hashes; external pinned package/toolchain artifacts trusted."
+}

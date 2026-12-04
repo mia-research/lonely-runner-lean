@@ -1,0 +1,633 @@
+{
+  "rules": [
+    1,
+    7,
+    8,
+    9,
+    13,
+    15,
+    16,
+    18,
+    20,
+    22
+  ],
+  "grade": "[L, exact saved-cell domain join; conditional mechanism consumers; provisional geometric containment claims]",
+  "scope": "Only six existing saved residual records for parent id 1; no new arrangement, vector, population, cascade, or certifier run.",
+  "supersedes": "Root1ResidualJoinDec3V1: its Lean Cell1 predicate incorrectly added g3<33/8; authoritative source row has hi3=16 and exact interval (4,5). V1 remains preserved.",
+  "provisional_tag": "[PROVISIONAL: covering] applies to all geometric containment and logical-union/complement statements below.",
+  "parent_id": 1,
+  "parent_tuple": [
+    2,
+    2,
+    4,
+    5,
+    7,
+    25
+  ],
+  "root1_domain_literal": "g0=1; 2\u2264g1,g2\u22643; 4\u2264g3\u22645; 5\u2264g4\u22646; 7\u2264g5\u22648; 25\u2264g6\u226426; g1\u2264g2\u2264g3.",
+  "root1_cell_join": "Every saved open cell (each row's open coordinate intervals plus strict order 1<g1<...<g6) is contained in Root1Domain. This is a whole-cell family-domain join, not a whole-cell cascade result.",
+  "cells": [
+    {
+      "parent_id": 1,
+      "residual_ordinal_zero_based": 0,
+      "source_record": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        4,
+        4,
+        16,
+        16,
+        16,
+        16
+      ],
+      "absolute_open_intervals_g1_to_g6": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            41,
+            8
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ]
+        ],
+        [
+          [
+            25,
+            1
+          ],
+          [
+            26,
+            1
+          ]
+        ]
+      ],
+      "exact_region": "these six open coordinate intervals AND 1<g1<g2<g3<g4<g5<g6",
+      "whole_saved_cell_region_subset_of_Root1Domain": true,
+      "BoxXY_open_subbox_contained": false,
+      "BoxXY_open_subbox_disjoint": true,
+      "Root1ResidualSlice_open_box_contained": false,
+      "Root1ResidualSlice_open_box_disjoint": true,
+      "whole_cell_is_BoxXY": false,
+      "whole_cell_is_Root1ResidualSlice": false
+    },
+    {
+      "parent_id": 1,
+      "residual_ordinal_zero_based": 1,
+      "source_record": [
+        1,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        4,
+        16,
+        16,
+        2,
+        16,
+        16
+      ],
+      "absolute_open_intervals_g1_to_g6": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        [
+          [
+            9,
+            4
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ],
+          [
+            41,
+            8
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ]
+        ],
+        [
+          [
+            25,
+            1
+          ],
+          [
+            26,
+            1
+          ]
+        ]
+      ],
+      "exact_region": "these six open coordinate intervals AND 1<g1<g2<g3<g4<g5<g6",
+      "whole_saved_cell_region_subset_of_Root1Domain": true,
+      "BoxXY_open_subbox_contained": false,
+      "BoxXY_open_subbox_disjoint": true,
+      "Root1ResidualSlice_open_box_contained": false,
+      "Root1ResidualSlice_open_box_disjoint": true,
+      "whole_cell_is_BoxXY": false,
+      "whole_cell_is_Root1ResidualSlice": false
+    },
+    {
+      "parent_id": 1,
+      "residual_ordinal_zero_based": 2,
+      "source_record": [
+        1,
+        0,
+        4,
+        0,
+        2,
+        0,
+        0,
+        4,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "absolute_open_intervals_g1_to_g6": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        [
+          [
+            9,
+            4
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            41,
+            8
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ]
+        ],
+        [
+          [
+            25,
+            1
+          ],
+          [
+            26,
+            1
+          ]
+        ]
+      ],
+      "exact_region": "these six open coordinate intervals AND 1<g1<g2<g3<g4<g5<g6",
+      "whole_saved_cell_region_subset_of_Root1Domain": true,
+      "BoxXY_open_subbox_contained": false,
+      "BoxXY_open_subbox_disjoint": true,
+      "Root1ResidualSlice_open_box_contained": true,
+      "Root1ResidualSlice_open_box_disjoint": false,
+      "whole_cell_is_BoxXY": false,
+      "whole_cell_is_Root1ResidualSlice": false
+    },
+    {
+      "parent_id": 1,
+      "residual_ordinal_zero_based": 3,
+      "source_record": [
+        1,
+        4,
+        4,
+        0,
+        2,
+        0,
+        0,
+        12,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "absolute_open_intervals_g1_to_g6": [
+        [
+          [
+            9,
+            4
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        [
+          [
+            9,
+            4
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            41,
+            8
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ]
+        ],
+        [
+          [
+            25,
+            1
+          ],
+          [
+            26,
+            1
+          ]
+        ]
+      ],
+      "exact_region": "these six open coordinate intervals AND 1<g1<g2<g3<g4<g5<g6",
+      "whole_saved_cell_region_subset_of_Root1Domain": true,
+      "BoxXY_open_subbox_contained": true,
+      "BoxXY_open_subbox_disjoint": false,
+      "Root1ResidualSlice_open_box_contained": false,
+      "Root1ResidualSlice_open_box_disjoint": true,
+      "whole_cell_is_BoxXY": false,
+      "whole_cell_is_Root1ResidualSlice": false
+    },
+    {
+      "parent_id": 1,
+      "residual_ordinal_zero_based": 4,
+      "source_record": [
+        1,
+        12,
+        4,
+        0,
+        0,
+        0,
+        0,
+        16,
+        16,
+        16,
+        2,
+        16,
+        16
+      ],
+      "absolute_open_intervals_g1_to_g6": [
+        [
+          [
+            11,
+            4
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            9,
+            4
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ],
+          [
+            41,
+            8
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ]
+        ],
+        [
+          [
+            25,
+            1
+          ],
+          [
+            26,
+            1
+          ]
+        ]
+      ],
+      "exact_region": "these six open coordinate intervals AND 1<g1<g2<g3<g4<g5<g6",
+      "whole_saved_cell_region_subset_of_Root1Domain": true,
+      "BoxXY_open_subbox_contained": false,
+      "BoxXY_open_subbox_disjoint": true,
+      "Root1ResidualSlice_open_box_contained": false,
+      "Root1ResidualSlice_open_box_disjoint": true,
+      "whole_cell_is_BoxXY": false,
+      "whole_cell_is_Root1ResidualSlice": false
+    },
+    {
+      "parent_id": 1,
+      "residual_ordinal_zero_based": 5,
+      "source_record": [
+        1,
+        12,
+        4,
+        0,
+        2,
+        0,
+        0,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "absolute_open_intervals_g1_to_g6": [
+        [
+          [
+            11,
+            4
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            9,
+            4
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            41,
+            8
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ]
+        ],
+        [
+          [
+            25,
+            1
+          ],
+          [
+            26,
+            1
+          ]
+        ]
+      ],
+      "exact_region": "these six open coordinate intervals AND 1<g1<g2<g3<g4<g5<g6",
+      "whole_saved_cell_region_subset_of_Root1Domain": true,
+      "BoxXY_open_subbox_contained": false,
+      "BoxXY_open_subbox_disjoint": true,
+      "Root1ResidualSlice_open_box_contained": false,
+      "Root1ResidualSlice_open_box_disjoint": true,
+      "whole_cell_is_BoxXY": false,
+      "whole_cell_is_Root1ResidualSlice": false
+    }
+  ],
+  "old_guard_predicate": "9*g3\u22647*g4 \u2227 41*g3\u22647*g6 (closed faces included). The accepted Root1EndpointSlowTransferV4 consumer discharges this subdomain by CascadeFixes.",
+  "old_guard_open_box": "Root1ResidualSlice (strict open intervals from Root1EndpointSlowTransferV4) lies inside exact saved cell ordinal 2; its box has both old guards by exact endpoint checks. It is a partial cell match, not a whole-cell match.",
+  "old_guard_open_box_checks": {
+    "within_Root1Domain_box": true,
+    "strict_order": true,
+    "guard_9g3_le_7g4": true,
+    "guard_41g3_le_7g6": true
+  },
+  "new_main_predicate": "ReachesX(g) \u2192 XClear(g), with XClear being the conjunction of negations of its three strict open X-blocker windows. Accepted ClaudeRoot1Dec3HandoverV1.root1_cascade_fixes discharges this subdomain in Root1Domain.",
+  "BoxXY_predicate": "Exact open BoxXY in ClaudeRoot1Dec3ResidualStepV1; accepted boxXY_cascade_fixes proves CascadeFixes on it. Exact BoxXY lies inside saved residual cell ordinal 3 and is disjoint from 0,1,2,4,5.",
+  "BoxXY_exact_checks": {
+    "Root1Domain_coordinate_bounds": true,
+    "strict_speed_order": true,
+    "g5_gt_7": true,
+    "AReached_top_branch_31g5_lt_9g6": true,
+    "AReached_top_branch_9g6_lt_33g5": true,
+    "AReached_top_branch_7g6_lt_33g4": true,
+    "ReachesX_x3_branch_7g4_lt_9g3": true,
+    "ReachesX_x3_branch_g3_lt_g4": true,
+    "X_not_clear_x5_15g3_lt_9g5": true,
+    "X_not_clear_x5_9g5_lt_17g3": true
+  },
+  "paid_union_by_cell": "[PROVISIONAL: covering] For each exact open saved cell C_i, accepted conditional consumers apply on the subdomains where OldGuard holds, or ReachesX\u2192XClear holds, or the reduced extended implication ReachesX\u2192\u00acXClear\u2192YEntry\u2192YTailOKR holds; the exact BoxXY open box is additionally paid only in C_3. These are consumer premises, not a claim that their union covers each cell.",
+  "boundary_scope": "The six saved cells are open coordinate intervals with strict speed order; their outer tick faces and ties are excluded. OldGuard includes equality faces because its comparisons are non-strict. XClear includes equality at every strict blocker-window face. Root1ResidualSlice and BoxXY use strict open faces. No theorem here extends the saved-cell claims to excluded tick faces or to all weakly sorted Root1 points.",
+  "unresolved": "No containment/completeness claim is made for the union of these conditional premises. In particular, any remaining ReachesX \u2227 \u00acXClear point where YEntry holds but YTailOKR fails, outside BoxXY and OldGuard, remains NOT UNDERSTOOD. This is not an isolation-failure or global-gap claim.",
+  "source_hashes": {
+    "experiments/n8/bandwin_2529_resisters_v1.json": "23cc06640db3726e1d96bfffe760596997cb196f986a7ac491eba72a973b9040",
+    "band2529_population_sorted_residual_cells_v4.jsonl.gz": "6a50f9fa1251629cfd8d60fb9e5fa543a15925ff56bdd470aa7e7de2a356def5",
+    "band2529_population_domain_subtraction_v4.json": "467ef397a5fc81d737b44e9e891c1008c386ab8aa2928e2c6b0bf279ea586e92",
+    "Root1EndpointSlowTransferV4.lean": "f6e1fbddccfbfdb9a6fcd2f55c10d1cd77fd1db773478337c4cd7a9bb94c091f",
+    "ClaudeRoot1Dec3HandoverV1.lean": "d04712397177f30014471435a02560d3fe54e0880011e292ce59737f23effaad",
+    "ClaudeRoot1Dec3ResidualStepV1.lean": "ce1e2ec5fee9ca183bba692ba6f22d29c10a1b720052ba35d3d70b9cf36c5626",
+    "ClaudeRoot1Dec3BoxCheckRootRecordV1.json": "3c51f8adfe2a98e066980cf87892ec9388e74dbc9c7afe0e6d61cf9b9e049e5f",
+    "Root1ResidualJoinDec3V3.lean": "e0a4f561f262053acb1762e32229acfc1830c65fb9c3e5f9ee76a9652ed543a0",
+    "ClaudeRoot1NextDec3AssemblyV3.lean": "ea1892a74de6da1a4d454bc8adb9c0a936c1f201ae8e26dd1fe84f54fcaf0d7f",
+    "Root1ResidualJoinDec3ExtendedV1.lean": "01cf8ccf46644a371a66416a3bd73d5b09e8ba1129d68a31144e6f745c680988",
+    "Root1ResidualJoinDec3ExtendedV2.lean": "706b8b6ca270e7c9ee6741884d76c2e5b2908a90008d7ea8ca16f15ff102ba73",
+    "ClaudeRoot1NextDec3ReachabilityV2.lean": "6c9596b7035a6bb59aad2fd9f330447e7d57c4c0b695bda41656ff5a960762c4"
+  },
+  "stable_read_after": {
+    "experiments/n8/bandwin_2529_resisters_v1.json": "23cc06640db3726e1d96bfffe760596997cb196f986a7ac491eba72a973b9040",
+    "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/band2529_population_sorted_residual_cells_v4.jsonl.gz": "6a50f9fa1251629cfd8d60fb9e5fa543a15925ff56bdd470aa7e7de2a356def5",
+    "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/band2529_population_domain_subtraction_v4.json": "467ef397a5fc81d737b44e9e891c1008c386ab8aa2928e2c6b0bf279ea586e92",
+    "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV4.lean": "f6e1fbddccfbfdb9a6fcd2f55c10d1cd77fd1db773478337c4cd7a9bb94c091f",
+    "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1Dec3HandoverV1.lean": "d04712397177f30014471435a02560d3fe54e0880011e292ce59737f23effaad",
+    "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1Dec3ResidualStepV1.lean": "ce1e2ec5fee9ca183bba692ba6f22d29c10a1b720052ba35d3d70b9cf36c5626",
+    "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1Dec3BoxCheckRootRecordV1.json": "3c51f8adfe2a98e066980cf87892ec9388e74dbc9c7afe0e6d61cf9b9e049e5f"
+  },
+  "script_sha256": "f21f686712c511e15e17e39c2ad475057ad2130d8477d50cf0bc10f55921b11a",
+  "lean_join": "Root1ResidualJoinDec3V3.lean; accepted by root compiler (exit 0), eight printed theorem/helper axiom rows, standard axioms only.",
+  "extended_conditional_consumer": {
+    "assembly_module": "ClaudeRoot1NextDec3AssemblyV3.lean",
+    "assembly_theorem": "N8Review.ClaudeRoot1NextAssemblyV2.rn_root1_cascade_fixes_ext",
+    "reachability_module": "ClaudeRoot1NextDec3ReachabilityV2.lean",
+    "reduced_theorem": "N8Review.ClaudeRoot1NextReachability.rn_root1_cascade_fixes_ext_R",
+    "join_module": "Root1ResidualJoinDec3ExtendedV2.lean",
+    "join_theorems": [
+      "saved_cell_extended_consumer",
+      "saved_cell_extended_reduced_consumer"
+    ],
+    "predicates": [
+      "ReachesX g \u2192 \u00ac XClear g \u2192 YEntry g \u2192 YTailOK g",
+      "ReachesX g \u2192 \u00ac XClear g \u2192 YEntry g \u2192 YTailOKR g"
+    ],
+    "status": "both join theorems accepted by root compiler, exit 0; each has standard axioms only",
+    "scope": "For each exact saved cell, Root1Domain is derived and passed to the accepted conditional theorem. The conditional premise is not shown for every point of any cell; no whole-cell CascadeFixes claim."
+  },
+  "status_boundary": "Exact raw-record-to-Lean-cell equivalence and cell-to-Root1Domain inclusion are accepted. All cascade conclusions retain their stated conditional premises. No full-cell cascade clearance or whole-population conclusion."
+}

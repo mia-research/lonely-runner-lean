@@ -1,0 +1,50 @@
+n=8 Framework:  Ok I want to try and collate my ideas about proving n=8 through my framework. Im going to try and add everything in a casual way. I want you to grab the formulae and other proof and compile this into a document.
+
+A couple of ground rules that I have:
+We do not use the convention of making a runner stationary.
+We do not approximate the isolation of a runner we use the boundary set method or cascade
+We do not use floats, no floating point, exact only.
+We do not use previous proofs n=3 to 7 as part of our proof (but have re-proved these in our framework if we need it)
+We do not have a clocks, density or coverage unless it natively arises.
+We do have a cycle based on the full rotation of the slowest speed.
+
+
+We start from global isolation. Our phi (n) law proves the existence of a global isolation for AP, arithmetic progression showing global isolation happens 4 times before a grand return. AP isolation is scale invariant - 0.000001...0.00008 act the same as 1...8, the same as 1pi...8pi the same as 1m...8m. Ap has zero sum fragility is based on boundaries and isolation events.
+
+A grand return is when all runner reach the starting point at the same time, hence starting the cycle again with no new information or new outcomes possible as it becomes a repeating patter. All integer patters have a grand return.
+
+Together with AP, there is also what we call grid/residue global isolation. That is for any arrangement with speed using mod n will also globally isolate. Mod n reaches infinity so no matter how large any particualr speed is, if it is a multiple of 8 it will globally isolate with the other global isolationable speeds. This is sometime refered to as D_max.
+
+From any AP speed and from any Grid speed to the next AP/Grid speed any individual isolation is deformed with that isolation being displaced. This is called D-min. Tracking any one speed deformation from AP merely pushes that isolation event.
+
+Dmin also works from one Grid speed to the next.
+
+The conjecture, is that for any given arrangements of speeds, each runner will eventually isolate. I would not that the conjecture does not require the first isolation, just an isolation. Also there are some constraints on "any" arrangement that need noting. As speeds are ordered, any runner is bound by its neigbours speed. Runner 2 can not go faster than runner 3 without becoming Runner 3. Likewise runner 1 cannot be zero and has to be a positive speed. Runners also cannot go the same speed as another runner.
+
+Our proof attempt is based on the idea that "any" arrangement of speeds deforms the global isolation but cannot break it unless the speed contravien the conjecture like two runners at the same speed. Our proof attempt is based on the idea that "any" arrangement can in someway be referred to look to/ reference an ideal of AP and/or Grid speed , such that "any" arrangement merely relocates the isolation with d_min showing where that isolation is deformed too.
+
+The cascade is a perfect oracle but it is not a black box, It reletes any speed to the appropriate ap/grid and then useds dmin/dmax to who where the isolation has been moved to.
+
+
+
+What we are trying to do. Prove order eight using the framework's own terms. Isolation is already proved at the AP and at the grid (the φ(8) law). Every other arrangement is a deviation from those, and a deviation moves the isolation rather than destroying it (rule 1). What remains to show is that this movement is forced. There are two goals:
+    * G1: understand the cascade, the oracle that finds every isolation: what it does and why, in the framework's own objects.
+    * G2: sort arrangements by how the cascade finds their isolation, into finitely many types up to d_min, d_max and scale.
+How. The order of work is pattern, then rule, then mechanism, then proof.
+    * The cascade is the oracle. A proposed rule must name a place, meaning an instant fixed by the speeds. It is checked against where the cascade actually lands, and every miss is listed.
+    * Exceptions come first. An exception is understood before anything is built on it: what marks it, what forces where its isolation lands, and whether it is the same mechanism or a new one. The tool for this is to move one runner at a time and rerun the cascade.
+    * Exact arithmetic throughout. Pieces that are proved go into Lean.
+    * No imported shapes. That rules out density, coverage offered as an answer, termination or move budgets, caps, and templates borrowed from classical proofs.
+Where this session left it.
+    1. The other line's catalogue root had become isolation itself, so adding more classes to it reduced nothing (E645). I built a root without that alternative (E646). Nine of the alternatives turned out to be one template, two AP blocks. What that template leaves open is a strip of small gaps between the blocks.
+    2. On that strip:
+        * [OBS, sample] In most records, the landing lies in the first window of the block that holds the subject's nearest reading (E648).
+        * [L] Every cascade move on an AP block follows one rule, now a Lean theorem for all real speeds (E660).
+    3. Withdrawn: a proof route taken from a classical template (E649–E651), and a quarter-lap family that turned out to be an artefact of my sample's lattice (E655–E656).
+Not yet found: a place that fixes the landing's reading and lap from the speeds, and any reason the types should be finitely many. That is the open core of G2.
+
+
+What we are trying to show. In the evenly spaced arrangement every runner's isolation is known. Any other arrangement is that one with the speeds displaced, and the cascade shows where the isolation is pushed to. In your original framing, the slowest and fastest speeds take care of the continuous values and the grid takes care of scale.  The proof is to explain what forces the AP/grid’s global isolation to become each runner’s individual isolation as the speeds vary. Global simultaneity can disappear while each runner’s isolation moves to its own instant.
+The cascade already names where that isolation has moved in every case examined. Its moves expose the mechanism: a reading enters the way at an isolation instant, forces a move to an opening, and the other readings determine whether that opening is clear or forces another handover.
+What we need is the general explanation of why those forced handovers preserve an individual isolation for every admissible speed variation, with the cascade locating it. Once that is established for every subject runner, we have the proof.
+That is how I should assess the work: each result should explain a part of that displacement—what changes, what forces the handover, and where the isolation goes. The successful computations show us what to explain; the universal mechanism supplies the proof.

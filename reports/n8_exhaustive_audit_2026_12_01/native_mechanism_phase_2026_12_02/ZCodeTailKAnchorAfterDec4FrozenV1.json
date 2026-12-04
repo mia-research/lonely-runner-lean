@@ -1,0 +1,10 @@
+{
+  "created_at_utc": "2026-12-04T00:03:09.578293+00:00",
+  "status": "FINAL_FROZEN_UNCOMPILED_NOT_CREDITED",
+  "files": {
+    "ZCodeTailKAnchorAfterDec4V1.lean": "ba717b100cbda5b0eab16eb350664de08d52714ba031f013f25e1a8cc5881a6e",
+    "ZCodeTailKAnchorAfterDec4ReportV1.md": "16d850d58f1da2bb85591b7705793be8f054b0d8836b26c244dd21227c2d9a2f",
+    "ZCodeTailKAnchorAfterDec4CheckpointFinalV1.txt": "3d85159eeb194a534661731d000ae06f430b6f25d6c758c5563a4b19b4ec79d6"
+  },
+  "note": "Documentation freeze only. No compiler, proof verification, review or integration was started during wind-down."
+}

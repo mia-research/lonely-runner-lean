@@ -1,0 +1,24 @@
+{
+  "status": "scoped_retry_consistency_checks_passed",
+  "observed_at_utc": "2026-12-02T07:25:18.554252+00:00",
+  "batch": 12,
+  "retry": "one authorized retry; prior timeout preserved in separate snapshot",
+  "module": "Fresh.Nv_OrderSixPropElevenN",
+  "prior_status": "timeout",
+  "retry_status": "checked",
+  "retry_seconds": 588.385,
+  "fresh_clean_modules": 390,
+  "original_clean_modules": 14,
+  "cumulative_clean_modules": 404,
+  "checker_closure_checked": 372,
+  "checker_closure_total": 688,
+  "checker_closure_remaining": 316,
+  "baseline_replay_status_counts": {
+    "checked": 404,
+    "queued": 22845
+  },
+  "retry_printed_footprints": 0,
+  "retry_unexpected_printed_axioms": [],
+  "frozen_source_file_count": 23249,
+  "external_boundary": "Pinned external compiler/packages trusted; source-delta modules remain separate."
+}

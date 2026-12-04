@@ -1,0 +1,8 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3EntryV2.lean:47:35: error: unexpected token ')'; expected term
+'_private.TailReturningBRollingDec3EntryV2.0.N8Review.TailReturningBRollingDec3EntryV2.actual_step_at_no_first_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailReturningBRollingDec3EntryV2.0.N8Review.TailReturningBRollingDec3EntryV2.own_opening_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3EntryV2.lean:158:14: error(lean.unknownIdentifier): Unknown constant `actual_b_selector_at_J_continues_to_K`

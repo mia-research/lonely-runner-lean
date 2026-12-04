@@ -1,0 +1,11 @@
+{
+  "created_at_utc": "2026-12-04T00:03:09.578293+00:00",
+  "status": "FINAL_FROZEN_UNCOMPILED_NOT_CREDITED",
+  "files": {
+    "ClaudeTailAfterXFastReturnDec4CoreV1.lean": "1eba28f46064fc772e81e8ae3cee5baf2aad192e848d9cde67f04dc3eaaff12f",
+    "ClaudeTailAfterXFastReturnDec4JoinV1.lean": "b842474c96b96adc3c2e188196edb11478eeee1b92e53eb7bc4970f4848165c3",
+    "ClaudeTailAfterXFastReturnDec4ReportV1.md": "ddc717059460f956c12187ed2fae9eaab441afbf300b87998d8cd2d602bc2df4",
+    "ClaudeTailAfterXFastReturnDec4RecordV1.json": "86f6b2d463ed7ec748253776ecb6eeb8ed5f3626d53082030ffd5db5e2ef9026"
+  },
+  "note": "Documentation freeze only. No compiler, proof verification, review or integration was started during wind-down."
+}

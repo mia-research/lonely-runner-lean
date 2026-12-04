@@ -1,0 +1,29 @@
+Fresh/UniformStepFourArrangement.lean:59:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/UniformStepFourArrangement.lean:63:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/UniformStepFourArrangement.lean:67:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/UniformStepFourArrangement.lean:71:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/UniformStepFourArrangement.lean:75:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/UniformStepFourArrangement.lean:79:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/UniformStepFourArrangement.lean:83:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/UniformStepFourArrangement.lean:87:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Fresh.UniformStepFourArrangement.low_subject_uniform_of' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.UniformStepFourArrangement.uniform_four_ge_one_all_of' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.UniformStepFourArrangement.four_reverse_reflect' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.UniformStepFourArrangement.uniform_four_positive_all_of' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.UniformStepFourArrangement.uniformFourArrangement_isolation_of' depends on axioms: [propext, choice, Quot.sound]

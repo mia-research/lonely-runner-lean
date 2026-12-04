@@ -1,0 +1,27 @@
+{
+  "status": "source_reconciled; no clean replay claimed",
+  "created_files": [
+    "small_n_bridge_reconciliation_v1.md",
+    "small_n_bridge_named_hashed_excerpts_v1.md",
+    "small_n_bridge_reconciliation_v1.json"
+  ],
+  "findings": {
+    "broad_order_3_to_7": "ExistenceAtN for at most n-1 positive real disparities; n=3,4 direct cascade; n=5,6,7 integer theorem plus exact real transfer and preceding order.",
+    "separate_full_order7_route": "OrderSevenNativeN assembles three finite kernel-checked certificate obligations into a full real order-seven theorem; this is independent of the Barajas-Serra port but only covers order seven.",
+    "cascade_termination": "At most 2 differences for n>=3; at most 3 for n>=4; 4 differences for n>=6; generic 2k<n scope. This does not provide a second full proof for orders 5-7.",
+    "n8_consumer": "StrictSixPrefix B quantifies five positive real rates in [1,B], seeking strict 1/8 clearance in the open first-two windows. Existing append consumes it for every B>=1 with initial cap-B index-0 dispatch. Lower-order existence gives arbitrary-time clearance but no stated first-two-window localization.",
+    "remaining_bridge_step": "A direct source-backed implication from any broad small-n theorem to uniform StrictSixPrefix was not identified. All-B first-two-window localization is unpaid only as an input to this optional historical consumer; it is not a necessary global n=8 obligation. The existing normalized-dispatch/relative-gap and GlobalTailAssembly route leaves line/plane/capped-clearance premises instead.",
+    "axioms": "Recorded 2026-10-05 named theorem scan reports standard axioms only for five ExistenceAtN top theorems; no fresh replay and no import-closure rebuild was performed.",
+    "theorem121": "Excluded as unrelated to broad real small-n source lineage; IntLRC_3 says H_three was isolated so small-n proofs do not depend on Theorem121_Main/lean-density branch."
+  },
+  "strict_six_prefix": {
+    "quantifiers": "forall r : Fin 5 -> Real; all 1<=r_i<=B; exists t in (1/8,7/8) union (9/8,15/8); all distInt(r_i*t)>1/8",
+    "consumer": "complete_tail_dispatch needs forall B>=1 StrictSixPrefix B, plus initial TailDispatch line six B 0; complete_tail_dispatch_of_prefix supplies generic append conditionally",
+    "credited_bounds": "StrictSixPrefix112 and StrictFifthCappedPrefix96/108 as recorded in batch6_tail_helper_provenance_v1.md; not the all-B strict-six-prefix theorem"
+  },
+  "axiom_log": {
+    "path": "docs/n8/ORDERS_3_7_AXIOMS_v1.out",
+    "recorded": ["propext", "Classical.choice", "Quot.sound"],
+    "limitations": "scans named theorem only, not imports; dated result, not current clean replay"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "record": "ClaudeTailAfterXFastReturnDec4RecordV1",
+  "task": "RW1-AFTER-X-FAST-RETURN",
+  "item": 1,
+  "date": "2026-12-04",
+  "report": "ClaudeTailAfterXFastReturnDec4ReportV1.md",
+  "grade": "DRAFT (not compiled, no credit claimed); PARTIAL",
+  "status": "FINAL (frozen; fixes only as new versions)",
+  "files": ["ClaudeTailAfterXFastReturnDec4CoreV1.lean", "ClaudeTailAfterXFastReturnDec4JoinV1.lean", "ClaudeTailAfterXFastReturnDec4ReportV1.md", "ClaudeTailAfterXFastReturnDec4RecordV1.json"],
+  "sha256": "owed to root (Read/Write/Glob/Grep cannot compute hashes)",
+  "word": "K -f-> L -c-> M -b-> N -y-> P -c-> R -f-> S -c-> T -x-> V -f-> W",
+  "moves": "all of K->L ... V->W are explicit IsMove inputs, returned unchanged; continuation moves W->Z, Z->Q, Q->Q' are explicit inputs",
+  "branch_premise": "InWay f V (conditional; consequences derived)",
+  "source_distinction": "f clear at T forced by f*S = k_f+1/8 and 3f<c (f(T-S) < 1/12); active-at-T return law has no instance",
+  "derived": ["m_f >= k_f+1", "3/4 < f(V-S)", "2/3 < f(V-T)", "8x < 3f", "x(W-V) < 7/60", "y(W-P) < 101/168", "x, y, f clear at W", "anchor/slow actives at V cleared at W"],
+  "continuations": {
+    "c_then_b": "f<1/9, x<91/540, y<331/504 at Q; selector outside {b,c,f,x,y} or lonely",
+    "b_then_c": "c clear at W derived; same budgets; selector outside {c,f,x,y}; b only by recapture b(Q-Z)>3/4",
+    "b_return": "5/36, 49/270, 169/252; selector outside {b,c,f,x,y} or lonely"
+  },
+  "mechanism": "f at V SAME as c recaptured at P (identical constants 1/12, 8/3); f step SAME as c-selected P->R retention; b/c continuations SAME as paid c_then_b_step; c fresh at b opening = NativeMap instance 4",
+  "dependency": "imports ClaudeTailNativeRecaptureMapDec4CoreV1 (frozen, checks queued) which imports checked ClaudeTailFreshYRecaptureDec4CoreV2",
+  "modules": [
+    {"file": "ClaudeTailAfterXFastReturnDec4CoreV1.lean", "namespace": "N8Review.ClaudeTailAfterXFastReturnDec4CoreV1",
+     "declarations": ["opening_gap (private)", "own_phase (private)", "ratio_travel (private)", "ratio_travel_le (private)", "clear_after_phase (private)", "recapture_window (private)", "int_step (private)", "f_clear_at_T", "old_reader_return_in_slow_step", "retained_with_budget", "selected_step_retains2", "selected_step_retains3", "actual_word_f_return_at_V", "c_selected_at_W", "b_after_c_step", "b_selected_at_W", "c_fresh_at_b_opening", "chain_c_then_b", "chain_b_then_c", "b_return_after_b_then_c"]},
+    {"file": "ClaudeTailAfterXFastReturnDec4JoinV1.lean", "namespace": "N8Review.ClaudeTailAfterXFastReturnDec4JoinV1",
+     "declarations": ["actual_word_after_x_f_return_join"]}
+  ],
+  "unresolved": ["f clear at V", "f in way at V with another selector", "anchor/outsider selectors at W/Z/Q/Q' (terminal here; next interaction)", "b/c active at W when outsider selects", "anchor beyond 7/8 (ZCode)", "c entry strip occupancy undecided", "single assembled case-tree theorem", "supplied moves"],
+  "owed": ["root serial compile after NativeMapCoreV1 acceptance: CoreV1 then JoinV1", "independent maths/frame review", "sha256 by root"]
+}

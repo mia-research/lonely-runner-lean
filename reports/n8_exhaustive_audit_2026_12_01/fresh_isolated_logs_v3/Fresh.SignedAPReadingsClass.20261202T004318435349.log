@@ -1,0 +1,2 @@
+'Fresh.SplitAPBands.signedAPReadings_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signedAPReadingsClass_smul' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,64 @@
+{
+  "rules": [
+    13,
+    18,
+    20
+  ],
+  "scope": "Dated second current-source read of six additions only; not a future stability guarantee or admission",
+  "observations": [
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4CertRung2_1_2_4_6_7_9_16.lean",
+      "observed_at_utc": "2026-12-01T09:58:14.861128+00:00",
+      "sha256": "6ccacc87012a57e6d0e6e4454e56785276e0e5a240ec85569bddb92133324a36",
+      "bytes": 3642693,
+      "same_as_first_batch7_observation": true,
+      "same_as_batch5_delta": true,
+      "changed_during_read": false
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4CertRung2_1_2_5_7_8_9_10.lean",
+      "observed_at_utc": "2026-12-01T09:58:14.864131+00:00",
+      "sha256": "e672e72a7fae4228b0da73150bf4d7f77699f9360c687ecc908f9713bcede5a9",
+      "bytes": 3884987,
+      "same_as_first_batch7_observation": true,
+      "same_as_batch5_delta": true,
+      "changed_during_read": false
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4CertRung2_1_3_5_7_8_10_13.lean",
+      "observed_at_utc": "2026-12-01T09:58:14.866915+00:00",
+      "sha256": "3b41868411d81e70579214e09db75964caf36cfad5e9601cdb98e298811901d3",
+      "bytes": 3722096,
+      "same_as_first_batch7_observation": true,
+      "same_as_batch5_delta": true,
+      "changed_during_read": false
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4CertRung2_1_5_6_10_12_13_15.lean",
+      "observed_at_utc": "2026-12-01T09:58:14.869770+00:00",
+      "sha256": "b9a623adb20a2aec3ba21e33b6667c0b4c007db7698205118f7cbf4e5173fa6e",
+      "bytes": 3928359,
+      "same_as_first_batch7_observation": true,
+      "same_as_batch5_delta": true,
+      "changed_during_read": false
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4CertRung2_1_6_7_9_9_11_12.lean",
+      "observed_at_utc": "2026-12-01T09:58:14.872431+00:00",
+      "sha256": "46124195c2581379630eae845f7d35d8f6f91d504da21568ec4157b99b1ca0d9",
+      "bytes": 3557339,
+      "same_as_first_batch7_observation": true,
+      "same_as_batch5_delta": true,
+      "changed_during_read": false
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4CertRung2_1_7_8_10_11_13_15.lean",
+      "observed_at_utc": "2026-12-01T09:58:14.875007+00:00",
+      "sha256": "e51badd2cf489cbccef480189e97f0a06e60d0ee88f3e4b4d573ebd62874d0fb",
+      "bytes": 3528800,
+      "same_as_first_batch7_observation": true,
+      "same_as_batch5_delta": true,
+      "changed_during_read": false
+    }
+  ]
+}

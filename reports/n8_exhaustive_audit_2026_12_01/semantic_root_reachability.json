@@ -1,0 +1,120 @@
+[
+  {
+    "surface": "fresh",
+    "root": "Fresh.BandAssemblyReduced",
+    "local_module_count": 3178,
+    "missing_local_sources": [],
+    "flags": []
+  },
+  {
+    "surface": "fresh",
+    "root": "Fresh.BandAssembly6",
+    "local_module_count": 3180,
+    "missing_local_sources": [],
+    "flags": []
+  },
+  {
+    "surface": "fresh",
+    "root": "Fresh.BandComp",
+    "local_module_count": 3190,
+    "missing_local_sources": [],
+    "flags": []
+  },
+  {
+    "surface": "fresh",
+    "root": "Fresh.TailDispatchRebuilt",
+    "local_module_count": 8919,
+    "missing_local_sources": [],
+    "flags": [
+      {
+        "module": "Fresh.TailSlowWidth",
+        "file_id": 17265,
+        "kind": "native_decide",
+        "line": 10,
+        "context": "ll (checkFirstWith (cappedWidthCover 17 25)) = true := by   native_decide  /-- [PROVISIONAL: covering] Slow cap 17 suffices for every fastest rate at or above 50, with no up"
+      },
+      {
+        "module": "Fresh.TailSlowWidth",
+        "file_id": 17265,
+        "kind": "native_decide",
+        "line": 23,
+        "context": "ll (checkFirstWith (cappedWidthCover 51 64)) = true := by   native_decide  /-- [PROVISIONAL: covering] With the second-fastest reading capped at 51, the last reading can be "
+      },
+      {
+        "module": "Fresh.TailTwoFast",
+        "file_id": 17275,
+        "kind": "native_decide",
+        "line": 40,
+        "context": "1 26).all (checkFirstWith twoFastWidthCover) = true := by   native_decide  /-- [PROVISIONAL: covering] If the fifth reading is at most 17, both leading readings can be arbit"
+      },
+      {
+        "module": "Fresh.TailTwoFast",
+        "file_id": 17275,
+        "kind": "native_decide",
+        "line": 66,
+        "context": ".all (checkFirstWith (paddedWidthCover 2 6)) = true := by   native_decide  /-- Four capped slow readings retain a cell of scaled width at least `1/6`. The three leading rate"
+      }
+    ]
+  },
+  {
+    "surface": "fresh",
+    "root": "Fresh.TailTwoFastKernel",
+    "local_module_count": 1203,
+    "missing_local_sources": [
+      "Fresh.TailW.cap51.Slice01",
+      "Fresh.TailW.cap51.Slice02",
+      "Fresh.TailW.cap51.Slice03",
+      "Fresh.TailW.cap51.Slice04",
+      "Fresh.TailW.cap51.Slice05",
+      "Fresh.TailW.cap51.Slice06",
+      "Fresh.TailW.cap51.Slice07",
+      "Fresh.TailW.cap51.Slice08",
+      "Fresh.TailW.cap51.Slice09",
+      "Fresh.TailW.cap51.Slice10",
+      "Fresh.TailW.cap51.Slice11",
+      "Fresh.TailW.cap51.Slice12",
+      "Fresh.TailW.cap51.Slice13",
+      "Fresh.TailW.cap51.Slice14",
+      "Fresh.TailW.cap51.Slice15",
+      "Fresh.TailW.cap51.Slice16",
+      "Fresh.TailW.cap51.Slice17",
+      "Fresh.TailW.cap51.Slice18",
+      "Fresh.TailW.cap51.Slice19",
+      "Fresh.TailW.cap51.Slice21",
+      "Fresh.TailW.cap51.Slice22",
+      "Fresh.TailW.cap51.Slice23",
+      "Fresh.TailW.cap51.Slice24",
+      "Fresh.TailW.cap51.Slice25",
+      "Fresh.TailW.cap51.Slice26"
+    ],
+    "flags": []
+  },
+  {
+    "surface": "fresh",
+    "root": "Fresh.ShapeRoot",
+    "local_module_count": 671,
+    "missing_local_sources": [],
+    "flags": []
+  },
+  {
+    "surface": "fresh",
+    "root": "Fresh.RouteAssembly",
+    "local_module_count": 172,
+    "missing_local_sources": [],
+    "flags": []
+  },
+  {
+    "surface": "original",
+    "root": "LonelyRunner.LRC.Spec.ArrangementShapeN",
+    "local_module_count": 13,
+    "missing_local_sources": [],
+    "flags": []
+  },
+  {
+    "surface": "original",
+    "root": "LonelyRunner.LRC.Spec.APGridView",
+    "local_module_count": 13,
+    "missing_local_sources": [],
+    "flags": []
+  }
+]

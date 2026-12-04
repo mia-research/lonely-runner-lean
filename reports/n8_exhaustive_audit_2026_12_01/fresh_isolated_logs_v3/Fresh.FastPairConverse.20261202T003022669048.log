@@ -1,0 +1,2 @@
+'Fresh.AdmissibleMoreLink.old_fastPair_imp_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.AdmissibleMoreLink.fastPair_iff_old' depends on axioms: [propext, Classical.choice, Quot.sound]

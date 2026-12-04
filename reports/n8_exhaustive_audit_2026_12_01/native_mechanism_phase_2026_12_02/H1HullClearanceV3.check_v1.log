@@ -1,0 +1,115 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:30:6: error: 'change' tactic failed, pattern
+  1 / 8 * (8 * g 6) ≤ 49 * g 0
+is not definitionally equal to target
+  (↑(positiveLap ((fun i => i) ⟨0, ⋯⟩)) + 1 / 8) * (8 * g 6) ≤ 49 * g ((fun i => i) ⟨0, ⋯⟩)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:32:6: error: 'change' tactic failed, pattern
+  1 / 8 * (8 * g 6) ≤ 49 * g 1
+is not definitionally equal to target
+  (↑(positiveLap ((fun i => i) ⟨1, ⋯⟩)) + 1 / 8) * (8 * g 6) ≤ 49 * g ((fun i => i) ⟨1, ⋯⟩)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:34:6: error: 'change' tactic failed, pattern
+  1 / 8 * (8 * g 6) ≤ 49 * g 2
+is not definitionally equal to target
+  (↑(positiveLap ((fun i => i) ⟨2, ⋯⟩)) + 1 / 8) * (8 * g 6) ≤ 49 * g ((fun i => i) ⟨2, ⋯⟩)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:36:6: error: 'change' tactic failed, pattern
+  1 / 8 * (8 * g 6) ≤ 49 * g 3
+is not definitionally equal to target
+  (↑(positiveLap ((fun i => i) ⟨3, ⋯⟩)) + 1 / 8) * (8 * g 6) ≤ 49 * g ((fun i => i) ⟨3, ⋯⟩)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:38:6: error: 'change' tactic failed, pattern
+  1 / 8 * (8 * g 6) ≤ 49 * g 4
+is not definitionally equal to target
+  (↑(positiveLap ((fun i => i) ⟨4, ⋯⟩)) + 1 / 8) * (8 * g 6) ≤ 49 * g ((fun i => i) ⟨4, ⋯⟩)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:40:6: error: 'change' tactic failed, pattern
+  9 / 8 * (8 * g 6) ≤ 49 * g 5
+is not definitionally equal to target
+  (↑(positiveLap ((fun i => i) ⟨5, ⋯⟩)) + 1 / 8) * (8 * g 6) ≤ 49 * g ((fun i => i) ⟨5, ⋯⟩)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:42:6: error: 'change' tactic failed, pattern
+  49 / 8 * (8 * g 6) ≤ 49 * g 6
+is not definitionally equal to target
+  (↑(positiveLap ((fun i => i) ⟨6, ⋯⟩)) + 1 / 8) * (8 * g 6) ≤ 49 * g ((fun i => i) ⟨6, ⋯⟩)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:47:6: error: 'change' tactic failed, pattern
+  49 * g 0 ≤ 7 / 8 * (8 * g 6)
+is not definitionally equal to target
+  49 * g ((fun i => i) ⟨0, ⋯⟩) ≤ (↑(positiveLap ((fun i => i) ⟨0, ⋯⟩)) + 7 / 8) * (8 * g 6)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:49:6: error: 'change' tactic failed, pattern
+  49 * g 1 ≤ 7 / 8 * (8 * g 6)
+is not definitionally equal to target
+  49 * g ((fun i => i) ⟨1, ⋯⟩) ≤ (↑(positiveLap ((fun i => i) ⟨1, ⋯⟩)) + 7 / 8) * (8 * g 6)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:51:6: error: 'change' tactic failed, pattern
+  49 * g 2 ≤ 7 / 8 * (8 * g 6)
+is not definitionally equal to target
+  49 * g ((fun i => i) ⟨2, ⋯⟩) ≤ (↑(positiveLap ((fun i => i) ⟨2, ⋯⟩)) + 7 / 8) * (8 * g 6)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:53:6: error: 'change' tactic failed, pattern
+  49 * g 3 ≤ 7 / 8 * (8 * g 6)
+is not definitionally equal to target
+  49 * g ((fun i => i) ⟨3, ⋯⟩) ≤ (↑(positiveLap ((fun i => i) ⟨3, ⋯⟩)) + 7 / 8) * (8 * g 6)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:55:6: error: 'change' tactic failed, pattern
+  49 * g 4 ≤ 7 / 8 * (8 * g 6)
+is not definitionally equal to target
+  49 * g ((fun i => i) ⟨4, ⋯⟩) ≤ (↑(positiveLap ((fun i => i) ⟨4, ⋯⟩)) + 7 / 8) * (8 * g 6)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:57:6: error: 'change' tactic failed, pattern
+  49 * g 5 ≤ 15 / 8 * (8 * g 6)
+is not definitionally equal to target
+  49 * g ((fun i => i) ⟨5, ⋯⟩) ≤ (↑(positiveLap ((fun i => i) ⟨5, ⋯⟩)) + 7 / 8) * (8 * g 6)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:59:6: error: 'change' tactic failed, pattern
+  49 * g 6 ≤ 55 / 8 * (8 * g 6)
+is not definitionally equal to target
+  49 * g ((fun i => i) ⟨6, ⋯⟩) ≤ (↑(positiveLap ((fun i => i) ⟨6, ⋯⟩)) + 7 / 8) * (8 * g 6)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:74:6: error: 'change' tactic failed, pattern
+  1 / 8 * (8 * g 4) ≤ 17 * g 0
+is not definitionally equal to target
+  (↑(negativeLap ((fun i => i) ⟨0, ⋯⟩)) + 1 / 8) * (8 * g 4) ≤ 17 * g ((fun i => i) ⟨0, ⋯⟩)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:76:6: error: 'change' tactic failed, pattern
+  9 / 8 * (8 * g 4) ≤ 17 * g 1
+is not definitionally equal to target
+  (↑(negativeLap ((fun i => i) ⟨1, ⋯⟩)) + 1 / 8) * (8 * g 4) ≤ 17 * g ((fun i => i) ⟨1, ⋯⟩)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:78:6: error: 'change' tactic failed, pattern
+  9 / 8 * (8 * g 4) ≤ 17 * g 2
+is not definitionally equal to target
+  (↑(negativeLap ((fun i => i) ⟨2, ⋯⟩)) + 1 / 8) * (8 * g 4) ≤ 17 * g ((fun i => i) ⟨2, ⋯⟩)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:80:6: error: 'change' tactic failed, pattern
+  9 / 8 * (8 * g 4) ≤ 17 * g 3
+is not definitionally equal to target
+  (↑(negativeLap ((fun i => i) ⟨3, ⋯⟩)) + 1 / 8) * (8 * g 4) ≤ 17 * g ((fun i => i) ⟨3, ⋯⟩)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:82:6: error: 'change' tactic failed, pattern
+  17 / 8 * (8 * g 4) ≤ 17 * g 4
+is not definitionally equal to target
+  (↑(negativeLap ((fun i => i) ⟨4, ⋯⟩)) + 1 / 8) * (8 * g 4) ≤ 17 * g ((fun i => i) ⟨4, ⋯⟩)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:84:6: error: 'change' tactic failed, pattern
+  17 / 8 * (8 * g 4) ≤ 17 * g 5
+is not definitionally equal to target
+  (↑(negativeLap ((fun i => i) ⟨5, ⋯⟩)) + 1 / 8) * (8 * g 4) ≤ 17 * g ((fun i => i) ⟨5, ⋯⟩)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:86:6: error: 'change' tactic failed, pattern
+  113 / 8 * (8 * g 4) ≤ 17 * g 6
+is not definitionally equal to target
+  (↑(negativeLap ((fun i => i) ⟨6, ⋯⟩)) + 1 / 8) * (8 * g 4) ≤ 17 * g ((fun i => i) ⟨6, ⋯⟩)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:91:6: error: 'change' tactic failed, pattern
+  17 * g 0 ≤ 7 / 8 * (8 * g 4)
+is not definitionally equal to target
+  17 * g ((fun i => i) ⟨0, ⋯⟩) ≤ (↑(negativeLap ((fun i => i) ⟨0, ⋯⟩)) + 7 / 8) * (8 * g 4)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:93:6: error: 'change' tactic failed, pattern
+  17 * g 1 ≤ 15 / 8 * (8 * g 4)
+is not definitionally equal to target
+  17 * g ((fun i => i) ⟨1, ⋯⟩) ≤ (↑(negativeLap ((fun i => i) ⟨1, ⋯⟩)) + 7 / 8) * (8 * g 4)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:95:6: error: 'change' tactic failed, pattern
+  17 * g 2 ≤ 15 / 8 * (8 * g 4)
+is not definitionally equal to target
+  17 * g ((fun i => i) ⟨2, ⋯⟩) ≤ (↑(negativeLap ((fun i => i) ⟨2, ⋯⟩)) + 7 / 8) * (8 * g 4)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:97:6: error: 'change' tactic failed, pattern
+  17 * g 3 ≤ 15 / 8 * (8 * g 4)
+is not definitionally equal to target
+  17 * g ((fun i => i) ⟨3, ⋯⟩) ≤ (↑(negativeLap ((fun i => i) ⟨3, ⋯⟩)) + 7 / 8) * (8 * g 4)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:99:6: error: 'change' tactic failed, pattern
+  17 * g 4 ≤ 23 / 8 * (8 * g 4)
+is not definitionally equal to target
+  17 * g ((fun i => i) ⟨4, ⋯⟩) ≤ (↑(negativeLap ((fun i => i) ⟨4, ⋯⟩)) + 7 / 8) * (8 * g 4)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:101:6: error: 'change' tactic failed, pattern
+  17 * g 5 ≤ 23 / 8 * (8 * g 4)
+is not definitionally equal to target
+  17 * g ((fun i => i) ⟨5, ⋯⟩) ≤ (↑(negativeLap ((fun i => i) ⟨5, ⋯⟩)) + 7 / 8) * (8 * g 4)
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1HullClearanceV3.lean:103:6: error: 'change' tactic failed, pattern
+  17 * g 6 ≤ 119 / 8 * (8 * g 4)
+is not definitionally equal to target
+  17 * g ((fun i => i) ⟨6, ⋯⟩) ≤ (↑(negativeLap ((fun i => i) ⟨6, ⋯⟩)) + 7 / 8) * (8 * g 4)
+'N8Review.H1Hull.positive_endpoint_clear' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.H1Hull.negative_endpoint_clear' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.H1Hull.hull_clear_point' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

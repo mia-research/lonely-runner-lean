@@ -1,0 +1,6 @@
+'N8Review.ClaudeTailFreshYLowDec4CoreV2.fresh_y_recapture_thresholds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailFreshYLowDec4JoinV2.actual_prefix_fresh_low_mid_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

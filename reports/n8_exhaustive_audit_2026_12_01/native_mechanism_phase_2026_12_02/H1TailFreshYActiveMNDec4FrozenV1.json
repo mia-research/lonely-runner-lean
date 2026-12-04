@@ -1,0 +1,9 @@
+{
+  "status": "FINAL frozen; uncompiled pending root check/review/integration",
+  "artifacts": {
+    "TailFreshOutsiderYActiveMNDec4V4.lean": "8a9aa1207c66930e51b59bda34d36d3d194a4e55322d0cc6dd30ef6f4660d080",
+    "TailFreshOutsiderYActiveMNAdapterDec4V3.lean": "3db355e08643541575bcd9f6d53a38f9cbb5c7bf476bd59826ae3c46f36b9dc2",
+    "TailFreshOutsiderYActiveMNRawJoinDec4V3.lean": "c1434edb846b947847aa22c65f88544967c1e77f699ca516b8a52e9690b97c0c",
+    "TailFreshYActiveMNClaudeOverlapDec4V1.md": "fbf9a90dd5a36bd600f0df310fa43cf475da5d9229fe23dba94fb67767b91000"
+  }
+}

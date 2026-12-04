@@ -1,0 +1,2 @@
+'Fresh.OneMover.ratio_firstIso' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.ratio_lands' depends on axioms: [propext, choice, Quot.sound]

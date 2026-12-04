@@ -1,0 +1,8 @@
+{
+  "isolated_pilot_count": 3,
+  "no_existing_local_build_fallback": true,
+  "source_rehash_drift": [],
+  "certificate_report_present": true,
+  "semantic_report_present": true,
+  "status": "audit_checkpoint_verified_full_audit_open"
+}

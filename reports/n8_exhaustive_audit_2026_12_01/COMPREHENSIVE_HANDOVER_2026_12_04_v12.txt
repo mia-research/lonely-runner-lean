@@ -1,0 +1,150 @@
+Rules: 1, 5, 6, 7, 8, 13, 15, 16, 18, 20, 22.
+COMPREHENSIVE N=8 HANDOVER — 2026-12-04 — v12
+
+Workspace: /Users/trentpalelei/Desktop/Math Ex
+Audit directory (R): reports/n8_exhaustive_audit_2026_12_01
+Native report directory (P): R/native_mechanism_phase_2026_12_02
+Paths beginning R or P below are relative to the workspace via these definitions.
+
+STOPPING INSTRUCTION AND RESUMPTION
+
+The owner requested resource wind-down: let started work finish, do not start new processes, and prepare a comprehensive handover once everyone reports. This supersedes rolling slot refill. All assigned workers have now reported terminal. No new research, compiler, review job or external-worker run was started in this wind-down. There is no active proof compiler. ZCode's final reply and idle follow-up field were observed in its native UI. Claude's final stream has 439 events and a successful terminal result. H1, Band and the independent reviewer are completed. The registered Goal is to be paused after this handover is saved; see the live ledger for the final returned status. The mathematical goal is NOT complete.
+
+Do not refill slots or run this queue merely because an older file says ACTIVE. Wait for the owner's resumption instruction. This document supersedes v11's live-status and queue statements. Earlier handovers remain historical; this handover is readable independently for the current frontier. The manifest adjacent to this document records exact artifact hashes and source/check statuses. Old ledger snapshots were preserved before updating runtime status.
+
+WHAT WE ARE TRYING TO PROVE
+
+The owner starts from paid AP/grid isolation and asks what forces its displacement to individual isolation as admissible speeds vary. Global simultaneity can disappear while each runner's isolation moves to its own instant. The cascade exposes the displacement: an active reading forces an actual maximum-opening move; other active readings determine clearance or the next handover.
+
+G1 is understanding what the actual cascade does and why. G2 is classifying these native mechanisms modulo d_min, d_max and scale, with all continuous parameters and faces accounted for. A local conditional move theorem advances these goals but does not finish either universal obligation. Completion requires an unconditional Lean theorem for every subject of every allowed positive distinct physical eight-speed arrangement, through the preserved reductions and actual consumer joins. No universal domain membership or applicability premise may be hidden.
+
+Read these controlling files in full on resumption:
+  R/OWNER_FRAMEWORK_ANCHOR_v1.txt
+  docs/n8/RULES_n8_v5.md
+  R/CASCADE_GOAL_DRAFT_v2.txt
+  R/ACTUAL_REMAINING_WORK_v4.md
+  R/CURRENT_STATE.json and R/ACTIVE_WORKFLOW.json
+The contract's DRAFT footer is historical: the owner subsequently activated the Goal. Its rolling instructions are now paused by the latest wind-down request. Likewise, the old framework's dated missing-work notes do not override newer checked results.
+
+Physical speeds are positive and pairwise distinct. No stationary-runner convention is allowed. Normalized disparity readings may tie. Reader 1 is the normalized slowest disparity, not a stationary physical runner. Per-subject use needs arrangement, subject, d_min, normalized-image equality and time rescaling. Sorting/neighbour constraints, AP/grid scale invariance and d_min/d_max reductions are paid at their audited scopes; they must be connected to the sufficient mechanisms rather than proved afresh.
+
+No imported density, global coverage/supply-demand existence shape, unrelated recurrence, window floors, clocks, global move/time/termination budgets or literature template is a substitute for forced displacement. Exact local travel bounds attached to named moves are allowed. Native full-rotation cycles, integer phase labels and grand returns are framework objects. A genuine chosen domain join carries [PROVISIONAL: covering]; the existing lonely-point-to-CascadeFixes counting bridge carries [PROVISIONAL: counting tool]. Tags alone do not authorize a foreign proof shape.
+
+WHAT IS PAID — DO NOT REPROVE IT
+
+The AP/grid anchors, framework orders 3–7, sorting/normalization, neighbour/localization reductions, generic maximum/retention/capture/ratio/affine transport laws and audited exact families remain paid at their exact scopes. Canonical audit replay stopped at Batch 13: 414 baseline sources checked, 382/688 local checker closure. These are audit accounting figures, not counts of mathematical gaps. We did not restart that replay.
+
+The h1 hull has endpoint clearance on both closed sides of g6=7g4. H1Caps234JoinV2 connects every one of the 234 exact saved closed boxes to physical per-subject isolation and CascadeFixes, under explicit arrangement/d_min/image premises. Box identities, literal bounds and provenance are checked. It does not owe a first-landing theorem. Universal membership outside these boxes is separate.
+
+Whole normalized domains already discharged include:
+  Parent 0: (2,2,3,5,7,25), actual cascade composition.
+  Parent 48 / slow-core extension: (2,3,3,5,7,25), including its 2 saved residual cells.
+  Root 1: (2,2,4,5,7,25), whole closed native domain, all 6 saved residual cells and physical consumer, Commons26–28.
+  Root 2: (2,2,4,6,7,25), whole closed native domain, all 7 saved residual cells and physical consumer, Commons32/35.
+The Root1 Y/U guards once pursued are no longer existence gaps inside the paid whole domain. Earlier ledger entries describing Root1 as merely partial are stale and corrected at wind-down. Root2's theorem does not claim the cascade initially visits A; its native clear points feed the existing tagged converter. Open saved-cell literals do not establish all closed faces by themselves: the separate whole-domain theorem does.
+
+The fixed 25–29 geometry was reconciled over all 75,897 original parents: 6,761 fully covered sorted parents, 69,136 with admissible open omissions, and 1,380,920 symbolic residual cells. [PROVISIONAL: covering — saved implementation domain reconciliation.] Main-piece boundary contacts do not fill those open omissions. These numbers are NOT numbers of new mechanism types or isolation gaps. Parent0 demonstrates the distinction: its saved union omits cells while its whole domain is paid. Corrected independent-bit split/assembly lemmas are paid; saved data and the active generator were not retroactively repaired.
+
+The general tail has two consecutive actual maximum-opening moves derived from pin/order/noBand, and paid third-handover/repeated-first resolutions. The first-return, newly involved reader and later prefix results extend these states. They are not merely sampled endpoint patterns. However, a possible opening or its phase identity never establishes that it was actually selected.
+
+LATEST INTEGRATED CHECKPOINT: COMMON41
+
+P/IntegratedNativeResultsV41.check_v1.json is the last accepted common import. It checks coexistence of accumulated results, not unconditional universal assembly. All theorem-print counts below count declarations, not types or gaps. Adjacent check/review/verification artifacts determine exact premises.
+
+Common30: ClaudeTailKFReturnDec4CoreV2/JoinV2, f-selected K with c active again at L, local/raw continuation.
+Common31: c-selected K local continuation; Common33 supplies TailKCSelectedRawPrefixJoinDec4V6, retaining the same existential q/K/r witnesses and ties. Numerical base, E window and actual event facts remain explicit there.
+Common34: ZCode CoreV2 + KFSelectedGeneralDec4V1, general f-selected K continuation. The c-at-K guard is unnecessary for this general result. Actual f-active-K history derives 15x<7f and 5x<c. It includes fresh c at N and yields lonely or an actual outsider before 321/380 under its retained raw premises.
+
+Common36/37: Claude fresh-y HIGH/LOW endpoint packages. HIGH b<3y clears the named six. LOW 3y≤b derives 1/6<y(P−N)<1/4 and old-reader recapture thresholds; wide 3c≤8y and a c≤y subface continue through paid endpoints. L→M and M→N maximum selections are neither assumed nor derived by those endpoint statements: the actual-word caller must carry them separately. Slow 8y<3c and subsequent interactions are not all closed by those packages.
+
+Common38: ClaudeTailFreshYRecaptureDec4CoreV2 (19 prints) / JoinV3 (1). Actual c recapture at P after the f-selected word derives label advance, 3/4<c(P−M), 8y<3c; c selected P→R retains y, and retains already-active f/x under the maximum. Fresh f/x have exact strips. Conditional b selected R→Q retains b/c/y. All late L→M, M→N, N→P moves are supplied and returned. Bounds are P<3697/3420, R<383/342<9/8. There is NO P<7/8 or 3b<y conclusion for this word. Keep lonely after 7/8 and anchor crossing. ONLY ClaudeTailFreshYRecaptureReviewV5.md and CLAUDE_FRESH_Y_RECAPTURE_VERIFICATION_v3.json are authoritative here.
+
+Common39: H1 c-selected word K→M(c)→N(b)→P(y), with y active at M/N. CoreV6 (6), AdapterV6 (3), RawJoinV7 (3). Here, in contrast to Common38, returned-second gives 3b<y and P<314/399<7/8; all old six clear and NoFirstClear forces an actual outsider. Raw q=b/r=c and hyM are conditional; early M and another N selector remain exits. Evidence: H1TailYActiveMNReviewV1.md and H1_TAIL_Y_ACTIVE_MN_VERIFICATION_v1.json.
+
+Common40: ClaudeTailFreshFAfterCDec4CoreV1 (11) / JoinV1 (1). Fresh f is clear at P, active at R and actually selected R→S after c P→R. Derives label advance, 46y<21f and exact entry strip with 1/6<f(S−R)<1/4. Keeps y clear at S; retains x/anchor if active at R under the maximum; c-selected S→T keeps c/f/y. Clear-at-R entrants remain possible. Actual late moves remain supplied. Evidence: ClaudeTailFreshFAfterCReviewV1.md and CLAUDE_FRESH_F_AFTER_C_VERIFICATION_v1.json.
+
+Common41: ZCode CasesV2 (6), BeyondW1V1 (8), ComposeV1 (11), 25 new prints. Actual A1/A2/A3/FOnly selected edges feed endpoint consumers through ActualMoveChain, the local reflexive/transitive closure of actual IsMove. C-only reaches actual Q<2357/2508<9/8 with lonely, actual outsider, or actual Q→9/8 anchor return. F-only reaches an actual outsider before 7/8. The same q/K/r witnesses, active maxima and ties are preserved; normalized adapter supplies image/min/NoFirstClear. Raw numerical/event premises remain. No continuation beyond 9/8 or universal physical assembly is claimed. Evidence: ZCodeTailKOneActiveComposeReviewV1.md and ZCODE_ONE_ACTIVE_COMPOSE_VERIFICATION_v1.json.
+
+CHECKED SUCCESSFULLY, NOT YET INTEGRATED
+
+TailFSelectedPremiseDischargeDec4V5: exit0, 3 standard-axiom prints. Source SHA 71c65cccac0a876fc8dd2cc137179a1f10f70d7df80ce01986c97e97e54c0843.
+This is high-value premise discharge, not universal branch reachability. In the actual f-selected K/c-active-again L branch: first b return forces 3c<b; f-active-K separation gives 15x<7f independently of the old numeric guards; x≥1 gives f>15/7; returned-second gives 3f<c. Hence c>45/7, b>135/7, deriving 19<b and 19/3<c. Actual local increments yield E<2489/7560<1/3 and chronology gives E>1/8. Clearance/active history derives x≠b,c,f,1. This avoids circular use of the bounded q/K chooser. It consumes the actual event prefix. Source-level independent review exists, but final hash-bound review/common integration remain owed. GuardV4 failed a bound weakening; V5 passed. Do not follow the worker's stale V4-failure statement instead of the V5 check record.
+
+Root50BSelectorDec4V6: exit0, 4 standard-axiom prints. SHA b42b913ce64a6295eaf869c01f8960ac0f26f74e21ceb735e838bdb2710dee9c. At B's own instant in closed Root50Domain (2,3,4,6,7,25), fixed point or actual setter among x1,x4,x5,x6, with B/Y/T comparisons. Does not establish whole parent or actual A→X→B reachability. Final review/common integration remain owed.
+
+FROZEN PENDING ARTIFACTS — NO CHECKS STARTED DURING WIND-DOWN
+
+1. TailFSelectedRecaptureAdapterDec4V2 FAILED, exit1, sole remaining error line109: hwcL : InWay c L passed where InWay c (nextOpening f K) is expected. The likely next-version repair is:
+     have hwcL' : InWay c (nextOpening f K) := by simpa only [hL] using hwcL
+   Use hwcL' in returned_second_excludes_first. Main theorem contains sorryAx in the failed transcript; no credit. Make V3, never edit V2. The diagnostic is a proposed engineering fix, not a checked repair.
+   TailFSelectedFreshFAfterCAdapterDec4V1 is uncompiled and imports this failed V2. After repairing/checking a new adapter, rebase the consumer into a new version. It carries actual late moves and calls the accepted fresh-f join. Do not duplicate this staged work.
+
+2. TailFreshOutsiderYClearMActiveNDec4V3 + RawJoinDec4V3 are UNCOMPILED. Root only added the omitted private opening_gap axiom print and rebound the V2 namespaces/imports. Use V3, not V2. In the c-selected K word y is clear M/active N: high b<3y clears old six at P<328/399<7/8; low 3y≤b including equality is retained. No returned-second premise is invented when y was clear M. Different entry history from Claude's f-selected word. Evidence H1FreshYClearMRootAxiomPrintFixV3.json.
+
+3. ClaudeTailNativeRecaptureMapDec4CoreV1 (14 prints) / JoinV1 (1), frozen, UNCOMPILED. Reuses checked RecaptureCoreV2. One slow-entry-after-fast-step lemma specializes to y after b, f after c, x after c with their actual phase/ratio premises. Helper need not require the earlier fast reader to have been selected, while the actual-word join carries every selected move. Fresh x clear S/active T gives label advance, travel>3/4, 14y<15x; y stays clear at V, with y(V−P)<10/21 and 19/90<x(V−T)<1/4. Other V readers remain open. This identifies repeated mechanisms rather than inventing more types. Freeze: ClaudeTailNativeRecaptureMapDec4FrozenV1.json.
+
+4. ClaudeTailAfterXFastReturnDec4CoreV1 (20 prints) / JoinV1 (1), FINAL UNCOMPILED, depends on uncompiled NativeMapCoreV1. Freeze added at wind-down. Actual word:
+     K→f L→c M→b N→y P→c R→f S→c T→x V→f W.
+   Every move is supplied and returned. f is necessarily CLEAR at T: own phase S and 3f<c give f(T−S)<1/12. The suggested active-at-T branch is unreachable, so no return law for active-at-T f applies. Conditional f active V implies label advance, 3/4<f(V−S), 2/3<f(V−T), 8x<3f — the same recapture mechanism as c at P. Actual f selected V→W keeps x/y/f clear. Actual c→b, b→fresh-c, and b→fresh-c→b continuations retain the named five and terminate in lonely or anchor/outsider alternatives. All bounds are local travel, not a global budget. Case tree is assembled only in prose, NOT one Lean theorem. Complements: f clear V; f active V with another selector; anchor/outsider interactions; strip feasibility; supplied selections; physical/global joins. Record/report spell these out. No compiler or independent final review yet.
+
+5. ZCodeTailKAnchorAfterDec4V1, FINAL UNCOMPILED (17 declared prints), SHA ba717b100cbda5b0eab16eb350664de08d52714ba031f013f25e1a8cc5881a6e. Native UI confirmed final report/idle. It imports paid CoreV2, BeyondW1V1, TailThirdHandoverV2, independently of Compose.
+   Draft claims: actual Q→9/8 reaches the same anchor opening mechanism at integer phase k=1, with clear window [9/8,15/8]. With Q<2357/2508, delta in (929/5016,1/4), c*delta>1 and b*delta>3. Old b/c/f/x cannot be assumed clear at 9/8: they may complete laps. Tail-state-free: lonely at9/8 or actual non-anchor first move before11/8. Under negation of SavedBandClearPoint, its second window also has NoSecondClear, so paid first/second/third-handover algebra is translated to 9/8→V1→V2→V3<15/8, retaining the repeated-first split. This is SAME mechanism at shifted phase, not imported recurrence or a universal repeat argument. Identities of old vs outsider setters, continuation beyond V3 and any17/8 return remain unresolved. Root check, independent correctness/FRAME review and integration remain owed. Worker wording about Compose being pending is historical; Compose is paid in Common41.
+
+6. Root50XActualSelectorDec4V10 is FINAL UNCOMPILED. Root50 X V9 failed with sorryAx and is not credited. V10 addresses its diagnostics and the exact actual ordering: on the named actual A→X branch with x2/x5 active, B is strictly later than T. From 7g4<9g3, g4≥6, and X5 active, derive 9g5>70>68≥17g2. The nominal B/T tie is unreachable here, not a new case. Hierarchy x2→B, otherwise x5→T, otherwise top→Y, otherwise fixed. This is conditional on the actual branch, not whole-parent closure.
+   Root-owned Root50BPhaseWindowsDec4V10 is UNCOMPILED, depends only on accepted BSelectorV6 and its imports. It removed an unused failed-X import from worker V9 and changed namespace. Seven B bands over four readers are retained; it can be checked independently of X10. Evidence Root50BPhaseWindowsDec4RootDependencyFixV10.json.
+   Root50BLeadingReturnDec4V2.md/.json are FINAL symbolic notes, not Lean checks. At B, x1 or late x5 leads other active openings; their tie is 9g5=25g1. Actual x1 active B implies g1>7/3, reducing its return to six phase bands; four bare-box bands are unreachable on this branch. Late-x5 return has five bands. Paid maximum retention filters old active readers; a returning x1 there must be fresh. Downstream x6/max/tie continuation remains NOT UNDERSTOOD. At C, x4 B-clear intersection is (17,21]. Always t=R/8. A discarded scaling error once invented laps7/8/9; these are not remaining work. Eight saved Root50 residual cells do not mean eight types or gaps.
+
+THE ACTUAL REMAINING WORK, AFTER THESE ADVANCES
+
+ARW1: derive sufficient supported mechanism applicability from the paid actual tail states, including newly involved readers, old-reader returns, actual selected maxima and outsiders. Many conditional continuations now exist; their event histories and the remaining branches must be connected without circular numeric or profile premises. First-two and third moves are paid. Neither endpoint geometry nor an opening identity discharges selected traversal. Native-map and shifted-window drafts may consolidate repeated cases after checking; they are not global closure.
+
+ARW2: match remaining actual admissible domains to paid mechanisms modulo the existing reductions, with exact continuous faces. Parents0/48/1/2 and the h1 package are retained. Root50 is conditional partial progress. Reuse the full-domain wins before counting omitted cells. Do not regenerate all certificates or propose another population by default.
+
+ARW3: finish only the selected route's real consumer joins. 234-box, Root1 and Root2 physical transports are done at their supplied image/domain premises. Universal arrangement membership in sufficient domains or schemas remains separate. Preserve paid/easy 4,194-root accounting and separately scoped37–39 results. Partial41–43/tranche joins matter only if that route is chosen. Historical cap49 acceptance/trust gate is an alternative checker route condition, not an additional universal framework obligation.
+
+ARW4: assemble the chosen route into the physical per-subject theorem. lonelyRunnerEight_of_band_tail6 still consumes BandCertData6 and TailBelow17; those universal premises are not supplied by its terminal statement. Historical comparable-tail consumers still request family-wide ClearAnyTime; two forced moves alone do not discharge that. Do not add stronger NStar, first-two-window, a full setter-word catalogue or uniform budget as new obligations.
+
+G1/G2 are both still open globally. We have narrowed several supposed branches as unreachable and reused mechanisms across labels; that is genuine reduction, not proof of finite exhaustive classification. There is no justified numerical estimate of how many mathematical gaps remain.
+
+RECOMMENDED RESUME ORDER — ONLY AFTER OWNER RESUMES
+
+A. Reload controlling documents and this manifest; confirm no job is already running. Read staged sources before assigning replacements. Integrate the checked premise-discharge V5 after final hash-bound review. Repair RecaptureAdapterV2 into V3 with the precise hL normalization; check serially; rebase/check fresh-f consumer in a new version. This removes inherited guard premises from actual consumers with little speculative mathematics.
+B. Check NativeMapCoreV1 then JoinV1. If accepted, check AfterXCoreV1 then JoinV1. Independently review correctness AND frame, then assemble its actual case tree in a new module. Continue only the explicitly unresolved native interactions.
+C. Check ZCode AnchorAfterV1 and review the shifted-window translation. Reuse paid three-handover laws. Decide old/outsider identity from actual phase history; do not assume old readers clear after whole laps and do not extrapolate to arbitrary cycles.
+D. Review/integrate BSelectorV6. Check independent BPhaseV10 and X10 serially; then formalize the history-refined leading-return corollaries and real remaining x6/selector interactions. No whole Root50 credit before its actual domain hypotheses close.
+E. Check H1 fresh-y V3 pair, preserving its low face. Broader domain/physical assembly then remains central; do not let ever-deeper conditional words replace the universal applicability problem.
+These are priorities for resumption, not authorization to restart during this pause.
+
+HOW THE WORKFLOW OPERATED
+
+The owner requested active-chat automation, later explicitly activated a Codex Goal. A ledger alone was never an autonomous scheduler. While active and within app/session/resource limits, Goal continuations woke root to coordinate work; workers ran asynchronously. There was no separate scheduled duplicate controller and no guarantee work survives an app/resource stop. User status prompts sometimes exposed delayed root processing; the workflow should not claim a result was underway without runtime evidence.
+
+Roles: root was sole serial Lean checker/integrator; two nonoverlapping math subagents handled tail and fixed-domain work; a separate subagent reviewed math and framework; one Claude CLI worker handled bounded symbolic/Lean drafts; user-authorized ZCode worked through its native UI. Worker names/model histories do not establish correctness. Claude's CLI session was reused across bounded runs. ZCode required observing Working/Stop and terminal UI; an idle final reply was not a live assignment.
+
+Lifecycle: name ARW item, actual entry/hypotheses, forced conclusion, paid reuse/consumer and complement; assign bounded nonoverlapping work; receive immutable versioned files; freeze hashes; review; root checks dependencies serially; inspect every public/private theorem's printed axioms; final source/output/dependency/review binding; common import plus verification; update accepted scope and unresolved complement; refill that individual slot. Independent review may precede checking, but final credit requires both and checked integration. On compiler errors, send exact diagnostics and require a new version. Workers may complete sooner than others; do not wait for a whole batch.
+
+After the owner noticed ZCode idle, root adopted polling external FINAL checkpoints at each compiler completion and before the next queued check, verifying UI and freezing/refilling individually. This is a controller responsibility, not an actual OS background monitor. During wind-down refill is disabled. On resumption first inspect terminal checkpoints instead of accidentally launching duplicate tasks.
+
+SOURCE INTEGRITY AND TRUST
+
+Submitted and checked files are immutable, including whitespace. New fixes use new versions. No canonical proof/data/audit manifest/SQLite edits or commits are authorized. Canonical audit remains stopped. No new vectors/populations/sweeps/cascade/certifier/generator runs. Report-only files are the working area.
+
+Checker for a FUTURE resumed session, not executed during wind-down:
+  python3 reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/check_native_module_v1.py MODULE_NAME --timeout 180
+Run from the workspace, serially, only on a never-checked new module version. The script refuses existing output/log/record files. It validates canonical/report dependency source/output hashes and pinned toolchain/package metadata, then records results without changing the canonical manifest. External pinned toolchain/package artifacts remain the stated trust boundary. Exit0 is necessary; all printed axioms must be a subset of propext, Classical.choice, Quot.sound. sorryAx is never accepted. Check declaration completeness, including private helpers, independently. A common import check establishes coexistence, not the theorem we ultimately want.
+
+Use precise statuses: staged/uncompiled; failed; checked-only; independently reviewed; integrated scoped result. A worker's FINAL means delivery, not proof acceptance. Old source status prose is immutable historical staging text; check records and the current ledger govern acceptance. Do not silently update old reports to look current.
+
+LESSONS AND INCIDENTS TO PRESERVE
+
+1. Several workers pause for routine approval. Briefs need explicit authority for bounded reads/new drafts/ordinary fixes and explicit stopping conditions. Root should continue authorized work, not repeatedly ask the owner.
+2. Common Lean friction: namespace opens are not re-exported; filename and namespace versions must agree; phase identities need rewriting; positivity/casts must be supplied to arithmetic; ratio helpers need the correct denominator; H<91/228 must be explicitly weakened to H<7/8. Prefer one diagnostic-led version fix over speculative cascading rebases.
+3. Review is not infallible. H1's 3b<y/P<314/399 claim was accidentally mixed into the different Claude recapture word. Root rejected that and retained only corrected ReviewV5 for Claude. Cite exact source, hypotheses and word before transferring a bound. “Same mechanism” does not mean “same bound under different entry history.”
+4. A reviewer overwrote accepted Root2NativeSeedRouteReviewV1.md. Root preserved changed bytes as V2, recovered the EXACT original from an earlier tool observation and matched expected SHA312d0afa3030954c385ba61010ad0d7c87f02f775373ccf40705ebe34063e2b6 before restoring. REVIEW_IMMUTABILITY_REPAIR_v1.json, ACCEPTED_REVIEW_INTEGRITY_AFTER_REPAIR_v1.json and INDEPENDENT_REVIEW_FINAL_SNAPSHOTS_v1.json document it. No proof source changed. Later reviews were frozen separately. Never recreate an accepted file approximately.
+5. Root caught the Root50 factor-of-eight phase error and discarded its fake lap cases. Keep t=R/8 explicit. Root also checked actual-history inequalities that removed a nominal B/T tie and four overapproximate return bands. Exact feature/forcing/same-or-different classification should eliminate unreachable branches before growing a gap list.
+6. Unknown strip occupancy is not feasibility. A conditional lemma does not show that its branch occurs. Exact geometry omissions are implementation facts, not isolation counterexamples.
+7. Short deltas became difficult to read and live pointers went stale across many iterations. This handover uses readable spacing, a single acceptance frontier, explicit pending chains and a frozen manifest. CURRENT_STATE/ACTIVE_WORKFLOW now separate terminal runtime from mathematical acceptance. Preserve that distinction next session.
+
+COMPLETION OF THIS HANDOVER
+
+All final reports are received; pending artifacts are frozen without compilation. No slot is to refill. The manifest lists source/check/review artifacts and the terminal evidence, including the remaining compiler error. The operational ledgers point here, carry no active compiler or research slots, and retain a suspended resume queue. The Goal is paused as requested; it is not achieved. The final response to the owner confirms the returned pause status after documentation is complete.

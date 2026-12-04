@@ -1,0 +1,11 @@
+Fresh/ThreeBlockNativeBypass.lean:14:18: warning: unused variable `hh`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/ThreeBlockNativeBypass.lean:28:32: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockNativeBypass.lean:29:32: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.ThreeBlockNativeBypass.bypass_output_clear' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreeBlockNativeBypass.native_opposite_pair_bypass' depends on axioms: [propext, choice, Quot.sound]

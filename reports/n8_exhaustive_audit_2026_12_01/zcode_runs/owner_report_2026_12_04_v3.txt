@@ -1,0 +1,65 @@
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 19, 20, 22.
+[PROVISIONAL — rules-auditor unavailable: Claude Code is at its 5-hour limit until 13:30 AEST; this report was checked by an isolated ZCode subagent running the same agent definition, and the Claude agent re-check is owed]
+
+**Bottom line.** The handover's recorded state is accurate where I could test it. Its resume queue needed more repair than its status column shows: of the ten modules listed as uncompiled, four fail the kernel on first contact. After one repair wave, ten modules are newly kernel-clean today. Three of the twelve candidates are credited-ready (kernel check plus an independent review bound to the hash): `Root50BSelectorDec4V6` and the AfterX pair, each APPROVE-EXACT-SCOPE with no findings. Common41 is still the last integrated import, and G1 and G2 are both open.
+
+"Kernel-clean" here means exit 0 through the canonical checker, axioms within {propext, Classical.choice, Quot.sound}, and every declaration printed. It does not mean credited.
+
+## What I verified on taking control
+- [L] 570 of 570 wind-down manifest hashes match disk.
+- [L] 150 modules have clean check records: exit 0, source and output hashes match, no sorryAx. 90 are retained failed versions. Common41's import closure holds 144 report modules.
+- [L] Checked but not integrated at handover: exactly `TailFSelectedPremiseDischargeDec4V5` and `Root50BSelectorDec4V6`.
+- One source differs from its check record: `TailOutsiderDec3V3.lean`. (i) Its hash differs because it was edited at 17:02 on 3 Dec, two minutes after its check at 17:00. (ii) The handover names this as the whitespace edit to a compiled tail helper that hash validation blocked; the original bytes are not preserved, so what changed is NOT UNDERSTOOD. (iii) It is the same class as the later review-note overwrite: a post-check mutation caught by hash validation. It sits outside the closure, none of its importers was ever checked, and there is zero dependency-hash drift inside the closure.
+- A Lean job from another session is running in `LonelyRunnerFresh` (`M4CertRung2_…`, the M4 pipeline). I have not touched it.
+
+## The last 72 hours against Actual Remaining Work v4
+This is a review of records, hashes and kernel checks, not a re-derivation of each proof. The pending modules are under independent review now.
+
+Three strands ran: band and tranche wiring (13 commits, E1021 to E1024, band-side residue [41,43)); the exhaustive audit (batches 1 to 13, stopped at 414 baseline sources and 382/688 checker closure); and the native mechanism phase (report-only, `IntegratedNativeResultsV1` to `V41`).
+
+| Item | What the 72 hours produced | Status |
+|---|---|---|
+| 1. Continue from the derived tail states | Common30 to Common41: f-selected and c-selected K continuations, fresh-y high and low packages, recapture, fresh-f after c, one-active composition; third-handover and repeated-first resolutions | Open. Each is a local conditional lemma with explicit actual-move premises. No universal applicability is derived. |
+| 2. Match residual domains to mechanisms | [L] whole-domain theorems for Parent 0, Parent 48, Root 1 and Root 2. Root 50 partial. | Open. [PROVISIONAL: covering, saved bounded-band implementation] the saved-piece union reconciled against the cascade's own saved landing records gives 75,897 parents, 6,761 fully covered by saved pieces, 69,136 with open omissions and 1,380,920 symbolic residual cells. The handover records these as saved-implementation counts, not cascade outcomes or counts of gaps. |
+| 3. Consumer joins | 234-box physical adapter; Root 1 and Root 2 physical transports | Open at universal membership in a sufficient domain or schema. |
+| 4. Assemble | Nothing | Open. `lonelyRunnerEight_of_band_tail6` still consumes `BandCertData6` and `TailBelow17`. |
+
+Item 1 grew across the whole period. Items 2 to 4 did not move past the four whole-domain theorems. The handover says the same. The record does not justify a number of remaining gaps.
+
+## The four kernel failures, understood
+Artifacts: each module's `.check_v1.log`, and the `.check_v1.json` of the version that replaced it.
+
+| Module | (i) Feature | (ii) What forces the failure | (iii) Same or different |
+|---|---|---|---|
+| `TailFreshOutsiderYClearMActiveNDec4V3` | errors at 46:8, 49:8, 206:16 | two `rw [mul_sub]` on goals with no `a*(b-c)` subterm; one name from a namespace the module does not open | tactic and naming slips; V4 by Claude is kernel-clean |
+| `Root50XActualSelectorDec4V10` | `linarith` at 113:49, 124:49, 135:49 | a linear tactic on goals that are products of bounds | different: tactic mismatch; V11 by codex is kernel-clean |
+| `Root50BPhaseWindowsDec4V10` | 182:38, 136:49, 160:35 | a missing declaration terminator; a band hypothesis handed over without cancelling the factor 9; an anonymous constructor on a type with several constructors | different: shape slips; V11 showed two more of the same kind; V12 by codex is kernel-clean |
+| `ZCodeTailKAnchorAfterDec4V1` | 328:63, 329:63, 331:62 | in-way facts passed at 9/8 where V1 is expected, and the reverse: the shifted-window bookkeeping crosses two instants | different from the other three: a bookkeeping fault in the mathematics, not a tactic slip; V2 is in repair and stays NOT UNDERSTOOD until it passes the kernel |
+
+## State of the 13-module resume queue after wave 1
+| Module | At handover | Now |
+|---|---|---|
+| `ClaudeTailNativeRecaptureMap` Core, Join | uncompiled | kernel-clean; review running |
+| `ClaudeTailAfterXFastReturn` Core, Join | uncompiled | kernel-clean; reviewed, APPROVE-EXACT-SCOPE |
+| `TailFreshOutsiderYClearMActiveNDec4V3` and RawJoin | uncompiled | V3 failed; V4 pair by Claude kernel-clean; review running |
+| `Root50XActualSelectorDec4V10` | uncompiled | V10 failed; V11 by codex kernel-clean; review running |
+| `Root50BPhaseWindowsDec4V10` | uncompiled | V10 and V11 failed; V12 by codex kernel-clean; review running |
+| `TailFSelectedRecaptureAdapterDec4V2` | failed | V3 by me kernel-clean; rebased fresh-f consumer kernel-clean as V3; review running |
+| `ZCodeTailKAnchorAfterDec4V1` | uncompiled | failed; V2 repair in progress |
+| `Root50BSelectorDec4V6` | checked | reviewed, APPROVE-EXACT-SCOPE |
+| `TailFSelectedPremiseDischargeDec4V5` | checked | review running |
+
+## The dynamic flow
+- **Roles.** I am the sole serial Lean checker, integrator and controller. Claude drafts when it is available (its tools are read, write and search only). Codex gets bounded tasks. ZCode subagents are fresh-context reviewers, repairers and analysis workers.
+- **Per module.** Brief, then `rules-auditor`; only briefs with no breaches are sent. The worker writes into its own scratch directory. I re-verify the 570 frozen hashes, diff against the old version, promote, and run the canonical checker serially. An independent reviewer checks correctness and framework frame; its findings are candidates until I confirm them against the quoted lines. Then a common import, then the ledgers.
+- **Wakeups.** This session has no workflow tool and no codex or claude providers, so I orchestrate directly and am re-invoked as each worker finishes. There is no scheduler.
+- **Running now.** Four reviews (the f-selected guard family, NativeMap, the two Root50 repairs, the H1 pair), the AnchorAfter repair, and one analysis task: a same-or-different mechanism classification of the four domains that have whole-domain theorems, with Root 50's prefix. That table is what item 2 needs before any unmatched residual root can be matched to a paid mechanism.
+- **Case tree.** One exhaustive AfterX theorem with its open branches as explicit disjuncts. The AfterX reviewer listed what has no Lean theorem: the assembled tree, the two sibling branches for f at V, continuation past the terminals, strip occupancy.
+- **Claude is rate-limited.** Claude is at its 5-hour limit until 13:30 AEST today. Its slot is empty, and the case tree moved to a ZCode subagent on the brief written for Claude, which passed `rules-auditor` before the limit.
+- **Gate owed.** The `rules-auditor` agent runs on Claude, so new briefs and this report are being checked until 13:30 by an isolated ZCode subagent running the same agent definition. The Claude agent re-check is owed from 13:30.
+- **Held for a gate.** Common42 once the remaining reviews return. Codex on the Root50 leading-return corollaries: brief written and audited, held until the Root50 review returns.
+- **Ledgers.** `CURRENT_STATE.json` and `ACTIVE_WORKFLOW.json` record this state; the previous bytes are snapshotted beside them.
+
+## Two decisions I have taken defaults on
+1. **Codex budget.** 85% of its weekly window was used at handover; it resets on 10 Dec at 17:41 AEST. I give it one bounded task at a time; it has run two short rounds. Say if you would rather I hold it until the reset.
+2. **Durability.** `reports/n8_exhaustive_audit_2026_12_01/` has no files tracked in git. Every Common, check record and review of the native mechanism phase exists only in the working tree. I have not committed, because the handover forbids commits.

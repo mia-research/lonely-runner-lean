@@ -1,0 +1,32 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1X4FreshRollingDec3PhaseV2.lean:58:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1X4FreshRollingDec3PhaseV2.lean:77:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1X4FreshRollingDec3PhaseV2.lean:77:72: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1X4FreshRollingDec3PhaseV2.lean:94:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1X4FreshRollingDec3PhaseV2.lean:94:72: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1X4FreshRollingDec3PhaseV2.lean:122:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1X4FreshRollingDec3PhaseV2.lean:122:73: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'N8Review.ClaudeRoot1X4FreshPhase.rf_g1_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1X4FreshPhase.rf_clear_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1X4FreshPhase.rf_x3_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1X4FreshPhase.rf_x3_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1X4FreshPhase.rf_x5_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1X4FreshPhase.rf_x5_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1X4FreshPhase.rf_x6_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1X4FreshPhase.rf_x6a_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1X4FreshPhase.rf_step_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1X4FreshPhase.rf_x5_over_x6a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1X4FreshPhase.rf_x3_over_x6c' depends on axioms: [propext, Classical.choice, Quot.sound]

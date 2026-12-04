@@ -1,0 +1,14 @@
+{
+  "status": "root executed original script exit0 ALL PASS",
+  "script_sha256": "815178b41f162d695911e00c57779e5fcca0985a62cd2f00fff4b1487b88124e",
+  "checks_by_domain": {
+    "BoxE": 19,
+    "BoxAX": 21,
+    "BoxAGX": 23,
+    "BoxXY": 37,
+    "Root1Domain": 16
+  },
+  "total_checks": 116,
+  "method": "Exact Fraction extrema of affine forms, not cascade execution or population sampling",
+  "scope": "Checks listed affine claims only; box definitions are in the Lean source, source match separately reviewed"
+}

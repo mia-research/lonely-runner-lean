@@ -1,0 +1,48 @@
+{
+  "artifact": "h1_handover_mechanism_v2",
+  "supersedes": "h1_handover_mechanism_v1.md remaining-work conclusion only; v1 preserved",
+  "scope": "existing 234 batch-6 stored 35-37 domains and certified common hull only",
+  "normalization": "R=8U",
+  "status": {
+    "derived_math": "exact rational conditions and full closed-domain conditional landing tree from existing hull and native max-step source law",
+    "exact_affine_ledger": "h1_continuation_bounds_v1.json (35 interval checks, 3 strict opening comparisons)",
+    "lean_checked": false,
+    "cascade_replayed": false,
+    "source_edited": false,
+    "universal_n8_closure": false
+  },
+  "hull": {
+    "g0": "1",
+    "g1": ["99/32", "201/64"],
+    "g2": ["237/64", "15/4"],
+    "g3": ["67/16", "17/4"],
+    "g4": ["167/32", "21/4"],
+    "g5": ["7", "225/32"],
+    "g6": ["2339/64", "1175/32"],
+    "h1": "g6-7g4"
+  },
+  "first_landing_tree": [
+    {"if": "g5=7", "actual_fixed_stop": "1"},
+    {"if": "g5>7 and 9g6<=47g5", "actual_fixed_stop": "9/g5", "equality_47": "clear"},
+    {"if": "g5>7 and 9g6>47g5 and h1>=0", "actual_fixed_stop": "49/g6", "h1_equality": "clear; windows coincide"},
+    {"if": "g5>7 and 9g6>47g5 and h1<0", "continuation": [
+      {"stop": "9/g4", "forced_next": "9/g3"},
+      {"stop": "9/g3", "forced_next": "E", "g2_always_blocked": true,
+       "g5_blocks_iff": "9g5>15g3", "g5_threshold_equality": "clear",
+       "E": "9/g2 if 9g5<=15g3; otherwise max(9/g2,17/g5)",
+       "E_tie_test": "9g5 compared with 17g2; equality means simultaneous exits"},
+      {"stop": "E", "forced_next": "F=9/g1", "dominates": ["17/g5", "89/g6"],
+       "strict_margins": {"9g5-17g1": "at least 615/64", "9g6-89g1": "at least 1581/32"}},
+      {"stop": "F=9/g1", "g4_blocks_iff": "3g4>5g1", "g4_threshold_equality": "clear",
+       "g6_blocks_iff": "9g6<105g1", "g6_threshold_equality": "clear",
+       "if_g4_blocks": "next 17/g4, strictly dominates 105/g6 if also blocked",
+       "if_g4_clear": "h1<0 forces 9g6<105g1, so next G=105/g6"},
+      {"stop": "G=105/g6", "condition": "only reached if g4 clear at F", "forced_next": "17/g4",
+       "reason": "h1<0 forces 15<105g4/g6<17; all other readers clear"},
+      {"stop": "17/g4", "actual_fixed_stop": "17/g4", "reason": "all seven readings clear"}
+    ]}
+  ],
+  "strict_comparison": "17g6-105g4>=4483/64, so 17/g4 >105/g6 on the whole hull",
+  "boundary_cases": ["g5=7", "9g6=47g5", "h1=0", "9g5=15g3", "3g4=5g1"],
+  "scope_limit": "Not a new universal n=8 reduction or closure theorem; branch population counts are not asserted."
+}

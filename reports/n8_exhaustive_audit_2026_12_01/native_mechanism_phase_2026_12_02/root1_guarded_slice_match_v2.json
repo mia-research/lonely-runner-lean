@@ -1,0 +1,43 @@
+{
+  "rules": [1, 7, 8, 9, 13, 15, 18, 22],
+  "grade": "[L, partial-domain application]",
+  "status": "Root1EndpointSlowTransferV4 accepted exit 0; all nine printed theorem footprints have standard axioms only.",
+  "exact_claim": "For every g in Root1ResidualSlice, the actual native CascadeFixes property holds for readings g from 1/8.",
+  "existing_cell_match": {
+    "source_record": "root1_guarded_slice_match_v1.json",
+    "parent_id": 1,
+    "residual_cell_ordinal_zero_based": 2,
+    "claim": "The entire rational open subbox in that v1 record is strictly inside the existing admissible residual cell and satisfies both endpoint-transfer guards uniformly."
+  },
+  "mechanism": {
+    "reference_vector": "(1,2,2,3,g4,g5,g6)",
+    "reused_endpoint_tree": ["R=1", "R=9/g5", "R=33/g6", "R=9/g4", "R=41/g6"],
+    "slow_clear_guards": ["9*g3<=7*g4", "41*g3<=7*g6"],
+    "bridge": "At the reference-tree fixed endpoint, unchanged pinned/fast readings remain clear; the slow readers transfer by exact closed-window inequalities. Existing exists_fixed_of_lonely yields CascadeFixes. [PROVISIONAL: counting tool]",
+    "first_landing_claim": false
+  },
+  "scope_limits": {
+    "entire_parent_1": "NOT UNDERSTOOD outside this guarded open slice",
+    "other_parent_1_residual_cells": "NOT UNDERSTOOD unless separately matched",
+    "other_roots": "NOT UNDERSTOOD; no extrapolation",
+    "whole_parent_or_population_claim": false,
+    "isolation_failure_claim": false
+  },
+  "verification": {
+    "lean_source_sha256": "f6e1fbddccfbfdb9a6fcd2f55c10d1cd77fd1db773478337c4cd7a9bb94c091f",
+    "lean_check_sha256": "871fb48de7f7ab93605c0d7dbfba8026e3afed7997c88233e309780e3b861f9f",
+    "axioms": "Nine named theorem footprints; each standard propext, Classical.choice, Quot.sound.",
+    "independent_review": "Reviewer confirmed exact guard/window math and partial residual-cell scope.",
+    "provisional_bridge": true
+  },
+  "preserved_derivation_artifacts": {
+    "conditional_exact_subbox_json": "root1_guarded_slice_match_v1.json",
+    "conditional_scope_note": "band2529_population_root1_guarded_slice_v1.md",
+    "conditional_json_sha256": "e562a97f993851bc6cc26d5e27cc598a4feebf3b610fa7bd9034ce7fa9a8dca1",
+    "conditional_note_sha256": "5e12e3d616bdda61fb33654e5cd5ce17988b9955c146aa73531149c74579d9ee"
+  },
+  "fixed_input_hashes": {
+    "parent_status_v4": "b8859f68d5e9c839b3469935e893ba9b6f8135ec81b326b0b69daee95d47ce88",
+    "sorted_residual_cells_v4": "6a50f9fa1251629cfd8d60fb9e5fa543a15925ff56bdd470aa7e7de2a356def5"
+  }
+}

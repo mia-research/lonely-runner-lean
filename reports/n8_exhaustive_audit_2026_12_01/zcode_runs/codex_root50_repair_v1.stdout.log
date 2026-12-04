@@ -1,0 +1,1442 @@
+Reading additional input from stdin...
+OpenAI Codex v0.171.0-alpha.13.2
+--------
+workdir: /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_2026_12_04
+model: gpt-6.1-sol
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: medium
+reasoning summaries: none
+session id: 01a23e88-c762-7341-a94f-8b6eaa126292
+--------
+user
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.
+TASK, bounded: write new versions of two failed fixed-domain modules from recorded diagnostics. ZCode root compiles them; you cannot compile.
+First read D/ZCodeWorkerContract2026_12_04_v1.txt in full. D = reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02 (under /Users/trentpalelei/Desktop/Math Ex). Then read, in reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt, the parts "FROZEN PENDING ARTIFACTS" item 6, "RECOMMENDED RESUME ORDER" step D and "LESSONS AND INCIDENTS" item 5.
+READ ONLY these sources; do not read the rest of the tree: D/Root50XActualSelectorDec4V10.lean with D/Root50XActualSelectorDec4V10.check_v1.log; D/Root50BPhaseWindowsDec4V10.lean with D/Root50BPhaseWindowsDec4V10.check_v1.log; D/Root50BSelectorDec4V6.lean, the accepted dependency, statements only; D/Root50BLeadingReturnDec4V2.md, symbolic notes.
+DIAGNOSTICS, from the kernel: X10 — `linarith failed to find a contradiction` at 113:49, 124:49 and 135:49, the three cases X2AtX, X5AtX and ZAtX. BPhaseV10 — 182:38 unexpected token '/--' (a declaration terminator is missing before a doc comment); 136:49 `hband.right : 9 * g 1 < 9 * g 2` passed where `g 1 < g 2` is expected; 160:35 anonymous-constructor notation on a type with several constructors.
+DELIVERABLES, written ONLY inside D/zcode_scratch_codex_2026_12_04/ (it exists; write nothing anywhere else):
+  Root50XActualSelectorDec4V11.lean and Root50BPhaseWindowsDec4V11.lean: the same statements as V10 unless a diagnostic shows a statement is wrong; namespaces renamed to the V11 names; every error fixed at its cause. For a linarith failure, derive the inequality by explicit steps (mul_le_mul, nlinarith with named hypotheses) from hypotheses the theorem already has. If a claimed inequality does not follow from the stated hypotheses, do not add a premise silently: weaken the conclusion, or state in the record exactly which hypothesis is missing. In BPhaseV11 give the consumer `g 1 < g 2` derived from `9 * g 1 < 9 * g 2` with positivity, not by changing a band definition; replace the anonymous constructor with explicit Or.inl / Or.inr or a named proof. Every declaration, including private helpers, ends with its own `#print axioms` line. No sorry, admit or new axiom.
+  Root50RepairDec4V11Record.json: for each file, its sha256 (run shasum), the changes with line numbers, which diagnostic each change answers, what stays unverified without a compiler, and the complement: no whole-parent closure, and X11 stays conditional on the named actual A→X branch.
+KEEP: t = R/8 explicit; on the actual A→X branch with x2 and x5 active, B is strictly later than T, and the nominal B/T tie is unreachable — not a new case; seven B bands over four readers; BPhaseV11 imports only the accepted BSelectorV6 and what that needs, not any X version.
+FINAL message: file names, hashes, the changes per diagnostic, what is unverified. Routine choices are authorized; do not stop to ask.
+2026-12-04T00:51:21.638342Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer realm=\"OAuth\", resource_metadata=\"https://mcp.linear.app/.well-known/oauth-protected-resource/mcp\", scope=\"read write\"" })
+codex
+I’ll read the contract and specified sources, make the diagnostic-driven repairs, and record hashes and verification limits. I won’t run a compiler.
+exec
+/bin/zsh -lc "cat '/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeWorkerContract2026_12_04_v1.txt'" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_2026_12_04
+ succeeded in 0ms:
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.
+WORKER CONTRACT — n=8 native cascade programme, ZCode root, 2026-12-04.
+The owner handed control of this workflow to ZCode root today. The Codex-rooted workflow is wound down; its handover is the frontier.
+
+FRAME — read these three files in full before anything else (paths relative to /Users/trentpalelei/Desktop/Math Ex):
+  reports/n8_exhaustive_audit_2026_12_01/OWNER_FRAMEWORK_ANCHOR_v1.txt
+  docs/n8/RULES_n8_v5.md
+  reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt
+The module directory D is reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02 .
+
+WHAT IS PAID: D/IntegratedNativeResultsV41.lean (Common41) is the last accepted common import. The handover states what its modules prove and at what scope. Paid results are reused at their exact statements, not proved again. Two further modules are checked but not yet integrated: D/TailFSelectedPremiseDischargeDec4V5.lean and D/Root50BSelectorDec4V6.lean.
+
+HARD CONSTRAINTS
+ 1. Existing files are immutable, including whitespace. Never edit, rename, move or delete an existing file. Every deliverable is a NEW file with a unique versioned name. A fix to a failed version is a new version number; the failed file stays on disk unchanged.
+ 2. Write only inside D, or where your task names.
+ 3. Workers do not run the compiler: no lean, lake, checker script or language server. ZCode root is the sole serial Lean checker. Reason through the code; you cannot compile.
+ 4. No new vectors, populations, sweeps, trials, cascade/certifier/generator runs. No edits to active proof data, the canonical audit manifest or SQLite. No git commits.
+ 5. Exact rationals only. No floats. No slack stated as fact.
+ 6. Every theorem, lemma and private helper ends with its own `#print axioms` line. No sorry, admit, native_decide or new axiom.
+ 7. Framework objects only: boundary set, reading, opening, InWay, IsMove, actual maximum taken over ACTIVE readers only, cascade. Do not use density, coverage or supply-demand, recurrence, window floors, clock formulas, global move/time/termination budgets, caps, or a template from the literature. An exact local travel bound attached to one named actual move is allowed.
+ 8. A "selected" or "actual" move is never inferred from an opening identity. It comes from an explicit IsMove input that the theorem takes and returns.
+ 9. Physical speeds are positive and pairwise distinct; no stationary-runner convention. Normalized readings may tie. A normalized-reading result applied to the physical per-runner theorem needs its arrangement, subject, d_min, image and time-rescaling join; say where that applies.
+10. Say only what you did. A worker's FINAL means delivered, not accepted. Do not write "complete", "closed" or "full mechanism" for a partial result; mark it PARTIAL and name the complement.
+11. Routine choices and retries are authorized. Do not pause for approval. If information is truly missing, state the assumption you took and continue.
+12. The owner's standing rule on exceptions: for any exception, counterexample or outlier you meet, give (i) the feature that sets it apart, (ii) what forces its witness or its failure, (iii) whether it is the same mechanism as the rest or a different one, each with a derivation. If one of the three is missing, mark it NOT UNDERSTOOD. A count of exceptions is not an understanding of them.
+
+exec
+/bin/zsh -lc "python3 - <<'PY'
+from pathlib import Path
+p=Path('/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt')
+s=p.read_text().splitlines()
+for i,l in enumerate(s):
+ if any(x in l for x in ['FROZEN PENDING ARTIFACTS','RECOMMENDED RESUME ORDER','LESSONS AND INCIDENTS']):
+  print(i+1,l)
+PY" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_2026_12_04
+ succeeded in 0ms:
+75 FROZEN PENDING ARTIFACTS — NO CHECKS STARTED DURING WIND-DOWN
+109 RECOMMENDED RESUME ORDER — ONLY AFTER OWNER RESUMES
+138 LESSONS AND INCIDENTS TO PRESERVE
+
+exec
+/bin/zsh -lc "cat '../Root50XActualSelectorDec4V10.lean' '../Root50XActualSelectorDec4V10.check_v1.log' '../Root50BPhaseWindowsDec4V10.lean' '../Root50BPhaseWindowsDec4V10.check_v1.log' '../Root50BLeadingReturnDec4V2.md'" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_2026_12_04
+ succeeded in 0ms:
+import Root50BSelectorDec4V6
+
+/-! Rules: 1, 7, 8, 13, 16, 18, 20, 22.
+Actual X selector on the existing parent-50 box. All times use scaled R=8t;
+the named physical instant is R/8. -/
+namespace N8Review.Root50XActualSelectorDec4V10
+
+open Fresh Fresh.Cascade Fresh.Localisation
+open N8Review.Parent2529CascadeV3 N8Review.Parent2529Phases
+open N8Review.Root50BSelectorDec4V6
+
+def X2AtX (g : Fin 7 → ℝ) : Prop := 7*g 3 < 9*g 2 ∧ 9*g 2 < 9*g 3
+def X5AtX (g : Fin 7 → ℝ) : Prop := 15*g 3 < 9*g 5 ∧ 9*g 5 < 17*g 3
+def ZAtX (g : Fin 7 → ℝ) : Prop := 47*g 3 < 9*g 6 ∧ 9*g 6 < 49*g 3
+
+theorem x3_after_A_bounds {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hA : 7*g 4 < 9*g 3) : 14/3 < g 3 ∧ g 4 < 45/7 := by
+  rcases hp with ⟨_,_,_,_,_,_,h3u, h4l,_,_,_,_,_,_⟩
+  constructor <;> nlinarith
+
+theorem X_clear_except_2_5_6 {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hA : 7*g 4 < 9*g 3) (i : Fin 7)
+    (hi2 : i ≠ 2) (hi5 : i ≠ 5) (hi6 : i ≠ 6) :
+    (1/8:ℝ) ≤ distInt (g i*(9/g 3/8)) := by
+  have hp0 := hp
+  rcases hp with ⟨h0,h1l,h1u,h2l,h2u,h3l,h3u,h4l,h4u,h5l,h5u,h6l,h6u,h12⟩
+  have hpos : (0:ℝ)<g 3 := by linarith
+  have h14 := (x3_after_A_bounds hp0 hA).1
+  have h4upper := (x3_after_A_bounds hp0 hA).2
+  have h45 : g 3 < g 4 := by linarith
+  have h4ratio : 9*g 4 ≤ 15*g 3 := by nlinarith [h14,h4upper]
+  fin_cases i
+  · change (1/8:ℝ) ≤ distInt (g 0*(9/g 3/8))
+    rw [h0]
+    apply ratio_clear hpos 0 <;> norm_num <;> linarith
+  · change (1/8:ℝ) ≤ distInt (g 1*(9/g 3/8))
+    apply ratio_clear hpos 0 <;> norm_num <;> linarith
+  · exact (hi2 rfl).elim
+  · change (1/8:ℝ) ≤ distInt (g 3*(9/g 3/8))
+    apply ratio_clear hpos 1 <;> norm_num <;> ring_nf <;> norm_num <;> nlinarith only [hpos]
+  · change (1/8:ℝ) ≤ distInt (g 4*(9/g 3/8))
+    apply ratio_clear hpos 1 <;> norm_num <;> nlinarith [h4ratio]
+  · exact (hi5 rfl).elim
+  · exact (hi6 rfl).elim
+
+theorem X2_clear_if_not_band {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hnot : ¬ X2AtX g) :
+    (1/8:ℝ) ≤ distInt (g 2*(9/g 3/8)) := by
+  have hp0 := hp
+  rcases hp with ⟨_,_,_,h2l,h2u,h3l,h3u,_,_,_,_,_,_,_⟩
+  have hpos : (0:ℝ)<g 3 := by linarith
+  have h23 : g 2 ≤ g 3 := by linarith
+  by_cases h7 : 9*g 2 ≤ 7*g 3
+  · apply ratio_clear hpos 0 <;> norm_num <;> nlinarith
+  · have h7' : 7*g 3 < 9*g 2 := lt_of_not_ge h7
+    by_cases hEq : 9*g 2 = 9*g 3
+    · apply ratio_clear hpos 1 <;> norm_num <;> nlinarith
+    · have h9 : 9*g 2 < 9*g 3 := by
+        have hle : 9*g 2 ≤ 9*g 3 := by nlinarith [h23]
+        exact lt_of_le_of_ne hle hEq
+      exact (hnot ⟨h7',h9⟩).elim
+
+theorem X2_band_of_way {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hw : InWay (g 2) (9/g 3/8)) : X2AtX g := by
+  by_contra hn
+  exact (not_lt_of_ge (X2_clear_if_not_band hp hn)) hw
+
+theorem X5_clear_if_not_band {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hA : 7*g 4 < 9*g 3) (hnot : ¬ X5AtX g) :
+    (1/8:ℝ) ≤ distInt (g 5*(9/g 3/8)) := by
+  have hp0 := hp
+  rcases hp with ⟨_,_,_,_,_,_,h3u,_,_,h5l,h5u,_,_,_⟩
+  have hpos : (0:ℝ)<g 3 := by linarith
+  have h14 := (x3_after_A_bounds hp0 hA).1
+  have hlo : 9*g 3 ≤ 9*g 5 := by nlinarith
+  have hhi : 9*g 5 < 17*g 3 := by nlinarith [h14,h5u]
+  have h15 : 9*g 5 ≤ 15*g 3 := by
+    by_contra hh
+    exact hnot ⟨by linarith, hhi⟩
+  apply ratio_clear hpos 1 <;> norm_num <;> linarith
+
+theorem X5_band_of_way {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hA : 7*g 4 < 9*g 3) (hw : InWay (g 5) (9/g 3/8)) : X5AtX g := by
+  by_contra hn
+  exact (not_lt_of_ge (X5_clear_if_not_band hp hA hn)) hw
+
+theorem Z_clear_if_not_band {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hA : 7*g 4 < 9*g 3) (hnot : ¬ ZAtX g) :
+    (1/8:ℝ) ≤ distInt (g 6*(9/g 3/8)) := by
+  have hp0 := hp
+  rcases hp with ⟨_,_,_,_,_,_,_,_,_,_,_,h6l,h6u,_⟩
+  have hpos : (0:ℝ)<g 3 := by linarith
+  have h14 := (x3_after_A_bounds hp0 hA).1
+  have hhi : 9*g 6 < 55*g 3 := by nlinarith [h14,h6u]
+  by_cases h47 : 9*g 6 ≤ 47*g 3
+  · apply ratio_clear hpos 5 <;> norm_num <;> linarith
+  · have h47' : 47*g 3 < 9*g 6 := lt_of_not_ge h47
+    have h49 : 49*g 3 ≤ 9*g 6 := by
+      by_contra h
+      exact hnot ⟨h47', lt_of_not_ge h⟩
+    apply ratio_clear hpos 6 <;> norm_num <;> linarith
+
+theorem Z_band_of_way {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hA : 7*g 4 < 9*g 3) (hw : InWay (g 6) (9/g 3/8)) : ZAtX g := by
+  by_contra hn
+  exact (not_lt_of_ge (Z_clear_if_not_band hp hA hn)) hw
+
+theorem X2_phase {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (h : X2AtX g) :
+    InWay (g 2) (9/g 3/8) ∧ nextOpening (g 2) (9/g 3/8) = 9/g 2/8 := by
+  rcases hp with ⟨_,_,_,_,_,h3l,_,_,_,_,_,_,_,_⟩
+  have hphase := ratio_phase (d := g 2) (C := 9) (q := g 3)
+    (by linarith) 1 (by norm_num; exact h.1) (by linarith [h.2])
+  refine ⟨hphase.1, ?_⟩
+  calc
+    nextOpening (g 2) (9/g 3/8) = (((1:ℤ):ℝ)+1/8)/g 2 := hphase.2
+    _ = 9/g 2/8 := by ring
+
+theorem X5_phase {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (h : X5AtX g) :
+    InWay (g 5) (9/g 3/8) ∧ nextOpening (g 5) (9/g 3/8) = 17/g 5/8 := by
+  rcases hp with ⟨_,_,_,_,_,h3l,_,_,_,_,_,_,_,_⟩
+  have hphase := ratio_phase (d := g 5) (C := 9) (q := g 3)
+    (by linarith) 2 (by norm_num; exact h.1) (by linarith [h.2])
+  refine ⟨hphase.1, ?_⟩
+  calc
+    nextOpening (g 5) (9/g 3/8) = (((2:ℤ):ℝ)+1/8)/g 5 := hphase.2
+    _ = 17/g 5/8 := by ring
+
+theorem Z_phase {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (h : ZAtX g) :
+    InWay (g 6) (9/g 3/8) ∧ nextOpening (g 6) (9/g 3/8) = 49/g 6/8 := by
+  rcases hp with ⟨_,_,_,_,_,h3l,_,_,_,_,_,h6l,_,_⟩
+  have hphase := ratio_phase (d := g 6) (C := 9) (q := g 3)
+    (by linarith) 6 (by norm_num; exact h.1) (by linarith [h.2])
+  refine ⟨hphase.1, ?_⟩
+  calc
+    nextOpening (g 6) (9/g 3/8) = (((6:ℤ):ℝ)+1/8)/g 6 := hphase.2
+    _ = 49/g 6/8 := by ring
+
+theorem B_after_Y {g : Fin 7 → ℝ} (hp : Root50Domain g) : 49/g 6 < 9/g 2 :=
+  N8Review.Root50BSelectorDec4V6.B_after_Y hp
+
+theorem T_after_Y {g : Fin 7 → ℝ} (hp : Root50Domain g) : 49/g 6 < 17/g 5 := by
+  rcases hp with ⟨_,_,_,_,_,_,_,_,_,_,h5u,h6l,_,_⟩
+  rw [div_lt_div_iff₀ (by linarith : (0:ℝ)<g 6) (by linarith : (0:ℝ)<g 5)]
+  nlinarith
+
+/-- With the actual A→X history, simultaneous X2 and X5 activity forces
+B=9/g2 to be later than T=17/g5. This excludes the apparent B/T tie and
+T-selected branch from the actual selector. -/
+theorem B_later_than_T_when_X2_X5 {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hA : 7*g 4 < 9*g 3) (h2 : X2AtX g) (h5 : X5AtX g) :
+    17/g 5 < 9/g 2 := by
+  have h3 := (x3_after_A_bounds hp hA).1
+  rcases hp with ⟨_,_,_,h2l,h2u,_,_,_,_,h5l,_,_,_,_⟩
+  have hnum : 17*g 2 < 9*g 5 := by nlinarith [h3,h5.1,h2u]
+  rw [div_lt_div_iff₀ (by linarith : (0:ℝ)<g 5) (by linarith : (0:ℝ)<g 2)]
+  nlinarith
+
+/-- Full actual X maximum classification. On the A→X history, if x2 is active
+it wins over any active x5; if x5 wins then x2 is clear. The top reader can
+win only when both are clear. -/
+theorem X_actual_step_cases {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hA : 7*g 4 < 9*g 3) :
+    step (readings g) (9/g 3/8) = 9/g 3/8 ∨
+    (X2AtX g ∧ step (readings g) (9/g 3/8)=9/g 2/8) ∨
+    (¬X2AtX g ∧ X5AtX g ∧ step (readings g) (9/g 3/8)=17/g 5/8) ∨
+    (¬X2AtX g ∧ ¬X5AtX g ∧ ZAtX g ∧ step (readings g) (9/g 3/8)=49/g 6/8) ∨
+    (¬X2AtX g ∧ ¬X5AtX g ∧ ¬ZAtX g ∧ step (readings g) (9/g 3/8)=9/g 3/8) := by
+  have hm := isMove_step (readings g) (9/g 3/8)
+  rcases hm with ⟨hclear,hfixed⟩ | ⟨d,hd,hway,htarget,hmax⟩
+  · exact Or.inl hfixed
+  · obtain ⟨i,hi⟩ := reading_index_of_mem hd
+    rw [← hi] at hway htarget
+    fin_cases i
+    · exact ((not_lt_of_ge (X_clear_except_2_5_6 hp hA 0 (by decide) (by decide) (by decide))) hway).elim
+    · exact ((not_lt_of_ge (X_clear_except_2_5_6 hp hA 1 (by decide) (by decide) (by decide))) hway).elim
+    · have h2 := X2_band_of_way hp hway
+      have h2p := X2_phase hp h2
+      have hstep : step (readings g) (9/g 3/8)=9/g 2/8 := by
+        change step (readings g) (9/g 3/8)=nextOpening (g 2) (9/g 3/8) at htarget
+        rw [h2p.2] at htarget
+        exact htarget
+      exact Or.inr (Or.inl ⟨h2,hstep⟩)
+    · exact ((not_lt_of_ge (X_clear_except_2_5_6 hp hA 3 (by decide) (by decide) (by decide))) hway).elim
+    · exact ((not_lt_of_ge (X_clear_except_2_5_6 hp hA 4 (by decide) (by decide) (by decide))) hway).elim
+    · have h5 := X5_band_of_way hp hA hway
+      have h5p := X5_phase hp h5
+      have hstep : step (readings g) (9/g 3/8)=17/g 5/8 := by
+        change step (readings g) (9/g 3/8)=nextOpening (g 5) (9/g 3/8) at htarget
+        rw [h5p.2] at htarget
+        exact htarget
+      have h2not : ¬ X2AtX g := by
+        intro h2
+        have h2p := X2_phase hp h2
+        have hmax2 := hmax (g 2) (reading_mem g 2) h2p.1
+        rw [h2p.2] at hmax2
+        rw [hstep] at hmax2
+        have hlater := B_later_than_T_when_X2_X5 hp hA h2 h5
+        have hTltB8 : 17/g 5/8 < 9/g 2/8 :=
+          div_lt_div_of_pos_right hlater (by norm_num)
+        exact (not_lt_of_ge hmax2 hTltB8).elim
+      exact Or.inr (Or.inr (Or.inl ⟨h2not,h5,hstep⟩))
+    · have hz := Z_band_of_way hp hA hway
+      have hzp := Z_phase hp hz
+      have hstep : step (readings g) (9/g 3/8)=49/g 6/8 := by
+        change step (readings g) (9/g 3/8)=nextOpening (g 6) (9/g 3/8) at htarget
+        rw [hzp.2] at htarget
+        exact htarget
+      have h2not : ¬ X2AtX g := by
+        intro h2
+        have h2p := X2_phase hp h2
+        have hmax2 := hmax (g 2) (reading_mem g 2) h2p.1
+        rw [h2p.2] at hmax2
+        rw [hstep] at hmax2
+        have hYltB := B_after_Y hp
+        have hYltB8 : 49/g 6/8 < 9/g 2/8 := div_lt_div_of_pos_right hYltB (by norm_num)
+        exact (not_lt_of_ge hmax2 hYltB8).elim
+      have h5not : ¬ X5AtX g := by
+        intro h5
+        have h5p := X5_phase hp h5
+        have hmax5 := hmax (g 5) (reading_mem g 5) h5p.1
+        rw [h5p.2] at hmax5
+        rw [hstep] at hmax5
+        have hYltT := T_after_Y hp
+        have hYltT8 : 49/g 6/8 < 17/g 5/8 := div_lt_div_of_pos_right hYltT (by norm_num)
+        exact (not_lt_of_ge hmax5 hYltT8).elim
+      exact Or.inr (Or.inr (Or.inr (Or.inl ⟨h2not,h5not,hz,hstep⟩)))
+
+#print axioms x3_after_A_bounds
+#print axioms X_clear_except_2_5_6
+#print axioms X2_clear_if_not_band
+#print axioms X2_band_of_way
+#print axioms X5_clear_if_not_band
+#print axioms X5_band_of_way
+#print axioms Z_clear_if_not_band
+#print axioms Z_band_of_way
+#print axioms X2_phase
+#print axioms X5_phase
+#print axioms Z_phase
+#print axioms B_after_Y
+#print axioms T_after_Y
+#print axioms B_later_than_T_when_X2_X5
+#print axioms X_actual_step_cases
+
+end N8Review.Root50XActualSelectorDec4V10
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V10.lean:40:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V10.lean:40:54: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V10.lean:40:67: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V10.lean:40:58: warning: 'norm_num' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V10.lean:113:49: error: linarith failed to find a contradiction
+case h
+g : Fin 7 → ℝ
+h : X2AtX g
+left✝¹¹ : g 0 = 1
+left✝¹⁰ : 2 ≤ g 1
+left✝⁹ : g 1 ≤ 3
+left✝⁸ : 3 ≤ g 2
+left✝⁷ : g 2 ≤ 4
+h3l : 4 ≤ g 3
+left✝⁶ : g 3 ≤ 5
+left✝⁵ : 6 ≤ g 4
+left✝⁴ : g 4 ≤ 7
+left✝³ : 7 ≤ g 5
+left✝² : g 5 ≤ 8
+left✝¹ : 25 ≤ g 6
+left✝ : g 6 ≤ 26
+right✝ : g 1 ≤ g 2
+a✝ : (8 * ↑1 + 1) * g 3 ≤ 9 * g 2
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V10.lean:124:49: error: linarith failed to find a contradiction
+case h
+g : Fin 7 → ℝ
+h : X5AtX g
+left✝¹¹ : g 0 = 1
+left✝¹⁰ : 2 ≤ g 1
+left✝⁹ : g 1 ≤ 3
+left✝⁸ : 3 ≤ g 2
+left✝⁷ : g 2 ≤ 4
+h3l : 4 ≤ g 3
+left✝⁶ : g 3 ≤ 5
+left✝⁵ : 6 ≤ g 4
+left✝⁴ : g 4 ≤ 7
+left✝³ : 7 ≤ g 5
+left✝² : g 5 ≤ 8
+left✝¹ : 25 ≤ g 6
+left✝ : g 6 ≤ 26
+right✝ : g 1 ≤ g 2
+a✝ : (8 * ↑2 + 1) * g 3 ≤ 9 * g 5
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V10.lean:135:49: error: linarith failed to find a contradiction
+case h
+g : Fin 7 → ℝ
+h : ZAtX g
+left✝¹⁰ : g 0 = 1
+left✝⁹ : 2 ≤ g 1
+left✝⁸ : g 1 ≤ 3
+left✝⁷ : 3 ≤ g 2
+left✝⁶ : g 2 ≤ 4
+h3l : 4 ≤ g 3
+left✝⁵ : g 3 ≤ 5
+left✝⁴ : 6 ≤ g 4
+left✝³ : g 4 ≤ 7
+left✝² : 7 ≤ g 5
+left✝¹ : g 5 ≤ 8
+h6l : 25 ≤ g 6
+left✝ : g 6 ≤ 26
+right✝ : g 1 ≤ g 2
+a✝ : (8 * ↑6 + 1) * g 3 ≤ 9 * g 6
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V10.lean:153:26: warning: unused variable `h2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.Root50XActualSelectorDec4V10.x3_after_A_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.X_clear_except_2_5_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.X2_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.X2_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.X5_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.X5_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.Z_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.Z_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.X2_phase' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.X5_phase' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.Z_phase' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.B_after_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.T_after_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.B_later_than_T_when_X2_X5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root50XActualSelectorDec4V10.X_actual_step_cases' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+import Root50BSelectorDec4V6
+
+/-! Rules: 1, 7, 8, 9, 13, 15, 16, 18, 20, 22.
+Exact phase windows and actual maximum-setter opening at B=9/g2 for the
+existing parent-50 domain. Times remain in scaled R=8t coordinates. -/
+namespace N8Review.Root50BPhaseWindowsDec4V10
+
+open Fresh Fresh.Cascade Fresh.Localisation
+open N8Review.Parent2529CascadeV3 N8Review.Parent2529Phases
+open N8Review.Root50BSelectorDec4V6
+
+def B1 (g : Fin 7 → ℝ) : Prop := 7*g 2 < 9*g 1 ∧ 9*g 1 < 9*g 2
+def B4 (g : Fin 7 → ℝ) : Prop := 15*g 2 < 9*g 4 ∧ 9*g 4 < 17*g 2
+def B5a (g : Fin 7 → ℝ) : Prop := 15*g 2 < 9*g 5 ∧ 9*g 5 < 17*g 2
+def B5b (g : Fin 7 → ℝ) : Prop := 23*g 2 < 9*g 5 ∧ 9*g 5 < 25*g 2
+def B6a (g : Fin 7 → ℝ) : Prop := 55*g 2 < 9*g 6 ∧ 9*g 6 < 57*g 2
+def B6b (g : Fin 7 → ℝ) : Prop := 63*g 2 < 9*g 6 ∧ 9*g 6 < 65*g 2
+def B6c (g : Fin 7 → ℝ) : Prop := 71*g 2 < 9*g 6 ∧ 9*g 6 < 73*g 2
+
+theorem B1_clear_if_not_band {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hnot : ¬ B1 g) : (1/8:ℝ) ≤ distInt (g 1*(9/g 2/8)) := by
+  rcases hp with ⟨_,h1l,_,h2l,h2u,_,_,_,_,_,_,_,_,h12⟩
+  have hpos : (0:ℝ)<g 2 := by linarith
+  have hlow : g 2 ≤ 9*g 1 := by nlinarith
+  have htop : 9*g 1 ≤ 9*g 2 := by nlinarith [h12]
+  by_cases h7 : 9*g 1 ≤ 7*g 2
+  · apply ratio_clear hpos 0 <;> norm_num <;> linarith
+  · have h7' : 7*g 2 < 9*g 1 := lt_of_not_ge h7
+    by_cases heq : 9*g 1 = 9*g 2
+    · apply ratio_clear hpos 1 <;> norm_num <;> nlinarith
+    · have h9 : 9*g 1 < 9*g 2 := lt_of_le_of_ne htop heq
+      exact (hnot ⟨h7',h9⟩).elim
+
+theorem B1_band_of_way {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hw : InWay (g 1) (9/g 2/8)) : B1 g := by
+  by_contra hn
+  exact (not_lt_of_ge (B1_clear_if_not_band hp hn)) hw
+
+theorem B4_clear_if_not_band {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hnot : ¬ B4 g) : (1/8:ℝ) ≤ distInt (g 4*(9/g 2/8)) := by
+  rcases hp with ⟨_,_,_,_,h2u,_,_,h4l,h4u,_,_,_,_,_⟩
+  have hpos : (0:ℝ)<g 2 := by linarith
+  have hlow : 9*g 2 ≤ 9*g 4 := by nlinarith
+  have hhigh : 9*g 4 ≤ 23*g 2 := by nlinarith
+  by_cases h15 : 9*g 4 ≤ 15*g 2
+  · apply ratio_clear hpos 1 <;> norm_num <;> linarith
+  · have h15' : 15*g 2 < 9*g 4 := lt_of_not_ge h15
+    have h17 : 17*g 2 ≤ 9*g 4 := by
+      by_contra hh
+      exact hnot ⟨h15',lt_of_not_ge hh⟩
+    apply ratio_clear hpos 2 <;> norm_num <;> linarith
+
+theorem B4_band_of_way {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hw : InWay (g 4) (9/g 2/8)) : B4 g := by
+  by_contra hn
+  exact (not_lt_of_ge (B4_clear_if_not_band hp hn)) hw
+
+theorem B5_clear_if_not_bands {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hnot : ¬ B5a g ∧ ¬ B5b g) :
+    (1/8:ℝ) ≤ distInt (g 5*(9/g 2/8)) := by
+  rcases hp with ⟨_,_,_,h2l,h2u,_,_,_,_,h5l,h5u,_,_,_⟩
+  have hpos : (0:ℝ)<g 2 := by linarith
+  have hlow : 15*g 2 < 9*g 5 := by nlinarith
+  have hhigh : 9*g 5 ≤ 24*g 2 := by nlinarith
+  by_cases h17 : 17*g 2 ≤ 9*g 5
+  · by_cases h23 : 9*g 5 ≤ 23*g 2
+    · apply ratio_clear hpos 2 <;> norm_num <;> linarith
+    · have h23' : 23*g 2 < 9*g 5 := lt_of_not_ge h23
+      have h25 : 9*g 5 < 25*g 2 := by linarith [hhigh]
+      exact (hnot.2 ⟨h23',h25⟩).elim
+  · have hlt17 : 9*g 5 < 17*g 2 := lt_of_not_ge h17
+    exact (hnot.1 ⟨hlow,hlt17⟩).elim
+
+theorem B5_band_of_way {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hw : InWay (g 5) (9/g 2/8)) : B5a g ∨ B5b g := by
+  by_cases ha : B5a g
+  · exact Or.inl ha
+  · by_cases hb : B5b g
+    · exact Or.inr hb
+    · have hclear := B5_clear_if_not_bands hp ⟨ha,hb⟩
+      exact (not_lt_of_ge hclear hw).elim
+
+theorem B6_clear_if_not_bands {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hnot : ¬ B6a g ∧ ¬ B6b g ∧ ¬ B6c g) :
+    (1/8:ℝ) ≤ distInt (g 6*(9/g 2/8)) := by
+  rcases hp with ⟨_,_,_,h2l,h2u,_,_,_,_,_,_,h6l,h6u,_⟩
+  have hpos : (0:ℝ)<g 2 := by linarith
+  have hlow : 55*g 2 < 9*g 6 := by nlinarith
+  have hhigh : 9*g 6 < 79*g 2 := by nlinarith
+  by_cases h63 : 9*g 6 ≤ 63*g 2
+  · have h57 : 57*g 2 ≤ 9*g 6 := by
+      by_contra h
+      exact (hnot.1 ⟨by linarith [hlow], by linarith⟩).elim
+    apply ratio_clear hpos 7 <;> norm_num <;> linarith
+  · have h63' : 63*g 2 < 9*g 6 := lt_of_not_ge h63
+    by_cases h71 : 9*g 6 ≤ 71*g 2
+    · have h65 : 65*g 2 ≤ 9*g 6 := by
+        by_contra h
+        exact (hnot.2.1 ⟨by linarith [h63'], by linarith⟩).elim
+      apply ratio_clear hpos 8 <;> norm_num <;> linarith
+    · have h71' : 71*g 2 < 9*g 6 := lt_of_not_ge h71
+      have h73 : 73*g 2 ≤ 9*g 6 := by
+        by_contra h
+        exact (hnot.2.2 ⟨h71', by linarith [hhigh]⟩).elim
+      apply ratio_clear hpos 9 <;> norm_num <;> linarith
+
+theorem B6_band_of_way {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (hw : InWay (g 6) (9/g 2/8)) : B6a g ∨ B6b g ∨ B6c g := by
+  by_cases ha : B6a g
+  · exact Or.inl ha
+  · by_cases hb : B6b g
+    · exact Or.inr (Or.inl hb)
+    · by_cases hc : B6c g
+      · exact Or.inr (Or.inr hc)
+      · have hclear := B6_clear_if_not_bands hp ⟨ha,hb,hc⟩
+        exact (not_lt_of_ge hclear hw).elim
+
+theorem B_phase_of_active {g : Fin 7 → ℝ} (hp : Root50Domain g)
+    (i : Fin 7) (hw : InWay (g i) (9/g 2/8)) :
+    (i=1 ∧ B1 g ∧ nextOpening (g 1) (9/g 2/8)=9/g 1/8) ∨
+    (i=4 ∧ B4 g ∧ nextOpening (g 4) (9/g 2/8)=17/g 4/8) ∨
+    (i=5 ∧ B5a g ∧ nextOpening (g 5) (9/g 2/8)=17/g 5/8) ∨
+    (i=5 ∧ B5b g ∧ nextOpening (g 5) (9/g 2/8)=25/g 5/8) ∨
+    (i=6 ∧ B6a g ∧ nextOpening (g 6) (9/g 2/8)=57/g 6/8) ∨
+    (i=6 ∧ B6b g ∧ nextOpening (g 6) (9/g 2/8)=65/g 6/8) ∨
+    (i=6 ∧ B6c g ∧ nextOpening (g 6) (9/g 2/8)=73/g 6/8) := by
+  have hp0 := hp
+  rcases hp with ⟨h0,h1l,h1u,h2l,h2u,h3l,h3u,h4l,h4u,h5l,h5u,h6l,h6u,h12⟩
+  have h2pos : (0:ℝ)<g 2 := by linarith
+  fin_cases i
+  · rw [h0] at hw
+    exact ((not_lt_of_ge (by
+      apply ratio_clear h2pos 0 <;> norm_num <;> linarith)) hw).elim
+  · have hband := B1_band_of_way hp0 hw
+    have hph := ratio_phase (d := g 1) (C := 9) (q := g 2) h2pos 1
+      (by norm_num; exact hband.1) (by norm_num; exact hband.2)
+    left
+    refine ⟨rfl,hband, ?_⟩
+    calc
+      nextOpening (g 1) (9/g 2/8) = (((1:ℤ):ℝ)+1/8)/g 1 := hph.2
+      _ = 9/g 1/8 := by ring
+  · exact ((not_lt_of_ge (B_clear_0_2_3 hp0 2 (by decide) (by decide) (by decide) (by decide))) hw).elim
+  · exact ((not_lt_of_ge (B_clear_0_2_3 hp0 3 (by decide) (by decide) (by decide) (by decide))) hw).elim
+  · have hband := B4_band_of_way hp0 hw
+    have hph := ratio_phase (d := g 4) (C := 9) (q := g 2) h2pos 2
+      (by norm_num; exact hband.1) (by norm_num; exact hband.2)
+    exact Or.inr (Or.inl ⟨rfl,hband, by
+      calc
+        nextOpening (g 4) (9/g 2/8) = (((2:ℤ):ℝ)+1/8)/g 4 := hph.2
+        _ = 17/g 4/8 := by ring⟩)
+  · rcases B5_band_of_way hp0 hw with ha | hb
+    · have hph := ratio_phase (d := g 5) (C := 9) (q := g 2) h2pos 2
+        (by norm_num; exact ha.1) (by norm_num; exact ha.2)
+      exact Or.inr (Or.inr (Or.inl ⟨rfl,ha, by
+        calc
+          nextOpening (g 5) (9/g 2/8) = (((2:ℤ):ℝ)+1/8)/g 5 := hph.2
+          _ = 17/g 5/8 := by ring⟩))
+    · have hph := ratio_phase (d := g 5) (C := 9) (q := g 2) h2pos 3
+        (by norm_num; exact hb.1) (by norm_num; exact hb.2)
+      exact Or.inr (Or.inr (Or.inr ⟨rfl,hb, by
+        calc
+          nextOpening (g 5) (9/g 2/8) = (((3:ℤ):ℝ)+1/8)/g 5 := hph.2
+          _ = 25/g 5/8 := by ring⟩))
+  · rcases B6_band_of_way hp0 hw with ha | hb | hc
+    · have hph := ratio_phase (d := g 6) (C := 9) (q := g 2) h2pos 7
+        (by norm_num; exact ha.1) (by norm_num; exact ha.2)
+      exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inl ⟨rfl,ha, by
+        calc
+          nextOpening (g 6) (9/g 2/8) = (((7:ℤ):ℝ)+1/8)/g 6 := hph.2
+          _ = 57/g 6/8 := by ring⟩))))
+    · have hph := ratio_phase (d := g 6) (C := 9) (q := g 2) h2pos 8
+        (by norm_num; exact hb.1) (by norm_num; exact hb.2)
+      exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inl ⟨rfl,hb, by
+        calc
+          nextOpening (g 6) (9/g 2/8) = (((8:ℤ):ℝ)+1/8)/g 6 := hph.2
+          _ = 65/g 6/8 := by ring⟩)))))
+    · have hph := ratio_phase (d := g 6) (C := 9) (q := g 2) h2pos 9
+        (by norm_num; exact hc.1) (by norm_num; exact hc.2)
+      exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr ⟨rfl,hc, by
+        calc
+          nextOpening (g 6) (9/g 2/8) = (((9:ℤ):ℝ)+1/8)/g 6 := hph.2
+          _ = 73/g 6/8 := by ring⟩))))
+
+/-- The actual B step has one of the exact coordinate opening phases above.
+The maximum is supplied by `isMove_step`; equal maxima are preserved because
+the conclusion reports the actual `step`, not a selected proxy. -/
+theorem B_actual_maximum_phase {g : Fin 7 → ℝ} (hp : Root50Domain g) :
+    step (readings g) (9/g 2/8)=9/g 2/8 ∨
+    ∃ i : Fin 7,
+      InWay (g i) (9/g 2/8) ∧
+      ((B1 g ∧ i=1 ∧ step (readings g) (9/g 2/8)=9/g 1/8) ∨
+       (B4 g ∧ i=4 ∧ step (readings g) (9/g 2/8)=17/g 4/8) ∨
+       (B5a g ∧ i=5 ∧ step (readings g) (9/g 2/8)=17/g 5/8) ∨
+       (B5b g ∧ i=5 ∧ step (readings g) (9/g 2/8)=25/g 5/8) ∨
+       (B6a g ∧ i=6 ∧ step (readings g) (9/g 2/8)=57/g 6/8) ∨
+       (B6b g ∧ i=6 ∧ step (readings g) (9/g 2/8)=65/g 6/8) ∨
+       (B6c g ∧ i=6 ∧ step (readings g) (9/g 2/8)=73/g 6/8)) := by
+  rcases B_actual_step_confined hp with hfix | ⟨i,hi,hway,hstep⟩
+  · exact Or.inl hfix
+  · have hph := B_phase_of_active hp i hway
+    rcases hph with h1 | h4 | h5a | h5b | h6a | h6b | h6c
+    · rcases h1 with ⟨rfl,hband,hopen⟩
+      exact Or.inr ⟨1,hway,Or.inl ⟨hband,rfl,hstep.trans hopen⟩⟩
+    · rcases h4 with ⟨rfl,hband,hopen⟩
+      exact Or.inr ⟨4,hway,Or.inr (Or.inl ⟨hband,rfl,hstep.trans hopen⟩)⟩
+    · rcases h5a with ⟨rfl,hband,hopen⟩
+      exact Or.inr ⟨5,hway,Or.inr (Or.inr (Or.inl ⟨hband,rfl,hstep.trans hopen⟩))⟩
+    · rcases h5b with ⟨rfl,hband,hopen⟩
+      exact Or.inr ⟨5,hway,Or.inr (Or.inr (Or.inr (Or.inl ⟨hband,rfl,hstep.trans hopen⟩)))⟩
+    · rcases h6a with ⟨rfl,hband,hopen⟩
+      exact Or.inr ⟨6,hway,Or.inr (Or.inr (Or.inr (Or.inr (Or.inl ⟨hband,rfl,hstep.trans hopen⟩))))⟩
+    · rcases h6b with ⟨rfl,hband,hopen⟩
+      exact Or.inr ⟨6,hway,Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inl ⟨hband,rfl,hstep.trans hopen⟩)))))⟩
+    · rcases h6c with ⟨rfl,hband,hopen⟩
+      exact Or.inr ⟨6,hway,Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr ⟨hband,rfl,hstep.trans hopen⟩)))))⟩
+
+#print axioms B1_clear_if_not_band
+#print axioms B1_band_of_way
+#print axioms B4_clear_if_not_band
+#print axioms B4_band_of_way
+#print axioms B5_clear_if_not_bands
+#print axioms B5_band_of_way
+#print axioms B6_clear_if_not_bands
+#print axioms B6_band_of_way
+#print axioms B_phase_of_active
+#print axioms B_actual_maximum_phase
+
+end N8Review.Root50BPhaseWindowsDec4V10
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BPhaseWindowsDec4V10.lean:182:38: error: unexpected token '/--'; expected ')', ',' or ':'
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BPhaseWindowsDec4V10.lean:136:49: error: Type mismatch
+  hband.right
+has type
+  9 * g 1 < 9 * g 2
+but is expected to have type
+  g 1 < g 2
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BPhaseWindowsDec4V10.lean:160:35: error: Invalid `⟨...⟩` notation: The expected type
+  (fun i => i) ⟨5, ⋯⟩ = 5 ∧ B5b g ∧ nextOpening (g 5) (9 / g 2 / 8) = 25 / g 5 / 8 ∨
+    (fun i => i) ⟨5, ⋯⟩ = 6 ∧ B6a g ∧ nextOpening (g 6) (9 / g 2 / 8) = 57 / g 6 / 8 ∨
+      (fun i => i) ⟨5, ⋯⟩ = 6 ∧ B6b g ∧ nextOpening (g 6) (9 / g 2 / 8) = 65 / g 6 / 8 ∨
+        (fun i => i) ⟨5, ⋯⟩ = 6 ∧ B6c g ∧ nextOpening (g 6) (9 / g 2 / 8) = 73 / g 6 / 8
+has more than one constructor
+
+Note: This notation can only be used when the expected type is an inductive type with a single constructor
+'N8Review.Root50BPhaseWindowsDec4V10.B1_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V10.B1_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V10.B4_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V10.B4_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V10.B5_clear_if_not_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V10.B5_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V10.B6_clear_if_not_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V10.B6_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V10.B_phase_of_active' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V10.B_actual_maximum_phase' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+Rules: 1, 6, 7, 8, 13, 15, 18, 22.
+
+# Parent 50: history-refined returns at X
+
+This is exact symbolic analysis on the existing closed parent ordinal 50, tuple `(2,3,4,6,7,25)`, with scaled coordinate `R=8t`; each reported opening `R` corresponds to physical time `R/8`. It reuses the previously accepted actual maximum retention and fresh-entry-strip lemmas. The successor X-selector Lean source is a report-only draft and has not been compiled. No start-to-A visitation is asserted.
+
+## Actual X selector after A→X
+
+Under the actual A guard `7g4<9g3`, the parent gives `g3>14/3`. If x5 is active at X, `15g3<9g5`, so `9g5>70`; meanwhile `17g2≤68`. Therefore the x2 opening `9/g2` is strictly later than x5's `17/g5`. When both are active, x2 wins. There is no B/T equality or x5-selected branch with x2 active on this history. The remaining actual outcomes are: x2→B; x5→T only when x2 is clear; top→Y only when x2 and x5 are clear; or X is fixed. This is a conditional X-stage selector result, not proof that a full start cascade reaches A or X.
+
+## x1 return from B
+
+When B selects `C=9/g1`, x1's active guard `7g2<9g1<9g2` and `g2≥3` force `g1>7/3`. Hence the only possible open active bands at C are:
+
+| Reader | Closed phase range | Active band(s) | Opening(s) |
+| --- | --- | --- | --- |
+| x3 | `12≤9g3/g1≤135/7` | `15<9g3/g1<17` | `17/g3` |
+| x4 | `18≤9g4/g1<27` | `23<9g4/g1<25` | `25/g4` |
+| x5 | `21≤9g5/g1≤216/7` | `23<9g5/g1<25` | `25/g5` |
+| x6 | `75≤9g6/g1≤702/7` | `79<q<81`, `87<q<89`, or `95<q<97` | `81/g6`, `89/g6`, `97/g6` |
+
+The endpoints of every active interval are clear faces. At B, x3 is clear and `g3<3g1`; if x3 activates at C, the paid fresh-entry strip forces `9<9g3/g2≤15`. Also `g4<3g1`, so any x4 active at B is retained clear at C. An x4 active at C must therefore be a fresh entry, forcing `17<9g4/g2≤23` and x4-clearance at B. Combining the parent range and B phase windows leaves the necessary region `(17,21]` for `9g4/g2`.
+
+If `g5<3g1`, retention/fresh-entry gives the analogous constraint for x5 at C. If `g5≥3g1`, that paid retention hypothesis does not apply. At the B tie `9g5=25g1`, the ratio is `g5=25g1/9<3g1`, so x5 is retained clear at C. No uniform retention bound applies to x6. The actual maximum and ties among active x3/x4/x5/x6 readers remain **NOT UNDERSTOOD**.
+
+## Late x5 return from B
+
+When B selects `D=25/g5`, x0, x2, and x5 are clear at D. The ratio `g1<3g5` holds throughout the parent; thus x1 active at B is retained clear at D. If x1 is active at D, it was clear at B and the fresh-entry strip forces `1<9g1/g2≤7`.
+
+If x3 is active at D, it was clear at B and `g3<3g5`, so fresh entry forces `9<9g3/g2≤15`. If x4 is active at D, `g4<3g5`; retention makes it clear at B, and fresh entry forces `17<9g4/g2≤23`. The remaining D bands are x1 `(7,9)`, x3 `(15,17)`, x4 `(23,25)`, and x6 `(79,81)` or `(87,89)` in the scaled phases `25g_i/g5`. There is no uniform retention bound for x6. The actual D maximum and its ties remain **NOT UNDERSTOOD**.
+
+The note preserves the exact source/input hashes and versioned provenance in the adjacent JSON. These branch filters are not parent closure or a global termination claim.
+
+exec
+/bin/zsh -lc "python3 - <<'PY'
+from pathlib import Path
+p=Path('/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt')
+s=p.read_text().splitlines()
+for a,b in [(75,108),(109,137),(138,210)]:
+ print('\\n'.join(f'{i+1}: {s[i]}' for i in range(a-1,min(b,len(s)))))
+p=Path('../Root50BSelectorDec4V6.lean')
+s=p.read_text().splitlines(); active=False
+for i,l in enumerate(s):
+ if l.startswith(('import ','namespace ','open ','def ','theorem ','lemma ','private ')):
+  active=True
+ if active:
+  if ':= by' in l:
+   print(f'{i+1}: '+l.split(':= by')[0]); active=False
+  elif ':=' in l and not l.startswith('def Root50Domain'):
+   print(f'{i+1}: '+l); active=False
+  else:
+   print(f'{i+1}: '+l)
+   if l.startswith('def Root50Domain') or l.startswith(('import ','namespace ','open ')): active=False
+PY" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_2026_12_04
+ succeeded in 0ms:
+75: FROZEN PENDING ARTIFACTS — NO CHECKS STARTED DURING WIND-DOWN
+76: 
+77: 1. TailFSelectedRecaptureAdapterDec4V2 FAILED, exit1, sole remaining error line109: hwcL : InWay c L passed where InWay c (nextOpening f K) is expected. The likely next-version repair is:
+78:      have hwcL' : InWay c (nextOpening f K) := by simpa only [hL] using hwcL
+79:    Use hwcL' in returned_second_excludes_first. Main theorem contains sorryAx in the failed transcript; no credit. Make V3, never edit V2. The diagnostic is a proposed engineering fix, not a checked repair.
+80:    TailFSelectedFreshFAfterCAdapterDec4V1 is uncompiled and imports this failed V2. After repairing/checking a new adapter, rebase the consumer into a new version. It carries actual late moves and calls the accepted fresh-f join. Do not duplicate this staged work.
+81: 
+82: 2. TailFreshOutsiderYClearMActiveNDec4V3 + RawJoinDec4V3 are UNCOMPILED. Root only added the omitted private opening_gap axiom print and rebound the V2 namespaces/imports. Use V3, not V2. In the c-selected K word y is clear M/active N: high b<3y clears old six at P<328/399<7/8; low 3y≤b including equality is retained. No returned-second premise is invented when y was clear M. Different entry history from Claude's f-selected word. Evidence H1FreshYClearMRootAxiomPrintFixV3.json.
+83: 
+84: 3. ClaudeTailNativeRecaptureMapDec4CoreV1 (14 prints) / JoinV1 (1), frozen, UNCOMPILED. Reuses checked RecaptureCoreV2. One slow-entry-after-fast-step lemma specializes to y after b, f after c, x after c with their actual phase/ratio premises. Helper need not require the earlier fast reader to have been selected, while the actual-word join carries every selected move. Fresh x clear S/active T gives label advance, travel>3/4, 14y<15x; y stays clear at V, with y(V−P)<10/21 and 19/90<x(V−T)<1/4. Other V readers remain open. This identifies repeated mechanisms rather than inventing more types. Freeze: ClaudeTailNativeRecaptureMapDec4FrozenV1.json.
+85: 
+86: 4. ClaudeTailAfterXFastReturnDec4CoreV1 (20 prints) / JoinV1 (1), FINAL UNCOMPILED, depends on uncompiled NativeMapCoreV1. Freeze added at wind-down. Actual word:
+87:      K→f L→c M→b N→y P→c R→f S→c T→x V→f W.
+88:    Every move is supplied and returned. f is necessarily CLEAR at T: own phase S and 3f<c give f(T−S)<1/12. The suggested active-at-T branch is unreachable, so no return law for active-at-T f applies. Conditional f active V implies label advance, 3/4<f(V−S), 2/3<f(V−T), 8x<3f — the same recapture mechanism as c at P. Actual f selected V→W keeps x/y/f clear. Actual c→b, b→fresh-c, and b→fresh-c→b continuations retain the named five and terminate in lonely or anchor/outsider alternatives. All bounds are local travel, not a global budget. Case tree is assembled only in prose, NOT one Lean theorem. Complements: f clear V; f active V with another selector; anchor/outsider interactions; strip feasibility; supplied selections; physical/global joins. Record/report spell these out. No compiler or independent final review yet.
+89: 
+90: 5. ZCodeTailKAnchorAfterDec4V1, FINAL UNCOMPILED (17 declared prints), SHA ba717b100cbda5b0eab16eb350664de08d52714ba031f013f25e1a8cc5881a6e. Native UI confirmed final report/idle. It imports paid CoreV2, BeyondW1V1, TailThirdHandoverV2, independently of Compose.
+91:    Draft claims: actual Q→9/8 reaches the same anchor opening mechanism at integer phase k=1, with clear window [9/8,15/8]. With Q<2357/2508, delta in (929/5016,1/4), c*delta>1 and b*delta>3. Old b/c/f/x cannot be assumed clear at 9/8: they may complete laps. Tail-state-free: lonely at9/8 or actual non-anchor first move before11/8. Under negation of SavedBandClearPoint, its second window also has NoSecondClear, so paid first/second/third-handover algebra is translated to 9/8→V1→V2→V3<15/8, retaining the repeated-first split. This is SAME mechanism at shifted phase, not imported recurrence or a universal repeat argument. Identities of old vs outsider setters, continuation beyond V3 and any17/8 return remain unresolved. Root check, independent correctness/FRAME review and integration remain owed. Worker wording about Compose being pending is historical; Compose is paid in Common41.
+92: 
+93: 6. Root50XActualSelectorDec4V10 is FINAL UNCOMPILED. Root50 X V9 failed with sorryAx and is not credited. V10 addresses its diagnostics and the exact actual ordering: on the named actual A→X branch with x2/x5 active, B is strictly later than T. From 7g4<9g3, g4≥6, and X5 active, derive 9g5>70>68≥17g2. The nominal B/T tie is unreachable here, not a new case. Hierarchy x2→B, otherwise x5→T, otherwise top→Y, otherwise fixed. This is conditional on the actual branch, not whole-parent closure.
+94:    Root-owned Root50BPhaseWindowsDec4V10 is UNCOMPILED, depends only on accepted BSelectorV6 and its imports. It removed an unused failed-X import from worker V9 and changed namespace. Seven B bands over four readers are retained; it can be checked independently of X10. Evidence Root50BPhaseWindowsDec4RootDependencyFixV10.json.
+95:    Root50BLeadingReturnDec4V2.md/.json are FINAL symbolic notes, not Lean checks. At B, x1 or late x5 leads other active openings; their tie is 9g5=25g1. Actual x1 active B implies g1>7/3, reducing its return to six phase bands; four bare-box bands are unreachable on this branch. Late-x5 return has five bands. Paid maximum retention filters old active readers; a returning x1 there must be fresh. Downstream x6/max/tie continuation remains NOT UNDERSTOOD. At C, x4 B-clear intersection is (17,21]. Always t=R/8. A discarded scaling error once invented laps7/8/9; these are not remaining work. Eight saved Root50 residual cells do not mean eight types or gaps.
+96: 
+97: THE ACTUAL REMAINING WORK, AFTER THESE ADVANCES
+98: 
+99: ARW1: derive sufficient supported mechanism applicability from the paid actual tail states, including newly involved readers, old-reader returns, actual selected maxima and outsiders. Many conditional continuations now exist; their event histories and the remaining branches must be connected without circular numeric or profile premises. First-two and third moves are paid. Neither endpoint geometry nor an opening identity discharges selected traversal. Native-map and shifted-window drafts may consolidate repeated cases after checking; they are not global closure.
+100: 
+101: ARW2: match remaining actual admissible domains to paid mechanisms modulo the existing reductions, with exact continuous faces. Parents0/48/1/2 and the h1 package are retained. Root50 is conditional partial progress. Reuse the full-domain wins before counting omitted cells. Do not regenerate all certificates or propose another population by default.
+102: 
+103: ARW3: finish only the selected route's real consumer joins. 234-box, Root1 and Root2 physical transports are done at their supplied image/domain premises. Universal arrangement membership in sufficient domains or schemas remains separate. Preserve paid/easy 4,194-root accounting and separately scoped37–39 results. Partial41–43/tranche joins matter only if that route is chosen. Historical cap49 acceptance/trust gate is an alternative checker route condition, not an additional universal framework obligation.
+104: 
+105: ARW4: assemble the chosen route into the physical per-subject theorem. lonelyRunnerEight_of_band_tail6 still consumes BandCertData6 and TailBelow17; those universal premises are not supplied by its terminal statement. Historical comparable-tail consumers still request family-wide ClearAnyTime; two forced moves alone do not discharge that. Do not add stronger NStar, first-two-window, a full setter-word catalogue or uniform budget as new obligations.
+106: 
+107: G1/G2 are both still open globally. We have narrowed several supposed branches as unreachable and reused mechanisms across labels; that is genuine reduction, not proof of finite exhaustive classification. There is no justified numerical estimate of how many mathematical gaps remain.
+108: 
+109: RECOMMENDED RESUME ORDER — ONLY AFTER OWNER RESUMES
+110: 
+111: A. Reload controlling documents and this manifest; confirm no job is already running. Read staged sources before assigning replacements. Integrate the checked premise-discharge V5 after final hash-bound review. Repair RecaptureAdapterV2 into V3 with the precise hL normalization; check serially; rebase/check fresh-f consumer in a new version. This removes inherited guard premises from actual consumers with little speculative mathematics.
+112: B. Check NativeMapCoreV1 then JoinV1. If accepted, check AfterXCoreV1 then JoinV1. Independently review correctness AND frame, then assemble its actual case tree in a new module. Continue only the explicitly unresolved native interactions.
+113: C. Check ZCode AnchorAfterV1 and review the shifted-window translation. Reuse paid three-handover laws. Decide old/outsider identity from actual phase history; do not assume old readers clear after whole laps and do not extrapolate to arbitrary cycles.
+114: D. Review/integrate BSelectorV6. Check independent BPhaseV10 and X10 serially; then formalize the history-refined leading-return corollaries and real remaining x6/selector interactions. No whole Root50 credit before its actual domain hypotheses close.
+115: E. Check H1 fresh-y V3 pair, preserving its low face. Broader domain/physical assembly then remains central; do not let ever-deeper conditional words replace the universal applicability problem.
+116: These are priorities for resumption, not authorization to restart during this pause.
+117: 
+118: HOW THE WORKFLOW OPERATED
+119: 
+120: The owner requested active-chat automation, later explicitly activated a Codex Goal. A ledger alone was never an autonomous scheduler. While active and within app/session/resource limits, Goal continuations woke root to coordinate work; workers ran asynchronously. There was no separate scheduled duplicate controller and no guarantee work survives an app/resource stop. User status prompts sometimes exposed delayed root processing; the workflow should not claim a result was underway without runtime evidence.
+121: 
+122: Roles: root was sole serial Lean checker/integrator; two nonoverlapping math subagents handled tail and fixed-domain work; a separate subagent reviewed math and framework; one Claude CLI worker handled bounded symbolic/Lean drafts; user-authorized ZCode worked through its native UI. Worker names/model histories do not establish correctness. Claude's CLI session was reused across bounded runs. ZCode required observing Working/Stop and terminal UI; an idle final reply was not a live assignment.
+123: 
+124: Lifecycle: name ARW item, actual entry/hypotheses, forced conclusion, paid reuse/consumer and complement; assign bounded nonoverlapping work; receive immutable versioned files; freeze hashes; review; root checks dependencies serially; inspect every public/private theorem's printed axioms; final source/output/dependency/review binding; common import plus verification; update accepted scope and unresolved complement; refill that individual slot. Independent review may precede checking, but final credit requires both and checked integration. On compiler errors, send exact diagnostics and require a new version. Workers may complete sooner than others; do not wait for a whole batch.
+125: 
+126: After the owner noticed ZCode idle, root adopted polling external FINAL checkpoints at each compiler completion and before the next queued check, verifying UI and freezing/refilling individually. This is a controller responsibility, not an actual OS background monitor. During wind-down refill is disabled. On resumption first inspect terminal checkpoints instead of accidentally launching duplicate tasks.
+127: 
+128: SOURCE INTEGRITY AND TRUST
+129: 
+130: Submitted and checked files are immutable, including whitespace. New fixes use new versions. No canonical proof/data/audit manifest/SQLite edits or commits are authorized. Canonical audit remains stopped. No new vectors/populations/sweeps/cascade/certifier/generator runs. Report-only files are the working area.
+131: 
+132: Checker for a FUTURE resumed session, not executed during wind-down:
+133:   python3 reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/check_native_module_v1.py MODULE_NAME --timeout 180
+134: Run from the workspace, serially, only on a never-checked new module version. The script refuses existing output/log/record files. It validates canonical/report dependency source/output hashes and pinned toolchain/package metadata, then records results without changing the canonical manifest. External pinned toolchain/package artifacts remain the stated trust boundary. Exit0 is necessary; all printed axioms must be a subset of propext, Classical.choice, Quot.sound. sorryAx is never accepted. Check declaration completeness, including private helpers, independently. A common import check establishes coexistence, not the theorem we ultimately want.
+135: 
+136: Use precise statuses: staged/uncompiled; failed; checked-only; independently reviewed; integrated scoped result. A worker's FINAL means delivery, not proof acceptance. Old source status prose is immutable historical staging text; check records and the current ledger govern acceptance. Do not silently update old reports to look current.
+137: 
+138: LESSONS AND INCIDENTS TO PRESERVE
+139: 
+140: 1. Several workers pause for routine approval. Briefs need explicit authority for bounded reads/new drafts/ordinary fixes and explicit stopping conditions. Root should continue authorized work, not repeatedly ask the owner.
+141: 2. Common Lean friction: namespace opens are not re-exported; filename and namespace versions must agree; phase identities need rewriting; positivity/casts must be supplied to arithmetic; ratio helpers need the correct denominator; H<91/228 must be explicitly weakened to H<7/8. Prefer one diagnostic-led version fix over speculative cascading rebases.
+142: 3. Review is not infallible. H1's 3b<y/P<314/399 claim was accidentally mixed into the different Claude recapture word. Root rejected that and retained only corrected ReviewV5 for Claude. Cite exact source, hypotheses and word before transferring a bound. “Same mechanism” does not mean “same bound under different entry history.”
+143: 4. A reviewer overwrote accepted Root2NativeSeedRouteReviewV1.md. Root preserved changed bytes as V2, recovered the EXACT original from an earlier tool observation and matched expected SHA312d0afa3030954c385ba61010ad0d7c87f02f775373ccf40705ebe34063e2b6 before restoring. REVIEW_IMMUTABILITY_REPAIR_v1.json, ACCEPTED_REVIEW_INTEGRITY_AFTER_REPAIR_v1.json and INDEPENDENT_REVIEW_FINAL_SNAPSHOTS_v1.json document it. No proof source changed. Later reviews were frozen separately. Never recreate an accepted file approximately.
+144: 5. Root caught the Root50 factor-of-eight phase error and discarded its fake lap cases. Keep t=R/8 explicit. Root also checked actual-history inequalities that removed a nominal B/T tie and four overapproximate return bands. Exact feature/forcing/same-or-different classification should eliminate unreachable branches before growing a gap list.
+145: 6. Unknown strip occupancy is not feasibility. A conditional lemma does not show that its branch occurs. Exact geometry omissions are implementation facts, not isolation counterexamples.
+146: 7. Short deltas became difficult to read and live pointers went stale across many iterations. This handover uses readable spacing, a single acceptance frontier, explicit pending chains and a frozen manifest. CURRENT_STATE/ACTIVE_WORKFLOW now separate terminal runtime from mathematical acceptance. Preserve that distinction next session.
+147: 
+148: COMPLETION OF THIS HANDOVER
+149: 
+150: All final reports are received; pending artifacts are frozen without compilation. No slot is to refill. The manifest lists source/check/review artifacts and the terminal evidence, including the remaining compiler error. The operational ledgers point here, carry no active compiler or research slots, and retain a suspended resume queue. The Goal is paused as requested; it is not achieved. WINDDOWN_COMPLETION_2026_12_04_v1.json records the pause. All-worker completion here refers to this workflow's assigned workers, not all processes in other sessions.
+151: 
+152: 
+153: BEGINNING-TO-END CONVERSATION REVIEW — RESTORED CONTEXT AND CORRECTIONS
+154: 
+155: Review scope and evidence
+156: 
+157: The owner then requested review of this whole conversation from its beginning. Root retrieved all 46 turn records through the start of that review using five turn pages and 38 older item pages, exhausting both cursor types. The retrieved messages include 45 owner messages and 281 assistant messages, saved chronologically in R/CONVERSATION_REVIEW_MESSAGE_EVIDENCE_2026_12_04_v1.json. Private reasoning and tool-output bodies are excluded from that archive. This is a complete available message-history review plus targeted reconciliation of the cited documents; it is not a fresh exhaustive audit of every historical command, source, certificate or tool output. Its coverage and dispositions are in CONVERSATION_COMPLETENESS_REVIEW_2026_12_04_v1.txt/.json.
+158: 
+159: V12 accurately preserved the latest mathematical frontier and pending chain. Its omissions were mainly older achievements, corrections and held investigations that another session could otherwise repeat or misread. The following additions are material; they do not start research, upgrade any proof status or add compulsory proof obligations.
+160: 
+161: 1. The original prospective weekly plans were suspended, not queued
+162: 
+163: The conversation first proposed DISPLACEMENT_PHASE_PLAN_2026_12_01_v1/v2 for 7–11 December. The owner objected that the plans repeated substantial work. Root explicitly suspended both and performed the retrospective. Do NOT restart that Monday-to-Friday plan, its scale-reduction task, generic prefix-law task or eight-type search by calendar. The governing work is ARW v4 with current accepted overlays and this suspended resume queue.
+164: 
+165: ARW v1 records source-level paid results and exact consumer inputs. V2 sharpens individual-certificate versus universal-family scope and computation versus formal trust. V3 corrects the drift of presenting one historical assembly's premises as the research programme; V4 integrates checked December2 work into that corrected frame. A later version's shorter description does not withdraw paid older results. The owner's repeated request is substantive reuse, not a title review or a new helpful-sounding list.
+166: 
+167: 2. The reduction credit needs named statements and precise limits
+168: 
+169: ArrangementShapeN.exists_sorted, exists_shape and reduction_iff already remove labelling/common drift/positive scale into an ordered bounded shape with six continuous coordinates. They organize continuous freedom; they do not make arbitrary continuous choices disappear. Speed-neighbour crossing changes labels. NeighbourEnds gives d_min from a neighbour and d_max from an end. Its ratio conclusion has an explicit comparison premise; ordering alone does not prove that comparison. Speed neighbours are not track neighbours at a later time. ap_middle_free already allows the interior runners to vary throughout its stated ordered AP-neighbour/end family.
+170: 
+171: APGridView.every_arrangement_viewed already gives every reading a unique grid-plus-deviation representation at every positive scale. clear_iff_status and lonelyAt_iff_view prove the finite residue/sign clearance test at every positive instant. A general grid view can repeat residue classes: it is not automatically a complete residue grid with simultaneous isolation. The universal pointwise finite alphabet is paid; finite exhaustion of literal cascade words is a different assertion, and is not required merely because labels can grow.
+172: 
+173: DMax already removes arbitrary integer grid-height shifts at its grid instants. NormalForm, Cycle, GridToGrid and QuotientReduction already give exact offsets, physical reading changes and noninteger-stop quotient corrections. The family (1,2,3,4,5,6,8k), all k≥1, has a named actual landing through one mechanism despite unbounded k. APGridView and ArrangementShape received a 14-module clean dependency rebuild during Batch1; this was stronger verification of existing mathematics, not discovery of new reduction work.
+174: 
+175: The local displacement calculus is also concrete: NativeOneReaderDeformation supplies the exact frozen-step/moved-opening maximum and unchanged-move equivalence. Physical non-subject movement freezes the other disparities; moving the subject is a different case. NativeFixedPrefixTransport gives necessary/sufficient prefix faces and first-failed-face departure. NativeAffineMoveFaces transfers matching labelled moves over parameter segments, with explicit strict/closed face handling. RatioDecisions.cascade_locally_determined transports the comparisons consulted at actual stops. NativeRejoinedSuffix and NativeGroupEndpointRecovery already supply conditional rejoining/restart tools; a subgroup endpoint need not have been visited by the full cascade. None is a missing generic law to rebuild.
+176: 
+177: OneMoverAll covers noncolliding one-mover arrangements, including moving subjects. GeneralTwoAPArrangement handles two same-step AP blocks at arbitrary real offset, including interleaving/unbounded offset under its physical hypotheses. TwoBlockCoalescence already merges nine parameter families into one template. CatalogueCoalescence diagnoses the old circular root: its canonical-return alternative was equivalent to already-supplied isolation. ShapeRoot removes that alternative and proves its classes sound with an explicit remainder; it does not silently prove the remainder empty.
+178: 
+179: There are genuine finite exact-relation/rank-four-kernel and integer-profile reductions BEFORE fixing. They must not be conflated with KTaxonomy's fourteen-label classification of an already fixing cascade or with a supplied clear-point certificate equivalence. Conversely, calling the latter conditional must not erase the genuine prior reductions. See docs/n8/RETROSPECTIVE_2026_12_01_v1.md and R/batch4_obligation_integration_evidence_v1.md for statements, premises, consumers and evidence grades.
+180: 
+181: 3. Recovered mathematics survives outside the current filesystem tree
+182: 
+183: The workspace root and nested LonelyRunner directory are separate Git repositories. A missing root commit or deleted working directory does not mean the mathematics is lost. The retrospective recovered TailCommonLap, TailLapBounds, TailBlockSplit, TailPrefixRelations, TailStructuralReduction, GlobalTailAssembly and CascadeBlockGaps from the nested branch. Raw snapshots and provenance remain under reports/n8_retrospective_2026_12_01/recovered_branch and its manifests. Four recovered modules rechecked in isolated compatibility copies, with an existing Fresh.Certs namespace opened where needed; this was not a theorem-body repair in active sources.
+184: 
+185: clear_iff_bounded_relative_laps permits arbitrarily large anchor rate under explicit additive spread D and time U and bounds relative lap offsets by floor((D*U+6)/8). It is real finite-reduction credit with stated parameters, not a uniform finite list across unrestricted D/U, and not authorization for a new global time bound. Existing common-lap, harmonic/block and finite-profile tools should be checked for exact consumer fit before any reconstruction. The recovered complete_tail_dispatch/GlobalTailAssembly remain conditional. Recovery alone does not choose a new research framework.
+186: 
+187: 4. Lower-order reuse is paid, but “two proofs of every order3–7” needs qualification
+188: 
+189: small_n_bridge_reconciliation_v2.md is authoritative. Broad arbitrary-real existence is available for orders3–7. Source lineage includes different integer-to-real ingredients at5,6,7. A separate moment-iteration/cascade termination family covers all orders3/4 and stated cardinality/order slices; it is not independently a second broad all-real proof of each order5/6/7. There ARE two full order-seven routes: transferred Barajas–Serra and a distinct native grid/certificate assembly. This preserves the actual second n7 route without overstating the source record.
+190: 
+191: The owner-approved native/framework lower-order route is to be reused. Discovering an alternative theorem with the same conclusion is not authorization to replace it with an imported proof shape. Source inspection/historical top-theorem axiom output and fresh dependency replay remain distinct grades.
+192: 
+193: Existing separated tail arguments already use order7 and order6: g6≥7g5 or g5≥6g4 is paid on its specified domain. The surviving comparable tail has the opposite strict inequalities, alongside its other residual restrictions. Lower-order clearance at1/7 has stronger margin than1/8, but arbitrary-time existence alone does not place a witness in a historical consumer's first two windows. That stronger StrictSixPrefix/all-B localization input is optional-route-specific, not a new global n8 obligation.
+194: 
+195: The E997 correction MUST survive: NStarK6 plus the cited ladder does NOT automatically yield unrestricted NStarK7. nStarK_succ_fast requires the added top reading to be sufficiently faster than every other reading. The comparable survivor lies outside that hypothesis. The cited TailDispatchRebuilt body directly receives closeResidue; it does not use an NStar field to discharge it. This is a precise consumer/domain correction, not a new requirement to prove every NStar variant or a claim no alternate bridge exists. Exact sources/evidence are in ARW v1–3, small_n_bridge_reconciliation_v2 and remaining_proof_separation_evidence_v1.json.
+196: 
+197: 5. Park the original quotient-catalogue investigation explicitly
+198: 
+199: At the start of this conversation the latest record was E1020. The quotient move catalogue had observed past-gate lap-free T2 counts331/362/362 for J1/J2/J3, not an all-scale finiteness theorem. Below the gate the41 apparent additions resolved into9 already atJ1,24 atJ2 and8 new atJ3. A tested move-type/position key did not determine the next move because opening order also matters. One point per cell was previously inadequate; later label-piece enumeration corrected that method but retained float-filter limitations.
+200: 
+201: E1020 explains nine recorded words in one of those eight types: the proposed15-lap6 to7-lap3 handover fails since49*7−23*15=−2. Six recorded landings are49/15 and three are1. E1019's start-only explanation was superseded. Those exact evaluations do not exhaust the whole type. The type-level completion and the other seven original type explanations have no discharge identified by this conversation review; they stay held historical investigations. Do NOT count them as eight additional independent global gaps, claim later tail work automatically closes them, or rerun their population to recover existing counts. Any later choice to use that classification must match its actual cases to paid mechanisms.
+202: 
+203: Likewise the owner's November30 return to displacement held deletion-population/E973 questions; held does not mean solved. The AP-path discovery used a2400-step float mesh before exact candidate-event solutions, so it could miss two changes within a mesh interval. Exact checking of found events does not prove discovery exhaustive. Saved v6/v7 type searches have exact-point/oracle checks within their stated filtered searches; their absence claims are not unrestricted exact completeness. Retrospective evidence, not a new run, is the starting point.
+204: 
+205: 6. Preserve the substantive audit discoveries and the exact stop point
+206: 
+207: The exhaustive audit separated four questions: source integrity; theorem assumptions/dependencies; certificate/domain coverage; and whether assembled statements imply the intended claim. It is STILL INCOMPLETE. A source census, a successful top theorem build, a reference-olean inspection, a printed footprint and full dependency source replay answer different questions.
+208: 
+209: The frozen census was23,249 Lean files. There were also9,595 generated sources structurally reconciled, all96 mapped ports matched after documented renaming/header changes, and30,088 bounded landing instances with exact recorded domains/caller premises accounted for. The94 point-component exceptions already use a forced swapped singleton1/7 pair mechanism; they are not unexplained residues. Ordinary neighbourhood instances prove forced earliest isolation throughout their stated continuous balls; they are not all merely wrappers around a supplied witness. These source/domain findings do not imply universal arrangement coverage or every-file replay.
+210: 
+1: import Parent2529CascadeV3
+2: import Parent2529PhasesV1
+8: namespace N8Review.Root50BSelectorDec4V6
+10: open Fresh Fresh.Cascade Fresh.Localisation
+11: open N8Review.Parent2529CascadeV3
+12: open N8Review.Parent2529Phases
+14: def Root50Domain (g : Fin 7 → ℝ) : Prop :=
+22: theorem B_clear_0_2_3 {g : Fin 7 → ℝ} (hp : Root50Domain g)
+23:     (i : Fin 7) (hi : i ≠ 1) (hi4 : i ≠ 4) (hi5 : i ≠ 5) (hi6 : i ≠ 6) :
+24:     (1/8:ℝ) ≤ distInt (g i*(9/g 2/8)) 
+45: theorem B_actual_step_confined {g : Fin 7 → ℝ} (hp : Root50Domain g) :
+46:     step (readings g) (9/g 2/8) = 9/g 2/8 ∨
+47:       ∃ i : Fin 7,
+48:         (i = 1 ∨ i = 4 ∨ i = 5 ∨ i = 6) ∧
+49:         InWay (g i) (9/g 2/8) ∧
+50:         step (readings g) (9/g 2/8) = nextOpening (g i) (9/g 2/8) 
+75: theorem B_after_Y {g : Fin 7 → ℝ} (hp : Root50Domain g) :
+76:     49/g 6 < 9/g 2 
+82: theorem B_T_order_iff {g : Fin 7 → ℝ} (hp : Root50Domain g) :
+83:     9/g 2 ≤ 17/g 5 ↔ 9*g 5 ≤ 17*g 2 
+
+codex
+The X failures occur in the upper phase bounds: I’ll expose each band’s upper inequality as a named hypothesis before the arithmetic step. In BPhase, the B5b branch needs an `Or.inl`, and the B6c branch is missing a closing parenthesis. I’ll preserve the statements and all seven bands.
+exec
+/bin/zsh -lc "sed -n '14,20p' '../Root50BSelectorDec4V6.lean'" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_2026_12_04
+ succeeded in 0ms:
+def Root50Domain (g : Fin 7 → ℝ) : Prop :=
+  g 0 = 1 ∧
+  2 ≤ g 1 ∧ g 1 ≤ 3 ∧ 3 ≤ g 2 ∧ g 2 ≤ 4 ∧
+  4 ≤ g 3 ∧ g 3 ≤ 5 ∧ 6 ≤ g 4 ∧ g 4 ≤ 7 ∧
+  7 ≤ g 5 ∧ g 5 ≤ 8 ∧ 25 ≤ g 6 ∧ g 6 ≤ 26 ∧ g 1 ≤ g 2
+
+/-- At B=9/g2, the pinned reader, x2, and x3 are clear, including the
+
+exec
+/bin/zsh -lc "python3 - <<'PY'
+from pathlib import Path
+import re
+names=['Root50XActualSelectorDec4V11.lean','Root50BPhaseWindowsDec4V11.lean','Root50RepairDec4V11Record.json']
+for n in names:
+ if Path(n).exists(): raise SystemExit('Refusing to overwrite '+n)
+for stem in ['Root50XActualSelectorDec4','Root50BPhaseWindowsDec4']:
+ s=Path('../'+stem+'V10.lean').read_text().replace(stem+'V10',stem+'V11')
+ s=re.sub(r'"'^#print axioms .*'"\\n','',s,flags=re.M)
+ if 'XActual' in stem:
+  for theorem,reader,coefficient in [('X2_phase',2,9),('X5_phase',5,17),('Z_phase',6,49)]:
+   start=s.index('theorem '+theorem)
+   end=s.find('\\ntheorem ',start+1)
+   chunk=s[start:end]
+   needle='  have hphase := ratio_phase'
+   chunk=chunk.replace(needle,f'  have hupper : 9*g {reader} < {coefficient}*g 3 := h.2\\n'+needle)
+   chunk=chunk.replace('(by linarith [h.2])','(by norm_num; nlinarith only [hupper])')
+   s=s[:start]+chunk+s[end:]
+ else:
+  s=s.replace('existing parent-50 domain. Times remain in scaled R=8t coordinates.','existing parent-50 domain. Times remain in scaled R=8t coordinates;\\nthe physical time is explicitly t=R/8.')
+  s=s.replace('  · have hband := B1_band_of_way hp0 hw\\n','  · have hband := B1_band_of_way hp0 hw\\n    have h12lt : g 1 < g 2 :=\\n      (mul_lt_mul_left (by norm_num : (0:ℝ) < 9)).mp hband.2\\n')
+  s=s.replace('(by norm_num; exact hband.1) (by norm_num; exact hband.2)\\n    left','(by norm_num; exact hband.1) (by norm_num; exact h12lt)\\n    left',1)
+  s=s.replace('      exact Or.inr (Or.inr (Or.inr ⟨rfl,hb, by\\n        calc\\n          nextOpening (g 5) (9/g 2/8) = (((3:ℤ):ℝ)+1/8)/g 5 := hph.2\\n          _ = 25/g 5/8 := by ring⟩))','      have hopen : nextOpening (g 5) (9/g 2/8) = 25/g 5/8 := by\\n        calc\\n          nextOpening (g 5) (9/g 2/8) = (((3:ℤ):ℝ)+1/8)/g 5 := hph.2\\n          _ = 25/g 5/8 := by ring\\n      exact Or.inr (Or.inr (Or.inr (Or.inl ⟨rfl,hb,hopen⟩)))')
+  old='      exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr ⟨rfl,hc, by\\n        calc\\n          nextOpening (g 6) (9/g 2/8) = (((9:ℤ):ℝ)+1/8)/g 6 := hph.2\\n          _ = 73/g 6/8 := by ring⟩))))'
+  new='      have hopen : nextOpening (g 6) (9/g 2/8) = 73/g 6/8 := by\\n        calc\\n          nextOpening (g 6) (9/g 2/8) = (((9:ℤ):ℝ)+1/8)/g 6 := hph.2\\n          _ = 73/g 6/8 := by ring\\n      exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr ⟨rfl,hc,hopen⟩)))))'
+  assert old in s
+  s=s.replace(old,new)
+ # Put a print immediately after every declaration, including definitions.
+ lines=s.splitlines(); out=[]; current=None
+ for line in lines:
+  match=re.match(r'(?:private )?(?:def|theorem|lemma) (\\w+)',line)
+  if match or line.startswith('end ') or line.startswith('/--'):
+   if current:
+    while out and not out[-1].strip(): out.pop()
+    out.extend(['', '#print axioms '+current, ''])
+    current=None
+  if match: current=match.group(1)
+  out.append(line)
+ Path(stem+'V11.lean').write_text('\\n'.join(out)+'\\n')
+PY" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_2026_12_04
+ succeeded in 0ms:
+exec
+/bin/zsh -lc "python3 - <<'PY'
+from pathlib import Path
+import difflib,re
+for stem in ['Root50XActualSelectorDec4','Root50BPhaseWindowsDec4']:
+ a=Path('../'+stem+'V10.lean').read_text(); b=Path(stem+'V11.lean').read_text()
+ print(''.join(difflib.unified_diff(a.splitlines(True),b.splitlines(True),fromfile=stem+'V10',tofile=stem+'V11')))
+ def statements(s):
+  return [re.sub(r'\\s+',' ',m.group(0)) for m in re.finditer(r'"'^(?:theorem|def) '"\\w+[\\s\\S]*?:=',s,re.M)]
+ assert statements(a)==statements(b), 'Statement change'
+ decls=re.findall(r'"'^(?:theorem|def|lemma) ('"\\w+)',b,re.M)
+ prints=re.findall(r'"'^#print axioms ('"\\w+)',b,re.M)
+ assert decls==prints
+ assert not re.search(r'\\b(sorry|admit|axiom|native_decide)\\b',b)
+ # Lexical delimiter check; comments/strings are absent from proof delimiters.
+ stripped=re.sub(r'/\\*[\\s\\S]*?\\*/','',b)
+ stack=[]
+ for c in stripped:
+  if c in '([{⟨': stack.append(c)
+  elif c in ')]}⟩':
+   assert stack and stack.pop() == {')':'(',']':'[','}':'{','⟩':'⟨'}[c]
+ assert not stack
+ print('STATIC CHECKS PASSED:',len(decls),'declarations; statements unchanged; delimiters balanced')
+ for i,l in enumerate(b.splitlines(),1):
+  if any(t in l for t in ['have hupper','have h12lt','have hopen','exact Or.inr (Or.inr (Or.inr (Or.inl ⟨rfl,hb,hopen','⟨rfl,hc,hopen','namespace ','physical time','nlinarith only [hupper]']): print(i,l)
+PY" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_2026_12_04
+ succeeded in 0ms:
+--- Root50XActualSelectorDec4V10
++++ Root50XActualSelectorDec4V11
+@@ -3,20 +3,30 @@
+ /-! Rules: 1, 7, 8, 13, 16, 18, 20, 22.
+ Actual X selector on the existing parent-50 box. All times use scaled R=8t;
+ the named physical instant is R/8. -/
+-namespace N8Review.Root50XActualSelectorDec4V10
++namespace N8Review.Root50XActualSelectorDec4V11
+ 
+ open Fresh Fresh.Cascade Fresh.Localisation
+ open N8Review.Parent2529CascadeV3 N8Review.Parent2529Phases
+ open N8Review.Root50BSelectorDec4V6
+ 
+ def X2AtX (g : Fin 7 → ℝ) : Prop := 7*g 3 < 9*g 2 ∧ 9*g 2 < 9*g 3
++
++#print axioms X2AtX
++
+ def X5AtX (g : Fin 7 → ℝ) : Prop := 15*g 3 < 9*g 5 ∧ 9*g 5 < 17*g 3
++
++#print axioms X5AtX
++
+ def ZAtX (g : Fin 7 → ℝ) : Prop := 47*g 3 < 9*g 6 ∧ 9*g 6 < 49*g 3
++
++#print axioms ZAtX
+ 
+ theorem x3_after_A_bounds {g : Fin 7 → ℝ} (hp : Root50Domain g)
+     (hA : 7*g 4 < 9*g 3) : 14/3 < g 3 ∧ g 4 < 45/7 := by
+   rcases hp with ⟨_,_,_,_,_,_,h3u, h4l,_,_,_,_,_,_⟩
+   constructor <;> nlinarith
++
++#print axioms x3_after_A_bounds
+ 
+ theorem X_clear_except_2_5_6 {g : Fin 7 → ℝ} (hp : Root50Domain g)
+     (hA : 7*g 4 < 9*g 3) (i : Fin 7)
+@@ -43,6 +53,8 @@
+   · exact (hi5 rfl).elim
+   · exact (hi6 rfl).elim
+ 
++#print axioms X_clear_except_2_5_6
++
+ theorem X2_clear_if_not_band {g : Fin 7 → ℝ} (hp : Root50Domain g)
+     (hnot : ¬ X2AtX g) :
+     (1/8:ℝ) ≤ distInt (g 2*(9/g 3/8)) := by
+@@ -60,10 +72,14 @@
+         exact lt_of_le_of_ne hle hEq
+       exact (hnot ⟨h7',h9⟩).elim
+ 
++#print axioms X2_clear_if_not_band
++
+ theorem X2_band_of_way {g : Fin 7 → ℝ} (hp : Root50Domain g)
+     (hw : InWay (g 2) (9/g 3/8)) : X2AtX g := by
+   by_contra hn
+   exact (not_lt_of_ge (X2_clear_if_not_band hp hn)) hw
++
++#print axioms X2_band_of_way
+ 
+ theorem X5_clear_if_not_band {g : Fin 7 → ℝ} (hp : Root50Domain g)
+     (hA : 7*g 4 < 9*g 3) (hnot : ¬ X5AtX g) :
+@@ -79,10 +95,14 @@
+     exact hnot ⟨by linarith, hhi⟩
+   apply ratio_clear hpos 1 <;> norm_num <;> linarith
+ 
++#print axioms X5_clear_if_not_band
++
+ theorem X5_band_of_way {g : Fin 7 → ℝ} (hp : Root50Domain g)
+     (hA : 7*g 4 < 9*g 3) (hw : InWay (g 5) (9/g 3/8)) : X5AtX g := by
+   by_contra hn
+   exact (not_lt_of_ge (X5_clear_if_not_band hp hA hn)) hw
++
++#print axioms X5_band_of_way
+ 
+ theorem Z_clear_if_not_band {g : Fin 7 → ℝ} (hp : Root50Domain g)
+     (hA : 7*g 4 < 9*g 3) (hnot : ¬ ZAtX g) :
+@@ -100,51 +120,68 @@
+       exact hnot ⟨h47', lt_of_not_ge h⟩
+     apply ratio_clear hpos 6 <;> norm_num <;> linarith
+ 
++#print axioms Z_clear_if_not_band
++
+ theorem Z_band_of_way {g : Fin 7 → ℝ} (hp : Root50Domain g)
+     (hA : 7*g 4 < 9*g 3) (hw : InWay (g 6) (9/g 3/8)) : ZAtX g := by
+   by_contra hn
+   exact (not_lt_of_ge (Z_clear_if_not_band hp hA hn)) hw
+ 
++#print axioms Z_band_of_way
++
+ theorem X2_phase {g : Fin 7 → ℝ} (hp : Root50Domain g)
+     (h : X2AtX g) :
+     InWay (g 2) (9/g 3/8) ∧ nextOpening (g 2) (9/g 3/8) = 9/g 2/8 := by
+   rcases hp with ⟨_,_,_,_,_,h3l,_,_,_,_,_,_,_,_⟩
++  have hupper : 9*g 2 < 9*g 3 := h.2
+   have hphase := ratio_phase (d := g 2) (C := 9) (q := g 3)
+-    (by linarith) 1 (by norm_num; exact h.1) (by linarith [h.2])
++    (by linarith) 1 (by norm_num; exact h.1) (by norm_num; nlinarith only [hupper])
+   refine ⟨hphase.1, ?_⟩
+   calc
+     nextOpening (g 2) (9/g 3/8) = (((1:ℤ):ℝ)+1/8)/g 2 := hphase.2
+     _ = 9/g 2/8 := by ring
+ 
++#print axioms X2_phase
++
+ theorem X5_phase {g : Fin 7 → ℝ} (hp : Root50Domain g)
+     (h : X5AtX g) :
+     InWay (g 5) (9/g 3/8) ∧ nextOpening (g 5) (9/g 3/8) = 17/g 5/8 := by
+   rcases hp with ⟨_,_,_,_,_,h3l,_,_,_,_,_,_,_,_⟩
++  have hupper : 9*g 5 < 17*g 3 := h.2
+   have hphase := ratio_phase (d := g 5) (C := 9) (q := g 3)
+-    (by linarith) 2 (by norm_num; exact h.1) (by linarith [h.2])
++    (by linarith) 2 (by norm_num; exact h.1) (by norm_num; nlinarith only [hupper])
+   refine ⟨hphase.1, ?_⟩
+   calc
+     nextOpening (g 5) (9/g 3/8) = (((2:ℤ):ℝ)+1/8)/g 5 := hphase.2
+     _ = 17/g 5/8 := by ring
+ 
++#print axioms X5_phase
++
+ theorem Z_phase {g : Fin 7 → ℝ} (hp : Root50Domain g)
+     (h : ZAtX g) :
+     InWay (g 6) (9/g 3/8) ∧ nextOpening (g 6) (9/g 3/8) = 49/g 6/8 := by
+   rcases hp with ⟨_,_,_,_,_,h3l,_,_,_,_,_,h6l,_,_⟩
++  have hupper : 9*g 6 < 49*g 3 := h.2
+   have hphase := ratio_phase (d := g 6) (C := 9) (q := g 3)
+-    (by linarith) 6 (by norm_num; exact h.1) (by linarith [h.2])
++    (by linarith) 6 (by norm_num; exact h.1) (by norm_num; nlinarith only [hupper])
+   refine ⟨hphase.1, ?_⟩
+   calc
+     nextOpening (g 6) (9/g 3/8) = (((6:ℤ):ℝ)+1/8)/g 6 := hphase.2
+     _ = 49/g 6/8 := by ring
+ 
++#print axioms Z_phase
++
+ theorem B_after_Y {g : Fin 7 → ℝ} (hp : Root50Domain g) : 49/g 6 < 9/g 2 :=
+   N8Review.Root50BSelectorDec4V6.B_after_Y hp
++
++#print axioms B_after_Y
+ 
+ theorem T_after_Y {g : Fin 7 → ℝ} (hp : Root50Domain g) : 49/g 6 < 17/g 5 := by
+   rcases hp with ⟨_,_,_,_,_,_,_,_,_,_,h5u,h6l,_,_⟩
+   rw [div_lt_div_iff₀ (by linarith : (0:ℝ)<g 6) (by linarith : (0:ℝ)<g 5)]
+   nlinarith
++
++#print axioms T_after_Y
+ 
+ /-- With the actual A→X history, simultaneous X2 and X5 activity forces
+ B=9/g2 to be later than T=17/g5. This excludes the apparent B/T tie and
+@@ -157,6 +194,8 @@
+   have hnum : 17*g 2 < 9*g 5 := by nlinarith [h3,h5.1,h2u]
+   rw [div_lt_div_iff₀ (by linarith : (0:ℝ)<g 5) (by linarith : (0:ℝ)<g 2)]
+   nlinarith
++
++#print axioms B_later_than_T_when_X2_X5
+ 
+ /-- Full actual X maximum classification. On the A→X history, if x2 is active
+ it wins over any active x5; if x5 wins then x2 is clear. The top reader can
+@@ -228,20 +267,6 @@
+         exact (not_lt_of_ge hmax5 hYltT8).elim
+       exact Or.inr (Or.inr (Or.inr (Or.inl ⟨h2not,h5not,hz,hstep⟩)))
+ 
+-#print axioms x3_after_A_bounds
+-#print axioms X_clear_except_2_5_6
+-#print axioms X2_clear_if_not_band
+-#print axioms X2_band_of_way
+-#print axioms X5_clear_if_not_band
+-#print axioms X5_band_of_way
+-#print axioms Z_clear_if_not_band
+-#print axioms Z_band_of_way
+-#print axioms X2_phase
+-#print axioms X5_phase
+-#print axioms Z_phase
+-#print axioms B_after_Y
+-#print axioms T_after_Y
+-#print axioms B_later_than_T_when_X2_X5
+ #print axioms X_actual_step_cases
+ 
+-end N8Review.Root50XActualSelectorDec4V10
++end N8Review.Root50XActualSelectorDec4V11
+
+STATIC CHECKS PASSED: 18 declarations; statements unchanged; delimiters balanced
+6 namespace N8Review.Root50XActualSelectorDec4V11
+136   have hupper : 9*g 2 < 9*g 3 := h.2
+138     (by linarith) 1 (by norm_num; exact h.1) (by norm_num; nlinarith only [hupper])
+150   have hupper : 9*g 5 < 17*g 3 := h.2
+152     (by linarith) 2 (by norm_num; exact h.1) (by norm_num; nlinarith only [hupper])
+164   have hupper : 9*g 6 < 49*g 3 := h.2
+166     (by linarith) 6 (by norm_num; exact h.1) (by norm_num; nlinarith only [hupper])
+--- Root50BPhaseWindowsDec4V10
++++ Root50BPhaseWindowsDec4V11
+@@ -2,20 +2,41 @@
+ 
+ /-! Rules: 1, 7, 8, 9, 13, 15, 16, 18, 20, 22.
+ Exact phase windows and actual maximum-setter opening at B=9/g2 for the
+-existing parent-50 domain. Times remain in scaled R=8t coordinates. -/
+-namespace N8Review.Root50BPhaseWindowsDec4V10
++existing parent-50 domain. Times remain in scaled R=8t coordinates;
++the physical time is explicitly t=R/8. -/
++namespace N8Review.Root50BPhaseWindowsDec4V11
+ 
+ open Fresh Fresh.Cascade Fresh.Localisation
+ open N8Review.Parent2529CascadeV3 N8Review.Parent2529Phases
+ open N8Review.Root50BSelectorDec4V6
+ 
+ def B1 (g : Fin 7 → ℝ) : Prop := 7*g 2 < 9*g 1 ∧ 9*g 1 < 9*g 2
++
++#print axioms B1
++
+ def B4 (g : Fin 7 → ℝ) : Prop := 15*g 2 < 9*g 4 ∧ 9*g 4 < 17*g 2
++
++#print axioms B4
++
+ def B5a (g : Fin 7 → ℝ) : Prop := 15*g 2 < 9*g 5 ∧ 9*g 5 < 17*g 2
++
++#print axioms B5a
++
+ def B5b (g : Fin 7 → ℝ) : Prop := 23*g 2 < 9*g 5 ∧ 9*g 5 < 25*g 2
++
++#print axioms B5b
++
+ def B6a (g : Fin 7 → ℝ) : Prop := 55*g 2 < 9*g 6 ∧ 9*g 6 < 57*g 2
++
++#print axioms B6a
++
+ def B6b (g : Fin 7 → ℝ) : Prop := 63*g 2 < 9*g 6 ∧ 9*g 6 < 65*g 2
++
++#print axioms B6b
++
+ def B6c (g : Fin 7 → ℝ) : Prop := 71*g 2 < 9*g 6 ∧ 9*g 6 < 73*g 2
++
++#print axioms B6c
+ 
+ theorem B1_clear_if_not_band {g : Fin 7 → ℝ} (hp : Root50Domain g)
+     (hnot : ¬ B1 g) : (1/8:ℝ) ≤ distInt (g 1*(9/g 2/8)) := by
+@@ -31,10 +52,14 @@
+     · have h9 : 9*g 1 < 9*g 2 := lt_of_le_of_ne htop heq
+       exact (hnot ⟨h7',h9⟩).elim
+ 
++#print axioms B1_clear_if_not_band
++
+ theorem B1_band_of_way {g : Fin 7 → ℝ} (hp : Root50Domain g)
+     (hw : InWay (g 1) (9/g 2/8)) : B1 g := by
+   by_contra hn
+   exact (not_lt_of_ge (B1_clear_if_not_band hp hn)) hw
++
++#print axioms B1_band_of_way
+ 
+ theorem B4_clear_if_not_band {g : Fin 7 → ℝ} (hp : Root50Domain g)
+     (hnot : ¬ B4 g) : (1/8:ℝ) ≤ distInt (g 4*(9/g 2/8)) := by
+@@ -50,10 +75,14 @@
+       exact hnot ⟨h15',lt_of_not_ge hh⟩
+     apply ratio_clear hpos 2 <;> norm_num <;> linarith
+ 
++#print axioms B4_clear_if_not_band
++
+ theorem B4_band_of_way {g : Fin 7 → ℝ} (hp : Root50Domain g)
+     (hw : InWay (g 4) (9/g 2/8)) : B4 g := by
+   by_contra hn
+   exact (not_lt_of_ge (B4_clear_if_not_band hp hn)) hw
++
++#print axioms B4_band_of_way
+ 
+ theorem B5_clear_if_not_bands {g : Fin 7 → ℝ} (hp : Root50Domain g)
+     (hnot : ¬ B5a g ∧ ¬ B5b g) :
+@@ -71,6 +100,8 @@
+   · have hlt17 : 9*g 5 < 17*g 2 := lt_of_not_ge h17
+     exact (hnot.1 ⟨hlow,hlt17⟩).elim
+ 
++#print axioms B5_clear_if_not_bands
++
+ theorem B5_band_of_way {g : Fin 7 → ℝ} (hp : Root50Domain g)
+     (hw : InWay (g 5) (9/g 2/8)) : B5a g ∨ B5b g := by
+   by_cases ha : B5a g
+@@ -79,6 +110,8 @@
+     · exact Or.inr hb
+     · have hclear := B5_clear_if_not_bands hp ⟨ha,hb⟩
+       exact (not_lt_of_ge hclear hw).elim
++
++#print axioms B5_band_of_way
+ 
+ theorem B6_clear_if_not_bands {g : Fin 7 → ℝ} (hp : Root50Domain g)
+     (hnot : ¬ B6a g ∧ ¬ B6b g ∧ ¬ B6c g) :
+@@ -104,6 +137,8 @@
+         exact (hnot.2.2 ⟨h71', by linarith [hhigh]⟩).elim
+       apply ratio_clear hpos 9 <;> norm_num <;> linarith
+ 
++#print axioms B6_clear_if_not_bands
++
+ theorem B6_band_of_way {g : Fin 7 → ℝ} (hp : Root50Domain g)
+     (hw : InWay (g 6) (9/g 2/8)) : B6a g ∨ B6b g ∨ B6c g := by
+   by_cases ha : B6a g
+@@ -114,6 +149,8 @@
+       · exact Or.inr (Or.inr hc)
+       · have hclear := B6_clear_if_not_bands hp ⟨ha,hb,hc⟩
+         exact (not_lt_of_ge hclear hw).elim
++
++#print axioms B6_band_of_way
+ 
+ theorem B_phase_of_active {g : Fin 7 → ℝ} (hp : Root50Domain g)
+     (i : Fin 7) (hw : InWay (g i) (9/g 2/8)) :
+@@ -132,8 +169,10 @@
+     exact ((not_lt_of_ge (by
+       apply ratio_clear h2pos 0 <;> norm_num <;> linarith)) hw).elim
+   · have hband := B1_band_of_way hp0 hw
++    have h12lt : g 1 < g 2 :=
++      (mul_lt_mul_left (by norm_num : (0:ℝ) < 9)).mp hband.2
+     have hph := ratio_phase (d := g 1) (C := 9) (q := g 2) h2pos 1
+-      (by norm_num; exact hband.1) (by norm_num; exact hband.2)
++      (by norm_num; exact hband.1) (by norm_num; exact h12lt)
+     left
+     refine ⟨rfl,hband, ?_⟩
+     calc
+@@ -157,10 +196,11 @@
+           _ = 17/g 5/8 := by ring⟩))
+     · have hph := ratio_phase (d := g 5) (C := 9) (q := g 2) h2pos 3
+         (by norm_num; exact hb.1) (by norm_num; exact hb.2)
+-      exact Or.inr (Or.inr (Or.inr ⟨rfl,hb, by
++      have hopen : nextOpening (g 5) (9/g 2/8) = 25/g 5/8 := by
+         calc
+           nextOpening (g 5) (9/g 2/8) = (((3:ℤ):ℝ)+1/8)/g 5 := hph.2
+-          _ = 25/g 5/8 := by ring⟩))
++          _ = 25/g 5/8 := by ring
++      exact Or.inr (Or.inr (Or.inr (Or.inl ⟨rfl,hb,hopen⟩)))
+   · rcases B6_band_of_way hp0 hw with ha | hb | hc
+     · have hph := ratio_phase (d := g 6) (C := 9) (q := g 2) h2pos 7
+         (by norm_num; exact ha.1) (by norm_num; exact ha.2)
+@@ -176,10 +216,13 @@
+           _ = 65/g 6/8 := by ring⟩)))))
+     · have hph := ratio_phase (d := g 6) (C := 9) (q := g 2) h2pos 9
+         (by norm_num; exact hc.1) (by norm_num; exact hc.2)
+-      exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr ⟨rfl,hc, by
++      have hopen : nextOpening (g 6) (9/g 2/8) = 73/g 6/8 := by
+         calc
+           nextOpening (g 6) (9/g 2/8) = (((9:ℤ):ℝ)+1/8)/g 6 := hph.2
+-          _ = 73/g 6/8 := by ring⟩))))
++          _ = 73/g 6/8 := by ring
++      exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr ⟨rfl,hc,hopen⟩)))))
++
++#print axioms B_phase_of_active
+ 
+ /-- The actual B step has one of the exact coordinate opening phases above.
+ The maximum is supplied by `isMove_step`; equal maxima are preserved because
+@@ -214,15 +257,6 @@
+     · rcases h6c with ⟨rfl,hband,hopen⟩
+       exact Or.inr ⟨6,hway,Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr ⟨hband,rfl,hstep.trans hopen⟩)))))⟩
+ 
+-#print axioms B1_clear_if_not_band
+-#print axioms B1_band_of_way
+-#print axioms B4_clear_if_not_band
+-#print axioms B4_band_of_way
+-#print axioms B5_clear_if_not_bands
+-#print axioms B5_band_of_way
+-#print axioms B6_clear_if_not_bands
+-#print axioms B6_band_of_way
+-#print axioms B_phase_of_active
+ #print axioms B_actual_maximum_phase
+ 
+-end N8Review.Root50BPhaseWindowsDec4V10
++end N8Review.Root50BPhaseWindowsDec4V11
+
+STATIC CHECKS PASSED: 17 declarations; statements unchanged; delimiters balanced
+6 the physical time is explicitly t=R/8. -/
+7 namespace N8Review.Root50BPhaseWindowsDec4V11
+172     have h12lt : g 1 < g 2 :=
+199       have hopen : nextOpening (g 5) (9/g 2/8) = 25/g 5/8 := by
+203       exact Or.inr (Or.inr (Or.inr (Or.inl ⟨rfl,hb,hopen⟩)))
+219       have hopen : nextOpening (g 6) (9/g 2/8) = 73/g 6/8 := by
+223       exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr ⟨rfl,hc,hopen⟩)))))
+
+exec
+/bin/zsh -lc 'shasum -a 256 Root50XActualSelectorDec4V11.lean Root50BPhaseWindowsDec4V11.lean' in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_2026_12_04
+ succeeded in 0ms:
+23b21e0167cf2f307c122089f7511599dd420252f47f9aa13af1afcfb53ba967  Root50XActualSelectorDec4V11.lean
+1c17dbb820a188e7cbdcc573d74f4fefcb350df8b453d9455c1bdb93aca8062d  Root50BPhaseWindowsDec4V11.lean
+
+codex
+Both V11 sources are written. Static checks confirm unchanged declaration statements, balanced delimiters, and an individual axiom print after every declaration. I’ll now write the repair record. Lean elaboration and axiom output remain unverified for ZCode root to check.
+exec
+/bin/zsh -lc "python3 - <<'PY'
+from pathlib import Path
+import json,re
+record={
+ 'status':'PARTIAL — delivered, uncompiled; not accepted',
+ 'compiler_run':False,
+ 'verification_owner':'ZCode root is the sole serial Lean checker.',
+ 'hash_method':'shasum -a 256, executed on both final Lean sources',
+ 'files':[
+  {'file':'Root50XActualSelectorDec4V11.lean','sha256':'23b21e0167cf2f307c122089f7511599dd420252f47f9aa13af1afcfb53ba967',
+   'changes':[
+    {'lines':[6,272],'diagnostic':'Versioned delivery requirement','change':'Namespace/end renamed to N8Review.Root50XActualSelectorDec4V11.'},
+    {'lines':[136,137,138],'diagnostic':'X10 113:49: linarith failure in X2_phase','change':'Expose h.2 as hupper : 9*g 2 < 9*g 3; normalize the phase goal and derive it with nlinarith only [hupper]. No additional premise.'},
+    {'lines':[150,151,152],'diagnostic':'X10 124:49: linarith failure in X5_phase','change':'Expose h.2 as hupper : 9*g 5 < 17*g 3; normalize the phase goal and derive it with nlinarith only [hupper]. No additional premise.'},
+    {'lines':[164,165,166],'diagnostic':'X10 135:49: linarith failure in Z_phase','change':'Expose h.2 as hupper : 9*g 6 < 49*g 3; normalize the phase goal and derive it with nlinarith only [hupper]. No additional premise.'}
+   ],
+   'statements':'All 3 definitions and 15 theorem statements unchanged from V10; no weakened conclusion or missing hypothesis identified for these diagnostics.',
+   'unverified':['Lean parsing/elaboration and tactic execution, especially normalized ratio_phase upper-bound goals.','Actual printed axiom dependencies and absence of inherited disallowed axioms require ZCode kernel checking.','No independent proof acceptance or integration.']},
+  {'file':'Root50BPhaseWindowsDec4V11.lean','sha256':'1c17dbb820a188e7cbdcc573d74f4fefcb350df8b453d9455c1bdb93aca8062d',
+   'changes':[
+    {'lines':[7,262],'diagnostic':'Versioned delivery requirement','change':'Namespace/end renamed to N8Review.Root50BPhaseWindowsDec4V11.'},
+    {'lines':[5,6],'diagnostic':'Scaling preservation requirement','change':'Make physical time t=R/8 explicit alongside R=8t.'},
+    {'lines':[172,173,174,175],'diagnostic':'BPhaseV10 136:49: multiplied strict inequality supplied to consumer','change':'Derive h12lt : g 1 < g 2 by cancelling the positive factor 9 using mul_lt_mul_left; supply h12lt after norm_num. B1 definition unchanged.'},
+    {'lines':[199,200,201,202,203],'diagnostic':'BPhaseV10 160:35: anonymous constructor used for an Or','change':'Name the B5b opening proof hopen and inject the conjunction with three Or.inr and an explicit Or.inl.'},
+    {'lines':[219,220,221,222,223],'diagnostic':'BPhaseV10 182:38: missing terminator before doc comment','change':'Name the B6c opening proof hopen and supply all six balanced Or.inr applications, closing B_phase_of_active before its axiom print and following doc comment.'}
+   ],
+   'statements':'All 7 band definitions and 10 theorem statements unchanged from V10. Seven B bands over readers 1,4,5,6 retained.',
+   'imports':['Root50BSelectorDec4V6'],
+   'dependency_scope':'Only accepted BSelectorV6 and its transitive dependencies; no X import.',
+   'unverified':['Lean parsing/elaboration, positivity cancellation API application, disjunction elaboration and all tactics require ZCode checking.','Actual printed axiom dependencies and absence of inherited disallowed axioms require ZCode kernel checking.','No independent proof acceptance or integration.']}
+ ],
+ 'static_checks':[
+  'Whitespace-normalized declaration signatures and definition headers compare equal to V10; bodies of all band definitions unchanged.',
+  'Balanced lexical parentheses, brackets, braces and anonymous-constructor delimiters in both final sources; this is not a Lean parser check.',
+  'No sorry, admit, native_decide or new axiom in either source.',
+  'Declaration and axiom-print names agree in declaration order: 18 in X11 and 17 in BPhaseV11.'
+ ],
+ 'preserved_scope':{
+  'time':'All opening coordinates R use physical time t=R/8.',
+  'X11':'Conditional on the named actual A→X branch, represented by hA : 7*g 4 < 9*g 3 in these retained fixed-domain statements. No proof of traversal from the start to A or X is added.',
+  'actual_maximum':'Existing actual step/IsMove evidence is retained; no selected move is inferred from an opening identity.',
+  'B_T_unreachable_tie':{
+   'feature':'Actual A→X guard with simultaneous X2 and X5 activity.',
+   'forcing':'g4 >= 6 and 7*g4 < 9*g3 force g3 > 14/3; X5 activity forces 9*g5 > 15*g3 > 70; g2 <= 4 gives 17*g2 <= 68. Positive denominators yield T=17/g5 < B=9/g2.',
+   'classification':'The nominal B/T equality and T-selected outcome with x2 active are unreachable on this branch, not new mechanisms or cases.'
+  },
+  'complement':['No whole-parent closure.','X11 remains conditional on the named actual A→X branch; no start-to-A/X visitation established.','History-refined leading-return corollaries, downstream x6/max/tie interactions and global/physical joins are not discharged.','Normalized results do not supply the physical arrangement, subject, d_min, image or time-rescaling joins.']
+ }
+}
+for entry in record['files']:
+ p=Path(entry['file']); lines=p.read_text().splitlines()
+ entry['axiom_prints']=[{'declaration':l.removeprefix('#print axioms '),'line':i} for i,l in enumerate(lines,1) if l.startswith('#print axioms ')]
+ entry['changes'].append({'lines':[x['line'] for x in entry['axiom_prints']], 'diagnostic':'Per-declaration axiom-print requirement','change':'Place an individual #print axioms directly after every declaration, including band definitions; no private helpers added.'})
+ # Derive exact namespace end line instead of relying on estimated offsets.
+ entry['changes'][0]['lines']=[i for i,l in enumerate(lines,1) if l.startswith(('namespace ','end '))]
+p=Path('Root50RepairDec4V11Record.json')
+with p.open('x') as f: json.dump(record,f,indent=2,ensure_ascii=False); f.write('\\n')
+json.loads(p.read_text())
+print('Repair record written and JSON parsed; source files unchanged.')
+PY" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_2026_12_04
+ succeeded in 0ms:
+Repair record written and JSON parsed; source files unchanged.
+
+exec
+/bin/zsh -lc 'shasum -a 256 Root50XActualSelectorDec4V11.lean Root50BPhaseWindowsDec4V11.lean Root50RepairDec4V11Record.json' in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_2026_12_04
+ succeeded in 0ms:
+23b21e0167cf2f307c122089f7511599dd420252f47f9aa13af1afcfb53ba967  Root50XActualSelectorDec4V11.lean
+1c17dbb820a188e7cbdcc573d74f4fefcb350df8b453d9455c1bdb93aca8062d  Root50BPhaseWindowsDec4V11.lean
+c99ca0a3a220037d45af6e4b1c767d20b6621b95f516e45cade4548c4edf19fc  Root50RepairDec4V11Record.json
+
+codex
+Delivered **PARTIAL, uncompiled** in the requested scratch directory:
+
+- `Root50XActualSelectorDec4V11.lean` — fixes all three phase-bound failures using named upper inequalities and `nlinarith only`.
+  SHA256: `23b21e0167cf2f307c122089f7511599dd420252f47f9aa13af1afcfb53ba967`
+- `Root50BPhaseWindowsDec4V11.lean` — cancels positive factor 9, adds the B5b `Or.inl`, and repairs the B6c terminator.
+  SHA256: `1c17dbb820a188e7cbdcc573d74f4fefcb350df8b453d9455c1bdb93aca8062d`
+- `Root50RepairDec4V11Record.json` — diagnostic mapping, line numbers, hashes, and scope.
+  SHA256: `c99ca0a3a220037d45af6e4b1c767d20b6621b95f516e45cade4548c4edf19fc`
+
+Statements are unchanged; every declaration has its own axiom print. Static checks passed. Lean elaboration and printed axioms remain unverified.
+
+No whole-parent closure is claimed. X11 remains conditional on the named actual A→X branch; its nominal B/T tie remains unreachable.
+tokens used
+71,570
+Delivered **PARTIAL, uncompiled** in the requested scratch directory:
+
+- `Root50XActualSelectorDec4V11.lean` — fixes all three phase-bound failures using named upper inequalities and `nlinarith only`.
+  SHA256: `23b21e0167cf2f307c122089f7511599dd420252f47f9aa13af1afcfb53ba967`
+- `Root50BPhaseWindowsDec4V11.lean` — cancels positive factor 9, adds the B5b `Or.inl`, and repairs the B6c terminator.
+  SHA256: `1c17dbb820a188e7cbdcc573d74f4fefcb350df8b453d9455c1bdb93aca8062d`
+- `Root50RepairDec4V11Record.json` — diagnostic mapping, line numbers, hashes, and scope.
+  SHA256: `c99ca0a3a220037d45af6e4b1c767d20b6621b95f516e45cade4548c4edf19fc`
+
+Statements are unchanged; every declaration has its own axiom print. Static checks passed. Lean elaboration and printed axioms remain unverified.
+
+No whole-parent closure is claimed. X11 remains conditional on the named actual A→X branch; its nominal B/T tie remains unreachable.

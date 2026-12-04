@@ -1,0 +1,5 @@
+Fresh/TwoMoverSubjectBand.lean:79:8: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Fresh.OneMover.subject_nextOpening_lt' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.subject_band_first' depends on axioms: [propext, choice, Quot.sound]

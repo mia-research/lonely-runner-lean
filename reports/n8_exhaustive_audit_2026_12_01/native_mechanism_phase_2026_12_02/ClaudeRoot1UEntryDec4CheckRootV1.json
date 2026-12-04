@@ -1,0 +1,7 @@
+{
+  "exit_code": 0,
+  "comparisons": 13,
+  "script_sha256": "0b60c13b4b3110ac19e49c14f7f716ad31d97be00a72b29b90f5ed138ba09d1f",
+  "log_sha256": "b7ff50bc9e0428236a0f121582db498cc1e298a4707b1f5b4cf144d1a1ebb01e",
+  "scope": "exact coefficient checks; no new vector/cascade run"
+}

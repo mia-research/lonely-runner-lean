@@ -1,0 +1,29 @@
+Fresh/Admissible.lean:47:4: warning: The namespace 'Admissible' is duplicated in the declaration 'Fresh.Admissible.Admissible'
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+Fresh/Admissible.lean:63:37: warning: unused variable `hinj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.Admissible.dmin_facts' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.Admissible.proved_isolation' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.Admissible.proved_or_admissible' depends on axioms: [propext, choice, Quot.sound]
+Fresh/Admissible.lean:206:26: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/Admissible.lean:206:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/Admissible.lean:206:26: warning: 'simp [hm2]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/Admissible.lean:206:41: warning: 'field_simp' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/Admissible.lean:220:44: warning: unused variable `hinj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.Admissible.Proved_smul' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.Admissible.Admissible_smul' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.Admissible.Proved_add' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.Admissible.admissible_iff_blocked' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.Admissible.admissible_exists' depends on axioms: [propext, choice, Quot.sound]

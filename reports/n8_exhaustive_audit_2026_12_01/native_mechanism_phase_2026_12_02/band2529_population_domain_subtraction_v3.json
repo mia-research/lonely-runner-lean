@@ -1,0 +1,51 @@
+{
+  "scope": "[PROVISIONAL: covering] Exact subtraction of the fixed saved resister closed boxes from original integer unit parents, keeping only uncovered open cells with a strictly sorted admissible interior. No new arrangements, cascade runs, certifier calls, or generated pieces.",
+  "status": "partial_parent_prefix",
+  "stop_reason": "residual_uncompressed_byte_cap",
+  "completed_parent_count": 12323,
+  "total_parent_count": 75897,
+  "first_unprocessed_parent_id": 12323,
+  "runtime_limit_seconds": 90,
+  "grid_cell_cap": 3000000,
+  "residual_uncompressed_byte_cap": 50000000,
+  "input_sha256_before": {
+    "experiments/n8/bandwin_2529_split_v1.py": "6b6c9aad82e269afe921a37862a38ef13e3b9627a2d2c5b37117be0874593160",
+    "experiments/n8/bandwin_2529_resisters_v1.json": "23cc06640db3726e1d96bfffe760596997cb196f986a7ac491eba72a973b9040",
+    "experiments/n8/bandwin_2529_split_leaves_v1.json": "45334049d25ccf70e56284c4484fa77e6faf7e36414a9d50836d8b92e36f1f0e",
+    "experiments/n8/bandwin_2529_pieces_v2.jsonl": "e95a455f9a0f69c5f496343935f4fd096c4fa95912092705471268d593399c52",
+    "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/band2529_population_intersection_index_v1.py": "ca66ea0c6c749e7fdaca2a30995c46835b4ef1d3195766bd83547e12204badb8",
+    "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/band2529_population_positive_intersections_v1.jsonl.gz": "4c276f4468bde9a71aed309099e3e4c7812aa733449eb7ea2466e86a0e3ad809",
+    "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/band2529_population_intersection_index_v1.json": "aa053132665af56919e77ca36e6c566937f93b5ca905fe7dfb7e5de06cb7312f",
+    "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/band2529_population_domain_subtraction_v3.py": "fb41ff938129616cbcfdceddc7a4a9aca0f154fdc19953e11cd874bcb275ed39"
+  },
+  "input_sha256_after": {
+    "experiments/n8/bandwin_2529_split_v1.py": "6b6c9aad82e269afe921a37862a38ef13e3b9627a2d2c5b37117be0874593160",
+    "experiments/n8/bandwin_2529_resisters_v1.json": "23cc06640db3726e1d96bfffe760596997cb196f986a7ac491eba72a973b9040",
+    "experiments/n8/bandwin_2529_split_leaves_v1.json": "45334049d25ccf70e56284c4484fa77e6faf7e36414a9d50836d8b92e36f1f0e",
+    "experiments/n8/bandwin_2529_pieces_v2.jsonl": "e95a455f9a0f69c5f496343935f4fd096c4fa95912092705471268d593399c52",
+    "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/band2529_population_intersection_index_v1.py": "ca66ea0c6c749e7fdaca2a30995c46835b4ef1d3195766bd83547e12204badb8",
+    "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/band2529_population_positive_intersections_v1.jsonl.gz": "4c276f4468bde9a71aed309099e3e4c7812aa733449eb7ea2466e86a0e3ad809",
+    "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/band2529_population_intersection_index_v1.json": "aa053132665af56919e77ca36e6c566937f93b5ca905fe7dfb7e5de06cb7312f",
+    "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/band2529_population_domain_subtraction_v3.py": "fb41ff938129616cbcfdceddc7a4a9aca0f154fdc19953e11cd874bcb275ed39"
+  },
+  "positive_relation_index_sha256": "4c276f4468bde9a71aed309099e3e4c7812aa733449eb7ea2466e86a0e3ad809",
+  "parent_status_counts": {
+    "closed_union_covers_sorted_parent": 851,
+    "omitted_admissible_open_region": 11472
+  },
+  "total_open_grid_cells_processed": 497108,
+  "uncovered_sorted_open_cells_retained": 312047,
+  "retained_residual_uncompressed_bytes": 50000267,
+  "retained_region_file": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/band2529_population_sorted_residual_cells_v3.jsonl.gz",
+  "retained_region_sha256": "7a67f975468c5e2cd695b5652d2c87756fd442f8cac0cb90317b99856e1841d5",
+  "per_parent_status_file": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/band2529_population_parent_status_v3.jsonl.gz",
+  "per_parent_status_sha256": "fa0178576ac273d31c2c79d781d7be11b6288c7e3369b1a89b999d38de26f5ac",
+  "coverage_argument": {
+    "cell_partition": "Every source box face is a grid cut, so each open grid cell is either wholly inside a closed source box or has interior disjoint from every source box.",
+    "strict_sorted_feasibility": "Necessary and sufficient: with absolute scaled lower endpoints a_i and upper endpoints b_i, including pinned coordinate 16, each prefix maximum max(16,a_1,...,a_i) is strictly less than b_i. Sufficiency uses x_i=prefixmax_i+i*epsilon for sufficiently small positive epsilon.",
+    "internal_grid_faces": "The finite union of internal denominator-16 grid hyperplanes has empty interior. For a strict sorted point x, interpolate toward y_i=k_i+i/7, which is strict and off every denominator-16 face. Each coordinate hits each cut at at most one interpolation parameter; choose parameters tending to zero outside that finite exceptional set. Thus strict sorted points off all cuts are dense in the strict sorted parent.",
+    "weak_sorted_faces": "For any weakly sorted point x in the parent, interpolate toward y_i=k_i+i/7. The interpolation is strictly ordered for every positive parameter and tends to x. Since the finite union of emitted closed boxes is closed, coverage of all covered open-cell strict interiors extends first across internal grid faces to all strict sorted points, then to ties and outer parent faces.",
+    "main_family": "Exact intersection index found zero main-piece positive-volume intersections with these parents; boundary-only contacts cannot cover an open grid cell."
+  },
+  "paid_cascade_annotation": "Parent id 0, tuple (2,2,3,5,7,25), has the independently proved Parent2529CascadeCompositionV1 cascade result even if its stored-piece union is incomplete. Geometric omission is not itself an isolation failure."
+}

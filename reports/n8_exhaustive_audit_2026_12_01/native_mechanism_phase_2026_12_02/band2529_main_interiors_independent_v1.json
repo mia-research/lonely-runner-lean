@@ -1,0 +1,7 @@
+{
+  "scope": "Independent integer unit-cell enumeration of main box interiors against fixed original roots; no cascade claim.",
+  "main_rows": 19534,
+  "candidate_unit_cells": 2538531,
+  "positive_root_intersections": 0,
+  "source_sha256": "e95a455f9a0f69c5f496343935f4fd096c4fa95912092705471268d593399c52"
+}

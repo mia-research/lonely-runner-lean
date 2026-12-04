@@ -1,0 +1,14 @@
+'N8Review.Parent2529CascadeV3.x4_opening_dominates_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Parent2529CascadeV3.x3_clear_after_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Parent2529CascadeV3.x3_clear_after_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Parent2529CascadeV3.parent_move_of_latest_candidate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Parent2529CascadeV3.parent_move_of_unique_blocker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Parent2529CascadeV3.parent_step_eq_of_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Parent2529CascadeV3.parent_step_eq_of_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Parent2529CascadeV3.reading_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Parent2529CascadeV3.reading_index_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Parent2529CascadeV3.inWay_of_scaled_zone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Parent2529CascadeV3.clear_of_scaled_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Parent2529CascadeV3.nextOpening_scaled_lap' depends on axioms: [propext, Classical.choice, Quot.sound]

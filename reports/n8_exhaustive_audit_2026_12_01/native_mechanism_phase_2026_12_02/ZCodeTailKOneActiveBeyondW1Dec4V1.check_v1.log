@@ -1,0 +1,24 @@
+'N8Review.ZCodeTailKOneActiveBeyondW1Dec4V1.one_clear_of_closed_first_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveBeyondW1Dec4V1.anchor_one_inWay_and_nextOpening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveBeyondW1Dec4V1.anchor_one_excludes_fast_selector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveBeyondW1Dec4V1.resolve_four_clear_beyond_w1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveBeyondW1Dec4V1.beyond_w1_c_then_b_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveBeyondW1Dec4V1.leaf_A1_resolves_beyond_w1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveBeyondW1Dec4V1.leaf_A2_resolves_beyond_w1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveBeyondW1Dec4V1.leaf_A3_resolves_beyond_w1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

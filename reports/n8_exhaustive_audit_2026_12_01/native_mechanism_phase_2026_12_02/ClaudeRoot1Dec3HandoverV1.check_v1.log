@@ -1,0 +1,66 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1Dec3HandoverV1.lean:103:15: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1Dec3HandoverV1.lean:147:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1Dec3HandoverV1.lean:265:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1Dec3HandoverV1.lean:321:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1Dec3HandoverV1.lean:458:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1Dec3HandoverV1.lean:518:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'N8Review.ClaudeRoot1Dec3Handover.r1_seq_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_fixes_after_five_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_start_clear_except' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_start_move_to_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_start_step_to_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_start_step_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_E_clear_except' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_E_x4_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_E_top_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_E_x4_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_E_top_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_E_top_zone_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_E_move_to_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_E_move_to_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_E_step_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_F_clear_except' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_F_x4_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_F_x4_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_F_move_to_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_F_step_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_A_clear_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_A_x3_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_x3_clear_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_A_x3_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_A_top_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_A_top_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_A_top_zone_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_A_move_to_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_A_move_to_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_A_step_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_G_clear_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_G_x3_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_G_x3_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_G_move_to_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_G_step_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_X_clear_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_X_x5_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_X_x6_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_X_step_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.r1_A_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.root1_cascade_fixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.guards_not_reachesX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.root1_complement_cascade_fixes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.boxE_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.boxAX_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1Dec3Handover.boxAGX_facts' depends on axioms: [propext, Classical.choice, Quot.sound]

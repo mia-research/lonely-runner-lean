@@ -1,0 +1,34 @@
+{
+  "record": "ClaudeTailFreshYLowDec4RecordV1",
+  "task": "RW1-FRESH-Y-LOW",
+  "item": 1,
+  "date": "2026-12-04",
+  "report": "ClaudeTailFreshYLowDec4ReportV1.md",
+  "grade": "DRAFT (not compiled, not accepted); PARTIAL — low face not closed",
+  "status": "FINAL (frozen; later edits as new versions)",
+  "word": "K -f-> L -c-> M (c own opening) -b-> N (b own opening) -y-> P; y clear at M, active and selected at N; 3y <= b",
+  "entry_strip": "n-1/8 < yN < n-1/24; yP = n+1/8; 1/6 < y(P-N) < 1/4; b(P-N) > 1/2",
+  "local_bounds_derived": ["f>15/7", "c>45/7", "K<151/228", "L-K<7/60", "M-L<7/180", "N-M<1/76", "N<1421/1710", "P<1421/1710+1/4 (whole face)", "P<595/684 and Q<151/171 (c<=y)"],
+  "recapture_thresholds": {"b": "3y<b", "c": "8y<3c", "f": "53y<21f", "x": "77y<45x", "anchor": "301y<1710"},
+  "resolved": [
+    "whole low face: state at P (strip, b phase classification, anchor rule, lonely or actual r != y)",
+    "b selected at P: y retained, y(Q-P)<1/12, b and y clear at Q",
+    "3c<=8y: c,f,x,y clear at P",
+    "c<=y: P and b-selected Q fully classified (lonely / outsider / anchor only if 7/8<Q)"
+  ],
+  "not_understood": [
+    "slow sub-face 8y<3c: recapture of c (and possibly f, x) during y's step; different mechanism",
+    "3c<=8y<8c: continuation at a b-selected Q (c total can exceed 3/4)",
+    "anchor-selected continuation beyond 7/8; outsider continuations"
+  ],
+  "modules": [
+    {"file": "ClaudeTailFreshYLowDec4CoreV1.lean", "namespace": "N8Review.ClaudeTailFreshYLowDec4CoreV1",
+     "imports": ["TailKFreshReaderRollingDec3V8"],
+     "declarations": ["opening_gap (private)", "own_phase (private)", "ratio_travel (private)", "ratio_travel_le (private)", "gap_time (private)", "clear_after_phase (private)", "recapture_window (private)", "threshold_reader (private)", "one_clear_le (private)", "step_or_lonely (private)", "entry_shape (private)", "chain_bounds (private)", "fresh_low_P_state", "fresh_y_recapture_thresholds", "fresh_y_wide_P", "low_b_step_retains_y", "retained_by_selector", "low_mid_Q (private)", "fresh_low_mid_facet"]},
+    {"file": "ClaudeTailFreshYLowDec4JoinV1.lean", "namespace": "N8Review.ClaudeTailFreshYLowDec4JoinV1",
+     "imports": ["ClaudeTailFreshYLowDec4CoreV1", "ClaudeTailKFReturnDec4JoinV2", "TailReturningBRollingDec3EntryV5", "TailFreshAtEGapRatioDec3V3", "TailKFreshReaderRollingDec3V4"],
+     "declarations": ["actual_prefix_fresh_low_state_join", "actual_prefix_fresh_low_mid_join"]}
+  ],
+  "tail_state": "NoFirstClear only as a chosen conditional hypothesis of the joins; removes lonely only strictly inside (1/8,7/8)",
+  "owed": ["root serial compile CoreV1 then JoinV1", "independent maths/frame review"]
+}

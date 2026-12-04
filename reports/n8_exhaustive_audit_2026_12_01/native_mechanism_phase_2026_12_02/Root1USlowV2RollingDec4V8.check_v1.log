@@ -1,0 +1,27 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowV2RollingDec4V8.lean:19:4: error(lean.unknownIdentifier): Unknown identifier `Fresh.Cascade.IsMove`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowV2RollingDec4V8.lean:22:6: error(lean.unknownIdentifier): Unknown identifier `Fresh.Cascade.IsMove`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowV2RollingDec4V8.lean:27:27: error: Application type mismatch: The argument
+  h1clearU
+has type
+  65 * g 1 ≤ 7 * g 6
+but is expected to have type
+  7 * g 6 < 65 * g 2
+in the application
+  Root1USlowV2RollingDec4V5.V2_actual_fixed_or_x1_move hp hR hEntry h2Y h8 hE h1clearU
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowV2RollingDec4V8.lean:23:32: error: unsolved goals
+g : Fin 7 → ℝ
+hp : Root1EndpointSlowTransfer.Root1Domain g
+hR : ClaudeRoot1Dec3Handover.ReachesX g
+hEntry : ClaudeRoot1NextAssemblyV2.YEntry g
+h2Y : 17 * g 2 ≤ 7 * g 5
+h8 : 63 * g 5 < 17 * g 6
+hE : 7 * g 5 < 9 * g 4
+h1clearU : 65 * g 1 ≤ 7 * g 6
+hslow2 : 7 * g 6 < 65 * g 2
+h4U : 65 * g 4 ≤ 15 * g 6
+hU : Fresh.IsMove (Parent2529CascadeV3.readings g) (65 / g 6 / 8) (9 / g 2 / 8)
+⊢ sorry ∧ (Fresh.Cascade.step (Parent2529CascadeV3.readings g) (9 / g 2 / 8) = 9 / g 2 / 8 ∨ sorry)
+'N8Review.Root1USlowV2RollingDec4V8.U_V2_then_fixed_or_x1' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

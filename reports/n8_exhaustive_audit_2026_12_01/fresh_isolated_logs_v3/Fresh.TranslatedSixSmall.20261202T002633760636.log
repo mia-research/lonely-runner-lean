@@ -1,0 +1,6 @@
+Fresh/TranslatedSixSmall.lean:44:48: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Fresh.TranslatedSix.smallTime_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TranslatedSix.translated_six_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TranslatedSix.translatedSixSmall_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]

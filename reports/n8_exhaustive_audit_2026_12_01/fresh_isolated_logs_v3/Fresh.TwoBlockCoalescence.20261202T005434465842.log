@@ -1,0 +1,7 @@
+'Fresh.TwoBlockCoalescence.twoBlock_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TwoBlockCoalescence.twoBlock_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TwoBlockCoalescence.uniformFour_iff_separated_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TwoBlockCoalescence.separated_two_imp_twoSixNine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TwoBlockCoalescence.separated_three_imp_fullThreeFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TwoBlockCoalescence.fullThreeFive_imp_middleFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TwoBlockCoalescence.uniformFour_imp_mixedLower' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+{
+  "scope": "[PROVISIONAL: covering] Independent active-box-mask decision for each fixed sorted parent; no cascade or isolation claim.",
+  "parents_verified": 75897,
+  "classification": {
+    "omitted_sorted_parent": 69136,
+    "covered_sorted_parent": 6761
+  },
+  "subtraction_summary_sha256": "467ef397a5fc81d737b44e9e891c1008c386ab8aa2928e2c6b0bf279ea586e92",
+  "source_sha256": "d1c4b9a352110f9c49925f4533de0d614f99c3c08a5e2e6d8be0e05968875dc9"
+}

@@ -1,0 +1,70 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 12.762865500000771,
+  "source_sha256": "1bf7bc8467a1e6c17342e91672f8390ed17d3162e658d785ee3478de8d758748",
+  "output_sha256": "7d1a36fad8670374499138c4c33e582108df282236d72f0ed429b6f4f2b6c4da",
+  "log_sha256": "505db8ad65e5c0dd034559a52b8d8a9f725ba98038a28c4937a4303f44e97ad2",
+  "axiom_rows": [
+    [
+      "N8Review.ZCodeTailKOneActiveBeyondW1Dec4V1.one_clear_of_closed_first_window",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "N8Review.ZCodeTailKOneActiveBeyondW1Dec4V1.anchor_one_inWay_and_nextOpening",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "N8Review.ZCodeTailKOneActiveBeyondW1Dec4V1.anchor_one_excludes_fast_selector",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "N8Review.ZCodeTailKOneActiveBeyondW1Dec4V1.resolve_four_clear_beyond_w1",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "N8Review.ZCodeTailKOneActiveBeyondW1Dec4V1.beyond_w1_c_then_b_step",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "N8Review.ZCodeTailKOneActiveBeyondW1Dec4V1.leaf_A1_resolves_beyond_w1",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "N8Review.ZCodeTailKOneActiveBeyondW1Dec4V1.leaf_A2_resolves_beyond_w1",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "N8Review.ZCodeTailKOneActiveBeyondW1Dec4V1.leaf_A3_resolves_beyond_w1",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ]
+  ],
+  "canonical_dependencies": {
+    "Fresh.Cascade": {
+      "source_sha256": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+      "output_sha256": "465b6a9f2bfe3afee9aaa999eec51357b3c279b8b43eeea0daf6419640100435"
+    },
+    "Fresh.Framework": {
+      "source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "output_sha256": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf"
+    },
+    "Fresh.Localisation": {
+      "source_sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "output_sha256": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0"
+    }
+  },
+  "report_dependencies": {
+    "ZCodeTailKOneActiveDec4CoreV2": {
+      "source_sha256": "f7f969d4e471eddeb46fd5a0aacb66a6183fe4eb57d86d6349a48e98084c58ef",
+      "output_sha256": "76cd1df2963ffee1752842d0a79c1978ee07f57362bc582134c3a002a19640d8",
+      "record_sha256": "6099070ac6c39d069dabeca2a0c0955e12d700235d38b9831c2a010d7d1f2873"
+    },
+    "ComparableTailFirstMovesV1": {
+      "source_sha256": "d2c6be5199109469ce285d7f77a6ea2a0eede64e2663a5172b8758fc400c7293",
+      "output_sha256": "4c066bda5d64e34ad6d9f5d89673affb2cfb2de05b7625aa71e344e498bd86c7",
+      "record_sha256": "cca900d480be70982afedd46bd6d2ef371a9bb16df45a7e7e6b1f1254a601cff"
+    }
+  },
+  "compiler_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+  "canonical_manifest_unchanged": true,
+  "trust_boundary": "Checked local sources/output hashes; external pinned package/toolchain artifacts trusted."
+}

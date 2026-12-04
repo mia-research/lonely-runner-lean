@@ -1,0 +1,23 @@
+{
+  "files_by_surface": {
+    "fresh": 21755,
+    "nested_fresh": 56,
+    "original": 1438
+  },
+  "source_bytes": 3175891895,
+  "declarations_lexically_indexed": 6449055,
+  "flags": {
+    "native_decide": 5,
+    "sorry": 2
+  },
+  "files_without_olean": 2836,
+  "sources_newer_than_existing_olean": 588,
+  "files_changed_during_read": 0,
+  "owed_comments": 16730,
+  "source_set_drift": {
+    "added_since_start": [],
+    "removed_since_start": []
+  },
+  "seconds": 282.82,
+  "status": "static_scan_complete_not_proof_audit_complete"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKOneActiveDec4CoreV1.lean",
+    "sha256": "fe5bbaed092da3c3644a1108f608d20ee4bd42d40ecb8c1b241a6e9c85e84cb6"
+  },
+  {
+    "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKOneActiveDec4CasesV1.lean",
+    "sha256": "1bf5293e8e43537debb92179162a9b47553175676decc486ad9aa10ef301982a"
+  },
+  {
+    "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKOneActiveDec4JoinV1.lean",
+    "sha256": "dc6cbec4874f026ed023d8c98922f308248ae9345ea55362b7dad72737da5462"
+  },
+  {
+    "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKOneActiveDec4ReportV1.md",
+    "sha256": "a34aebdef1bd832bf6481d244bfd24b74c78201d6503a9c736f66f7e51532d5f"
+  },
+  {
+    "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKOneActiveDec4CheckpointV1.txt",
+    "sha256": "d3c6aad166338a502122d42dbb139a8da501010405c77a7a99fe93acab0c7b53"
+  }
+]

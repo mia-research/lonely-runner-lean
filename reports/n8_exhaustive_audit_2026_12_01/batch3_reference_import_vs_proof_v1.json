@@ -1,0 +1,25 @@
+{
+  "scope": "REFERENCE proof closures of12 roots, not current-source replay or all declarations",
+  "local_reference_modules_reached": [
+    "Fresh.BandNoCarve",
+    "Fresh.CarveExclusionCerts",
+    "Fresh.Cascade",
+    "Fresh.CascadeLanding",
+    "Fresh.FilterAssembly",
+    "Fresh.FilterSkeleton",
+    "Fresh.Framework",
+    "Fresh.FrontierFamilyCap",
+    "Fresh.KTaxonomy",
+    "Fresh.TailCoverComposition",
+    "Fresh.TailStrip49Cert",
+    "Fresh.TailStrip49CertCode",
+    "Fresh.TailStrip49Compute",
+    "Fresh.TailStrip49Cover",
+    "Fresh.TailWidthCert",
+    "Fresh.TailWidthCertCode"
+  ],
+  "reached_Nv_modules": [],
+  "reached_catalogue_roots": [],
+  "selected_roots": 12,
+  "local_reference_declarations": 264
+}

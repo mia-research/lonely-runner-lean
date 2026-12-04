@@ -1,0 +1,150 @@
+Fresh/Nv_OrderSevenLemmasN.lean:31:32: warning: unused variable `j`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenLemmasN.lean:315:40: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  simp only [̵F̵i̵n̵.̵v̵a̵l̵_̵m̵k̵,̵ ̵N̵a̵t̵.̵c̵a̵s̵t̵_̵o̵n̵e̵,̵[̲N̲a̲t̲.̲c̲a̲s̲t̲_̲o̲n̲e̲,̲ Int.cast_neg, sub_neg_eq_add, hcu]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenLemmasN.lean:321:65: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  simp only [̵F̵i̵n̵.̵v̵a̵l̵_̵m̵k̵,̵ ̵N̵a̵t̵.̵c̵a̵s̵t̵_̵z̵e̵r̵o̵,̵[̲N̲a̲t̲.̲c̲a̲s̲t̲_̲z̲e̲r̲o̲,̲ add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenLemmasN.lean:323:65: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  simp only [F̵i̵n̵.̵v̵a̵l̵_̵m̵k̵,̵ ̵Nat.cast_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenLemmasN.lean:325:40: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  simp only [F̵i̵n̵.̵v̵a̵l̵_̵m̵k̵,̵ ̵Nat.cast_zero, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenLemmasN.lean:357:40: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  simp only [̵F̵i̵n̵.̵v̵a̵l̵_̵m̵k̵,̵ ̵N̵a̵t̵.̵c̵a̵s̵t̵_̵o̵n̵e̵,̵[̲N̲a̲t̲.̲c̲a̲s̲t̲_̲o̲n̲e̲,̲ Int.cast_neg, sub_neg_eq_add, hcu]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenLemmasN.lean:369:23: warning: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  simp [or_c̵o̵m̵m̵,̵ ̵o̵r̵_̵left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenLemmasN.lean:379:63: warning: This simp argument is unused:
+  Fin.val
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵i̵n̵.̵v̵a̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenLemmasN.lean:380:63: warning: This simp argument is unused:
+  Fin.val
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵i̵n̵.̵v̵a̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenLemmasN.lean:381:56: warning: This simp argument is unused:
+  Fin.val
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵i̵n̵.̵v̵a̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenLemmasN.lean:382:39: warning: This simp argument is unused:
+  Fin.val
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵i̵n̵.̵v̵a̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenLemmasN.lean:393:56: warning: This simp argument is unused:
+  Fin.val
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵i̵n̵.̵v̵a̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenLemmasN.lean:396:63: warning: This simp argument is unused:
+  Fin.val
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵i̵n̵.̵v̵a̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenLemmasN.lean:397:63: warning: This simp argument is unused:
+  Fin.val
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵i̵n̵.̵v̵a̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenLemmasN.lean:398:39: warning: This simp argument is unused:
+  Fin.val
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵i̵n̵.̵v̵a̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenLemmasN.lean:411:56: warning: This simp argument is unused:
+  Fin.val
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵i̵n̵.̵v̵a̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenLemmasN.lean:412:39: warning: This simp argument is unused:
+  Fin.val
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵i̵n̵.̵v̵a̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenLemmasN.lean:421:58: warning: This simp argument is unused:
+  Fin.val
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵i̵n̵.̵v̵a̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenLemmasN.lean:424:41: warning: This simp argument is unused:
+  Fin.val
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵i̵n̵.̵v̵a̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenLemmasN.lean:431:59: warning: This simp argument is unused:
+  Fin.val
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵i̵n̵.̵v̵a̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenLemmasN.lean:432:59: warning: This simp argument is unused:
+  Fin.val
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵i̵n̵.̵v̵a̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenLemmasN.lean:433:41: warning: This simp argument is unused:
+  Fin.val
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵i̵n̵.̵v̵a̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

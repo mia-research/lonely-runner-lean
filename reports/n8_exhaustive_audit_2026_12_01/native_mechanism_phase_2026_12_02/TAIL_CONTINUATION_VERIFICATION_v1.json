@@ -1,0 +1,54 @@
+{
+  "status": "accepted native tail application; not whole-tail isolation",
+  "modules": {
+    "TailThirdHandoverV2": {
+      "source_sha256": "11381f148dde5ad936d970ff148219e7ec03e8289562fc1b0ebe6544aa0cab2e",
+      "output_sha256": "4407e655cc4e215d0f0d9275cbbd2fb2289448e5039c775e98fbccb5c0d10bb1",
+      "acceptance_sha256": "a859f9106204589b18ebf21975e21c8f3e0d295e5669a72e78dc647f0bd19818",
+      "printed_footprints": 6,
+      "axioms": "standard three only"
+    },
+    "TailPairReturnResolutionV4": {
+      "source_sha256": "b8cefb493ee9f14ec564033e9d0b1abc149194ba915ebd31a4ba643b24fc073a",
+      "output_sha256": "40dd365205d9421c12b0671bdf2a995d66ab48d74bb3feae82e5ece3fbbd547c",
+      "acceptance_sha256": "fbabceb311b41db010aff2807bc4deca9ba0cc72623baeaa21c8c79c3f7ed3ed",
+      "printed_footprints": 2,
+      "axioms": "standard three only"
+    },
+    "IntegratedNativeResultsV2": {
+      "source_sha256": "823ead9994ba80eabebe91b5e711795bc63764490ce73c8fe5ba583d7d0bcd3d",
+      "output_sha256": "f00b7a4390a098825f4aa9b120c6322277ad2bccc4e6aa742634d9571a0d3b59",
+      "acceptance_sha256": "ed34cd2c01aa6732f0ddda3eed1fdd5b16d97d7e08dc16afde5500fe63db2857",
+      "printed_footprints": 3,
+      "axioms": "standard three only"
+    }
+  },
+  "new_public_application_theorems": 3,
+  "new_helper_and_application_footprints": 8,
+  "no_physical_lift_needed_for_new_finite_set_theorems": true,
+  "premises": "g0=1,Monotone g,negation of exact saved clear-point shape; no core-clear or near-kernel premise",
+  "mechanism": "Actual third setter is outside{b,c}, or actual b-return clears{b,c,1} and forces outside{b,c,1} at the next actual maximum.",
+  "late_fresh_signature": "First-setter repeat requires3c<b and integerK withK+19/24<cT\u2264K+7/8; initiallycapturedc forces3b<c andbclearatC.",
+  "unresolved": "NOT UNDERSTOOD: forcing/profile applicability of the genuinely new reader together with remaining outsiders; no final isolation implied.",
+  "source_face_report_sha256": "24262adb9ae95cfe5390430c46b3d5c1f7d4d89b4fa3f993eb0699b6e1b2d596",
+  "source_face_report_inputs": {
+    "Fresh/NativeTwoSetterPacket.lean": "343ded2546f6b5bdb4a879bd23400e7d4bf765f75e80584ce73195d5ecb72c8b",
+    "Fresh/NativeReturnSurvivors.lean": "b0a6495c6f1b5b450179dd98c7f51e3bf52a3ec5453f57fd85d8aa6c6ad9e14e",
+    "Fresh/NativeCanonicalReturn.lean": "21a8be766c68e0ed243ebcdd71a50925eff2146aada68857b75a2e3e60c65cb8",
+    "Fresh/FastestCaptureRetention.lean": "65e4c11dfed75927cc674604903e3555d4d979e5dca560cb6726e453ff0e7dc4",
+    "Fresh/NativeCohortReturns.lean": "2ef1db926b1c886742f93e455045cf9edeba9f82d3e2fbb6b8899a087ddff320",
+    "Fresh/NativeCohortOutsiderRelay.lean": "a38668667fe67c31ac9206daf032afb39d91509a2909a4ee1815d28d1d31ea07",
+    "TailThirdHandoverV2.lean": "11381f148dde5ad936d970ff148219e7ec03e8289562fc1b0ebe6544aa0cab2e",
+    "ComparableTailFirstMovesV1.lean": "d2c6be5199109469ce285d7f77a6ea2a0eede64e2663a5172b8758fc400c7293",
+    "ComparableTailApplicationV1.lean": "baca2e3e5b44d586b5033a98cdd67829614693ce59482bc87b8b68e06104762e"
+  },
+  "canonical_audit_manifest_unchanged_since_integration": true,
+  "failed_drafts_excluded": [
+    "TailThirdHandoverV1",
+    "TailPairReturnResolutionV1",
+    "TailPairReturnResolutionV2",
+    "TailPairReturnResolutionV3"
+  ],
+  "trust_boundary": "Accepted local source/output/import hashes checked; pinned external compiler/mathlib trusted per check records.",
+  "source_sha256": "9e220e7e1358b4af49a1ed0bfe26ba3cae17c05848079dd502fdee657b8a8548"
+}

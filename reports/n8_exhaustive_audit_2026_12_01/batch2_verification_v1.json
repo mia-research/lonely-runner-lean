@@ -1,0 +1,26 @@
+{
+  "status": "batch2_complete_full_audit_open",
+  "recorded_at_utc": "2026-12-01T08:14:33.565442+00:00",
+  "cumulative_clean_modules": 38,
+  "batch2_targets_all_passed": true,
+  "source_domain_rows": 30088,
+  "structural_generated_sources": 9595,
+  "structural_issues": [],
+  "exported_local_declarations": 492,
+  "selected_roots": 12,
+  "missing_local_rows": [],
+  "unexpected_selected_axioms": [],
+  "fresh_printed_footprints": 114,
+  "unexpected_printed_axioms": [],
+  "current_replay_status_counts": [
+    [
+      "checked",
+      38
+    ],
+    [
+      "queued",
+      23211
+    ]
+  ],
+  "not_done": "Full-corpus replay, remaining generator/assembly audit, cap51 generation, family-level window2529 repair/validation."
+}

@@ -1,0 +1,9 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV4.lean:68:4: error(lean.unknownIdentifier): Unknown identifier `normalized_tail_forced_two_handovers`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV4.lean:67:9: error: Tactic `rcases` failed: `x✝ : ?m.453` is not an inductive datatype
+'_private.TailFreshSlowReturnContinuationV4.0.N8Review.TailFreshSlowReturnContinuationV4.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFreshSlowReturnContinuationV4.slow_c_return_forces_small_actual_next' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,38 @@
+{
+  "rules": [1, 7, 8, 9, 13, 15, 16, 18, 22],
+  "author": "Claude subagent session, 2026-12-03, delegated by Codex root",
+  "status": "DRAFT; uncompiled; no acceptance claimed; root owns compiler",
+  "report": "ClaudeRoot1Dec3ReportV2.md (supersedes ClaudeRoot1Dec3ReportV1.md wording only; v1 preserved)",
+  "lean_drafts": {
+    "ClaudeRoot1Dec3HandoverV1.lean": {
+      "imports": ["Root1EndpointSlowTransferV4"],
+      "theorems_with_print_axioms": 46,
+      "main": "N8Review.ClaudeRoot1Dec3Handover.root1_cascade_fixes : Root1Domain g -> (ReachesX g -> XClear g) -> CascadeFixes (readings g) (1/8)",
+      "uses_exists_fixed_of_lonely": false,
+      "uses_sorry": false
+    },
+    "ClaudeRoot1Dec3ResidualStepV1.lean": {
+      "imports": ["ClaudeRoot1Dec3HandoverV1"],
+      "theorems_with_print_axioms": 4,
+      "main": "boxXY_facts / boxXY_cascade_fixes: word S-E-F-A-X-Y fixed at Y=17/g5 on open box BoxXY",
+      "uses_exists_fixed_of_lonely": false,
+      "uses_sorry": false
+    }
+  },
+  "mechanism": {
+    "feature": "g3 in [4,5]; x3 reading at A (9/g4) or G (41/g6) in (7,9), i.e. within 1/8 of lap 1; parent h36 = 9*max(g3)<=7*g4 is the parent's own x3 guard",
+    "forcing": "x3 next opening 9/g3 (lap-1 exit); dominates x6's 41/g6 at A since 41*g3<=205<225<=9*g6; unique blocker at G; at X x0..x4 clear on all Root1, x5/x6 clear iff XClear",
+    "same_or_different": "same: first-lap exit of the latest-opening blocked reader, setter ladder x5 (E) -> x4 (A) -> x3 (X); residual rung x5 lap 2 (Y=17/g5) on BoxXY"
+  },
+  "boxes_in_guard_complement": ["BoxE (S-E)", "BoxAX (S-E-A-X)", "BoxAGX (S-E-A-G-X)"],
+  "residual_box": "BoxXY (in ReachesX and not XClear)",
+  "unproved_remainder": "ReachesX and not XClear outside BoxXY: first move from X derived (max of 17/g5, 49/g6, 57/g6), landing NOT UNDERSTOOD; other parent-1 cells and roots untouched",
+  "gates": {
+    "rules_auditor_on_ReportV1": "ran; 4 rule-18 findings (ungraded proved/proves); corrected in ReportV2",
+    "rules_auditor_on_ReportV2": "not run",
+    "independent_read_only_lean_review": "ran; CLEAN; risks noted: projection/unification through defs XClear/AReached (low), import target setup for the residual file",
+    "box_check_script": "OWED root run (no shell here); independent exact hand recomputation reports 105/105 pass",
+    "compile_and_axioms": "OWED root"
+  },
+  "restrictions_honoured": "no compiler/Lean session, no cascade/sweep/population, no edits to existing files, no commits, no CURRENT_STATE changes"
+}

@@ -1,0 +1,13 @@
+Fresh/TranslatedSixAll.lean:18:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/TranslatedSixAll.lean:18:50: warning: 'nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.TranslatedSix.small_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TranslatedSix.small_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TranslatedSix.small_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TranslatedSix.small_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TranslatedSix.small_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TranslatedSix.translated_six_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TranslatedSix.translatedSix_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]

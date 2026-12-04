@@ -1,0 +1,686 @@
+[
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.APNeighbourhood",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/APNeighbourhood.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.APNeighbourhood",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/APNeighbourhood.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.AcrossN",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/AcrossN.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.AcrossN",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/AcrossN.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.ArrangementTypesOct26FullAuditV33",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ArrangementTypesOct26FullAuditV33.lean"
+    },
+    {
+      "surface": "fresh",
+      "module": "Fresh.ArrangementTypesOct26FullAuditV34",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ArrangementTypesOct26FullAuditV34.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.BlockLanding",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BlockLanding.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.BlockLanding",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/BlockLanding.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.BlockLanding2",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BlockLanding2.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.BlockLanding2",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/BlockLanding2.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.Boundaries",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Boundaries.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.Boundaries",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Boundaries.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.Carving",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Carving.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.Carving",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Carving.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.CarvingLineage",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/CarvingLineage.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.CarvingLineage",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/CarvingLineage.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.Cascade",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Cascade.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.Cascade",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Cascade.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.ChainCell",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ChainCell.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.ChainCell",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/ChainCell.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.ChainLaws",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ChainLaws.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.ChainLaws",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/ChainLaws.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.Cycle",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Cycle.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.Cycle",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Cycle.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.CycleReturn",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/CycleReturn.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.CycleReturn",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/CycleReturn.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.DMax",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/DMax.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.DMax",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/DMax.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.Dilation",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Dilation.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.Dilation",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Dilation.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.DispCell",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/DispCell.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.DispCell",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/DispCell.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.DisplacedLanding",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/DisplacedLanding.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.DisplacedLanding",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/DisplacedLanding.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.Doors",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Doors.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.Doors",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Doors.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.FiveHigh",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FiveHigh.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.FiveHigh",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/FiveHigh.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.FiveLow",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FiveLow.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.FiveLow",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/FiveLow.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.FiveReach",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FiveReach.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.FiveReach",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/FiveReach.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.FourDistinct",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FourDistinct.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.FourDistinct",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/FourDistinct.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.Framework",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Framework.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.Framework",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Framework.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.Gate",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Gate.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.Gate",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Gate.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.Grid",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Grid.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.Grid",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Grid.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.GridPairLaw",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/GridPairLaw.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.GridPairLaw",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/GridPairLaw.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.GridToGrid",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/GridToGrid.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.GridToGrid",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/GridToGrid.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.Ladder",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Ladder.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.Ladder",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Ladder.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.Ladder5",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Ladder5.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.Ladder5",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Ladder5.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.LadderScale",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/LadderScale.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.LadderScale",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/LadderScale.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.LandingExceptions",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/LandingExceptions.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.LandingExceptions",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/LandingExceptions.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.LawOfPosition",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/LawOfPosition.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.LawOfPosition",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/LawOfPosition.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.Localisation",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Localisation.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.Localisation",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Localisation.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.LonelyCells",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/LonelyCells.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.LonelyCells",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/LonelyCells.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.NormalForm",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/NormalForm.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.NormalForm",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/NormalForm.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.Octagon",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Octagon.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.Octagon",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Octagon.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.OneMultiple",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/OneMultiple.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.OneMultiple",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/OneMultiple.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.PairLaw",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PairLaw.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.PairLaw",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/PairLaw.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.PathClassify",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.PathClassify",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/PathClassify.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.PathForm",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathForm.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.PathForm",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/PathForm.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.PathLaws",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathLaws.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.PathLaws",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/PathLaws.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.Protection",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Protection.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.Protection",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Protection.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.QuotientReduction",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/QuotientReduction.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.QuotientReduction",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/QuotientReduction.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.RealCase",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/RealCase.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.RealCase",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/RealCase.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.ScaleHierarchy",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ScaleHierarchy.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.ScaleHierarchy",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/ScaleHierarchy.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.SecondStage",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SecondStage.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.SecondStage",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/SecondStage.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.SevenEight",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SevenEight.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.SevenEight",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/SevenEight.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.SixDisparities",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SixDisparities.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.SixDisparities",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/SixDisparities.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.SmallDmin",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SmallDmin.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.SmallDmin",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/SmallDmin.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.StrongGateStudy",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/StrongGateStudy.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.StrongGateStudy",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/StrongGateStudy.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.TimeBudget",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TimeBudget.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.TimeBudget",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/TimeBudget.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.TouchTheory",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TouchTheory.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.TouchTheory",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/TouchTheory.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.TwoScale",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TwoScale.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.TwoScale",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/TwoScale.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.Types",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Types.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.Types",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Types.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.Where",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.Where",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Where.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.WhereProofs",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.WhereProofs",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/WhereProofs.lean"
+    }
+  ],
+  [
+    {
+      "surface": "fresh",
+      "module": "Fresh.ZeroMargin",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ZeroMargin.lean"
+    },
+    {
+      "surface": "nested_fresh",
+      "module": "Fresh.ZeroMargin",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/ZeroMargin.lean"
+    }
+  ]
+]

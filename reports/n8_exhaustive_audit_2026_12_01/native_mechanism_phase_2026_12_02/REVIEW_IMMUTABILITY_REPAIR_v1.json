@@ -1,0 +1,12 @@
+{
+  "at_utc": "2026-12-03T22:40:36.332321+00:00",
+  "incident": "Reviewer overwrote a frozen A-fast review with a whole-parent review.",
+  "original_path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteReviewV1.md",
+  "frozen_sha256": "312d0afa3030954c385ba61010ad0d7c87f02f775373ccf40705ebe34063e2b6",
+  "observed_changed_sha256": "3c33ac6491fb5783cae3087547f95104de7867f31c00a5a95f4a3e7298cdc4d5",
+  "preserved_changed_text": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteReviewV2.md",
+  "restored_exact_original": true,
+  "recovery_evidence": "Original complete tool-observed text; candidate SHA exactly matches the earlier acceptance verifier.",
+  "proof_sources_changed": false,
+  "followup": "All new reviews must use new versioned paths; separate Root2WholeParentReviewV1.md retained."
+}

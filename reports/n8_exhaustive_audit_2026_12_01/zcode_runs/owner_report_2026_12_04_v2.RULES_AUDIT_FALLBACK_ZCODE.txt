@@ -1,0 +1,8 @@
+FALLBACK RULES AUDIT — [PROVISIONAL — rules-auditor unavailable]
+Auditor: isolated ZCode subagent running the agent definition .claude/agents/rules-auditor.md (the Claude Code agent rules-auditor could not run: 5-hour usage limit, attempted 2026-12-04 about 11:12 AEST; see owner_report_2026_12_04_v2.RULES_AUDIT.txt). Re-check with the Claude agent is OWED from 13:30 AEST.
+Draft: owner_report_2026_12_04_v2.txt
+
+RULES AUDIT
+First line present: yes
+Breaches: NONE
+Existence step named: n/a (no existence claim)

@@ -1,0 +1,26 @@
+{
+  "status": "Historical V3checksource mismatch explained exactly; currentV3notcredited, newV4required",
+  "accepted_original_source_sha256": "3242aba033dabb8d7a2aae1a7c2e400bc7e5da30752faad4228e9068c20ef613",
+  "current_v3_sha256": "4e7c775b6a7cea72c5bea3d59a6f8b591297adc779fb507111e65526e6c87fa8",
+  "reconstructed_original_sha256": "3242aba033dabb8d7a2aae1a7c2e400bc7e5da30752faad4228e9068c20ef613",
+  "exact_reverse_whitespace_edits": [
+    [
+      "(hxlower : 1 \u2264 x)",
+      "(hxlower : 1\u2264x)"
+    ],
+    [
+      "(hEG : E \u2264 H)",
+      "(hEG : E\u2264H)"
+    ],
+    [
+      "(hGHtime : G \u2264 H)",
+      "(hGHtime : G\u2264H)"
+    ],
+    [
+      "hGJ : G \u2264 J",
+      "hGJ : G\u2264J"
+    ]
+  ],
+  "check_output_unchanged": true,
+  "policy": "No source restoration/overwrite, no hashbypass; historicalrecordpreserved; replacementV4mustcompile separately"
+}

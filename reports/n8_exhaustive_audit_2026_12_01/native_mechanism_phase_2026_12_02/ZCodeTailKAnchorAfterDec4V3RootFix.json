@@ -1,0 +1,24 @@
+{
+ "record": "ZCodeTailKAnchorAfterDec4V3RootFix",
+ "created_utc": "2026-12-04T02:48:16Z",
+ "worker_v2": {
+  "file": "zcode_scratch_anchor_2026_12_04/ZCodeTailKAnchorAfterDec4V2.lean",
+  "sha256": "c39d58fada291aa9b0d9533a2ad00dcb37d410cec7328f659f9b09f5f7509d28",
+  "record": "zcode_scratch_anchor_2026_12_04/ZCodeTailKAnchorAfterDec4V2Record.json",
+  "record_sha256": "ff8cbd60e78c297f17d4cf076352a9a3ec1dcb81d05c8e82e0b0f52d41bea133",
+  "status": "uncompiled worker draft; not promoted to the module directory"
+ },
+ "root_v3": {
+  "file": "ZCodeTailKAnchorAfterDec4V3.lean",
+  "sha256": "f809911f4190a100a41788e6352be130f5c0e1dd77539c37d3eab71926a34f62",
+  "changes_vs_worker_v2": [
+   "namespace and header renamed to V3",
+   "line with `hlo3`: `(9 : \u211d) / 8 \u2264 V2 := by linarith only [h98V1, hV1V2]` in place of `V1 \u2264 V2 := by linarith only [hV1V2]`",
+   "header note added"
+  ],
+  "why": "the private lemma `actual_step_at_no_second_clear` takes `(hlo : (9 : \u211d) / 8 \u2264 P) (hhi : P \u2264 (15 : \u211d) / 8)`; with P := V2 the worker's `V1 \u2264 V2` does not match",
+  "changed_lines": 474
+ },
+ "worker_table": "(see the worker's record)",
+ "status": "staged by root; kernel check and independent review still owed"
+}

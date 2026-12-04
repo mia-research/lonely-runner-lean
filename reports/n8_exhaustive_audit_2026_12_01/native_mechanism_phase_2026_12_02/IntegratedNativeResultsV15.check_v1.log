@@ -1,0 +1,9 @@
+'N8Review.TailReturningBRollingDec3V4.x_stays_clear_at_returning_b' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailReturningBRollingDec3EntryCoreV1.actual_b_selector_at_J_continues_to_K' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailReturningBRollingDec3EntryV5.actual_prefix_qb_resolves_at_K' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

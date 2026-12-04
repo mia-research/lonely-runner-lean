@@ -1,0 +1,6 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529BoundedClearV1.lean:66:13: error(lean.unknownIdentifier): Unknown identifier `F_step_fixed`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529BoundedClearV1.lean:67:50: error(lean.unknownIdentifier): Unknown identifier `E_step_fixed`
+'N8Review.Parent2529BoundedClear.parent_bounded_clear' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

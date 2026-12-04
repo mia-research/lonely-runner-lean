@@ -1,0 +1,62 @@
+Fresh/TranslatedSixArrangement.lean:62:99: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/TranslatedSixArrangement.lean:92:99: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/TranslatedSixArrangement.lean:67:97: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/TranslatedSixArrangement.lean:72:97: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/TranslatedSixArrangement.lean:77:97: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/TranslatedSixArrangement.lean:82:97: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/TranslatedSixArrangement.lean:87:97: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/TranslatedSixArrangement.lean:62:99: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/TranslatedSixArrangement.lean:92:99: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/TranslatedSixArrangement.lean:103:106: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/TranslatedSixArrangement.lean:109:103: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/TranslatedSixArrangement.lean:114:101: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/TranslatedSixArrangement.lean:119:101: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/TranslatedSixArrangement.lean:124:101: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/TranslatedSixArrangement.lean:129:101: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/TranslatedSixArrangement.lean:134:101: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/TranslatedSixArrangement.lean:103:106: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/TranslatedSixArrangement.lean:109:103: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.TranslatedSixArrangement.speeds_zero' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TranslatedSixArrangement.speeds_one' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TranslatedSixArrangement.speeds_train' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TranslatedSixArrangement.base_subject_zero' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TranslatedSixArrangement.base_subject_seven' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TranslatedSixArrangement.base_all' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TranslatedSixArrangement.speeds_all' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.TranslatedSixArrangement.translatedSixArrangement_isolation' depends on axioms: [propext, choice, Quot.sound]

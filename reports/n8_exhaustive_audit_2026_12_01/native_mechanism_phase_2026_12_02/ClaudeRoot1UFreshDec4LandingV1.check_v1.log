@@ -1,0 +1,23 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1UFreshDec4LandingV1.lean:67:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1UFreshDec4LandingV1.lean:87:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1UFreshDec4LandingV1.lean:141:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'N8Review.ClaudeRoot1UFreshLanding.uf_105_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UFreshLanding.uf_17_clear_except6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UFreshLanding.uf_17_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UFreshLanding.uf_25_clear_except3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UFreshLanding.uf_25_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UFreshLanding.uf_V1_move_105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UFreshLanding.uf_V1_move_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UFreshLanding.uf_V1_move_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UFreshLanding.uf_V1_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UFreshLanding.uf_fixes_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UFreshLanding.uf_fixes_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UFreshLanding.uf_fixes_V1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UFreshLanding.uf_fresh_landing_fixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UFreshLanding.uf_V2_fixes_of_move' depends on axioms: [propext, Classical.choice, Quot.sound]

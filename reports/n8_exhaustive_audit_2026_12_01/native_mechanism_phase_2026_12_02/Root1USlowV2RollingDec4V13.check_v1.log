@@ -1,0 +1,3 @@
+'N8Review.Root1USlowV2RollingDec4V13.actual_U_V2_then_fixed_or_x1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

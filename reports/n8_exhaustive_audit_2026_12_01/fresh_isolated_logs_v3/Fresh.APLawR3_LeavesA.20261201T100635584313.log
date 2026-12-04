@@ -1,0 +1,211 @@
+Fresh/APLawR3_LeavesA.lean:28:52: warning: unused variable `b1l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:28:410: warning: unused variable `b7u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:42:80: warning: unused variable `b1u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:42:135: warning: unused variable `b2u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:56:107: warning: unused variable `b2l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:56:190: warning: unused variable `b3u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:70:80: warning: unused variable `b1u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:70:107: warning: unused variable `b2l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:70:476: warning: unused variable `g1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:70:635: warning: unused variable `g5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:70:880: warning: unused variable `g11`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:84:80: warning: unused variable `b1u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:84:107: warning: unused variable `b2l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:84:217: warning: unused variable `b4l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:84:300: warning: unused variable `b5u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:84:476: warning: unused variable `g1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:84:635: warning: unused variable `g5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:84:838: warning: unused variable `g10`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:98:80: warning: unused variable `b1u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:98:107: warning: unused variable `b2l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:98:217: warning: unused variable `b4l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:98:300: warning: unused variable `b5u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:98:476: warning: unused variable `g1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:98:635: warning: unused variable `g5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:98:1048: warning: unused variable `g15`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:112:80: warning: unused variable `b1u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:112:107: warning: unused variable `b2l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:112:162: warning: unused variable `b3l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:112:190: warning: unused variable `b3u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:112:217: warning: unused variable `b4l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:112:355: warning: unused variable `b6u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:112:382: warning: unused variable `b7l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:112:838: warning: unused variable `g10`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:112:964: warning: unused variable `g13`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:126:80: warning: unused variable `b1u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:126:107: warning: unused variable `b2l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:126:162: warning: unused variable `b3l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:126:217: warning: unused variable `b4l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:126:300: warning: unused variable `b5u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:126:327: warning: unused variable `b6l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:126:355: warning: unused variable `b6u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:126:382: warning: unused variable `b7l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:126:476: warning: unused variable `g1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:126:515: warning: unused variable `g2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:126:555: warning: unused variable `g3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:126:635: warning: unused variable `g5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:126:964: warning: unused variable `g13`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:140:80: warning: unused variable `b1u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:140:107: warning: unused variable `b2l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:140:217: warning: unused variable `b4l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:140:300: warning: unused variable `b5u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:140:327: warning: unused variable `b6l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:140:635: warning: unused variable `g5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:140:797: warning: unused variable `g9`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:154:80: warning: unused variable `b1u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:154:107: warning: unused variable `b2l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:154:162: warning: unused variable `b3l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:154:190: warning: unused variable `b3u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:154:217: warning: unused variable `b4l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:154:300: warning: unused variable `b5u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:154:327: warning: unused variable `b6l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:154:382: warning: unused variable `b7l`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:154:410: warning: unused variable `b7u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:154:476: warning: unused variable `g1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:154:515: warning: unused variable `g2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:154:635: warning: unused variable `g5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_LeavesA.lean:154:797: warning: unused variable `g9`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.OneMover.apLawR3_leaf_00' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.apLawR3_leaf_01' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.apLawR3_leaf_02' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.apLawR3_leaf_03' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.apLawR3_leaf_04' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.apLawR3_leaf_05' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.apLawR3_leaf_06' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.apLawR3_leaf_07' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.apLawR3_leaf_08' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.apLawR3_leaf_09' depends on axioms: [propext, choice, Quot.sound]

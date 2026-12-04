@@ -1,0 +1,82 @@
+[
+  {
+    "command": [
+      "git",
+      "-C",
+      "/Users/trentpalelei/Desktop/Math Ex",
+      "log",
+      "--all",
+      "--format=%H %s",
+      "--",
+      "LonelyRunnerFresh/Fresh/TailW/cap51"
+    ],
+    "stdout": "",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "git",
+      "-C",
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+      "log",
+      "--all",
+      "--format=%H %s",
+      "--",
+      "*TailW/cap51*"
+    ],
+    "stdout": "",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "git",
+      "-C",
+      "/Users/trentpalelei/Desktop/Math Ex",
+      "show",
+      "--format=fuller",
+      "--stat",
+      "1ba1a8e6"
+    ],
+    "stdout": "commit 1ba1a8e60e83c07b40faa48167713985b3498d49\nAuthor:     Trent Palelei <trent@brisbaneguitarmaking.com.au>\nAuthorDate: Sun Nov 29 17:22:42 2026 +1000\nCommit:     Trent Palelei <trent@brisbaneguitarmaking.com.au>\nCommitDate: Sun Nov 29 17:22:42 2026 +1000\n\n    n8: [29,41) window \u2014 cap51 tail resume chain relaunched with correct paths (cap51_resume_v4.sh: partial chunk batch \u2192 slice-2 extraction \u2192 assemble \u2192 remaining compiles \u2192 TailSlowWidthKernel/TailTwoFastKernel \u2192 gate_v1; the earlier chained resume had a wrong jobs path and died silently); both [29,41) milestones pushed\n\n experiments/n8/tail_kernel_v1/cap51_resume_v4.sh   | 43 ++++++++++++++++++++++\n .../n8/tail_kernel_v1/extract_s2_resume.log        |  0\n 2 files changed, 43 insertions(+)\n",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "git",
+      "-C",
+      "/Users/trentpalelei/Desktop/Math Ex",
+      "show",
+      "--format=fuller",
+      "--stat",
+      "f9656163"
+    ],
+    "stdout": "commit f9656163234ad23c5a3af5fb66f0c2c3086755d4\nAuthor:     Trent Palelei <trent@brisbaneguitarmaking.com.au>\nAuthorDate: Sun Nov 29 13:24:06 2026 +1000\nCommit:     Trent Palelei <trent@brisbaneguitarmaking.com.au>\nCommitDate: Sun Nov 29 13:24:06 2026 +1000\n\n    n8: salvage agent script fixes from stash (extractor/jobs/assemble tweaks, split-driver v2 \u2014 not overwriting the running v1 mid-execution); live ledgers stay uncommitted as pipeline state\n\n .gitignore                                         |  3 ++\n CLAUDE.md                                          |  9 ++++\n experiments/n8/survey_schedule_log.txt             |  7 +++\n .../n8/tail_kernel_v1/assemble_slices_v1.py        |  1 +\n experiments/n8/tail_kernel_v1/extract_width_v1.py  |  4 +-\n experiments/n8/tail_kernel_v1/make_jobs_v1.py      | 10 +++-\n experiments/n8/x24_split_chunk_gen_v1.py           |  2 +-\n experiments/n8/x24_split_driver_v2.sh              | 61 ++++++++++++++++++++++\n 8 files changed, 93 insertions(+), 4 deletions(-)\n",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "git",
+      "-C",
+      "/Users/trentpalelei/Desktop/Math Ex",
+      "show",
+      "--format=fuller",
+      "--stat",
+      "7fa92181"
+    ],
+    "stdout": "commit 7fa9218185f4555e854450c006879bbb9267025b\nAuthor:     Trent Palelei <trent@brisbaneguitarmaking.com.au>\nAuthorDate: Sun Nov 29 13:20:08 2026 +1000\nCommit:     Trent Palelei <trent@brisbaneguitarmaking.com.au>\nCommitDate: Sun Nov 29 13:22:40 2026 +1000\n\n    n8: tail kernel \u2014 E984 live state snapshot: cap51 partial batch at 140/3385 rc=0, slice-2 extractor on the BLOCKED monsters (82 CPU-min, ~10^7-node roots), audit script; all pipelines detached + resumable\n\n experiments/n8/tail_kernel_v1/build_cap51_v1.tsv | 120 +++++++++++++++++++++++\n experiments/n8/tail_kernel_v1/extract_s2_v1.log  |   0\n 2 files changed, 120 insertions(+)\n",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "git",
+      "-C",
+      "/Users/trentpalelei/Desktop/Math Ex",
+      "show",
+      "--format=fuller",
+      "--stat",
+      "f5255a91"
+    ],
+    "stdout": "commit f5255a910e8072ed81bb660992d6cea39dffb824\nAuthor:     Trent Palelei <trent@brisbaneguitarmaking.com.au>\nAuthorDate: Sun Nov 29 12:13:36 2026 +1000\nCommit:     Trent Palelei <trent@brisbaneguitarmaking.com.au>\nCommitDate: Sun Nov 29 13:22:38 2026 +1000\n\n    n8: tail kernel \u2014 E991 log entry: width-check certificates land (soundness standard-three), three-check build + gate PASSED (78/78 slices standard-three), cap51 data complete (slice 2 in flight), ~20h compile tail queued with resume path\n\n docs/n8/RUNNING_LOG_order8_v1.md                | 73 +++++++++++++++++++++++++\n experiments/n8/tail_kernel_v1/audit_note_v1.txt | 11 ++++\n 2 files changed, 84 insertions(+)\n",
+    "returncode": 0
+  }
+]

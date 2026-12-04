@@ -1,0 +1,12 @@
+Fresh/FarClusters.lean:95:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Fresh/FarClusters.lean:86:83: warning: unused variable `hγ'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.FarClusters.far_clusters' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.FarClusters.far_clusters_gate' depends on axioms: [propext, choice, Quot.sound]

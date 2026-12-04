@@ -1,0 +1,6 @@
+'N8Review.H1Caps234Join.caps234Rows_count' does not depend on any axioms
+'N8Review.H1Caps234Join.caps234Rows_leafIds_nodup' does not depend on any axioms
+'N8Review.H1Caps234Join.caps234Rows_withinHullBounds' does not depend on any axioms
+'N8Review.H1Caps234Join.caps234Rows_withinHullBounds' does not depend on any axioms
+'N8Review.H1Caps234Join.storedBox_subset_Hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.H1Caps234Join.stored_caps234_box_physical_adapter' depends on axioms: [propext, Classical.choice, Quot.sound]

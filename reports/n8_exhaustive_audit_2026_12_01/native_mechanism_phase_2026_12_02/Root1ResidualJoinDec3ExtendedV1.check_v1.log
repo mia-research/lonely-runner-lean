@@ -1,0 +1,31 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1ResidualJoinDec3ExtendedV1.lean:17:9: error: Function expected at
+  ReachesX
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  g
+
+Hint: The identifier `ReachesX` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1ResidualJoinDec3ExtendedV1.lean:17:24: error: Function expected at
+  XClear
+but this term has type
+  ?m.2
+
+Note: Expected a function because this term is being applied to the argument
+  g
+
+Hint: The identifier `XClear` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1ResidualJoinDec3ExtendedV1.lean:18:18: error: Function expected at
+  readings
+but this term has type
+  ?m.3
+
+Note: Expected a function because this term is being applied to the argument
+  g
+
+Hint: The identifier `readings` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+'N8Review.Root1ResidualJoinDec3ExtendedV1.saved_cell_extended_consumer' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

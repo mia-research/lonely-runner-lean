@@ -1,0 +1,320 @@
+{
+ "ACTIVE_WORKFLOW": {
+  "controller": "zcode_root",
+  "status": "active_zcode_root_wave_1_running",
+  "execution": {
+   "refill": "ENABLED: the owner handed workflow control to ZCode root on 2026-12-04; slots refill individually as workers report.",
+   "compiler_owner": "zcode_root",
+   "integration_owner": "zcode_root",
+   "independent_reviewer": "a fresh-context ZCode subagent per item; findings are candidates until root confirms them against the quoted lines",
+   "research_slots": {
+    "claude": 1,
+    "codex": "1, bounded (weekly window 85 percent used at handover, resets 2026-12-10 17:41 AEST)",
+    "zcode_subagents": "repairers and reviewers as needed"
+   },
+   "wakeups": "ZCode root is woken by background-task completion notifications from subagents, claude -p and codex exec. There is no scheduled controller.",
+   "continuation": {
+    "active_goal": true,
+    "automatic_controller_wakeup": true,
+    "mechanism": "ZCode root session in the native UI; completion notifications of the workers it launched",
+    "status": "active"
+   }
+  },
+  "latest_check_delta": "Wave 1 under ZCode root: six new modules checked exit 0 (NativeMap Core/Join, AfterX Core/Join, RecaptureAdapter V3, FreshFAfterCAdapter V3) and codex's Root50XActualSelectorDec4V11; four handover drafts FAILED at the kernel (H1 fresh-y V3, Root50 BPhase X10, Root50 X10, AnchorAfter V1); repairs and independent reviews running. Common41 remains the last integrated import.",
+  "zcode_root_2026_12_04": {
+   "resume_queue_status": [
+    {
+     "module": "TailFSelectedPremiseDischargeDec4V5",
+     "status": "checked (handover), 3 standard-axiom prints",
+     "next": "review in progress (wave 1)",
+     "integration": "not integrated"
+    },
+    {
+     "module": "Root50BSelectorDec4V6",
+     "status": "checked (handover), 4 standard-axiom prints",
+     "next": "review in progress (wave 1)",
+     "integration": "not integrated"
+    },
+    {
+     "module": "TailFSelectedRecaptureAdapterDec4V2",
+     "status": "FAILED, exit 1, sole error 109:73 (confirmed)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedRecaptureAdapterDec4V3",
+     "status": "root-authored from V2: namespace rename plus hwcL normalization along hL; checked exit 0, 3 standard-axiom prints",
+     "next": "review in progress (wave 1)",
+     "integration": "not integrated"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V1",
+     "status": "never checked; imported the failed Adapter V2",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V2",
+     "status": "root rebase onto Adapter V3; FAILED, exit 1, sole error 80:9 unknown identifier hguards (rcases had cleared it)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V3",
+     "status": "V2 plus one line rebuilding the guard tuple; checked exit 0, 1 standard-axiom print",
+     "next": "review in progress (wave 1)",
+     "integration": "not integrated"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNDec4V3",
+     "status": "FAILED, exit 1: 46:8 and 49:8 rw [mul_sub] in private clear_from_phase; 206:16 unknown identifier actual_K_max_compares_active_readers; 94:45 unsolved goals",
+     "next": "repair as V4 by Claude (wave 1)",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V3",
+     "status": "not checked: its dependency failed",
+     "next": "rebase as V4 by Claude (wave 1)",
+     "integration": "\u2014"
+    },
+    {
+     "module": "ClaudeTailNativeRecaptureMapDec4CoreV1",
+     "status": "checked exit 0, 14 standard-axiom prints",
+     "next": "review in progress (wave 1)",
+     "integration": "not integrated"
+    },
+    {
+     "module": "ClaudeTailNativeRecaptureMapDec4JoinV1",
+     "status": "checked exit 0, 1 standard-axiom print",
+     "next": "review in progress (wave 1)",
+     "integration": "not integrated"
+    },
+    {
+     "module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+     "status": "checked exit 0, 20 standard-axiom prints",
+     "next": "review in progress (wave 1)",
+     "integration": "not integrated"
+    },
+    {
+     "module": "ClaudeTailAfterXFastReturnDec4JoinV1",
+     "status": "checked exit 0, 1 standard-axiom print",
+     "next": "review in progress (wave 1)",
+     "integration": "not integrated"
+    },
+    {
+     "module": "ZCodeTailKAnchorAfterDec4V1",
+     "status": "FAILED, exit 1: 328:63, 329:63, 331:62 in-way facts crossed between the instants 9/8 and V1",
+     "next": "repair as V2 by ZCode subagent (wave 1)",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50XActualSelectorDec4V10",
+     "status": "FAILED, exit 1: linarith at 113:49, 124:49, 135:49",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50XActualSelectorDec4V11",
+     "status": "codex repair, statements unchanged; checked exit 0, standard axioms only",
+     "next": "review owed",
+     "integration": "not integrated"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V10",
+     "status": "FAILED, exit 1: 182:38 parse, 136:49 type mismatch, 160:35 anonymous constructor",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V11",
+     "status": "codex repair; FAILED, exit 1: 168:8 rewrite, 173:7 instance synthesis (MulRightStrictMono)",
+     "next": "repair as V12 by codex (round 2)",
+     "integration": "\u2014"
+    }
+   ],
+   "wave_1": {
+    "reviewers (fresh-context ZCode subagents)": [
+     "ZCodeBriefReviewFSelectedGuards2026_12_04_v1.txt \u2014 V5, Adapter V3, consumer V3",
+     "ZCodeBriefReviewRoot50BSelectorV6_2026_12_04_v1.txt \u2014 BSelector V6",
+     "ZCodeBriefReviewNativeRecaptureMap2026_12_04_v1.txt \u2014 NativeMap Core V1 + Join V1",
+     "ZCodeBriefReviewAfterXFastReturn2026_12_04_v1.txt \u2014 AfterX Core V1 + Join V1"
+    ],
+    "repairers": [
+     "claude (fresh CLI session; tools Read, Write, Glob, Grep) \u2014 H1 fresh-y pair V3 -> V4; brief ZCodeBriefClaudeH1FreshYPairRepair2026_12_04_v5.txt; scratch D/claude_scratch_2026_12_04",
+     "codex (gpt-6.1-sol, workspace-write sandbox in its own scratch; session 01a23e88-c762-7341-a94f-8b6eaa126292) \u2014 Root50 X10/BPhaseV10 -> V11, then BPhaseV11 -> V12; scratch D/zcode_scratch_codex_2026_12_04",
+     "ZCode subagent \u2014 AnchorAfter V1 -> V2; brief ZCodeBriefAnchorAfterRepair2026_12_04_v2.txt; scratch D/zcode_scratch_anchor_2026_12_04"
+    ],
+    "worker_contract": "D/ZCodeWorkerContract2026_12_04_v1.txt (rules-auditor: Breaches NONE)",
+    "rules_audits": "every brief carries an adjacent .RULES_AUDIT.txt from the workspace rules-auditor agent; only briefs with Breaches NONE were sent",
+    "immutability_check_after_first_external_return": "WINDDOWN_ARTIFACT_MANIFEST_2026_12_04_v1.json: 570 of 570 files match"
+   }
+  }
+ },
+ "CURRENT_STATE": {
+  "status": "active_zcode_root_wave_1_running",
+  "zcode_root_2026_12_04": {
+   "handover": "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt",
+   "owner_instruction_2026_12_04": "Owner wound down the Codex-rooted workflow (near its token limit) and handed control to ZCode root, allocating work to codex, claude and subagents.",
+   "frontier": {
+    "last_integrated_common_import": "IntegratedNativeResultsV41 (unchanged)",
+    "goal_complete": false,
+    "G1_G2": "both open globally"
+   },
+   "independent_verification_of_handover_on_resumption": {
+    "manifest_hashes": "570 of 570 match",
+    "check_records": "150 modules exit 0 with matching source/output hashes, standard axioms only, no sorryAx; 90 are retained failed versions; Common41 import closure holds 144 report modules",
+    "checked_not_integrated_at_handover": [
+     "TailFSelectedPremiseDischargeDec4V5",
+     "Root50BSelectorDec4V6"
+    ],
+    "other_exit0_not_in_closure": [
+     "ClaudeRoot1X4FreshRollingDec3PhaseV1",
+     "ClaudeRoot1YSlow1Dec4PhaseV1",
+     "H1Caps234AxiomsV1",
+     "ZCodeTailKOneActiveDec4JoinV2"
+    ],
+    "source_changed_after_check": "TailOutsiderDec3V3.lean (edited 2026-12-03 17:02, two minutes after its check); outside the Common41 closure; none of its importers was ever checked; zero dependency-hash drift inside the closure"
+   },
+   "foreign_job_observed": "lean Fresh/M4CertRung2_1_8_9_10_12_13_14.lean running in LonelyRunnerFresh since 2026-12-04 10:14 AEST (another session's pipeline); not touched",
+   "tooling": {
+    "create_workflow_tool": "not available in the ZCode root session; orchestration is direct (background subagents, claude -p, codex exec)",
+    "codex_budget": "weekly window 85 percent used at handover; resets 2026-12-10 17:41 AEST; codex receives bounded tasks only"
+   },
+   "root_serial_checks": {
+    "records": [
+     "ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v1.json (runner v1 mislabels passing modules FAIL through an axiom-set parsing bug; the checker's own .check_v1.json records are authoritative)",
+     "ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v2.json (runner v2, parsing fixed)",
+     "ZCODE_ROOT_CHECK_CODX_ROOT50_V11_w1.json"
+    ],
+    "runner": "zcode_check_modules_2026_12_04_v1.py (generic, serial, one module at a time)"
+   },
+   "resume_queue_status": [
+    {
+     "module": "TailFSelectedPremiseDischargeDec4V5",
+     "status": "checked (handover), 3 standard-axiom prints",
+     "next": "review in progress (wave 1)",
+     "integration": "not integrated"
+    },
+    {
+     "module": "Root50BSelectorDec4V6",
+     "status": "checked (handover), 4 standard-axiom prints",
+     "next": "review in progress (wave 1)",
+     "integration": "not integrated"
+    },
+    {
+     "module": "TailFSelectedRecaptureAdapterDec4V2",
+     "status": "FAILED, exit 1, sole error 109:73 (confirmed)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedRecaptureAdapterDec4V3",
+     "status": "root-authored from V2: namespace rename plus hwcL normalization along hL; checked exit 0, 3 standard-axiom prints",
+     "next": "review in progress (wave 1)",
+     "integration": "not integrated"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V1",
+     "status": "never checked; imported the failed Adapter V2",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V2",
+     "status": "root rebase onto Adapter V3; FAILED, exit 1, sole error 80:9 unknown identifier hguards (rcases had cleared it)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V3",
+     "status": "V2 plus one line rebuilding the guard tuple; checked exit 0, 1 standard-axiom print",
+     "next": "review in progress (wave 1)",
+     "integration": "not integrated"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNDec4V3",
+     "status": "FAILED, exit 1: 46:8 and 49:8 rw [mul_sub] in private clear_from_phase; 206:16 unknown identifier actual_K_max_compares_active_readers; 94:45 unsolved goals",
+     "next": "repair as V4 by Claude (wave 1)",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V3",
+     "status": "not checked: its dependency failed",
+     "next": "rebase as V4 by Claude (wave 1)",
+     "integration": "\u2014"
+    },
+    {
+     "module": "ClaudeTailNativeRecaptureMapDec4CoreV1",
+     "status": "checked exit 0, 14 standard-axiom prints",
+     "next": "review in progress (wave 1)",
+     "integration": "not integrated"
+    },
+    {
+     "module": "ClaudeTailNativeRecaptureMapDec4JoinV1",
+     "status": "checked exit 0, 1 standard-axiom print",
+     "next": "review in progress (wave 1)",
+     "integration": "not integrated"
+    },
+    {
+     "module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+     "status": "checked exit 0, 20 standard-axiom prints",
+     "next": "review in progress (wave 1)",
+     "integration": "not integrated"
+    },
+    {
+     "module": "ClaudeTailAfterXFastReturnDec4JoinV1",
+     "status": "checked exit 0, 1 standard-axiom print",
+     "next": "review in progress (wave 1)",
+     "integration": "not integrated"
+    },
+    {
+     "module": "ZCodeTailKAnchorAfterDec4V1",
+     "status": "FAILED, exit 1: 328:63, 329:63, 331:62 in-way facts crossed between the instants 9/8 and V1",
+     "next": "repair as V2 by ZCode subagent (wave 1)",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50XActualSelectorDec4V10",
+     "status": "FAILED, exit 1: linarith at 113:49, 124:49, 135:49",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50XActualSelectorDec4V11",
+     "status": "codex repair, statements unchanged; checked exit 0, standard axioms only",
+     "next": "review owed",
+     "integration": "not integrated"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V10",
+     "status": "FAILED, exit 1: 182:38 parse, 136:49 type mismatch, 160:35 anonymous constructor",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V11",
+     "status": "codex repair; FAILED, exit 1: 168:8 rewrite, 173:7 instance synthesis (MulRightStrictMono)",
+     "next": "repair as V12 by codex (round 2)",
+     "integration": "\u2014"
+    }
+   ],
+   "wave_1": {
+    "reviewers (fresh-context ZCode subagents)": [
+     "ZCodeBriefReviewFSelectedGuards2026_12_04_v1.txt \u2014 V5, Adapter V3, consumer V3",
+     "ZCodeBriefReviewRoot50BSelectorV6_2026_12_04_v1.txt \u2014 BSelector V6",
+     "ZCodeBriefReviewNativeRecaptureMap2026_12_04_v1.txt \u2014 NativeMap Core V1 + Join V1",
+     "ZCodeBriefReviewAfterXFastReturn2026_12_04_v1.txt \u2014 AfterX Core V1 + Join V1"
+    ],
+    "repairers": [
+     "claude (fresh CLI session; tools Read, Write, Glob, Grep) \u2014 H1 fresh-y pair V3 -> V4; brief ZCodeBriefClaudeH1FreshYPairRepair2026_12_04_v5.txt; scratch D/claude_scratch_2026_12_04",
+     "codex (gpt-6.1-sol, workspace-write sandbox in its own scratch; session 01a23e88-c762-7341-a94f-8b6eaa126292) \u2014 Root50 X10/BPhaseV10 -> V11, then BPhaseV11 -> V12; scratch D/zcode_scratch_codex_2026_12_04",
+     "ZCode subagent \u2014 AnchorAfter V1 -> V2; brief ZCodeBriefAnchorAfterRepair2026_12_04_v2.txt; scratch D/zcode_scratch_anchor_2026_12_04"
+    ],
+    "worker_contract": "D/ZCodeWorkerContract2026_12_04_v1.txt (rules-auditor: Breaches NONE)",
+    "rules_audits": "every brief carries an adjacent .RULES_AUDIT.txt from the workspace rules-auditor agent; only briefs with Breaches NONE were sent",
+    "immutability_check_after_first_external_return": "WINDDOWN_ARTIFACT_MANIFEST_2026_12_04_v1.json: 570 of 570 files match"
+   },
+   "credit_rule": "A module is credited only after: root serial check exit 0 with standard axioms only and every declaration printed; independent review of correctness AND framework frame bound to the source hash; a checked common import. Worker FINAL means delivered, not accepted."
+  }
+ }
+}

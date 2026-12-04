@@ -1,0 +1,20 @@
+{
+  "exit_code": 1,
+  "elapsed_seconds": 39.24292325001443,
+  "source_sha256": "bd3776556937b4d0573fde63f224aad43557fc706b187757eec4c2215a92425d",
+  "output_sha256": null,
+  "log_sha256": "ef892412514e12368a0f5322527daaf9018747db447b8728769fe96001092f92",
+  "compiler_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+  "dependency_evidence": {
+    "Fresh.Localisation": {
+      "source_sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "output_sha256": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0"
+    },
+    "Fresh.Framework": {
+      "source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "output_sha256": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf"
+    }
+  },
+  "canonical_manifest_unchanged": true,
+  "trust_boundary": "External pinned toolchain/package oleans trusted; local imports matched checked isolated source/output hashes."
+}

@@ -1,0 +1,984 @@
+[
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/PathForm.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/PathForm.lean",
+    "blocks": [
+      {
+        "name": "displacementPath_imp_lonelyRunnerEight",
+        "line": 177,
+        "end_line": 190,
+        "source": "theorem displacementPath_imp_lonelyRunnerEight : DisplacementPath \u2192 LonelyRunnerEight := by\n  intro hP v hv k\n  obtain \u27e8\u03c0, h\u03c0\u27e9 := exists_sorted v hv.2\n  have hw : IsOrderedArrangement (v \u2218 \u03c0) := \u27e8fun i => hv.1 (\u03c0 i), h\u03c0\u27e9\n  have hall := hP (linePath (v \u2218 \u03c0)) (linePath_continuous _).continuousOn\n    (fun s hs => isArrangement_of_ordered _ (linePath_ordered _ hw s hs))\n    (linePath_zero_isGrid _) 1 \u27e8zero_le_one, le_rfl\u27e9 (\u03c0.symm k)\n  rw [linePath_one, isolation_comp_perm] at hall\n  simpa using hall\n\n#print axioms displacementPath_imp_lonelyRunnerEight\n\n/-- Candidate (a) is a restatement of the conjecture at n = 8. -/\n"
+      },
+      {
+        "name": "displacementPath_iff",
+        "line": 190,
+        "end_line": 196,
+        "source": "theorem displacementPath_iff : DisplacementPath \u2194 LonelyRunnerEight :=\n  \u27e8displacementPath_imp_lonelyRunnerEight, lonelyRunnerEight_imp_displacementPath\u27e9\n\n#print axioms displacementPath_iff\n\nend Fresh\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Framework.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Framework.lean",
+    "blocks": [
+      {
+        "name": "LonelyRunnerEight",
+        "line": 104,
+        "end_line": 113,
+        "source": "def LonelyRunnerEight : Prop :=\n  \u2200 v : Fin 8 \u2192 \u211d, IsArrangement v \u2192 \u2200 k, Isolation v k\n\n/-! ## Candidate statements of \"the displacement is forced\" (plan item 5) -/\n\n/-- (a) Path form (M000, M005): along a continuous path of arrangements that starts at a grid arrangement, every\npoint of the path has an isolation for every subject.  The obstruction is two speeds meeting (rule 4), which the path\nnever reaches because every point is an arrangement.  No cap, covering, density, move count or float. -/\n-- STANDING: OWED\n"
+      },
+      {
+        "name": "lonelyRunnerEight_imp_displacementPath",
+        "line": 160,
+        "end_line": 166,
+        "source": "theorem lonelyRunnerEight_imp_displacementPath : LonelyRunnerEight \u2192 DisplacementPath :=\n  fun h _ _ h\u03b3 _ s hs k => h _ (h\u03b3 s hs) k\n\n#print axioms lonelyRunnerEight_imp_displacementPath\n\nend Fresh\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/PathClassify.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/PathClassify.lean",
+    "blocks": [
+      {
+        "name": "lre_isoSet_eq",
+        "line": 58,
+        "end_line": 68,
+        "source": "theorem lre_isoSet_eq (h : LonelyRunnerEight) {v : \u211d \u2192 Fin 8 \u2192 \u211d}\n    (hv : \u2200 s \u2208 Set.Icc (0 : \u211d) 1, IsArrangement (v s)) (k : Fin 8) : isoSet v k = Set.Icc 0 1 := by\n  ext s\n  exact \u27e8fun hs => hs.1, fun hs => \u27e8hs, h _ (hv s hs) k\u27e9\u27e9\n\n#print axioms lre_isoSet_eq\n\n/-- **`LonelyRunnerEight \u2192 SuccessorIsolation`** [L].  Precisely: for every path of arrangements on `[0,1]` and every\nsubject, every `s0 \u2208 isoSet` (that is, every `s0 \u2208 [0,1]`) has `isoSet` as a neighbourhood within `[0,1]`: the\nneighbourhood is `[0,1]` itself. -/\n"
+      },
+      {
+        "name": "lre_imp_successorIsolation",
+        "line": 68,
+        "end_line": 80,
+        "source": "theorem lre_imp_successorIsolation (h : LonelyRunnerEight) {v : \u211d \u2192 Fin 8 \u2192 \u211d}\n    (hv : \u2200 s \u2208 Set.Icc (0 : \u211d) 1, IsArrangement (v s)) (k : Fin 8) : SuccessorIsolation v k := by\n  intro s\u2080 _\n  filter_upwards [self_mem_nhdsWithin] with s hs\n  rw [lre_isoSet_eq h hv k]\n  exact hs\n\n#print axioms lre_imp_successorIsolation\n\n/-- The one-sided persistence: isolation at `s0 < 1` persists on some interval to the right of `s0`.  This is the part of\n`SuccessorIsolation` that the real-line induction uses. -/\n-- STANDING: DEFINITION\n"
+      },
+      {
+        "name": "lre_imp_right",
+        "line": 94,
+        "end_line": 100,
+        "source": "theorem lre_imp_right (h : LonelyRunnerEight) {v : \u211d \u2192 Fin 8 \u2192 \u211d}\n    (hv : \u2200 s \u2208 Set.Icc (0 : \u211d) 1, IsArrangement (v s)) (k : Fin 8) : RightIsolation v k :=\n  successorIsolation_imp_right (lre_imp_successorIsolation h hv k)\n\n#print axioms lre_imp_right\n\n"
+      },
+      {
+        "name": "lre_imp_closed",
+        "line": 100,
+        "end_line": 108,
+        "source": "theorem lre_imp_closed (h : LonelyRunnerEight) {v : \u211d \u2192 Fin 8 \u2192 \u211d}\n    (hv : \u2200 s \u2208 Set.Icc (0 : \u211d) 1, IsArrangement (v s)) (k : Fin 8) : IsClosed (isoSet v k) := by\n  rw [lre_isoSet_eq h hv k]; exact isClosed_Icc\n\n#print axioms lre_imp_closed\n\n/-- `SuccessorIsolation` with `0 \u2208 isoSet` gives only a start interval [L]: openness at `0`.  Nothing beyond the\nfirst interval follows without closedness (see `isoSet_eq_iff`). -/\n"
+      },
+      {
+        "name": "lre_iff_leftClosed_right",
+        "line": 359,
+        "end_line": 382,
+        "source": "theorem lre_iff_leftClosed_right :\n    LonelyRunnerEight \u2194\n      \u2200 v : \u211d \u2192 Fin 8 \u2192 \u211d, AdmissiblePath v \u2192 IsGrid (v 0) \u2192 \u2200 k, LeftClosed v k \u2227 RightIsolation v k := by\n  constructor\n  \u00b7 intro h v hv _ k\n    have hiff := (isoSet_eq_iff_leftClosed v k).mp (lre_isoSet_eq h hv.2 k)\n    exact \u27e8hiff.2.1, hiff.2.2\u27e9\n  \u00b7 intro h\n    refine displacementPath_imp_lonelyRunnerEight ?_\n    intro \u03b3 h\u03b3 harr hgrid s hs k\n    have hadm : AdmissiblePath \u03b3 := \u27e8h\u03b3, harr\u27e9\n    have h0 : (0 : \u211d) \u2208 isoSet \u03b3 k :=\n      \u27e8\u27e8le_rfl, zero_le_one\u27e9, isolation_of_isGrid hgrid k\u27e9\n    obtain \u27e8hL, hR\u27e9 := h \u03b3 hadm hgrid k\n    have := (isoSet_eq_iff_leftClosed \u03b3 k).mpr \u27e8h0, hL, hR\u27e9\n    have hs' : s \u2208 isoSet \u03b3 k := by rw [this]; exact hs\n    exact hs'.2\n\n#print axioms lre_iff_leftClosed_right\n\n/-- The two owed statements together (the bound on every admissible grid-start path, and `SuccessorIsolation`) imply the\nconjecture [L].  Recorded as the sufficiency of the pair; the bound is cap-shaped (rule 7) and is NOT offered as the\nexistence argument.  Whether the conjecture implies the bound is the open point. -/\n"
+      },
+      {
+        "name": "owed_pair_imp_lre",
+        "line": 382,
+        "end_line": 395,
+        "source": "theorem owed_pair_imp_lre\n    (hB : \u2200 v : \u211d \u2192 Fin 8 \u2192 \u211d, AdmissiblePath v \u2192 IsGrid (v 0) \u2192 \u2200 k, PathLonelyBound v k)\n    (hS : \u2200 v : \u211d \u2192 Fin 8 \u2192 \u211d, AdmissiblePath v \u2192 IsGrid (v 0) \u2192 \u2200 k, SuccessorIsolation v k) :\n    LonelyRunnerEight :=\n  lre_iff_leftClosed_right.mpr fun v hv hg k =>\n    \u27e8pathLonelyBound_imp_leftClosed hv.1 (hB v hv hg k), successorIsolation_imp_right (hS v hv hg k)\u27e9\n\n#print axioms owed_pair_imp_lre\n\n/-- OWED: the conjecture implies the uniform bound along every admissible grid-start path.  Equivalent (by\n`pathLonelyBound_iff_localBound`) to a local bound at every point; by `not_localBound_imp_touch` a counterexample would\nneed a point all of whose lonely instants are zero-margin touches.  Asserted nowhere. -/\n-- STANDING: OWED\n"
+      },
+      {
+        "name": "ConjectureGivesBound",
+        "line": 395,
+        "end_line": 401,
+        "source": "def ConjectureGivesBound : Prop :=\n  LonelyRunnerEight \u2192 \u2200 v : \u211d \u2192 Fin 8 \u2192 \u211d, AdmissiblePath v \u2192 IsGrid (v 0) \u2192 \u2200 k, PathLonelyBound v k\n\n/-! ## (4) The margin-positive form is refuted at the AP (Dirichlet) -/\n\n/-- The AP `(1, 2, \u2026, 8)`. -/\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Doors.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Doors.lean",
+    "blocks": [
+      {
+        "name": "global_door_iff",
+        "line": 373,
+        "end_line": 386,
+        "source": "theorem global_door_iff (P : (Fin 8 \u2192 \u211d) \u2192 Fin 8 \u2192 \u211d \u2192 Prop)\n    (hP : \u2200 v, IsArrangement v \u2192 \u2200 k m, IsDmin v k m \u2192 (P v k m \u2194 Isolation v k)) :\n    (\u2200 v, IsArrangement v \u2192 \u2200 k m, IsDmin v k m \u2192 P v k m) \u2194 LonelyRunnerEight := by\n  constructor\n  \u00b7 intro h v hv k\n    obtain \u27e8m, hm\u27e9 := exists_dmin (v := v) k\n    exact (hP v hv k m hm).mp (h v hv k m hm)\n  \u00b7 intro h v hv k m hm\n    exact (hP v hv k m hm).mpr (h v hv k)\n\n#print axioms global_door_iff\n\n/-- Door (C) for all arrangements is the conjecture. -/\n"
+      },
+      {
+        "name": "doorBounded_global_iff",
+        "line": 386,
+        "end_line": 395,
+        "source": "theorem doorBounded_global_iff :\n    (\u2200 v, IsArrangement v \u2192 \u2200 k m, IsDmin v k m \u2192\n      BddAbove (Set.range (cascadeSeq (disparitySet v k) (1 / (8 * m))))) \u2194 LonelyRunnerEight :=\n  global_door_iff _ fun _ hv _ _ hm =>\n    ((doors_agree hv hm).2.1.symm).trans (doors_agree hv hm).1.symm\n\n#print axioms doorBounded_global_iff\n\n/-- Door (E) for all arrangements is the conjecture. -/\n"
+      },
+      {
+        "name": "doorFinite_global_iff",
+        "line": 395,
+        "end_line": 407,
+        "source": "theorem doorFinite_global_iff :\n    (\u2200 v, IsArrangement v \u2192 \u2200 k m, IsDmin v k m \u2192\n      \u2200 d \u2208 disparitySet v k, {n : \u2115 | InWay d (cascadeSeq (disparitySet v k) (1 / (8 * m)) n)}.Finite) \u2194\n      LonelyRunnerEight :=\n  global_door_iff _ fun _ hv _ _ hm =>\n    ((doors_agree hv hm).2.2.2.symm).trans (doors_agree hv hm).1.symm\n\n#print axioms doorFinite_global_iff\n\nend Doors\n\nend Fresh\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Localisation.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Localisation.lean",
+    "blocks": [
+      {
+        "name": "candidateScaleForm_iff",
+        "line": 272,
+        "end_line": 285,
+        "source": "theorem candidateScaleForm_iff : CandidateScaleForm \u2194 LonelyRunnerEight := by\n  unfold CandidateScaleForm LonelyRunnerEight\n  constructor\n  \u00b7 intro h v hv k\n    exact (localisation hv k).mpr ((candidateScaleClear_iff k).mp (h v hv k))\n  \u00b7 intro h v hv k\n    exact (candidateScaleClear_iff k).mpr ((localisation hv k).mp (h v hv k))\n\n#print axioms candidateScaleForm_iff\n\n/-! ## Theorem 10: the certificate for integer disparities -/\n\n/-- The fractional part of `N / M` for integers, `M > 0`. -/\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Cascade.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunnerFresh/Fresh/Cascade.lean",
+    "blocks": [
+      {
+        "name": "cascadeForm_iff",
+        "line": 464,
+        "end_line": 477,
+        "source": "theorem cascadeForm_iff : CascadeForm \u2194 LonelyRunnerEight := by\n  constructor\n  \u00b7 intro h v hv k\n    obtain \u27e8m, hm\u27e9 := exists_dmin (v := v) k\n    exact (cascadeFixes_iff_isolation hv hm).mpr (h v hv k m hm)\n  \u00b7 intro h v hv k m hm\n    exact (cascadeFixes_iff_isolation hv hm).mp (h v hv k)\n\n#print axioms cascadeForm_iff\n\nend Cascade\n\nend Fresh\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean",
+    "blocks": [
+      {
+        "name": "TailBelow17",
+        "line": 1102,
+        "end_line": 1113,
+        "source": "def TailBelow17 : Prop :=\n  \u2200 v : Fin 8 \u2192 \u211d, Fresh.IsArrangement v \u2192 \u2200 (k : Fin 8) (m : \u211d), Fresh.IsDmin v k m \u2192\n    (\u2203 d \u2208 disparitySet v k, 49 * m < d) \u2192\n      Fresh.FilterSkeleton.CascadeLandsBelow17 (disparitySet v k) m\n\n/-! ## The C_L closed form (proved) -/\n\n/-- The per-coordinate C_L arithmetic: a reading's nearest integer outside `{7,8,9,15,16,17}`\nmakes the coordinate's face clear at `x = 1` (`r = base = 1`): for `j = 0` the lower zone\nedge is at most `1 \u2264 max(2n-1,2)`; for `j = 1` the face lies below `7` (`n \u2264 6`) or above\n`9` (`n \u2265 10`); for `j = 2` below `15` (`n \u2264 14`); for `j \u2265 3` the zone starts past `23`. -/\n"
+      },
+      {
+        "name": "allLandBelow17_of_assembly",
+        "line": 1302,
+        "end_line": 1322,
+        "source": "theorem allLandBelow17_of_assembly (hCover : CoverData) (hCP : ClearPointOfCert)\n    (hOneS : OneSidedSound) (hPair : PairwiseSound) (hOutside : OutsideBelow17)\n    (hTail : TailBelow17) : Fresh.FilterSkeleton.AllArrangementsLandBelow17 := by\n  intro v hv k m hm\n  by_cases h17 : \u2200 d \u2208 disparitySet v k, d \u2264 17 * m\n  \u00b7 exact allLandBelow17_of_coverData hCover hCP hOneS hPair hv hm h17\n  \u00b7 push_neg at h17\n    obtain \u27e8d, hdmem, hd17\u27e9 := h17\n    by_cases h49 : \u2200 d' \u2208 disparitySet v k, d' \u2264 49 * m\n    \u00b7 exact hOutside v hv k m hm \u27e8d, hdmem, hd17\u27e9 h49\n    \u00b7 push_neg at h49\n      obtain \u27e8d', hd'mem, hd'49\u27e9 := h49\n      exact hTail v hv k m hm \u27e8d', hd'mem, hd'49\u27e9\n\n#print axioms allLandBelow17_of_assembly\n\n/-- **(d) The full assembly**: the four-branch J2 cover (`CoverData`), the certificate\nsoundness (`ClearPointOfCert`), the one-sided and pairwise soundness, the outside\ncertificates and the tail give the n=8 Lonely Runner conjecture, composed with\n`Fresh.FilterSkeleton.lonelyRunnerEight_of_allLandBelow17`. -/\n"
+      },
+      {
+        "name": "filterAssembly",
+        "line": 1322,
+        "end_line": 1331,
+        "source": "theorem filterAssembly (hCover : CoverData) (hCP : ClearPointOfCert) (hOneS : OneSidedSound)\n    (hPair : PairwiseSound) (hOutside : OutsideBelow17) (hTail : TailBelow17) :\n    Fresh.LonelyRunnerEight :=\n  Fresh.FilterSkeleton.lonelyRunnerEight_of_allLandBelow17\n    (allLandBelow17_of_assembly hCover hCP hOneS hPair hOutside hTail)\n\n#print axioms filterAssembly\n\nend Fresh.FilterAssembly\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Localisation.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Localisation.lean",
+    "blocks": [
+      {
+        "name": "candidateScaleForm_iff",
+        "line": 272,
+        "end_line": 285,
+        "source": "theorem candidateScaleForm_iff : CandidateScaleForm \u2194 LonelyRunnerEight := by\n  unfold CandidateScaleForm LonelyRunnerEight\n  constructor\n  \u00b7 intro h v hv k\n    exact (localisation hv k).mpr ((candidateScaleClear_iff k).mp (h v hv k))\n  \u00b7 intro h v hv k\n    exact (candidateScaleClear_iff k).mpr ((localisation hv k).mp (h v hv k))\n\n#print axioms candidateScaleForm_iff\n\n/-! ## Theorem 10: the certificate for integer disparities -/\n\n/-- The fractional part of `N / M` for integers, `M > 0`. -/\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean",
+    "blocks": [
+      {
+        "name": "filterAssemblyPerBox",
+        "line": 202,
+        "end_line": 219,
+        "source": "theorem filterAssemblyPerBox (hM4 : M4BoxNoCarve) (hCh : ChainBoxSound)\n    (hOutside : OutsideBelow17) (hTail : TailBelow17) : LonelyRunnerEight := by\n  apply lonelyRunnerEight_of_allLandBelow17\n  intro v hv k m hm\n  by_cases h17 : \u2200 d \u2208 disparitySet v k, d \u2264 17 * m\n  \u00b7 exact allLandBelow17_perBox hM4 hCh hv hm h17\n  \u00b7 push_neg at h17\n    obtain \u27e8d, hdmem, hd17\u27e9 := h17\n    by_cases h49 : \u2200 d' \u2208 disparitySet v k, d' \u2264 49 * m\n    \u00b7 exact hOutside v hv k m hm \u27e8d, hdmem, hd17\u27e9 h49\n    \u00b7 push_neg at h49\n      obtain \u27e8d', hd'mem, hd'49\u27e9 := h49\n      exact hTail v hv k m hm \u27e8d', hd'mem, hd'49\u27e9\n\n#print axioms filterAssemblyPerBox\n\nend Fresh.FilterAssemblyPerBox\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandComp.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandComp.lean",
+    "blocks": [
+      {
+        "name": "BandCertData5T",
+        "line": 177,
+        "end_line": 181,
+        "source": "def BandCertData5T (g : Fin 7 \u2192 \u211d) : Prop :=\n  BandFixedR0 g \u2228 BandWindowType g \u2228 BandSeamPlane g \u2228 BandW1 g\n\n/-- `BandCertData5T` is the transportable strengthening of `BandCertData5`. -/\n"
+      },
+      {
+        "name": "bandCertData5_of_certData5T",
+        "line": 181,
+        "end_line": 196,
+        "source": "theorem bandCertData5_of_certData5T {g : Fin 7 \u2192 \u211d} (h : BandCertData5T g) :\n    BandCertData5 g := by\n  rcases h with h | h | h | h\n  \u00b7 exact Or.inl h\n  \u00b7 exact Or.inr (Or.inl h)\n  \u00b7 exact Or.inr (Or.inr (Or.inl h))\n  \u00b7 exact Or.inr (Or.inr (Or.inr (Or.inr h)))\n\n#print axioms bandCertData5_of_certData5T\n\n/-! ## The permutation transport of the position-free schemas -/\n\n/-- `linForm` is permutation-equivariant under the simultaneous reindexing of the\ncoefficient vector and the point (the sum over `Fin 7` commutes with the\npermutation). -/\n"
+      },
+      {
+        "name": "bandCertData5T_perm",
+        "line": 280,
+        "end_line": 295,
+        "source": "theorem bandCertData5T_perm {g : Fin 7 \u2192 \u211d} (\u03c3 : Equiv.Perm (Fin 7))\n    (h : BandCertData5T (fun i => g (\u03c3 i))) : BandCertData5T g := by\n  rcases h with h | h | h | h\n  \u00b7 exact Or.inl (bandFixedR0_perm \u03c3 h)\n  \u00b7 exact Or.inr (Or.inl (bandWindowType_perm \u03c3 h))\n  \u00b7 exact Or.inr (Or.inr (Or.inl (bandSeamPlane_perm \u03c3 h)))\n  \u00b7 exact Or.inr (Or.inr (Or.inr (bandW1_perm \u03c3 h)))\n\n#print axioms bandCertData5T_perm\n\n/-! ## Schema 6: the pinned-position analysis and the conditional transport -/\n\n/-- A side-window-vertex certificate's box pins position `0` to the single reading `1`\n(the `hp0` field), so schema 6 applies ONLY to tuples whose position-0 coordinate is\n`1`. -/\n"
+      },
+      {
+        "name": "bandCertData6S_of_tranches",
+        "line": 639,
+        "end_line": 693,
+        "source": "theorem bandCertData6S_of_tranches\n    (hR1 : \u2200 g : Fin 7 \u2192 \u211d, BandRange g \u2192 \u2200 i, AvoidsZonesAtOne (g i))\n    (h1723 : \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192 17 \u2264 gs 6 \u2227 gs 6 < 23 \u2192\n      BandWindowType gs \u2228 (Fresh.Pinch.TangentPlane 11 3 gs \u2227 PinchBoxes gs) \u2228\n        OffBoxes gs)\n    (hX24 : \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192 23 \u2264 gs 6 \u2227 gs 6 < 25 \u2192\n      BandCertData5T gs \u2228 BandSideWindowV gs)\n    (h2529 : \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192 25 \u2264 gs 6 \u2227 gs 6 < 29 \u2192\n      BulkRowCover gs \u2228 BandWindowType gs)\n    (h2941 : \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192 29 \u2264 gs 6 \u2227 gs 6 < 41 \u2192\n      BandCertData5T gs \u2228 BandSideWindowV gs)\n    (h4149 : \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192 41 \u2264 gs 6 \u2227 gs 6 \u2264 49 \u2192\n      BandCertData5T gs \u2228 BandSideWindowV gs) :\n    \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192\n      BandCertData5 gs \u2228 BandSideWindowV gs := by\n  intro g hr hso\n  -- the R=1 route first: it is per-tuple decidable, no slot needed\n  by_cases havo : \u2200 i, AvoidsZonesAtOne (g i)\n  \u00b7 exact Or.inl (Or.inl (fixedR0_of_clearAtOne fun i =>\n      clearAtOne_coord (g i) (hr.1 i).1 (hr.1 i).2 (havo i)))\n  \u00b7 obtain \u27e8h17, h49, hbands\u27e9 := bandRange_max_in_bands hr hso\n    rcases hbands with hband | hband | hband | hband | hband\n    \u00b7 -- [17,23): window leaves (pending, slot) \u2228 pinch (LANDED) \u2228 off-plane (LANDED)\n      rcases h1723 g hr hso \u27e8le_of_lt h17, hband\u27e9 with hw | \u27e8hplane, hboxes\u27e9 | hboxes\n      \u00b7 exact Or.inl (Or.inr (Or.inl hw))\n      \u00b7 exact Or.inl (Or.inr (Or.inr (Or.inr (Or.inl\n          (bandPinch_tranche_discharged hboxes hplane)))))\n      \u00b7 exact Or.inr (bandCertData6_offplane_slice g hboxes)\n    \u00b7 -- [23,25): X24 (pending, slot)\n      exact (hX24 g hr hso hband).imp (bandCertData5_of_certData5T) id\n    \u00b7 -- [25,29): bulk rows (LANDED) \u2228 window rows (pending, slot)\n      rcases h2529 g hr hso hband with hrow | hw\n      \u00b7 obtain \u27e8row, hrowok, hbox\u27e9 := hrow\n        exact Or.inl (Or.inl (bandBulk_of_mem hrowok hbox))\n      \u00b7 exact Or.inl (Or.inr (Or.inl hw))\n    \u00b7 -- [29,41): window leaves (pending, slot; absorbs the landed [37,39) leaf boxes)\n      exact (h2941 g hr hso hband).imp (bandCertData5_of_certData5T) id\n    \u00b7 -- [41,49]: pending, slot\n      exact (h4149 g hr hso \u27e8hband, h49\u27e9).imp (bandCertData5_of_certData5T) id\n\n#print axioms bandCertData6S_of_tranches\n\n/-! ## The composition at `BandCertData6` strength (the standing \u2200g form) -/\n\n/-- **The band composition at the standing `BandCertData6` strength**: the same five\nper-band slots plus the two permutation-bridge pieces the \u2200g form needs \u2014 the sort\nslot `hSort` (there is a permutation sorting any band tuple; provable but unlanded)\nand the two position-transport slots `hPinchPerm`/`hSwvPerm` (schemas 4 and 6 are\nposition-pinned; schema 6's transport is PROVED conditionally on `\u03c3 0 = 0` in\n`bandSideWindowV_perm_fix0`, and `bandSideWindowV_g_of_sortedCover` shows the\nconditional discharge of the off-plane branch on the pinned tuples).  Every position\nobligation the \u2200g form carries beyond the sorted tranches lives in these two slots \u2014\nnothing else is hidden.  The `hR1` premise is the census's R=1 slot form (see the\nheader; not load-bearing here, the R=1 route is per-tuple). -/\n"
+      },
+      {
+        "name": "bandCertData6_of_tranches",
+        "line": 693,
+        "end_line": 751,
+        "source": "theorem bandCertData6_of_tranches\n    (hR1 : \u2200 g : Fin 7 \u2192 \u211d, BandRange g \u2192 \u2200 i, AvoidsZonesAtOne (g i))\n    (hSort : \u2200 g : Fin 7 \u2192 \u211d, BandRange g \u2192\n      \u2203 \u03c3 : Equiv.Perm (Fin 7), BandSorted (g \u2218 \u03c3))\n    (hPinchPerm : \u2200 (g : Fin 7 \u2192 \u211d) (\u03c3 : Equiv.Perm (Fin 7)),\n      BandPinch (g \u2218 \u03c3) \u2192 BandPinch g)\n    (hSwvPerm : \u2200 (g : Fin 7 \u2192 \u211d) (\u03c3 : Equiv.Perm (Fin 7)),\n      BandSideWindowV (g \u2218 \u03c3) \u2192 BandSideWindowV g)\n    (h1723 : \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192 17 \u2264 gs 6 \u2227 gs 6 < 23 \u2192\n      BandWindowType gs \u2228 (Fresh.Pinch.TangentPlane 11 3 gs \u2227 PinchBoxes gs) \u2228\n        OffBoxes gs)\n    (hX24 : \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192 23 \u2264 gs 6 \u2227 gs 6 < 25 \u2192\n      BandCertData5T gs \u2228 BandSideWindowV gs)\n    (h2529 : \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192 25 \u2264 gs 6 \u2227 gs 6 < 29 \u2192\n      BulkRowCover gs \u2228 BandWindowType gs)\n    (h2941 : \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192 29 \u2264 gs 6 \u2227 gs 6 < 41 \u2192\n      BandCertData5T gs \u2228 BandSideWindowV gs)\n    (h4149 : \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192 41 \u2264 gs 6 \u2227 gs 6 \u2264 49 \u2192\n      BandCertData5T gs \u2228 BandSideWindowV gs) :\n    BandCertData6 := by\n  intro g hr\n  by_cases havo : \u2200 i, AvoidsZonesAtOne (g i)\n  \u00b7 exact Or.inl (Or.inl (fixedR0_of_clearAtOne fun i =>\n      clearAtOne_coord (g i) (hr.1 i).1 (hr.1 i).2 (havo i)))\n  \u00b7 obtain \u27e8\u03c3, hso\u27e9 := hSort g hr\n    have hrgs : BandRange (fun i => g (\u03c3 i)) := bandRange_perm \u03c3 hr\n    obtain \u27e8h17, h49, hbands\u27e9 := bandRange_max_in_bands hrgs hso\n    rcases hbands with hband | hband | hband | hband | hband\n    \u00b7 rcases h1723 (fun i => g (\u03c3 i)) hrgs hso \u27e8le_of_lt h17, hband\u27e9 with\n        hw | \u27e8hplane, hboxes\u27e9 | hboxes\n      \u00b7 exact Or.inl (Or.inr (Or.inl (bandWindowType_perm \u03c3 hw)))\n      \u00b7 exact Or.inl (Or.inr (Or.inr (Or.inr (Or.inl\n          (hPinchPerm g \u03c3 (bandPinch_tranche_discharged hboxes hplane))))))\n      \u00b7 exact Or.inr (hSwvPerm g \u03c3 (bandCertData6_offplane_slice (fun i => g (\u03c3 i)) hboxes))\n    \u00b7 exact (hX24 (fun i => g (\u03c3 i)) hrgs hso hband).imp\n        (fun h5 => bandCertData5_of_certData5T (bandCertData5T_perm \u03c3 h5))\n        (fun h6 => hSwvPerm g \u03c3 h6)\n    \u00b7 rcases h2529 (fun i => g (\u03c3 i)) hrgs hso hband with hrow | hw\n      \u00b7 obtain \u27e8row, hrowok, hbox\u27e9 := hrow\n        exact Or.inl (Or.inl (bandFixedR0_perm \u03c3 (bandBulk_of_mem hrowok hbox)))\n      \u00b7 exact Or.inl (Or.inr (Or.inl (bandWindowType_perm \u03c3 hw)))\n    \u00b7 exact (h2941 (fun i => g (\u03c3 i)) hrgs hso hband).imp\n        (fun h5 => bandCertData5_of_certData5T (bandCertData5T_perm \u03c3 h5))\n        (fun h6 => hSwvPerm g \u03c3 h6)\n    \u00b7 exact (h4149 (fun i => g (\u03c3 i)) hrgs hso \u27e8hband, h49\u27e9).imp\n        (fun h5 => bandCertData5_of_certData5T (bandCertData5T_perm \u03c3 h5))\n        (fun h6 => hSwvPerm g \u03c3 h6)\n\n#print axioms bandCertData6_of_tranches\n\n/-! ## The R=1 tranche's landed wiring and the terminal assembly -/\n\n/-- **The R=1 tranche's landed consumption, at `BandCertData6` strength**: the global\nzone-avoidance premise (exactly `bandCertData_of_avoidsAtOne`'s input shape, the\ncensus's slot form) discharges the whole band data through the landed Stage-2 route.\nNOTE: the premise is FALSE data-side in general (the X24 carves sit in way-zones at\nR = 1) \u2014 the honest per-tuple use of the R=1 route is the `by_cases` branch inside the\ncompositions above. -/\n"
+      },
+      {
+        "name": "bandCertData6_of_avoidsAtOne",
+        "line": 751,
+        "end_line": 762,
+        "source": "theorem bandCertData6_of_avoidsAtOne\n    (h : \u2200 g : Fin 7 \u2192 \u211d, BandRange g \u2192 \u2200 i, AvoidsZonesAtOne (g i)) : BandCertData6 :=\n  bandCertData6_of_bandData (bandCertData_of_avoidsAtOne h)\n\n#print axioms bandCertData6_of_avoidsAtOne\n\n/-- **The terminal assembly, composed from the tranche slots**: the \u2200g composition\nfeeds `Fresh.BandAssembly6.filterAssembly_of_bandData6` with the two proved zone\npremises \u2014 the full chain from the per-band slots to `LonelyRunnerEight`.  The OWED\nset beyond this file's slots is exactly {`TailBelow17`} plus the slots' pending\ndisjuncts (see the header's slot table). -/\n"
+      },
+      {
+        "name": "lonelyRunnerEight_of_trancheSlots",
+        "line": 762,
+        "end_line": 791,
+        "source": "theorem lonelyRunnerEight_of_trancheSlots\n    (hR1 : \u2200 g : Fin 7 \u2192 \u211d, BandRange g \u2192 \u2200 i, AvoidsZonesAtOne (g i))\n    (hSort : \u2200 g : Fin 7 \u2192 \u211d, BandRange g \u2192\n      \u2203 \u03c3 : Equiv.Perm (Fin 7), BandSorted (g \u2218 \u03c3))\n    (hPinchPerm : \u2200 (g : Fin 7 \u2192 \u211d) (\u03c3 : Equiv.Perm (Fin 7)),\n      BandPinch (g \u2218 \u03c3) \u2192 BandPinch g)\n    (hSwvPerm : \u2200 (g : Fin 7 \u2192 \u211d) (\u03c3 : Equiv.Perm (Fin 7)),\n      BandSideWindowV (g \u2218 \u03c3) \u2192 BandSideWindowV g)\n    (h1723 : \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192 17 \u2264 gs 6 \u2227 gs 6 < 23 \u2192\n      BandWindowType gs \u2228 (Fresh.Pinch.TangentPlane 11 3 gs \u2227 PinchBoxes gs) \u2228\n        OffBoxes gs)\n    (hX24 : \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192 23 \u2264 gs 6 \u2227 gs 6 < 25 \u2192\n      BandCertData5T gs \u2228 BandSideWindowV gs)\n    (h2529 : \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192 25 \u2264 gs 6 \u2227 gs 6 < 29 \u2192\n      BulkRowCover gs \u2228 BandWindowType gs)\n    (h2941 : \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192 29 \u2264 gs 6 \u2227 gs 6 < 41 \u2192\n      BandCertData5T gs \u2228 BandSideWindowV gs)\n    (h4149 : \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192 41 \u2264 gs 6 \u2227 gs 6 \u2264 49 \u2192\n      BandCertData5T gs \u2228 BandSideWindowV gs)\n    (hTail : FilterAssembly.TailBelow17) : LonelyRunnerEight :=\n  filterAssembly_of_bandData6\n    Fresh.M4ZoneChunks.m4BoxNoCarvePinned_proved\n    Fresh.ChainZone.chainBoxSoundPinned_proved\n    (bandCertData6_of_tranches hR1 hSort hPinchPerm hSwvPerm h1723 hX24 h2529 h2941 h4149)\n    hTail\n\n#print axioms lonelyRunnerEight_of_trancheSlots\n\nend Fresh.BandNoCarve\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterSkeleton.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterSkeleton.lean",
+    "blocks": [
+      {
+        "name": "lonelyRunnerEight_of_allLandBelow17",
+        "line": 259,
+        "end_line": 268,
+        "source": "theorem lonelyRunnerEight_of_allLandBelow17 (h : AllArrangementsLandBelow17) :\n    LonelyRunnerEight := by\n  intro v hv k\n  obtain \u27e8m, hm\u27e9 := Fresh.Cascade.exists_dmin (v := v) k\n  exact isolation_of_cascadeLandsBelow17 hv hm (h v hv k m hm)\n\n#print axioms lonelyRunnerEight_of_allLandBelow17\n\n/-- All-land-below-17 empties the old remainder: no counterexamples survive. -/\n"
+      },
+      {
+        "name": "no_reducedAdmissible_of_allLandBelow17",
+        "line": 268,
+        "end_line": 279,
+        "source": "theorem no_reducedAdmissible_of_allLandBelow17 (h : AllArrangementsLandBelow17) :\n    \u2200 v : Fin 8 \u2192 \u211d, \u2200 k, \u00ac ReducedAdmissible v k := by\n  intro v k hR\n  obtain \u27e8hv, hni\u27e9 := (reducedAdmissible_iff_not_isolation k).mp hR\n  exact hni (lonelyRunnerEight_of_allLandBelow17 h v (ordered_isArrangement hv) k)\n\n#print axioms no_reducedAdmissible_of_allLandBelow17\n\n/-- Shape completeness (no `ShapeAdmissible`) forces every cascade of an ordered arrangement\nto fix \u2014 every subject is isolated, so the cascade lands (somewhere; the \"below 17\" half is\nowed). -/\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean",
+    "blocks": [
+      {
+        "name": "filterAssembly_of_bandData6",
+        "line": 31,
+        "end_line": 41,
+        "source": "theorem filterAssembly_of_bandData6\n    (hM4 : FilterAssemblyPerBoxV2.M4BoxNoCarvePinned)\n    (hChain : FilterAssemblyPerBoxV2.ChainBoxSoundPinned)\n    (hBand : BandCertData6) (hTail : FilterAssembly.TailBelow17) : LonelyRunnerEight :=\n  FilterAssemblyPerBoxV2.filterAssemblyPerBoxPinned hM4 hChain (bandNoCarve6 hBand) hTail\n\n/-- The band-premise reduction, for the record: the original assembly consumes the\nextended data through the proved `bandCertData6_of_bandData` only in the five-schema\ndirection; at six schemas no reduction to `BandCertData` is possible (the off-plane\ncensus), so this is the form the campaign targets. -/\n"
+      },
+      {
+        "name": "lonelyRunnerEight_of_band_tail6",
+        "line": 41,
+        "end_line": 51,
+        "source": "theorem lonelyRunnerEight_of_band_tail6\n    (hBand : BandCertData6) (hTail : FilterAssembly.TailBelow17) : LonelyRunnerEight :=\n  filterAssembly_of_bandData6\n    Fresh.M4ZoneChunks.m4BoxNoCarvePinned_proved\n    Fresh.ChainZone.chainBoxSoundPinned_proved hBand hTail\n\n#print axioms Fresh.BandNoCarve.filterAssembly_of_bandData6\n#print axioms Fresh.BandNoCarve.lonelyRunnerEight_of_band_tail6\n\nend Fresh.BandNoCarve\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Doors.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Doors.lean",
+    "blocks": [
+      {
+        "name": "global_door_iff",
+        "line": 373,
+        "end_line": 386,
+        "source": "theorem global_door_iff (P : (Fin 8 \u2192 \u211d) \u2192 Fin 8 \u2192 \u211d \u2192 Prop)\n    (hP : \u2200 v, IsArrangement v \u2192 \u2200 k m, IsDmin v k m \u2192 (P v k m \u2194 Isolation v k)) :\n    (\u2200 v, IsArrangement v \u2192 \u2200 k m, IsDmin v k m \u2192 P v k m) \u2194 LonelyRunnerEight := by\n  constructor\n  \u00b7 intro h v hv k\n    obtain \u27e8m, hm\u27e9 := exists_dmin (v := v) k\n    exact (hP v hv k m hm).mp (h v hv k m hm)\n  \u00b7 intro h v hv k m hm\n    exact (hP v hv k m hm).mpr (h v hv k)\n\n#print axioms global_door_iff\n\n/-- Door (C) for all arrangements is the conjecture. -/\n"
+      },
+      {
+        "name": "doorBounded_global_iff",
+        "line": 386,
+        "end_line": 395,
+        "source": "theorem doorBounded_global_iff :\n    (\u2200 v, IsArrangement v \u2192 \u2200 k m, IsDmin v k m \u2192\n      BddAbove (Set.range (cascadeSeq (disparitySet v k) (1 / (8 * m))))) \u2194 LonelyRunnerEight :=\n  global_door_iff _ fun _ hv _ _ hm =>\n    ((doors_agree hv hm).2.1.symm).trans (doors_agree hv hm).1.symm\n\n#print axioms doorBounded_global_iff\n\n/-- Door (E) for all arrangements is the conjecture. -/\n"
+      },
+      {
+        "name": "doorFinite_global_iff",
+        "line": 395,
+        "end_line": 407,
+        "source": "theorem doorFinite_global_iff :\n    (\u2200 v, IsArrangement v \u2192 \u2200 k m, IsDmin v k m \u2192\n      \u2200 d \u2208 disparitySet v k, {n : \u2115 | InWay d (cascadeSeq (disparitySet v k) (1 / (8 * m)) n)}.Finite) \u2194\n      LonelyRunnerEight :=\n  global_door_iff _ fun _ hv _ _ hm =>\n    ((doors_agree hv hm).2.2.2.symm).trans (doors_agree hv hm).1.symm\n\n#print axioms doorFinite_global_iff\n\nend Doors\n\nend Fresh\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/RouteAssembly.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/RouteAssembly.lean",
+    "blocks": [
+      {
+        "name": "lonelyRunnerEight_of_remainder",
+        "line": 59,
+        "end_line": 68,
+        "source": "theorem lonelyRunnerEight_of_remainder\n    (hrem : \u2200 v : Fin 8 \u2192 \u211d, \u2200 k, AdmissibleRUp v k \u2192 Isolation v k) : LonelyRunnerEight := by\n  intro v hv k\n  refine isolation_of_ordered (fun w hw j => ?_) hv k\n  by_cases h : TypesProvedRUp w j\n  \u00b7 exact typesProvedRUp_isolation hw h\n  \u00b7 exact hrem w j \u27e8hw, h\u27e9\n\n/-- The hypothesis is exactly what is owed: link 4 on the remainder is equivalent to `LonelyRunnerEight`. -/\n"
+      },
+      {
+        "name": "remainder_iff",
+        "line": 68,
+        "end_line": 79,
+        "source": "theorem remainder_iff :\n    (\u2200 v : Fin 8 \u2192 \u211d, \u2200 k, AdmissibleRUp v k \u2192 Isolation v k) \u2194 LonelyRunnerEight := by\n  refine \u27e8lonelyRunnerEight_of_remainder, fun h v k hv => h v ?_ k\u27e9\n  exact \u27e8hv.1.1, hv.1.2.injective\u27e9\n\n#print axioms gridWithDeviation_all\n#print axioms isolation_of_ordered\n#print axioms lonelyRunnerEight_of_remainder\n#print axioms remainder_iff\n\nend Fresh.RouteAssembly\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathForm.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathForm.lean",
+    "blocks": [
+      {
+        "name": "displacementPath_imp_lonelyRunnerEight",
+        "line": 177,
+        "end_line": 190,
+        "source": "theorem displacementPath_imp_lonelyRunnerEight : DisplacementPath \u2192 LonelyRunnerEight := by\n  intro hP v hv k\n  obtain \u27e8\u03c0, h\u03c0\u27e9 := exists_sorted v hv.2\n  have hw : IsOrderedArrangement (v \u2218 \u03c0) := \u27e8fun i => hv.1 (\u03c0 i), h\u03c0\u27e9\n  have hall := hP (linePath (v \u2218 \u03c0)) (linePath_continuous _).continuousOn\n    (fun s hs => isArrangement_of_ordered _ (linePath_ordered _ hw s hs))\n    (linePath_zero_isGrid _) 1 \u27e8zero_le_one, le_rfl\u27e9 (\u03c0.symm k)\n  rw [linePath_one, isolation_comp_perm] at hall\n  simpa using hall\n\n#print axioms displacementPath_imp_lonelyRunnerEight\n\n/-- Candidate (a) is a restatement of the conjecture at n = 8. -/\n"
+      },
+      {
+        "name": "displacementPath_iff",
+        "line": 190,
+        "end_line": 196,
+        "source": "theorem displacementPath_iff : DisplacementPath \u2194 LonelyRunnerEight :=\n  \u27e8displacementPath_imp_lonelyRunnerEight, lonelyRunnerEight_imp_displacementPath\u27e9\n\n#print axioms displacementPath_iff\n\nend Fresh\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Framework.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Framework.lean",
+    "blocks": [
+      {
+        "name": "LonelyRunnerEight",
+        "line": 104,
+        "end_line": 113,
+        "source": "def LonelyRunnerEight : Prop :=\n  \u2200 v : Fin 8 \u2192 \u211d, IsArrangement v \u2192 \u2200 k, Isolation v k\n\n/-! ## Candidate statements of \"the displacement is forced\" (plan item 5) -/\n\n/-- (a) Path form (M000, M005): along a continuous path of arrangements that starts at a grid arrangement, every\npoint of the path has an isolation for every subject.  The obstruction is two speeds meeting (rule 4), which the path\nnever reaches because every point is an arrangement.  No cap, covering, density, move count or float. -/\n-- STANDING: OWED\n"
+      },
+      {
+        "name": "lonelyRunnerEight_imp_displacementPath",
+        "line": 160,
+        "end_line": 166,
+        "source": "theorem lonelyRunnerEight_imp_displacementPath : LonelyRunnerEight \u2192 DisplacementPath :=\n  fun h _ _ h\u03b3 _ s hs k => h _ (h\u03b3 s hs) k\n\n#print axioms lonelyRunnerEight_imp_displacementPath\n\nend Fresh\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Cascade.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Cascade.lean",
+    "blocks": [
+      {
+        "name": "cascadeForm_iff",
+        "line": 464,
+        "end_line": 477,
+        "source": "theorem cascadeForm_iff : CascadeForm \u2194 LonelyRunnerEight := by\n  constructor\n  \u00b7 intro h v hv k\n    obtain \u27e8m, hm\u27e9 := exists_dmin (v := v) k\n    exact (cascadeFixes_iff_isolation hv hm).mpr (h v hv k m hm)\n  \u00b7 intro h v hv k m hm\n    exact (cascadeFixes_iff_isolation hv hm).mp (h v hv k)\n\n#print axioms cascadeForm_iff\n\nend Cascade\n\nend Fresh\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean",
+    "blocks": [
+      {
+        "name": "filterAssemblyPerBoxPinned",
+        "line": 113,
+        "end_line": 130,
+        "source": "theorem filterAssemblyPerBoxPinned (hM4 : M4BoxNoCarvePinned) (hCh : ChainBoxSoundPinned)\n    (hOutside : OutsideBelow17) (hTail : TailBelow17) : LonelyRunnerEight := by\n  apply lonelyRunnerEight_of_allLandBelow17\n  intro v hv k m hm\n  by_cases h17 : \u2200 d \u2208 disparitySet v k, d \u2264 17 * m\n  \u00b7 exact allLandBelow17_perBoxPinned hM4 hCh hv hm h17\n  \u00b7 push_neg at h17\n    obtain \u27e8d, hdmem, hd17\u27e9 := h17\n    by_cases h49 : \u2200 d' \u2208 disparitySet v k, d' \u2264 49 * m\n    \u00b7 exact hOutside v hv k m hm \u27e8d, hdmem, hd17\u27e9 h49\n    \u00b7 push_neg at h49\n      obtain \u27e8d', hd'mem, hd'49\u27e9 := h49\n      exact hTail v hv k m hm \u27e8d', hd'mem, hd'49\u27e9\n\n#print axioms filterAssemblyPerBoxPinned\n\nend Fresh.FilterAssemblyPerBoxV2\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/RouteAssemblyNat.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/RouteAssemblyNat.lean",
+    "blocks": [
+      {
+        "name": "lonelyRunnerEight_of_natLonely8",
+        "line": 41,
+        "end_line": 44,
+        "source": "theorem lonelyRunnerEight_of_natLonely8 (h : RealFromNat.NatLonely8) : LonelyRunnerEight :=\n  fun _ hv k => isolation_of_ordered (fun _ hw j => RealFromNat.isolation_of_natLonely8 h hw j) hv k\n\n"
+      },
+      {
+        "name": "lonelyRunnerEight_of_rest6",
+        "line": 44,
+        "end_line": 51,
+        "source": "theorem lonelyRunnerEight_of_rest6 (h : FlankBand.ResidualRest6) : LonelyRunnerEight :=\n  fun _ hv k => isolation_of_ordered (fun _ hw j => FlankBand.isolation_of_rest6 h hw j) hv k\n\n#print axioms lonelyRunnerEight_of_natLonely8\n#print axioms lonelyRunnerEight_of_rest6\n\nend Fresh.RouteAssemblyNat\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssemblyReduced.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssemblyReduced.lean",
+    "blocks": [
+      {
+        "name": "lonelyRunnerEight_of_band_tail",
+        "line": 23,
+        "end_line": 31,
+        "source": "theorem lonelyRunnerEight_of_band_tail (hBand : BandCertData) (hTail : TailBelow17) :\n    LonelyRunnerEight :=\n  filterAssembly_of_bandData Fresh.M4ZoneChunks.m4BoxNoCarvePinned_proved\n    Fresh.ChainZone.chainBoxSoundPinned_proved hBand hTail\n\n#print axioms lonelyRunnerEight_of_band_tail\n\nend Fresh.BandAssemblyReduced\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean",
+    "blocks": [
+      {
+        "name": "lre_isoSet_eq",
+        "line": 58,
+        "end_line": 68,
+        "source": "theorem lre_isoSet_eq (h : LonelyRunnerEight) {v : \u211d \u2192 Fin 8 \u2192 \u211d}\n    (hv : \u2200 s \u2208 Set.Icc (0 : \u211d) 1, IsArrangement (v s)) (k : Fin 8) : isoSet v k = Set.Icc 0 1 := by\n  ext s\n  exact \u27e8fun hs => hs.1, fun hs => \u27e8hs, h _ (hv s hs) k\u27e9\u27e9\n\n#print axioms lre_isoSet_eq\n\n/-- **`LonelyRunnerEight \u2192 SuccessorIsolation`** [L].  Precisely: for every path of arrangements on `[0,1]` and every\nsubject, every `s0 \u2208 isoSet` (that is, every `s0 \u2208 [0,1]`) has `isoSet` as a neighbourhood within `[0,1]`: the\nneighbourhood is `[0,1]` itself. -/\n"
+      },
+      {
+        "name": "lre_imp_successorIsolation",
+        "line": 68,
+        "end_line": 80,
+        "source": "theorem lre_imp_successorIsolation (h : LonelyRunnerEight) {v : \u211d \u2192 Fin 8 \u2192 \u211d}\n    (hv : \u2200 s \u2208 Set.Icc (0 : \u211d) 1, IsArrangement (v s)) (k : Fin 8) : SuccessorIsolation v k := by\n  intro s\u2080 _\n  filter_upwards [self_mem_nhdsWithin] with s hs\n  rw [lre_isoSet_eq h hv k]\n  exact hs\n\n#print axioms lre_imp_successorIsolation\n\n/-- The one-sided persistence: isolation at `s0 < 1` persists on some interval to the right of `s0`.  This is the part of\n`SuccessorIsolation` that the real-line induction uses. -/\n-- STANDING: DEFINITION\n"
+      },
+      {
+        "name": "lre_imp_right",
+        "line": 94,
+        "end_line": 100,
+        "source": "theorem lre_imp_right (h : LonelyRunnerEight) {v : \u211d \u2192 Fin 8 \u2192 \u211d}\n    (hv : \u2200 s \u2208 Set.Icc (0 : \u211d) 1, IsArrangement (v s)) (k : Fin 8) : RightIsolation v k :=\n  successorIsolation_imp_right (lre_imp_successorIsolation h hv k)\n\n#print axioms lre_imp_right\n\n"
+      },
+      {
+        "name": "lre_imp_closed",
+        "line": 100,
+        "end_line": 108,
+        "source": "theorem lre_imp_closed (h : LonelyRunnerEight) {v : \u211d \u2192 Fin 8 \u2192 \u211d}\n    (hv : \u2200 s \u2208 Set.Icc (0 : \u211d) 1, IsArrangement (v s)) (k : Fin 8) : IsClosed (isoSet v k) := by\n  rw [lre_isoSet_eq h hv k]; exact isClosed_Icc\n\n#print axioms lre_imp_closed\n\n/-- `SuccessorIsolation` with `0 \u2208 isoSet` gives only a start interval [L]: openness at `0`.  Nothing beyond the\nfirst interval follows without closedness (see `isoSet_eq_iff`). -/\n"
+      },
+      {
+        "name": "lre_iff_leftClosed_right",
+        "line": 359,
+        "end_line": 382,
+        "source": "theorem lre_iff_leftClosed_right :\n    LonelyRunnerEight \u2194\n      \u2200 v : \u211d \u2192 Fin 8 \u2192 \u211d, AdmissiblePath v \u2192 IsGrid (v 0) \u2192 \u2200 k, LeftClosed v k \u2227 RightIsolation v k := by\n  constructor\n  \u00b7 intro h v hv _ k\n    have hiff := (isoSet_eq_iff_leftClosed v k).mp (lre_isoSet_eq h hv.2 k)\n    exact \u27e8hiff.2.1, hiff.2.2\u27e9\n  \u00b7 intro h\n    refine displacementPath_imp_lonelyRunnerEight ?_\n    intro \u03b3 h\u03b3 harr hgrid s hs k\n    have hadm : AdmissiblePath \u03b3 := \u27e8h\u03b3, harr\u27e9\n    have h0 : (0 : \u211d) \u2208 isoSet \u03b3 k :=\n      \u27e8\u27e8le_rfl, zero_le_one\u27e9, isolation_of_isGrid hgrid k\u27e9\n    obtain \u27e8hL, hR\u27e9 := h \u03b3 hadm hgrid k\n    have := (isoSet_eq_iff_leftClosed \u03b3 k).mpr \u27e8h0, hL, hR\u27e9\n    have hs' : s \u2208 isoSet \u03b3 k := by rw [this]; exact hs\n    exact hs'.2\n\n#print axioms lre_iff_leftClosed_right\n\n/-- The two owed statements together (the bound on every admissible grid-start path, and `SuccessorIsolation`) imply the\nconjecture [L].  Recorded as the sufficiency of the pair; the bound is cap-shaped (rule 7) and is NOT offered as the\nexistence argument.  Whether the conjecture implies the bound is the open point. -/\n"
+      },
+      {
+        "name": "owed_pair_imp_lre",
+        "line": 382,
+        "end_line": 395,
+        "source": "theorem owed_pair_imp_lre\n    (hB : \u2200 v : \u211d \u2192 Fin 8 \u2192 \u211d, AdmissiblePath v \u2192 IsGrid (v 0) \u2192 \u2200 k, PathLonelyBound v k)\n    (hS : \u2200 v : \u211d \u2192 Fin 8 \u2192 \u211d, AdmissiblePath v \u2192 IsGrid (v 0) \u2192 \u2200 k, SuccessorIsolation v k) :\n    LonelyRunnerEight :=\n  lre_iff_leftClosed_right.mpr fun v hv hg k =>\n    \u27e8pathLonelyBound_imp_leftClosed hv.1 (hB v hv hg k), successorIsolation_imp_right (hS v hv hg k)\u27e9\n\n#print axioms owed_pair_imp_lre\n\n/-- OWED: the conjecture implies the uniform bound along every admissible grid-start path.  Equivalent (by\n`pathLonelyBound_iff_localBound`) to a local bound at every point; by `not_localBound_imp_touch` a counterexample would\nneed a point all of whose lonely instants are zero-margin touches.  Asserted nowhere. -/\n-- STANDING: OWED\n"
+      },
+      {
+        "name": "ConjectureGivesBound",
+        "line": 395,
+        "end_line": 401,
+        "source": "def ConjectureGivesBound : Prop :=\n  LonelyRunnerEight \u2192 \u2200 v : \u211d \u2192 Fin 8 \u2192 \u211d, AdmissiblePath v \u2192 IsGrid (v 0) \u2192 \u2200 k, PathLonelyBound v k\n\n/-! ## (4) The margin-positive form is refuted at the AP (Dirichlet) -/\n\n/-- The AP `(1, 2, \u2026, 8)`. -/\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean",
+    "blocks": [
+      {
+        "name": "BandCertData",
+        "line": 99,
+        "end_line": 108,
+        "source": "def BandCertData : Prop :=\n  \u2200 g : Fin 7 \u2192 \u211d, BandRange g \u2192\n    BandFixedR0 g \u2228 BandWindowType g \u2228 BandSeamPlane g \u2228 BandPinch g \u2228 BandW1 g\n\n/-! ## Stage 1: the per-schema wiring to the uniform clear point -/\n\n/-- The no-carve route to the clear point: `NoCarve g` gives a lonely instant\n`t \u2208 [1/8, 7/8]` (`notCarve_witness`), hence the clear point `s = 8t \u2208 [1,7]` (the same\ntransport as `allLandBelow17_of_coverData`'s no-carve branches). -/\n"
+      },
+      {
+        "name": "outsideBelow17_of_bandData",
+        "line": 288,
+        "end_line": 303,
+        "source": "theorem outsideBelow17_of_bandData (hData : BandCertData) : OutsideBelow17 := by\n  intro v hv k m hm hex hmax\n  obtain \u27e8g, hrange, himage\u27e9 := bandTuple hv hm hex hmax\n  -- [PROVISIONAL: covering] \u2014 the band-totality step: every normalized reading-tuple of\n  -- the band carries a certificate (`BandCertData`).  Claim it supports:\n  -- `OutsideBelow17` for this arrangement (the cascade lands below 17), via the schema\n  -- soundness wired above and the core bridge (rule 7(b)).\n  obtain \u27e8s, hs1, hs2, hsw, hcl\u27e9 := clearPoint_of_bandCert (hData g hrange)\n  exact cascadeLandsBelow17_of_clearPoint hv hm s hs1 hs2 hsw (clear_of_image himage hcl)\n\n#print axioms outsideBelow17_of_bandData\n\n/-- **The main theorem, `OutsideBelow17`'s statement verbatim** (unfolded\nstatement-for-statement from `Fresh.FilterAssembly.OutsideBelow17`): the band certificates\ngive the outside branch of the n=8 filter assembly. -/\n"
+      },
+      {
+        "name": "bandNoCarve",
+        "line": 303,
+        "end_line": 317,
+        "source": "theorem bandNoCarve (hData : BandCertData) :\n    \u2200 v : Fin 8 \u2192 \u211d, Fresh.IsArrangement v \u2192 \u2200 (k : Fin 8) (m : \u211d), Fresh.IsDmin v k m \u2192\n      (\u2203 d \u2208 disparitySet v k, 17 * m < d) \u2192 (\u2200 d \u2208 disparitySet v k, d \u2264 49 * m) \u2192\n      Fresh.FilterSkeleton.CascadeLandsBelow17 (disparitySet v k) m :=\n  outsideBelow17_of_bandData hData\n\n#print axioms bandNoCarve\n\n/-! ## Stage 2: the parametric `R = 1` discharge (band analogue of `cL_one`) -/\n\n/-- `x` avoids the open way-zones `(8j\u22121, 8j+1)` of the laps `j = 1..6` (the zones met by\n`[1,49]` at `R = 1`): the decidable per-reading avoidance datum of the `R = 1` clear\npoint. -/\n-- STANDING: DEFINITION\n"
+      },
+      {
+        "name": "bandCertData_of_avoidsAtOne",
+        "line": 398,
+        "end_line": 410,
+        "source": "theorem bandCertData_of_avoidsAtOne\n    (h : \u2200 g : Fin 7 \u2192 \u211d, BandRange g \u2192 \u2200 i, AvoidsZonesAtOne (g i)) :\n    BandCertData := by\n  intro g hrg\n  refine Or.inl (fixedR0_of_clearAtOne ?_)\n  intro i\n  exact clearAtOne_coord (g i) (hrg.1 i).1 (hrg.1 i).2 (h g hrg i)\n\n#print axioms bandCertData_of_avoidsAtOne\n\n/-- The composed `R = 1` discharge: band readings all avoiding the `R = 1` way-zones give\n`OutsideBelow17` directly. -/\n"
+      },
+      {
+        "name": "filterAssembly_of_bandData",
+        "line": 417,
+        "end_line": 427,
+        "source": "theorem filterAssembly_of_bandData\n    (hM4 : FilterAssemblyPerBoxV2.M4BoxNoCarvePinned)\n    (hChain : FilterAssemblyPerBoxV2.ChainBoxSoundPinned)\n    (hBand : BandCertData) (hTail : TailBelow17) : LonelyRunnerEight :=\n  FilterAssemblyPerBoxV2.filterAssemblyPerBoxPinned hM4 hChain\n    (outsideBelow17_of_bandData hBand) hTail\n\n#print axioms filterAssembly_of_bandData\n\nend Fresh.BandNoCarve\n"
+      }
+    ]
+  },
+  {
+    "group": "current",
+    "id": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/LeftClosedAlone.lean",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/LeftClosedAlone.lean",
+    "blocks": [
+      {
+        "name": "leftClosed_imp_lre",
+        "line": 340,
+        "end_line": 350,
+        "source": "theorem leftClosed_imp_lre\n    (h : \u2200 v : \u211d \u2192 Fin 8 \u2192 \u211d, AdmissiblePath v \u2192 IsGrid (v 0) \u2192 \u2200 k, LeftClosed v k) : LonelyRunnerEight := by\n  intro v hv k\n  obtain \u27e8\u03c0, h\u03c0\u27e9 := exists_sorted v hv.2\n  have hw : IsOrderedArrangement (v \u2218 \u03c0) := \u27e8fun i => hv.1 (\u03c0 i), h\u03c0\u27e9\n  have := ordered_isolation_of_leftClosed h hw (\u03c0.symm k)\n  rw [isolation_comp_perm] at this\n  simpa using this\n\n/-- **The conjecture is equivalent to `LeftClosed` alone** along admissible grid-start paths [L]. -/\n"
+      },
+      {
+        "name": "lre_iff_leftClosed",
+        "line": 350,
+        "end_line": 358,
+        "source": "theorem lre_iff_leftClosed :\n    LonelyRunnerEight \u2194 \u2200 v : \u211d \u2192 Fin 8 \u2192 \u211d, AdmissiblePath v \u2192 IsGrid (v 0) \u2192 \u2200 k, LeftClosed v k :=\n  \u27e8fun h v hv hg k => (lre_iff_leftClosed_right.mp h v hv hg k).1, leftClosed_imp_lre\u27e9\n\n#print axioms leftClosed_imp_lre\n#print axioms lre_iff_leftClosed\n\nend Fresh.LeftClosedAlone\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "b2fa50a8c5959e4519f89248eb5b09c946a85acf",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/b2fa50a8c5959e4519f89248eb5b09c946a85acf.lean",
+    "blocks": [
+      {
+        "name": "NatLonely8",
+        "line": 25,
+        "end_line": 28,
+        "source": "def NatLonely8 : Prop :=\n  \u2200 S : Finset \u2115, (\u2200 d \u2208 S, 0 < d) \u2192 S.card \u2264 7 \u2192 \u2203 t : \u211d, 0 < t \u2227 \u2200 d \u2208 S, (1 / 8 : \u211d) \u2264 distInt ((d : \u211d) * t)\n\n"
+      },
+      {
+        "name": "existence8_of_nat",
+        "line": 28,
+        "end_line": 40,
+        "source": "theorem existence8_of_nat (h : NatLonely8) : ExistenceAtN 8 := by\n  have := LRC.RealTransferN.existenceAtN_of_nat (n := 5)\n    (fun S hp hc => by\n      obtain \u27e8t, ht, hl\u27e9 := h S hp (by omega)\n      refine \u27e8t, ht, fun d hd => ?_\u27e9\n      rw [Fresh.NativeOrdersFree.circDist_eq]\n      have := hl d hd\n      norm_num\n      simpa using this)\n    LRC.OrderSevenNative.existenceAtN_seven\n  simpa using this\n\n"
+      },
+      {
+        "name": "real_clear_of_nat",
+        "line": 40,
+        "end_line": 49,
+        "source": "theorem real_clear_of_nat (h : NatLonely8) (ds : Finset \u211d) (hpos : \u2200 d \u2208 ds, 0 < d) (hcard : ds.card \u2264 7) :\n    \u2203 t : \u211d, 0 < t \u2227 \u2200 d \u2208 ds, (1 / 8 : \u211d) \u2264 distInt (d * t) := by\n  obtain \u27e8t, ht, hl\u27e9 := existence8_of_nat h ds hpos (by simpa using hcard)\n  refine \u27e8t, ht, fun d hd => ?_\u27e9\n  have := hl d hd\n  rw [Fresh.NativeOrdersFree.circDist_eq] at this\n  norm_num at this \u22a2\n  simpa using this\n\n"
+      },
+      {
+        "name": "isolation_of_natLonely8",
+        "line": 49,
+        "end_line": 60,
+        "source": "theorem isolation_of_natLonely8 (h : NatLonely8) {v : Fin 8 \u2192 \u211d} (hv : IsOrderedArrangement v) (k : Fin 8) : Isolation v k := by\n  obtain \u27e8t, ht, hl\u27e9 := real_clear_of_nat h (disparitySet v k) (fun d hd => Fresh.AdmissibleFlank.disp_pos hv.2.injective hd)\n    (Fresh.FreeStep.disp_card_le_seven v k)\n  refine \u27e8t, ht, ?_\u27e9\n  rw [Fresh.Localisation.isolatedAt_iff]\n  exact hl\n\n#print axioms existence8_of_nat\n#print axioms isolation_of_natLonely8\n\nend Fresh.RealFromNatFree\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "0d1173c7bc77128f38ba2041c2abf03f884a77b5",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/0d1173c7bc77128f38ba2041c2abf03f884a77b5.lean",
+    "blocks": [
+      {
+        "name": "BandCertData",
+        "line": 164,
+        "end_line": 173,
+        "source": "def BandCertData : Prop :=\n  \u2200 g : Fin 7 \u2192 \u211d, BandRange g \u2192\n    BandFixedR0 g \u2228 BandWindowType g \u2228 BandSeamPlane g \u2228 BandPinch g\n\n/-! ## Stage 1: the per-schema wiring to the uniform clear point -/\n\n/-- The no-carve route to the clear point: `NoCarve g` gives a lonely instant\n`t \u2208 [1/8, 7/8]` (`notCarve_witness`), hence the clear point `s = 8t \u2208 [1,7]` (the same\ntransport as `allLandBelow17_of_coverData`'s no-carve branches). -/\n"
+      },
+      {
+        "name": "outsideBelow17_of_bandData",
+        "line": 343,
+        "end_line": 358,
+        "source": "theorem outsideBelow17_of_bandData (hData : BandCertData) : OutsideBelow17 := by\n  intro v hv k m hm hex hmax\n  obtain \u27e8g, hrange, himage\u27e9 := bandTuple hv hm hex hmax\n  -- [PROVISIONAL: covering] \u2014 the band-totality step: every normalized reading-tuple of\n  -- the band carries one of the four schemas (`BandCertData`).  Claim it supports:\n  -- `OutsideBelow17` for this arrangement (the cascade lands below 17), via the schema\n  -- soundness wired above and the core bridge (rule 7(b)).\n  obtain \u27e8s, hs1, hs2, hsw, hcl\u27e9 := clearPoint_of_bandCert (hData g hrange)\n  exact cascadeLandsBelow17_of_clearPoint hv hm s hs1 hs2 hsw (clear_of_image himage hcl)\n\n#print axioms outsideBelow17_of_bandData\n\n/-- **The main theorem, `OutsideBelow17`'s statement verbatim** (unfolded\nstatement-for-statement from `Fresh.FilterAssembly.OutsideBelow17`): the band certificates\ngive the outside branch of the n=8 filter assembly. -/\n"
+      },
+      {
+        "name": "bandNoCarve",
+        "line": 358,
+        "end_line": 372,
+        "source": "theorem bandNoCarve (hData : BandCertData) :\n    \u2200 v : Fin 8 \u2192 \u211d, Fresh.IsArrangement v \u2192 \u2200 (k : Fin 8) (m : \u211d), Fresh.IsDmin v k m \u2192\n      (\u2203 d \u2208 disparitySet v k, 17 * m < d) \u2192 (\u2200 d \u2208 disparitySet v k, d \u2264 49 * m) \u2192\n      Fresh.FilterSkeleton.CascadeLandsBelow17 (disparitySet v k) m :=\n  outsideBelow17_of_bandData hData\n\n#print axioms bandNoCarve\n\n/-! ## Stage 2: the parametric `R = 1` discharge (band analogue of `cL_one`) -/\n\n/-- `x` avoids the open way-zones `(8j\u22121, 8j+1)` of the laps `j = 1..6` (the zones met by\n`[1,49]` at `R = 1`): the decidable per-reading avoidance datum of the `R = 1` clear\npoint. -/\n-- STANDING: DEFINITION\n"
+      },
+      {
+        "name": "bandCertData_of_avoidsAtOne",
+        "line": 453,
+        "end_line": 465,
+        "source": "theorem bandCertData_of_avoidsAtOne\n    (h : \u2200 g : Fin 7 \u2192 \u211d, BandRange g \u2192 \u2200 i, AvoidsZonesAtOne (g i)) :\n    BandCertData := by\n  intro g hrg\n  refine Or.inl (fixedR0_of_clearAtOne ?_)\n  intro i\n  exact clearAtOne_coord (g i) (hrg.1 i).1 (hrg.1 i).2 (h g hrg i)\n\n#print axioms bandCertData_of_avoidsAtOne\n\n/-- The composed `R = 1` discharge: band readings all avoiding the `R = 1` way-zones give\n`OutsideBelow17` directly. -/\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "9087cf771feb4e99e4332a43c42e294399f296c7",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/9087cf771feb4e99e4332a43c42e294399f296c7.lean",
+    "blocks": [
+      {
+        "name": "TailBelow17",
+        "line": 1098,
+        "end_line": 1109,
+        "source": "def TailBelow17 : Prop :=\n  \u2200 v : Fin 8 \u2192 \u211d, Fresh.IsArrangement v \u2192 \u2200 (k : Fin 8) (m : \u211d), Fresh.IsDmin v k m \u2192\n    (\u2203 d \u2208 disparitySet v k, 49 * m < d) \u2192\n      Fresh.FilterSkeleton.CascadeLandsBelow17 (disparitySet v k) m\n\n/-! ## The C_L closed form (proved) -/\n\n/-- The per-coordinate C_L arithmetic: a reading's nearest integer outside `{7,8,9,15,16,17}`\nmakes the coordinate's face clear at `x = 1` (`r = base = 1`): for `j = 0` the lower zone\nedge is at most `1 \u2264 max(2n-1,2)`; for `j = 1` the face lies below `7` (`n \u2264 6`) or above\n`9` (`n \u2265 10`); for `j = 2` below `15` (`n \u2264 14`); for `j \u2265 3` the zone starts past `23`. -/\n"
+      },
+      {
+        "name": "allLandBelow17_of_assembly",
+        "line": 1298,
+        "end_line": 1318,
+        "source": "theorem allLandBelow17_of_assembly (hCover : CoverData) (hCP : ClearPointOfCert)\n    (hOneS : OneSidedSound) (hPair : PairwiseSound) (hOutside : OutsideBelow17)\n    (hTail : TailBelow17) : Fresh.FilterSkeleton.AllArrangementsLandBelow17 := by\n  intro v hv k m hm\n  by_cases h17 : \u2200 d \u2208 disparitySet v k, d \u2264 17 * m\n  \u00b7 exact allLandBelow17_of_coverData hCover hCP hOneS hPair hv hm h17\n  \u00b7 push_neg at h17\n    obtain \u27e8d, hdmem, hd17\u27e9 := h17\n    by_cases h49 : \u2200 d' \u2208 disparitySet v k, d' \u2264 49 * m\n    \u00b7 exact hOutside v hv k m hm \u27e8d, hdmem, hd17\u27e9 h49\n    \u00b7 push_neg at h49\n      obtain \u27e8d', hd'mem, hd'49\u27e9 := h49\n      exact hTail v hv k m hm \u27e8d', hd'mem, hd'49\u27e9\n\n#print axioms allLandBelow17_of_assembly\n\n/-- **(d) The full assembly**: the four-branch J2 cover (`CoverData`), the certificate\nsoundness (`ClearPointOfCert`), the one-sided and pairwise soundness, the outside\ncertificates and the tail give the n=8 Lonely Runner conjecture, composed with\n`Fresh.FilterSkeleton.lonelyRunnerEight_of_allLandBelow17`. -/\n"
+      },
+      {
+        "name": "filterAssembly",
+        "line": 1318,
+        "end_line": 1327,
+        "source": "theorem filterAssembly (hCover : CoverData) (hCP : ClearPointOfCert) (hOneS : OneSidedSound)\n    (hPair : PairwiseSound) (hOutside : OutsideBelow17) (hTail : TailBelow17) :\n    Fresh.LonelyRunnerEight :=\n  Fresh.FilterSkeleton.lonelyRunnerEight_of_allLandBelow17\n    (allLandBelow17_of_assembly hCover hCP hOneS hPair hOutside hTail)\n\n#print axioms filterAssembly\n\nend Fresh.FilterAssembly\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "e6afbcab930df1d4e09b8a722cd2b91ba85caf0f",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/e6afbcab930df1d4e09b8a722cd2b91ba85caf0f.lean",
+    "blocks": [
+      {
+        "name": "lonelyRunnerEight_of_allLandBelow17",
+        "line": 256,
+        "end_line": 272,
+        "source": "theorem lonelyRunnerEight_of_allLandBelow17 (h : AllArrangementsLandBelow17) :\n    LonelyRunnerEight := by\n  intro v hv k\n  obtain \u27e8m, hm\u27e9 := Fresh.Cascade.exists_dmin (v := v) k\n  exact isolation_of_cascadeLandsBelow17 hv hm (h v hv k m hm)\n\n#print axioms lonelyRunnerEight_of_allLandBelow17\n\n/-! (Transfer copy: the shape-bridge fragments and `FilterShapeBridge` are omitted here; they\nneed `Fresh.CatalogueCoalescence` and `Fresh.ShapeRoot`, which are not part of the kernel.) -/\n\n/-- A certificate spine: a predicate on (readings, landing) certifying the outcome.  The Nov-4\nenvelope and box systems do not nest (J, 2026-11-06), so ONE spine must carry the whole\nargument; the box spine is the one that tiles J2.  `FilterCompleteVia C` relativises the\ncompleteness target to the chosen spine `C`. -/\n-- STANDING: DEFINITION\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "04901b0fb88bc136f551c07200cc2000b581f5e4",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/04901b0fb88bc136f551c07200cc2000b581f5e4.lean",
+    "blocks": [
+      {
+        "name": "classical_eight_of_integer_clearance",
+        "line": 71,
+        "end_line": 110,
+        "source": "theorem classical_eight_of_integer_clearance\n    (hc : \u2200 q : Fin 7 \u2192 \u2124, (\u2200 i, 0 < q i) \u2192 Clears (fun i => (q i : \u211d)) (1/8)) :\n    LRC.Spec.ExistenceAt8_cascade \u2227 LonelyRunnerEight := by\n  classical\n  have hn : \u2200 S : Finset \u2115, (\u2200 d \u2208 S, 0 < d) \u2192 S.card \u2264 7 \u2192\n      \u2203 t : \u211d, 0 < t \u2227 \u2200 d \u2208 S, (8 : \u211d)\u207b\u00b9 \u2264 circDist ((d : \u211d) * t) := by\n    intro S hS hcard\n    by_cases hsmall : S.card \u2264 6\n    \u00b7 let W := S.image (fun d : \u2115 => (d : \u211d))\n      have hwpos : \u2200 d \u2208 W, 0 < d := by\n        intro d hd\n        obtain \u27e8a,ha,rfl\u27e9 := Finset.mem_image.mp hd\n        exact_mod_cast hS a ha\n      have hwcard : W.card \u2264 6 := Finset.card_image_le.trans hsmall\n      obtain \u27e8t,ht,hwt\u27e9 := LRC.OrderSevenN.existenceAtN_seven W hwpos (by simpa using hwcard)\n      refine \u27e8t,ht,fun d hd => ?_\u27e9\n      have hh := hwt (d : \u211d) (Finset.mem_image_of_mem _ hd)\n      change (7 : \u211d)\u207b\u00b9 \u2264 circDist ((d : \u211d) * t) at hh\n      exact (by norm_num : (8 : \u211d)\u207b\u00b9 \u2264 (7 : \u211d)\u207b\u00b9).trans hh\n    have he : S.card = 7 := by omega\n    let e := S.equivFinOfCardEq he\n    let q (i : Fin 7) : \u2124 := (e.symm i : S).val\n    have hq (i : Fin 7) : 0 < q i := by\n      change 0 < ((e.symm i : S).val : \u2124)\n      exact_mod_cast hS _ (e.symm i).property\n    obtain \u27e8t,ht,htq\u27e9 := hc q hq\n    refine \u27e8t,ht,fun d hd => ?_\u27e9\n    have hh := htq (e \u27e8d,hd\u27e9)\n    simpa [q, Fresh.distInt_eq_fract, circDist, one_div] using hh\n  have hex := LRC.OrderEightN.existenceAt8_of_nat hn\n  have hold := LRC.Spec.lonelyRunnerAt8_of_existence hex\n  refine \u27e8LRC.Spec.target_forms_agree.mp hex,fun v hv k => ?_\u27e9\n  obtain \u27e8t,ht,hvt\u27e9 := hold v hv.2 k\n  refine \u27e8t,ht,fun i hi => ?_\u27e9\n  rw [Fresh.distInt_eq_fract, show (v i - v k)*t = v i*t - v k*t by ring]\n  simpa [circDist,one_div] using hvt i hi\n\n/-- The classical eight-runner target follows from the weak clearance\nof a finite set of positive integer disparity profiles. -/\n"
+      },
+      {
+        "name": "classical_eight_of_finite_integer_profiles",
+        "line": 110,
+        "end_line": 126,
+        "source": "theorem classical_eight_of_finite_integer_profiles :\n    \u2203 F : Finset (Fin 7 \u2192 \u2124), (\u2200 q \u2208 F, \u2200 i, 0 < q i) \u2227\n      ((\u2200 q \u2208 F, Clears (fun i => (q i : \u211d)) (1/8)) \u2192\n        LRC.Spec.ExistenceAt8_cascade \u2227 LonelyRunnerEight) := by\n  classical\n  obtain \u27e8F,hpos,hF\u27e9 := explicit_integer_profiles (fun _ => merged_phase)\n  refine \u27e8F,hpos,fun hc => ?_\u27e9\n  apply classical_eight_of_integer_clearance\n  intro q hq\n  rcases hF q hq with hclear | \u27e8p,hp,c,he\u27e9\n  \u00b7 obtain \u27e8t,ht,h\u27e9 := hclear\n    exact \u27e8t,ht,fun i => (h i).le\u27e9\n  \u00b7 exact clears_of_positive_multiple hq (hpos p hp) \u27e8c,he\u27e9 (hc p hp)\n\n/-- A closed modular test on a single integer profile. The lap index\nranges over one period, and both endpoints of the clear band are allowed. -/\n"
+      },
+      {
+        "name": "classical_eight_of_finite_certificates",
+        "line": 176,
+        "end_line": 189,
+        "source": "theorem classical_eight_of_finite_certificates :\n    \u2203 F : Finset (Fin 7 \u2192 \u2124), (\u2200 q \u2208 F, \u2200 i, 0 < q i) \u2227\n      ((\u2200 q \u2208 F, ProfileCertificate q) \u2192 LRC.Spec.ExistenceAt8_cascade \u2227 LonelyRunnerEight) := by\n  obtain \u27e8F,hpos,hF\u27e9 := classical_eight_of_finite_integer_profiles\n  exact \u27e8F,hpos,fun h => hF fun q hq =>\n    (profileCertificate_iff_clears q (hpos q hq)).mp (h q hq)\u27e9\n\n#print axioms classical_eight_of_finite_integer_profiles\n#print axioms profileCertificate_iff_clears\n#print axioms classical_eight_of_finite_certificates\n\nend\nend Fresh.FiniteRelations\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "9a595930a3f617ef13d383fbb6192afcc8b248de",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/9a595930a3f617ef13d383fbb6192afcc8b248de.lean",
+    "blocks": [
+      {
+        "name": "classical_eight_of_finite_open_residual",
+        "line": 82,
+        "end_line": 95,
+        "source": "theorem classical_eight_of_finite_open_residual :\n    \u2203 F : Finset (Fin 7 \u2192 \u2124), (\u2200 q \u2208 F, \u2200 i, 0 < q i) \u2227\n      ((\u2200 q \u2208 F, OpenResidual (primitiveReadings q) \u2192 ProfileCertificate q) \u2192\n        LRC.Spec.ExistenceAt8_cascade \u2227 LonelyRunnerEight) := by\n  classical\n  obtain \u27e8F,hpos,hF\u27e9 := classical_eight_of_finite_certificates\n  refine \u27e8F,hpos,fun h => hF fun q hq => ?_\u27e9\n  by_cases hr : OpenResidual (primitiveReadings q)\n  \u00b7 exact h q hq hr\n  \u00b7 exact profileCertificate_of_outside_residual q (hpos q hq) hr\n\n/-- A numerical cutoff and the older arithmetic dispatch reduce the\nclassical target to primitive sets within the bound that survive the dispatch. -/\n"
+      },
+      {
+        "name": "classical_eight_of_bounded_open_residual",
+        "line": 95,
+        "end_line": 129,
+        "source": "theorem classical_eight_of_bounded_open_residual\n    (h : \u2200 S : Finset \u2115, OpenResidual S \u2192 (\u2200 d \u2208 S, 0 < d \u2227 d \u2264 (6*100352)^6) \u2192\n      \u2203 t : \u211d, 0 < t \u2227 \u2200 d \u2208 S, (8:\u211d)\u207b\u00b9 \u2264 circDist ((d : \u211d) * t)) :\n    LRC.Spec.ExistenceAt8_cascade \u2227 LonelyRunnerEight := by\n  apply classical_eight_of_integer_clearance\n  intro p hp\n  by_cases hs : StrictlyClears (fun i => (p i : \u211d)) (1/8)\n  \u00b7 obtain \u27e8t,ht,hw\u27e9 := hs\n    exact \u27e8t,ht,fun i => (hw i).le\u27e9\n  obtain \u27e8q,hq,c,he\u27e9 := explicit_bounded_representative (fun _ => merged_phase) p hp hs\n  have hqpos : \u2200 i, 0 < q i := fun i => (hq i).1\n  apply clears_of_positive_multiple hp hqpos \u27e8c,he\u27e9\n  apply (profileCertificate_iff_clears q hqpos).mp\n  apply profileCertificate_of_residual_clearance q hqpos\n  intro hr\n  apply h _ hr\n  intro d hd\n  obtain \u27e8i,_,rfl\u27e9 := Finset.mem_image.mp hd\n  constructor\n  \u00b7 have ha : 0 < (q i).toNat := by have := hqpos i; omega\n    have hg : Finset.univ.gcd (fun j : Fin 7 => (q j).toNat) \u2223 (q i).toNat :=\n      Finset.gcd_dvd (Finset.mem_univ i)\n    exact Nat.div_pos (Nat.le_of_dvd ha hg) (Nat.pos_of_dvd_of_pos hg ha)\n  \u00b7 apply (Nat.div_le_self _ _).trans\n    have hi : ((q i).toNat : \u2124) \u2264 (6*100352)^6 := by\n      rw [Int.toNat_of_nonneg (hqpos i).le]\n      exact (hq i).2\n    exact_mod_cast hi\n\n#print axioms profileCertificate_of_outside_residual\n#print axioms classical_eight_of_finite_open_residual\n#print axioms classical_eight_of_bounded_open_residual\n\nend Fresh.FiniteRelations\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "d9c048fb3c5076c646c9734dd3142fdc914094fa",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/d9c048fb3c5076c646c9734dd3142fdc914094fa.lean",
+    "blocks": [
+      {
+        "name": "lonelyRunnerEight_iff_exact_four_kernels",
+        "line": 70,
+        "end_line": 93,
+        "source": "theorem lonelyRunnerEight_iff_exact_four_kernels :\n    \u2203 N : \u2115, LonelyRunnerEight \u2194\n      \u2200 A : RowTable 7 4 N, Module.finrank \u211d (LinearMap.range (evaluate (tableRows A))) = 4 \u2192\n      \u2200 v : Fin 8 \u2192 \u211d, IsArrangement v \u2192 \u2200 k : Fin 8,\n        (fun i => |v (k.succAbove i)-v k|) \u2208 LinearMap.ker (evaluate (tableRows A)) \u2192\n        Isolation v k := by\n  obtain \u27e8N,h\u27e9 := positive_clear_or_exact_four_kernel 7\n  refine \u27e8N,\u27e8fun h _ _ v hv k _ => h v hv k,?_\u27e9\u27e9\n  intro hc v hv k\n  have hp (i : Fin 7) : 0 < |v (k.succAbove i)-v k| := by\n    exact abs_pos.mpr (sub_ne_zero.mpr (fun he => Fin.succAbove_ne _ _ (hv.2 he)))\n  rcases h _ hp with \u27e8t,ht,hi\u27e9 | \u27e8A,hA,hr\u27e9\n  \u00b7 refine \u27e8t,ht,(Cascade.isolatedAt_iff_lonelyAt v k _).2 ?_\u27e9\n    intro d hd\n    obtain \u27e8l,hl,rfl\u27e9 := Finset.mem_image.mp hd\n    obtain \u27e8i,rfl\u27e9 := Fin.exists_succAbove_eq (Finset.mem_erase.mp hl).1\n    exact (hi i).le\n  \u00b7 exact hc A hr v hv k hA\n\n#print axioms positive_clear_or_exact_four_kernel\n#print axioms lonelyRunnerEight_iff_exact_four_kernels\n\nend Fresh.FiniteRelations\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "f0fe51793bdcf1911446d664cf5dd40b92fd1880",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/f0fe51793bdcf1911446d664cf5dd40b92fd1880.lean",
+    "blocks": [
+      {
+        "name": "lonelyRunnerEight_of_jointExclusion",
+        "line": 119,
+        "end_line": 156,
+        "source": "theorem lonelyRunnerEight_of_jointExclusion\n    (hInside : \u2200 n : Fin 7 \u2192 \u2124, InRange17 n \u2192\n      \u2200 g : Fin 7 \u2192 \u211d, (\u2200 i, FaceLo n i \u2264 g i \u2227 g i \u2264 FaceHi n i) \u2192\n        (\u2203 i, g i = 1) \u2192 \u00ac JointCarve g)\n    (hBand : \u2200 g : Fin 7 \u2192 \u211d, BandRange g \u2192 \u00ac JointCarve g)\n    (hTail : \u2200 v : Fin 8 \u2192 \u211d, IsArrangement v \u2192 \u2200 (k : Fin 8) (m : \u211d), IsDmin v k m \u2192\n      (\u2203 d \u2208 disparitySet v k, 49 * m < d) \u2192 Isolation v k) :\n    LonelyRunnerEight := by\n  intro v hv k\n  obtain \u27e8m, hm\u27e9 := exists_dmin k\n  by_cases h49 : \u2203 d \u2208 disparitySet v k, 49 * m < d\n  \u00b7 exact hTail v hv k m hm h49\n  have hb49 : \u2200 d \u2208 disparitySet v k, d \u2264 49 * m := by\n    intro d hd\n    exact le_of_not_gt (fun h => h49 \u27e8d, hd, h\u27e9)\n  have finish (g : Fin 7 \u2192 \u211d)\n      (himage : Finset.image g Finset.univ = Finset.image (fun d => d / m) (disparitySet v k))\n      (h : \u00ac JointCarve g) : Isolation v k := by\n    obtain \u27e8s, h1, h15, hw, hc\u27e9 :=\n      (noJointCarve_iff_clear (pin_of_cover hv hm himage)).mp h\n    exact isolation_of_cascadeLandsBelow17 hv hm\n      (cascadeLandsBelow17_of_clearPoint hv hm s h1 h15 hw (clear_of_image himage hc))\n  by_cases h17 : \u2203 d \u2208 disparitySet v k, 17 * m < d\n  \u00b7 obtain \u27e8g, hr, himage\u27e9 := bandTuple hv hm h17 hb49\n    exact finish g himage (hBand g hr)\n  \u00b7 have hb17 : \u2200 d \u2208 disparitySet v k, d \u2264 17 * m := by\n      intro d hd\n      exact le_of_not_gt (fun h => h17 \u27e8d, hd, h\u27e9)\n    obtain \u27e8g, n, hr, hf, himage\u27e9 := coverTuple hv hm hb17\n    exact finish g himage (hInside n hr g hf (pin_of_cover hv hm himage))\n\n#print axioms exitChain_iff_cover\n#print axioms noJointCarve_iff_clear\n#print axioms jointCarve_iff_zoneChain\n#print axioms lonelyRunnerEight_of_jointExclusion\n\nend Fresh.FilterShortcuts\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "0598762090922f64f49d010f9a1a31a0514ef58f",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/0598762090922f64f49d010f9a1a31a0514ef58f.lean",
+    "blocks": [
+      {
+        "name": "lonelyRunnerEight_iff_exact_types",
+        "line": 478,
+        "end_line": 495,
+        "source": "theorem lonelyRunnerEight_iff_exact_types :\n    LonelyRunnerEight \u2194\n      \u2200 m \u2208 catalogue 7, \u2200 v : Fin 8 \u2192 \u211d, IsArrangement v \u2192\n        \u2200 k : Fin 8, frequency m (fun i => |v (k.succAbove i)-v k|) = 0 \u2192\n          Isolation v k := by\n  constructor\n  \u00b7 intro h _ _ v hv k _\n    exact h v hv k\n  \u00b7 intro h v hv k\n    obtain \u27e8minimum,hm\u27e9 := Cascade.exists_dmin (v := v) k\n    rcases arrangement_cascade_or_exact_relation v hv k hm with hfix | \u27e8m,hmem,he\u27e9\n    \u00b7 exact (Cascade.cascadeFixes_iff_isolation hv hm).2 hfix\n    \u00b7 exact h m hmem v hv k he\n\n/-- The corresponding finite reduction for any allowed time set that contains\nthe first window, including the union of the two cascade windows.\nThe type of a normalized input includes its pinned minimum label. -/\n"
+      },
+      {
+        "name": "windows_iff_bounded_types",
+        "line": 495,
+        "end_line": 516,
+        "source": "theorem windows_iff_bounded_types (W : Set \u211d) (hW : Icc (1/8:\u211d) (7/8) \u2286 W) :\n    (\u2200 v : Fin 8 \u2192 \u211d, IsArrangement v \u2192 \u2200 (k : Fin 8) (minimum : \u211d),\n      IsDmin v k minimum \u2192 \u2203 t \u2208 W, IsolatedAt v k (t/minimum)) \u2194\n    (\u2200 m \u2208 catalogue 6, \u2200 v : Fin 8 \u2192 \u211d, IsArrangement v \u2192\n      \u2200 (k : Fin 8) (minimum : \u211d), IsDmin v k minimum \u2192\n        \u2200 j : Fin 7, |v (k.succAbove j)-v k| = minimum \u2192\n          |frequency m (reducedReadings v k j minimum)| \u2264 (4*10^9/3:\u211d) \u2192\n            \u2203 t \u2208 W, IsolatedAt v k (t/minimum)) := by\n  constructor\n  \u00b7 intro h _ _ v hv k minimum hm _ _ _\n    exact h v hv k minimum hm\n  \u00b7 intro h v hv k minimum hm\n    obtain \u27e8j,hj,hw | \u27e8m,hmem,hfreq\u27e9\u27e9 := arrangement_first_window v hv k hm\n    \u00b7 obtain \u27e8t,ht,hiso\u27e9 := hw\n      exact \u27e8t,hW ht,hiso\u27e9\n    \u00b7 exact h m hmem v hv k minimum hm j hj hfreq\n\n#print axioms lonelyRunnerEight_iff_exact_types\n#print axioms windows_iff_bounded_types\n\nend Fresh.FiniteRelations\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "ece1ccb08e4584a31c3d411bbad5c0a5e2e7b854",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/ece1ccb08e4584a31c3d411bbad5c0a5e2e7b854.lean",
+    "blocks": [
+      {
+        "name": "x24_w1",
+        "line": 8,
+        "end_line": 20,
+        "source": "theorem x24_w1 :\n    BandW1 ![1, 2767 / 1000, 749 / 200, 957 / 200, 123 / 20, 683 / 100, 11889 / 500] := by\n  refine \u27e86500 / 683, by norm_num, by norm_num, ?_\u27e9\n  intro i\n  let gaps : Fin 7 \u2192 \u2124 := ![1, 3, 4, 5, 7, 8, 28]\n  refine \u27e8gaps i, ?_\u27e9\n  fin_cases i <;> norm_num [gaps, Set.mem_Icc, Matrix.cons_val_zero, Matrix.cons_val_succ]\n\n#print axioms x24_w1\n#print axioms Fresh.BandNoCarve.filterAssembly_of_bandData\n\nend Fresh.TransferChecks\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "d2ee88c7ce14347810e400f66a08c0ad3ffbdced",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/d2ee88c7ce14347810e400f66a08c0ad3ffbdced.lean",
+    "blocks": [
+      {
+        "name": "bandClearSorted_of_bandCertData",
+        "line": 64,
+        "end_line": 72,
+        "source": "theorem bandClearSorted_of_bandCertData (h : BandCertData) : BandClearSorted := by\n  intro f h0 _ hb h6\n  exact clearPoint_of_bandCert (h f \u27e8hb, \u27e86, h6\u27e9, \u27e80, h0\u27e9\u27e9)\n\n#print axioms bandClearSorted_of_bandCertData\n\n/-- **`OutsideBelow17` from the consumer-level band premise** (the chain of\n`outsideBelow17_of_bandData` with the schema step removed). -/\n"
+      },
+      {
+        "name": "lonelyRunnerEight_of_bandClear_tail",
+        "line": 82,
+        "end_line": 92,
+        "source": "theorem lonelyRunnerEight_of_bandClear_tail (H : BandClearSorted) (hTail : TailBelow17) :\n    LonelyRunnerEight :=\n  FilterAssemblyPerBoxV2.filterAssemblyPerBoxPinned\n    Fresh.M4ZoneChunks.m4BoxNoCarvePinned_proved Fresh.ChainZone.chainBoxSoundPinned_proved\n    (outsideBelow17_of_bandClearSorted H) hTail\n\n#print axioms lonelyRunnerEight_of_bandClear_tail\n\n/-- **A zone verdict pays the band on its box**: with `w = 1` the zone checker's instant\nputs reading `0 = 1` in gap `[1,7]` or `[9,15]`, which is a `BandClearPoint`. -/\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "417141bd670edc49a0dcb870079ecfde4c4efec2",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/417141bd670edc49a0dcb870079ecfde4c4efec2.lean",
+    "blocks": []
+  },
+  {
+    "group": "historical",
+    "id": "92051dad2d67097b970fef94cad4801e930f3ce7",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/92051dad2d67097b970fef94cad4801e930f3ce7.lean",
+    "blocks": [
+      {
+        "name": "tailBelow17_of_tailClearSorted",
+        "line": 63,
+        "end_line": 89,
+        "source": "theorem tailBelow17_of_tailClearSorted (H : TailClearSorted) : TailBelow17 := by\n  intro v hv k m hm fast\n  let g (i : Fin 7) := |v (k.succAbove i) - v k| / m\n  have hm0 : 0 < m := disparitySet_pos hv k m hm.1\n  have hmem (i : Fin 7) : |v (k.succAbove i) - v k| \u2208 disparitySet v k :=\n    Finset.mem_image.mpr \u27e8k.succAbove i, Finset.mem_erase.mpr\n      \u27e8Fin.succAbove_ne k i, Finset.mem_univ _\u27e9, rfl\u27e9\n  have read (d : \u211d) (hd : d \u2208 disparitySet v k) : \u2203 i, g i = d / m := by\n    obtain \u27e8j, hj, rfl\u27e9 := Finset.mem_image.mp hd\n    obtain \u27e8i, rfl\u27e9 := Fin.exists_succAbove_eq (Finset.mem_erase.mp hj).1\n    exact \u27e8i, rfl\u27e9\n  have bounds (i : Fin 7) : 1 \u2264 g i := (le_div_iff\u2080 hm0).2 (by simpa using hm.2 (hmem i))\n  obtain \u27e8i, hi\u27e9 := read m hm.1\n  have pin : \u2203 i, g i = 1 := \u27e8i, hi.trans (div_self (ne_of_gt hm0))\u27e9\n  obtain \u27e8d, hd, hd49\u27e9 := fast\n  obtain \u27e8j, hj\u27e9 := read d hd\n  have top : \u2203 j, 49 < g j := \u27e8j, hj.symm \u25b8 (lt_div_iff\u2080 hm0).2 hd49\u27e9\n  obtain \u27e8s, hs, hu, hw, hclear\u27e9 := tailClearPoint_of_sorted H bounds pin top\n  apply cascadeLandsBelow17_of_clearPoint hv hm s hs hu hw\n  intro d hd\n  obtain \u27e8i, hi\u27e9 := read d hd\n  simpa [hi] using hclear i\n\n#print axioms tailBelow17_of_tailClearSorted\n\n/-- **`LonelyRunnerEight` from the band branch and the clear-point tail.** -/\n"
+      },
+      {
+        "name": "lonelyRunnerEight_of_outside_tailClear",
+        "line": 89,
+        "end_line": 98,
+        "source": "theorem lonelyRunnerEight_of_outside_tailClear (hO : OutsideBelow17) (Ht : TailClearSorted) :\n    LonelyRunnerEight :=\n  FilterAssemblyPerBoxV2.filterAssemblyPerBoxPinned\n    Fresh.M4ZoneChunks.m4BoxNoCarvePinned_proved Fresh.ChainZone.chainBoxSoundPinned_proved\n    hO (tailBelow17_of_tailClearSorted Ht)\n\n#print axioms lonelyRunnerEight_of_outside_tailClear\n\nend Fresh.TailClearAssembly\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "d06b4e9f5e8930fabef37ba58b3d156f4cd826b2",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/d06b4e9f5e8930fabef37ba58b3d156f4cd826b2.lean",
+    "blocks": []
+  },
+  {
+    "group": "historical",
+    "id": "d017607d835b3eaeedcde4ece20371a70282a0c2",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/d017607d835b3eaeedcde4ece20371a70282a0c2.lean",
+    "blocks": []
+  },
+  {
+    "group": "historical",
+    "id": "f5fc7e37e516d129145ff3cde88904923ba77055",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/f5fc7e37e516d129145ff3cde88904923ba77055.lean",
+    "blocks": [
+      {
+        "name": "classical_eight_of_bounded_nonplane_profiles",
+        "line": 105,
+        "end_line": 122,
+        "source": "theorem classical_eight_of_bounded_nonplane_profiles\n    (cover : \u2200 S : Finset \u2115, OpenResidual S \u2192 \u00ac ScaledArithmeticPlane S \u2192\n      \u00ac ScaledAdditivePlane S \u2192\n      (\u2200 d \u2208 S, 0 < d \u2227 d \u2264 47650086822417979408803447579869184) \u2192\n      \u2203 t : \u211d, 0 < t \u2227 \u2200 d \u2208 S, (8:\u211d)\u207b\u00b9 \u2264 circDist ((d:\u211d)*t)) :\n    LRC.Spec.ExistenceAt8_cascade \u2227 LonelyRunnerEight := by\n  apply classical_eight_of_bounded_remaining_profiles\n  intro S hs hap hb\n  by_cases ha : ScaledAdditivePlane S\n  \u00b7 exact clear_scaledAdditivePlane ha\n  exact cover S hs hap ha hb\n\n#print axioms additivePlane_exact_four\n#print axioms additivePlane_cascade_fixed\n#print axioms classical_eight_of_bounded_nonplane_profiles\n\nend Fresh.FiniteRelations\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "9f8bb3c17b8edfd4e9eecd9a947797232c6e32b5",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/9f8bb3c17b8edfd4e9eecd9a947797232c6e32b5.lean",
+    "blocks": [
+      {
+        "name": "classical_eight_of_bounded_remaining_profiles",
+        "line": 127,
+        "end_line": 144,
+        "source": "theorem classical_eight_of_bounded_remaining_profiles\n    (cover : \u2200 S : Finset \u2115, OpenResidual S \u2192 \u00ac ScaledArithmeticPlane S \u2192\n      (\u2200 d \u2208 S, 0 < d \u2227 d \u2264 47650086822417979408803447579869184) \u2192\n      \u2203 t : \u211d, 0 < t \u2227 \u2200 d \u2208 S, (8:\u211d)\u207b\u00b9 \u2264 circDist ((d : \u211d)*t)) :\n    LRC.Spec.ExistenceAt8_cascade \u2227 LonelyRunnerEight := by\n  apply classical_eight_of_bounded_open_residual\n  intro S hS hb\n  by_cases hAP : ScaledArithmeticPlane S\n  \u00b7 exact clear_scaledArithmeticPlane hAP\n  \u00b7 exact cover S hS hAP (by norm_num at hb \u22a2; exact hb)\n\n#print axioms arithmeticPlane_cascade_fixed\n#print axioms arithmeticPlane_exact_four\n#print axioms secondDifference_kernel_clear\n#print axioms classical_eight_of_bounded_remaining_profiles\n\nend Fresh.FiniteRelations\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "5b6f4a6ada81a0a8af83e198a1ca375b47625ebd",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/5b6f4a6ada81a0a8af83e198a1ca375b47625ebd.lean",
+    "blocks": [
+      {
+        "name": "filterAssembly_of_tail",
+        "line": 36,
+        "end_line": 45,
+        "source": "theorem filterAssembly_of_tail (tail : TailBelow17) : LonelyRunnerEight :=\n  filterAssembly_of_band_and_tail (outsideBelow17_of_checked_cap49 bandRootsChecked) tail\n\n#print axioms filterAssembly_of_tail\n\n#print axioms outsideBelow17_of_checked_cap49\n\n\n/-- Only rates above 51 require a tail proof after the checked strip. -/\n"
+      },
+      {
+        "name": "filterAssembly_of_tail_above51",
+        "line": 45,
+        "end_line": 89,
+        "source": "theorem filterAssembly_of_tail_above51\n    (tail : \u2200 v : Fin 8 \u2192 \u211d, IsArrangement v \u2192 \u2200 (j : Fin 8) (m : \u211d), IsDmin v j m \u2192\n      (\u2203 d \u2208 disparitySet v j, 51*m < d) \u2192\n        FilterSkeleton.CascadeLandsBelow17 (disparitySet v j) m) :\n    LonelyRunnerEight := by\n  apply filterAssembly_of_tail\n  intro v hv j m hm hex\n  by_cases hcap : \u2200 d \u2208 disparitySet v j, d \u2264 51*m\n  \u00b7 let g (i : Fin 7) := |v (j.succAbove i)-v j|/m\n    have himage : Finset.image g Finset.univ =\n        Finset.image (fun d => d/m) (disparitySet v j) := by\n      ext d\n      simp only [Finset.mem_image,Finset.mem_univ,true_and]\n      constructor\n      \u00b7 rintro \u27e8i,rfl\u27e9\n        exact \u27e8_,Finset.mem_image_of_mem _ (Finset.mem_erase.mpr\n          \u27e8Fin.succAbove_ne _ _,Finset.mem_univ _\u27e9),rfl\u27e9\n      \u00b7 rintro \u27e8e,he,rfl\u27e9\n        obtain \u27e8k,hk,rfl\u27e9 := Finset.mem_image.mp he\n        obtain \u27e8i,rfl\u27e9 := Fin.exists_succAbove_eq (Finset.mem_erase.mp hk).1\n        exact \u27e8i,rfl\u27e9\n    have hm0 := Cascade.disparitySet_pos hv j m hm.1\n    have hmem (i : Fin 7) : |v (j.succAbove i)-v j| \u2208 disparitySet v j :=\n      Finset.mem_image_of_mem _ (Finset.mem_erase.mpr\n        \u27e8Fin.succAbove_ne _ _,Finset.mem_univ _\u27e9)\n    have bounds (i : Fin 7) : 1 \u2264 g i \u2227 g i \u2264 51 :=\n      \u27e8(le_div_iff\u2080 hm0).mpr (by simpa using hm.2 (hmem i)),\n        (div_le_iff\u2080 hm0).mpr (hcap _ (hmem i))\u27e9\n    have fast : \u2203 i, 49 \u2264 g i := by\n      obtain \u27e8d,hd,hr\u27e9 := hex\n      have h : d/m \u2208 Finset.image g Finset.univ := by\n        rw [himage]\n        exact Finset.mem_image_of_mem _ hd\n      obtain \u27e8i,_,hi\u27e9 := Finset.mem_image.mp h\n      exact \u27e8i,hi \u25b8 (le_div_iff\u2080 hm0).mpr hr.le\u27e9\n    obtain \u27e8R,hL,hU,hW,clear\u27e9 := TailStrip49.tailStrip49_clearPoint g bounds\n      (FilterAssemblyPerBoxV2.pin_of_cover hv hm himage) fast\n    exact cascadeLandsBelow17_of_clearPoint hv hm R hL hU hW (clear_of_image himage clear)\n  \u00b7 push Not at hcap\n    exact tail v hv j m hm hcap\n\n#print axioms filterAssembly_of_tail_above51\n\nend Fresh.ChainBoxReplay\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "de6b43b4dd173b3e206f6fb967bd88e186f63bad",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/de6b43b4dd173b3e206f6fb967bd88e186f63bad.lean",
+    "blocks": [
+      {
+        "name": "BandCertData",
+        "line": 92,
+        "end_line": 101,
+        "source": "def BandCertData : Prop :=\n  \u2200 g : Fin 7 \u2192 \u211d, BandRange g \u2192\n    BandFixedR0 g \u2228 BandWindowType g \u2228 BandSeamPlane g \u2228 BandPinch g \u2228 BandW1 g\n\n/-! ## Stage 1: the per-schema wiring to the uniform clear point -/\n\n/-- The no-carve route to the clear point: `NoCarve g` gives a lonely instant\n`t \u2208 [1/8, 7/8]` (`notCarve_witness`), hence the clear point `s = 8t \u2208 [1,7]` (the same\ntransport as `allLandBelow17_of_coverData`'s no-carve branches). -/\n"
+      },
+      {
+        "name": "outsideBelow17_of_bandData",
+        "line": 281,
+        "end_line": 296,
+        "source": "theorem outsideBelow17_of_bandData (hData : BandCertData) : OutsideBelow17 := by\n  intro v hv k m hm hex hmax\n  obtain \u27e8g, hrange, himage\u27e9 := bandTuple hv hm hex hmax\n  -- [PROVISIONAL: covering] \u2014 the band-totality step: every normalized reading-tuple of\n  -- the band carries a certificate (`BandCertData`).  Claim it supports:\n  -- `OutsideBelow17` for this arrangement (the cascade lands below 17), via the schema\n  -- soundness wired above and the core bridge (rule 7(b)).\n  obtain \u27e8s, hs1, hs2, hsw, hcl\u27e9 := clearPoint_of_bandCert (hData g hrange)\n  exact cascadeLandsBelow17_of_clearPoint hv hm s hs1 hs2 hsw (clear_of_image himage hcl)\n\n#print axioms outsideBelow17_of_bandData\n\n/-- **The main theorem, `OutsideBelow17`'s statement verbatim** (unfolded\nstatement-for-statement from `Fresh.FilterAssembly.OutsideBelow17`): the band certificates\ngive the outside branch of the n=8 filter assembly. -/\n"
+      },
+      {
+        "name": "bandNoCarve",
+        "line": 296,
+        "end_line": 310,
+        "source": "theorem bandNoCarve (hData : BandCertData) :\n    \u2200 v : Fin 8 \u2192 \u211d, Fresh.IsArrangement v \u2192 \u2200 (k : Fin 8) (m : \u211d), Fresh.IsDmin v k m \u2192\n      (\u2203 d \u2208 disparitySet v k, 17 * m < d) \u2192 (\u2200 d \u2208 disparitySet v k, d \u2264 49 * m) \u2192\n      Fresh.FilterSkeleton.CascadeLandsBelow17 (disparitySet v k) m :=\n  outsideBelow17_of_bandData hData\n\n#print axioms bandNoCarve\n\n/-! ## Stage 2: the parametric `R = 1` discharge (band analogue of `cL_one`) -/\n\n/-- `x` avoids the open way-zones `(8j\u22121, 8j+1)` of the laps `j = 1..6` (the zones met by\n`[1,49]` at `R = 1`): the decidable per-reading avoidance datum of the `R = 1` clear\npoint. -/\n-- STANDING: DEFINITION\n"
+      },
+      {
+        "name": "bandCertData_of_avoidsAtOne",
+        "line": 391,
+        "end_line": 403,
+        "source": "theorem bandCertData_of_avoidsAtOne\n    (h : \u2200 g : Fin 7 \u2192 \u211d, BandRange g \u2192 \u2200 i, AvoidsZonesAtOne (g i)) :\n    BandCertData := by\n  intro g hrg\n  refine Or.inl (fixedR0_of_clearAtOne ?_)\n  intro i\n  exact clearAtOne_coord (g i) (hrg.1 i).1 (hrg.1 i).2 (h g hrg i)\n\n#print axioms bandCertData_of_avoidsAtOne\n\n/-- The composed `R = 1` discharge: band readings all avoiding the `R = 1` way-zones give\n`OutsideBelow17` directly. -/\n"
+      },
+      {
+        "name": "filterAssembly_of_bandData",
+        "line": 410,
+        "end_line": 420,
+        "source": "theorem filterAssembly_of_bandData\n    (hM4 : FilterAssemblyPerBoxV2.M4BoxNoCarvePinned)\n    (hChain : FilterAssemblyPerBoxV2.ChainBoxSoundPinned)\n    (hBand : BandCertData) (hTail : TailBelow17) : LonelyRunnerEight :=\n  FilterAssemblyPerBoxV2.filterAssemblyPerBoxPinned hM4 hChain\n    (outsideBelow17_of_bandData hBand) hTail\n\n#print axioms filterAssembly_of_bandData\n\nend Fresh.BandNoCarve\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "0606f076c6415d9d66f1976db2a8659267edf00c",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/0606f076c6415d9d66f1976db2a8659267edf00c.lean",
+    "blocks": [
+      {
+        "name": "lonelyRunnerEight_of_windowCoverage49",
+        "line": 74,
+        "end_line": 84,
+        "source": "theorem lonelyRunnerEight_of_windowCoverage49 (cover : BoundedWindowCoverage 49)\n    (tail : TailBelow17) : Fresh.LonelyRunnerEight :=\n  Fresh.FilterSkeleton.lonelyRunnerEight_of_allLandBelow17\n    (allLandBelow17_of_boundedWindowCoverage cover tail)\n\n#print axioms boundedWindowCoverage_iff_openings\n#print axioms allLandBelow17_of_boundedWindowCoverage\n#print axioms lonelyRunnerEight_of_windowCoverage49\n\nend Fresh.FilterAssembly\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "6fde48e2874f9ee43dccee59921bdc6e42946891",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/6fde48e2874f9ee43dccee59921bdc6e42946891.lean",
+    "blocks": [
+      {
+        "name": "filterAssembly_of_band_and_tail",
+        "line": 263,
+        "end_line": 280,
+        "source": "theorem filterAssembly_of_band_and_tail (band : OutsideBelow17) (tail : TailBelow17) :\n    LonelyRunnerEight := by\n  apply Fresh.FilterSkeleton.lonelyRunnerEight_of_allLandBelow17\n  intro v hv j m hm\n  by_cases h17 : \u2200 d \u2208 disparitySet v j, d \u2264 17*m\n  \u00b7 exact allLandBelow17_of_cap17 hv hm h17\n  by_cases h49 : \u2200 d \u2208 disparitySet v j, d \u2264 49*m\n  \u00b7 push Not at h17\n    exact band v hv j m hm h17 h49\n  \u00b7 push Not at h49\n    exact tail v hv j m hm h49\n\n#print axioms filterAssembly_of_band_and_tail\n\n#print axioms clearPoint_of_cap17\n\nend Fresh.ChainBoxReplay\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "583361f87a6941bbe848e972858cf0495297a074",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/583361f87a6941bbe848e972858cf0495297a074.lean",
+    "blocks": [
+      {
+        "name": "lonelyRunnerEight_iff_exact_types",
+        "line": 843,
+        "end_line": 860,
+        "source": "theorem lonelyRunnerEight_iff_exact_types :\n    LonelyRunnerEight \u2194\n      \u2200 m \u2208 catalogue 7, \u2200 v : Fin 8 \u2192 \u211d, IsArrangement v \u2192\n        \u2200 k : Fin 8, frequency m (fun i => |v (k.succAbove i)-v k|) = 0 \u2192\n          Isolation v k := by\n  constructor\n  \u00b7 intro h _ _ v hv k _\n    exact h v hv k\n  \u00b7 intro h v hv k\n    obtain \u27e8minimum,hm\u27e9 := Cascade.exists_dmin (v := v) k\n    rcases arrangement_cascade_or_exact_relation v hv k hm with hfix | \u27e8m,hmem,he\u27e9\n    \u00b7 exact (Cascade.cascadeFixes_iff_isolation hv hm).2 hfix\n    \u00b7 exact h m hmem v hv k he\n\n/-- The corresponding finite reduction for any allowed time set that contains\nthe first window, including the union of the two cascade windows.\nThe type of a normalized input includes its pinned minimum label. -/\n"
+      },
+      {
+        "name": "windows_iff_bounded_types",
+        "line": 860,
+        "end_line": 881,
+        "source": "theorem windows_iff_bounded_types (W : Set \u211d) (hW : Icc (1/8:\u211d) (7/8) \u2286 W) :\n    (\u2200 v : Fin 8 \u2192 \u211d, IsArrangement v \u2192 \u2200 (k : Fin 8) (minimum : \u211d),\n      IsDmin v k minimum \u2192 \u2203 t \u2208 W, IsolatedAt v k (t/minimum)) \u2194\n    (\u2200 m \u2208 catalogue 6, \u2200 v : Fin 8 \u2192 \u211d, IsArrangement v \u2192\n      \u2200 (k : Fin 8) (minimum : \u211d), IsDmin v k minimum \u2192\n        \u2200 j : Fin 7, |v (k.succAbove j)-v k| = minimum \u2192\n          |frequency m (reducedReadings v k j minimum)| \u2264 (4*10^9/3:\u211d) \u2192\n            \u2203 t \u2208 W, IsolatedAt v k (t/minimum)) := by\n  constructor\n  \u00b7 intro h _ _ v hv k minimum hm _ _ _\n    exact h v hv k minimum hm\n  \u00b7 intro h v hv k minimum hm\n    obtain \u27e8j,hj,hw | \u27e8m,hmem,hfreq\u27e9\u27e9 := arrangement_first_window v hv k hm\n    \u00b7 obtain \u27e8t,ht,hiso\u27e9 := hw\n      exact \u27e8t,hW ht,hiso\u27e9\n    \u00b7 exact h m hmem v hv k minimum hm j hj hfreq\n\n#print axioms lonelyRunnerEight_iff_exact_types\n#print axioms windows_iff_bounded_types\n\nend Fresh.FiniteRelations\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "55835d2b0f0a2108b83adc60919aa4bf06152e8d",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/55835d2b0f0a2108b83adc60919aa4bf06152e8d.lean",
+    "blocks": [
+      {
+        "name": "classical_of_normalized_anyTime",
+        "line": 26,
+        "end_line": 58,
+        "source": "private theorem classical_of_normalized_anyTime\n    (clear : \u2200 g : Fin 7 \u2192 \u211d, g 0 = 1 \u2192 Monotone g \u2192 ClearAnyTime g) :\n    LonelyRunnerEight := by\n  intro v hv j\n  obtain \u27e8m, hm\u27e9 := Cascade.exists_dmin (v := v) j\n  have hm0 := Cascade.disparitySet_pos hv j m hm.1\n  let r (i : Fin 7) := |v (j.succAbove i) - v j| / m\n  let p := Tuple.sort r\n  let g := r \u2218 p\n  have ordered : Monotone g := Tuple.monotone_sort r\n  have lower (i : Fin 7) : 1 \u2264 r i := by\n    have hmem : |v (j.succAbove i) - v j| \u2208 disparitySet v j :=\n      Finset.mem_image_of_mem _ (Finset.mem_erase.mpr\n        \u27e8Fin.succAbove_ne _ _, Finset.mem_univ _\u27e9)\n    exact (le_div_iff\u2080 hm0).mpr (by simpa using hm.2 hmem)\n  obtain \u27e8i, hi, he\u27e9 := Localisation.mem_disparitySet.mp hm.1\n  obtain \u27e8a, rfl\u27e9 := Fin.exists_succAbove_eq hi\n  have ha : r a = 1 := by simp [r, he, hm0.ne']\n  have hp : g (p.symm a) = 1 := by simpa [g] using ha\n  have pin : g 0 = 1 :=\n    le_antisymm (hp \u25b8 ordered (Fin.zero_le (p.symm a))) (lower (p 0))\n  obtain \u27e8t, ht, witness\u27e9 := clear g pin ordered\n  refine \u27e8t/m, div_pos ht hm0, (Localisation.isolatedAt_iff v j _).mpr ?_\u27e9\n  intro d hd\n  obtain \u27e8l, hl, rfl\u27e9 := Localisation.mem_disparitySet.mp hd\n  obtain \u27e8b, rfl\u27e9 := Fin.exists_succAbove_eq hl\n  have h := witness (p.symm b)\n  simpa [g, r, div_mul_eq_mul_div, mul_div_assoc] using h\n\n/-- Every unresolved arrangement lies above the checked band, in the\ncomparable-rate range. The absence of a window witness retains all\nprevious first- and second-window exclusions. -/\n"
+      },
+      {
+        "name": "classical_tail_obligations_suffice",
+        "line": 88,
+        "end_line": 121,
+        "source": "theorem classical_tail_obligations_suffice :\n    \u2203 (B : \u211d) (N N\u2085 N\u2086 : \u2115) (E\u2085 E\u2086 : \u211d), 1 \u2264 B \u2227\n      ((\u2200 g : Fin 7 \u2192 \u211d, g 0 = 1 \u2192 Monotone g \u2192 SurvivingGlobalTail g \u2192\n          ExactFourType N g \u2192\n          NearKernelType N\u2085 E\u2085 (fun i : Fin 5 => g i.succ.succ) \u2192 ClearAnyTime g) \u2192\n       (\u2200 g : Fin 7 \u2192 \u211d, g 0 = 1 \u2192 Monotone g \u2192 SurvivingGlobalTail g \u2192\n          ExactFourType N g \u2192\n          NearKernelType N\u2086 E\u2086 (fun i : Fin 6 => g i.succ) \u2192 ClearAnyTime g) \u2192\n       (\u2200 g : Fin 7 \u2192 \u211d, g 0 = 1 \u2192 Monotone g \u2192 SurvivingGlobalTail g \u2192\n          ExactFourType N g \u2192 g 4 \u2264 B \u2192 g 6 \u2264 27 * B \u2192 ClearAnyTime g) \u2192\n       LonelyRunnerEight) := by\n  obtain \u27e8B,K,L,N\u2085,N\u2086,E\u2085,E\u2086,hB,_,_,_,_,dispatch\u27e9 := tail_clear_or_nearKernel_or_capped\n  obtain \u27e8N, exactDispatch\u27e9 := positive_clear_or_exact_four_kernel 7\n  refine \u27e8B,N,N\u2085,N\u2086,E\u2085,E\u2086,hB,fun line plane bounded => ?_\u27e9\n  apply classical_of_normalized_anyTime\n  intro g pin ordered\n  by_contra failed\n  have h := survivingGlobalTail_of_failure pin ordered failed\n  have positive (i : Fin 7) : 0 < g i :=\n    zero_lt_one.trans_le (pin \u25b8 ordered (Fin.zero_le i))\n  rcases exactDispatch g positive with \u27e8t,ht,strict\u27e9 | hexact\n  \u00b7 exact failed \u27e8t,ht,fun i => (strict i).le\u27e9\n  rcases dispatch g pin ordered with clear | hl | hp | hc\n  \u00b7 exact h.noBand clear\n  \u00b7 exact failed (line g pin ordered h hexact hl)\n  \u00b7 exact failed (plane g pin ordered h hexact hp)\n  \u00b7 exact failed (bounded g pin ordered h hexact hc.1\n      (h.topComparable.le.trans (mul_le_mul_of_nonneg_left hc.1 (by norm_num))))\n\n#print axioms survivingGlobalTail_of_failure\n#print axioms classical_tail_obligations_suffice\n\nend Fresh.ChainBoxReplay\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "2f601c53416496958d4770fde3ba27a33d492bc1",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/2f601c53416496958d4770fde3ba27a33d492bc1.lean",
+    "blocks": [
+      {
+        "name": "filterAssembly_of_tail_residual",
+        "line": 24,
+        "end_line": 88,
+        "source": "theorem filterAssembly_of_tail_residual (residual : TailResidual) : LonelyRunnerEight := by\n  apply filterAssembly_of_tail_above51\n  intro v hv j m hm hex\n  let readings (i : Fin 7) := |v (j.succAbove i) - v j| / m\n  let \u03c3 := Tuple.sort readings\n  let g := readings \u2218 \u03c3\n  have ordered : Monotone g := Tuple.monotone_sort readings\n  have himage : Finset.image g Finset.univ =\n      Finset.image (fun d => d / m) (disparitySet v j) := by\n    ext d\n    simp only [Finset.mem_image, Finset.mem_univ, true_and]\n    constructor\n    \u00b7 rintro \u27e8i, rfl\u27e9\n      exact \u27e8_, Finset.mem_image_of_mem _ (Finset.mem_erase.mpr\n        \u27e8Fin.succAbove_ne _ _, Finset.mem_univ _\u27e9), rfl\u27e9\n    \u00b7 rintro \u27e8e, he, rfl\u27e9\n      obtain \u27e8k, hk, rfl\u27e9 := Finset.mem_image.mp he\n      obtain \u27e8i, rfl\u27e9 := Fin.exists_succAbove_eq (Finset.mem_erase.mp hk).1\n      exact \u27e8\u03c3.symm i, by simp [g, readings]\u27e9\n  have hm0 := Cascade.disparitySet_pos hv j m hm.1\n  have lower (i : Fin 7) : 1 \u2264 g i := by\n    have mem : g i \u2208 Finset.image (fun d => d / m) (disparitySet v j) := by\n      rw [\u2190 himage]\n      exact Finset.mem_image_of_mem _ (Finset.mem_univ _)\n    obtain \u27e8d, hd, eq\u27e9 := Finset.mem_image.mp mem\n    rw [\u2190 eq]\n    exact (le_div_iff\u2080 hm0).mpr (by simpa using hm.2 hd)\n  have pin : g 0 = 1 := by\n    obtain \u27e8i, hi\u27e9 := FilterAssemblyPerBoxV2.pin_of_cover hv hm himage\n    exact le_antisymm ((ordered (Fin.zero_le i)).trans hi.le) (lower 0)\n  have fast : 51 < g 6 := by\n    obtain \u27e8d, hd, hfast\u27e9 := hex\n    have mem : d / m \u2208 Finset.image g Finset.univ := by\n      rw [himage]\n      exact Finset.mem_image_of_mem _ hd\n    obtain \u27e8i, _, eq\u27e9 := Finset.mem_image.mp mem\n    have above : 51 < g i := eq \u25b8 (lt_div_iff\u2080 hm0).mpr hfast\n    exact above.trans_le (ordered (Fin.le_last i))\n  have witness : BandClearPoint g := by\n    apply TailStrip49.bandClearPoint_above51_of_large_slow _ pin ordered fast\n    intro f fpin fordered ffast fslow\n    by_contra failed\n    have positive : 0 < f 4 := by\n      have h := fordered (by decide : (0 : Fin 7) \u2264 4)\n      linarith\n    exact failed (residual f fpin fordered ffast fslow\n      (fun cap => lt_of_not_ge fun h => failed\n        (TailStrip49.bandClearPoint_of_twoFast fpin fordered cap h))\n      (fun cap => lt_of_not_ge fun h => failed\n        (TailStrip49.bandClearPoint_of_threeFast fpin fordered cap positive h))\n      (fun cap => lt_of_not_ge fun h => failed\n        (TailStrip49.bandClearPoint_of_twoFast_cap47 fpin fordered cap h))\n      (fun h => TailStrip49.large_prefix_of_failure fpin fordered h failed)\n      (fun h => \u27e8FiniteRelations.four_slow_above47_of_failure fpin fordered h failed,\n        FiniteRelations.large_prefix_of_failure_above2048 fpin fordered h failed\u27e9)\n      (fun h => lt_of_not_ge fun cap => failed\n        (FiniteRelations.bandClearPoint_of_fifth_cap108 fpin fordered cap h)) trivial)\n  obtain \u27e8s, hL, hU, hW, clear\u27e9 := witness\n  exact cascadeLandsBelow17_of_clearPoint hv hm s hL hU hW (clear_of_image himage clear)\n\n#print axioms filterAssembly_of_tail_residual\n\n/-- On the normalized tail, the checked dispatcher either clears, enters one\nof its finite kernel families, or bounds the fifth reading in absolute and relative terms. -/\n"
+      },
+      {
+        "name": "tail_obligations_suffice",
+        "line": 144,
+        "end_line": 165,
+        "source": "theorem tail_obligations_suffice :\n    \u2203 (B K L : \u211d) (N\u2085 N\u2086 : \u2115) (E\u2085 E\u2086 : \u211d), 1 \u2264 B \u2227 0 < K \u2227 0 \u2264 L \u2227 0 \u2264 E\u2085 \u2227 0 \u2264 E\u2086 \u2227\n      (TailResidual (fun g =>\n          FiniteRelations.NearKernelType N\u2085 E\u2085 (fun i : Fin 5 => g i.succ.succ)) \u2192\n        TailResidual (fun g =>\n          FiniteRelations.NearKernelType N\u2086 E\u2086 (fun i : Fin 6 => g i.succ)) \u2192\n        TailResidual (fun g => g 4 \u2264 B \u2227 g 4 \u2264 K*g 3 \u2227 g 3 \u2264 L*g 2) \u2192 LonelyRunnerEight) := by\n  obtain \u27e8B, K, L, N\u2085, N\u2086, E\u2085, E\u2086, hB, hK, hL, hE\u2085, hE\u2086, dispatch\u27e9 := tail_clear_or_nearKernel_or_capped\n  refine \u27e8B, K, L, N\u2085, N\u2086, E\u2085, E\u2086, hB, hK, hL, hE\u2085, hE\u2086, fun line plane capped => ?_\u27e9\n  apply filterAssembly_of_tail_residual\n  intro g pin ordered fast slow pair triple wide above128 above2048 above12320 _\n  rcases dispatch g pin ordered with clear | hl | hp | hc\n  \u00b7 exact clear\n  \u00b7 exact line g pin ordered fast slow pair triple wide above128 above2048 above12320 hl\n  \u00b7 exact plane g pin ordered fast slow pair triple wide above128 above2048 above12320 hp\n  \u00b7 exact capped g pin ordered fast slow pair triple wide above128 above2048 above12320 hc\n\n#print axioms tail_obligations_suffice\n\n/-- The capped obligation splits into strict prefix coverage at the\ndispatcher's own fifth-reading cap and coverage of a bounded residual. -/\n"
+      },
+      {
+        "name": "complete_tail_dispatch_of_prefix",
+        "line": 186,
+        "end_line": 200,
+        "source": "theorem complete_tail_dispatch_of_prefix\n    {line : (Fin 5 \u2192 \u211d) \u2192 Prop} {six : (Fin 6 \u2192 \u211d) \u2192 Prop}\n    {B : \u211d} (hB : 1 \u2264 B) (dispatch : TailDispatch line six B 0)\n    (prefixClear : \u2200 B : \u211d, 1 \u2264 B \u2192 StrictSixPrefix B) :\n    \u2203 B' : \u211d, B \u2264 B' \u2227 TailDispatch line six B' 2 := by\n  apply complete_tail_dispatch hB dispatch prefixClear\n  intro n hn C clear\n  obtain \u27e8D, _, hD\u27e9 := fast_append_of_open_window (k := 5) (n := n)\n    (hn.trans (by decide : 2 \u2264 3)) C _ (isOpen_Ioo.union isOpen_Ioo) clear\n  exact \u27e8D, hD\u27e9\n\n#print axioms complete_tail_dispatch_of_prefix\n\nend Fresh.FiniteRelations\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "7d9c2d62cc181142b719504d146bc1c1c0708fe1",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/7d9c2d62cc181142b719504d146bc1c1c0708fe1.lean",
+    "blocks": [
+      {
+        "name": "complete_tail_dispatch",
+        "line": 29,
+        "end_line": 121,
+        "source": "theorem complete_tail_dispatch\n    {line : (Fin 5 \u2192 \u211d) \u2192 Prop} {six : (Fin 6 \u2192 \u211d) \u2192 Prop}\n    {B : \u211d} (hB : 1 \u2264 B)\n    (dispatch : TailDispatch line six B 0)\n    (prefixClear : \u2200 B : \u211d, 1 \u2264 B \u2192 StrictSixPrefix B)\n    (append : \u2200 (n : \u2115), n \u2264 2 \u2192 \u2200 B : \u211d, StrictSixPrefix B \u2192\n      \u2203 C : \u211d, \u2200 (r : Fin 5 \u2192 \u211d) (v : Fin n \u2192 \u211d),\n        (\u2200 i, 1 \u2264 r i) \u2192 (\u2200 i, r i \u2264 B) \u2192 (\u2200 i, C < v i) \u2192\n        \u2203 t \u2208 Ioo (1/8:\u211d) (7/8) \u222a Ioo (9/8) (15/8),\n          (\u2200 i, (1/8:\u211d) < distInt (r i*t)) \u2227\n          \u2200 i, (1/8:\u211d) < distInt (v i*t)) :\n    \u2203 B' : \u211d, B \u2264 B' \u2227 TailDispatch line six B' 2 := by\n  let W := Ioo (1/8:\u211d) (7/8) \u222a Ioo (9/8) (15/8)\n  obtain \u27e8C\u2082,append\u2082\u27e9 := append 2 (by decide) B (prefixClear B hB)\n  let B\u2082 := max B C\u2082\n  have hB\u2082 : B \u2264 B\u2082 := le_max_left _ _\n  obtain \u27e8C\u2081,append\u2081\u27e9 := append 1 (by decide) B\u2082 (prefixClear B\u2082 (hB.trans hB\u2082))\n  refine \u27e8max B\u2082 C\u2081,hB\u2082.trans (le_max_left _ _),\n    fun a b c v ha hab hbc hv ordered => ?_\u27e9\n  rcases dispatch a b c v ha hab hbc hv ordered with clear | line | plane | capped\n  \u00b7 exact Or.inl clear\n  \u00b7 exact Or.inr (Or.inl line)\n  \u00b7 exact Or.inr (Or.inr (Or.inl plane))\n  have aLower := ha\n  have bLower := ha.trans hab\n  have cLower := bLower.trans hbc\n  have vLower (i : Fin 3) := cLower.trans (hv i)\n  have cUpper := (hv 0).trans capped\n  have bUpper := hbc.trans cUpper\n  have aUpper := hab.trans bUpper\n  have pin {t : \u211d} (ht : t \u2208 W) : t \u2208 Icc (1/8:\u211d) (7/8) \u222a Icc (9/8) (15/8) \u2227 (1/8:\u211d) \u2264 distInt t := by\n    rcases ht with h | h\n    \u00b7 refine \u27e8Or.inl \u27e8h.1.le,h.2.le\u27e9,?_\u27e9\n      apply Fresh.Localisation.clear_of_window 0 <;> norm_num <;> linarith [h.1,h.2]\n    \u00b7 refine \u27e8Or.inr \u27e8h.1.le,h.2.le\u27e9,?_\u27e9\n      apply Fresh.Localisation.clear_of_window 1 <;> norm_num <;> linarith [h.1,h.2]\n  by_cases fast\u2082 : C\u2082 < v 1\n  \u00b7 let r : Fin 5 \u2192 \u211d := ![a,b,c,v 0,1]\n    let f : Fin 2 \u2192 \u211d := ![v 1,v 2]\n    have hrl (i : Fin 5) : 1 \u2264 r i := by\n      fin_cases i\n      \u00b7 exact aLower\n      \u00b7 exact bLower\n      \u00b7 exact cLower\n      \u00b7 exact vLower 0\n      \u00b7 exact le_rfl\n    have hru (i : Fin 5) : r i \u2264 B := by\n      fin_cases i\n      \u00b7 exact aUpper\n      \u00b7 exact bUpper\n      \u00b7 exact cUpper\n      \u00b7 exact capped\n      \u00b7 exact hB\n    have hf (i : Fin 2) : C\u2082 < f i := by\n      fin_cases i\n      \u00b7 exact fast\u2082\n      \u00b7 exact fast\u2082.trans_le (ordered (by decide))\n    obtain \u27e8t,ht,slow,fast\u27e9 := append\u2082 r f hrl hru hf\n    obtain \u27e8hw,hp\u27e9 := pin ht\n    refine Or.inl \u27e8t,hw,hp,(slow 0).le,(slow 1).le,(slow 2).le,fun i => ?_\u27e9\n    fin_cases i\n    \u00b7 exact (slow 3).le\n    \u00b7 exact (fast 0).le\n    \u00b7 exact (fast 1).le\n  by_cases fast\u2081 : C\u2081 < v 2\n  \u00b7 let r : Fin 5 \u2192 \u211d := ![a,b,c,v 0,v 1]\n    have hrl (i : Fin 5) : 1 \u2264 r i := by\n      fin_cases i\n      \u00b7 exact aLower\n      \u00b7 exact bLower\n      \u00b7 exact cLower\n      \u00b7 exact vLower 0\n      \u00b7 exact vLower 1\n    have hru (i : Fin 5) : r i \u2264 B\u2082 := by\n      fin_cases i\n      \u00b7 exact aUpper.trans hB\u2082\n      \u00b7 exact bUpper.trans hB\u2082\n      \u00b7 exact cUpper.trans hB\u2082\n      \u00b7 exact capped.trans hB\u2082\n      \u00b7 exact (le_of_not_gt fast\u2082).trans (le_max_right _ _)\n    obtain \u27e8t,ht,slow,fast\u27e9 := append\u2081 r (fun _ => v 2) hrl hru (fun _ => fast\u2081)\n    obtain \u27e8hw,hp\u27e9 := pin ht\n    refine Or.inl \u27e8t,hw,hp,(slow 0).le,(slow 1).le,(slow 2).le,fun i => ?_\u27e9\n    fin_cases i\n    \u00b7 exact (slow 3).le\n    \u00b7 exact (slow 4).le\n    \u00b7 exact (fast 0).le\n  exact Or.inr (Or.inr (Or.inr ((le_of_not_gt fast\u2081).trans (le_max_right _ _))))\n\n#print axioms complete_tail_dispatch\n\nend Fresh.FiniteRelations\n"
+      }
+    ]
+  },
+  {
+    "group": "historical",
+    "id": "8410e4fd02c33bc1d6b921546879106da9a2968e",
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/8410e4fd02c33bc1d6b921546879106da9a2968e.lean",
+    "blocks": [
+      {
+        "name": "lonelyRunnerEight_iff_exact_types",
+        "line": 687,
+        "end_line": 704,
+        "source": "theorem lonelyRunnerEight_iff_exact_types :\n    LonelyRunnerEight \u2194\n      \u2200 m \u2208 catalogue 7, \u2200 v : Fin 8 \u2192 \u211d, IsArrangement v \u2192\n        \u2200 k : Fin 8, frequency m (fun i => |v (k.succAbove i)-v k|) = 0 \u2192\n          Isolation v k := by\n  constructor\n  \u00b7 intro h _ _ v hv k _\n    exact h v hv k\n  \u00b7 intro h v hv k\n    obtain \u27e8minimum,hm\u27e9 := Cascade.exists_dmin (v := v) k\n    rcases arrangement_cascade_or_exact_relation v hv k hm with hfix | \u27e8m,hmem,he\u27e9\n    \u00b7 exact (Cascade.cascadeFixes_iff_isolation hv hm).2 hfix\n    \u00b7 exact h m hmem v hv k he\n\n/-- The corresponding finite reduction for any allowed time set that contains\nthe first window, including the union of the two cascade windows.\nThe type of a normalized input includes its pinned minimum label. -/\n"
+      },
+      {
+        "name": "windows_iff_bounded_types",
+        "line": 704,
+        "end_line": 725,
+        "source": "theorem windows_iff_bounded_types (W : Set \u211d) (hW : Icc (1/8:\u211d) (7/8) \u2286 W) :\n    (\u2200 v : Fin 8 \u2192 \u211d, IsArrangement v \u2192 \u2200 (k : Fin 8) (minimum : \u211d),\n      IsDmin v k minimum \u2192 \u2203 t \u2208 W, IsolatedAt v k (t/minimum)) \u2194\n    (\u2200 m \u2208 catalogue 6, \u2200 v : Fin 8 \u2192 \u211d, IsArrangement v \u2192\n      \u2200 (k : Fin 8) (minimum : \u211d), IsDmin v k minimum \u2192\n        \u2200 j : Fin 7, |v (k.succAbove j)-v k| = minimum \u2192\n          |frequency m (reducedReadings v k j minimum)| \u2264 (4*10^9/3:\u211d) \u2192\n            \u2203 t \u2208 W, IsolatedAt v k (t/minimum)) := by\n  constructor\n  \u00b7 intro h _ _ v hv k minimum hm _ _ _\n    exact h v hv k minimum hm\n  \u00b7 intro h v hv k minimum hm\n    obtain \u27e8j,hj,hw | \u27e8m,hmem,hfreq\u27e9\u27e9 := arrangement_first_window v hv k hm\n    \u00b7 obtain \u27e8t,ht,hiso\u27e9 := hw\n      exact \u27e8t,hW ht,hiso\u27e9\n    \u00b7 exact h m hmem v hv k minimum hm j hj hfreq\n\n#print axioms lonelyRunnerEight_iff_exact_types\n#print axioms windows_iff_bounded_types\n\nend Fresh.FiniteRelations\n"
+      }
+    ]
+  }
+]

@@ -1,0 +1,177 @@
+{
+  "rules": [
+    13,
+    17,
+    18,
+    20,
+    22
+  ],
+  "observed_utc": "2026-12-01T09:48:19.453922+00:00",
+  "scope": "All558 historical-only blobs in existing21-ref-tree identity index; historical-only means not3proofroot baseline, not lost. Matching blobs saved read-only under audit report directory.",
+  "scanned_blobs": 558,
+  "names": [
+    "bandClearPoint_of_twoFast_cap47",
+    "large_prefix_of_failure",
+    "four_slow_above47_of_failure",
+    "large_prefix_of_failure_above2048",
+    "bandClearPoint_of_fifth_cap108"
+  ],
+  "historical_candidates": [
+    {
+      "oid": "aac3574475fc6e25170ae5283f935554e25568fa",
+      "sha256": "790237771f6a15555e92ee00e421ad3ed2f690e790b7f1f8551b191c642fa0b2",
+      "bytes": 4462,
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/CappedTail96.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/CappedTail96.lean"
+        }
+      ],
+      "current_artifact_paths": [],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/aac3574475fc6e25170ae5283f935554e25568fa.lean",
+      "matches": [
+        {
+          "name": "bandClearPoint_of_fifth_cap108",
+          "line": 77
+        },
+        {
+          "name": "bandClearPoint_of_fifth_cap108",
+          "line": 94
+        }
+      ],
+      "lexer_errors": []
+    },
+    {
+      "oid": "2f49c7ce58ad3b9fc96c2249d20c9b61cb70dcb6",
+      "sha256": "d7d66c0ea96ad9ab6f7350fe1e1cf219723aaa1c94f481b3e6517b83260e85d4",
+      "bytes": 6677,
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailCap51Dispatch.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/TailCap51Dispatch.lean"
+        }
+      ],
+      "current_artifact_paths": [],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/2f49c7ce58ad3b9fc96c2249d20c9b61cb70dcb6.lean",
+      "matches": [
+        {
+          "name": "bandClearPoint_of_twoFast_cap47",
+          "line": 67
+        },
+        {
+          "name": "bandClearPoint_of_twoFast_cap47",
+          "line": 89
+        },
+        {
+          "name": "large_prefix_of_failure",
+          "line": 101
+        },
+        {
+          "name": "large_prefix_of_failure",
+          "line": 113
+        },
+        {
+          "name": "large_prefix_of_failure",
+          "line": 145
+        }
+      ],
+      "lexer_errors": []
+    },
+    {
+      "oid": "25b591e7e1b932fad17698162464b4441a4b4bf8",
+      "sha256": "5d3545f57317ec5fda116a8b99fa33c32997651fac430bb4364b62d8152b3e81",
+      "bytes": 5432,
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailPrefix112.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/TailPrefix112.lean"
+        }
+      ],
+      "current_artifact_paths": [],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/25b591e7e1b932fad17698162464b4441a4b4bf8.lean",
+      "matches": [
+        {
+          "name": "large_prefix_of_failure_above2048",
+          "line": 68
+        },
+        {
+          "name": "four_slow_above47_of_failure",
+          "line": 88
+        },
+        {
+          "name": "large_prefix_of_failure_above2048",
+          "line": 91
+        },
+        {
+          "name": "four_slow_above47_of_failure",
+          "line": 107
+        },
+        {
+          "name": "large_prefix_of_failure_above2048",
+          "line": 108
+        }
+      ],
+      "lexer_errors": []
+    },
+    {
+      "oid": "2f601c53416496958d4770fde3ba27a33d492bc1",
+      "sha256": "c5211e35399ea2d6d1026a849c4f8affb96ccec627b5518bef27a1bc1cf50a12",
+      "bytes": 9409,
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailResidualAssembly.lean"
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/TailResidualAssembly.lean"
+        }
+      ],
+      "current_artifact_paths": [],
+      "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/2f601c53416496958d4770fde3ba27a33d492bc1.lean",
+      "matches": [
+        {
+          "name": "bandClearPoint_of_twoFast_cap47",
+          "line": 75
+        },
+        {
+          "name": "large_prefix_of_failure",
+          "line": 76
+        },
+        {
+          "name": "four_slow_above47_of_failure",
+          "line": 77
+        },
+        {
+          "name": "large_prefix_of_failure_above2048",
+          "line": 78
+        },
+        {
+          "name": "bandClearPoint_of_fifth_cap108",
+          "line": 80
+        }
+      ],
+      "lexer_errors": []
+    }
+  ]
+}

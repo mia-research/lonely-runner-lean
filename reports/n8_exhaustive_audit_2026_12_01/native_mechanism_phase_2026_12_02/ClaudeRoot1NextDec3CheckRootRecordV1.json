@@ -1,0 +1,12 @@
+{
+  "status": "root previously executed original script exit0 ALLPASS",
+  "script_sha256": "6f89b6d2520bfd53aa7e30a7130c466bf0441d4d5e9a6116d621bf6a7e4d77a7",
+  "checks_by_domain": {
+    "Root1": 30,
+    "Root1V": 2,
+    "BoxV2": 28,
+    "BoxV1": 26
+  },
+  "total_checks": 86,
+  "method": "exact Fraction extrema of affine forms; no cascade execution or arrangement population"
+}

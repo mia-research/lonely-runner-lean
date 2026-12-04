@@ -1,0 +1,36 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3V4.lean:30:68: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3V4.lean:30:68: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3V4.lean:42:35: warning: unused variable `hxb`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3V4.lean:43:49: warning: unused variable `hmDE`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3V4.lean:44:49: warning: unused variable `hmEF`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3V4.lean:45:49: warning: unused variable `hmFG`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3V4.lean:46:49: warning: unused variable `hmGH`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3V4.lean:47:49: warning: unused variable `hmHJ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3V4.lean:48:49: warning: unused variable `hmJK`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'_private.TailKFreshReaderRollingDec3V4.0.N8Review.TailKFreshReaderRollingDec3V4.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailKFreshReaderRollingDec3V4.0.N8Review.TailKFreshReaderRollingDec3V4.scaled_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailKFreshReaderRollingDec3V4.actual_history_fresh_returns_separate_from_x' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

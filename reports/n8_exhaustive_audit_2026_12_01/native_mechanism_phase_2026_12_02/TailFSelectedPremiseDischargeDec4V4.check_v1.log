@@ -1,0 +1,21 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedPremiseDischargeDec4V4.lean:34:27: warning: unused variable `hcmem`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedPremiseDischargeDec4V4.lean:139:63: error: Application type mismatch: The argument
+  hHwindow.right
+has type
+  H < 91 / 228
+but is expected to have type
+  H < 7 / 8
+in the application
+  one_clear_of_bounds hHwindow.left hHwindow.right
+'_private.TailFSelectedPremiseDischargeDec4V4.0.N8Review.TailFSelectedPremiseDischargeDec4V4.first_opening_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFSelectedPremiseDischargeDec4V4.0.N8Review.TailFSelectedPremiseDischargeDec4V4.first_b_return_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFSelectedPremiseDischargeDec4V4.actual_prefix_f_selected_c_active_L_discharge_guards' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

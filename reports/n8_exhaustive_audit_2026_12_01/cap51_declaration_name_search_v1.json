@@ -1,0 +1,14 @@
+{
+  "status": "lexical_index_not_Lean_resolution",
+  "pattern": "%cap51%slice%",
+  "results": [
+    {
+      "surface": "fresh",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailW/cap51/Slice20.lean",
+      "file_id": 20992,
+      "kind": "theorem",
+      "raw_name": "cap51_slice20",
+      "line": 11
+    }
+  ]
+}

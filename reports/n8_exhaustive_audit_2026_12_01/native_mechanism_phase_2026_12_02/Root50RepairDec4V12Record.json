@@ -1,0 +1,157 @@
+{
+  "status": "PARTIAL — delivered, uncompiled; not accepted",
+  "file": "Root50BPhaseWindowsDec4V12.lean",
+  "sha256": "010f32eb6c6ee2ef50c3ec24899cc525ebdf833df5ee9b57029ec9e89a09a317",
+  "hash_method": "shasum -a 256 run on the final Lean source",
+  "source": "Root50BPhaseWindowsDec4V11.lean in the same scratch directory",
+  "diagnostic_source": "../Root50BPhaseWindowsDec4V11.check_v1.log",
+  "changes": [
+    {
+      "diagnostic": "V11 168:8: rw [h0] at hw cannot find syntactic g 0 after fin_cases",
+      "v12_lines": [
+        168,
+        169,
+        170,
+        171
+      ],
+      "repair": "Introduce hw0 : InWay (g 0) (9/g 2/8) := hw by definitional conversion; rewrite h0 at hw0 and use hw0 in the clearance contradiction."
+    },
+    {
+      "diagnostic": "V11 173:7: failed synthesis of MulRightStrictMono ℝ",
+      "v12_lines": [
+        173,
+        174,
+        175,
+        176
+      ],
+      "repair": "The logged location is the mul_lt_mul_left cancellation. Remove that application, expose hupper : 9*g 1 < 9*g 2, and derive h12lt : g 1 < g 2 by nlinarith only [hupper]. Supply the B1 upper phase goal from h12lt after push_cast; positivity of the constant 9 is handled by exact arithmetic."
+    },
+    {
+      "diagnostic": "Same ratio_phase side-goal fault shape: repair all seven calls",
+      "v12_lines": [
+        175,
+        176,
+        185,
+        186,
+        192,
+        193,
+        198,
+        199,
+        206,
+        207,
+        212,
+        213,
+        218,
+        219
+      ],
+      "repair": "Replace norm_num; exact in all fourteen side proofs with push_cast; nlinarith only [the named band projection], except B1 upper uses the derived h12lt. Cast normalization and arithmetic prove the original side goals without the failing ordered multiplication cancellation API."
+    },
+    {
+      "diagnostic": "New immutable version requirement",
+      "v12_lines": [
+        7,
+        263
+      ],
+      "repair": "Rename namespace and end to N8Review.Root50BPhaseWindowsDec4V12."
+    }
+  ],
+  "whole_file_review": {
+    "performed": "Read the entire V11 file and log before writing V12, including all declarations following B_phase_of_active.",
+    "index_rewrite_shape": "One rw [h0] at hw occurrence; repaired with hw0. No additional index-sensitive rewrite found.",
+    "ratio_phase_shape": "Seven calls, fourteen side proofs; all repaired. The separate mul_lt_mul_left application is removed.",
+    "other_norm_num": "Retained existing ratio_clear proofs; they are not the ratio_phase side-proof shape, and the preceding declarations have standard-axiom output in the supplied V11 log."
+  },
+  "static_verification": {
+    "statements": "All seven definitions and ten theorem statements unchanged from V11; no premises added or conclusions weakened.",
+    "axiom_prints": [
+      {
+        "name": "B1",
+        "line": 15
+      },
+      {
+        "name": "B4",
+        "line": 19
+      },
+      {
+        "name": "B5a",
+        "line": 23
+      },
+      {
+        "name": "B5b",
+        "line": 27
+      },
+      {
+        "name": "B6a",
+        "line": 31
+      },
+      {
+        "name": "B6b",
+        "line": 35
+      },
+      {
+        "name": "B6c",
+        "line": 39
+      },
+      {
+        "name": "B1_clear_if_not_band",
+        "line": 55
+      },
+      {
+        "name": "B1_band_of_way",
+        "line": 62
+      },
+      {
+        "name": "B4_clear_if_not_band",
+        "line": 78
+      },
+      {
+        "name": "B4_band_of_way",
+        "line": 85
+      },
+      {
+        "name": "B5_clear_if_not_bands",
+        "line": 103
+      },
+      {
+        "name": "B5_band_of_way",
+        "line": 114
+      },
+      {
+        "name": "B6_clear_if_not_bands",
+        "line": 140
+      },
+      {
+        "name": "B6_band_of_way",
+        "line": 153
+      },
+      {
+        "name": "B_phase_of_active",
+        "line": 226
+      },
+      {
+        "name": "B_actual_maximum_phase",
+        "line": 261
+      }
+    ],
+    "checks": [
+      "17 declaration names match 17 individual axiom-print names in order.",
+      "Lexical delimiters balanced; this is not Lean parsing.",
+      "No sorry, admit, native_decide or new axiom.",
+      "Sole import remains Root50BSelectorDec4V6; no X import."
+    ],
+    "compiler_run": false
+  },
+  "unverified": [
+    "Lean parsing, elaboration and execution of hw0 conversion, push_cast and nlinarith remain unverified without a compiler.",
+    "All actual printed axiom footprints must be checked by ZCode root; source-level axiom-print presence does not establish their output.",
+    "No new acceptance or integration is claimed."
+  ],
+  "preserved_scope": [
+    "Seven B bands over four readers are unchanged.",
+    "Physical time remains t=R/8.",
+    "Existing actual step evidence is retained; no selected move is inferred from an opening identity.",
+    "No whole-parent closure or downstream leading-return/x6/selector/tie discharge.",
+    "X11 was not modified; user reports kernel exit 0 with standard axioms. X11 remains conditional on the named actual A→X branch, on which simultaneous x2/x5 activity makes B strictly later than T and excludes the nominal tie."
+  ],
+  "writes": "Only Root50BPhaseWindowsDec4V12.lean and Root50RepairDec4V12Record.json in the requested scratch directory."
+}

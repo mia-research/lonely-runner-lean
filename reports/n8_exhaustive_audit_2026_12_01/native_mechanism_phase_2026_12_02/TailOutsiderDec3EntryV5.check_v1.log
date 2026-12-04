@@ -1,0 +1,31 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3EntryV5.lean:88:51: error: Application type mismatch: The argument
+  hBEprod
+has type
+  b * (F - E) < 1 / 4
+but is expected to have type
+  (F - E) * b < 1 / 4
+in the application
+  (lt_div_iff₀ hb).mpr hBEprod
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3EntryV5.lean:89:51: error: Application type mismatch: The argument
+  hCFprod
+has type
+  c * (G - F) < 1 / 4
+but is expected to have type
+  (G - F) * c < 1 / 4
+in the application
+  (lt_div_iff₀ hc).mpr hCFprod
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailOutsiderDec3EntryV5.lean:90:51: error: Application type mismatch: The argument
+  hBGprod
+has type
+  b * (H - G) < 1 / 4
+but is expected to have type
+  (H - G) * b < 1 / 4
+in the application
+  (lt_div_iff₀ hb).mpr hBGprod
+'_private.TailOutsiderDec3EntryV5.0.N8Review.TailOutsiderDec3EntryV5.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailOutsiderDec3EntryV5.actual_prefix_active_G_forces_second_outsider' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

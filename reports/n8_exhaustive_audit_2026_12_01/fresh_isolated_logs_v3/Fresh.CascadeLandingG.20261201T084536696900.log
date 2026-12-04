@@ -1,0 +1,2 @@
+'Fresh.OneMover.lonely_insert_iffG' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.cascade_landsG' depends on axioms: [propext, choice, Quot.sound]

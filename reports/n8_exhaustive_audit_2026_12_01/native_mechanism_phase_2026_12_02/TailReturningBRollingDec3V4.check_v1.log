@@ -1,0 +1,27 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3V4.lean:31:5: warning: unused variable `htravel`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3V4.lean:84:70: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3V4.lean:84:70: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3V4.lean:93:4: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3V4.lean:95:4: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'_private.TailReturningBRollingDec3V4.0.N8Review.TailReturningBRollingDec3V4.captured_exit_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailReturningBRollingDec3V4.clear_reader_fresh_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailReturningBRollingDec3V4.active_reader_at_J_clears_at_K' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailReturningBRollingDec3V4.x_stays_clear_at_returning_b' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

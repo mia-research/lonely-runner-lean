@@ -1,0 +1,10 @@
+Fresh/TwoMoverLandingAll.lean:92:47: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [twoMover, h1̵,̵ ̵h̵2, h12.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Fresh.OneMover.Sdisp2_cases' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.disparitySet_twoMover' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.landing_twoMover_12345' depends on axioms: [propext, choice, Quot.sound]

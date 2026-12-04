@@ -1,0 +1,19 @@
+Fresh/Nv_OrderSevenDefsN.lean:92:22: warning: `Int.emod_add_ediv` has been deprecated: Use `Int.emod_add_mul_ediv` instead
+Fresh/Nv_OrderSevenDefsN.lean:114:20: warning: `Int.ediv_add_emod` has been deprecated: Use `Int.mul_ediv_add_emod` instead
+Fresh/Nv_OrderSevenDefsN.lean:174:19: warning: `Int.ediv_add_emod` has been deprecated: Use `Int.mul_ediv_add_emod` instead
+Fresh/Nv_OrderSevenDefsN.lean:369:6: warning: Try `simp at this` instead of `simpa using this`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Fresh/Nv_OrderSevenDefsN.lean:523:12: warning: `Int.ediv_add_emod` has been deprecated: Use `Int.mul_ediv_add_emod` instead
+Fresh/Nv_OrderSevenDefsN.lean:555:47: warning: `Int.ediv_add_emod` has been deprecated: Use `Int.mul_ediv_add_emod` instead
+Fresh/Nv_OrderSevenDefsN.lean:592:37: warning: `Int.ediv_add_emod` has been deprecated: Use `Int.mul_ediv_add_emod` instead
+Fresh/Nv_OrderSevenDefsN.lean:633:12: warning: `Int.ediv_add_emod` has been deprecated: Use `Int.mul_ediv_add_emod` instead
+Fresh/Nv_OrderSevenDefsN.lean:639:12: warning: `Int.ediv_add_emod` has been deprecated: Use `Int.mul_ediv_add_emod` instead
+Fresh/Nv_OrderSevenDefsN.lean:721:12: warning: `Int.ediv_add_emod` has been deprecated: Use `Int.mul_ediv_add_emod` instead
+Fresh/Nv_OrderSevenDefsN.lean:727:12: warning: `Int.ediv_add_emod` has been deprecated: Use `Int.mul_ediv_add_emod` instead
+Fresh/Nv_OrderSevenDefsN.lean:750:36: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/Nv_OrderSevenDefsN.lean:758:36: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

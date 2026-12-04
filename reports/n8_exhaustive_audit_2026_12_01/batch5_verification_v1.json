@@ -1,0 +1,21 @@
+{
+  "status": "passed_scoped_consistency_checks",
+  "new_clean_modules": 31,
+  "cumulative_clean_modules": 165,
+  "fresh_clean_modules": 151,
+  "original_clean_modules": 14,
+  "checker_closure_checked": 133,
+  "checker_closure_total": 688,
+  "checker_closure_remaining": 555,
+  "baseline_clean_replay_queued": 23084,
+  "printed_fresh_axiom_footprints": 776,
+  "unexpected_printed_axioms": [],
+  "reference_grand_imports": 3225,
+  "reference_grand_standard_axioms": true,
+  "baseline_sources_unchanged_at_snapshot": 23249,
+  "new_sources_queued_separately": 6,
+  "data_baseline_prefix_preserved": true,
+  "active_audit_compiler_sessions": [],
+  "full_audit_complete": false,
+  "boundary": "Counts scoped to frozen baseline. Reference artifact inspection is separate from source replay. External pinned packages/toolchain trusted; no integration or proof repairs."
+}

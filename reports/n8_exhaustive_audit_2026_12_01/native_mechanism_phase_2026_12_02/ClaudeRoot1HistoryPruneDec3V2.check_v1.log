@@ -1,0 +1,7 @@
+'N8Review.ClaudeRoot1HistoryPrune.hp_g4_gt5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1HistoryPrune.hp_fresh_E_g1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1HistoryPrune.hp_fresh_no_F6c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1HistoryPrune.hp_fresh_x5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1HistoryPrune.hp_no_X6Wb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1HistoryPrune.hp_E_no_X5W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1HistoryPrune.hp_recap_no_W4a' depends on axioms: [propext, Classical.choice, Quot.sound]

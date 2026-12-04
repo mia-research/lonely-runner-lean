@@ -1,0 +1,27 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V9.lean:26:33: error: Type mismatch
+  hz.left
+has type
+  47 * g 3 < 9 * g 6
+but is expected to have type
+  9 * g 6 < 49 * g 3
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V9.lean:125:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V9.lean:197:12: error(lean.unknownIdentifier): Unknown identifier `i`
+'N8Review.Root2NativeSeedRouteDec4V9.Y_clear_except_5' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V9.Y5_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V9.Y5_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V9.Y5_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V9.Y_actual_step_cases' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V9.T_clear_except_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V9.W_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V9.W_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V9.W_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V9.T_actual_step_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V9.F7_clear_all' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,15 @@
+Rules:1,6,8,9,13,16,17,18,20,22.
+Goal ACTIVE: unconditional Lean n8 through owner's cascade/framework; no completion claim. Previous activationturn=progress; this continuation=progress.
+Read full CASCADE_GOAL_DRAFT_v2.txt (DRAFT footer superseded by actual Goal), OWNER_FRAMEWORK_ANCHOR_v1.txt, RULESv5, ActualRemainingWork_v4, CURRENT_STATE and ACTIVE_WORKFLOW on resume/compaction.
+Latest paid: Root1Cell0RollingDec3V2 all8standard3, exactwholeOPENsavedCell0→actualCascadeFixes withouttailguard. CommonIntegratedNativeResultsV9 exit0; CELL0_ROLLING_VERIFICATION_v1 recursivelyhashverified+raw6cellbounds; Root1Cell0RollingReviewV1 independentreview.
+Cell0 paid scope excludesouterfaces/othercells; globalitems1..4remainopen. No density/globalcoverage/caps proofshape, no stationaryrunner, no newvectors/populations/cascade/certifier/generatorruns, noactiveproof/data/auditmanifest/SQLiteedits/commits.
+LIVE ROOT COMPILER: execsession6307 ClaudeRoot1RollingDec3V2PhaseV1, started running. Pollsamehandle via write_stdin; do NOT startanothercompileruntilterminal. An observation timeout is not a restart reason.
+Serialnext: Root1LowG4RollingDec3V3; TailFreshOutsiderRollingDec3V4 thenEntryV4; Claudechain V1LandingV1→V2SelectV1→ComposeV1 afterPhaseaccepted.
+Bandagent /root/band2529_repair_mechanism refilledindividually afterCell0integration toexactopenCells1&4. Lowg4AReached-impossible math independentlyreviewed: g4<41/8, g5>7,g6>25 excludeE/F→A. V1hadclearedhbissue, V2syntaxrintro|failed, V3parserfixstagedimmutable. NoCell1/4acceptanceyet.
+Tailagent /root/h1_handover_mechanism: V3failedrewrite/mulpos/tupleformat, V4+EntryV4newversions staged. Subcase bactiveJ afteractualG→H(b)→J(x) forces3x<b, late xGphase,clearxG,nextactualq (mayb). bclearJ andlaterqbranch NOTUNDERSTOOD.
+Claude externalsession86c6d877-6173-4755-8e4f-8327dd17fde3. FirstRollingrunreviewagenthit10minCLIwaitceiling, stopped; notcredited. Rootresumedboundedreportfollowup(PID67646), nowexitedsuccess. ReportV1/RecordV1 staged; modulesfrozenSHAinworkflow. Rootreviewer independentlyapprovedsourcemath/scope; compilerpending.
+Claude modules: V2PhaseV1(11), V1LandingV1(9), V2SelectV1(5), ComposeV1(5), total30drafts. Extendedfamily stillconditionalYTailOKN. Old→newtailpredicate implication provesnonstrictinclusiononly, no strictnesscreditwithoutdomainproof. No g1-activeYassumption fornewV2→V1return.
+ClaudeCheckV1 rootexecutedall22exactconstantcomparisonsPASS, retainedCheckRootV1.log/.json. No cascade/populationrun.
+Reviewer /root/audit_continue_luna available; latest Cell0reviewpaid andClaude/Tailsourcemathapproved but rootchecksrequired. Reviewrecordnames *.check_v1.json (dot, notunderscore).
+Compiled/submittedfilesimmutableinclwhitespace. NewversionsONLY; rootlastmonth caught4whitespaceedits, reconciledTailOutsiderDec3V3historicalSHA andcreditedreplacementV4, no hashbypass.
+Keepgoalactive; wholeobjectiveunachieved. Recordacceptedlocalresults, integrate/review/hashes, refillindividualworkerfromtrueunknowncase ratherthanwaitwholebatch oruserstatusprompt.

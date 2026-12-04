@@ -1,0 +1,36 @@
+'Fresh.FrontierFamilyCap.seven_strip_covers_R7' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.FrontierFamilyCap.strip_covers_R1' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.FrontierFamilyCap.first_landing_le_lonely' depends on axioms: [propext, choice, Quot.sound]
+Fresh/FrontierFamilyCap.lean:102:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'Fresh.FrontierFamilyCap.carved_of_landing_ge_nine_eighths' depends on axioms: [propext, choice, Quot.sound]
+Fresh/FrontierFamilyCap.lean:113:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'Fresh.FrontierFamilyCap.lonely_witness_of_not_carved' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.FrontierFamilyCap.seam_nogap' depends on axioms: [propext, choice, Quot.sound]
+Fresh/FrontierFamilyCap.lean:138:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'Fresh.FrontierFamilyCap.frontier_cap' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.FrontierFamilyCap.five11_lt_17' depends on axioms: [propext, choice, Quot.sound]
+Fresh/FrontierFamilyCap.lean:168:17: warning: unused variable `h₆mem`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/FrontierFamilyCap.lean:168:35: warning: unused variable `h₇mem`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.FrontierFamilyCap.frontier_family_cap' depends on axioms: [propext, choice, Quot.sound]

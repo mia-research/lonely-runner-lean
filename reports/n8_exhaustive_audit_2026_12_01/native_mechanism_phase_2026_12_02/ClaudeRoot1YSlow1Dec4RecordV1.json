@@ -1,0 +1,33 @@
+{
+  "record": "ClaudeRoot1YSlow1Dec4RecordV1",
+  "item": 2,
+  "date": "2026-12-04",
+  "report": "ClaudeRoot1YSlow1Dec4ReportV1.md",
+  "grade": "DRAFT (not compiled, not accepted)",
+  "context": "Root1Domain, ReachesX, YEntry, h1: 7g5<17g1; [L] rn_Y_move_to_V1 Y=17/g5 -> 9/g1",
+  "not_used": ["VClear1R premise", "x3 window premise", "UFCtx", "U closure", "YTailNoU assembly"],
+  "modules": [
+    {"file": "ClaudeRoot1YSlow1Dec4PhaseV1.lean", "namespace": "N8Review.ClaudeRoot1YSlow1", "imports": ["Root1USlowReturnRollingDec3V2"],
+     "theorems": ["ys_entry", "ys_V1_core", "ys_V1_x4_inway", "ys_V1_x6_inway", "ys_V1_next_le", "ys_V1_fixed", "ys_V1_move_81", "ys_V1_move_17"]},
+    {"file": "ClaudeRoot1YSlow1Dec4WGV1.lean", "namespace": "N8Review.ClaudeRoot1YSlow1WG", "imports": ["ClaudeRoot1YSlow1Dec4PhaseV1"],
+     "defs": ["YSW", "YSXG"],
+     "theorems": ["ysw_17_core", "ysw_17_x6_clear", "ysw_17_x6_phase", "ysw_17_fixed", "ysw_17_move", "ysw_81_fixed", "ysw_fixes_V1", "ysxg_of", "ysxg_17_fixed", "ysxg_81_fixed", "ysxg_fixes_V1"]},
+    {"file": "ClaudeRoot1YSlow1Dec4XFAV1.lean", "namespace": "N8Review.ClaudeRoot1YSlow1XFA", "imports": ["ClaudeRoot1YSlow1Dec4PhaseV1"],
+     "defs": ["YSXFA"],
+     "theorems": ["ysxfa_derived", "ysxfa_17_core", "ysxfa_17_x5_inway", "ysxfa_17_x6_inway", "ysxfa_17_next_le", "ysxfa_17_move25", "ysxfa_17_move81", "ysxfa_17_fixed", "ysxfa_81_core", "ysxfa_81_x5_phase", "ysxfa_81_x5_clear", "ysxfa_81_move25", "ysxfa_81_fixed", "ysxfa_25_core", "ysxfa_25_x6_phase", "ysxfa_25_x6_clear", "ysxfa_25_move89", "ysxfa_25_fixed", "ysxfa_89_core", "ysxfa_89_x3_phase", "ysxfa_89_x3_clear", "ysxfa_89_move17", "ysxfa_89_fixed", "ysxfa_17g3_fixed", "ysxfa_fixes_89", "ysxfa_fixes_25", "ysxfa_fixes_81", "ysxfa_fixes_17", "ysxfa_fixes_V1"]},
+    {"file": "ClaudeRoot1YSlow1Dec4ComposeV1.lean", "namespace": "N8Review.ClaudeRoot1YSlow1Compose", "imports": ["ClaudeRoot1YSlow1Dec4WGV1", "ClaudeRoot1YSlow1Dec4XFAV1"],
+     "theorems": ["ys_fixes_V1", "ys_Y_fixes"]}
+  ],
+  "script": {"file": "ClaudeRoot1YSlow1Dec4CheckV1.py", "rows": 55, "status": "owed: root run (hand-checked only)"},
+  "results": {
+    "entry": "Z excluded; W => A-direct and E (385>369, 2695>2673); X5 => G route or A-direct with F (735>729)",
+    "W": "at most two moves, lands at max(17/g4, 81/g6), all clear",
+    "X5_G": "17/g4 < 81/g6; both landings all clear",
+    "X5_FA": "9/g1 -> {81/g6 | 17/g4} -> 25/g5 -> 89/g6 (x6 lap 11) -> 17/g3; each step may instead be fixed",
+    "landing": "CascadeFixes (readings g) (17/g5/8) on the whole first-Y-slow-return branch"
+  },
+  "corrections": ["root W guidance: 25/g5 -> 17/g3 -> 105/g6 chain does not occur on W here; x5 clear at 17/g4 and 81/g6"],
+  "complement": "none inside the branch, conditional on compile; any failed step NOT UNDERSTOOD until repaired",
+  "scope": "first Y slow return branch only; NOT Root1 closure; no covering or counting claim",
+  "owed": ["root compile PhaseV1, WGV1, XFAV1, ComposeV1 in that order", "root run of check script", "root math and frame review"]
+}

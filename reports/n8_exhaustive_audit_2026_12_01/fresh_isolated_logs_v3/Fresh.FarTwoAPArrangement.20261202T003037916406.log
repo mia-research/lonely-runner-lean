@@ -1,0 +1,9 @@
+Fresh/FarTwoAPArrangement.lean:150:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Fresh.FarTwoAPArrangement.low_subject_of' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.FarTwoAPArrangement.high_subject' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.FarTwoAPArrangement.far_ge_one_all_of' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.FarTwoAPArrangement.reverse_reflect' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.FarTwoAPArrangement.far_positive_all_of' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.FarTwoAPArrangement.farTwoAPBlock_isolation_of' depends on axioms: [propext, choice, Quot.sound]

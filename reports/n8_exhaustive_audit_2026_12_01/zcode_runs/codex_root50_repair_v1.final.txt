@@ -1,0 +1,12 @@
+Delivered **PARTIAL, uncompiled** in the requested scratch directory:
+
+- `Root50XActualSelectorDec4V11.lean` — fixes all three phase-bound failures using named upper inequalities and `nlinarith only`.
+  SHA256: `23b21e0167cf2f307c122089f7511599dd420252f47f9aa13af1afcfb53ba967`
+- `Root50BPhaseWindowsDec4V11.lean` — cancels positive factor 9, adds the B5b `Or.inl`, and repairs the B6c terminator.
+  SHA256: `1c17dbb820a188e7cbdcc573d74f4fefcb350df8b453d9455c1bdb93aca8062d`
+- `Root50RepairDec4V11Record.json` — diagnostic mapping, line numbers, hashes, and scope.
+  SHA256: `c99ca0a3a220037d45af6e4b1c767d20b6621b95f516e45cade4548c4edf19fc`
+
+Statements are unchanged; every declaration has its own axiom print. Static checks passed. Lean elaboration and printed axioms remain unverified.
+
+No whole-parent closure is claimed. X11 remains conditional on the named actual A→X branch; its nominal B/T tie remains unreachable.

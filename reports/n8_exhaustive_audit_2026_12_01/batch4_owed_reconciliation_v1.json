@@ -1,0 +1,3468 @@
+{
+  "observed_utc": "2026-12-01T08:49:41.035355+00:00",
+  "status": "all36comment markers reconciled in bounded named consumers; source/log evidence, not whole proof closure or new replay",
+  "marker_count": 36,
+  "declaration_markers": 34,
+  "status_counts": {
+    "current_semantic_branch_conditional": 3,
+    "legacy_route_premise_superseded_or_conditional": 6,
+    "stale_owed_exact_source_discharge": 13,
+    "conditional_filter_target": 2,
+    "existence_target_or_reformulation": 6,
+    "refuted_classifier_same_formula": 1,
+    "conditional_path_route_premise": 3,
+    "not_an_additional_obligation": 2
+  },
+  "frontier_v1_v2_formula_equal": true,
+  "frontier_carves_definitions_equal": true,
+  "source_and_log_evidence": [
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean",
+      "sha256": "15eae968eefa52f39fdbc0a7bedf136629f6212a7edea29fbc6e88d053ae7233",
+      "baseline_sha256": "15eae968eefa52f39fdbc0a7bedf136629f6212a7edea29fbc6e88d053ae7233",
+      "baseline_match": true,
+      "mtime_ns": 1794386836847565289,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandCertDataExt.lean",
+      "sha256": "36ee99affb4c0c9297deaca5d0c35a57b1b1046054fe3961c854803472d6f229",
+      "baseline_sha256": "36ee99affb4c0c9297deaca5d0c35a57b1b1046054fe3961c854803472d6f229",
+      "baseline_match": true,
+      "mtime_ns": 1794654855462324656,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean",
+      "sha256": "047dc8253f43578c9eae92dbacd0747094928c7262f59be0e0e6eef70c43c0c0",
+      "baseline_sha256": "047dc8253f43578c9eae92dbacd0747094928c7262f59be0e0e6eef70c43c0c0",
+      "baseline_match": true,
+      "mtime_ns": 1795851396455980125,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean",
+      "sha256": "9798203b805b9a0cf90918f9489f2d3ed72977837c525c950bbe43c8e736d983",
+      "baseline_sha256": "9798203b805b9a0cf90918f9489f2d3ed72977837c525c950bbe43c8e736d983",
+      "baseline_match": true,
+      "mtime_ns": 1794386948409158726,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean",
+      "sha256": "0e30e5f42fd989bd8f125a6948b5ff075682101e99cbf8f43c572feab7a9b701",
+      "baseline_sha256": "0e30e5f42fd989bd8f125a6948b5ff075682101e99cbf8f43c572feab7a9b701",
+      "baseline_match": true,
+      "mtime_ns": 1794061700625054023,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalProof.lean",
+      "sha256": "c8e570cfdcb06ef9b67cfb6a2b6c031260ea2f99093362f33234d6d385f99e3d",
+      "baseline_sha256": "c8e570cfdcb06ef9b67cfb6a2b6c031260ea2f99093362f33234d6d385f99e3d",
+      "baseline_match": true,
+      "mtime_ns": 1794708483730979393,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean",
+      "sha256": "3a9ef57caa5335bba6ff6ae57fe3c83f25303f48c44b19e8fa36357c661294d7",
+      "baseline_sha256": "3a9ef57caa5335bba6ff6ae57fe3c83f25303f48c44b19e8fa36357c661294d7",
+      "baseline_match": true,
+      "mtime_ns": 1794095699995047690,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Kernel.lean",
+      "sha256": "09cccdb7848282aab083a3eb18756ef55c6cb2c34dc8934df24976eb44a0d8dc",
+      "baseline_sha256": "09cccdb7848282aab083a3eb18756ef55c6cb2c34dc8934df24976eb44a0d8dc",
+      "baseline_match": true,
+      "mtime_ns": 1795562532015440176,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailTwoFastKernel.lean",
+      "sha256": "90db39fa918c6f0d4bf8342baacbddffd1781d5ce2226a28df7ddd52edb0f797",
+      "baseline_sha256": "90db39fa918c6f0d4bf8342baacbddffd1781d5ce2226a28df7ddd52edb0f797",
+      "baseline_match": true,
+      "mtime_ns": 1795874919766332023,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean",
+      "sha256": "8d67692e6d1d82b6636ed144a481fee524894e8ad940a0998f4b6fb7c2a0e01d",
+      "baseline_sha256": "8d67692e6d1d82b6636ed144a481fee524894e8ad940a0998f4b6fb7c2a0e01d",
+      "baseline_match": true,
+      "mtime_ns": 1794119741849391520,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4ZoneFinal.lean",
+      "sha256": "57c02260c8f22fd471c6e4323dd40d2f7a013ecf734e532cb79b60ab84f94fcd",
+      "baseline_sha256": "57c02260c8f22fd471c6e4323dd40d2f7a013ecf734e532cb79b60ab84f94fcd",
+      "baseline_match": true,
+      "mtime_ns": 1795355841309831095,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4SplitFinal.lean",
+      "sha256": "94c475dcfe2d6a6c8a9894a807c6f31f87b4407a70d9c2b5ef9db132fa3fbf09",
+      "baseline_sha256": "94c475dcfe2d6a6c8a9894a807c6f31f87b4407a70d9c2b5ef9db132fa3fbf09",
+      "baseline_match": true,
+      "mtime_ns": 1795334820622249855,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssemblyReduced.lean",
+      "sha256": "6b7f30957a00091dd87816928733b52c53bee9e71071394387af96fe6dca3326",
+      "baseline_sha256": "6b7f30957a00091dd87816928733b52c53bee9e71071394387af96fe6dca3326",
+      "baseline_match": true,
+      "mtime_ns": 1795344108108617403,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ChainZoneFinal.lean",
+      "sha256": "7557d028e7f48e2b8fd08e375712c44ba751fac0eb14c301419fffa3429c888c",
+      "baseline_sha256": "7557d028e7f48e2b8fd08e375712c44ba751fac0eb14c301419fffa3429c888c",
+      "baseline_match": true,
+      "mtime_ns": 1795342379667392986,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ChainSplitFinal.lean",
+      "sha256": "a87baa7d7767c40c99930167903c391c0fd1bc2f48ba7be38a525c8e68127c25",
+      "baseline_sha256": "a87baa7d7767c40c99930167903c391c0fd1bc2f48ba7be38a525c8e68127c25",
+      "baseline_match": true,
+      "mtime_ns": 1795335812824130982,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterSkeleton.lean",
+      "sha256": "771c235903212ac48d2e04ca53c0acd7071c6450cca3dde8672e08b45ce28bd4",
+      "baseline_sha256": "771c235903212ac48d2e04ca53c0acd7071c6450cca3dde8672e08b45ce28bd4",
+      "baseline_match": true,
+      "mtime_ns": 1794006360268906342,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Framework.lean",
+      "sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "baseline_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "baseline_match": true,
+      "mtime_ns": 1792801349304520672,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "checked",
+          "evidence": "fresh_isolated_replay_v3.json"
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Grid.lean",
+      "sha256": "e3f71619f3414782e6634b9a6887fa2170d9b71120776d416fbc4008f5673ddb",
+      "baseline_sha256": "e3f71619f3414782e6634b9a6887fa2170d9b71120776d416fbc4008f5673ddb",
+      "baseline_match": true,
+      "mtime_ns": 1791361692969806501,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "checked",
+          "evidence": "fresh_isolated_replay_v3.json"
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathForm.lean",
+      "sha256": "d29d36922d5c2030cc5abdcdd0442930037bea42c802d1a594836f62e33b12f6",
+      "baseline_sha256": "d29d36922d5c2030cc5abdcdd0442930037bea42c802d1a594836f62e33b12f6",
+      "baseline_match": true,
+      "mtime_ns": 1791361454273827557,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "checked",
+          "evidence": "fresh_isolated_replay_v3.json"
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Cascade.lean",
+      "sha256": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+      "baseline_sha256": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+      "baseline_match": true,
+      "mtime_ns": 1791361569998747527,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "checked",
+          "evidence": "fresh_isolated_replay_v3.json"
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Localisation.lean",
+      "sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "baseline_sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "baseline_match": true,
+      "mtime_ns": 1791361488966502062,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "checked",
+          "evidence": "fresh_isolated_replay_v3.json"
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FrontierFamilyCap.lean",
+      "sha256": "df5f800d2acee32e01d9a31880c3611e8ccf2965b4e669f9cb9c8fe32524bef7",
+      "baseline_sha256": "df5f800d2acee32e01d9a31880c3611e8ccf2965b4e669f9cb9c8fe32524bef7",
+      "baseline_match": true,
+      "mtime_ns": 1794003157609122572,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FrontierCarveCapFalse.lean",
+      "sha256": "d421d89ba53e3502b8b9fe8e157816c794ecba1f548d111f2d9fe4e2295dcf7d",
+      "baseline_sha256": "d421d89ba53e3502b8b9fe8e157816c794ecba1f548d111f2d9fe4e2295dcf7d",
+      "baseline_match": true,
+      "mtime_ns": 1793944522559874784,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FrontierFamilyCapV2.lean",
+      "sha256": "81bd81914b91e04e826892203363c13010075db58933a51e34304752902bb9b3",
+      "baseline_sha256": "81bd81914b91e04e826892203363c13010075db58933a51e34304752902bb9b3",
+      "baseline_match": true,
+      "mtime_ns": 1793940158062794853,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean",
+      "sha256": "1b6fd81e18c86cfe4f12d33a67f66cd9cf406845f323f6a94aad37d48008d67e",
+      "baseline_sha256": "1b6fd81e18c86cfe4f12d33a67f66cd9cf406845f323f6a94aad37d48008d67e",
+      "baseline_match": true,
+      "mtime_ns": 1791494745615307230,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathLaws.lean",
+      "sha256": "605745f1bbad7bf161ecc411add298950f3cff3b023de5a2845420461c68d4e2",
+      "baseline_sha256": "605745f1bbad7bf161ecc411add298950f3cff3b023de5a2845420461c68d4e2",
+      "baseline_match": true,
+      "mtime_ns": 1791432630005392473,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalData.lean",
+      "sha256": "a18301a7b03c7f040c3a7d5fefa333ad3c9323713990bf5ff86e875114b25afb",
+      "baseline_sha256": "a18301a7b03c7f040c3a7d5fefa333ad3c9323713990bf5ff86e875114b25afb",
+      "baseline_match": true,
+      "mtime_ns": 1794097790816852580,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TwoScale.lean",
+      "sha256": "73f1aa25978873371df784b410db7af6ed3036fa78c2008a47297b527b2e004f",
+      "baseline_sha256": "73f1aa25978873371df784b410db7af6ed3036fa78c2008a47297b527b2e004f",
+      "baseline_match": true,
+      "mtime_ns": 1791501459778248143,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "queued",
+          "evidence": ""
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean",
+      "sha256": "adbe6a5c07f3144d7fbc980e829e4092db83528dd3d3303dd4f9db3469072c1b",
+      "baseline_sha256": "adbe6a5c07f3144d7fbc980e829e4092db83528dd3d3303dd4f9db3469072c1b",
+      "baseline_match": true,
+      "mtime_ns": 1791361596090359415,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "checked",
+          "evidence": "fresh_isolated_replay_v3.json"
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean",
+      "sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+      "baseline_sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+      "baseline_match": true,
+      "mtime_ns": 1791361979746385014,
+      "root_workitems_snapshot": [
+        {
+          "check_kind": "source_hash",
+          "status": "checked",
+          "evidence": "files table"
+        },
+        {
+          "check_kind": "clean_replay",
+          "status": "checked",
+          "evidence": "fresh_isolated_replay_v3.json"
+        },
+        {
+          "check_kind": "semantic_disposition",
+          "status": "queued",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/RUNNING_LOG_order8_v1.md",
+      "sha256": "59f0857aebb4f08e6e65e187360df7e72222f0cec618c9dfc448d5ef869e32f8",
+      "artifact_baseline_sha256": "59f0857aebb4f08e6e65e187360df7e72222f0cec618c9dfc448d5ef869e32f8",
+      "artifact_baseline_match": true,
+      "mtime_ns": 1796099205517116997
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/HANDOVER_2026_11_07_WEEKEND_v1.md",
+      "sha256": "3fd7f66b6ddcc013343740baabfc012db9904d8f7ae1232be9ca050460829222",
+      "artifact_baseline_sha256": "3fd7f66b6ddcc013343740baabfc012db9904d8f7ae1232be9ca050460829222",
+      "artifact_baseline_match": true,
+      "mtime_ns": 1794047419900507459
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/HANDOVER_2026_11_08_WEEKEND_v2.md",
+      "sha256": "6a12fdbabb2f91b5f29711e2d8390f83f4b7b4103aeb423d63ec69e150418f4e",
+      "artifact_baseline_sha256": "6a12fdbabb2f91b5f29711e2d8390f83f4b7b4103aeb423d63ec69e150418f4e",
+      "artifact_baseline_match": true,
+      "mtime_ns": 1794093317367187252
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/HANDOVER_2026_11_09_v1.md",
+      "sha256": "705ce799c3ce91c75faf708c2e1e36802240c2717219432f108d9b293dbd6df3",
+      "artifact_baseline_sha256": "705ce799c3ce91c75faf708c2e1e36802240c2717219432f108d9b293dbd6df3",
+      "artifact_baseline_match": true,
+      "mtime_ns": 1794179256414373143
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/RETROSPECTIVE_2026_12_01_v1.md",
+      "sha256": "9fa9f479d56f9671f8b5a73ec6ef35916ea727c9553153c9857c936d3ef3185c",
+      "artifact_baseline_sha256": "9fa9f479d56f9671f8b5a73ec6ef35916ea727c9553153c9857c936d3ef3185c",
+      "artifact_baseline_match": true,
+      "mtime_ns": 1796106289158332361
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11/N8_TRANSFER_SUMMARY_v1.md",
+      "sha256": "6d0b237d22572a24c47d2e3f48e3af8446d50f8e70eda56998c8d2c2bbe29b3a",
+      "artifact_baseline_sha256": "6d0b237d22572a24c47d2e3f48e3af8446d50f8e70eda56998c8d2c2bbe29b3a",
+      "artifact_baseline_match": true,
+      "mtime_ns": 1794453658895113360
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/obligation_audit_2026_11_11/BandCertSemantics.lean",
+      "sha256": "85dbae67005f0f6ac315c6c9663d84bb29444eb061614d7ee8e07b77a141647f",
+      "artifact_baseline_sha256": "85dbae67005f0f6ac315c6c9663d84bb29444eb061614d7ee8e07b77a141647f",
+      "artifact_baseline_match": true,
+      "mtime_ns": 1794390382360112925
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/frontier_seam_cascade_v1.py",
+      "sha256": "3a953df10d77114ed7df8ead94977fe488ef734f076023143deb9f8607d1f9d8",
+      "artifact_baseline_sha256": "3a953df10d77114ed7df8ead94977fe488ef734f076023143deb9f8607d1f9d8",
+      "artifact_baseline_match": true,
+      "mtime_ns": 1793944002574154443
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/frontier_seam_cover_v1.py",
+      "sha256": "d48bf874af91e6c894bb3c501b615397c6f6493355fb0c38c00be8332f371902",
+      "artifact_baseline_sha256": "d48bf874af91e6c894bb3c501b615397c6f6493355fb0c38c00be8332f371902",
+      "artifact_baseline_match": true,
+      "mtime_ns": 1793944423788768476
+    }
+  ],
+  "drift": [],
+  "ledger": [
+    {
+      "id": 1,
+      "module": "Fresh.BandNoCarve",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean",
+      "marker_line": 98,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "15eae968eefa52f39fdbc0a7bedf136629f6212a7edea29fbc6e88d053ae7233",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.BandNoCarve",
+        "kind": "def",
+        "name": "BandCertData",
+        "line": 99,
+        "end_line": 108,
+        "statement": "def BandCertData : Prop",
+        "statement_truncated": false
+      },
+      "status": "current_semantic_branch_conditional",
+      "explanation": "Five-schema existential totality over BandRange. Existing experimental singleton-face equivalence with everytupleclear means stored offplane box non-fit does not refute this Prop. Current terminal route uses six-schema data; neither proposition supplied unconditionally by inspected assembly.",
+      "references": [
+        {
+          "module": "Fresh.BandNoCarve",
+          "line_hint": 99,
+          "declaration_or_context": "BandCertData",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean",
+            "sha256": "15eae968eefa52f39fdbc0a7bedf136629f6212a7edea29fbc6e88d053ae7233",
+            "baseline_sha256": "15eae968eefa52f39fdbc0a7bedf136629f6212a7edea29fbc6e88d053ae7233",
+            "baseline_match": true,
+            "mtime_ns": 1794386836847565289,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.BandCertDataExt",
+          "line_hint": 68,
+          "declaration_or_context": "bandCertData6_of_bandData",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandCertDataExt.lean",
+            "sha256": "36ee99affb4c0c9297deaca5d0c35a57b1b1046054fe3961c854803472d6f229",
+            "baseline_sha256": "36ee99affb4c0c9297deaca5d0c35a57b1b1046054fe3961c854803472d6f229",
+            "baseline_match": true,
+            "mtime_ns": 1794654855462324656,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.BandAssembly6",
+          "line_hint": 41,
+          "declaration_or_context": "lonelyRunnerEight_of_band_tail6",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean",
+            "sha256": "047dc8253f43578c9eae92dbacd0747094928c7262f59be0e0e6eef70c43c0c0",
+            "baseline_sha256": "047dc8253f43578c9eae92dbacd0747094928c7262f59be0e0e6eef70c43c0c0",
+            "baseline_match": true,
+            "mtime_ns": 1795851396455980125,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "module": "Fresh.FilterAssembly",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean",
+      "marker_line": 1057,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "9798203b805b9a0cf90918f9489f2d3ed72977837c525c950bbe43c8e736d983",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.FilterAssembly",
+        "kind": "def",
+        "name": "OneSidedSound",
+        "line": 1058,
+        "end_line": 1067,
+        "statement": "def OneSidedSound : Prop",
+        "statement_truncated": false
+      },
+      "status": "legacy_route_premise_superseded_or_conditional",
+      "explanation": "Old universal arbitrary-family implication is not instantiated by current3box chainDom composition; composition retains carve-chain, word realization and exhaustiveness hypotheses. New pinned zone route bypasses this old premise.",
+      "references": [
+        {
+          "module": "Fresh.SpineSound",
+          "line_hint": 191,
+          "declaration_or_context": "oneSidedSound_at",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean",
+            "sha256": "0e30e5f42fd989bd8f125a6948b5ff075682101e99cbf8f43c572feab7a9b701",
+            "baseline_sha256": "0e30e5f42fd989bd8f125a6948b5ff075682101e99cbf8f43c572feab7a9b701",
+            "baseline_match": true,
+            "mtime_ns": 1794061700625054023,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.SpineTotalProof",
+          "line_hint": 354,
+          "declaration_or_context": "oneSidedSoundAt_of_carveChain",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalProof.lean",
+            "sha256": "c8e570cfdcb06ef9b67cfb6a2b6c031260ea2f99093362f33234d6d385f99e3d",
+            "baseline_sha256": "c8e570cfdcb06ef9b67cfb6a2b6c031260ea2f99093362f33234d6d385f99e3d",
+            "baseline_match": true,
+            "mtime_ns": 1794708483730979393,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.FilterAssemblyPerBox",
+          "line_hint": 49,
+          "declaration_or_context": "coverData_trivial",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean",
+            "sha256": "3a9ef57caa5335bba6ff6ae57fe3c83f25303f48c44b19e8fa36357c661294d7",
+            "baseline_sha256": "3a9ef57caa5335bba6ff6ae57fe3c83f25303f48c44b19e8fa36357c661294d7",
+            "baseline_match": true,
+            "mtime_ns": 1794095699995047690,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "module": "Fresh.FilterAssembly",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean",
+      "marker_line": 1066,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "9798203b805b9a0cf90918f9489f2d3ed72977837c525c950bbe43c8e736d983",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.FilterAssembly",
+        "kind": "def",
+        "name": "PairwiseSound",
+        "line": 1067,
+        "end_line": 1081,
+        "statement": "def PairwiseSound : Prop",
+        "statement_truncated": false
+      },
+      "status": "legacy_route_premise_superseded_or_conditional",
+      "explanation": "Old quantification over every JoinFam includes emptyfam; pairwiseSound_iff_universal proves it is a whole-box semantic statement. Banked incompatible-edge data alone do not discharge totality; pinned zone route bypasses it.",
+      "references": [
+        {
+          "module": "Fresh.FilterAssemblyPerBox",
+          "line_hint": 55,
+          "declaration_or_context": "pairwiseSound_iff_universal",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean",
+            "sha256": "3a9ef57caa5335bba6ff6ae57fe3c83f25303f48c44b19e8fa36357c661294d7",
+            "baseline_sha256": "3a9ef57caa5335bba6ff6ae57fe3c83f25303f48c44b19e8fa36357c661294d7",
+            "baseline_match": true,
+            "mtime_ns": 1794095699995047690,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.SpineSound",
+          "line_hint": 208,
+          "declaration_or_context": "pairwiseSound_at",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean",
+            "sha256": "0e30e5f42fd989bd8f125a6948b5ff075682101e99cbf8f43c572feab7a9b701",
+            "baseline_sha256": "0e30e5f42fd989bd8f125a6948b5ff075682101e99cbf8f43c572feab7a9b701",
+            "baseline_match": true,
+            "mtime_ns": 1794061700625054023,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "module": "Fresh.FilterAssembly",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean",
+      "marker_line": 1093,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "9798203b805b9a0cf90918f9489f2d3ed72977837c525c950bbe43c8e736d983",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.FilterAssembly",
+        "kind": "def",
+        "name": "OutsideBelow17",
+        "line": 1094,
+        "end_line": 1102,
+        "statement": "def OutsideBelow17 : Prop",
+        "statement_truncated": false
+      },
+      "status": "current_semantic_branch_conditional",
+      "explanation": "All actual disparities\u226449 and some>17, normalized bypositive d_min. outsideBelow17_of_bandData and newer bandNoCarve6 discharge it conditionally from band data; current tranche totality/coverage premises preserved.",
+      "references": [
+        {
+          "module": "Fresh.BandNoCarve",
+          "line_hint": 288,
+          "declaration_or_context": "outsideBelow17_of_bandData",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean",
+            "sha256": "15eae968eefa52f39fdbc0a7bedf136629f6212a7edea29fbc6e88d053ae7233",
+            "baseline_sha256": "15eae968eefa52f39fdbc0a7bedf136629f6212a7edea29fbc6e88d053ae7233",
+            "baseline_match": true,
+            "mtime_ns": 1794386836847565289,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.BandCertDataExt",
+          "line_hint": 92,
+          "declaration_or_context": "outsideBelow17_of_bandData6",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandCertDataExt.lean",
+            "sha256": "36ee99affb4c0c9297deaca5d0c35a57b1b1046054fe3961c854803472d6f229",
+            "baseline_sha256": "36ee99affb4c0c9297deaca5d0c35a57b1b1046054fe3961c854803472d6f229",
+            "baseline_match": true,
+            "mtime_ns": 1794654855462324656,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.BandAssembly6",
+          "line_hint": 31,
+          "declaration_or_context": "filterAssembly_of_bandData6",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean",
+            "sha256": "047dc8253f43578c9eae92dbacd0747094928c7262f59be0e0e6eef70c43c0c0",
+            "baseline_sha256": "047dc8253f43578c9eae92dbacd0747094928c7262f59be0e0e6eef70c43c0c0",
+            "baseline_match": true,
+            "mtime_ns": 1795851396455980125,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "module": "Fresh.FilterAssembly",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssembly.lean",
+      "marker_line": 1101,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "9798203b805b9a0cf90918f9489f2d3ed72977837c525c950bbe43c8e736d983",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.FilterAssembly",
+        "kind": "def",
+        "name": "TailBelow17",
+        "line": 1102,
+        "end_line": 1113,
+        "statement": "def TailBelow17 : Prop",
+        "statement_truncated": false
+      },
+      "status": "current_semantic_branch_conditional",
+      "explanation": "Some actual disparity>49m. Kernel strip49-51 plus above51 premise supplies tail; retained sectors and recovered symbolic tools do not instantiate entire residual.",
+      "references": [
+        {
+          "module": "Fresh.TailStrip49Kernel",
+          "line_hint": 123,
+          "declaration_or_context": "tailBelow17_of_above51",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Kernel.lean",
+            "sha256": "09cccdb7848282aab083a3eb18756ef55c6cb2c34dc8934df24976eb44a0d8dc",
+            "baseline_sha256": "09cccdb7848282aab083a3eb18756ef55c6cb2c34dc8934df24976eb44a0d8dc",
+            "baseline_match": true,
+            "mtime_ns": 1795562532015440176,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.TailTwoFastKernel",
+          "line_hint": 251,
+          "declaration_or_context": "bandClearPoint_above51_of_retained_residual_kernel",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailTwoFastKernel.lean",
+            "sha256": "90db39fa918c6f0d4bf8342baacbddffd1781d5ce2226a28df7ddd52edb0f797",
+            "baseline_sha256": "90db39fa918c6f0d4bf8342baacbddffd1781d5ce2226a28df7ddd52edb0f797",
+            "baseline_match": true,
+            "mtime_ns": 1795874919766332023,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.BandAssembly6",
+          "line_hint": 41,
+          "declaration_or_context": "lonelyRunnerEight_of_band_tail6",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean",
+            "sha256": "047dc8253f43578c9eae92dbacd0747094928c7262f59be0e0e6eef70c43c0c0",
+            "baseline_sha256": "047dc8253f43578c9eae92dbacd0747094928c7262f59be0e0e6eef70c43c0c0",
+            "baseline_match": true,
+            "mtime_ns": 1795851396455980125,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "module": "Fresh.FilterAssemblyPerBox",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean",
+      "marker_line": 118,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "3a9ef57caa5335bba6ff6ae57fe3c83f25303f48c44b19e8fa36357c661294d7",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.FilterAssemblyPerBox",
+        "kind": "def",
+        "name": "M4BoxNoCarve",
+        "line": 119,
+        "end_line": 128,
+        "statement": "def M4BoxNoCarve : Prop",
+        "statement_truncated": false
+      },
+      "status": "legacy_route_premise_superseded_or_conditional",
+      "explanation": "Unpinned face box lets least reading leave1; V2 records exact data-side carve diagnosis and replaces it by pinned proposition. Pinned theorem is weaker and not an exact discharger of this old type.",
+      "references": [
+        {
+          "module": "Fresh.FilterAssemblyPerBoxV2",
+          "line_hint": 8,
+          "declaration_or_context": "module defect/pin diagnosis",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean",
+            "sha256": "8d67692e6d1d82b6636ed144a481fee524894e8ad940a0998f4b6fb7c2a0e01d",
+            "baseline_sha256": "8d67692e6d1d82b6636ed144a481fee524894e8ad940a0998f4b6fb7c2a0e01d",
+            "baseline_match": true,
+            "mtime_ns": 1794119741849391520,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.FilterAssemblyPerBoxV2",
+          "line_hint": 45,
+          "declaration_or_context": "m4_pinned_of_unpinned",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean",
+            "sha256": "8d67692e6d1d82b6636ed144a481fee524894e8ad940a0998f4b6fb7c2a0e01d",
+            "baseline_sha256": "8d67692e6d1d82b6636ed144a481fee524894e8ad940a0998f4b6fb7c2a0e01d",
+            "baseline_match": true,
+            "mtime_ns": 1794119741849391520,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "module": "Fresh.FilterAssemblyPerBox",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean",
+      "marker_line": 127,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "3a9ef57caa5335bba6ff6ae57fe3c83f25303f48c44b19e8fa36357c661294d7",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.FilterAssemblyPerBox",
+        "kind": "def",
+        "name": "ChainBoxSound",
+        "line": 128,
+        "end_line": 136,
+        "statement": "def ChainBoxSound : Prop",
+        "statement_truncated": false
+      },
+      "status": "legacy_route_premise_superseded_or_conditional",
+      "explanation": "Unpinned universal box statement superseded in useful assembly by pinned version. chain_pinned_of_unpinned only proves old->pinned; pinned discharger is not reverse proof.",
+      "references": [
+        {
+          "module": "Fresh.FilterAssemblyPerBoxV2",
+          "line_hint": 50,
+          "declaration_or_context": "chain_pinned_of_unpinned",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean",
+            "sha256": "8d67692e6d1d82b6636ed144a481fee524894e8ad940a0998f4b6fb7c2a0e01d",
+            "baseline_sha256": "8d67692e6d1d82b6636ed144a481fee524894e8ad940a0998f4b6fb7c2a0e01d",
+            "baseline_match": true,
+            "mtime_ns": 1794119741849391520,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.BandAssembly6",
+          "line_hint": 31,
+          "declaration_or_context": "filterAssembly_of_bandData6",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean",
+            "sha256": "047dc8253f43578c9eae92dbacd0747094928c7262f59be0e0e6eef70c43c0c0",
+            "baseline_sha256": "047dc8253f43578c9eae92dbacd0747094928c7262f59be0e0e6eef70c43c0c0",
+            "baseline_match": true,
+            "mtime_ns": 1795851396455980125,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "module": "Fresh.FilterAssemblyPerBoxV2",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean",
+      "marker_line": 33,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "8d67692e6d1d82b6636ed144a481fee524894e8ad940a0998f4b6fb7c2a0e01d",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.FilterAssemblyPerBoxV2",
+        "kind": "def",
+        "name": "M4BoxNoCarvePinned",
+        "line": 34,
+        "end_line": 40,
+        "statement": "def M4BoxNoCarvePinned : Prop",
+        "statement_truncated": false
+      },
+      "status": "stale_owed_exact_source_discharge",
+      "explanation": "Exact pinned fixed-box proposition supplied by zone certificate family and actually consumed by newer terminal assembly. Alternative split family source also exists; fresh replay of whole generated family separate.",
+      "references": [
+        {
+          "module": "Fresh.M4ZoneFinal",
+          "line_hint": 180,
+          "declaration_or_context": "m4BoxNoCarvePinned_proved",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4ZoneFinal.lean",
+            "sha256": "57c02260c8f22fd471c6e4323dd40d2f7a013ecf734e532cb79b60ab84f94fcd",
+            "baseline_sha256": "57c02260c8f22fd471c6e4323dd40d2f7a013ecf734e532cb79b60ab84f94fcd",
+            "baseline_match": true,
+            "mtime_ns": 1795355841309831095,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.M4SplitFinal",
+          "line_hint": 993,
+          "declaration_or_context": "m4BoxNoCarvePinned_proved",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/M4SplitFinal.lean",
+            "sha256": "94c475dcfe2d6a6c8a9894a807c6f31f87b4407a70d9c2b5ef9db132fa3fbf09",
+            "baseline_sha256": "94c475dcfe2d6a6c8a9894a807c6f31f87b4407a70d9c2b5ef9db132fa3fbf09",
+            "baseline_match": true,
+            "mtime_ns": 1795334820622249855,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.BandAssemblyReduced",
+          "line_hint": 23,
+          "declaration_or_context": "lonelyRunnerEight_of_band_tail",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssemblyReduced.lean",
+            "sha256": "6b7f30957a00091dd87816928733b52c53bee9e71071394387af96fe6dca3326",
+            "baseline_sha256": "6b7f30957a00091dd87816928733b52c53bee9e71071394387af96fe6dca3326",
+            "baseline_match": true,
+            "mtime_ns": 1795344108108617403,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.BandAssembly6",
+          "line_hint": 41,
+          "declaration_or_context": "lonelyRunnerEight_of_band_tail6",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean",
+            "sha256": "047dc8253f43578c9eae92dbacd0747094928c7262f59be0e0e6eef70c43c0c0",
+            "baseline_sha256": "047dc8253f43578c9eae92dbacd0747094928c7262f59be0e0e6eef70c43c0c0",
+            "baseline_match": true,
+            "mtime_ns": 1795851396455980125,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "module": "Fresh.FilterAssemblyPerBoxV2",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBoxV2.lean",
+      "marker_line": 39,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "8d67692e6d1d82b6636ed144a481fee524894e8ad940a0998f4b6fb7c2a0e01d",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.FilterAssemblyPerBoxV2",
+        "kind": "def",
+        "name": "ChainBoxSoundPinned",
+        "line": 40,
+        "end_line": 45,
+        "statement": "def ChainBoxSoundPinned : Prop",
+        "statement_truncated": false
+      },
+      "status": "stale_owed_exact_source_discharge",
+      "explanation": "Exact pinned73chain-box proposition supplied by zone and alternative split checker source; newer terminal assembly consumes zone result.",
+      "references": [
+        {
+          "module": "Fresh.ChainZoneFinal",
+          "line_hint": 27,
+          "declaration_or_context": "chainBoxSoundPinned_proved",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ChainZoneFinal.lean",
+            "sha256": "7557d028e7f48e2b8fd08e375712c44ba751fac0eb14c301419fffa3429c888c",
+            "baseline_sha256": "7557d028e7f48e2b8fd08e375712c44ba751fac0eb14c301419fffa3429c888c",
+            "baseline_match": true,
+            "mtime_ns": 1795342379667392986,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.ChainSplitFinal",
+          "line_hint": 27,
+          "declaration_or_context": "chainBoxSoundPinned_proved",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ChainSplitFinal.lean",
+            "sha256": "a87baa7d7767c40c99930167903c391c0fd1bc2f48ba7be38a525c8e68127c25",
+            "baseline_sha256": "a87baa7d7767c40c99930167903c391c0fd1bc2f48ba7be38a525c8e68127c25",
+            "baseline_match": true,
+            "mtime_ns": 1795335812824130982,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.BandAssembly6",
+          "line_hint": 41,
+          "declaration_or_context": "lonelyRunnerEight_of_band_tail6",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean",
+            "sha256": "047dc8253f43578c9eae92dbacd0747094928c7262f59be0e0e6eef70c43c0c0",
+            "baseline_sha256": "047dc8253f43578c9eae92dbacd0747094928c7262f59be0e0e6eef70c43c0c0",
+            "baseline_match": true,
+            "mtime_ns": 1795851396455980125,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "module": "Fresh.FilterSkeleton",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterSkeleton.lean",
+      "marker_line": 312,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "771c235903212ac48d2e04ca53c0acd7071c6450cca3dde8672e08b45ce28bd4",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.FilterSkeleton",
+        "kind": "def",
+        "name": "FilterShapeBridge",
+        "line": 313,
+        "end_line": 322,
+        "statement": "def FilterShapeBridge : Prop",
+        "statement_truncated": false
+      },
+      "status": "conditional_filter_target",
+      "explanation": "Biconditional between all-land-below17 and empty shape remainder; existing fragments do not establish both directions. Named alternative target, not used as premise by TailWidthCert soundness.",
+      "references": [
+        {
+          "module": "Fresh.FilterSkeleton",
+          "line_hint": 313,
+          "declaration_or_context": "FilterShapeBridge",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterSkeleton.lean",
+            "sha256": "771c235903212ac48d2e04ca53c0acd7071c6450cca3dde8672e08b45ce28bd4",
+            "baseline_sha256": "771c235903212ac48d2e04ca53c0acd7071c6450cca3dde8672e08b45ce28bd4",
+            "baseline_match": true,
+            "mtime_ns": 1794006360268906342,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.FilterSkeleton",
+          "line_hint": 279,
+          "declaration_or_context": "forall_cascadeFixes_of_no_shapeAdmissible",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterSkeleton.lean",
+            "sha256": "771c235903212ac48d2e04ca53c0acd7071c6450cca3dde8672e08b45ce28bd4",
+            "baseline_sha256": "771c235903212ac48d2e04ca53c0acd7071c6450cca3dde8672e08b45ce28bd4",
+            "baseline_match": true,
+            "mtime_ns": 1794006360268906342,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "module": "Fresh.FilterSkeleton",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterSkeleton.lean",
+      "marker_line": 351,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "771c235903212ac48d2e04ca53c0acd7071c6450cca3dde8672e08b45ce28bd4",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.FilterSkeleton",
+        "kind": "def",
+        "name": "BoxSpineCover",
+        "line": 352,
+        "end_line": 357,
+        "statement": "def BoxSpineCover : Prop",
+        "statement_truncated": false
+      },
+      "status": "conditional_filter_target",
+      "explanation": "Alias of AllArrangementsLabelled; allLabelled_iff_allLandBelow17 already identifies its full content. Definition alone supplies neither labels nor landing.",
+      "references": [
+        {
+          "module": "Fresh.FilterSkeleton",
+          "line_hint": 352,
+          "declaration_or_context": "BoxSpineCover",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterSkeleton.lean",
+            "sha256": "771c235903212ac48d2e04ca53c0acd7071c6450cca3dde8672e08b45ce28bd4",
+            "baseline_sha256": "771c235903212ac48d2e04ca53c0acd7071c6450cca3dde8672e08b45ce28bd4",
+            "baseline_match": true,
+            "mtime_ns": 1794006360268906342,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.FilterSkeleton",
+          "line_hint": 230,
+          "declaration_or_context": "allLabelled_iff_allLandBelow17",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterSkeleton.lean",
+            "sha256": "771c235903212ac48d2e04ca53c0acd7071c6450cca3dde8672e08b45ce28bd4",
+            "baseline_sha256": "771c235903212ac48d2e04ca53c0acd7071c6450cca3dde8672e08b45ce28bd4",
+            "baseline_match": true,
+            "mtime_ns": 1794006360268906342,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "module": "Fresh.Framework",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Framework.lean",
+      "marker_line": 94,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.Framework",
+        "kind": "def",
+        "name": "GridGlobalIsolation",
+        "line": 95,
+        "end_line": 104,
+        "statement": "def GridGlobalIsolation : Prop",
+        "statement_truncated": false
+      },
+      "status": "stale_owed_exact_source_discharge",
+      "explanation": "Exact Prop supplied for arbitrary real grid step>0, complete residues and every unit a mod8; sufficient instants, not an exactly-only characterization.",
+      "references": [
+        {
+          "module": "Fresh.Grid",
+          "line_hint": 348,
+          "declaration_or_context": "gridGlobalIsolation",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Grid.lean",
+            "sha256": "e3f71619f3414782e6634b9a6887fa2170d9b71120776d416fbc4008f5673ddb",
+            "baseline_sha256": "e3f71619f3414782e6634b9a6887fa2170d9b71120776d416fbc4008f5673ddb",
+            "baseline_match": true,
+            "mtime_ns": 1791361692969806501,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "checked",
+                "evidence": "fresh_isolated_replay_v3.json"
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "module": "Fresh.Framework",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Framework.lean",
+      "marker_line": 103,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.Framework",
+        "kind": "def",
+        "name": "LonelyRunnerEight",
+        "line": 104,
+        "end_line": 113,
+        "statement": "def LonelyRunnerEight : Prop",
+        "statement_truncated": false
+      },
+      "status": "existence_target_or_reformulation",
+      "explanation": "All positive injective8speed arrangements and every subject; current terminal theorem still takes band and tail premises.",
+      "references": [
+        {
+          "module": "Fresh.BandAssembly6",
+          "line_hint": 41,
+          "declaration_or_context": "lonelyRunnerEight_of_band_tail6",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean",
+            "sha256": "047dc8253f43578c9eae92dbacd0747094928c7262f59be0e0e6eef70c43c0c0",
+            "baseline_sha256": "047dc8253f43578c9eae92dbacd0747094928c7262f59be0e0e6eef70c43c0c0",
+            "baseline_match": true,
+            "mtime_ns": 1795851396455980125,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "module": "Fresh.Framework",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Framework.lean",
+      "marker_line": 112,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.Framework",
+        "kind": "def",
+        "name": "DisplacementPath",
+        "line": 113,
+        "end_line": 121,
+        "statement": "def DisplacementPath : Prop",
+        "statement_truncated": false
+      },
+      "status": "existence_target_or_reformulation",
+      "explanation": "All continuous grid-start paths of positive injective arrangements; existing exact equivalence with target, not a discharger.",
+      "references": [
+        {
+          "module": "Fresh.PathForm",
+          "line_hint": 190,
+          "declaration_or_context": "displacementPath_iff",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathForm.lean",
+            "sha256": "d29d36922d5c2030cc5abdcdd0442930037bea42c802d1a594836f62e33b12f6",
+            "baseline_sha256": "d29d36922d5c2030cc5abdcdd0442930037bea42c802d1a594836f62e33b12f6",
+            "baseline_match": true,
+            "mtime_ns": 1791361454273827557,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "checked",
+                "evidence": "fresh_isolated_replay_v3.json"
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "module": "Fresh.Framework",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Framework.lean",
+      "marker_line": 140,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.Framework",
+        "kind": "def",
+        "name": "CascadeForm",
+        "line": 141,
+        "end_line": 146,
+        "statement": "def CascadeForm : Prop",
+        "statement_truncated": false
+      },
+      "status": "existence_target_or_reformulation",
+      "explanation": "All arrangement/subject/d_min cascades; existing exact equivalence with target, not an independent step to invent.",
+      "references": [
+        {
+          "module": "Fresh.Cascade",
+          "line_hint": 464,
+          "declaration_or_context": "cascadeForm_iff",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Cascade.lean",
+            "sha256": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+            "baseline_sha256": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+            "baseline_match": true,
+            "mtime_ns": 1791361569998747527,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "checked",
+                "evidence": "fresh_isolated_replay_v3.json"
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "module": "Fresh.Framework",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Framework.lean",
+      "marker_line": 151,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.Framework",
+        "kind": "def",
+        "name": "CandidateScaleForm",
+        "line": 152,
+        "end_line": 160,
+        "statement": "def CandidateScaleForm : Prop",
+        "statement_truncated": false
+      },
+      "status": "existence_target_or_reformulation",
+      "explanation": "All arrangements/subjects flank-opening witness; existing equivalence with target.",
+      "references": [
+        {
+          "module": "Fresh.Localisation",
+          "line_hint": 272,
+          "declaration_or_context": "candidateScaleForm_iff",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Localisation.lean",
+            "sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+            "baseline_sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+            "baseline_match": true,
+            "mtime_ns": 1791361488966502062,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "checked",
+                "evidence": "fresh_isolated_replay_v3.json"
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "module": "Fresh.FrontierFamilyCap",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FrontierFamilyCap.lean",
+      "marker_line": 196,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "df5f800d2acee32e01d9a31880c3611e8ccf2965b4e669f9cb9c8fe32524bef7",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.FrontierFamilyCap",
+        "kind": "def",
+        "name": "FrontierCarveCap",
+        "line": 197,
+        "end_line": 205,
+        "statement": "def FrontierCarveCap : Prop",
+        "statement_truncated": false
+      },
+      "status": "refuted_classifier_same_formula",
+      "explanation": "Existing V2 theorem refutes exact same classifier formula, with identical CarvesOneSeven body. Omitted seam-routing alternatives explain failure; no isolation counterexample.",
+      "references": [
+        {
+          "module": "Fresh.FrontierCarveCapFalse",
+          "line_hint": 81,
+          "declaration_or_context": "not_frontierCarveCap",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FrontierCarveCapFalse.lean",
+            "sha256": "d421d89ba53e3502b8b9fe8e157816c794ecba1f548d111f2d9fe4e2295dcf7d",
+            "baseline_sha256": "d421d89ba53e3502b8b9fe8e157816c794ecba1f548d111f2d9fe4e2295dcf7d",
+            "baseline_match": true,
+            "mtime_ns": 1793944522559874784,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.FrontierCarveCapFalse",
+          "line_hint": 36,
+          "declaration_or_context": "carve_ce",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FrontierCarveCapFalse.lean",
+            "sha256": "d421d89ba53e3502b8b9fe8e157816c794ecba1f548d111f2d9fe4e2295dcf7d",
+            "baseline_sha256": "d421d89ba53e3502b8b9fe8e157816c794ecba1f548d111f2d9fe4e2295dcf7d",
+            "baseline_match": true,
+            "mtime_ns": 1793944522559874784,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.FrontierFamilyCapV2",
+          "line_hint": 211,
+          "declaration_or_context": "FrontierCarveCap",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FrontierFamilyCapV2.lean",
+            "sha256": "81bd81914b91e04e826892203363c13010075db58933a51e34304752902bb9b3",
+            "baseline_sha256": "81bd81914b91e04e826892203363c13010075db58933a51e34304752902bb9b3",
+            "baseline_match": true,
+            "mtime_ns": 1793940158062794853,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "module": "Fresh.PathClassify",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean",
+      "marker_line": 394,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "1b6fd81e18c86cfe4f12d33a67f66cd9cf406845f323f6a94aad37d48008d67e",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.PathClassify",
+        "kind": "def",
+        "name": "ConjectureGivesBound",
+        "line": 395,
+        "end_line": 401,
+        "statement": "def ConjectureGivesBound : Prop",
+        "statement_truncated": false
+      },
+      "status": "conditional_path_route_premise",
+      "explanation": "Conjecture-to-uniform-bound implication quantified over every admissible grid-start path; equivalences/local consequences exist, no discharger or refutation identified within inspected sources.",
+      "references": [
+        {
+          "module": "Fresh.PathClassify",
+          "line_hint": 395,
+          "declaration_or_context": "ConjectureGivesBound",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean",
+            "sha256": "1b6fd81e18c86cfe4f12d33a67f66cd9cf406845f323f6a94aad37d48008d67e",
+            "baseline_sha256": "1b6fd81e18c86cfe4f12d33a67f66cd9cf406845f323f6a94aad37d48008d67e",
+            "baseline_match": true,
+            "mtime_ns": 1791494745615307230,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.PathClassify",
+          "line_hint": 382,
+          "declaration_or_context": "owed_pair_imp_lre",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean",
+            "sha256": "1b6fd81e18c86cfe4f12d33a67f66cd9cf406845f323f6a94aad37d48008d67e",
+            "baseline_sha256": "1b6fd81e18c86cfe4f12d33a67f66cd9cf406845f323f6a94aad37d48008d67e",
+            "baseline_match": true,
+            "mtime_ns": 1791494745615307230,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "module": "Fresh.PathForm",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathForm.lean",
+      "marker_line": 11,
+      "marker_source": "either statement; both stay `-- STANDING: OWED` in `Framework.lean`.",
+      "marker_source_sha256": "d29d36922d5c2030cc5abdcdd0442930037bea42c802d1a594836f62e33b12f6",
+      "kind": "prose_reference",
+      "status": "not_an_additional_obligation",
+      "explanation": "Module header quotes standing marker syntax; do not attach to next unrelated declaration or double count.",
+      "references": []
+    },
+    {
+      "id": 20,
+      "module": "Fresh.PathLaws",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathLaws.lean",
+      "marker_line": 563,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "605745f1bbad7bf161ecc411add298950f3cff3b023de5a2845420461c68d4e2",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.PathLaws",
+        "kind": "def",
+        "name": "PathLonelyBound",
+        "line": 564,
+        "end_line": 570,
+        "statement": "def PathLonelyBound (v : \u211d \u2192 Fin 8 \u2192 \u211d) (k : Fin 8) : Prop",
+        "statement_truncated": false
+      },
+      "status": "conditional_path_route_premise",
+      "explanation": "Uniform witness bound over isoSet, cap-shaped historical path approach; isClosed_isoSet_of_bound and isoSet_eq_of_owed retain it. No global discharger identified by bounded named-source search.",
+      "references": [
+        {
+          "module": "Fresh.PathLaws",
+          "line_hint": 577,
+          "declaration_or_context": "isClosed_isoSet_of_bound",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathLaws.lean",
+            "sha256": "605745f1bbad7bf161ecc411add298950f3cff3b023de5a2845420461c68d4e2",
+            "baseline_sha256": "605745f1bbad7bf161ecc411add298950f3cff3b023de5a2845420461c68d4e2",
+            "baseline_match": true,
+            "mtime_ns": 1791432630005392473,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.PathLaws",
+          "line_hint": 589,
+          "declaration_or_context": "isoSet_eq_of_owed",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathLaws.lean",
+            "sha256": "605745f1bbad7bf161ecc411add298950f3cff3b023de5a2845420461c68d4e2",
+            "baseline_sha256": "605745f1bbad7bf161ecc411add298950f3cff3b023de5a2845420461c68d4e2",
+            "baseline_match": true,
+            "mtime_ns": 1791432630005392473,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.PathClassify",
+          "line_hint": 128,
+          "declaration_or_context": "pathLonelyBound_iff_localBound",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean",
+            "sha256": "1b6fd81e18c86cfe4f12d33a67f66cd9cf406845f323f6a94aad37d48008d67e",
+            "baseline_sha256": "1b6fd81e18c86cfe4f12d33a67f66cd9cf406845f323f6a94aad37d48008d67e",
+            "baseline_match": true,
+            "mtime_ns": 1791494745615307230,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "module": "Fresh.PathLaws",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathLaws.lean",
+      "marker_line": 569,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "605745f1bbad7bf161ecc411add298950f3cff3b023de5a2845420461c68d4e2",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.PathLaws",
+        "kind": "def",
+        "name": "SuccessorIsolation",
+        "line": 570,
+        "end_line": 573,
+        "statement": "def SuccessorIsolation (v : \u211d \u2192 Fin 8 \u2192 \u211d) (k : Fin 8) : Prop",
+        "statement_truncated": false
+      },
+      "status": "conditional_path_route_premise",
+      "explanation": "Every isolating path parameter has a relative neighborhood; lre_imp_successorIsolation requires LonelyRunnerEight and arrangement-valued path. This implication is not an independent proof.",
+      "references": [
+        {
+          "module": "Fresh.PathClassify",
+          "line_hint": 68,
+          "declaration_or_context": "lre_imp_successorIsolation",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathClassify.lean",
+            "sha256": "1b6fd81e18c86cfe4f12d33a67f66cd9cf406845f323f6a94aad37d48008d67e",
+            "baseline_sha256": "1b6fd81e18c86cfe4f12d33a67f66cd9cf406845f323f6a94aad37d48008d67e",
+            "baseline_match": true,
+            "mtime_ns": 1791494745615307230,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.PathLaws",
+          "line_hint": 589,
+          "declaration_or_context": "isoSet_eq_of_owed",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/PathLaws.lean",
+            "sha256": "605745f1bbad7bf161ecc411add298950f3cff3b023de5a2845420461c68d4e2",
+            "baseline_sha256": "605745f1bbad7bf161ecc411add298950f3cff3b023de5a2845420461c68d4e2",
+            "baseline_match": true,
+            "mtime_ns": 1791432630005392473,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "module": "Fresh.SpineSound",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean",
+      "marker_line": 166,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "0e30e5f42fd989bd8f125a6948b5ff075682101e99cbf8f43c572feab7a9b701",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.SpineSound",
+        "kind": "def",
+        "name": "SpineTotalPairwise",
+        "line": 167,
+        "end_line": 179,
+        "statement": "def SpineTotalPairwise (n : Fin 7 \u2192 \u2124) (fam : Finset JoinEdge) : Prop",
+        "statement_truncated": false
+      },
+      "status": "legacy_route_premise_superseded_or_conditional",
+      "explanation": "Per fixed box andfamily, a realizedconflicting edge must exist under carve/noW1. spineTotalPairwise_iff proves semantic equivalence to boxW1-clear conclusion givenvalidfamily; source edgeconflict theorems retain htotal.",
+      "references": [
+        {
+          "module": "Fresh.FilterAssemblyPerBox",
+          "line_hint": 66,
+          "declaration_or_context": "spineTotalPairwise_iff",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterAssemblyPerBox.lean",
+            "sha256": "3a9ef57caa5335bba6ff6ae57fe3c83f25303f48c44b19e8fa36357c661294d7",
+            "baseline_sha256": "3a9ef57caa5335bba6ff6ae57fe3c83f25303f48c44b19e8fa36357c661294d7",
+            "baseline_match": true,
+            "mtime_ns": 1794095699995047690,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.SpineSound",
+          "line_hint": 208,
+          "declaration_or_context": "pairwiseSound_at",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean",
+            "sha256": "0e30e5f42fd989bd8f125a6948b5ff075682101e99cbf8f43c572feab7a9b701",
+            "baseline_sha256": "0e30e5f42fd989bd8f125a6948b5ff075682101e99cbf8f43c572feab7a9b701",
+            "baseline_match": true,
+            "mtime_ns": 1794061700625054023,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.SpineTotalData",
+          "line_hint": 194,
+          "declaration_or_context": "interval-only no-go statement",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalData.lean",
+            "sha256": "a18301a7b03c7f040c3a7d5fefa333ad3c9323713990bf5ff86e875114b25afb",
+            "baseline_sha256": "a18301a7b03c7f040c3a7d5fefa333ad3c9323713990bf5ff86e875114b25afb",
+            "baseline_match": true,
+            "mtime_ns": 1794097790816852580,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "module": "Fresh.SpineSound",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean",
+      "marker_line": 178,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "0e30e5f42fd989bd8f125a6948b5ff075682101e99cbf8f43c572feab7a9b701",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.SpineSound",
+        "kind": "def",
+        "name": "SpineTotalOneSided",
+        "line": 179,
+        "end_line": 191,
+        "statement": "def SpineTotalOneSided (n : Fin 7 \u2192 \u2124) (fam : Finset JoinEdge) : Prop",
+        "statement_truncated": false
+      },
+      "status": "legacy_route_premise_superseded_or_conditional",
+      "explanation": "Per box/family/g with all chain caps, carve and noW1 -> realized demand. Existing interval-only no-go and chainDom conditional composition clarify hypotheses; no general discharger identified by inspected named-source search.",
+      "references": [
+        {
+          "module": "Fresh.SpineSound",
+          "line_hint": 191,
+          "declaration_or_context": "oneSidedSound_at",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineSound.lean",
+            "sha256": "0e30e5f42fd989bd8f125a6948b5ff075682101e99cbf8f43c572feab7a9b701",
+            "baseline_sha256": "0e30e5f42fd989bd8f125a6948b5ff075682101e99cbf8f43c572feab7a9b701",
+            "baseline_match": true,
+            "mtime_ns": 1794061700625054023,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.SpineTotalProof",
+          "line_hint": 354,
+          "declaration_or_context": "oneSidedSoundAt_of_carveChain",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalProof.lean",
+            "sha256": "c8e570cfdcb06ef9b67cfb6a2b6c031260ea2f99093362f33234d6d385f99e3d",
+            "baseline_sha256": "c8e570cfdcb06ef9b67cfb6a2b6c031260ea2f99093362f33234d6d385f99e3d",
+            "baseline_match": true,
+            "mtime_ns": 1794708483730979393,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.SpineTotalData",
+          "line_hint": 178,
+          "declaration_or_context": "intervalForcedDemand_capUnsat",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SpineTotalData.lean",
+            "sha256": "a18301a7b03c7f040c3a7d5fefa333ad3c9323713990bf5ff86e875114b25afb",
+            "baseline_sha256": "a18301a7b03c7f040c3a7d5fefa333ad3c9323713990bf5ff86e875114b25afb",
+            "baseline_match": true,
+            "mtime_ns": 1794097790816852580,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "module": "Fresh.TwoScale",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TwoScale.lean",
+      "marker_line": 484,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "73f1aa25978873371df784b410db7af6ed3036fa78c2008a47297b527b2e004f",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.TwoScale",
+        "kind": "def",
+        "name": "CompatAll",
+        "line": 485,
+        "end_line": 490,
+        "statement": "def CompatAll : Prop",
+        "statement_truncated": false
+      },
+      "status": "existence_target_or_reformulation",
+      "explanation": "Universally quantified positive integer Dprime,C with Dprime residues nonzero mod8 and total card7; exact compatibility/lonely equivalence for each instance already exists. Not paid by decomposition alone.",
+      "references": [
+        {
+          "module": "Fresh.TwoScale",
+          "line_hint": 466,
+          "declaration_or_context": "compat_iff_exists_lonely",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TwoScale.lean",
+            "sha256": "73f1aa25978873371df784b410db7af6ed3036fa78c2008a47297b527b2e004f",
+            "baseline_sha256": "73f1aa25978873371df784b410db7af6ed3036fa78c2008a47297b527b2e004f",
+            "baseline_match": true,
+            "mtime_ns": 1791501459778248143,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "queued",
+                "evidence": ""
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "module": "Fresh.Where",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean",
+      "marker_line": 9,
+      "marker_source": "folder proves (`-- STANDING: OWED`).  The only proofs are four `example`s, kept because they decide a classification",
+      "marker_source_sha256": "adbe6a5c07f3144d7fbc980e829e4092db83528dd3d3303dd4f9db3469072c1b",
+      "kind": "prose_reference",
+      "status": "not_an_additional_obligation",
+      "explanation": "Module header quotes standing marker syntax; do not attach to next unrelated declaration or double count.",
+      "references": []
+    },
+    {
+      "id": 26,
+      "module": "Fresh.Where",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean",
+      "marker_line": 94,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "adbe6a5c07f3144d7fbc980e829e4092db83528dd3d3303dd4f9db3469072c1b",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.Where",
+        "kind": "def",
+        "name": "ClearIffPosition",
+        "line": 95,
+        "end_line": 104,
+        "statement": "def ClearIffPosition : Prop",
+        "statement_truncated": false
+      },
+      "status": "stale_owed_exact_source_discharge",
+      "explanation": "Exact original Prop supplied by named theorem, not merely a related domain. Location/identity or conditional-on-existing-isolation result, not universal isolation.",
+      "references": [
+        {
+          "module": "Fresh.WhereProofs",
+          "line_hint": 168,
+          "declaration_or_context": "clearIffPosition",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean",
+            "sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_match": true,
+            "mtime_ns": 1791361979746385014,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "checked",
+                "evidence": "fresh_isolated_replay_v3.json"
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "module": "Fresh.Where",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean",
+      "marker_line": 103,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "adbe6a5c07f3144d7fbc980e829e4092db83528dd3d3303dd4f9db3469072c1b",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.Where",
+        "kind": "def",
+        "name": "PositionAtStart",
+        "line": 104,
+        "end_line": 113,
+        "statement": "def PositionAtStart : Prop",
+        "statement_truncated": false
+      },
+      "status": "stale_owed_exact_source_discharge",
+      "explanation": "Exact original Prop supplied by named theorem, not merely a related domain. Location/identity or conditional-on-existing-isolation result, not universal isolation.",
+      "references": [
+        {
+          "module": "Fresh.WhereProofs",
+          "line_hint": 176,
+          "declaration_or_context": "positionAtStart",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean",
+            "sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_match": true,
+            "mtime_ns": 1791361979746385014,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "checked",
+                "evidence": "fresh_isolated_replay_v3.json"
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "module": "Fresh.Where",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean",
+      "marker_line": 122,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "adbe6a5c07f3144d7fbc980e829e4092db83528dd3d3303dd4f9db3469072c1b",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.Where",
+        "kind": "def",
+        "name": "StartBlockers",
+        "line": 123,
+        "end_line": 130,
+        "statement": "def StartBlockers : Prop",
+        "statement_truncated": false
+      },
+      "status": "stale_owed_exact_source_discharge",
+      "explanation": "Exact original Prop supplied by named theorem, not merely a related domain. Location/identity or conditional-on-existing-isolation result, not universal isolation.",
+      "references": [
+        {
+          "module": "Fresh.WhereProofs",
+          "line_hint": 185,
+          "declaration_or_context": "startBlockers",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean",
+            "sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_match": true,
+            "mtime_ns": 1791361979746385014,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "checked",
+                "evidence": "fresh_isolated_replay_v3.json"
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "module": "Fresh.Where",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean",
+      "marker_line": 139,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "adbe6a5c07f3144d7fbc980e829e4092db83528dd3d3303dd4f9db3469072c1b",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.Where",
+        "kind": "def",
+        "name": "StartOpening",
+        "line": 140,
+        "end_line": 148,
+        "statement": "def StartOpening : Prop",
+        "statement_truncated": false
+      },
+      "status": "stale_owed_exact_source_discharge",
+      "explanation": "Exact original Prop supplied by named theorem, not merely a related domain. Location/identity or conditional-on-existing-isolation result, not universal isolation.",
+      "references": [
+        {
+          "module": "Fresh.WhereProofs",
+          "line_hint": 224,
+          "declaration_or_context": "startOpening",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean",
+            "sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_match": true,
+            "mtime_ns": 1791361979746385014,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "checked",
+                "evidence": "fresh_isolated_replay_v3.json"
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "module": "Fresh.Where",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean",
+      "marker_line": 147,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "adbe6a5c07f3144d7fbc980e829e4092db83528dd3d3303dd4f9db3469072c1b",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.Where",
+        "kind": "def",
+        "name": "StartDisplacement",
+        "line": 148,
+        "end_line": 161,
+        "statement": "def StartDisplacement : Prop",
+        "statement_truncated": false
+      },
+      "status": "stale_owed_exact_source_discharge",
+      "explanation": "Exact original Prop supplied by named theorem, not merely a related domain. Location/identity or conditional-on-existing-isolation result, not universal isolation.",
+      "references": [
+        {
+          "module": "Fresh.WhereProofs",
+          "line_hint": 241,
+          "declaration_or_context": "startDisplacement",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean",
+            "sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_match": true,
+            "mtime_ns": 1791361979746385014,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "checked",
+                "evidence": "fresh_isolated_replay_v3.json"
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "module": "Fresh.Where",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean",
+      "marker_line": 160,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "adbe6a5c07f3144d7fbc980e829e4092db83528dd3d3303dd4f9db3469072c1b",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.Where",
+        "kind": "def",
+        "name": "FirstMoveIsLargestStartOpening",
+        "line": 161,
+        "end_line": 171,
+        "statement": "def FirstMoveIsLargestStartOpening : Prop",
+        "statement_truncated": false
+      },
+      "status": "stale_owed_exact_source_discharge",
+      "explanation": "Exact original Prop supplied by named theorem, not merely a related domain. Location/identity or conditional-on-existing-isolation result, not universal isolation.",
+      "references": [
+        {
+          "module": "Fresh.WhereProofs",
+          "line_hint": 281,
+          "declaration_or_context": "firstMoveIsLargestStartOpening",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean",
+            "sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_match": true,
+            "mtime_ns": 1791361979746385014,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "checked",
+                "evidence": "fresh_isolated_replay_v3.json"
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "module": "Fresh.Where",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean",
+      "marker_line": 184,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "adbe6a5c07f3144d7fbc980e829e4092db83528dd3d3303dd4f9db3469072c1b",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.Where",
+        "kind": "def",
+        "name": "GridInstantDisplacement",
+        "line": 185,
+        "end_line": 203,
+        "statement": "def GridInstantDisplacement : Prop",
+        "statement_truncated": false
+      },
+      "status": "existence_target_or_reformulation",
+      "explanation": "Existence of some grid-start cascade landing; current Where example proves CascadeForm implies it. No unconditional discharger established by inspected records.",
+      "references": [
+        {
+          "module": "Fresh.Where",
+          "line_hint": 190,
+          "declaration_or_context": "example CascadeForm -> GridInstantDisplacement",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean",
+            "sha256": "adbe6a5c07f3144d7fbc980e829e4092db83528dd3d3303dd4f9db3469072c1b",
+            "baseline_sha256": "adbe6a5c07f3144d7fbc980e829e4092db83528dd3d3303dd4f9db3469072c1b",
+            "baseline_match": true,
+            "mtime_ns": 1791361596090359415,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "checked",
+                "evidence": "fresh_isolated_replay_v3.json"
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        },
+        {
+          "module": "Fresh.WhereProofs",
+          "line_hint": 423,
+          "declaration_or_context": "cascadeFindsIsolation",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean",
+            "sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_match": true,
+            "mtime_ns": 1791361979746385014,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "checked",
+                "evidence": "fresh_isolated_replay_v3.json"
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "module": "Fresh.Where",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean",
+      "marker_line": 202,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "adbe6a5c07f3144d7fbc980e829e4092db83528dd3d3303dd4f9db3469072c1b",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.Where",
+        "kind": "def",
+        "name": "LandingIsFirstIsolation",
+        "line": 203,
+        "end_line": 213,
+        "statement": "def LandingIsFirstIsolation : Prop",
+        "statement_truncated": false
+      },
+      "status": "stale_owed_exact_source_discharge",
+      "explanation": "Exact original Prop supplied by named theorem, not merely a related domain. Location/identity or conditional-on-existing-isolation result, not universal isolation.",
+      "references": [
+        {
+          "module": "Fresh.WhereProofs",
+          "line_hint": 389,
+          "declaration_or_context": "landingIsFirstIsolation",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean",
+            "sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_match": true,
+            "mtime_ns": 1791361979746385014,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "checked",
+                "evidence": "fresh_isolated_replay_v3.json"
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "module": "Fresh.Where",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean",
+      "marker_line": 212,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "adbe6a5c07f3144d7fbc980e829e4092db83528dd3d3303dd4f9db3469072c1b",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.Where",
+        "kind": "def",
+        "name": "CascadeFindsIsolation",
+        "line": 213,
+        "end_line": 220,
+        "statement": "def CascadeFindsIsolation : Prop",
+        "statement_truncated": false
+      },
+      "status": "stale_owed_exact_source_discharge",
+      "explanation": "Exact original Prop supplied by named theorem, not merely a related domain. Location/identity or conditional-on-existing-isolation result, not universal isolation.",
+      "references": [
+        {
+          "module": "Fresh.WhereProofs",
+          "line_hint": 423,
+          "declaration_or_context": "cascadeFindsIsolation",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean",
+            "sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_match": true,
+            "mtime_ns": 1791361979746385014,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "checked",
+                "evidence": "fresh_isolated_replay_v3.json"
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "module": "Fresh.Where",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean",
+      "marker_line": 229,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "adbe6a5c07f3144d7fbc980e829e4092db83528dd3d3303dd4f9db3469072c1b",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.Where",
+        "kind": "def",
+        "name": "EnteringEdgeSlotSeven",
+        "line": 230,
+        "end_line": 244,
+        "statement": "def EnteringEdgeSlotSeven : Prop",
+        "statement_truncated": false
+      },
+      "status": "stale_owed_exact_source_discharge",
+      "explanation": "Exact original Prop supplied by named theorem, not merely a related domain. Location/identity or conditional-on-existing-isolation result, not universal isolation.",
+      "references": [
+        {
+          "module": "Fresh.WhereProofs",
+          "line_hint": 380,
+          "declaration_or_context": "enteringEdgeSlotSeven",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean",
+            "sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_match": true,
+            "mtime_ns": 1791361979746385014,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "checked",
+                "evidence": "fresh_isolated_replay_v3.json"
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "module": "Fresh.Where",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Where.lean",
+      "marker_line": 243,
+      "marker_source": "-- STANDING: OWED",
+      "marker_source_sha256": "adbe6a5c07f3144d7fbc980e829e4092db83528dd3d3303dd4f9db3469072c1b",
+      "kind": "declaration_marker",
+      "declaration": {
+        "module": "Fresh.Where",
+        "kind": "def",
+        "name": "EnteringEdgeEveryMove",
+        "line": 244,
+        "end_line": 267,
+        "statement": "def EnteringEdgeEveryMove : Prop",
+        "statement_truncated": false
+      },
+      "status": "stale_owed_exact_source_discharge",
+      "explanation": "Exact original Prop supplied by named theorem, not merely a related domain. Location/identity or conditional-on-existing-isolation result, not universal isolation.",
+      "references": [
+        {
+          "module": "Fresh.WhereProofs",
+          "line_hint": 362,
+          "declaration_or_context": "enteringEdgeEveryMove",
+          "source_evidence": {
+            "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/WhereProofs.lean",
+            "sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_sha256": "1d962194e389a8e2ebedff38f30eb13247f6ab55083bbf884bfac716ed5269eb",
+            "baseline_match": true,
+            "mtime_ns": 1791361979746385014,
+            "root_workitems_snapshot": [
+              {
+                "check_kind": "source_hash",
+                "status": "checked",
+                "evidence": "files table"
+              },
+              {
+                "check_kind": "clean_replay",
+                "status": "checked",
+                "evidence": "fresh_isolated_replay_v3.json"
+              },
+              {
+                "check_kind": "semantic_disposition",
+                "status": "queued",
+                "evidence": ""
+              }
+            ]
+          },
+          "status": "source-level relation; workitems report actual root replay snapshot separately"
+        }
+      ]
+    }
+  ]
+}

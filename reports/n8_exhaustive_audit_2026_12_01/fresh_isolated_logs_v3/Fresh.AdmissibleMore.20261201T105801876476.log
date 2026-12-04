@@ -1,0 +1,8 @@
+Fresh/AdmissibleMore.lean:101:4: warning: The namespace 'AdmissibleMore' is duplicated in the declaration 'Fresh.AdmissibleMore.AdmissibleMore'
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+'Fresh.AdmissibleMore.frac_clear' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.AdmissibleMore.noMultiple_isolation' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.AdmissibleMore.NoMultipleClass_smul' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.AdmissibleMore.moreProved_isolation' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.AdmissibleMore.admissibleMore_iff' depends on axioms: [propext, choice, Quot.sound]

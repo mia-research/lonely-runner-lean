@@ -1,0 +1,49 @@
+{
+  "artifact": "h1_handover_mechanism_v1",
+  "scope": "existing 234 batch-6 stored 35-37 domains only; exact hull and h1 branch, no new population",
+  "normalization": "R=8U",
+  "status": {
+    "derivation": "exact rational inequalities from batch-6 closed hull plus existing native max-step source law",
+    "lean_checked": false,
+    "cascade_replayed": false,
+    "source_edited": false
+  },
+  "entry_R1": {
+    "all_other_readings_clear": true,
+    "branches": [
+      {"condition": "g5=7", "move": "fixed at R=1"},
+      {"condition": "7<g5<=225/32", "move": "R=9/g5", "setter": "g5"}
+    ]
+  },
+  "entry_9_over_g5": {
+    "upper_condition_automatic": "9g6<49g5",
+    "branches": [
+      {"condition": "9g6<47g5", "move": "fixed at R=9/g5"},
+      {"condition": "9g6=47g5", "move": "fixed at R=9/g5 (closed clear boundary)"},
+      {"condition": "47g5<9g6<49g5", "move": "R=49/g6", "setter": "g6"}
+    ]
+  },
+  "entry_49_over_g6": {
+    "h1": "g6-7g4",
+    "branches": [
+      {"condition": "h1>0", "move": "fixed at R=49/g6"},
+      {"condition": "h1=0", "move": "fixed at R=49/g6 (g4 at endpoint 7; windows coincide)"},
+      {"condition": "h1<0", "move": "R=9/g4", "setter": "g4", "proof_bound": "49g4-9g6<=-4587/64"}
+    ]
+  },
+  "negative_branch": {
+    "entry_9_over_g4": {"forced": "R=9/g3", "setter": "g3", "inequality": "7<9g3/g4<=1224/167<9"},
+    "entry_9_over_g3": {
+      "always_blocking": {"reading": "g2", "condition": "7<9g2/g3<9", "opening": "9/g2"},
+      "conditional_blocker": {"reading": "g5", "condition": "9g5>15g3", "closed_tie": "9g5=15g3 is clear", "opening": "17/g5"},
+      "next": [
+        {"condition": "9g5<=15g3", "move": "9/g2"},
+        {"condition": "9g5>15g3 and 9g5>17g2", "move": "9/g2"},
+        {"condition": "9g5>15g3 and 9g5=17g2", "move": "simultaneous opening 9/g2=17/g5"},
+        {"condition": "9g5>15g3 and 9g5<17g2", "move": "17/g5"}
+      ],
+      "other_readings_clear": ["g0", "g1", "g4", "g6"]
+    }
+  },
+  "remaining": "post-9/g3 setter continuation and its exact domain split are not understood/classified; no first-landing equality to a supplied window endpoint asserted"
+}

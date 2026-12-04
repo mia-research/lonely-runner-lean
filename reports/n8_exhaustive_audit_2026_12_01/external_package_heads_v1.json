@@ -1,0 +1,59 @@
+{
+  "scope": "HEAD identity only; no external source or binary rebuild/integrity audit",
+  "packages": [
+    {
+      "package": "mathlib",
+      "pinned_revision": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+      "actual_head": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+      "matches_pin": true
+    },
+    {
+      "package": "plausible",
+      "pinned_revision": "83e90935a17ca19ebe4b7893c7f7066e266f50d3",
+      "actual_head": "83e90935a17ca19ebe4b7893c7f7066e266f50d3",
+      "matches_pin": true
+    },
+    {
+      "package": "LeanSearchClient",
+      "pinned_revision": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+      "actual_head": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+      "matches_pin": true
+    },
+    {
+      "package": "importGraph",
+      "pinned_revision": "48d5698bc464786347c1b0d859b18f938420f060",
+      "actual_head": "48d5698bc464786347c1b0d859b18f938420f060",
+      "matches_pin": true
+    },
+    {
+      "package": "proofwidgets",
+      "pinned_revision": "4dd0959c44d1af0462bd604d0f87c5781307d709",
+      "actual_head": "4dd0959c44d1af0462bd604d0f87c5781307d709",
+      "matches_pin": true
+    },
+    {
+      "package": "aesop",
+      "pinned_revision": "7152850e7b216a0d409701617721b6e469d34bf6",
+      "actual_head": "7152850e7b216a0d409701617721b6e469d34bf6",
+      "matches_pin": true
+    },
+    {
+      "package": "Qq",
+      "pinned_revision": "707efb56d0696634e9e965523a1bbe9ac6ce141d",
+      "actual_head": "707efb56d0696634e9e965523a1bbe9ac6ce141d",
+      "matches_pin": true
+    },
+    {
+      "package": "batteries",
+      "pinned_revision": "756e3321fd3b02a85ffda19fef789916223e578c",
+      "actual_head": "756e3321fd3b02a85ffda19fef789916223e578c",
+      "matches_pin": true
+    },
+    {
+      "package": "Cli",
+      "pinned_revision": "7802da01beb530bf051ab657443f9cd9bc3e1a29",
+      "actual_head": "7802da01beb530bf051ab657443f9cd9bc3e1a29",
+      "matches_pin": true
+    }
+  ]
+}

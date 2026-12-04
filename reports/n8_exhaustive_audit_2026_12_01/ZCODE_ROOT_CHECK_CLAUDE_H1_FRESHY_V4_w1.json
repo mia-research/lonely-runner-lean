@@ -1,0 +1,40 @@
+{
+ "created_utc": "2026-12-04T01:03:50Z",
+ "runner": "zcode_check_modules_2026_12_04_v1.py",
+ "runner_sha256": "d628637b81244eb18a15ff7d5c380779a92276e12a3f3a14fbe106557c36092c",
+ "timeout_seconds": 180,
+ "results": {
+  "TailFreshOutsiderYClearMActiveNDec4V4": {
+   "source_sha256": "25303446b84d6669bc0ce32f747e42ccfec8583c5d809963921b776d4cf29dd7",
+   "source_unchanged": true,
+   "status": "PASS",
+   "exit_code": 0,
+   "elapsed_seconds": 61.8,
+   "axiom_rows": 6,
+   "declarations": 6,
+   "unprinted_declarations": [],
+   "nonstandard_axioms": [],
+   "errors": [],
+   "output_sha256": "957f3dc4c51e98c272016de3f9bc7f33ca422058f9b7e7548d33d5104dfb695b",
+   "log_sha256": "e822e7c99eaed61047692c7e185d64794d1625b807ececb13effa531d17f1845",
+   "record_sha256": "b510a65cf0ce35106c24e85aeaccb6796c9709ac05e8467310637f24e2b8a7ce",
+   "wall_seconds": 62.1
+  },
+  "TailFreshOutsiderYClearMActiveNRawJoinDec4V4": {
+   "source_sha256": "7ebca84ef44f7a51e3f369549ba7d7f5b83824462a3c5ee5e7a4371be431ae9e",
+   "source_unchanged": true,
+   "status": "PASS",
+   "exit_code": 0,
+   "elapsed_seconds": 23.8,
+   "axiom_rows": 3,
+   "declarations": 1,
+   "unprinted_declarations": [],
+   "nonstandard_axioms": [],
+   "errors": [],
+   "output_sha256": "c18ace8c4b4aa4b3f65aa1fcb704cdfb15a56509d441d46f62fee63e2babb07a",
+   "log_sha256": "0acc17dc657a2b2d5587ce709057d6eed28afc29acd98494ffe4f08e7b667eb1",
+   "record_sha256": "19d9b0b9c4067376511de0285f3ecfc0d623622947509950d61c3d0dd16a82c0",
+   "wall_seconds": 24.1
+  }
+ }
+}

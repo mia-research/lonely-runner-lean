@@ -1,0 +1,36 @@
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.
+
+I've written both V4 files and the record, but none of it has been compiled. This means delivered, not accepted. The rules-auditor gate could not run (no agent tool in this session), so this reply is **[PROVISIONAL — rules-auditor unavailable]** and the audit is still owed, dated 2026-12-04. I also didn't read `OWNER_FRAMEWORK_ANCHOR_v1.txt`.
+
+**Files**, all in `D/claude_scratch_2026_12_04/`:
+- `TailFreshOutsiderYClearMActiveNDec4V4.lean`
+- `TailFreshOutsiderYClearMActiveNRawJoinDec4V4.lean`
+- `H1FreshYPairRepairDec4V4Record.json`
+
+RawJoin V4's `import TailFreshOutsiderYClearMActiveNDec4V4` will only resolve once you copy the V4 endpoint into D.
+
+**Changes per diagnostic** (V4 line numbers; from line 12 on, V4 is V3 + 2):
+- **46:8 / 49:8**, `clear_from_phase` (V4 47–51): I removed the failing `rw` and `push_cast`. Each edge now proves `hsplit : s*B = s*A + s*(B-A)` by `ring` and closes with `linarith only [hp/htravel, hsplit, hA]`. That is your proposed direction, but passed to `linarith` instead of rewritten into the goal.
+- **206:16**: the name is declared at `TailKFreshReaderRollingDec3V3.lean:70`. V10 can see it only because it opens that namespace itself. V4 now calls it by its full name at 208–209, with no new `open`.
+- **94:45**: this follows from the 206:16 fault; it is not independent. The unsolved-goal context in the log ends at `L : ℝ := nextOpening f K` (V3 line 205). Nothing from line 206 on is in it, but `hbclearP` and `hcclearP`, which use the helper, are. So the main proof stopped at line 206. The `clear_from_phase` faults only added `sorryAx`. Lines 207–245 never reached the kernel, so I also switched the parts of that tail that differ from checked V10 (`hLM`, `hfLphase`, `hfLM`, `hfclearP`, `hxclearP`) to the checked V10 forms or `linarith`-with-identity forms.
+
+**A further fault in RawJoin V3, found by reading, not by the kernel:** V3 lines 105–106 pick the wrong witness from the producer's second branch. They take the M-step selector (the one equal to b) as if it were the N-step selector. As a result, `hzm` receives a real number where `y∈ds` is expected, so I expect a type mismatch. V4 lines 111–112 fix this: `qM, hqMb` now name the M-selector, and `z, hzm…hzx` name the actual N-selector. I also wrote the producer and endpoint calls with their full names.
+
+**Kept as V3:** all statements are unchanged. That includes the b<3y branch, with P<328/399 derived inside the proof from the named moves c at K, b at M and y at N, and the 3y≤b branch with equality, which takes no extra premise. No returned-second premise is added, and the 3b<y / P<314/399 bound does not appear. There are 6 and 3 `#print axioms` lines respectively, and no sorry, admit or axiom.
+
+**Unverified:**
+- whether the `linarith` steps close;
+- the unification of the fully named call;
+- `dsimp`/`show` on the let-bound `L`;
+- `rcases` through the producer's private `cSelectedOutcome`;
+- the `subst` steps and the anonymous constructors in RawJoin V4.
+
+**Complement (PARTIAL):**
+- 3y≤b is kept as an outcome but not resolved.
+- The branch where the N-selector isn't y, and the branch where the M-selector is an outsider, are not continued.
+- The producer branches this join does not enter (q≠b at J, r≠c at K, c or f not active at K) are untouched.
+- Who the reader at P is, and anything after P, is not addressed.
+- There is no physical per-runner join, and no proof that these branches actually occur.
+
+The record spells out each item.

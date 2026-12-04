@@ -1,0 +1,77 @@
+{
+  "status": "accepted local applications and exact fixed-domain provenance",
+  "modules": {
+    "TailNewReaderInteractionV3": {
+      "source_sha256": "3412b217956da85f27822e146b41519d1a6c13056022f18776450243285e0f0b",
+      "output_sha256": "b3c9e8f2624cdc65a6437d2cef32d86ee11cec47e7f17d71831c822dcffd502b",
+      "acceptance_sha256": "cea885a7f6b650e4bd63af388da71ea71941b1b6c86ac3302e028b04070c3466",
+      "printed_footprints": 4
+    },
+    "SlowCore2529ExtensionV3": {
+      "source_sha256": "bb650a49f623013042c041ed1d4339f6b30c192ad534a5cec434d3cdee5975da",
+      "output_sha256": "847524c09ea982bbf2e8250cfaab27518d4420addfc2b0758f869b2fa0d4fb50",
+      "acceptance_sha256": "ff10acb5fd9c63d19492ee621893a8323b3d1f562465111f07d7109f39f97931",
+      "printed_footprints": 7
+    }
+  },
+  "new_reader_scope": "Post-pair returned-f case resolves b,c,f and anchor; fresh-f slow-c return requires8f<3c<b. No whole-tail closure.",
+  "fixed_parent_match": {
+    "id": 48,
+    "tuple": [
+      2,
+      3,
+      3,
+      5,
+      7,
+      25
+    ],
+    "residual_cells": [
+      [
+        48,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        8,
+        4,
+        16,
+        16,
+        16,
+        16
+      ],
+      [
+        48,
+        0,
+        4,
+        2,
+        0,
+        0,
+        0,
+        8,
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    ],
+    "same_slowcore_extension_roots": [
+      0,
+      48
+    ],
+    "whole_parent_slow_bounds": [
+      1,
+      4
+    ],
+    "new_match_scope": "Entire parent48, using the checked continuous extension; parent0 already paid."
+  },
+  "input_sha256": {
+    "bandwin_2529_resisters_v1.json": "23cc06640db3726e1d96bfffe760596997cb196f986a7ac491eba72a973b9040",
+    "band2529_population_parent_status_v4.jsonl.gz": "b8859f68d5e9c839b3469935e893ba9b6f8135ec81b326b0b69daee95d47ce88",
+    "band2529_population_sorted_residual_cells_v4.jsonl.gz": "6a50f9fa1251629cfd8d60fb9e5fa543a15925ff56bdd470aa7e7de2a356def5"
+  },
+  "canonical_audit_manifest_unchanged": true,
+  "source_sha256": "dd6427881b2c20e7c98ff0720b54bc985b63b2aaa8e4fc09241e3f6e6b3d5bd8"
+}

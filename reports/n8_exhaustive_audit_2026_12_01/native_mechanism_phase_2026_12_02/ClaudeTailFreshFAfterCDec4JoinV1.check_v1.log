@@ -1,0 +1,3 @@
+'N8Review.ClaudeTailFreshFAfterCDec4JoinV1.actual_word_fresh_f_after_c_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

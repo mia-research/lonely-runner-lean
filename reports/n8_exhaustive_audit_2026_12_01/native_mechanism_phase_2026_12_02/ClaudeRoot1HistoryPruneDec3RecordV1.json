@@ -1,0 +1,33 @@
+{
+  "record": "ClaudeRoot1HistoryPruneDec3RecordV1",
+  "item": 2,
+  "date": "2026-12-04",
+  "report": "ClaudeRoot1HistoryPruneDec3ReportV1.md",
+  "grade": "DRAFT (not compiled, not accepted)",
+  "prefix_used": "ReachesX: 7<g5 and AReached (E: 7g5<9g4 or F: 31g5<9g6<33g5 and 7g6<33g4) and route",
+  "correction": "earlier tail reports used Root1Domain+YEntry over-approximation; this one checks the actual prefix first (rule 22)",
+  "modules": [
+    {"file": "ClaudeRoot1HistoryPruneDec3V1.lean", "namespace": "N8Review.ClaudeRoot1HistoryPrune", "imports": "ClaudeRoot1X4FreshRollingDec3PhaseV1",
+     "theorems": ["hp_g4_gt5", "hp_fresh_E_g1", "hp_fresh_no_F6c", "hp_fresh_x5", "hp_no_X6Wb", "hp_E_no_X5W", "hp_recap_no_W4a"]},
+    {"file": "ClaudeRoot1HistoryPruneDec3ComposeV1.lean", "namespace": "N8Review.ClaudeRoot1HistoryPruneCompose", "imports": ["ClaudeRoot1HistoryPruneDec3V1", "ClaudeRoot1X4FreshRollingDec3ComposeV1"],
+     "defs": ["X4TailP", "V1ClearP", "V2TailOKP", "YTailOKP"],
+     "theorems": ["hp_X4TailF_of_P", "hp_V1Clear_of_P", "hp_tailF_of_P", "hp_tailP_of_F", "hp_root1_cascade_fixes_ext"]}
+  ],
+  "script": {"file": "ClaudeRoot1HistoryPruneDec3CheckV1.py", "rows": 19, "status": "owed: root run"},
+  "pruned": {
+    "F6c (fresh V1f, x6 lap 14)": "both branches; F: 9*561=5049<5439=111*49",
+    "x5 lap 4 (fresh V1f)": "both branches; F: 47089>45441",
+    "X6Wb (X4, x6 lap 11)": "both branches",
+    "X5W (X4, x5 lap 3)": "E branch only",
+    "W4a (recapture V1)": "both branches via rv_V1_x4a_tie and 5<g4"
+  },
+  "e_only": "343<153g1 returns on E entry only, not uniformly",
+  "equivalence": "ReachesX -> (YTailOKP <-> YTailOKF); converse unconditional",
+  "survivors": {
+    "fresh V1f": ["x3 lap 2", "x6 lap 12", "F6b (narrow: 5047 vs 5049 on F; 343/153<g1<234/103 on E)"],
+    "X4": ["X6Wa (both)", "X5W (F only, 23g4<17g5<5049/217 g4)"],
+    "recapture V1": ["W3", "W4b", "W5", "W6a-d (not examined beyond 5<g4)"]
+  },
+  "scope": "conditional; NOT Root1 closure; covering/counting claims none",
+  "owed": ["root serial compile HistoryPruneV1 then HistoryPruneComposeV1", "root run of check script", "root math and frame review"]
+}

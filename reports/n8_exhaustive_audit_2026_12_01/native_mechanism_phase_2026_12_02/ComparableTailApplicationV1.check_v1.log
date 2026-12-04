@@ -1,0 +1,3 @@
+'N8Review.ComparableTailApplication.normalized_tail_forced_two_handovers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

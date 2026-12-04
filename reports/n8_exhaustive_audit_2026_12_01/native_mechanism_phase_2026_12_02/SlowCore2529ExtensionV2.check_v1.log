@@ -1,0 +1,56 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/SlowCore2529ExtensionV2.lean:26:9: error: Application type mismatch: The argument
+  h4l
+has type
+  5 ≤ g 4
+but is expected to have type
+  2 ≤ ![1, 2, 2, 3, g 4, g 5, g 6] 2
+in the application
+  And.intro h4l
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/SlowCore2529ExtensionV2.lean:26:13: error: Application type mismatch: The argument
+  h4u
+has type
+  g 4 ≤ 6
+but is expected to have type
+  ![1, 2, 2, 3, g 4, g 5, g 6] 2 ≤ 3
+in the application
+  And.intro h4u
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/SlowCore2529ExtensionV2.lean:26:17: error: Application type mismatch: The argument
+  h5l
+has type
+  7 ≤ g 5
+but is expected to have type
+  3 ≤ ![1, 2, 2, 3, g 4, g 5, g 6] 3
+in the application
+  And.intro h5l
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/SlowCore2529ExtensionV2.lean:26:21: error: Application type mismatch: The argument
+  h5u
+has type
+  g 5 ≤ 8
+but is expected to have type
+  ![1, 2, 2, 3, g 4, g 5, g 6] 3 ≤ 4
+in the application
+  And.intro h5u
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/SlowCore2529ExtensionV2.lean:26:25: error: Application type mismatch: The argument
+  h6l
+has type
+  25 ≤ g 6
+but is expected to have type
+  5 ≤ ![1, 2, 2, 3, g 4, g 5, g 6] 4
+in the application
+  And.intro h6l
+'N8Review.SlowCore2529Extension.reference_parent' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.SlowCore2529Extension.slow_clear_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.SlowCore2529Extension.extended_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.SlowCore2529Extension.extended_clear_point' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.SlowCore2529Extension.extended_cascade_fixes' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.SlowCore2529Extension.parent48_extended' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.SlowCore2529Extension.parent48_cascade_fixes' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

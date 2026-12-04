@@ -1,0 +1,83 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V19.lean:31:44: error: linarith failed to find a contradiction
+case hu.h
+g : Fin 7 → ℝ
+hnot : ¬A3AtA g
+left✝¹⁰ : g 0 = 1
+left✝⁹ : 2 ≤ g 1
+left✝⁸ : g 1 ≤ 3
+left✝⁷ : 2 ≤ g 2
+left✝⁶ : g 2 ≤ 3
+h3l : 4 ≤ g 3
+left✝⁵ : g 3 ≤ 5
+h4l : 6 ≤ g 4
+left✝⁴ : g 4 ≤ 7
+left✝³ : 7 ≤ g 5
+left✝² : g 5 ≤ 8
+left✝¹ : 25 ≤ g 6
+left✝ : g 6 ≤ 26
+right✝ : g 1 ≤ g 2
+hpos : 0 < g 4
+a✝ : 7 * g 4 < 9 * g 3
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V19.lean:49:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V19.lean:113:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V19.lean:121:31: error: linarith failed to find a contradiction
+case h
+g : Fin 7 → ℝ
+h5 : X5AtX g
+hnot : ¬WAtT g
+left✝⁸ : g 0 = 1
+left✝⁷ : 2 ≤ g 1
+left✝⁶ : g 1 ≤ 3
+left✝⁵ : 2 ≤ g 2
+left✝⁴ : g 2 ≤ 3
+h3l : 4 ≤ g 3
+left✝³ : g 3 ≤ 5
+left✝² : 6 ≤ g 4
+left✝¹ : g 4 ≤ 7
+left✝ : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+right✝ : g 1 ≤ g 2
+hpos : 0 < g 5
+a✝ : g 5 ≤ 70 / 9
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V19.lean:130:5: warning: unused variable `hx3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V19.lean:130:27: warning: unused variable `h5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.Root2NativeSeedRouteDec4V19.A_top_clear_if_not_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V19.A3_clear_if_not_active' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V19.A_clear_except_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V19.A3_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V19.A3_actual_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V19.A_all_clear_if_no_active' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V19.T_direct_clear_except_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V19.Wdirect_clear_if_not_band' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V19.directX5_W_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V19.T_direct_actual_step_cases' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

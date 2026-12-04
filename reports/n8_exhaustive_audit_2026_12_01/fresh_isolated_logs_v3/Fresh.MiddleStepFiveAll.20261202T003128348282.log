@@ -1,0 +1,4 @@
+'Fresh.MiddleStepFiveAll.middle_second_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.MiddleStepFiveAll.middle_five_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.MiddleStepFiveAll.middle_five_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.MiddleStepFiveAll.middle_five_all_readings' depends on axioms: [propext, Classical.choice, Quot.sound]

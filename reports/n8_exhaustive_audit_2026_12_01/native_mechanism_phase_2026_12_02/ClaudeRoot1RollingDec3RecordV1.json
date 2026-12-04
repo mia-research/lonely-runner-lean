@@ -1,0 +1,42 @@
+{
+  "record": "ClaudeRoot1RollingDec3RecordV1",
+  "task": "RW2-ROOT1-RETURNS",
+  "item": 2,
+  "date": "2026-12-03",
+  "report": "ClaudeRoot1RollingDec3ReportV1.md",
+  "grade": "DRAFT (submitted, frozen, not accepted)",
+  "review_status": "drafting-turn proof-review subagent stopped at wait ceiling; no review claimed; root reviewer owns review",
+  "modules": [
+    {"file": "ClaudeRoot1RollingDec3V2PhaseV1.lean", "namespace": "N8Review.ClaudeRoot1RollingV2Phase", "imports": "ClaudeRoot1NextDec3ReachabilityV2", "decls": 11,
+     "defs": ["B1", "B4", "B6"],
+     "theorems": ["rv_V2_clear_core", "rv_V2_x1_clear", "rv_V2_x1_phase", "rv_V2_x4_clear", "rv_V2_x4_phase", "rv_V2_x6_clear", "rv_V2_x6_phase", "rv_V2_x1_band", "rv_V2_x4_band", "rv_V2_x6_band", "rv_V2_step_fixed"]},
+    {"file": "ClaudeRoot1RollingDec3V1LandingV1.lean", "namespace": "N8Review.ClaudeRoot1RollingV1Landing", "imports": "ClaudeRoot1RollingDec3V2PhaseV1", "decls": 9,
+     "defs": ["W3", "W4a", "W4b", "W5", "W6a", "W6b", "W6c", "W6d", "V1Clear"],
+     "theorems": ["rv_V1_clear_core", "rv_V1_x3_clear", "rv_V1_x4_clear", "rv_V1_x5_clear", "rv_V1_x6_clear", "rv_V1_step_fixed", "rv_V1_x4a_tie", "rv_V1_x4b_high", "rv_V1_x6a_low"]},
+    {"file": "ClaudeRoot1RollingDec3V2SelectV1.lean", "namespace": "N8Review.ClaudeRoot1RollingV2Select", "imports": "ClaudeRoot1RollingDec3V1LandingV1", "decls": 5,
+     "defs": ["V1Sel", "X4Sel", "X6Sel", "V2TailOK"],
+     "theorems": ["rv_V2_selector", "rv_V2_move_to_V1", "rv_V2_move_to_X4", "rv_V2_move_to_X6", "rv_fixes_from_V2"]},
+    {"file": "ClaudeRoot1RollingDec3ComposeV1.lean", "namespace": "N8Review.ClaudeRoot1RollingCompose", "imports": "ClaudeRoot1RollingDec3V2SelectV1", "decls": 5,
+     "defs": ["YTailOKN"],
+     "theorems": ["rv_fixes_from_Y", "rv_fixes_from_X", "rv_residual_cascade_fixes", "rv_root1_cascade_fixes_ext", "rv_tailN_of_R"],
+     "documentation_defect": "module comment says 'strictly contains'; only non-strict containment (YTailOKR -> YTailOKN) is proved; statements unaffected"}
+  ],
+  "script": {"file": "ClaudeRoot1RollingDec3CheckV1.py", "rows": 23, "status": "owed: root run"},
+  "history_discipline": "new V1 uses only h1c (17g1<=7g5), h2 (7g5<17g2), B1 and the V2 selector; accepted rn_V1_step_fixed and rn_slow_x3_face at d=g1 are not used on this path; rn_slow_x3_face used only at d=g2",
+  "main_statements": {
+    "rv_fixes_from_V2": "Root1Domain g -> 17g1<=7g5 -> 7g5<17g2 -> 9g3<=15g2 -> V2TailOK g -> CascadeFixes (readings g) (9/g2/8)",
+    "rv_root1_cascade_fixes_ext": "Root1Domain g -> (ReachesX g -> not XClear g -> YEntry g -> YTailOKN g) -> CascadeFixes (readings g) (1/8)",
+    "rv_tailN_of_R": "YTailOKR g -> YTailOKN g (non-strict containment only; no strict extension claimed)"
+  },
+  "unpaid_premises": ["V1Sel -> V1Clear", "X4Sel -> CascadeFixes at 17/g4 (continuation hypothesis)", "X6Sel -> CascadeFixes at 81/g6 (continuation hypothesis)"],
+  "scope": "conditional; NOT unconditional Root1 closure; no counting bridge; physical/domain joins are root's",
+  "not_understood": [
+    "x1 returns at Y, not VClear1R: x4 lap 2 (17/g4) or x6 lap 10 (81/g6)",
+    "Y->V2->V1, not V1Clear: x3 (17/g3), x4 (17/g4 only at g4=5, g2=3; 25/g4), x5 (25/g5), x6 (81/89/97/105 over g6); selector and landing not derived",
+    "Y->V2->17/g4 (X4Sel): landing not derived",
+    "Y->V2->81/g6 (X6Sel): landing not derived",
+    "x6 lap 8 at Y, not UClear: reaching entries not understood"
+  ],
+  "owed": ["root compile + axiom prints for the four modules", "root run of CheckV1.py", "root reviewer source/frame review"],
+  "warnings_expected": ["not_imp deprecated alias of Classical.not_imp (rv_V2_selector)"]
+}

@@ -1,0 +1,58 @@
+N8Review.TailNewReaderInteraction.incoming_pair_retains_slow {T b c f : ℝ} (hb : 0 < b) (hc : 0 < c) (hf : 0 < f)
+  (hwc : Fresh.InWay c (Fresh.nextOpening b T)) (hwb : Fresh.InWay b (Fresh.nextOpening c (Fresh.nextOpening b T)))
+  (hwf : Fresh.InWay f (Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b T)))) (hs : 3 * c < b)
+  (hguard : 3 * c ≤ 8 * f) :
+  ¬Fresh.InWay c (Fresh.nextOpening f (Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b T))))
+N8Review.TailNewReaderInteraction.slow_return_requires_fresh_slower {ds : Finset ℝ} {T b c f : ℝ} (hb : 0 < b)
+  (hc : 0 < c) (hf : 0 < f) (hfm : f ∈ ds) (hwc : Fresh.InWay c (Fresh.nextOpening b T))
+  (hwb : Fresh.InWay b (Fresh.nextOpening c (Fresh.nextOpening b T)))
+  (hm :
+    Fresh.IsMove ds (Fresh.nextOpening c (Fresh.nextOpening b T))
+      (Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b T))))
+  (hwf : Fresh.InWay f (Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b T)))) (hs : 3 * c < b)
+  (hret : Fresh.InWay c (Fresh.nextOpening f (Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b T))))) :
+  8 * f < 3 * c ∧ 8 * f < b ∧ ¬Fresh.InWay f (Fresh.nextOpening c (Fresh.nextOpening b T))
+N8Review.TailNewReaderInteraction.normalized_returned_outsider_forces_new (g : Fin 7 → ℝ) (pin : g 0 = 1)
+  (ordered : Monotone g) (noBand : ¬N8Review.ComparableTailFirstMoves.SavedBandClearPoint g) {b c f : ℝ}
+  (hbmem : b ∈ Finset.image g Finset.univ) (hcmem : c ∈ Finset.image g Finset.univ)
+  (hfmem : f ∈ Finset.image g Finset.univ) (hwbT : Fresh.InWay b (1 / 8))
+  (hwcB : Fresh.InWay c (Fresh.nextOpening b (1 / 8)))
+  (hwbC : Fresh.InWay b (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8)))) (hslow : 3 * c < b)
+  (hmCD :
+    Fresh.IsMove (Finset.image g Finset.univ) (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8)))
+      (Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8)))))
+  (hwfC : Fresh.InWay f (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8))))
+  (hwfD : Fresh.InWay f (Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8)))))
+  (hmDE :
+    Fresh.IsMove (Finset.image g Finset.univ) (Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8))))
+      (Fresh.nextOpening f (Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8))))))
+  (hDbound : Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8))) < 37 / 56) :
+  have D := Fresh.nextOpening b (Fresh.nextOpening c (Fresh.nextOpening b (1 / 8)));
+  have E := Fresh.nextOpening f D;
+  3 * b < f ∧
+    ¬Fresh.InWay b E ∧
+      ¬Fresh.InWay c E ∧
+        ¬Fresh.InWay f E ∧
+          ¬Fresh.InWay 1 E ∧
+            D < E ∧
+              E < 125 / 168 ∧
+                ∃ h ∈ Finset.image g Finset.univ,
+                  h ≠ b ∧
+                    h ≠ c ∧
+                      h ≠ f ∧
+                        h ≠ 1 ∧ Fresh.InWay h E ∧ Fresh.IsMove (Finset.image g Finset.univ) E (Fresh.nextOpening h E)
+N8Review.SlowCore2529Extension.extended_clear_point {g : Fin 7 → ℝ} (hp : N8Review.SlowCore2529Extension.Extended g) :
+  ∃ R, 1 ≤ R ∧ R ≤ 7 / 4 ∧ Fresh.Cascade.LonelyAt (N8Review.Parent2529CascadeV3.readings g) (R / 8)
+N8Review.SlowCore2529Extension.parent48_cascade_fixes {g : Fin 7 → ℝ} (hp : N8Review.SlowCore2529Extension.Parent48 g) :
+  Fresh.CascadeFixes (N8Review.Parent2529CascadeV3.readings g) (1 / 8)
+'N8Review.TailNewReaderInteraction.incoming_pair_retains_slow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailNewReaderInteraction.slow_return_requires_fresh_slower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailNewReaderInteraction.normalized_returned_outsider_forces_new' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.SlowCore2529Extension.extended_clear_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.SlowCore2529Extension.parent48_cascade_fixes' depends on axioms: [propext, Classical.choice, Quot.sound]

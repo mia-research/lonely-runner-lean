@@ -1,0 +1,45 @@
+'N8Review.Root50XActualSelectorDec4V11.x3_after_A_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.X_clear_except_2_5_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.X2_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.X2_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.X5_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.X5_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.Z_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.Z_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.X2_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.X5_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.Z_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.B_after_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.T_after_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.B_later_than_T_when_X2_X5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.X_actual_step_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V12.B1_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V12.B1_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V12.B4_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V12.B4_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V12.B5_clear_if_not_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V12.B5_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V12.B6_clear_if_not_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V12.B6_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V12.B_phase_of_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BPhaseWindowsDec4V12.B_actual_maximum_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.slow_entry_after_fast_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.retained_through_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.fresh_x_entry_at_T' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.fresh_x_selected_at_T' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.actual_word_fresh_x' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailNativeRecaptureMapDec4JoinV1.actual_word_fresh_x_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,16 @@
+Fresh/ThreePacketPhase.lean:81:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/ThreePacketPhase.lean:81:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/ThreePacketPhase.lean:81:64: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreePacketPhase.lean:99:64: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.ThreePacketPhase.phase_opening' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreePacketPhase.zero_chart' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreePacketPhase.one_chart' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreePacketPhase.three_packet_all' depends on axioms: [propext, choice, Quot.sound]

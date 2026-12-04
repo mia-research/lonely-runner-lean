@@ -1,0 +1,11 @@
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.
+FOLLOW-UP to the Root50 repair. Same contract, D/ZCodeWorkerContract2026_12_04_v1.txt; same scratch directory D/zcode_scratch_codex_2026_12_04; write nothing anywhere else. D = reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02.
+KERNEL RESULTS of your V11 files, run by root with the canonical checker:
+  Root50XActualSelectorDec4V11 — exit 0, standard axioms only. It stays as it is; do not touch it.
+  Root50BPhaseWindowsDec4V11 — exit 1, two errors; its log is D/Root50BPhaseWindowsDec4V11.check_v1.log.
+DIAGNOSTICS, from the kernel:
+  168:8, `rw [h0] at hw` fails. `hw` has type `InWay (g ((fun i => i) ⟨0, ⋯⟩)) (9 / g 2 / 8)`; the index is not syntactically `g 0`, so the rewrite finds no `g 0`. Proposed direction, not checked: `have hw0 : InWay (g 0) (9 / g 2 / 8) := hw`, then rewrite at `hw0`.
+  173:7, in `ratio_phase (d := g 1) (C := 9) (q := g 2) h2pos 1 (by norm_num; exact hband.1) (by norm_num; exact h12lt)`: `norm_num` tries to synthesize `MulRightStrictMono ℝ`, which does not exist here. The statement of `ratio_phase` is in D/Parent2529PhasesV1.lean, lines 18 to 20 (search root ran: `grep -n -A4 'theorem ratio_phase' D/Parent2529PhasesV1.lean`): `{d C q : ℝ} (hq : 0 < q) (z : ℤ) (hl : (8*(z:ℝ)-1)*q < C*d) (hu : C*d < (8*(z:ℝ)+1)*q) : InWay d (C/q/8) ∧ nextOpening d (C/q/8) = ((z:ℝ)+1/8)/d`. So the two side goals at z = 1 are `7*g 2 < 9*g 1` and `9*g 1 < 9*g 2`. Supply them by a route that does not ask for that class; proposed, not checked: `by push_cast; linarith`, or `by convert hband.2 using 1 <;> ring`. The same call shape appears at lines 184, 191, 197, 205, 211 and 217 (search root ran: `grep -n ratio_phase D/Root50BPhaseWindowsDec4V11.lean`); repair all seven the same way.
+Before you finish, read the rest of the V11 file for the same two fault shapes, so that one new version answers all of them.
+DELIVERABLES: D/zcode_scratch_codex_2026_12_04/Root50BPhaseWindowsDec4V12.lean, statements unchanged from V11, every declaration with its own `#print axioms` line, no sorry; and D/zcode_scratch_codex_2026_12_04/Root50RepairDec4V12Record.json with sha256, the changes per diagnostic with line numbers, and what is unverified without a compiler.
+FINAL message: file names, hashes, changes per diagnostic, what is unverified.

@@ -1,0 +1,3 @@
+'Fresh.MixedStepFourLower.mixed_at_upper_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.MixedStepFourLower.mixed_four_lower_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.MixedStepFourLower.mixed_four_lower_family_readings' depends on axioms: [propext, Classical.choice, Quot.sound]

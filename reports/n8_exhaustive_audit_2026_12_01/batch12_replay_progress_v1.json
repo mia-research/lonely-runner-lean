@@ -1,0 +1,169 @@
+{
+  "target": "Fresh.TailWidthCert",
+  "source_import_closure": 688,
+  "maximum_new_modules": 80,
+  "between_module_wall_budget_seconds": 900,
+  "per_module_timeout_seconds": 300,
+  "status": "stopped_at_recorded_boundary",
+  "stop_reason": "first_nonchecked_record",
+  "new_checked_modules": [
+    "Fresh.Nv_OrderSixN",
+    "Fresh.Nv_TwoGroupsN",
+    "Fresh.ThreeBlockMiddlePartitions",
+    "Fresh.ThreeBlockReversePartitions",
+    "Fresh.ThreeGapPacketBand"
+  ],
+  "stages": [
+    {
+      "stage": 1,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.ThreeBlockMiddlePartitions"
+      ],
+      "seconds": 128.574,
+      "stdout": "Fresh.ThreeBlockMiddlePartitions checked 123.679\n",
+      "stderr": "",
+      "closure_checked": 367,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 2,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.ThreeBlockReversePartitions"
+      ],
+      "seconds": 150.176,
+      "stdout": "Fresh.ThreeBlockReversePartitions checked 146.722\n",
+      "stderr": "",
+      "closure_checked": 368,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 3,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.ThreeGapPacketBand"
+      ],
+      "seconds": 39.845,
+      "stdout": "Fresh.ThreeGapPacketBand checked 36.531\n",
+      "stderr": "",
+      "closure_checked": 369,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 4,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.Nv_OrderSixN"
+      ],
+      "seconds": 5.823,
+      "stdout": "Fresh.Nv_OrderSixN checked 3.49\n",
+      "stderr": "",
+      "closure_checked": 370,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 5,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.Nv_TwoGroupsN"
+      ],
+      "seconds": 11.742,
+      "stdout": "Fresh.Nv_TwoGroupsN checked 9.854\n",
+      "stderr": "",
+      "closure_checked": 371,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 6,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [],
+      "seconds": 302.763,
+      "stdout": "Fresh.Nv_OrderSixPropElevenN timeout 300.328\n",
+      "stderr": "",
+      "closure_checked": 371,
+      "closure_size": 688,
+      "nonchecked_records": {
+        "Fresh.Nv_OrderSixPropElevenN": {
+          "status": "timeout",
+          "source_sha256": "e162308a3d44a89853654d41e45a7aee20a4569928186ba9e08657f33a940def",
+          "dependency_output_hashes": {
+            "Fresh.Nv_OrderSixFiveLayerN": "014a498bfc0cbc20281d80bd20e868bc6d3719da089b811bc98e0c01fe1ec445"
+          },
+          "command": [
+            "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+            "Fresh/Nv_OrderSixPropElevenN.lean",
+            "-R",
+            ".",
+            "-o",
+            "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixPropElevenN.olean"
+          ],
+          "seconds": 300.328,
+          "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/fresh_isolated_logs_v3/Fresh.Nv_OrderSixPropElevenN.20261202T032648686098.log"
+        }
+      }
+    }
+  ],
+  "seconds": 638.93,
+  "external_boundary": "Pinned external compiler/package artifacts trusted; every local output rebuilt or hash-validated in isolated build.",
+  "finished_at_utc": "2026-12-02T03:31:49.075553+00:00"
+}

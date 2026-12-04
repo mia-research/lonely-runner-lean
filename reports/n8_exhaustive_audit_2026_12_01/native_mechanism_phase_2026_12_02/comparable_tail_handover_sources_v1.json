@@ -1,0 +1,54 @@
+{
+  "scope": "source manifest for comparable-tail native handover audit v1",
+  "method": "read-only source inspection; no compiler or new population",
+  "sources": [
+    {
+      "path": "reports/n8_retrospective_2026_12_01/recovered_branch/GlobalTailAssembly.lean",
+      "sha256": "31c836b27717aeee927d59d896ae4453df0705355d1486b0b6cc6e35c154ebd9"
+    },
+    {
+      "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/BufferedSectors.lean",
+      "sha256": "ce5f4f0289e6616efdb71d55d4d517339f940ba2f93b667fbb430ee1f519b1c5"
+    },
+    {
+      "path": "docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactFourReduction.lean",
+      "sha256": "bef56b4adad09d135480101abe2bb2239b51487e55d0b21ed8077e1d1e7e4c09"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/NativeComparablePair.lean",
+      "sha256": "bd9164d801849be9754fa08a63121e45aedac913bd33ebfd101310d1aad1fcdb"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/NativeComparableFastPair.lean",
+      "sha256": "129ce2527270971f6418618281ee1bbcb108689e4ffa472d8db13b9cf1d24e61"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/NativeComparableFastTriple.lean",
+      "sha256": "5d8c5e40d7c58abbdea333b925ccdcb4238cee356a792be76a8cad96e669d0f8"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/NativeComparableFourthTail.lean",
+      "sha256": "1a1009c5f3972b0cda9c217f6d184f8b02bf1361a8adef8e1928b5fd6935a3da"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/NativeOneReaderDeformation.lean",
+      "sha256": "d4a2fe528a093eba0976937b5065bbaff94d9b0b4fa17d0c6901ff82a5d83a0c"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/NativeFixedPrefixTransport.lean",
+      "sha256": "421cdb4b7bb1e60c8336861b23e782598b8be722c0a413a1821e5d5c1517176f"
+    },
+    {
+      "path": "LonelyRunnerFresh/Fresh/RatioDecisions.lean",
+      "sha256": "e1eba2243d82afe322e2abad0dacbec453f1ef9c30689e09468b62ad0c6733e2"
+    },
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/9f8bb3c17b8edfd4e9eecd9a947797232c6e32b5.lean",
+      "sha256": "07106219f917d336c1f7f70aba0e3d4220d4ed147759bfa248c1fb4e6e4906c3"
+    },
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/f5fc7e37e516d129145ff3cde88904923ba77055.lean",
+      "sha256": "5dbc1a3c644dac90de92b23df2a981dda3733a2f33760eccaa1cfd994a200e4b"
+    }
+  ]
+}

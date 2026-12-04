@@ -1,0 +1,32 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1PhysicalAdapterV1.lean:35:76: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1PhysicalAdapterV1.lean:37:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  g i * (R / 8)
+in the target expression
+  1 / 8 ≤ distInt (d * (R / (8 * m)))
+
+v : Fin 8 → ℝ
+hv : IsArrangement v
+k : Fin 8
+m : ℝ
+hm : IsDmin v k m
+g : Fin 7 → ℝ
+hg : H1Hull.Hull g
+himage : Finset.image g Finset.univ = Finset.image (fun d => d / m) (disparitySet v k)
+hmpos : 0 < m
+R : ℝ
+hRlo : 1 ≤ R
+hRhi : R ≤ 7
+hclear : ∀ (i : Fin 7), 1 / 8 ≤ distInt (g i * (R / 8))
+hRpos : 0 < R
+htime : 0 < R / (8 * m)
+d : ℝ
+hd : d ∈ disparitySet v k
+hmem : d / m ∈ Finset.image g Finset.univ
+i : Fin 7
+hgi : g i = d / m
+hscale : d * (R / (8 * m)) = g i * (R / 8)
+⊢ 1 / 8 ≤ distInt (d * (R / (8 * m)))
+'N8Review.H1PhysicalAdapter.physical_isolation_and_cascadeFixes_of_hull' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

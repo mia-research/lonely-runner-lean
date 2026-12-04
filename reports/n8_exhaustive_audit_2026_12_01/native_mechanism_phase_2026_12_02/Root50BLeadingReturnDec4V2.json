@@ -1,0 +1,282 @@
+{
+  "title": "Parent 50 B maximum with history-refined X and late-x5 return regions",
+  "rules": [
+    1,
+    6,
+    7,
+    8,
+    13,
+    15,
+    18,
+    22
+  ],
+  "claim_status": "Exact symbolic derivation on the existing closed parent, with an uncompiled report-only X-selector source draft; the paid retention/fresh-entry tool is previously accepted. No actual start-to-A visitation claim.",
+  "scope": {
+    "parent_ordinal_zero_based": 50,
+    "parent_tuple": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      25
+    ],
+    "saved_open_residual_cells": 8,
+    "new_arrangements_or_cascades": false
+  },
+  "normalization": "R=8t. Opening expressions below are scaled R values; physical cascade time equals R/8. At any state InWay is tested using d*(R/8), so its integer-window condition is (8n-1)<dR<(8n+1).",
+  "B_at_R_9_over_g2": {
+    "active_phase_guards": [
+      {
+        "reader": "x1",
+        "guard": "7*g2 < 9*g1 < 9*g2",
+        "opening": "O1=9/g1"
+      },
+      {
+        "reader": "x4",
+        "guard": "15*g2 < 9*g4 < 17*g2",
+        "opening": "17/g4"
+      },
+      {
+        "reader": "x5",
+        "guard": "15*g2 < 9*g5 < 17*g2",
+        "opening": "O5early=17/g5"
+      },
+      {
+        "reader": "x5",
+        "guard": "23*g2 < 9*g5 < 25*g2",
+        "opening": "O5late=25/g5"
+      },
+      {
+        "reader": "x6",
+        "guard": "55*g2 < 9*g6 < 57*g2",
+        "opening": "57/g6"
+      },
+      {
+        "reader": "x6",
+        "guard": "63*g2 < 9*g6 < 65*g2",
+        "opening": "65/g6"
+      },
+      {
+        "reader": "x6",
+        "guard": "71*g2 < 9*g6 < 73*g2",
+        "opening": "73/g6"
+      }
+    ],
+    "leading_maximum": "If B1 (x1 active) or B5late (late x5 active), actual B maximum is among O1 and O5late only: O1>=3, O5late>=25/8>3, while 17/g4<=17/6<3, 17/g5<=17/7<3, 57/g6<=57/25<3, 65/g6<=65/25<3, 73/g6<=73/25<3. If both leading candidates are active, O1>O5late iff 9*g5>25*g1; O5late>O1 iff 9*g5<25*g1; equality 9*g5=25*g1 is the exact tied-setter face. All active guards remain required; the argument does not promote a clear reader to candidate.",
+    "when_neither_leading_guard": "If neither x1 nor x5late is active, the actual B maximum is among the remaining active x4, x5early, x6 candidates, or B is fixed if all readers are clear."
+  },
+  "x1_return_C_R_9_over_g1": {
+    "trigger": "The actual B selector returns O1=9/g1 under B1 and either x1 alone is the leading active reader or it ties/wins against active x5late (9*g5>=25*g1).",
+    "clear_readers": "x0 is clear since 9/g1\u2208[3,9/2]\u2282[1,7]; x1 has scaled ratio 9 and is clear; x2 has ratio 9*g2/g1 with 9<9*g2/g1<81/7<15 from B1, so x2 is clear.",
+    "remaining_exact_phase_bands": [
+      {
+        "reader": "x3",
+        "guard": "15*g1 < 9*g3 < 17*g1",
+        "opening": "17/g3"
+      },
+      {
+        "reader": "x4",
+        "guard": "23*g1 < 9*g4 < 25*g1",
+        "opening": "25/g4"
+      },
+      {
+        "reader": "x4",
+        "guard": "31*g1 < 9*g4 < 33*g1",
+        "opening": "33/g4"
+      },
+      {
+        "reader": "x5",
+        "guard": "23*g1 < 9*g5 < 25*g1",
+        "opening": "25/g5"
+      },
+      {
+        "reader": "x5",
+        "guard": "31*g1 < 9*g5 < 33*g1",
+        "opening": "33/g5"
+      },
+      {
+        "reader": "x6",
+        "guard": "79*g1 < 9*g6 < 81*g1",
+        "opening": "81/g6"
+      },
+      {
+        "reader": "x6",
+        "guard": "87*g1 < 9*g6 < 89*g1",
+        "opening": "89/g6"
+      },
+      {
+        "reader": "x6",
+        "guard": "95*g1 < 9*g6 < 97*g1",
+        "opening": "97/g6"
+      },
+      {
+        "reader": "x6",
+        "guard": "103*g1 < 9*g6 < 105*g1",
+        "opening": "105/g6"
+      },
+      {
+        "reader": "x6",
+        "guard": "111*g1 < 9*g6 < 113*g1",
+        "opening": "113/g6"
+      }
+    ],
+    "remaining": "The actual next maximum among these ten possible opening bands and its tie faces have not been ordered. Same/different paid mechanism and clearance remain NOT UNDERSTOOD."
+  },
+  "late_x5_return_D_R_25_over_g5": {
+    "trigger": "The actual B selector returns O5late=25/g5 when B5late is active and it strictly exceeds O1 or x1 is clear.",
+    "clear_readers": "x0 ratio 25/g5 lies in [25/8,25/7]\u2282[1,7]; x2 ratio 25*g2/g5 lies in [75/8,100/7]\u2282[9,15]; x5 own ratio is exactly 25 and is clear.",
+    "remaining_exact_phase_bands": [
+      {
+        "reader": "x1",
+        "guard": "7*g5 < 25*g1 < 9*g5",
+        "opening": "9/g1"
+      },
+      {
+        "reader": "x3",
+        "guard": "15*g5 < 25*g3 < 17*g5",
+        "opening": "17/g3"
+      },
+      {
+        "reader": "x4",
+        "guard": "23*g5 < 25*g4 < 25*g5",
+        "opening": "25/g4"
+      },
+      {
+        "reader": "x6",
+        "guard": "79*g5 < 25*g6 < 81*g5",
+        "opening": "81/g6"
+      },
+      {
+        "reader": "x6",
+        "guard": "87*g5 < 25*g6 < 89*g5",
+        "opening": "89/g6"
+      }
+    ],
+    "remaining": "The next actual maximum and downstream return/clearance remain NOT UNDERSTOOD; this branch is retained separately from the x1 return."
+  },
+  "paid_mechanism_fit": "Parent50 open residual cells have g2>3 and g4>6, so the whole Root2Domain proof (g2<=3) and Root1/SlowCore domains (g4<=6) do not cover these open interiors. Some closed parent faces may separately satisfy one of those boxes if all other bounds hold; no boundary face is inferred from an open-cell statement. No paid endpoint theorem applies merely because B leads to an x1 or x5 return. Accepted retention_under_max and fresh_entry_strip from ClaudeTailFreshYRecaptureDec4CoreV2 are used only under their explicit speed-ratio and actual-step premises; their scope is these conditional B\u2192C or B\u2192D branch analyses, not parent closure.",
+  "input_hashes": {
+    "root_parents": "23cc06640db3726e1d96bfffe760596997cb196f986a7ac491eba72a973b9040",
+    "parent_status": "b8859f68d5e9c839b3469935e893ba9b6f8135ec81b326b0b69daee95d47ce88",
+    "saved_residual_cells": "6a50f9fa1251629cfd8d60fb9e5fa543a15925ff56bdd470aa7e7de2a356def5",
+    "B_phase_family_draft": "962a7d91b0d37491a3d6396374dedf558c39c9d44fcd573317086035cbab639c",
+    "B_selector_draft": "b42b913ce64a6295eaf869c01f8960ac0f26f74e21ceb735e838bdb2710dee9c",
+    "X_selector_draft": "45904bc06a39c89ef45565f36ceff0aa3cb7762328510c22c986d7484e1aa245",
+    "root2_domain": "8f62635ade13a1f18a2fc5aba994acdab8079c823bc50214eada11a8fff0e2e4",
+    "root2_X_selector": "4e6a7b541eed9ad1c8a1fff69fb8dfe448d9591399f7629c82d9ef91245f2ef2",
+    "root50_exact_row_and_phase_checkpoint": "ffe014270f13a880fb11d67974aae56af6c56ee4a1b6d6710eb54f531bebeff6",
+    "rules": "62cd5b6cf837ea422f9eb9fd68f4a4b44ba8577340d70b81e4a2d3c77af62c27",
+    "X_selector_successor_draft": "6421d16ea495b4f14beed0efbced6e56f0945c46d57dcec48b9504b95f2f20db",
+    "paid_retention_fresh_entry_source": "e199f49353841004a30ac733213d672765ffa40af9d651628a0a56988a270c07",
+    "paid_retention_fresh_entry_acceptance": "993f298d3c21448db4da2b6be5e0e5120b792d144c7dc00f75c05cdf550e42e4"
+  },
+  "stable_read_hashes_after": {
+    "root_parents": "23cc06640db3726e1d96bfffe760596997cb196f986a7ac491eba72a973b9040",
+    "parent_status": "b8859f68d5e9c839b3469935e893ba9b6f8135ec81b326b0b69daee95d47ce88",
+    "saved_residual_cells": "6a50f9fa1251629cfd8d60fb9e5fa543a15925ff56bdd470aa7e7de2a356def5",
+    "B_phase_family_draft": "962a7d91b0d37491a3d6396374dedf558c39c9d44fcd573317086035cbab639c",
+    "B_selector_draft": "b42b913ce64a6295eaf869c01f8960ac0f26f74e21ceb735e838bdb2710dee9c",
+    "X_selector_draft": "45904bc06a39c89ef45565f36ceff0aa3cb7762328510c22c986d7484e1aa245",
+    "root2_domain": "8f62635ade13a1f18a2fc5aba994acdab8079c823bc50214eada11a8fff0e2e4",
+    "root2_X_selector": "4e6a7b541eed9ad1c8a1fff69fb8dfe448d9591399f7629c82d9ef91245f2ef2",
+    "root50_exact_row_and_phase_checkpoint": "ffe014270f13a880fb11d67974aae56af6c56ee4a1b6d6710eb54f531bebeff6",
+    "rules": "62cd5b6cf837ea422f9eb9fd68f4a4b44ba8577340d70b81e4a2d3c77af62c27",
+    "X_selector_successor_draft": "6421d16ea495b4f14beed0efbced6e56f0945c46d57dcec48b9504b95f2f20db",
+    "paid_retention_fresh_entry_source": "e199f49353841004a30ac733213d672765ffa40af9d651628a0a56988a270c07",
+    "paid_retention_fresh_entry_acceptance": "993f298d3c21448db4da2b6be5e0e5120b792d144c7dc00f75c05cdf550e42e4"
+  },
+  "provisional": "The refined phase intervals and history filters are exact symbolic necessary conditions on the saved closed parent. They are not coverage, mechanism-closure, isolation-failure, population, or global termination claims. Open active bands exclude their endpoints; equality/clear faces remain included on the clear side. No new data, points, or cascade were generated.",
+  "history_refinement": {
+    "normalization": "R=8t throughout. Phase variables are q_i=R*g_i; InWay is the strict open condition 8n-1<q_i<8n+1. Every named opening R has physical time R/8.",
+    "actual_A_to_X_x2_x5_order": {
+      "guard": "Root50Domain and A\u2192X guard 7*g4<9*g3; X2AtX=(7*g3<9*g2<9*g3); X5AtX=(15*g3<9*g5<17*g3).",
+      "derivation": "A guard and g4\u22656 imply g3>14/3. X5AtX gives 9*g5>15*g3>70; parent g2\u22644 gives 17*g2\u226468. Hence 17*g2<9*g5 and, by positive cross-multiplication, scaled opening 17/g5 is strictly earlier than 9/g2. Thus if x2 and x5 are both active at actual X, x2/B opening is later and wins; equality and T-wins are impossible on this history.",
+      "actual_X_outcomes": "Among the paid X candidates, actual X is fixed, selects x2 to B=9/g2/8, selects x5 to T=17/g5/8 only with x2 clear, or selects top Z=49/g6/8 only with x2 and x5 clear. The X10 theorem draft is uncompiled; no A reachability/start visitation claim."
+    },
+    "x1_return_C": {
+      "trigger": "Actual B chooses O1=9/g1 under B1: 7*g2<9*g1<9*g2; when late-x5 is also active, O1 wins/ties iff 9*g5\u226525*g1.",
+      "derived_parent_face": "7*g2<9*g1 and g2\u22653 imply g1>7/3.",
+      "phase_variable": "q_i=9*g_i/g1 at C=9/g1.",
+      "exact_ranges_and_only_active_bands": [
+        {
+          "reader": "x3",
+          "closed_range": "12\u2264q3\u2264135/7",
+          "only_open_active_band": "15<q3<17",
+          "opening": "17/g3"
+        },
+        {
+          "reader": "x4",
+          "closed_range": "18\u2264q4<27",
+          "only_open_active_band": "23<q4<25",
+          "opening": "25/g4"
+        },
+        {
+          "reader": "x5",
+          "closed_range": "21\u2264q5\u2264216/7",
+          "only_open_active_band": "23<q5<25",
+          "opening": "25/g5"
+        },
+        {
+          "reader": "x6",
+          "closed_range": "75\u2264q6\u2264702/7",
+          "only_open_active_bands": [
+            "79<q6<81",
+            "87<q6<89",
+            "95<q6<97"
+          ],
+          "openings": [
+            "81/g6",
+            "89/g6",
+            "97/g6"
+          ]
+        }
+      ],
+      "paid_history_implications": [
+        "At B, x3 is clear because 9\u22649*g3/g2\u226415, and g3<3*g1. If x3 is active at C, it is a fresh entry; accepted fresh_entry_strip with selected x1 travel yields 9<9*g3/g2\u226415 (tightens the lower face; the upper bound is already from Parent).",
+        "g4<3*g1. If x4 were active at B, accepted retained_under_max makes it clear at C. Thus x4 active at C must be fresh; its phase n=3 gives 17<9*g4/g2\u226423, together with x4 clear at B. Intersecting the parent q4(B)\u2208[27/2,21] and its sole B active band (15,17) leaves the necessary fresh/clear region q4(B)\u2208(17,21]; this is a necessary filter, not a selector closure.",
+        "If g5<3*g1, the same retained/fresh-entry reasoning applies to x5 at C. If g5\u22653*g1, the paid retention hypothesis fails and no x5 transport follows. At the O1/x5late tie, g5=25*g1/9<3*g1, so x5 is retained clear at C.",
+        "No comparable uniform 3:1 retention bound holds for x6."
+      ],
+      "remaining": "The actual C maximum among the remaining active x3/x4/x5/x6 candidates, its tie faces, and the branches without the conditional x5 retention guard are NOT UNDERSTOOD."
+    },
+    "late_x5_return_D": {
+      "trigger": "Actual B chooses O5late=25/g5 under 23*g2<9*g5<25*g2; it wins/ties against active x1 iff 9*g5\u226425*g1.",
+      "clear_at_D": "x0, x2, and own x5 are clear. For any x1 active at B, g1<3*g5 and accepted retained_under_max makes x1 clear at D. If x1 is active at D, it was clear at B and is fresh; accepted fresh_entry_strip with x1<3*g5 gives 1<9*g1/g2\u22647.",
+      "exact_phase_bands_and_history_filters": [
+        {
+          "reader": "x1",
+          "D_band": "7<25*g1/g5<9",
+          "opening": "9/g1",
+          "history_filter_if_active": "1<9*g1/g2\u22647"
+        },
+        {
+          "reader": "x3",
+          "D_band": "15<25*g3/g5<17",
+          "opening": "17/g3",
+          "history_filter_if_active": "9<9*g3/g2\u226415; x3 was clear at B and g3<3*g5"
+        },
+        {
+          "reader": "x4",
+          "D_band": "23<25*g4/g5<25",
+          "opening": "25/g4",
+          "history_filter_if_active": "17<9*g4/g2\u226423 and x4 clear at B; an x4 active at B is retained clear at D because g4<3*g5"
+        },
+        {
+          "reader": "x6",
+          "D_bands": [
+            "79<25*g6/g5<81",
+            "87<25*g6/g5<89"
+          ],
+          "openings": [
+            "81/g6",
+            "89/g6"
+          ],
+          "history_filter": "No general retention/fresh-entry filter established."
+        }
+      ],
+      "remaining": "The actual D maximum and its tie faces remain NOT UNDERSTOOD, including x6 activity and the interaction of x1/x3/x4 fresh candidates."
+    }
+  },
+  "version": "V2: exact history refinement; successor source is uncompiled"
+}

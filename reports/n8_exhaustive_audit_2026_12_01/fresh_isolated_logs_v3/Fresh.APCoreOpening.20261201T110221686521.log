@@ -1,0 +1,2 @@
+'Fresh.APCoreOpening.ap_core_clump_opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.APCoreOpening.apCoreOpening_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]

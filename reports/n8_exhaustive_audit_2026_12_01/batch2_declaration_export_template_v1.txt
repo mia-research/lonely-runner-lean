@@ -1,0 +1,31 @@
+import Lean
+import Lean.Util.CollectAxioms
+IMPORTS
+
+open Lean Elab Command
+set_option maxHeartbeats 0
+
+run_cmd do
+  let env ← getEnv
+  for (name, info) in env.constants.toList do
+    if let some idx := env.getModuleIdxFor? name then
+      let modName := env.header.moduleNames[idx.toNat]!
+      if modName.toString.startsWith "Fresh." then
+        let kind := match info with
+          | .axiomInfo _ => "axiom"
+          | .defnInfo _ => "def"
+          | .thmInfo _ => "theorem"
+          | .opaqueInfo _ => "opaque"
+          | .quotInfo _ => "quot"
+          | .inductInfo _ => "inductive"
+          | .ctorInfo _ => "constructor"
+          | .recInfo _ => "recursor"
+        let deps := info.getUsedConstantsAsSet.toList.map Name.toString
+        let row := Json.mkObj [("name", toJson name.toString), ("module", toJson modName.toString), ("kind", toJson kind), ("direct_constants", toJson deps)]
+        liftIO <| IO.println ("AUDIT_DECL " ++ row.compress)
+  for name in #[`Fresh.LandingCert.landing_cert, `Fresh.LandingCert.landing_cert_alive, `Fresh.Localisation.localisation, `Fresh.Cert.G000S3.inst_arr, `Fresh.Cert.G000S4.inst_arr, `Fresh.CertRR.R28993.inst_arr, `Fresh.CertRS.R29062.inst_arr] do
+    let info ← getConstInfo name
+    let fmt ← liftTermElabM <| PrettyPrinter.ppExpr info.type
+    let axs ← collectAxioms name
+    let row := Json.mkObj [("name", toJson name.toString), ("type", toJson fmt.pretty), ("axioms", toJson (axs.toList.map Name.toString))]
+    liftIO <| IO.println ("AUDIT_TARGET " ++ row.compress)

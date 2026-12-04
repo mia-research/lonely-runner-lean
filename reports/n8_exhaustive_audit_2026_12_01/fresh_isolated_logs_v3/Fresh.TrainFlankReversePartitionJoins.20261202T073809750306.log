@@ -1,0 +1,7 @@
+'Fresh.TrainFlankReversePartitionJoins.reverse_into_reverse_partitions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Fresh.ThreeBlockPartitions.partitions_all_subjects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.ThreeBlockReversePartitions.reverse_partitions_all_subjects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

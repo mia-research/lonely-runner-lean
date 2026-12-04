@@ -1,0 +1,6 @@
+'_private.TailKFreshReaderRollingDec3V5.0.N8Review.TailKFreshReaderRollingDec3V5.actual_max_opening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailKFreshReaderRollingDec3V5.fresh_pair_actual_K_resolution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

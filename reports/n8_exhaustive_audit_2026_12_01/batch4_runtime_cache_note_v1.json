@@ -1,0 +1,8 @@
+{
+  "cache_path": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/__pycache__/frontier_seam_cover_v1.cpython-314.pyc",
+  "present_in_baseline": false,
+  "seconds_before_case_receipt": 0.00225067138671875,
+  "removed_own_new_runtime_cache": true,
+  "future_reproduction_command": "python3 -B reports/n8_exhaustive_audit_2026_12_01/batch4_frontier_stored_case_replay_v1.py",
+  "note": "Existing nested path-helper cache was older and left untouched. No source or proof artifact removed."
+}

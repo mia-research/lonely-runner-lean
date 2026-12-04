@@ -1,0 +1,7 @@
+Fresh/FullThreeFiveArrangement.lean:80:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Fresh.FullThreeFiveArrangement.low_small' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.FullThreeFiveArrangement.high_small' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.FullThreeFiveArrangement.three_five_all' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.FullThreeFiveArrangement.fullThreeFiveArrangement_isolation' depends on axioms: [propext, choice, Quot.sound]

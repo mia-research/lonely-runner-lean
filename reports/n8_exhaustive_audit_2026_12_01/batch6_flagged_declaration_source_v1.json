@@ -1,0 +1,212 @@
+{
+  "scope": "Seven frozen lexical markers resolved to source bodies; no compiler invoked",
+  "markers": [
+    {
+      "module": "Fresh.TailSlowWidth",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailSlowWidth.lean",
+      "sha256": "d59f835fe182b58d401ad825fe72c30ffdfa8bb7d57010072aecdedd9ab470b5",
+      "flag": "native_decide",
+      "flag_line": 10,
+      "declaration_line": 8,
+      "excerpt": "theorem smallSlowWidthCheck :\n    (List.range' 1 26).all (checkFirstWith (cappedWidthCover 17 25)) = true := by\n  native_decide\n\n/-- [PROVISIONAL: covering] Slow cap 17 suffices for every fastest rate\nat or above 50, with no upper bound on that rate. -/",
+      "status": "source_body_inspected_not_new_Lean_replay"
+    },
+    {
+      "module": "Fresh.TailSlowWidth",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailSlowWidth.lean",
+      "sha256": "d59f835fe182b58d401ad825fe72c30ffdfa8bb7d57010072aecdedd9ab470b5",
+      "flag": "native_decide",
+      "flag_line": 23,
+      "declaration_line": 21,
+      "excerpt": "theorem slowCap51WidthCheck :\n    (List.range' 1 26).all (checkFirstWith (cappedWidthCover 51 64)) = true := by\n  native_decide\n\n/-- [PROVISIONAL: covering] With the second-fastest reading capped at 51, the last reading can be\nabsorbed at every rate at or above 128. -/",
+      "status": "source_body_inspected_not_new_Lean_replay"
+    },
+    {
+      "module": "Fresh.TailStrip49Checked",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Checked.lean",
+      "sha256": "35c7731b3e366c442568150f1947a4a2b1691ae28100535a55757c044ab2cb04",
+      "flag": "native_decide",
+      "flag_line": 9,
+      "declaration_line": 8,
+      "excerpt": "theorem stripCheck : (List.range' 1 26).all checkFirst = true := by\n  native_decide\n\n/-- [PROVISIONAL: covering] Every normalized tuple whose maximum reading\nlies in the closed strip [49,51] has a common clear point in the first two\ncascade windows. The finite computation checks slow cells and their\nopen rejection intervals for the full real fastest-rate strip. -/",
+      "status": "source_body_inspected_not_new_Lean_replay"
+    },
+    {
+      "module": "Fresh.TailTwoFast",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailTwoFast.lean",
+      "sha256": "d14426daef81e4a5c75d09e0b54fddb79478faaad8167cbb227eaa6ddc81a0f9",
+      "flag": "native_decide",
+      "flag_line": 40,
+      "declaration_line": 38,
+      "excerpt": "theorem twoFastWidthCheck :\n    (List.range' 1 26).all (checkFirstWith twoFastWidthCover) = true := by\n  native_decide\n\n/-- [PROVISIONAL: covering] If the fifth reading is at most 17, both\nleading readings can be arbitrarily large once the smaller reaches 40. -/",
+      "status": "source_body_inspected_not_new_Lean_replay"
+    },
+    {
+      "module": "Fresh.TailTwoFast",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailTwoFast.lean",
+      "sha256": "d14426daef81e4a5c75d09e0b54fddb79478faaad8167cbb227eaa6ddc81a0f9",
+      "flag": "native_decide",
+      "flag_line": 66,
+      "declaration_line": 64,
+      "excerpt": "theorem threeFastWidthCheck :\n    (List.range' 1 26).all (checkFirstWith (paddedWidthCover 2 6)) = true := by\n  native_decide\n\n/-- Four capped slow readings retain a cell of scaled width at least `1/6`.\nThe three leading rates enter only through their joint gap bound. -/",
+      "status": "source_body_inspected_not_new_Lean_replay"
+    },
+    {
+      "module": "LonelyRunner.LRC.Theorem121_Main",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunner/LRC/Theorem121_Main.lean",
+      "sha256": "3586b78604595a93b71bec761fa1c8f1a5a70bad8a55d147c19e1825bf0cd7bd",
+      "flag": "sorry",
+      "flag_line": 346,
+      "declaration_line": 337,
+      "excerpt": "theorem theorem121_LRC_real (n : \u2115) (hn : 3 \u2264 n)\n    (speeds : Fin (n - 1) \u2192 \u211d)\n    (hpos : \u2200 i, 0 < speeds i)\n    (hdist : Function.Injective speeds) :\n    \u2203 t : \u211d, \u2200 i, circDist (speeds i * t) \u2265 (1 : \u211d) / n := by\n  -- BLOCKER: The reduction from real to integer speeds (\u00a72.2) is standard but lengthy.\n  -- Key steps: rational approximation + continuity + strict witness.\n  -- MATHLIB_SEARCH: `Rat.dense_iUnion`, `ContinuousAt.tendsto`, `Filter.Tendsto`\n  -- STATUS: sorry\n  sorry",
+      "status": "source_body_inspected_not_new_Lean_replay"
+    },
+    {
+      "module": "LonelyRunner.LRC.Theorem52_Weyl",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunner/LRC/Theorem52_Weyl.lean",
+      "sha256": "ac4cd5f030cd3202467c6b7e90584a1b7226fa5fd82c5157fc2cfb7835e14e21",
+      "flag": "sorry",
+      "flag_line": 1428,
+      "declaration_line": 1411,
+      "excerpt": "theorem joint_fine_cell_exists\n    {kG kA : \u2115}\n    (G_speeds : Fin kG \u2192 \u2115) (A_speeds : Fin kA \u2192 \u2115)\n    (n L_G L_A p : \u2115)\n    (hn : 3 \u2264 n)\n    (hLG : L_G = lcmSpeeds G_speeds) (hLG_pos : 0 < L_G)\n    (hLA : L_A = lcmSpeeds A_speeds) (hLA_pos : 0 < L_A)\n    (hcop : Nat.Coprime p L_G) (hp : 1 < p)\n    (hposG : \u2200 j, 0 < G_speeds j) (hposA : \u2200 k, 0 < A_speeds k)\n    (hG_idx : (goodCellIdx G_speeds n L_G).Nonempty)\n    (hA_idx : (goodCellIdx A_speeds n L_A).Nonempty) :\n    \u2203 m'' < n * L_G * L_A * p,\n      isJointGoodFineCell G_speeds A_speeds n L_G L_A p m'' := by\n  -- Easy case: p \u2265 n \u00b7 L_G.  Otherwise, the gap remains.\n  by_cases hp_big : n * L_G \u2264 p\n  \u00b7 exact joint_fine_cell_exists_easy G_speeds A_speeds n L_G L_A p hn\n      hLG_pos hLA_pos hp hp_big hG_idx hA_idx\n  \u00b7 sorry\n\n/-- **Periodicity (integer translates).** Direct proof via `circDist` invariance under\n    addition of integers: for natural `v_j` and integer `m`, `v_j \u00b7 (t + m) = v_j\u00b7t + v_j\u00b7m`\n    and `circDist(x + integer) = circDist x`. -/",
+      "status": "source_body_inspected_not_new_Lean_replay"
+    }
+  ],
+  "existing_false_fine_cell_example": {
+    "scope": "Existing source counterexample only, no new arrangement population",
+    "G_speeds": [
+      3
+    ],
+    "A_speeds": [
+      1,
+      5
+    ],
+    "n": 3,
+    "L_G": 3,
+    "L_A": 5,
+    "p": 2,
+    "good_G": [
+      1,
+      4,
+      7
+    ],
+    "good_A": [
+      7
+    ],
+    "all_90_indices_checked": true,
+    "joint_good_indices": [],
+    "actual_witness_t": "5/6",
+    "fract_pt": "2/3",
+    "G_distances": [
+      "1/2"
+    ],
+    "A_distances": [
+      "1/3",
+      "1/3"
+    ],
+    "feature": "Nonempty component good-cell banks have disjoint required refined-index intervals in hard case p<n*LG.",
+    "forcing": "G fine indices [10,20),[40,50),[70,80); A fine indices [21,24),[66,69); disjoint. Actual clearance exists at boundary t=5/6.",
+    "mechanism": "Failure of strict sufficient fine-cell alignment, not failure of joint isolation/clearance.",
+    "boundary": "Exact Python integer/Fraction transcription, not a Lean refutation or proof of downstream theorem falsity."
+  },
+  "source_call_edges": [
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunner/LRC/Theorem52_Weyl.lean",
+      "sha256": "ac4cd5f030cd3202467c6b7e90584a1b7226fa5fd82c5157fc2cfb7835e14e21",
+      "caller": "theorem52_nonempty_structured",
+      "callee": "joint_fine_cell_exists",
+      "body_call_hits": [
+        {
+          "line": 1563,
+          "text": "  have h_exists := joint_fine_cell_exists G_speeds A_speeds n L_G L_A p hn",
+          "context": "  have hA_idx := goodCellIdx_nonempty_of_volume_pos_in_unit\n    A_speeds n L_A hn hLA hLA_pos hposA hA_unit_pos\n  have h_exists := joint_fine_cell_exists G_speeds A_speeds n L_G L_A p hn\n    hLG hLG_pos hLA hLA_pos hcop hp hposG hposA hG_idx hA_idx\n  exact theorem52_structured_of_joint_exists G_speeds A_speeds n L_G L_A p hn\n    hLG hLG_pos hLA hLA_pos hp hposG hposA h_exists"
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunner/LRC/Theorem52_Weyl.lean",
+      "sha256": "ac4cd5f030cd3202467c6b7e90584a1b7226fa5fd82c5157fc2cfb7835e14e21",
+      "caller": "theorem52_nonempty_ModDI",
+      "callee": "theorem52_nonempty_structured",
+      "body_call_hits": [
+        {
+          "line": 1597,
+          "text": "  exact theorem52_nonempty_structured",
+          "context": "    | last => simpa [Fin.snoc] using hq_pos\n    | cast k => simpa [Fin.snoc] using hpos_w k\n  exact theorem52_nonempty_structured\n    G_speeds (Fin.snoc w q) n L_G L_A p hn hLG hLG_pos hLA_def hLA_pos\n    hcop hp hposG hposA hG_unit_pos hA_unit_pos\n"
+        },
+        {
+          "line": 1605,
+          "text": "    = goodSet q n`. The structured proof goes through `theorem52_nonempty_structured`",
+          "context": "\n    Drop-in replacement for `theorem52_nonempty_correct` when `A = setA_DI q n\n    = goodSet q n`. The structured proof goes through `theorem52_nonempty_structured`\n    with `A_speeds = ![q]`. -/"
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunner/LRC/Theorem52_Weyl.lean",
+      "sha256": "ac4cd5f030cd3202467c6b7e90584a1b7226fa5fd82c5157fc2cfb7835e14e21",
+      "caller": "theorem52_nonempty_DI",
+      "callee": "theorem52_nonempty_structured",
+      "body_call_hits": [
+        {
+          "line": 1641,
+          "text": "  obtain \u27e8t\u2080, ht\u2080_G, ht\u2080_A\u27e9 := theorem52_nonempty_structured",
+          "context": "      (jointGoodSet A_speeds n \u2229 Set.Ico (0 : \u211d) 1) := by\n    rw [hA_eq]; exact hA_unit_pos\n  obtain \u27e8t\u2080, ht\u2080_G, ht\u2080_A\u27e9 := theorem52_nonempty_structured\n    G_speeds A_speeds n L_G q p hn hLG hLG_pos hLA_def hq_pos\n    hcop hp hposG hposA hG_unit_pos hA_unit_pos'\n  rw [hA_eq] at ht\u2080_A"
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunner/LRC/Theorem101_DI.lean",
+      "sha256": "8c8cd265122c566955850274f584d9319642a9351acaf19e7f49d62c66060e4f",
+      "caller": "theorem101_DI",
+      "callee": "theorem52_nonempty_DI",
+      "body_call_hits": [
+        {
+          "line": 277,
+          "text": "    theorem52_nonempty_DI slowSpeeds n (lcmSpeeds slowSpeeds) q p",
+          "context": "  -- combinatorial gap, replaces the unbounded equidistribution gap).\n  obtain \u27e8t\u2080, ht\u2080_G, ht\u2080_frac\u27e9 :=\n    theorem52_nonempty_DI slowSpeeds n (lcmSpeeds slowSpeeds) q p\n      hn rfl hL_G_pos hq_pos hcop' hp.one_lt hpos\n      hGs_unit_pos hA_unit_pos\n  -- Step 5: Assemble the witness t\u2080."
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunner/LRC/Theorem111_ModDI.lean",
+      "sha256": "7c003c745ae6b41a30f16e84fe84634b01b4736e678f72a871adaf47dbc53590",
+      "caller": "theorem111_ModDI",
+      "callee": "theorem52_nonempty_ModDI",
+      "body_call_hits": [
+        {
+          "line": 434,
+          "text": "    theorem52_nonempty_ModDI hindSpeeds w q n (lcmSpeeds hindSpeeds)",
+          "context": "  -- \u2500\u2500 Step 5: Apply Theorem 5.2 (structured Option A form) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  obtain \u27e8t\u2080, ht\u2080_G, ht\u2080_A_raw\u27e9 :=\n    theorem52_nonempty_ModDI hindSpeeds w q n (lcmSpeeds hindSpeeds)\n      (lcmSpeeds (Fin.snoc w q)) p hn rfl hL_G_pos rfl hL_A_pos hcop hp.one_lt\n      hpos_hind hpos_w hq_pos hGind_unit_pos hA_unit_pos\n  -- Convert from jointGoodSet (Fin.snoc w q) n to setA_ModDI w q n form."
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunner/LRC/Theorem121_Main.lean",
+      "sha256": "3586b78604595a93b71bec761fa1c8f1a5a70bad8a55d147c19e1825bf0cd7bd",
+      "caller": "theorem121_LRC",
+      "callee": "theorem101_DI",
+      "body_call_hits": [
+        {
+          "line": 151,
+          "text": "        theorem101_DI n hn slowSpeeds V hpos_slow hmono_slow",
+          "context": "      have hV_hi' : V \u2264 (n - 1) * slowSpeeds \u27e8n - 3, by omega\u27e9 := hV_hard_hi\n      obtain \u27e8t\u2080, ht\u2080_slow, ht\u2080_V\u27e9 :=\n        theorem101_DI n hn slowSpeeds V hpos_slow hmono_slow\n          hV_lo' hV_hi' p q hp hpq hDI Hn\n      refine \u27e8t\u2080, fun i => ?_\u27e9\n      rcases Nat.lt_or_eq_of_le (show i.val \u2264 n - 2 from by omega) with hi | hi"
+        }
+      ]
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunner/LRC/Theorem121_Main.lean",
+      "sha256": "3586b78604595a93b71bec761fa1c8f1a5a70bad8a55d147c19e1825bf0cd7bd",
+      "caller": "theorem121_LRC",
+      "callee": "theorem111_ModDI",
+      "body_call_hits": [
+        {
+          "line": 308,
+          "text": "        theorem111_ModDI n hn slowSpeeds V hpos_slow hmono_slow",
+          "context": "      -- Step 7: apply theorem111_ModDI.\n      obtain \u27e8t\u2080, ht\u2080_slow, ht\u2080_V\u27e9 :=\n        theorem111_ModDI n hn slowSpeeds V hpos_slow hmono_slow\n          hV_hard_lo hV_hard_hi p q hp hpq r h_p_dvd_some hr_le pDiv hpDiv_dvd\n          indRun hind_not_dvd hind_part w hw_def hmono_w hwq\n          hindSpeeds hindSpeeds_def hmono_hind Hn1r Hr3"
+        }
+      ]
+    }
+  ],
+  "reused_import_reachability": "flag_import_reachability.json",
+  "boundary": "Lexical native_decide is not itself a printed axiom footprint; source body calls are not fresh acceptance. Source comments1396\u20131400 claiming independence conflict with actual DI/ModDI body calls. No proof repair."
+}

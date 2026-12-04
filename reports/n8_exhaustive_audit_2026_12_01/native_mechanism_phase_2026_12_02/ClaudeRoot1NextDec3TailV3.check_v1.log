@@ -1,0 +1,5 @@
+'N8Review.ClaudeRoot1NextTailV2.rn_Y_move_to_V1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextTailV2.rn_Y_move_to_V2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextTailV2.rn_Y_move_to_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextTailV2.rn_Y_move_to_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextTailV2.rn_Y_step_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

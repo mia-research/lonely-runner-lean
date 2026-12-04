@@ -1,0 +1,11 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingDec3JoinV5.lean:89:4: error: Type mismatch
+  actual_history_fresh_returns_separate_from_x hmin hbmem hcmem hfmem hxmem hcb hratios.left hlate.left hwfD hE hmDE
+    hwbE hF hmEF hwcF hG hmFG hwBG hH hmGH hwxH hJ hmHJ hwBJ hK hmJK hcK hfK
+has type
+  ¬InWay c H ∧ ¬InWay f H ∧ 7 * x < 3 * c ∧ 15 * x < 7 * f
+but is expected to have type
+  7 * x < 3 * c ∧ 15 * x < 7 * f
+'N8Review.TailKFreshReaderRollingDec3JoinV5.actual_prefix_fresh_pair_K_join' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

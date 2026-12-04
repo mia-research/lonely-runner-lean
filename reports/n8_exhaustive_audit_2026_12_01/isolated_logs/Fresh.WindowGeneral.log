@@ -1,0 +1,5 @@
+Fresh/WindowGeneral.lean:23:42: warning: unused variable `hab`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.WindowFO.window_iffP' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.WindowFO.window_iff_maxminP' depends on axioms: [propext, choice, Quot.sound]

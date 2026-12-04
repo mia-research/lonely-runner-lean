@@ -1,0 +1,188 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V9.lean:39:2: error: unsolved goals
+case «3».hu
+g : Fin 7 → ℝ
+hA : 7 * g 4 < 9 * g 3
+hp0 : Root50Domain g
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 3 ≤ g 2
+h2u : g 2 ≤ 4
+h3l : 4 ≤ g 3
+h3u : g 3 ≤ 5
+h4l : 6 ≤ g 4
+h4u : g 4 ≤ 7
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+hpos : 0 < g 3
+h14 : 14 / 3 < g 3
+h4upper : g 4 < 45 / 7
+h45 : g 3 < g 4
+h4ratio : 9 * g 4 ≤ 15 * g 3
+hi2 : (fun i => i) ⟨3, ⋯⟩ ≠ 2
+hi5 : (fun i => i) ⟨3, ⋯⟩ ≠ 5
+hi6 : (fun i => i) ⟨3, ⋯⟩ ≠ 6
+⊢ g 3 * 9 ≤ g 3 * 15
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V9.lean:72:33: error(lean.unknownIdentifier): Unknown identifier `hp`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V9.lean:90:33: error(lean.unknownIdentifier): Unknown identifier `hp`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V9.lean:110:59: error: Type mismatch
+  h.right
+has type
+  9 * g 2 < 9 * g 3
+but is expected to have type
+  g 2 < g 3
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V9.lean:174:12: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  nextOpening (g 2) (9 / g 3 / 8)
+in the target expression
+  nextOpening (g 5) (9 / g 3 / 8) ≤ step (readings g) (9 / g 3 / 8)
+
+case pos
+g : Fin 7 → ℝ
+hp : Root50Domain g
+hA : 7 * g 4 < 9 * g 3
+d : ℝ
+hd : d ∈ readings g
+hmax : ∀ d' ∈ readings g, InWay d' (9 / g 3 / 8) → nextOpening d' (9 / g 3 / 8) ≤ step (readings g) (9 / g 3 / 8)
+htarget : step (readings g) (9 / g 3 / 8) = nextOpening (g ((fun i => i) ⟨2, ⋯⟩)) (9 / g 3 / 8)
+hway : InWay (g ((fun i => i) ⟨2, ⋯⟩)) (9 / g 3 / 8)
+hi : g ((fun i => i) ⟨2, ⋯⟩) = d
+h2 : X2AtX g
+h2p : InWay (g 2) (9 / g 3 / 8) ∧ nextOpening (g 2) (9 / g 3 / 8) = 9 / g 2 / 8
+hstep : step (readings g) (9 / g 3 / 8) = 9 / g 2 / 8
+h5 : X5AtX g
+h5p : InWay (g 5) (9 / g 3 / 8) ∧ nextOpening (g 5) (9 / g 3 / 8) = 17 / g 5 / 8
+hmax5 : nextOpening (g 5) (9 / g 3 / 8) ≤ step (readings g) (9 / g 3 / 8)
+⊢ step (readings g) (9 / g 3 / 8) = 9 / g 3 / 8 ∨
+    X2AtX g ∧ ¬X5AtX g ∧ step (readings g) (9 / g 3 / 8) = 9 / g 2 / 8 ∨
+      ¬X2AtX g ∧ X5AtX g ∧ step (readings g) (9 / g 3 / 8) = 17 / g 5 / 8 ∨
+        X2AtX g ∧ X5AtX g ∧ 9 * g 5 ≤ 17 * g 2 ∧ step (readings g) (9 / g 3 / 8) = 17 / g 5 / 8 ∨
+          X2AtX g ∧ X5AtX g ∧ 17 * g 2 ≤ 9 * g 5 ∧ step (readings g) (9 / g 3 / 8) = 9 / g 2 / 8 ∨
+            ¬X2AtX g ∧ ¬X5AtX g ∧ ZAtX g ∧ step (readings g) (9 / g 3 / 8) = 49 / g 6 / 8 ∨
+              ¬X2AtX g ∧ ¬X5AtX g ∧ ¬ZAtX g ∧ step (readings g) (9 / g 3 / 8) = 9 / g 3 / 8
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V9.lean:197:12: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  nextOpening (g 5) (9 / g 3 / 8)
+in the target expression
+  nextOpening (g 2) (9 / g 3 / 8) ≤ step (readings g) (9 / g 3 / 8)
+
+case pos
+g : Fin 7 → ℝ
+hp : Root50Domain g
+hA : 7 * g 4 < 9 * g 3
+d : ℝ
+hd : d ∈ readings g
+hmax : ∀ d' ∈ readings g, InWay d' (9 / g 3 / 8) → nextOpening d' (9 / g 3 / 8) ≤ step (readings g) (9 / g 3 / 8)
+htarget : step (readings g) (9 / g 3 / 8) = nextOpening (g ((fun i => i) ⟨5, ⋯⟩)) (9 / g 3 / 8)
+hway : InWay (g ((fun i => i) ⟨5, ⋯⟩)) (9 / g 3 / 8)
+hi : g ((fun i => i) ⟨5, ⋯⟩) = d
+h5 : X5AtX g
+h5p : InWay (g 5) (9 / g 3 / 8) ∧ nextOpening (g 5) (9 / g 3 / 8) = 17 / g 5 / 8
+hstep : step (readings g) (9 / g 3 / 8) = 17 / g 5 / 8
+h2 : X2AtX g
+h2p : InWay (g 2) (9 / g 3 / 8) ∧ nextOpening (g 2) (9 / g 3 / 8) = 9 / g 2 / 8
+hmax2 : nextOpening (g 2) (9 / g 3 / 8) ≤ step (readings g) (9 / g 3 / 8)
+⊢ step (readings g) (9 / g 3 / 8) = 9 / g 3 / 8 ∨
+    X2AtX g ∧ ¬X5AtX g ∧ step (readings g) (9 / g 3 / 8) = 9 / g 2 / 8 ∨
+      ¬X2AtX g ∧ X5AtX g ∧ step (readings g) (9 / g 3 / 8) = 17 / g 5 / 8 ∨
+        X2AtX g ∧ X5AtX g ∧ 9 * g 5 ≤ 17 * g 2 ∧ step (readings g) (9 / g 3 / 8) = 17 / g 5 / 8 ∨
+          X2AtX g ∧ X5AtX g ∧ 17 * g 2 ≤ 9 * g 5 ∧ step (readings g) (9 / g 3 / 8) = 9 / g 2 / 8 ∨
+            ¬X2AtX g ∧ ¬X5AtX g ∧ ZAtX g ∧ step (readings g) (9 / g 3 / 8) = 49 / g 6 / 8 ∨
+              ¬X2AtX g ∧ ¬X5AtX g ∧ ¬ZAtX g ∧ step (readings g) (9 / g 3 / 8) = 9 / g 3 / 8
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V9.lean:215:12: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  nextOpening (g 6) (9 / g 3 / 8)
+in the target expression
+  nextOpening (g 2) (9 / g 3 / 8) ≤ step (readings g) (9 / g 3 / 8)
+
+g : Fin 7 → ℝ
+hp : Root50Domain g
+hA : 7 * g 4 < 9 * g 3
+d : ℝ
+hd : d ∈ readings g
+hmax : ∀ d' ∈ readings g, InWay d' (9 / g 3 / 8) → nextOpening d' (9 / g 3 / 8) ≤ step (readings g) (9 / g 3 / 8)
+htarget : step (readings g) (9 / g 3 / 8) = nextOpening (g ((fun i => i) ⟨6, ⋯⟩)) (9 / g 3 / 8)
+hway : InWay (g ((fun i => i) ⟨6, ⋯⟩)) (9 / g 3 / 8)
+hi : g ((fun i => i) ⟨6, ⋯⟩) = d
+hz : ZAtX g
+hzp : InWay (g 6) (9 / g 3 / 8) ∧ nextOpening (g 6) (9 / g 3 / 8) = 49 / g 6 / 8
+hstep : step (readings g) (9 / g 3 / 8) = 49 / g 6 / 8
+h2 : X2AtX g
+h2p : InWay (g 2) (9 / g 3 / 8) ∧ nextOpening (g 2) (9 / g 3 / 8) = 9 / g 2 / 8
+hmax2 : nextOpening (g 2) (9 / g 3 / 8) ≤ step (readings g) (9 / g 3 / 8)
+⊢ False
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V9.lean:224:12: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  nextOpening (g 6) (9 / g 3 / 8)
+in the target expression
+  nextOpening (g 5) (9 / g 3 / 8) ≤ step (readings g) (9 / g 3 / 8)
+
+g : Fin 7 → ℝ
+hp : Root50Domain g
+hA : 7 * g 4 < 9 * g 3
+d : ℝ
+hd : d ∈ readings g
+hmax : ∀ d' ∈ readings g, InWay d' (9 / g 3 / 8) → nextOpening d' (9 / g 3 / 8) ≤ step (readings g) (9 / g 3 / 8)
+htarget : step (readings g) (9 / g 3 / 8) = nextOpening (g ((fun i => i) ⟨6, ⋯⟩)) (9 / g 3 / 8)
+hway : InWay (g ((fun i => i) ⟨6, ⋯⟩)) (9 / g 3 / 8)
+hi : g ((fun i => i) ⟨6, ⋯⟩) = d
+hz : ZAtX g
+hzp : InWay (g 6) (9 / g 3 / 8) ∧ nextOpening (g 6) (9 / g 3 / 8) = 49 / g 6 / 8
+hstep : step (readings g) (9 / g 3 / 8) = 49 / g 6 / 8
+h2not : ¬X2AtX g
+h5 : X5AtX g
+h5p : InWay (g 5) (9 / g 3 / 8) ∧ nextOpening (g 5) (9 / g 3 / 8) = 17 / g 5 / 8
+hmax5 : nextOpening (g 5) (9 / g 3 / 8) ≤ step (readings g) (9 / g 3 / 8)
+⊢ False
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V9.lean:205:4: error: unsolved goals
+case inr.«6»
+g : Fin 7 → ℝ
+hp : Root50Domain g
+hA : 7 * g 4 < 9 * g 3
+d : ℝ
+hd : d ∈ readings g
+hmax : ∀ d' ∈ readings g, InWay d' (9 / g 3 / 8) → nextOpening d' (9 / g 3 / 8) ≤ step (readings g) (9 / g 3 / 8)
+htarget : step (readings g) (9 / g 3 / 8) = nextOpening (g ((fun i => i) ⟨6, ⋯⟩)) (9 / g 3 / 8)
+hway : InWay (g ((fun i => i) ⟨6, ⋯⟩)) (9 / g 3 / 8)
+hi : g ((fun i => i) ⟨6, ⋯⟩) = d
+hz : ZAtX g
+hzp : InWay (g 6) (9 / g 3 / 8) ∧ nextOpening (g 6) (9 / g 3 / 8) = 49 / g 6 / 8
+hstep : step (readings g) (9 / g 3 / 8) = 49 / g 6 / 8
+h2not : ¬X2AtX g
+h5not : ¬X5AtX g
+⊢ step (readings g) (9 / g 3 / 8) = 9 / g 3 / 8 ∨
+    X2AtX g ∧ ¬X5AtX g ∧ step (readings g) (9 / g 3 / 8) = 9 / g 2 / 8 ∨
+      ¬X2AtX g ∧ X5AtX g ∧ step (readings g) (9 / g 3 / 8) = 17 / g 5 / 8 ∨
+        X2AtX g ∧ X5AtX g ∧ 9 * g 5 ≤ 17 * g 2 ∧ step (readings g) (9 / g 3 / 8) = 17 / g 5 / 8 ∨
+          X2AtX g ∧ X5AtX g ∧ 17 * g 2 ≤ 9 * g 5 ∧ step (readings g) (9 / g 3 / 8) = 9 / g 2 / 8 ∨
+            ¬X2AtX g ∧ ¬X5AtX g ∧ ZAtX g ∧ step (readings g) (9 / g 3 / 8) = 49 / g 6 / 8 ∨
+              ¬X2AtX g ∧ ¬X5AtX g ∧ ¬ZAtX g ∧ step (readings g) (9 / g 3 / 8) = 9 / g 3 / 8
+'N8Review.Root50XActualSelectorDec4V2.x3_after_A_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V2.X_clear_except_2_5_6' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root50XActualSelectorDec4V2.X2_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V2.X2_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V2.X5_clear_if_not_band' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root50XActualSelectorDec4V2.X5_band_of_way' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root50XActualSelectorDec4V2.Z_clear_if_not_band' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root50XActualSelectorDec4V2.Z_band_of_way' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V2.X2_phase' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V2.X5_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V2.Z_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V2.B_after_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V2.T_after_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V2.X_actual_step_cases' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V9.lean:246:0: error: Invalid name after `end`: Expected `N8Review.Root50XActualSelectorDec4V2`, but found `N8Review.Root50XActualSelectorDec4V9`

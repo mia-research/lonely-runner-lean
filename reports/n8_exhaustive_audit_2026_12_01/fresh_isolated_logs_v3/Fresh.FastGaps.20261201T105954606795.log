@@ -1,0 +1,6 @@
+'Fresh.FastGaps.single_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.FastGaps.pair_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.FastGaps.pair_gap_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.FastGaps.triple_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.FastGaps.fast_single_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.FastGaps.fast_pair_far' depends on axioms: [propext, Classical.choice, Quot.sound]

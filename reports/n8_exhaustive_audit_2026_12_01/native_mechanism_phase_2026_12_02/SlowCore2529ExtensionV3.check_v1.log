@@ -1,0 +1,7 @@
+'N8Review.SlowCore2529Extension.reference_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.SlowCore2529Extension.slow_clear_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.SlowCore2529Extension.extended_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.SlowCore2529Extension.extended_clear_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.SlowCore2529Extension.extended_cascade_fixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.SlowCore2529Extension.parent48_extended' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.SlowCore2529Extension.parent48_cascade_fixes' depends on axioms: [propext, Classical.choice, Quot.sound]

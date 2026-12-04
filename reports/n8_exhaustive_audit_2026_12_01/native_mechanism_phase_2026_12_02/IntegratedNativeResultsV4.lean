@@ -1,0 +1,19 @@
+import IntegratedNativeResultsV3
+import TailFreshSlowReturnResolutionV12
+import Root1EndpointSlowTransferV4
+
+/-! Both delegated advances alongside prior accepted results.
+The fresh slow-c-return selector rules retain their actual-prefix/phase
+premises. The guarded root1 fixation uses the existing tagged
+[PROVISIONAL: counting tool] clear-point bridge. No universal assembly. -/
+#check N8Review.TailFreshSlowReturnContinuationV7.slow_c_return_forces_small_actual_next
+#check N8Review.TailFreshSlowReturnResolutionV12.b_selected_at_E_forces_outsider
+#check N8Review.TailFreshSlowReturnResolutionV12.c_selected_intervene_or_resolve
+#check N8Review.Root1EndpointSlowTransfer.root1_guarded_cascade_fixes
+#check N8Review.Root1EndpointSlowTransfer.root1_residual_slice_cascade_fixes
+#print axioms N8Review.TailFreshSlowReturnContinuationV7.slow_c_return_forces_small_actual_next
+#print axioms N8Review.TailFreshSlowReturnResolutionV12.b_selected_at_E_forces_outsider
+#print axioms N8Review.TailFreshSlowReturnResolutionV12.c_selected_intervene_or_resolve
+#print axioms N8Review.Root1EndpointSlowTransfer.reference_parent
+#print axioms N8Review.Root1EndpointSlowTransfer.root1_guarded_cascade_fixes
+#print axioms N8Review.Root1EndpointSlowTransfer.root1_residual_slice_cascade_fixes

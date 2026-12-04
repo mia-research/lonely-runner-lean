@@ -1,0 +1,16 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1Caps234JoinV1.lean:277:59: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1Caps234JoinV1.lean:279:94: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/H1Caps234JoinV1.lean:281:79: error: failed to synthesize
+  Decidable (∀ r ∈ caps234Rows, RowBoxBounds r)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'N8Review.H1Caps234Join.caps234Rows_withinHullBounds' depends on axioms: [sorryAx]
+'N8Review.H1Caps234Join.storedBox_subset_Hull' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.H1Caps234Join.stored_caps234_box_physical_adapter' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

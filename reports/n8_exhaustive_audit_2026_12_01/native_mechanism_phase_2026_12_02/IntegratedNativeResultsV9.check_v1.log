@@ -1,0 +1,3 @@
+'N8Review.Root1Cell0RollingDec3V2.actual_Y_entry_U_x4_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1Cell0RollingDec3V2.cell0_reduced_YTailOKR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1Cell0RollingDec3V2.cell0_actual_cascade_fixes' depends on axioms: [propext, Classical.choice, Quot.sound]

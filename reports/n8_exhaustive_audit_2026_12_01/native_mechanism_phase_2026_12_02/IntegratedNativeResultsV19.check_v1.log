@@ -1,0 +1,5 @@
+'N8Review.ClaudeRoot1UEntry.ue_U_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UEntryTerminal.ue_Y_fixes_U_V1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1UEntryTerminal.ue_root1_cascade_fixes_ext' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

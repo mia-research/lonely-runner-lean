@@ -1,0 +1,33 @@
+'_private.ClaudeTailKFReturnDec4CoreV2.0.N8Review.ClaudeTailKFReturnDec4CoreV2.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailKFReturnDec4CoreV2.0.N8Review.ClaudeTailKFReturnDec4CoreV2.own_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailKFReturnDec4CoreV2.0.N8Review.ClaudeTailKFReturnDec4CoreV2.ratio_travel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailKFReturnDec4CoreV2.0.N8Review.ClaudeTailKFReturnDec4CoreV2.gap_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailKFReturnDec4CoreV2.0.N8Review.ClaudeTailKFReturnDec4CoreV2.clear_after_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailKFReturnDec4CoreV2.0.N8Review.ClaudeTailKFReturnDec4CoreV2.one_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailKFReturnDec4CoreV2.0.N8Review.ClaudeTailKFReturnDec4CoreV2.step_or_lonely' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailKFReturnDec4CoreV2.0.N8Review.ClaudeTailKFReturnDec4CoreV2.resolve_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailKFReturnDec4CoreV2.0.N8Review.ClaudeTailKFReturnDec4CoreV2.branch_b_at_L' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailKFReturnDec4CoreV2.0.N8Review.ClaudeTailKFReturnDec4CoreV2.branch_c_at_L' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailKFReturnDec4CoreV2.f_selected_K_c_active_L_continues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

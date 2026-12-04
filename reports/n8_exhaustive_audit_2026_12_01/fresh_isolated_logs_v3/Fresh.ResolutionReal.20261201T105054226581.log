@@ -1,0 +1,4 @@
+'Fresh.ResolutionReal.resolution_nat_iff' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ResolutionReal.resolutionR_iff_isolation' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ResolutionReal.isolation_flank' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ResolutionReal.flank_iff_isolation' depends on axioms: [propext, choice, Quot.sound]

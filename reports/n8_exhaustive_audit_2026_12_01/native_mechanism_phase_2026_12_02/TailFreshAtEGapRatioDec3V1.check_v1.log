@@ -1,0 +1,4 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshAtEGapRatioDec3V1.lean:12:30: warning: unused variable `hcb`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.TailFreshAtEGapRatioDec3V1.ratio_from_return_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]

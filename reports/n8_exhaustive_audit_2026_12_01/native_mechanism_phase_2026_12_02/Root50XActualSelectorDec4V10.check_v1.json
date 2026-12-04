@@ -1,0 +1,103 @@
+{
+  "exit_code": 1,
+  "elapsed_seconds": 25.81196700001601,
+  "source_sha256": "6421d16ea495b4f14beed0efbced6e56f0945c46d57dcec48b9504b95f2f20db",
+  "output_sha256": null,
+  "log_sha256": "f43881de8875fad99ec86a23d905415339f18f9c14a6030023ba86f6b55fc3df",
+  "axiom_rows": [
+    [
+      "N8Review.Root50XActualSelectorDec4V10.x3_after_A_bounds",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Root50XActualSelectorDec4V10.X_clear_except_2_5_6",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Root50XActualSelectorDec4V10.X2_clear_if_not_band",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Root50XActualSelectorDec4V10.X2_band_of_way",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Root50XActualSelectorDec4V10.X5_clear_if_not_band",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Root50XActualSelectorDec4V10.X5_band_of_way",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Root50XActualSelectorDec4V10.Z_clear_if_not_band",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Root50XActualSelectorDec4V10.Z_band_of_way",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Root50XActualSelectorDec4V10.X2_phase",
+      "propext, sorryAx, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Root50XActualSelectorDec4V10.X5_phase",
+      "propext, sorryAx, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Root50XActualSelectorDec4V10.Z_phase",
+      "propext, sorryAx, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Root50XActualSelectorDec4V10.B_after_Y",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Root50XActualSelectorDec4V10.T_after_Y",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Root50XActualSelectorDec4V10.B_later_than_T_when_X2_X5",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "N8Review.Root50XActualSelectorDec4V10.X_actual_step_cases",
+      "propext,\n sorryAx,\n Classical.choice,\n Quot.sound"
+    ]
+  ],
+  "canonical_dependencies": {
+    "Fresh.Cascade": {
+      "source_sha256": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+      "output_sha256": "465b6a9f2bfe3afee9aaa999eec51357b3c279b8b43eeea0daf6419640100435"
+    },
+    "Fresh.Framework": {
+      "source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "output_sha256": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf"
+    },
+    "Fresh.Localisation": {
+      "source_sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "output_sha256": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0"
+    }
+  },
+  "report_dependencies": {
+    "Root50BSelectorDec4V6": {
+      "source_sha256": "b42b913ce64a6295eaf869c01f8960ac0f26f74e21ceb735e838bdb2710dee9c",
+      "output_sha256": "09620aa7cd14eed9ec2c9cb697ba691311c409a30d32994fec30603f165a2747",
+      "record_sha256": "3633cbaa57c7c82c9f0b2ac76c94a5c7c45919ee17e99322ecbc69dd2694560f"
+    },
+    "Parent2529CascadeV3": {
+      "source_sha256": "2ba26e14423290afb7d22a1e5cc5f18e903e8ad4a3e40adb6e8d5ace51e2bd03",
+      "output_sha256": "b34f97fc83b9c80efd57419fefaf349eff3a4484f5c88db7fe16e6b32aaf0880",
+      "record_sha256": "9dda5d0c6ef9ef991ded26cb9e4215218a2ec5e8e73b33064a84d22f54375aaf"
+    },
+    "Parent2529PhasesV1": {
+      "source_sha256": "44432e8470577c5a338846c46e6f9319c23375718a1078b5bd388a42788af721",
+      "output_sha256": "84ed03009f46ae0db771bc6c624bad448053749b9040b3fa74ca752d04028786",
+      "record_sha256": "60a3423dad04532a99ded05dff677933068f3f0b29466e6fa9e1ac8b1c12a855"
+    }
+  },
+  "compiler_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+  "canonical_manifest_unchanged": true,
+  "trust_boundary": "Checked local sources/output hashes; external pinned package/toolchain artifacts trusted."
+}

@@ -1,0 +1,53 @@
+'N8Review.TailFSelectedPremiseDischargeDec4V5.actual_prefix_f_selected_c_active_L_discharge_guards' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFSelectedRecaptureAdapterDec4V3.actual_prefix_f_selected_c_recapture_discharge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFSelectedFreshFAfterCAdapterDec4V3.actual_prefix_f_selected_fresh_f_consumer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.f_clear_at_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.old_reader_return_in_slow_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.retained_with_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.selected_step_retains2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.selected_step_retains3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.actual_word_f_return_at_V' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.c_selected_at_W' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.b_after_c_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.b_selected_at_W' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.c_fresh_at_b_opening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.chain_c_then_b' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.chain_b_then_c' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.b_return_after_b_then_c' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4JoinV1.actual_word_after_x_f_return_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root50BSelectorDec4V6.B_clear_0_2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BSelectorDec4V6.B_actual_step_confined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BSelectorDec4V6.B_after_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BSelectorDec4V6.B_T_order_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,248 @@
+Fresh/APLawR3_ChainC.lean:24:434: warning: unused variable `ov8`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:24:601: warning: unused variable `whi1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:24:643: warning: unused variable `wlo2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:24:685: warning: unused variable `whi2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:24:728: warning: unused variable `wlo3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:24:770: warning: unused variable `whi3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:24:813: warning: unused variable `wlo4`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:24:856: warning: unused variable `whi4`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:24:899: warning: unused variable `wlo5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:24:985: warning: unused variable `wlo6`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:24:1028: warning: unused variable `whi6`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:104:516: warning: unused variable `whi1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:104:598: warning: unused variable `whi3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:104:682: warning: unused variable `whi4`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:104:724: warning: unused variable `wlo5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:104:766: warning: unused variable `whi5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:104:850: warning: unused variable `whi6`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:104:892: warning: unused variable `wlo7`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:172:558: warning: unused variable `whi1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:172:642: warning: unused variable `whi2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:172:685: warning: unused variable `wlo3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:172:727: warning: unused variable `whi3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:172:813: warning: unused variable `whi4`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:172:856: warning: unused variable `wlo5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:172:942: warning: unused variable `wlo7`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:246:558: warning: unused variable `whi1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:246:642: warning: unused variable `whi2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:246:685: warning: unused variable `wlo3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:246:727: warning: unused variable `whi3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:246:770: warning: unused variable `wlo5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:246:813: warning: unused variable `whi5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:246:899: warning: unused variable `whi6`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:246:942: warning: unused variable `wlo7`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:320:311: warning: unused variable `ov5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:320:601: warning: unused variable `whi1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:320:643: warning: unused variable `wlo2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:320:685: warning: unused variable `whi2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:320:728: warning: unused variable `wlo3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:320:770: warning: unused variable `whi3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:320:813: warning: unused variable `wlo4`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:320:856: warning: unused variable `whi4`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:320:899: warning: unused variable `wlo5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:320:985: warning: unused variable `wlo6`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:320:1028: warning: unused variable `whi6`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:400:231: warning: unused variable `ov3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:400:311: warning: unused variable `ov5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:400:644: warning: unused variable `whi1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:400:686: warning: unused variable `wlo2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:400:728: warning: unused variable `whi2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:400:771: warning: unused variable `wlo3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:400:813: warning: unused variable `whi3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:400:856: warning: unused variable `wlo4`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:400:899: warning: unused variable `whi4`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:400:942: warning: unused variable `wlo6`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:400:1028: warning: unused variable `wlo7`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:400:1071: warning: unused variable `whi7`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:486:311: warning: unused variable `ov5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:486:393: warning: unused variable `ov7`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:486:730: warning: unused variable `whi1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:486:772: warning: unused variable `wlo2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:486:814: warning: unused variable `whi2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:486:857: warning: unused variable `wlo4`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:486:900: warning: unused variable `whi4`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:486:943: warning: unused variable `wlo5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:486:986: warning: unused variable `whi5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:486:1029: warning: unused variable `wlo6`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:486:1072: warning: unused variable `whi6`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:486:1158: warning: unused variable `whi7`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:584:311: warning: unused variable `ov5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:584:688: warning: unused variable `ov14`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:584:773: warning: unused variable `whi1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:584:815: warning: unused variable `wlo2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:584:857: warning: unused variable `whi2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:584:943: warning: unused variable `whi3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:584:986: warning: unused variable `wlo4`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:584:1029: warning: unused variable `whi4`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:584:1072: warning: unused variable `wlo5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:584:1115: warning: unused variable `whi5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:584:1158: warning: unused variable `wlo6`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/APLawR3_ChainC.lean:584:1201: warning: unused variable `whi6`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.OneMover.apLawR3_chain_16' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.apLawR3_chain_17' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.apLawR3_chain_18' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.apLawR3_chain_19' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.apLawR3_chain_20' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.apLawR3_chain_21' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.apLawR3_chain_22' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.apLawR3_chain_23' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,43 @@
+Rules: 1, 5, 7, 8, 9, 13, 15, 16, 18, 22.
+Task: RW1-K-ONE-ACTIVE
+Owner: ZCode
+Date: 2026-12-04
+Status: READY_FOR_ROOT_REVIEW_AND_SERIAL_CHECK (no compiler/Lean run by worker; submitted V1 artifacts frozen)
+
+Governing Baseline Read:
+- CASCADE_GOAL_DRAFT_v2.txt (activated)
+- OWNER_FRAMEWORK_ANCHOR_v1.txt
+- ACTUAL_REMAINING_WORK_v4.md
+- CURRENT_STATE.json (IntegratedNativeResultsV28; whole closed Root1 + six cells + physical consumer paid)
+- ACTIVE_WORKFLOW.json
+- docs/n8/RULES_n8_v5.md
+- ZCodeTailKOneActiveDec4AssignmentV1.json
+- TailKFreshReaderRollingDec3JoinV6.lean, TailReturningBRollingDec3EntryV5.lean, TailReturningBRollingDec3EntryCoreV1.lean, TailReturningBRollingDec3V4.lean, TailKFreshReaderRollingDec3V3/V4/V5/V8.lean, TailFreshAtEGapRatioDec3V3.lean, TailFreshOutsiderRollingDec3EntryV4.lean, TailThirdHandoverV2.lean
+
+New Uniquely Versioned Report-Only Artifacts (all under reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/):
+1. ZCodeTailKOneActiveDec4CoreV1.lean (13 theorems, all #print axioms; imports Fresh.Cascade, Fresh.Localisation, ComparableTailFirstMovesV1)
+2. ZCodeTailKOneActiveDec4CasesV1.lean (6 theorems, all #print axioms; imports CoreV1 + accepted TailKFreshReaderRollingDec3V8, TailReturningBRollingDec3V4, TailThirdHandoverV2)
+3. ZCodeTailKOneActiveDec4JoinV1.lean (2 theorems, all #print axioms; imports accepted TailReturningBRollingDec3EntryV5, TailFreshAtEGapRatioDec3V3 + CoreV1, CasesV1)
+4. ZCodeTailKOneActiveDec4ReportV1.md (exact symbolic derivation, drift-gate contract, Rule-22 exception classification, explicit remaining complements)
+5. ZCodeTailKOneActiveDec4CheckpointV1.txt (this file)
+
+Serial Lean Check Order for Root:
+1. ZCodeTailKOneActiveDec4CoreV1
+2. ZCodeTailKOneActiveDec4CasesV1
+3. ZCodeTailKOneActiveDec4JoinV1
+
+Key Mathematical Outcomes (exact rational, no both-active-K transfer, active-only weak maxima, fresh k+7/8 re-entry retained):
+- Producer hygiene: 7f<3c and 3f<b come from raw B->C->D->E->F (actual_event_ratios); 3x<b comes from G->H->J. At K, 7x<3c is derived ONLY from InWay c K (no InWay f K); 15x<7f (and 5x<c by transitivity with 7f<3c) is derived ONLY from InWay f K (no InWay c K).
+- f-only-active (not InWay c K and InWay f K): COMPLETELY CLOSES to an actual genuine outsider u in ds \ {1,b,c,f,x} at P in [K, 321/380) subset (1/8, 7/8), including the honest fresh c re-entry at N = nextOpening b L -> M2 = nextOpening c N -> N2 = nextOpening b M2.
+- c-only-active (InWay c K and not InWay f K): forces an actual genuine outsider at K, M (<40/57), N (<163/228), P (<773/912), N' (<785/912), or P' (<548/627), except three explicit fresh-f-selected leaves (Rule 22 classified in ReportV1):
+  * A1: K->M(c)->P(f) (12x<7f) with c selected at P (3f<c).
+  * A2: K->M(c)->P(f)->N'(b) (12x<7f, c clear at P) with fresh c selected at N' (8f<3c, FreshEntryFace c P N').
+  * A3: K->M(c)->N(b)->P'(f) (f clear at K and M, fresh at N giving 11x<7f) with b or c (8f<3c) selected at P'.
+
+Explicit Remaining Complements:
+- Root serial Lean verification + independent math/FRAME review (no credit prior to acceptance).
+- Subsequent outsider interaction after GenuineOutsiderAt; Case-A leaves A1/A2/A3; both-active-K branches (owned by H1/Claude); q!=b at J; b clear at J; physical arrangement/d_min/image/rescale bridge and universal n=8 assembly.
+
+Guardrails Verified:
+- Zero compiler/Lean/lsp/cascade/certifier/generator/sweep/trial runs.
+- Zero edits to active/canonical proof sources, data, audit manifest, SQLite, or accepted artifacts; zero git commits.

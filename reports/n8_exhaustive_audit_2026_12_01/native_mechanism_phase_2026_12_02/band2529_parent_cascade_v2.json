@@ -1,0 +1,117 @@
+{
+  "rules": [1, 7, 8, 13, 15, 18, 20, 22],
+  "scope": "Exact symbolic cascade partition of the already stored parent root (2,2,3,5,7,25); no new sweep, population, certificate generation, or Lean run.",
+  "normalization": {
+    "physical_time": "t",
+    "scaled_coordinate": "R=8t",
+    "in_way": "|x_i*R-8z|<1",
+    "scaled_next_opening": "(8z+1)/x_i",
+    "physical_opening": "(z+1/8)/x_i"
+  },
+  "parent": {
+    "x1": ["2", "3"],
+    "x2": ["2", "3"],
+    "x3": ["3", "4"],
+    "x4": ["5", "6"],
+    "x5": ["7", "8"],
+    "x6": ["25", "26"],
+    "order_constraint": "x1<=x2",
+    "pinned": "x0=1"
+  },
+  "branching": [
+    {
+      "at": "R=1",
+      "condition": "x5=7",
+      "outcome": "fixed immediately; all readings clear"
+    },
+    {
+      "at": "R=1",
+      "condition": "x5>7",
+      "next": "E=9/x5",
+      "forced_setter": "x5 only"
+    },
+    {
+      "at": "E=9/x5",
+      "phase_tests": {
+        "x4_blocked": "q4=9*x4/x5>7; q4<=54/7<9",
+        "x6_blocked": "31<q6=9*x6/x5<33"
+      },
+      "outcomes": [
+        {"condition": "q4<=7 and q6 notin (31,33)", "outcome": "fixed at E"},
+        {"condition": "q4<=7 and 31<q6<33", "next": "F=33/x6", "forced_setter": "x6"},
+        {"condition": "q4>7", "next": "A=9/x4", "forced_setter": "x4", "reason": "if x6 also blocks, 3*x6>=75>66>=11*x4, hence A>33/x6 strictly"}
+      ]
+    },
+    {
+      "at": "A=9/x4",
+      "phase_tests": {
+        "x3_clear": "9*x3/x4<=324/49<7 because x4>7*x5/9>=49/9",
+        "x5_clear": "10.5<=9*x5/x4<81/7<15",
+        "top_blocked": "39<qA=9*x6/x4<41; qA is otherwise clear on [75/2,234/5]"
+      },
+      "outcomes": [
+        {"condition": "qA notin (39,41)", "outcome": "fixed at A"},
+        {"condition": "39<qA<41", "next": "G=41/x6", "forced_setter": "x6", "outcome": "fixed at G"}
+      ]
+    },
+    {
+      "at": "F=33/x6",
+      "phase_tests": {
+        "x4_blocked": "qF=33*x4/x6>7; qF<=198/25<9",
+        "other_readers": "x1,x2,x3,x5 clear; x6*F=33"
+      },
+      "outcomes": [
+        {"condition": "qF<=7", "outcome": "fixed at F"},
+        {"condition": "qF>7", "next": "H=9/x4", "forced_setter": "x4"}
+      ]
+    },
+    {
+      "at": "H=9/x4",
+      "reachability": "qF>7 implies x4>7*x6/33>=175/33",
+      "phase_tests": {
+        "x3_clear": "9*x3/x4<1188/175<7",
+        "x5_clear": "10.5<=9*x5/x4<2376/175<15",
+        "top_blocked": "39<qH=9*x6/x4<41; qH lies in [75/2,297/7)"
+      },
+      "outcomes": [
+        {"condition": "qH notin (39,41)", "outcome": "fixed at H"},
+        {"condition": "39<qH<41", "next": "G=41/x6", "forced_setter": "x6", "outcome": "fixed at G"}
+      ]
+    },
+    {
+      "at": "G=41/x6",
+      "terminal_checks": {
+        "x6": "x6*G=41 (closed clear boundary)",
+        "x4": "9<41*x4/x6<=246/25<15",
+        "x1_x2_x3": "1<=x_i*G<=164/25<7 for i=1,2,3",
+        "pinned": "1<=G<=41/25<7",
+        "x5": "287/26<=x5*G<=328/25, contained in [9,15]"
+      },
+      "outcome": "fixed"
+    }
+  ],
+  "eliminated_branch": {
+    "claim": "The apparent x3-blocked branch at A or H is empty.",
+    "at_A": "A is reached from q4>7, hence x4>49/9, so 9*x3/x4<=324/49<7.",
+    "at_H": "H is reached from qF>7, hence x4>=175/33, so 9*x3/x4<1188/175<7."
+  },
+  "ties": {
+    "E_x4": "q4=7 is clear",
+    "E_x6": "q6=31 or 33 is clear",
+    "A_top": "qA=39 or 41 is clear",
+    "F_x4": "qF=7 is clear",
+    "H_top": "qH=39 or 41 is clear",
+    "A_vs_F_setter": "no tie; 3*x6>=75>66>=11*x4",
+    "G": "top product is exactly 41, a closed clear boundary"
+  },
+  "grade": "Exact symbolic derivation for this one continuous parent only; not Lean-checked; no claim for other roots or global G1/G2 closure.",
+  "source_sha256": {
+    "LonelyRunnerFresh/Fresh/Framework.lean": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+    "LonelyRunnerFresh/Fresh/Cascade.lean": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+    "LonelyRunnerFresh/Fresh/FastestCaptureRetention.lean": "65e4c11dfed75927cc674604903e3555d4d979e5dca560cb6726e453ff0e7dc4",
+    "LonelyRunnerFresh/Fresh/NativeOneReaderDeformation.lean": "d4a2fe528a093eba0976937b5065bbaff94d9b0b4fa17d0c6901ff82a5d83a0c",
+    "reports/n8_exhaustive_audit_2026_12_01/certificate_split_coverage_diagnostic.py": "ab17326b0d7b3fd8f8d1549de8255c57a857802fc87980691b7fb35ac7c938be",
+    "reports/n8_exhaustive_audit_2026_12_01/certificate_split_coverage_diagnostic.json": "603f1c717b72b2b106f236556aff1d46b4f4b843d9ed687da4d45c8d5b44cb55",
+    "experiments/n8/bandwin_2529_resisters_v1.json": "23cc06640db3726e1d96bfffe760596997cb196f986a7ac491eba72a973b9040"
+  }
+}

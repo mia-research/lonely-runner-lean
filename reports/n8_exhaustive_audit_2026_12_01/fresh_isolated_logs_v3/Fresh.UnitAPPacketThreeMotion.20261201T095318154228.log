@@ -1,0 +1,6 @@
+'Fresh.UnitAPPacketThreeMotion.chart_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.UnitAPPacketThreeMotion.from_extrema' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.UnitAPPacketThreeMotion.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.UnitAPPacketThreeMotion.transport_rebased' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.UnitAPPacketThreeMotion.whole_unit_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.UnitAPPacketThreeMotion.forward_roles' depends on axioms: [propext, Classical.choice, Quot.sound]

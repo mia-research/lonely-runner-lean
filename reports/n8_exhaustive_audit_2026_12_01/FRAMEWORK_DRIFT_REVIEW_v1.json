@@ -1,0 +1,82 @@
+{
+  "rules": [
+    1,
+    6,
+    7,
+    8,
+    13,
+    18,
+    20,
+    22
+  ],
+  "observed_at_utc": "2026-12-01T20:35:25.737445+00:00",
+  "old_document": "/Users/trentpalelei/.codex/attachments/a622fcd6-520a-49b4-a992-7d115bcebc49/Pasted text.txt",
+  "old_document_sha256": "9407331292c02247b5d28adf063bcc3510a725eb1030afd937a3001101a5d030",
+  "reviewed_assessment": "ACTUAL_REMAINING_WORK_v2.md",
+  "finding": "Limited but substantive drift in route priority and interpretation, not a reversal of audited source/geometry facts.",
+  "comparison": [
+    {
+      "topic": "Starting point",
+      "owner_intent": "AP/grid isolation is proved; explain its forced displacement under admissible speed changes.",
+      "v2_assessment": "Retained, but v2 opening should name this explicitly rather than begin with assembly interfaces.",
+      "correction": "Restore this as governing objective."
+    },
+    {
+      "topic": "G1: explain the cascade",
+      "owner_intent": "What changes, what blocks, what opening is forced, and where isolation goes.",
+      "v2_assessment": "Partial drift: v2 foregrounded existential clearance consumers; valid witness soundness does not by itself establish the requested causal mechanism.",
+      "correction": "Credit existing one-step/prefix/face rules and require their applicability/connection on remaining families; do not reprove generic laws."
+    },
+    {
+      "topic": "G2: classify by mechanism",
+      "owner_intent": "Finite arrangement/outcome types modulo d_min,d_max and scale.",
+      "v2_assessment": "Partial drift: finite rank/kernel indexing can be mistaken for the requested cascade outcome catalogue.",
+      "correction": "Keep genuine finite reductions as paid. If using them as indices, show the connection to actual mechanism types; do not reopen generic finiteness."
+    },
+    {
+      "topic": "Comparable tail and three residual consumers",
+      "owner_intent": "A case division may help explain a remaining mechanism.",
+      "v2_assessment": "Scope drift: v2 made a particular historical assembly the governing main programme.",
+      "correction": "Keep its exact remaining premises as a route-specific work list and comparable cases as concrete investigation domains, not new universal requirements of the framework."
+    },
+    {
+      "topic": "Caps, covering and counting",
+      "owner_intent": "Original bans imported proof shapes unless they arise natively.",
+      "v2_assessment": "Later October5 permission allows tagged counting/covering tools; it does not replace the displacement question.",
+      "correction": "Keep all such routes provisional and optional; verification of cap49 is a bounded package task, not a conjecture-imposed ceiling."
+    },
+    {
+      "topic": "Lower orders",
+      "owner_intent": "Framework reproofs may be reused; no substitution by imported earlier proofs.",
+      "v2_assessment": "Need provenance distinction between source availability and methodological adoption.",
+      "correction": "Retain owner-approved framework3\u20137 work. Audit other routes as dependencies/options; no new3\u20137 reproof job."
+    },
+    {
+      "topic": "Any isolation versus first",
+      "owner_intent": "The conjecture requires an isolation, not a first-time formula.",
+      "v2_assessment": "v2 correctly removed universal first-two-window localization as a global requirement.",
+      "correction": "Retain correction. A prediction of first landing must be checked as such; a later clear witness is not advertised as exact first landing. No new full-word requirement."
+    },
+    {
+      "topic": "Admissibility and exactness",
+      "owner_intent": "Physical speeds positive and distinct; neighbour order; exact BSM/cascade.",
+      "v2_assessment": "No detected change in v2 conclusions, but normalized variables must not erase original constraints.",
+      "correction": "Keep positive distinct physical speeds visible. Repeated absolute disparities or zero deviations do not by themselves mean repeated or stationary physical runners."
+    },
+    {
+      "topic": "Old provisional status",
+      "owner_intent": "Earlier note says no finite reduction/landing rule yet found.",
+      "v2_assessment": "Outdated in part: later finite reductions and many local/continuous rules already exist.",
+      "correction": "Do not reinstate old TODOs or discard later paid work when restoring the original goals."
+    },
+    {
+      "topic": "Exceptions",
+      "owner_intent": "Each miss gets distinguishing feature, forcing, mechanism comparison.",
+      "v2_assessment": "Concrete25\u201329 omission and234plane reconciliation remain valid scoped audit findings.",
+      "correction": "Keep them; fixed-domain defects are not proof that isolation is lost. No new population before existing exceptions are understood."
+    }
+  ],
+  "later_authorizations": "October5provisionalcounting/covering and laterLean/audit/lower-costdelegation permissions remain; no inferred change to owner G1/G2.",
+  "verification": "Full pasted document and assessment read; relevant actual physical-deformation, ratio and affine-face proof bodies rechecked; no new Lean or arrangement tests.",
+  "corrected_assessment": "ACTUAL_REMAINING_WORK_v3.md"
+}

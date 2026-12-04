@@ -1,0 +1,7 @@
+'Fresh.TranslatedSix.middle_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TranslatedSix.middle_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TranslatedSix.middle_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TranslatedSix.translated_six_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TranslatedSix.translatedSixPositive_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TranslatedSix.translatedSixClass_imp_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TranslatedSix.translatedSixPositiveClass_smul' depends on axioms: [propext, Classical.choice, Quot.sound]

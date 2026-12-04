@@ -1,0 +1,27 @@
+{
+  "record": "ClaudeRoot1UEntryDec4RecordV1",
+  "item": 2,
+  "date": "2026-12-04",
+  "report": "ClaudeRoot1UEntryDec4ReportV1.md",
+  "grade": "DRAFT (not compiled, not accepted)",
+  "prefix_used": "Root1Domain, ReachesX (E/F, A-direct/G), YEntry (X5/Z/W), U: 63g5<17g6",
+  "modules": [
+    {"file": "ClaudeRoot1UEntryDec4V1.lean", "namespace": "N8Review.ClaudeRoot1UEntry",
+     "imports": ["Root1USlowReturnRollingDec3V2"],
+     "theorems": ["ue_U_not_X5", "ue_U_not_Z", "ue_U_entry", "ue_slow_x4_clear", "ue_V1_x4_clear", "ue_V2_x4_clear"]},
+    {"file": "ClaudeRoot1UEntryDec4TerminalV1.lean", "namespace": "N8Review.ClaudeRoot1UEntryTerminal",
+     "imports": ["ClaudeRoot1UEntryDec4V1", "Root1USlowLandingRollingDec3V4 (band, NOT yet root-checked)", "ClaudeRoot1X4FreshRollingDec3ComposeV2"],
+     "defs": ["YTailOKFU"],
+     "theorems": ["ue_V1_step_fixed", "ue_U_fixes_V1", "ue_Y_fixes_U_V1", "ue_tailFU_of_F", "ue_fixes_from_Y", "ue_fixes_from_X", "ue_residual_cascade_fixes", "ue_root1_cascade_fixes_ext"]}
+  ],
+  "script": {"file": "ClaudeRoot1UEntryDec4CheckV1.py", "rows": 13, "status": "owed: root run"},
+  "results": {
+    "entry": "U active forces W entry, not X5, route A-direct, E guard 7g5<9g4 (Z, X5 on all routes, W with G or F/A-direct excluded)",
+    "x4": "clear lap 2 at any slow landing 9/s with 17s<=7g5 and 7g6<65s: 17s<9g4<(135/7)s<=23s",
+    "terminal": "Y->U->V1 with x1 active at U: V1 fixed (band V4 other readers + ue_V1_x4_clear)",
+    "family": "U clause of YTailOKF restricted to 65g1<=7g6; YTailOKF -> YTailOKFU; no strictness claimed"
+  },
+  "complement": ["U->V2 (65g1<=7g6<65g2): fresh x1 at V2 unpaid; x4 clear (ue_V2_x4_clear); x3/x5/x6 via band V4 when accepted"],
+  "scope": "conditional; NOT Root1 closure; no covering or counting claim",
+  "owed": ["root compile UEntryV1", "root compile TerminalV1 after band V4 check", "root run of check script", "root math and frame review"]
+}

@@ -1,0 +1,49 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailNewReaderInteractionV2.lean:110:74: error: linarith failed to find a contradiction
+case h
+g : Fin 7 → ℝ
+pin : g 0 = 1
+ordered : Monotone g
+noBand : ¬SavedBandClearPoint g
+b c f : ℝ
+hbmem : b ∈ Finset.image g Finset.univ
+hcmem : c ∈ Finset.image g Finset.univ
+hfmem : f ∈ Finset.image g Finset.univ
+hwbT : InWay b (1 / 8)
+hwcB : InWay c (nextOpening b (1 / 8))
+hwbC : InWay b (nextOpening c (nextOpening b (1 / 8)))
+hslow : 3 * c < b
+hmCD :
+  IsMove (Finset.image g Finset.univ) (nextOpening c (nextOpening b (1 / 8)))
+    (nextOpening b (nextOpening c (nextOpening b (1 / 8))))
+hwfC : InWay f (nextOpening c (nextOpening b (1 / 8)))
+hwfD : InWay f (nextOpening b (nextOpening c (nextOpening b (1 / 8))))
+hmDE :
+  IsMove (Finset.image g Finset.univ) (nextOpening b (nextOpening c (nextOpening b (1 / 8))))
+    (nextOpening f (nextOpening b (nextOpening c (nextOpening b (1 / 8)))))
+hDbound : nextOpening b (nextOpening c (nextOpening b (1 / 8))) < 37 / 56
+ds : Finset ℝ := Finset.image g Finset.univ
+B : ℝ := nextOpening b (1 / 8)
+C : ℝ := nextOpening c B
+D : ℝ := nextOpening b C
+E : ℝ := nextOpening f D
+hmin : ∀ s ∈ ds, 1 ≤ s
+hpos : ∀ s ∈ ds, 0 < s
+hr : 3 * b < f ∧ ¬InWay b (nextOpening f (nextOpening b (nextOpening c (nextOpening b (1 / 8)))))
+hfast : 3 * b < f
+hnb : ¬InWay b E
+a✝ : 8 * f < 3 * c
+⊢ False
+failed
+'_private.TailNewReaderInteractionV2.0.N8Review.TailNewReaderInteraction.exit_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailNewReaderInteraction.incoming_pair_retains_slow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailNewReaderInteraction.slow_return_requires_fresh_slower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailNewReaderInteraction.normalized_returned_outsider_forces_new' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

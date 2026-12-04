@@ -1,0 +1,29 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1NextDec3LandingV2.lean:47:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1NextDec3LandingV2.lean:104:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1NextDec3LandingV2.lean:161:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'N8Review.ClaudeRoot1NextLandingV2.rn_Z_clear_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextLandingV2.rn_Z_x5_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextLandingV2.rn_Z_x5_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextLandingV2.rn_Z_step_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextLandingV2.rn_Z_move_to_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextLandingV2.rn_W_clear_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextLandingV2.rn_W_x5_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextLandingV2.rn_W_x5_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextLandingV2.rn_W_step_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextLandingV2.rn_W_move_to_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextLandingV2.rn_Y_clear_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextLandingV2.rn_Y_x1_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextLandingV2.rn_Y_x2_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextLandingV2.rn_Y_x1_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextLandingV2.rn_Y_x2_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextLandingV2.rn_Y_x6_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextLandingV2.rn_Y_x6_lap7_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextLandingV2.rn_Y_x6_lap8_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextLandingV2.rn_Y_x6_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextLandingV2.rn_Y_x2_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]

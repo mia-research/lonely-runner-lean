@@ -1,0 +1,24 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3EntryCoreV1.lean:49:5: warning: unused variable `hbmem`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3EntryCoreV1.lean:106:70: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3EntryCoreV1.lean:115:70: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3EntryCoreV1.lean:106:70: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3EntryCoreV1.lean:115:70: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'_private.TailReturningBRollingDec3EntryCoreV1.0.N8Review.TailReturningBRollingDec3EntryCoreV1.actual_step_at_no_first_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailReturningBRollingDec3EntryCoreV1.0.N8Review.TailReturningBRollingDec3EntryCoreV1.own_opening_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailReturningBRollingDec3EntryCoreV1.actual_b_selector_at_J_continues_to_K' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

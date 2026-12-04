@@ -1,0 +1,33 @@
+'_private.ClaudeTailFreshYDec4CoreV2.0.N8Review.ClaudeTailFreshYDec4CoreV2.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYDec4CoreV2.0.N8Review.ClaudeTailFreshYDec4CoreV2.own_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYDec4CoreV2.0.N8Review.ClaudeTailFreshYDec4CoreV2.ratio_travel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYDec4CoreV2.0.N8Review.ClaudeTailFreshYDec4CoreV2.gap_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYDec4CoreV2.0.N8Review.ClaudeTailFreshYDec4CoreV2.clear_after_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYDec4CoreV2.0.N8Review.ClaudeTailFreshYDec4CoreV2.one_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYDec4CoreV2.0.N8Review.ClaudeTailFreshYDec4CoreV2.step_or_lonely' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYDec4CoreV2.0.N8Review.ClaudeTailFreshYDec4CoreV2.resolve_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYDec4CoreV2.0.N8Review.ClaudeTailFreshYDec4CoreV2.chain_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailFreshYDec4CoreV2.fresh_y_three_facet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeTailFreshYDec4CoreV2.fresh_y_ge_b_facet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.ClaudeTailFreshYDec4CoreV2.0.N8Review.ClaudeTailFreshYDec4CoreV2.entry_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailFreshYDec4CoreV2.fresh_low_entry' depends on axioms: [propext, Classical.choice, Quot.sound]

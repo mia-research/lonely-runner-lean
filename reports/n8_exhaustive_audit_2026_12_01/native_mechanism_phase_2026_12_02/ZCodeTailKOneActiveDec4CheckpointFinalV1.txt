@@ -1,0 +1,51 @@
+Rules: 1, 7, 8, 13, 15, 16, 18, 22.
+Task: RW1-K-ONE-ACTIVE (Producer-to-Consumer Composition: CasesV2 -> BeyondW1Dec4V1)
+Owner: ZCode
+Date: 2026-12-04
+Status: FINAL_READY_FOR_ROOT_SERIAL_CHECK_AND_REVIEW (no compiler/Lean run by worker; all prior V1/V2/General/BeyondW1 artifacts preserved unchanged)
+
+Checked Dependencies Verified (all exit_code=0, standard-3 axioms, exact source SHA-256):
+- ZCodeTailKOneActiveDec4CoreV2.lean:     f7f969d4e471eddeb46fd5a0aacb66a6183fe4eb57d86d6349a48e98084c58ef (14 decls)
+- ZCodeTailKOneActiveDec4CasesV2.lean:    47833ddd33fe23b37623b35fd910296fb1583fe944fbe2c2a262af77e70afb37 (6 decls)
+- ZCodeTailKOneActiveBeyondW1Dec4V1.lean: 1bf7bc8467a1e6c17342e91672f8390ed17d3162e658d785ee3478de8d758748 (8 decls)
+- ZCodeTailKFSelectedGeneralDec4V1.lean:  d773fed772d363e36d0e2531ae9bab4ca29d10ebf0e7fcd4b164a0e6fc9fe942 (5 decls, in IntegratedNativeResultsV34)
+- TailReturningBRollingDec3EntryV5, TailFreshAtEGapRatioDec3V3, TailFreshOutsiderRollingDec3EntryV4 (accepted Common30+ baseline)
+- ZCodeTailKOneActiveDec4JoinV2.lean:     97864ba59a2d1d05125e1104948a2de4d8b7fb05667b1aaf5b9212f9ce0a2b0b (preserved unchanged; not imported by ComposeV1)
+
+New Frozen Artifacts (under reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/):
+1. ZCodeTailKOneActiveComposeDec4V1.lean
+   SHA-256: 33ef8eb713f0cef7190de0109508566f9028b595e86d82024c2faf898590927b
+   Declarations (11, all #print axioms, zero sorry/admit/new axioms):
+   - actualMoveChain_single
+   - actualMoveChain_trans
+   - genuineOutsider_to_beyondW1Resolved
+   - beyond_w1_c_then_b_with_source_move
+   - compose_leaf_A1_with_moves
+   - compose_leaf_A2_with_moves
+   - compose_leaf_A3_with_moves
+   - c_only_outcome_composes_beyond_w1
+   - f_only_outcome_yields_actual_traversal
+   - actual_prefix_one_active_K_composed_join
+   - normalized_prefix_one_active_K_composed_join
+2. ZCodeTailKOneActiveComposeDec4ReportV1.md
+   SHA-256: 27f3a3244d7f250b4a78726b5e9247bf871bdce5d4160474c9c442d4a7b4d7d8
+3. ZCodeTailKOneActiveDec4CheckpointFinalV1.txt (this file)
+
+Root Serial Check Target:
+- ZCodeTailKOneActiveComposeDec4V1 (single module; ALL 6 imports already checked exit_code=0!)
+
+Key Composition Guarantees:
+- Consumes and carries EVERY source actual `IsMove` witness (`hmK`, `hmPc`, `hmN'c`, `hmt`, and all intermediate `M, N, P, N', P', M2, N2, M3, N3` moves) into an explicit `ActualMoveChain ds K Q`.
+- Derives EVERY leaf bound (`f*P`, `x*J`, `x*(P-J)<113/336`, `f*(N'-P)<1/28`, `x*(N'-J)<141/336`, `f*P'`, `x*(P'-J)<100/231`) directly from actual `CasesV2` producer openings — zero fresh endpoint profiles supplied.
+- Distinguishes local endpoint clearance (`¬InWay c M2`, `¬InWay b N2`, etc.) from actual cascade traversal (`ActualMoveChain ds K Q`).
+- Retains all active-only maxima, ties, and fresh `k+7/8` re-entries.
+- Terminal outcome for `c`-only-active: `ActualMoveChain ds K Q` (`K <= Q < 2357/2508 < 9/8`) to `LonelyAt ds Q`, `GenuineOutsiderAtAny ds b c f x Q u`, or `AnchorReturnAt ds Q` (`7/8 < Q < 9/8`, `InWay 1 Q`, `IsMove ds Q (9/8)`).
+- Terminal outcome for `f`-only-active: `ActualMoveChain ds K Q` (`K <= Q < 7/8`) to `CasesV2.GenuineOutsiderAt ds b c f x Q u`.
+
+Explicit Remaining Complements:
+- Root serial Lean check + independent math/FRAME review of ZCodeTailKOneActiveComposeDec4V1 (not yet credited).
+- Post-`9/8` continuation after `AnchorReturnAt`; post-outsider continuation after `GenuineOutsiderAt` / `GenuineOutsiderAtAny`; other K/J/prefix branches; explicit physical arrangement/d_min/image/rescale bridge and universal n=8 assembly.
+
+Guardrails Verified:
+- Zero compiler/Lean/lsp/cascade/certifier/generator/sweep/trial runs.
+- Zero edits to any previously submitted V1/V2/General/BeyondW1 artifact, active/canonical proof sources, data, audit manifest, or SQLite; zero git commits.

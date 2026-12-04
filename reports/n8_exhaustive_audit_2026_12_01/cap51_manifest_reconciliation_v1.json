@@ -1,0 +1,316 @@
+{
+  "observed_utc": "2026-12-01T06:46:08.477094+00:00",
+  "status": "static_manifest_reconciliation_not_Lean_replay",
+  "slices": [
+    {
+      "slice": 1,
+      "manifest": "present",
+      "roots": 23751,
+      "total_leaves": 4406791,
+      "units": 1357,
+      "certificate_files": 1615,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 2,
+      "manifest": "absent",
+      "aggregate_exists": false
+    },
+    {
+      "slice": 3,
+      "manifest": "present",
+      "roots": 17550,
+      "total_leaves": 2799786,
+      "units": 836,
+      "certificate_files": 838,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 4,
+      "manifest": "present",
+      "roots": 14950,
+      "total_leaves": 1024705,
+      "units": 296,
+      "certificate_files": 296,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 5,
+      "manifest": "present",
+      "roots": 12650,
+      "total_leaves": 467652,
+      "units": 134,
+      "certificate_files": 134,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 6,
+      "manifest": "present",
+      "roots": 10626,
+      "total_leaves": 481432,
+      "units": 137,
+      "certificate_files": 137,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 7,
+      "manifest": "present",
+      "roots": 8855,
+      "total_leaves": 357970,
+      "units": 102,
+      "certificate_files": 102,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 8,
+      "manifest": "present",
+      "roots": 7315,
+      "total_leaves": 212482,
+      "units": 60,
+      "certificate_files": 60,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 9,
+      "manifest": "present",
+      "roots": 5985,
+      "total_leaves": 153225,
+      "units": 44,
+      "certificate_files": 44,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 10,
+      "manifest": "present",
+      "roots": 4845,
+      "total_leaves": 150608,
+      "units": 43,
+      "certificate_files": 43,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 11,
+      "manifest": "present",
+      "roots": 3876,
+      "total_leaves": 112198,
+      "units": 32,
+      "certificate_files": 32,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 12,
+      "manifest": "present",
+      "roots": 3060,
+      "total_leaves": 68133,
+      "units": 20,
+      "certificate_files": 20,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 13,
+      "manifest": "present",
+      "roots": 2380,
+      "total_leaves": 39845,
+      "units": 12,
+      "certificate_files": 12,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 14,
+      "manifest": "present",
+      "roots": 1820,
+      "total_leaves": 41300,
+      "units": 12,
+      "certificate_files": 12,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 15,
+      "manifest": "present",
+      "roots": 1365,
+      "total_leaves": 34054,
+      "units": 10,
+      "certificate_files": 10,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 16,
+      "manifest": "present",
+      "roots": 1001,
+      "total_leaves": 23860,
+      "units": 7,
+      "certificate_files": 7,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 17,
+      "manifest": "present",
+      "roots": 715,
+      "total_leaves": 19849,
+      "units": 6,
+      "certificate_files": 6,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 18,
+      "manifest": "present",
+      "roots": 495,
+      "total_leaves": 20356,
+      "units": 6,
+      "certificate_files": 6,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 19,
+      "manifest": "present",
+      "roots": 330,
+      "total_leaves": 17276,
+      "units": 5,
+      "certificate_files": 5,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 20,
+      "manifest": "present",
+      "roots": 210,
+      "total_leaves": 9359,
+      "units": 3,
+      "certificate_files": 3,
+      "issues": [],
+      "aggregate_exists": true
+    },
+    {
+      "slice": 21,
+      "manifest": "present",
+      "roots": 126,
+      "total_leaves": 10202,
+      "units": 3,
+      "certificate_files": 3,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 22,
+      "manifest": "present",
+      "roots": 70,
+      "total_leaves": 9348,
+      "units": 3,
+      "certificate_files": 3,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 23,
+      "manifest": "present",
+      "roots": 35,
+      "total_leaves": 4723,
+      "units": 2,
+      "certificate_files": 2,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 24,
+      "manifest": "present",
+      "roots": 15,
+      "total_leaves": 15,
+      "units": 1,
+      "certificate_files": 1,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 25,
+      "manifest": "present",
+      "roots": 5,
+      "total_leaves": 5,
+      "units": 1,
+      "certificate_files": 1,
+      "issues": [],
+      "aggregate_exists": false
+    },
+    {
+      "slice": 26,
+      "manifest": "present",
+      "roots": 1,
+      "total_leaves": 1,
+      "units": 1,
+      "certificate_files": 1,
+      "issues": [],
+      "aggregate_exists": false
+    }
+  ],
+  "current_certificate_files": 3393,
+  "regular_chunks": 2999,
+  "cut_subtrees": 394,
+  "manifest_referenced_files": 3393,
+  "unreferenced_lean": [
+    "Slice20.lean"
+  ],
+  "missing_referenced_files": [],
+  "roots_in_present_manifests": 122031,
+  "leaves_in_present_manifests": 10465175,
+  "lean_files_hash_changed_from_census": [],
+  "partial_job_count": 3385,
+  "build_log_rows": 3103,
+  "build_log_unique_sources": 2669,
+  "build_log_nonzero_rc_or_bad": [],
+  "build_last_rows": [
+    {
+      "source": "Fresh/TailW/cap51/S04C0216.lean",
+      "rc": "rc=0",
+      "seconds": "25s",
+      "bad": "bad=0"
+    },
+    {
+      "source": "Fresh/TailW/cap51/S04C0217.lean",
+      "rc": "rc=0",
+      "seconds": "28s",
+      "bad": "bad=0"
+    },
+    {
+      "source": "Fresh/TailW/cap51/S04C0218.lean",
+      "rc": "rc=0",
+      "seconds": "29s",
+      "bad": "bad=0"
+    },
+    {
+      "source": "Fresh/TailW/cap51/S04C0219.lean",
+      "rc": "rc=0",
+      "seconds": "32s",
+      "bad": "bad=0"
+    },
+    {
+      "source": "Fresh/TailW/cap51/S04C0220.lean",
+      "rc": "rc=0",
+      "seconds": "29s",
+      "bad": "bad=0"
+    }
+  ],
+  "active_process_observation": [
+    "34073     1 01-23:23:44   0:00.01 zsh tail_kernel_v1/cap51_resume_v4.sh",
+    "34076 34073 01-23:23:44 900:54.22 /Library/Frameworks/Python.framework/Versions/3.14/Resources/Python.app/Contents/MacOS/Python /Users/trentpalelei/Desktop/Math Ex/experiments/n8/tail_kernel_v1/extract_width_v1.py cap51 2 /Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailW/cap51",
+    "34078 34073 01-23:23:44   0:10.36 /bin/zsh /Users/trentpalelei/Desktop/Math Ex/experiments/n8/tail_kernel_v1/compile_batch_v1.sh /Users/trentpalelei/Desktop/Math Ex/experiments/n8/tail_kernel_v1/jobs_cap51_partial_v1.txt /Users/trentpalelei/Desktop/Math Ex/experiments/n8/tail_kernel_v1/build_cap51_v1.tsv",
+    "37856     1 02-05:48:58 1090:55.53 /Library/Frameworks/Python.framework/Versions/3.14/Resources/Python.app/Contents/MacOS/Python extract_width_v1.py cap51 2 /Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailW/cap51",
+    "41928     1 02-05:28:56   0:01.67 zsh cap51_pipeline_v1.sh"
+  ],
+  "warning": "Build log is live historical evidence, not source/dependency-hashed replay. Process existence does not prove progress or eventual completion."
+}

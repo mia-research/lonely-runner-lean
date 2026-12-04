@@ -1,0 +1,121 @@
+{
+  "record": "H1FreshYPairRepairDec4V4Record",
+  "date": "2026-12-04",
+  "worker": "Claude Code CLI (claude-opus-5-5), bounded repair task from ZCode root",
+  "status": "FINAL = delivered, UNCOMPILED. Not checked, not reviewed, not accepted. The worker did not run lean, lake, the checker or a language server.",
+  "rules_line": "Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.",
+  "deliverables": [
+    "claude_scratch_2026_12_04/TailFreshOutsiderYClearMActiveNDec4V4.lean",
+    "claude_scratch_2026_12_04/TailFreshOutsiderYClearMActiveNRawJoinDec4V4.lean",
+    "claude_scratch_2026_12_04/H1FreshYPairRepairDec4V4Record.json"
+  ],
+  "placement_note": "Both .lean files sit in the scratch subdirectory as instructed. RawJoinDec4V4 line 2 reads `import TailFreshOutsiderYClearMActiveNDec4V4`, which resolves only once root copies the V4 endpoint module to D beside its other modules (the module root the checker uses). The worker placed neither file in D. Root computes the hashes.",
+  "sources_read": [
+    "D/ZCodeWorkerContract2026_12_04_v1.txt (full)",
+    "docs/n8/RULES_n8_v5.md (full)",
+    "COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt lines 70-150: FROZEN PENDING ARTIFACTS item 2, RECOMMENDED RESUME ORDER step E, LESSONS AND INCIDENTS (all items incl. 3)",
+    "D/TailFreshOutsiderYClearMActiveNDec4V3.lean (full), D/TailFreshOutsiderYClearMActiveNDec4V3.check_v1.log (full)",
+    "D/TailFreshOutsiderYClearMActiveNRawJoinDec4V3.lean (full)",
+    "D/TailKFreshReaderRollingDec3V3.lean lines 1-110 (declaration of actual_K_max_compares_active_readers, line 70)",
+    "D/TailKCSelectedDec4V10.lean (full) and its check_v1.json (exit 0, 5 standard prints)",
+    "D/TailKCSelectedRawPrefixJoinDec4V6.lean (full) and its check_v1.json (exit 0, 2 standard prints)"
+  ],
+  "not_read": "OWNER_FRAMEWORK_ANCHOR_v1.txt and the rest of the v13 handover were not read; the task named only the three handover items.",
+
+  "endpoint_module_V3_to_V4": {
+    "renames": {
+      "namespace": "N8Review.TailFreshOutsiderYClearMActiveNDec4V3 -> N8Review.TailFreshOutsiderYClearMActiveNDec4V4 (V4 lines 12 and 259)",
+      "imports": "unchanged: TailKFreshReaderRollingDec3V8, TailKCSelectedDec4V10, TailThirdHandoverV2 (lines 1-3)",
+      "header": "two lines added to the module docstring (V4 lines 10-11) naming the repair; from line 12 onward each V4 line is V3 line + 2 except where listed below"
+    },
+    "statement_preservation": "The statement of fresh_entry_high_facet_endpoint (V3 lines 72-94, V4 lines 74-96) is byte-identical apart from the +2 line offset: all hypotheses (c-selected K with hmK, b-selected M with hmMN, y clear at M, y active and selected at N with hmNP, high facet hy3 : b<3*y) and the conclusion (1/8<P, P<7/8, clearance of 1,b,c,f,x,y at P, a NoFirstClear actual step at P by a reader outside {1,b,c,f,x,y}) are kept. P<328/399 is derived inside the proof (have hPbound, from actual_HJK_endpoint_bound and the local opening gaps of the named actual moves c at K, b at M, y at N); it is not a hypothesis. Helper statements ratio_product, opening_gap, scaled_gap, clear_from_phase, actual_step_at_no_first_clear are unchanged. No 3b<y premise and no P<314/399 bound from the y-active-MN word appear in either file.",
+    "diagnostics": [
+      {
+        "kernel_location": "46:8 and 49:8 (V3), inside private clear_from_phase",
+        "fault": "`rw [mul_sub,hA]` was applied to the goals `↑n + 1/8 ≤ s*B` and `s*B ≤ ↑n + 7/8` produced by `apply clear_of_window n`; neither goal contains a subterm a*(b-c), so the rewrite failed and the helper was closed with sorryAx (the log rows for clear_from_phase and fresh_entry_high_facet_endpoint both list sorryAx).",
+        "change": "V4 lines 47-51: in each bullet, `have hsplit : s*B=s*A+s*(B-A) := by ring`, then `linarith only [hp,hsplit,hA]` (lower edge) and `linarith only [htravel,hsplit,hA]` (upper edge). `push_cast` and the failing `rw` are removed. This follows the proposed direction (s*B = s*A + s*(B-A)) but feeds the identity to linarith instead of rewriting the goal, so the step does not depend on the syntactic form of `s*B` in the goal.",
+        "derivation": "Lower: s*B = (n+1/8) + s*(B-A) and 0 < s*(B-A) give n+1/8 < s*B. Upper: s*(B-A) < 3/4 gives s*B < n+1/8+3/4 = n+7/8. Both are linear in the atoms s*B, s*A, s*(B-A), (n:ℝ); this holds whether or not linarith multiplies out products."
+      },
+      {
+        "kernel_location": "206:16 (V3)",
+        "fault": "`actual_K_max_compares_active_readers` is declared at TailKFreshReaderRollingDec3V3.lean:70 in namespace N8Review.TailKFreshReaderRollingDec3V3. The module is in the import closure (TailKFreshReaderRollingDec3V8 imports TailKFreshReaderRollingDec3V3), but V3 of this file opens only N8Review.TailKFreshReaderRollingDec3V8. TailKCSelectedDec4V10 sees the name because it opens ...Dec3V3 itself (its line 12); an `open` is not re-exported through an import.",
+        "change": "V4 lines 208-209: the call uses the full name `N8Review.TailKFreshReaderRollingDec3V3.actual_K_max_compares_active_readers`, with the same arguments as V3 and as the checked V10 lines 159-160. No new `open` was added, to avoid any new name-resolution ambiguity among opened namespaces. Comment lines 205-207 state where the name comes from.",
+        "argument_check": "Declared signature (hm : IsMove ds K (nextOpening q K)) (hq) (hwq) (hc) (hwc) (hf) (hwf), conclusion nextOpening c K ≤ nextOpening q K ∧ nextOpening f K ≤ nextOpening q K. With q:=c, c:=c, f:=f and hmK, hcmem, hcK, hcmem, hcK, hfmem, hfK, the second conjunct is nextOpening f K ≤ nextOpening c K: the actual maximum over ACTIVE readers at K, taken from the IsMove input hmK."
+      },
+      {
+        "kernel_location": "94:45 (V3), unsolved main goal",
+        "verdict": "Follows from the 206:16 fault; not an independent fault.",
+        "derivation": "The unsolved-goals context in the log ends with `L : ℝ := nextOpening f K`, the `let` at V3 line 205. It contains every hypothesis introduced up to line 204 (hbclearP, hcclearP, NC, hcMphase) and none introduced from line 206 on (hmaxK, hKL, hLM, hfclearP, hxclearP, hq...). Tactic execution in the main proof therefore stopped at the first failing tactic, the `have hmaxK` at line 206, and the remaining goal was reported at the `by` of line 94. The clear_from_phase faults did not stop the main block (hbclearP and hcclearP, which apply clear_from_phase, are present in the context); they contributed only sorryAx through the helper.",
+        "consequence": "V3 lines 207-245 were never elaborated by the kernel. They are unverified, not checked-good. V4 therefore also changes, as precautions, the parts of that tail that differ from the checked V10 pattern (listed under precautionary_changes_in_never_elaborated_tail)."
+      }
+    ],
+    "precautionary_changes_in_never_elaborated_tail": [
+      "hLM (V3 208 -> V4 212-215): `dsimp [L]; simpa only [hM] using hmaxK.2` replaced by the calc form of checked V10 lines 163-166: `L≤nextOpening c K := hmaxK.2`, `_=M := hM.symm`.",
+      "hfLphase (V3 211 -> V4 217-220): `dsimp [L]` replaced by `show f*nextOpening f K=(NF:ℝ)+1/8`, then the same `rw [nextOpening_eq hNF]; field_simp [hf.ne']` form that compiled at V3 lines 193 and 199.",
+      "hfLM (V3 212-216 -> V4 221-224): dropped the unused `hle`; `hLt : M-L≤M-K` is now `by linarith only [hKL]` without `dsimp [L]` (the checked V10 line 185 form); explicit type on `hmul`.",
+      "hfclearP (V3 217-222 -> V4 225-229): `hsum` proved by `ring` without `dsimp [L]`; `rw [hsum]; linarith only [...]` replaced by `linarith only [hsum,hfLM,hfMN,hfNP]`. Margin: 3/28+1/28+3/28 = 1/4 < 3/4.",
+      "hxclearP (V3 225-230 -> V4 232-236): `rw [hsum]; linarith only [...]` replaced by `linarith only [hsum,hxJK,hxKM,hxMN,hxNP]`. Margin: 1/12+3/28+1/12+1/4 = 11/21 < 3/4.",
+      "Unchanged in the tail: hKL (same form as checked V10 line 162), hyclearP, h1clearP (same form as V10 lines 248-252), the actual step at P and the six distinctness steps (same form as V10 lines 253-258), the final tuple (order checked against the conclusion)."
+    ],
+    "axiom_prints": "6 lines, one per declaration: opening_gap, ratio_product, scaled_gap, clear_from_phase, actual_step_at_no_first_clear, fresh_entry_high_facet_endpoint (V4 lines 253-258). No sorry, admit, native_decide or axiom in the file."
+  },
+
+  "raw_join_V3_to_V4": {
+    "renames": {
+      "namespace": "N8Review.TailFreshOutsiderYClearMActiveNRawJoinDec4V3 -> ...RawJoinDec4V4 (V4 lines 12 and 138)",
+      "import": "line 2: TailFreshOutsiderYClearMActiveNDec4V3 -> TailFreshOutsiderYClearMActiveNDec4V4; line 1 unchanged (TailKCSelectedRawPrefixJoinDec4V6, checked exit 0)",
+      "open": "N8Review.TailFreshOutsiderYClearMActiveNDec4V3 -> ...Dec4V4 (line 19); the other opens are unchanged (each is a namespace opened by the checked RawPrefixJoinDec4V6 or by V3 itself)"
+    },
+    "statement_preservation": "AtPResult, FreshAtNOutcome and the statement of actual_prefix_fresh_y_clear_M_active_N are identical to V3. Both branches stay: under b<3y the endpoint result at P=nextOpening y N; under 3y≤b (equality included) the bare face `3*y≤b`, with no further premise. When the M-selector is not b, y clear at M gives q≠y; no returned-second premise is introduced.",
+    "fault_found_by_reading_not_by_kernel": {
+      "location": "V3 lines 105-106 (rcases hReturn ...), consequences at V3 lines 108-125",
+      "feature": "The producer's second disjunct (cSelectedOutcome in RawPrefixJoinDec4V6, from c_selected_K_forces_outsider_by_b_return in TailKCSelectedDec4V10) has the shape ∃ M N q, M=… ∧ N=… ∧ 1/8<M ∧ M<7/8 ∧ q=b ∧ InWay b M ∧ IsMove ds M N ∧ 1/8<N ∧ N<7/8 ∧ five clearances at N ∧ ∃ r∈ds, InWay r N ∧ IsMove ds N (nextOpening r N) ∧ r≠1 ∧ r≠b ∧ r≠c ∧ r≠f ∧ r≠x. The third existential q is the M-selector (equal to b); the actual N-selector is the inner r.",
+      "what_forces_the_failure": "V3's pattern ⟨M,N,z,hM,hN,hMlo,hMhi,hqbM,hwbM,hmMN,hNlo,hNhi,hbN,hcN,hfN,hxN,h1N,hzm,hwz,hmz,hz1,hzb,hzc,hzf,hzx⟩ binds z to the M-selector (hqbM : z=b) and then binds hzm to the inner witness r (a real, not a membership proof), shifting every later name by one (hzx would hold r≠f ∧ r≠x). The call fresh_entry_high_facet_endpoint … hzm … would receive a real where y∈ds is expected, and z (=b) is not the N-selector the statement refers to. Expected kernel outcome: a type mismatch at the first use of hzm. Not compiled; this is a reading of the code.",
+      "change": "V4 lines 111-112: pattern ⟨M,N,qM,hM,hN,hMlo,hMhi,hqMb,hwbM,hmMN,hNlo,hNhi,hbN,hcN,hfN,hxN,h1N,z,hzm,hwz,hmz,hz1,hzb,hzc,hzf,hzx⟩: qM and hqMb name the M-selector and its equation with b (unused afterwards); z and hzm…hzx name the actual N-selector and its nine facts. Everything after this line is V3's text unchanged apart from the qualified endpoint name below.",
+      "same_or_different_mechanism": "An implementation fault in the destructuring, not a mathematical case: the producer already returns the N-selector as an explicit IsMove witness; V4 reads the right component."
+    },
+    "other_changes": [
+      "V4 lines 82-83: the producer call uses the full name N8Review.TailKCSelectedRawPrefixJoinDec4V6.actual_prefix_c_selected_K_continuation. A grep of D shows the short name declared in RawPrefixJoinDec4V1-V6; only V6 is in this import closure, so this is a precaution, not a repair.",
+      "V4 lines 118-119: the endpoint call uses the full name N8Review.TailFreshOutsiderYClearMActiveNDec4V4.fresh_entry_high_facet_endpoint (same reason; the short name is also declared in the V1-V3 endpoint modules, none of which is imported).",
+      "Endpoint call argument order checked against the V4 signature: hno hmin hbmem hcmem hfmem hxmem hymem:=hzm hb19 hcb hfc hcx hxb:=hxb' hHlo hHhi hwxH hJ hwBJ hK hcK hfK hmK (IsMove ds K (nextOpening c K) after `subst r`) hM hwbM hN hmMN hyclearM:=hyclearM' hyN:=hwz hP (rfl, fixes P:=nextOpening y N) hmNP:=hmz hy3:=hyhigh."
+    ],
+    "axiom_prints": "3 lines: AtPResult, FreshAtNOutcome, actual_prefix_fresh_y_clear_M_active_N (V4 lines 135-137)."
+  },
+
+  "unverified_without_a_compiler": [
+    "Neither file has been through the kernel. Every claim above about elaboration is a reading of the source.",
+    "clear_from_phase V4: that linarith closes both edges from hsplit, hA and hp/htravel (the arithmetic is linear in the named atoms; not executed).",
+    "Endpoint V4 lines 205-251 (the tail V3 never elaborated): the qualified call and its implicit-argument unification; hKL `dsimp [L]` (form checked in V10, not here); the calc in hLM, which depends on L unfolding definitionally to nextOpening f K (form checked in V10); `show` in hfLphase and the following rw/field_simp; the linarith steps in hfLM, hfclearP, hxclearP; the final anonymous-constructor tuple.",
+    "RawJoin V4 as a whole: no version of it has been through the kernel. In particular: rcases through the private abbrev cSelectedOutcome of RawPrefixJoinDec4V6 (expected to unfold, being reducible; unchecked); the `subst r`, `subst z`, `subst q` steps; the anonymous constructors against the private abbrevs FreshAtNOutcome and AtPResult; `le_of_not_gt hyhigh` producing 3*y≤b (the lemma name compiled in TailKFreshReaderRollingDec3V3 line 58).",
+    "That no ambiguity arises among the opened namespaces in RawJoin V4 (the opens are V3's; the two calls are now fully qualified, which removes ambiguity for those two names only).",
+    "Linter warnings (unused hmMN, hyclearM, hmNP in the endpoint; unused qM, hqMb in the join) are expected; warnings do not affect exit status."
+  ],
+
+  "complement_PARTIAL": [
+    "The endpoint covers only the high facet b<3y of the c-selected-K, b-selected-M, fresh-y-selected-N word with y clear at M. Its conclusion is a new actual reader at P outside {1,b,c,f,x,y}; who that reader is, and the continuation after P, are not addressed.",
+    "Low face 3y≤b (equality included) is retained as an explicit outcome in FreshAtNOutcome and is not resolved by either file.",
+    "N-selector z≠y: retained as an outcome, not continued.",
+    "M-selector outside {b,c,f,x,1} (first disjunct): retained with q≠y added, not continued.",
+    "Branches of the raw-prefix producer that this join does not enter: q≠b at J; r≠c at K; c or f not active at K (the hcK/hfK guard).",
+    "No physical per-runner join: the result is in normalized readings over ds under the producer's hypotheses; the arrangement, subject, d_min, image and time-rescaling joins (contract item 9) are not supplied here.",
+    "Branch reachability is not shown: the theorems are conditional on the actual word's IsMove inputs (handover lesson 6)."
+  ],
+
+  "exceptions_met": [
+    {
+      "item": "RawJoin V3 destructuring misalignment",
+      "i_feature": "the third existential of the producer's second disjunct is the M-selector; the N-selector is nested one level deeper",
+      "ii_forcing": "the shape of cSelectedOutcome (RawPrefixJoinDec4V6 lines 27-32) and of c_selected_K_forces_outsider_by_b_return's conclusion (TailKCSelectedDec4V10 lines 71-76)",
+      "iii_same_or_different": "implementation fault, not a mathematical case; same IsMove witness mechanism as the rest"
+    },
+    {
+      "item": "V3 main-goal error at 94:45",
+      "i_feature": "context frozen at the `let L` of line 205",
+      "ii_forcing": "the unknown identifier at line 206 stops the tactic block",
+      "iii_same_or_different": "consequence of the 206:16 fault, not a separate fault"
+    }
+  ],
+
+  "framework_note": "Objects used: InWay, nextOpening, IsMove, NoFirstClear, the actual maximum over active readers at K (from hmK), and exact local travel bounds attached to the named actual moves c at K, b at M, y at N. No density, coverage, budget, cap or clock formula. All constants are exact rationals.",
+  "hashes": "Not computed by the worker; root computes them."
+}

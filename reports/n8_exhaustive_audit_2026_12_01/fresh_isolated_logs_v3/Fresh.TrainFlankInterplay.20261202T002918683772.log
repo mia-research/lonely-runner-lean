@@ -1,0 +1,15 @@
+Fresh/TrainFlankInterplay.lean:121:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Fresh/TrainFlankInterplay.lean:128:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Fresh.TrainFlankInterplay.twoSlowTrain_scale_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TrainFlankInterplay.twoSlowTrain_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TrainFlankInterplay.pairLeft_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TrainFlankInterplay.pairRight_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TrainFlankInterplay.pair_cover_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TrainFlankInterplay.pairTrainOpening_scale_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TrainFlankInterplay.pairTrainOpening_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TrainFlankInterplay.openingClump_imp_pairTrainOpening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TrainFlankInterplay.polynomialPairTrain_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]

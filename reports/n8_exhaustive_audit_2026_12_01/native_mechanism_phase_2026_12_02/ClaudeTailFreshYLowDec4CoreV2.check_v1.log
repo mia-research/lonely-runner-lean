@@ -1,0 +1,47 @@
+'_private.ClaudeTailFreshYLowDec4CoreV2.0.N8Review.ClaudeTailFreshYLowDec4CoreV2.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV2.0.N8Review.ClaudeTailFreshYLowDec4CoreV2.own_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV2.0.N8Review.ClaudeTailFreshYLowDec4CoreV2.ratio_travel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV2.0.N8Review.ClaudeTailFreshYLowDec4CoreV2.ratio_travel_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV2.0.N8Review.ClaudeTailFreshYLowDec4CoreV2.gap_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV2.0.N8Review.ClaudeTailFreshYLowDec4CoreV2.clear_after_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV2.0.N8Review.ClaudeTailFreshYLowDec4CoreV2.recapture_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV2.0.N8Review.ClaudeTailFreshYLowDec4CoreV2.threshold_reader' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV2.0.N8Review.ClaudeTailFreshYLowDec4CoreV2.one_clear_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV2.0.N8Review.ClaudeTailFreshYLowDec4CoreV2.step_or_lonely' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV2.0.N8Review.ClaudeTailFreshYLowDec4CoreV2.entry_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV2.0.N8Review.ClaudeTailFreshYLowDec4CoreV2.chain_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailFreshYLowDec4CoreV2.fresh_low_P_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeTailFreshYLowDec4CoreV2.fresh_y_recapture_thresholds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailFreshYLowDec4CoreV2.fresh_y_wide_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeTailFreshYLowDec4CoreV2.low_b_step_retains_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeTailFreshYLowDec4CoreV2.retained_by_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV2.0.N8Review.ClaudeTailFreshYLowDec4CoreV2.low_mid_Q' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailFreshYLowDec4CoreV2.fresh_low_mid_facet' depends on axioms: [propext, Classical.choice, Quot.sound]

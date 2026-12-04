@@ -1,0 +1,513 @@
+[
+  {
+    "repository": "/Users/trentpalelei/Desktop/Math Ex",
+    "head": "bcf24d31411dd36dada953182766dfdf4ced5c93",
+    "refs": [
+      {
+        "ref": "refs/heads/btc-ranked-menu-arc-2026-07-17",
+        "commit": "93b29d3877561cc4475b6f3590f07c7bd1c94b9c",
+        "tree": "627b01062e564d6faec1f0daddf60e7ad50f875f"
+      },
+      {
+        "ref": "refs/heads/claude/adoring-feistel",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/adoring-ritchie",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/agitated-booth",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/agitated-pike",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/amazing-tesla-1d8855",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/awesome-curie",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/blissful-brown",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/busy-darwin",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/condescending-morse",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/confident-feistel",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/cool-spence",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/cranky-tereshkova-6c86cd",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/crazy-einstein",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/crazy-ramanujan-d527c2",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/crazy-wilson",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/dazzling-bhabha",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/dazzling-burnell",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/determined-wu",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/distracted-satoshi",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/elastic-carson",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/epic-williams",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/fervent-bartik",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/goofy-fermat-e2ce56",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/gracious-einstein",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/great-hamilton",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/great-ishizaka",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/great-morse",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/happy-dirac-d1e6ea",
+        "commit": "f71f72ad4650e64050d444be7f0f3ca9a8c07471",
+        "tree": "94a0c235397404f499888b5736134a49b698fa5e"
+      },
+      {
+        "ref": "refs/heads/claude/hardcore-ritchie",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/hopeful-hypatia",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/hungry-nash",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/infallible-dhawan",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/inspiring-einstein-1d29b6",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/interesting-noyce",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/jovial-meitner-2744f4",
+        "commit": "f71f72ad4650e64050d444be7f0f3ca9a8c07471",
+        "tree": "94a0c235397404f499888b5736134a49b698fa5e"
+      },
+      {
+        "ref": "refs/heads/claude/keen-chandrasekhar",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/kind-bhabha",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/kind-wozniak-7f4438",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/laughing-mccarthy",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/magical-banach",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/mystifying-germain-d71c5b",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/mystifying-kapitsa",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/nervous-ride",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/nervous-zhukovsky",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/nice-brahmagupta-1c9726",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/nice-goldwasser",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/nostalgic-jang",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/peaceful-cori",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/peaceful-euler",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/pedantic-bohr",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/pensive-mccarthy",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/quizzical-kare-8b8b9b",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/recursing-shtern",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/relaxed-cartwright",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/relaxed-mccarthy",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/reverent-zhukovsky",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/romantic-shirley",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/sad-elbakyan-025502",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/sharp-thompson",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/silly-noyce-1d8e78",
+        "commit": "f71f72ad4650e64050d444be7f0f3ca9a8c07471",
+        "tree": "94a0c235397404f499888b5736134a49b698fa5e"
+      },
+      {
+        "ref": "refs/heads/claude/sleepy-torvalds",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/stoic-wright",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/stupefied-hodgkin",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/tender-varahamihira",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/trusting-goldberg",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/upbeat-mcclintock",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/vigorous-beaver",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/vigorous-dhawan-a56d9a",
+        "commit": "a15a73c2d5de6418c642195c1a997d0a35ced2d9",
+        "tree": "243c6ffec805ec67fdea4c9b986de9f239ef9532"
+      },
+      {
+        "ref": "refs/heads/claude/vigorous-hopper",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/wizardly-golick",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/wonderful-einstein-307d69",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/claude/youthful-morse",
+        "commit": "af85cb30c58e6a1d53dbaa2be790824d20c00c8e",
+        "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984"
+      },
+      {
+        "ref": "refs/heads/main",
+        "commit": "a15a73c2d5de6418c642195c1a997d0a35ced2d9",
+        "tree": "243c6ffec805ec67fdea4c9b986de9f239ef9532"
+      },
+      {
+        "ref": "refs/heads/n8-fresh-2026-10-30",
+        "commit": "5727873a22af1c57344277c62a5113b979b796aa",
+        "tree": "c655e9be0d2662e26803f767f58412cdf5cdc668"
+      },
+      {
+        "ref": "refs/heads/n8-fresh-2026-11",
+        "commit": "bcf24d31411dd36dada953182766dfdf4ced5c93",
+        "tree": "9734d6743fb47f61e5d09c452f60c50b9b614398"
+      },
+      {
+        "ref": "refs/heads/worktree-n8-handoff-2026-11-23",
+        "commit": "e53ffb8c47b3cedd913c48f15115d0862090e387",
+        "tree": "b3854dadd392f288c4f70ecd502ccbb440266da3"
+      },
+      {
+        "ref": "refs/remotes/origin/HEAD",
+        "commit": "4fddf440403b234943454d149ff06d94e70e0d27",
+        "tree": "07ccbfb9c2353fb25937c95dbbf8424444c26164"
+      },
+      {
+        "ref": "refs/remotes/origin/codex/n8-symbolic-window-replacement",
+        "commit": "efc667d43f125306e2c332668ef042248f9205f8",
+        "tree": "a59be0c54772165f86916d28561ec5f322f9320b"
+      },
+      {
+        "ref": "refs/remotes/origin/main",
+        "commit": "18d75250fa79d98cfdf2388264864996a5f4ece2",
+        "tree": "fe3159a6bfc67218b775d0603732d8df0140aa66"
+      },
+      {
+        "ref": "refs/remotes/origin/n7-case-a5-repr-cases",
+        "commit": "4fddf440403b234943454d149ff06d94e70e0d27",
+        "tree": "07ccbfb9c2353fb25937c95dbbf8424444c26164"
+      },
+      {
+        "ref": "refs/remotes/origin/n8-fresh-2026-10-30",
+        "commit": "5727873a22af1c57344277c62a5113b979b796aa",
+        "tree": "c655e9be0d2662e26803f767f58412cdf5cdc668"
+      },
+      {
+        "ref": "refs/remotes/origin/n8-fresh-2026-11",
+        "commit": "bcf24d31411dd36dada953182766dfdf4ced5c93",
+        "tree": "9734d6743fb47f61e5d09c452f60c50b9b614398"
+      }
+    ],
+    "unique_trees": 10,
+    "worktrees": "worktree /Users/trentpalelei/Desktop/Math Ex\nHEAD bcf24d31411dd36dada953182766dfdf4ced5c93\nbranch refs/heads/n8-fresh-2026-11\n\nworktree /Users/trentpalelei/.codex/worktrees/0f4f/Math Ex\nHEAD 8757e2e72307890daf793626d22642913078fead\ndetached\n\nworktree /Users/trentpalelei/.codex/worktrees/3364/Math Ex\nHEAD a15a73c2d5de6418c642195c1a997d0a35ced2d9\ndetached\n\nworktree /Users/trentpalelei/.codex/worktrees/5bd1/Math Ex\nHEAD af85cb30c58e6a1d53dbaa2be790824d20c00c8e\ndetached\n\nworktree /Users/trentpalelei/.codex/worktrees/99b0/Math Ex\nHEAD c4f97354ee2ef4ce745bbf743ab1d6ca5ce842c5\ndetached\n\nworktree /Users/trentpalelei/.codex/worktrees/9d7a/Math Ex\nHEAD 5b1d255a7a0ddcfebbc89f97e6de43fbbd0c488c\ndetached\n\nworktree /Users/trentpalelei/.codex/worktrees/b1d7/Math Ex\nHEAD af85cb30c58e6a1d53dbaa2be790824d20c00c8e\ndetached\n\nworktree /Users/trentpalelei/.codex/worktrees/bcd0/Math Ex\nHEAD af85cb30c58e6a1d53dbaa2be790824d20c00c8e\ndetached\n\nworktree /Users/trentpalelei/.codex/worktrees/e580/Math Ex\nHEAD 51ae1b82df9b15356588dd7708e96c792c69afaa\ndetached\n\nworktree /Users/trentpalelei/Desktop/Math Ex/.claude/worktrees/cranky-tereshkova-6c86cd\nHEAD f71f72ad4650e64050d444be7f0f3ca9a8c07471\ndetached\n\nworktree /Users/trentpalelei/Desktop/Math Ex/.claude/worktrees/n8-handoff-2026-11-23\nHEAD e53ffb8c47b3cedd913c48f15115d0862090e387\nbranch refs/heads/worktree-n8-handoff-2026-11-23\n\nworktree /Users/trentpalelei/Desktop/Math Ex/.claude/worktrees/nice-brahmagupta-1c9726\nHEAD af85cb30c58e6a1d53dbaa2be790824d20c00c8e\ndetached\n\nworktree /Users/trentpalelei/Desktop/Math Ex/.claude/worktrees/reverent-zhukovsky\nHEAD af85cb30c58e6a1d53dbaa2be790824d20c00c8e\nbranch refs/heads/claude/reverent-zhukovsky\n\nworktree /Users/trentpalelei/Desktop/Math Ex/.claude/worktrees/wonderful-einstein-307d69\nHEAD af85cb30c58e6a1d53dbaa2be790824d20c00c8e\ndetached\n\n"
+  },
+  {
+    "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+    "head": "4fddf440403b234943454d149ff06d94e70e0d27",
+    "refs": [
+      {
+        "ref": "refs/heads/codex/n8-filter-assembly",
+        "commit": "be313ef0242e48cb0da9b53e21d98f1de1d444b4",
+        "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414"
+      },
+      {
+        "ref": "refs/heads/main",
+        "commit": "18d75250fa79d98cfdf2388264864996a5f4ece2",
+        "tree": "fe3159a6bfc67218b775d0603732d8df0140aa66"
+      },
+      {
+        "ref": "refs/heads/n7-case-a5-repr-cases",
+        "commit": "4fddf440403b234943454d149ff06d94e70e0d27",
+        "tree": "07ccbfb9c2353fb25937c95dbbf8424444c26164"
+      },
+      {
+        "ref": "refs/remotes/n8cloud-union/union",
+        "commit": "81a7a1095ac5c1ac8b537455aedfb0b3fd09f0af",
+        "tree": "7a139ad6f457009c2a4ddaf10b62fdfea5bb3608"
+      },
+      {
+        "ref": "refs/remotes/n8cloud/HEAD",
+        "commit": "3f362704205fb88a6d67af1c8a95a6b415e04999",
+        "tree": "b63e017b381ee8c8b27dd3f2704b74f76d30b735"
+      },
+      {
+        "ref": "refs/remotes/n8cloud/claude/manuscript-paper-cleanup-ropemz",
+        "commit": "2241bd1b1a0e20f6e6d4f023900a825838cd2f1d",
+        "tree": "cc2a515fd5786e5353001bbfb4869725e477974e"
+      },
+      {
+        "ref": "refs/remotes/n8cloud/claude/n8-pair-moduli-tests",
+        "commit": "b184dd303ad0682199b28f0935e90626f71e076b",
+        "tree": "4f773245c01e77769b298605393e1af46ad703a2"
+      },
+      {
+        "ref": "refs/remotes/n8cloud/claude/vibrant-mayer-tb6aag",
+        "commit": "95c585684511ed89edb3a3ad86656b015a8dac11",
+        "tree": "16ccb97f0c48e43edfe35a06bc1b41b760b6d11e"
+      },
+      {
+        "ref": "refs/remotes/n8cloud/codex/n8-filter-assembly",
+        "commit": "be313ef0242e48cb0da9b53e21d98f1de1d444b4",
+        "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414"
+      },
+      {
+        "ref": "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay",
+        "commit": "281a8c035ad12f64566272584cd7ee3f64ffa043",
+        "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2"
+      },
+      {
+        "ref": "refs/remotes/n8cloud/main",
+        "commit": "3f362704205fb88a6d67af1c8a95a6b415e04999",
+        "tree": "b63e017b381ee8c8b27dd3f2704b74f76d30b735"
+      },
+      {
+        "ref": "refs/remotes/origin/HEAD",
+        "commit": "4fddf440403b234943454d149ff06d94e70e0d27",
+        "tree": "07ccbfb9c2353fb25937c95dbbf8424444c26164"
+      },
+      {
+        "ref": "refs/remotes/origin/codex/n8-symbolic-window-replacement",
+        "commit": "efc667d43f125306e2c332668ef042248f9205f8",
+        "tree": "a59be0c54772165f86916d28561ec5f322f9320b"
+      },
+      {
+        "ref": "refs/remotes/origin/main",
+        "commit": "18d75250fa79d98cfdf2388264864996a5f4ece2",
+        "tree": "fe3159a6bfc67218b775d0603732d8df0140aa66"
+      },
+      {
+        "ref": "refs/remotes/origin/n7-case-a5-repr-cases",
+        "commit": "4fddf440403b234943454d149ff06d94e70e0d27",
+        "tree": "07ccbfb9c2353fb25937c95dbbf8424444c26164"
+      },
+      {
+        "ref": "refs/remotes/origin/n8-fresh-2026-10-30",
+        "commit": "072ed823eca44c8aebb1431f427b55f723b86e36",
+        "tree": "1cd46ee8fc2e8fa0053d1ec307b87b6eabcbac9f"
+      }
+    ],
+    "unique_trees": 11,
+    "worktrees": "worktree /Users/trentpalelei/Desktop/Math Ex/LonelyRunner\nHEAD 4fddf440403b234943454d149ff06d94e70e0d27\nbranch refs/heads/n7-case-a5-repr-cases\n\nworktree /private/tmp/lrc-n8-filter-assembly-codex\nHEAD be313ef0242e48cb0da9b53e21d98f1de1d444b4\nbranch refs/heads/codex/n8-filter-assembly\nprunable gitdir file points to non-existent location\n\n"
+  }
+]

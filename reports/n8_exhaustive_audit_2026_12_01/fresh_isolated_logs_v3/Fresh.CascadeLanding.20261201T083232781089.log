@@ -1,0 +1,11 @@
+Fresh/CascadeLanding.lean:129:50: warning: unused variable `hlr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/CascadeLanding.lean:147:48: warning: unused variable `hlr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.OneMover.holds_clear' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.not_holds_inWay' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.not_holds_len' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.cascade_lands' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.lonely_insert_iff' depends on axioms: [propext, choice, Quot.sound]

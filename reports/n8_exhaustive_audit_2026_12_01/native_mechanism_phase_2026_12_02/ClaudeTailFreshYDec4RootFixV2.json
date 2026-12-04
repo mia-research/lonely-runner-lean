@@ -1,0 +1,8 @@
+{
+  "author": "root",
+  "reason": "High CoreV1 terminalfailed line152 restricted linarith:3f<c and3c<b yield9f<b; weaken to7f<b also needs0<f, already in context. Added hf to explicit linarithonly premises; no mathematical premise added. Dependency rebound in new JoinV2; V1 unchanged.",
+  "sources": {
+    "ClaudeTailFreshYDec4CoreV2.lean": "e5001b6998b09d4b898760ec52ae4f45195195a05bd38b0d9f094dafba961940",
+    "ClaudeTailFreshYDec4JoinV2.lean": "caae6c93dd7361a9c25ca8e3d777cb2997822dc1fc561eaa339747abf7f3207d"
+  }
+}

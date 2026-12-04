@@ -1,0 +1,14 @@
+{
+  "at_utc": "2026-12-03T22:45:30.271993+00:00",
+  "status": "Frozen on explicit FINAL checkpoint; uncredited pending serial checks, independent correctness/FRAME review and integration",
+  "artifacts": {
+    "ZCodeTailKOneActiveDec4CoreV2.lean": "f7f969d4e471eddeb46fd5a0aacb66a6183fe4eb57d86d6349a48e98084c58ef",
+    "ZCodeTailKFSelectedGeneralDec4V1.lean": "d773fed772d363e36d0e2531ae9bab4ca29d10ebf0e7fcd4b164a0e6fc9fe942",
+    "ZCodeTailKOneActiveBeyondW1Dec4V1.lean": "1bf7bc8467a1e6c17342e91672f8390ed17d3162e658d785ee3478de8d758748",
+    "ZCodeTailKOneActiveDec4CasesV2.lean": "47833ddd33fe23b37623b35fd910296fb1583fe944fbe2c2a262af77e70afb37",
+    "ZCodeTailKOneActiveDec4JoinV2.lean": "97864ba59a2d1d05125e1104948a2de4d8b7fb05667b1aaf5b9212f9ce0a2b0b",
+    "ZCodeTailKOneActiveDec4FixNoteV2.md": "98dcf2d21e73f67c7978add203a11d47dd29492967d1c0066b571b968d467780",
+    "ZCodeTailKFSelectedGeneralDec4ReportV1.md": "ad3399044499ed98a92da02ac7d4a77e4b057a81966f81d87b75d68fcbc93250",
+    "ZCodeTailKOneActiveDec4CheckpointV2.txt": "1504f33cf1c8243f59960703d34039b9dc8c52ae870646ccbdac9ba7b144e167"
+  }
+}

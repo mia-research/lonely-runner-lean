@@ -1,0 +1,170 @@
+[
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Framework.lean",
+    "sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+    "bytes": 8375,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandNoCarve.lean",
+    "sha256": "15eae968eefa52f39fdbc0a7bedf136629f6212a7edea29fbc6e88d053ae7233",
+    "bytes": 20655,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssemblyReduced.lean",
+    "sha256": "6b7f30957a00091dd87816928733b52c53bee9e71071394387af96fe6dca3326",
+    "bytes": 1047,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean",
+    "sha256": "047dc8253f43578c9eae92dbacd0747094928c7262f59be0e0e6eef70c43c0c0",
+    "bytes": 2538,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandComp.lean",
+    "sha256": "227636e53001b6ac6acd2b43095a1fc706d09ecd15fb64694808e368003d370c",
+    "bytes": 40342,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandCompBoxes.lean",
+    "sha256": "8ba1ee232cde58e3e1b29d6f66b21dac7f487b25e3dd1ea80252cf952fa0e1b2",
+    "bytes": 54493,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Band1723Tranche.lean",
+    "sha256": "c1a6be7b0ae78ffd68fab1c099ab4c9833748eb0565d79c981287b82ff811624",
+    "bytes": 269243,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandWin2529Grand.lean",
+    "sha256": "69b4a10790a5c137eae97a8364fb18d48fdc8ad12ab71dc31fe628bd819b1808",
+    "bytes": 1171937,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/SortPerm7.lean",
+    "sha256": "8231051eeb6a9b2389faccf83732f1e2498a9a2fe5710b907010eb901e12255f",
+    "bytes": 6865,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailDispatchRebuilt.lean",
+    "sha256": "44a781543615646e782f95087a3354c3b387dfe854e6f3eb4b7cca941a263b39",
+    "bytes": 19387,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailSlowWidthKernel.lean",
+    "sha256": "16bdfa8b761fdc8739bb5adc546f51ff0059b5c70ff0bdb98cfd402f38a9e8dd",
+    "bytes": 6290,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailTwoFastKernel.lean",
+    "sha256": "90db39fa918c6f0d4bf8342baacbddffd1781d5ce2226a28df7ddd52edb0f797",
+    "bytes": 13771,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Kernel.lean",
+    "sha256": "09cccdb7848282aab083a3eb18756ef55c6cb2c34dc8934df24976eb44a0d8dc",
+    "bytes": 6338,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FilterSkeleton.lean",
+    "sha256": "771c235903212ac48d2e04ca53c0acd7071c6450cca3dde8672e08b45ce28bd4",
+    "bytes": 17565,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/KTaxonomy.lean",
+    "sha256": "808c0bcbc3fbe45e1240ecc6c07fb2225e41b794158d5643eefa3c441ea13a51",
+    "bytes": 54845,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/ShapeRoot.lean",
+    "sha256": "4f05f6741d62d6b06061dcd09df4f5f36ca52cfd049766ec70eef60da1c99a69",
+    "bytes": 10733,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/CatalogueCoalescence.lean",
+    "sha256": "61d0f3f099ccde3ddb3d4383ad232712e93e755270cf5e46f12d6762f3591361",
+    "bytes": 2175,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/RouteAssembly.lean",
+    "sha256": "65381a4aa34dcffab0229cf5ae2386f4322c26b5ef5e185be78c7f30ed008aac",
+    "bytes": 3946,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/NeighbourEnds.lean",
+    "sha256": "a2d49aed32b8a671bc7ec6dad27e4afd2e6e8e897248e939981ab072313442e9",
+    "bytes": 6402,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/NativeOneReaderDeformation.lean",
+    "sha256": "d4a2fe528a093eba0976937b5065bbaff94d9b0b4fa17d0c6901ff82a5d83a0c",
+    "bytes": 13705,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/NativeFixedPrefixTransport.lean",
+    "sha256": "421cdb4b7bb1e60c8336861b23e782598b8be722c0a413a1821e5d5c1517176f",
+    "bytes": 10901,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/NativeAffineMoveFaces.lean",
+    "sha256": "b9152ec43d20f3c356f07eae40c78959df048a61146dbe05e20c4426d147d7c6",
+    "bytes": 10678,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/RatioDecisions.lean",
+    "sha256": "e1eba2243d82afe322e2abad0dacbec453f1ef9c30689e09468b62ad0c6733e2",
+    "bytes": 13790,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  },
+  {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/QuotientReduction.lean",
+    "sha256": "5da5209fbb1f7b1a0ad84554221909aa3074fcc129492d539c11bd32d858bdc2",
+    "bytes": 30589,
+    "inspection": "selected semantic statements and bodies; generated disjunctions read structurally, not term by term",
+    "matches_root_census": true
+  }
+]

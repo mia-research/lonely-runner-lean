@@ -1,0 +1,18 @@
+[
+  {
+    "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeTailFreshYDec4CoreV1.lean",
+    "sha256": "544ee20f20e2ea18e98bdf908db66ec8a5e2382e93ba5df6b8c17727c34c04a8"
+  },
+  {
+    "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeTailFreshYDec4JoinV1.lean",
+    "sha256": "1de75b0677ecbbc6a92f9872a0f6c57bf7d7e58ae6533019e031a86b0a3eb30e"
+  },
+  {
+    "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeTailFreshYDec4ReportV1.md",
+    "sha256": "bec0e4dea81ce3004c611ade896a248c8dc39908b1efc8870dac6fb480efbab5"
+  },
+  {
+    "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeTailFreshYDec4RecordV1.json",
+    "sha256": "541a7d94dd36d89d235affa980a52ec03c11651c424a5c59a0165d4aa67eda7a"
+  }
+]

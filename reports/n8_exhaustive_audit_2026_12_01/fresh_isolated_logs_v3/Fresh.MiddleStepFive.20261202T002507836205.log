@@ -1,0 +1,5 @@
+'Fresh.MiddleStepFive.middle_at_opening' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.MiddleStepFive.middle_five_lower' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.MiddleStepFive.middle_five_upper' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.MiddleStepFive.middle_five_lower_readings' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.MiddleStepFive.middle_five_upper_readings' depends on axioms: [propext, choice, Quot.sound]

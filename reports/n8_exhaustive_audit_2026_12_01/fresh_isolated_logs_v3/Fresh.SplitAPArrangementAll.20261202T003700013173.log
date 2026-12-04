@@ -1,0 +1,2 @@
+'Fresh.SplitAPArrangement.two_block_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPArrangement.twoAPBlock_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]

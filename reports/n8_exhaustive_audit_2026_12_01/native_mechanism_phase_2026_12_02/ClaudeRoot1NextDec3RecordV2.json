@@ -1,0 +1,37 @@
+{
+  "record": "ClaudeRoot1NextDec3RecordV2",
+  "supersedes": "ClaudeRoot1NextDec3RecordV1.json (kept)",
+  "date": "2026-12-03",
+  "report": "ClaudeRoot1NextDec3ReportV4.md",
+  "files": [
+    {"file": "ClaudeRoot1NextDec3SelectorV1.lean", "decls": 10, "status": "L (root: exit 0, standard three axioms)"},
+    {"file": "ClaudeRoot1NextDec3LandingV2.lean", "decls": 20, "status": "L (root: exit 0, standard three axioms)"},
+    {"file": "ClaudeRoot1NextDec3TailV2.lean", "decls": 5, "status": "DRAFT-L, queued for root"},
+    {"file": "ClaudeRoot1NextDec3AssemblyV2.lean", "decls": 7, "status": "DRAFT-L, queued for root"},
+    {"file": "ClaudeRoot1NextDec3ReachabilityV1.lean", "decls": 8, "axiom_prints": 8, "imports": "ClaudeRoot1NextDec3AssemblyV2", "status": "DRAFT-L, new; isolated reviewer: no defect found"},
+    {"file": "ClaudeRoot1NextDec3CheckV1.py", "status": "root run: exit 0, ALL PASS"}
+  ],
+  "retained_uncredited": ["ClaudeRoot1NextDec3LandingV1.lean", "ClaudeRoot1NextDec3TailV1.lean", "ClaudeRoot1NextDec3AssemblyV1.lean"],
+  "corrections_to_ReportV3": [
+    "x3 at V1/V2 is automatically clear under YEntry plus slow return (rn_slow_x3_face, DRAFT-L); not an unexplained branch",
+    "X->Z->Y and X->W->Y were overstated as unconditional; AssemblyV2 takes hY : YEntry -> YTailOK; X->Z unconditional only via rn_residual_Z_branch_fixes (DRAFT-L)",
+    "withdrawn: 'U branch reachable only through W->Y'; Z entry excluded (DERIVED; DRAFT-L rn_Z_entry_no_lap8); direct X5->Y entry not excluded by YEntry and Root1Domain alone"
+  ],
+  "main_theorems": {
+    "AssemblyV2.rn_root1_cascade_fixes_ext": "Root1Domain g -> (ReachesX g -> not XClear g -> YEntry g -> YTailOK g) -> CascadeFixes (readings g) (1/8)",
+    "ReachabilityV1.rn_root1_cascade_fixes_ext_R": "Root1Domain g -> (ReachesX g -> not XClear g -> YEntry g -> YTailOKR g) -> CascadeFixes (readings g) (1/8)",
+    "ReachabilityV1.rn_residual_Z_branch_fixes": "Root1Domain g -> ReachesX g -> not XClear g -> not X5Band g -> ZBand g -> CascadeFixes (readings g) (1/8)"
+  },
+  "scope": "conditional; NOT unconditional Root1 closure; no counting bridge",
+  "not_understood": {
+    "set": "ReachesX and not XClear and YEntry and not YTailOKR (entry direct X5->Y or W->Y)",
+    "branches": [
+      "x1 return, not VClear1R: x4 lap 2 (17/g4) or x6 lap 10 (81/g6)",
+      "x2 return, not VClear2R: x1 lap 1 (9/g1), x4 lap 2 (17/g4), x6 lap 10 (81/g6)",
+      "x6 lap 8 at Y, not UClear: x1/x2 lap 1 (9/gi) or x4 lap 2 (17/g4); which entries reach it is not understood"
+    ]
+  },
+  "gates": ["rules-auditor on ReportV4: one rule-18 finding, fixed", "isolated reviewer on ReachabilityV1: no defect found"],
+  "owed": ["root compile + axiom prints: TailV2, AssemblyV2, ReachabilityV1"],
+  "not_claimed": ["saved-cell membership or coverage (band worker)", "item 1 (h1 worker)", "population or gap counts"]
+}

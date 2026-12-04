@@ -1,0 +1,315 @@
+{
+ "ACTIVE_WORKFLOW": {
+  "zcode_root_2026_12_04": {
+   "resume_queue_status": [
+    {
+     "module": "TailFSelectedPremiseDischargeDec4V5",
+     "status": "checked (handover)",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE; two MINOR unused-premise notes recorded)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "Root50BSelectorDec4V6",
+     "status": "checked (handover)",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "TailFSelectedRecaptureAdapterDec4V2",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedRecaptureAdapterDec4V3",
+     "status": "root-authored; checked exit 0",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE; MINOR notes shared with V5)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V1",
+     "status": "never checked",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V2",
+     "status": "root rebase; FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V3",
+     "status": "checked exit 0",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNDec4V3",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNDec4V4",
+     "status": "Claude repair; checked exit 0, 6 axiom prints",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V3",
+     "status": "never checked",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V4",
+     "status": "Claude rebase (also rebinds the N-step selector witness); checked exit 0, 3 axiom prints",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "ClaudeTailNativeRecaptureMapDec4CoreV1",
+     "status": "checked exit 0, 14 axiom prints",
+     "next": "review running",
+     "integration": "in the V42 import closure as a dependency of the AfterX join only; own review running; not listed in V42"
+    },
+    {
+     "module": "ClaudeTailNativeRecaptureMapDec4JoinV1",
+     "status": "checked exit 0, 1 axiom print",
+     "next": "review running",
+     "integration": "in the V42 import closure as a dependency of the AfterX join only; own review running; not listed in V42"
+    },
+    {
+     "module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+     "status": "checked exit 0, 20 axiom prints",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "ClaudeTailAfterXFastReturnDec4JoinV1",
+     "status": "checked exit 0, 1 axiom print",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "ZCodeTailKAnchorAfterDec4V1",
+     "status": "FAILED (retained): 328:63, 329:63, 331:62",
+     "next": "V2 repair by ZCode subagent, running",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50XActualSelectorDec4V10",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50XActualSelectorDec4V11",
+     "status": "codex repair, statements unchanged; checked exit 0",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V10",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V11",
+     "status": "codex repair; FAILED (retained): 168:8, 173:7",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V12",
+     "status": "codex repair; checked exit 0",
+     "next": "review running",
+     "integration": "not integrated"
+    }
+   ],
+   "integration_v42": {
+    "common_import": "IntegratedNativeResultsV42",
+    "check": "exit 0, 21 axiom prints, standard axioms only (ZCODE_ROOT_CHECK_COMMON42_w1.json)",
+    "record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V42_VERIFICATION_2026_12_04_v1.json",
+    "modules": [
+     "TailFSelectedPremiseDischargeDec4V5",
+     "Root50BSelectorDec4V6",
+     "TailFSelectedRecaptureAdapterDec4V3",
+     "TailFSelectedFreshFAfterCAdapterDec4V3",
+     "ClaudeTailAfterXFastReturnDec4CoreV1",
+     "ClaudeTailAfterXFastReturnDec4JoinV1"
+    ],
+    "dependency_only": [
+     "ClaudeTailNativeRecaptureMapDec4CoreV1",
+     "ClaudeTailNativeRecaptureMapDec4JoinV1"
+    ],
+    "not_claimed": "no universal arrangement membership, no global budget, no n=8 assembly; G1 and G2 open"
+   },
+   "frontier": {
+    "last_integrated_common_import": "IntegratedNativeResultsV42",
+    "goal_complete": false,
+    "G1_G2": "both open globally"
+   }
+  },
+  "status": "active_zcode_root_common42_integrated",
+  "latest_check_delta": "Common42 integrated (six reviewed modules: Root50BSelectorDec4V6, AfterX Core/Join, TailFSelectedPremiseDischargeDec4V5, RecaptureAdapter V3, FreshFAfterCAdapter V3). Kernel-clean and awaiting review: NativeMap pair, Root50 X11 and BPhase V12, H1 fresh-y V4 pair. In repair: AnchorAfter V2. Claude at its 5-hour limit until 13:30 AEST."
+ },
+ "CURRENT_STATE": {
+  "zcode_root_2026_12_04": {
+   "resume_queue_status": [
+    {
+     "module": "TailFSelectedPremiseDischargeDec4V5",
+     "status": "checked (handover)",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE; two MINOR unused-premise notes recorded)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "Root50BSelectorDec4V6",
+     "status": "checked (handover)",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "TailFSelectedRecaptureAdapterDec4V2",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedRecaptureAdapterDec4V3",
+     "status": "root-authored; checked exit 0",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE; MINOR notes shared with V5)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V1",
+     "status": "never checked",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V2",
+     "status": "root rebase; FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V3",
+     "status": "checked exit 0",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNDec4V3",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNDec4V4",
+     "status": "Claude repair; checked exit 0, 6 axiom prints",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V3",
+     "status": "never checked",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V4",
+     "status": "Claude rebase (also rebinds the N-step selector witness); checked exit 0, 3 axiom prints",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "ClaudeTailNativeRecaptureMapDec4CoreV1",
+     "status": "checked exit 0, 14 axiom prints",
+     "next": "review running",
+     "integration": "in the V42 import closure as a dependency of the AfterX join only; own review running; not listed in V42"
+    },
+    {
+     "module": "ClaudeTailNativeRecaptureMapDec4JoinV1",
+     "status": "checked exit 0, 1 axiom print",
+     "next": "review running",
+     "integration": "in the V42 import closure as a dependency of the AfterX join only; own review running; not listed in V42"
+    },
+    {
+     "module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+     "status": "checked exit 0, 20 axiom prints",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "ClaudeTailAfterXFastReturnDec4JoinV1",
+     "status": "checked exit 0, 1 axiom print",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "ZCodeTailKAnchorAfterDec4V1",
+     "status": "FAILED (retained): 328:63, 329:63, 331:62",
+     "next": "V2 repair by ZCode subagent, running",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50XActualSelectorDec4V10",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50XActualSelectorDec4V11",
+     "status": "codex repair, statements unchanged; checked exit 0",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V10",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V11",
+     "status": "codex repair; FAILED (retained): 168:8, 173:7",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V12",
+     "status": "codex repair; checked exit 0",
+     "next": "review running",
+     "integration": "not integrated"
+    }
+   ],
+   "integration_v42": {
+    "common_import": "IntegratedNativeResultsV42",
+    "check": "exit 0, 21 axiom prints, standard axioms only (ZCODE_ROOT_CHECK_COMMON42_w1.json)",
+    "record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V42_VERIFICATION_2026_12_04_v1.json",
+    "modules": [
+     "TailFSelectedPremiseDischargeDec4V5",
+     "Root50BSelectorDec4V6",
+     "TailFSelectedRecaptureAdapterDec4V3",
+     "TailFSelectedFreshFAfterCAdapterDec4V3",
+     "ClaudeTailAfterXFastReturnDec4CoreV1",
+     "ClaudeTailAfterXFastReturnDec4JoinV1"
+    ],
+    "dependency_only": [
+     "ClaudeTailNativeRecaptureMapDec4CoreV1",
+     "ClaudeTailNativeRecaptureMapDec4JoinV1"
+    ],
+    "not_claimed": "no universal arrangement membership, no global budget, no n=8 assembly; G1 and G2 open"
+   },
+   "frontier": {
+    "last_integrated_common_import": "IntegratedNativeResultsV42",
+    "goal_complete": false,
+    "G1_G2": "both open globally"
+   }
+  },
+  "status": "active_zcode_root_common42_integrated"
+ }
+}

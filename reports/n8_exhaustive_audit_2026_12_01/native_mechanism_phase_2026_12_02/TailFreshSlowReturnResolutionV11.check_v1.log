@@ -1,0 +1,90 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV11.lean:57:21: warning: unused variable `hbmem`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV11.lean:84:70: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV11.lean:84:70: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnResolutionV11.lean:206:27: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  b
+in the target expression
+  8 * f < 3 * c
+
+ds : Finset ℝ
+hno : NoFirstClear ds
+b c f E F : ℝ
+hbmem : b ∈ ds
+hcmem : c ∈ ds
+hb : 0 < b
+hc : 0 < c
+hf : 0 < f
+hwcE : InWay c E
+hmEF : IsMove ds E F
+hF : F = nextOpening c E
+N : ℤ
+hopenF : f * E = ↑N + 1 / 8
+hslow : 8 * f < 3 * c
+hcb : 3 * c < b
+hc19 : 19 / 3 < c
+hb19 : 19 < b
+hElo : 1 / 8 < E
+hEhi : E < 1 / 3
+hgap : 0 < nextOpening c E - E ∧ c * (nextOpening c E - E) < 1 / 4
+hEF✝ : E < F
+hFlo : 1 / 8 < F
+hcgapInitial : c * (F - E) < 1 / 4
+hFhi : F < 85 / 228
+hratio : f / c < 3 / 8
+htravel : f * (F - E) < 3 / 4
+hclearf : ¬InWay f F
+hclearc : ¬InWay c F
+hFupper : F < 85 / 228
+hFbelow : F < 7 / 8
+h1clear : ¬InWay 1 F
+hbF : InWay b F
+hq : b ∈ ds
+hwq : InWay b F
+hmF : IsMove ds F (nextOpening b F)
+hqnotc : b ≠ c
+hqnotf : b ≠ f
+hqnot1 : b ≠ 1
+G : ℝ := nextOpening b F
+hgapB : 0 < nextOpening b F - F ∧ b * (nextOpening b F - F) < 1 / 4
+hFG : F < G
+M : ℤ
+hM : |b * F - ↑M| < 1 / 8
+hopenB : b * G = ↑M + 1 / 8
+L : ℤ
+hL : |c * E - ↑L| < 1 / 8
+hopenC : c * F = ↑L + 1 / 8
+hcgapG : c * (G - F) < 1 / 12
+hclearcG : ¬InWay c G
+hratioFB : f / b < 1 / 8
+htravelFG : f * (G - E) < 1 / 8
+hEF : E < F
+hclearfG : ¬InWay f G
+hGhi : G < 22 / 57
+hGlow : 1 / 8 < G
+hclearbG : ¬InWay b G
+h1clearG : ¬InWay 1 G
+hout : ∃ x ∈ ds, x ≠ b ∧ x ≠ c ∧ x ≠ f ∧ x ≠ 1 ∧ InWay x G ∧ IsMove ds G (nextOpening x G)
+heq : b = f
+⊢ False
+'_private.TailFreshSlowReturnResolutionV11.0.N8Review.TailFreshSlowReturnResolutionV11.opening_gap_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFreshSlowReturnResolutionV11.0.N8Review.TailFreshSlowReturnResolutionV11.clear_after_own_exit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFreshSlowReturnResolutionV11.0.N8Review.TailFreshSlowReturnResolutionV11.choose_outsider' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFreshSlowReturnResolutionV11.b_selected_at_E_forces_outsider' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFreshSlowReturnResolutionV11.c_selected_intervene_or_resolve' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

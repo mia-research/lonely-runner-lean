@@ -1,0 +1,325 @@
+{
+ "ACTIVE_WORKFLOW": {
+  "zcode_root_2026_12_04": {
+   "resume_queue_status": [
+    {
+     "module": "TailFSelectedPremiseDischargeDec4V5",
+     "status": "checked (handover)",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE; two MINOR unused-premise notes recorded)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "Root50BSelectorDec4V6",
+     "status": "checked (handover)",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "TailFSelectedRecaptureAdapterDec4V2",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedRecaptureAdapterDec4V3",
+     "status": "root-authored; checked exit 0",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE; MINOR notes shared with V5)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V1",
+     "status": "never checked",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V2",
+     "status": "root rebase; FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V3",
+     "status": "checked exit 0",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNDec4V3",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNDec4V4",
+     "status": "Claude repair; checked exit 0, 6 axiom prints",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V3",
+     "status": "never checked",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V4",
+     "status": "Claude rebase (also rebinds the N-step selector witness); checked exit 0, 3 axiom prints",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "ClaudeTailNativeRecaptureMapDec4CoreV1",
+     "status": "checked exit 0, 14 axiom prints",
+     "next": "reviewed APPROVE-EXACT-SCOPE (ZCodeReviewNativeRecaptureMap2026_12_04_v1.md)",
+     "integration": "INTEGRATED in IntegratedNativeResultsV43"
+    },
+    {
+     "module": "ClaudeTailNativeRecaptureMapDec4JoinV1",
+     "status": "checked exit 0, 1 axiom print",
+     "next": "reviewed APPROVE-EXACT-SCOPE (ZCodeReviewNativeRecaptureMap2026_12_04_v1.md)",
+     "integration": "INTEGRATED in IntegratedNativeResultsV43"
+    },
+    {
+     "module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+     "status": "checked exit 0, 20 axiom prints",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "ClaudeTailAfterXFastReturnDec4JoinV1",
+     "status": "checked exit 0, 1 axiom print",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "ZCodeTailKAnchorAfterDec4V1",
+     "status": "FAILED (retained): 328:63, 329:63, 331:62; cause: two obtains left the instant P implicit to delayed linarith holes, binding the in-way facts at 9/8 instead of V1 (V2)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "ZCodeTailKAnchorAfterDec4V2",
+     "status": "uncompiled worker draft (ZCode subagent) kept in D/zcode_scratch_anchor_2026_12_04; sha256 c39d58fada291aa9b0d9533a2ad00dcb37d410cec7328f659f9b09f5f7509d28; not promoted",
+     "next": "superseded: its third call passed `V1 \u2264 V2` where the lemma's statement asks `9/8 \u2264 P`",
+     "integration": "\u2014"
+    },
+    {
+     "module": "ZCodeTailKAnchorAfterDec4V3",
+     "status": "root one-line fix on the worker's V2 (ZCodeTailKAnchorAfterDec4V3RootFix.json); checked exit 0, 18 axiom prints, standard axioms only (ZCODE_ROOT_CHECK_ANCHOR_V3_w1.json)",
+     "next": "independent review owed; brief ZCodeBriefReviewAnchorAfterV3 in fallback rules-audit",
+     "integration": "not integrated"
+    },
+    {
+     "module": "Root50XActualSelectorDec4V10",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50XActualSelectorDec4V11",
+     "status": "codex repair, statements unchanged; checked exit 0",
+     "next": "reviewed APPROVE-EXACT-SCOPE (ZCodeReviewRoot50X11BPhaseV12_2026_12_04_v1.md)",
+     "integration": "INTEGRATED in IntegratedNativeResultsV43"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V10",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V11",
+     "status": "codex repair; FAILED (retained): 168:8, 173:7",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V12",
+     "status": "codex repair; checked exit 0",
+     "next": "reviewed APPROVE-EXACT-SCOPE (ZCodeReviewRoot50X11BPhaseV12_2026_12_04_v1.md)",
+     "integration": "INTEGRATED in IntegratedNativeResultsV43"
+    }
+   ],
+   "integration_v43": {
+    "common_import": "IntegratedNativeResultsV43",
+    "check": "exit 0, 31 axiom prints, standard axioms only (ZCODE_ROOT_CHECK_COMMON43_w1.json)",
+    "record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V43_VERIFICATION_2026_12_04_v1.json",
+    "modules": [
+     "Root50XActualSelectorDec4V11",
+     "Root50BPhaseWindowsDec4V12",
+     "ClaudeTailNativeRecaptureMapDec4CoreV1",
+     "ClaudeTailNativeRecaptureMapDec4JoinV1"
+    ]
+   },
+   "frontier": {
+    "last_integrated_common_import": "IntegratedNativeResultsV43",
+    "goal_complete": false,
+    "G1_G2": "both open globally"
+   }
+  },
+  "status": "active_zcode_root_common43_integrated",
+  "latest_check_delta": "Common43 integrated (Root50 X11, Root50 BPhase V12, NativeMap Core/Join). Common42 before it (six modules). Kernel-clean, review owed: H1 fresh-y V4 pair, AnchorAfter V3."
+ },
+ "CURRENT_STATE": {
+  "zcode_root_2026_12_04": {
+   "resume_queue_status": [
+    {
+     "module": "TailFSelectedPremiseDischargeDec4V5",
+     "status": "checked (handover)",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE; two MINOR unused-premise notes recorded)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "Root50BSelectorDec4V6",
+     "status": "checked (handover)",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "TailFSelectedRecaptureAdapterDec4V2",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedRecaptureAdapterDec4V3",
+     "status": "root-authored; checked exit 0",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE; MINOR notes shared with V5)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V1",
+     "status": "never checked",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V2",
+     "status": "root rebase; FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFSelectedFreshFAfterCAdapterDec4V3",
+     "status": "checked exit 0",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNDec4V3",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNDec4V4",
+     "status": "Claude repair; checked exit 0, 6 axiom prints",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V3",
+     "status": "never checked",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V4",
+     "status": "Claude rebase (also rebinds the N-step selector witness); checked exit 0, 3 axiom prints",
+     "next": "review running",
+     "integration": "not integrated"
+    },
+    {
+     "module": "ClaudeTailNativeRecaptureMapDec4CoreV1",
+     "status": "checked exit 0, 14 axiom prints",
+     "next": "reviewed APPROVE-EXACT-SCOPE (ZCodeReviewNativeRecaptureMap2026_12_04_v1.md)",
+     "integration": "INTEGRATED in IntegratedNativeResultsV43"
+    },
+    {
+     "module": "ClaudeTailNativeRecaptureMapDec4JoinV1",
+     "status": "checked exit 0, 1 axiom print",
+     "next": "reviewed APPROVE-EXACT-SCOPE (ZCodeReviewNativeRecaptureMap2026_12_04_v1.md)",
+     "integration": "INTEGRATED in IntegratedNativeResultsV43"
+    },
+    {
+     "module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+     "status": "checked exit 0, 20 axiom prints",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "ClaudeTailAfterXFastReturnDec4JoinV1",
+     "status": "checked exit 0, 1 axiom print",
+     "next": "INTEGRATED in IntegratedNativeResultsV42 (review APPROVE-EXACT-SCOPE)",
+     "integration": "accepted scoped result, at the module's recorded premises"
+    },
+    {
+     "module": "ZCodeTailKAnchorAfterDec4V1",
+     "status": "FAILED (retained): 328:63, 329:63, 331:62; cause: two obtains left the instant P implicit to delayed linarith holes, binding the in-way facts at 9/8 instead of V1 (V2)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "ZCodeTailKAnchorAfterDec4V2",
+     "status": "uncompiled worker draft (ZCode subagent) kept in D/zcode_scratch_anchor_2026_12_04; sha256 c39d58fada291aa9b0d9533a2ad00dcb37d410cec7328f659f9b09f5f7509d28; not promoted",
+     "next": "superseded: its third call passed `V1 \u2264 V2` where the lemma's statement asks `9/8 \u2264 P`",
+     "integration": "\u2014"
+    },
+    {
+     "module": "ZCodeTailKAnchorAfterDec4V3",
+     "status": "root one-line fix on the worker's V2 (ZCodeTailKAnchorAfterDec4V3RootFix.json); checked exit 0, 18 axiom prints, standard axioms only (ZCODE_ROOT_CHECK_ANCHOR_V3_w1.json)",
+     "next": "independent review owed; brief ZCodeBriefReviewAnchorAfterV3 in fallback rules-audit",
+     "integration": "not integrated"
+    },
+    {
+     "module": "Root50XActualSelectorDec4V10",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50XActualSelectorDec4V11",
+     "status": "codex repair, statements unchanged; checked exit 0",
+     "next": "reviewed APPROVE-EXACT-SCOPE (ZCodeReviewRoot50X11BPhaseV12_2026_12_04_v1.md)",
+     "integration": "INTEGRATED in IntegratedNativeResultsV43"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V10",
+     "status": "FAILED (retained)",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V11",
+     "status": "codex repair; FAILED (retained): 168:8, 173:7",
+     "next": "superseded",
+     "integration": "\u2014"
+    },
+    {
+     "module": "Root50BPhaseWindowsDec4V12",
+     "status": "codex repair; checked exit 0",
+     "next": "reviewed APPROVE-EXACT-SCOPE (ZCodeReviewRoot50X11BPhaseV12_2026_12_04_v1.md)",
+     "integration": "INTEGRATED in IntegratedNativeResultsV43"
+    }
+   ],
+   "integration_v43": {
+    "common_import": "IntegratedNativeResultsV43",
+    "check": "exit 0, 31 axiom prints, standard axioms only (ZCODE_ROOT_CHECK_COMMON43_w1.json)",
+    "record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V43_VERIFICATION_2026_12_04_v1.json",
+    "modules": [
+     "Root50XActualSelectorDec4V11",
+     "Root50BPhaseWindowsDec4V12",
+     "ClaudeTailNativeRecaptureMapDec4CoreV1",
+     "ClaudeTailNativeRecaptureMapDec4JoinV1"
+    ]
+   },
+   "frontier": {
+    "last_integrated_common_import": "IntegratedNativeResultsV43",
+    "goal_complete": false,
+    "G1_G2": "both open globally"
+   }
+  },
+  "status": "active_zcode_root_common43_integrated"
+ }
+}

@@ -1,0 +1,34 @@
+# Small-n bridge reconciliation v1
+
+Scope: source-body comparison of the broad order-3–7 results, the separate cascade termination results, the independent order-seven native certificate route, and the actual strict-prefix n=8 consumer. Source text is hashed in `small_n_bridge_named_hashed_excerpts_v1.md`. No Lean source, build, generator, SQLite, or audit state was changed. The axiom evidence is the recorded 2026-10-05 `lean_verify` output, not a fresh replay.
+
+## What the two reusable proof lines actually are
+
+1. **Broad real existence (`ExistenceAtN`).** `Spec/DoorsN.lean` defines this as: for every finite set of at most `n−1` positive real disparities, there exists some positive real time with weak clearance `1/n`. `OrdersThreeFourN.lean` proves orders 3 and 4 from cascade results. `RealFiveN`, `RealSixN`, and `RealSevenN` prove orders 5–7 by `RealTransferN.existenceAtN_of_nat`, using the corresponding integer-set theorem plus the preceding real-order theorem. The integer ingredients are not all the same: order 5 is its sum-descent/Bienia route; order 6 uses its order-five result plus the BHK case theorem; order 7 is the Barajas–Serra residue-band construction. Top theorem axiom output is recorded as `[propext, Classical.choice, Quot.sound]`, with no nonstandard axioms, but that output explicitly checks only the named theorem against the then-existing environment, not a rebuild.
+
+2. **Moment-iteration termination (`Version B`).** This is a different statement: the iteration from `1/(n·d_min)` reaches a fixed point, yielding a first isolation time. Existing bodies prove at most two disparities for every `n≥3`; at most three disparities for every `n≥4`; four disparities for `n≥6`; and arbitrary `k` only when `n≥max(9,2^(k−1))`. Thus it independently covers all 3-runner and 4-runner instances and selected lower-cardinality slices, but is not a second broad all-real proof for each order 5, 6, and 7. The exact hypotheses and cutoffs are in `SMALL_N_TERMINATION_STATUS_v6.md`; theorem bodies are in `Cascade/SmallOrders.lean` and `Cascade/ManyDifferences.lean`.
+
+There is also a genuinely separate, certificate-based **full order-seven** route: `OrderSevenNativeN.lean` assembles `O7All.lonely_seven_nat_grid` and real transfer using three kernel-checked finite obligations. The existing order-seven route in `OrderSevenN.lean` is the Barajas–Serra port. This is only order seven; it does not establish a second full n=3–7 route. N8 sources already consume the native order-seven result in `OrderEightNativeMarginN` and the `Fresh/NativeOrders` port lineage. The native order-seven proof is not the `S5/S6/S7` branch helpers called inside the Barajas–Serra/order-six framework files.
+
+## Actual n=8 strict-prefix consumer
+
+The recovered `TailStructuralReduction.lean` defines `StrictSixPrefix B` exactly as follows (source body, not title):
+
+> For every `r : Fin 5 → ℝ` with `1 ≤ r i ≤ B`, there is `t` in `(1/8,7/8) ∪ (9/8,15/8)` such that every `distInt (r i*t) > 1/8`.
+
+This is five unpinned slow readings together with the pinned reading `1` determining the first-two-window interval; strict clearance is required for the five readings. `complete_tail_dispatch` consumes `∀ B≥1, StrictSixPrefix B` alongside an initial cap-`B`, index-0 dispatcher and the append theorem. `complete_tail_dispatch_of_prefix` already discharges append conditionally; the prefix and initial dispatcher remain separate inputs. Current stored results credit the strict 112 prefix and capped strict fifth prefixes 96/108, but these are bounded/domain-specific results, not the all-`B` `StrictSixPrefix` input.
+
+The broad `ExistenceAtN 7` conclusion has six positive real rates and a weak `≥1/7` witness at some arbitrary positive time. If applied to `{1} ∪ range(r)`, it gives a weak `1/7` witness (hence stronger-than-`1/8` clearance for all six rates), but supplies no location in those first two windows. It also does not by itself provide a single prefix cutoff/all-`B` localization theorem. The cascade Version-B result has the same unrestricted-time mismatch. The complete order-seven native certificate route has the same target form and same mismatch. Therefore the specifically unpaid implication **for this optional historical assembly consumer** is localization of a lower-order existence witness into the pinned first-two windows, uniformly for every bounded five-tuple (and hence every B), or an equivalent direct proof of `StrictSixPrefix B`; it is not “prove lower-order existence again.” It is not a necessary global n=8 obligation. The existing `normalized_dispatch_with_relative_gap → tail_clear_or_nearKernel_or_capped` route and recovered `GlobalTailAssembly.classical_tail_obligations_suffice` do not require this new all-B premise: they leave line/plane/capped-clearance branch premises instead. Do not elevate the stronger optional consumer input into a new universal n=8 research target.
+
+## Reuse and limits
+
+- Reuse `ExistenceAtN 7` for arbitrary-real, six-rate weak clearance at `1/7`; it does not carry the requested window bound.
+- Reuse the cascade’s exact small-difference termination theorems only on their stated cardinality/order slices; do not promote them to full n=5–7 closure.
+- Reuse the full native order-seven result when the n=8 native margin bridge needs a seven-clear base; this is a distinct n=7 theorem family, but it still provides no first-two-window conclusion by itself.
+- There are already two actual n=8 call paths: `OrderEightNativeMarginN.existenceAtN_eight_of_nat` passes `OrderSevenNative.existenceAtN_seven` to real transfer and `lonely_of_base_card_le_five` calls it directly; `Fresh/RealFromNat.existence8_of_nat` instead passes `OrderSevenN.existenceAtN_seven` (the Barajas–Serra route) to the same transfer. These are proof-body call sites, not title matches. The latter is conditional on `NatLonely8` for the n=8 integer statement. Both consumers ask only arbitrary-time clearance, not the optional strict-prefix window localization.
+- Existing TailPrefix112/CappedTail96/108 and `fast_append_of_open_window` are credited exactly on their recorded bounded domains and as conditional consumer components.
+- The old global `Theorem121_Main` is not a small-n proof source for this bridge. `IntLRC_3.lean` says it isolates `H_three` so the small-n proof does not depend on that module; the broad real theorem route imports `Spec` files instead. The separate `SmallN/IntLRC_4` commentary is not used as a live proof verdict here.
+
+## Evidence status
+
+Source-level theorem statements and bodies were inspected. The stored axiom output records only five top theorem footprints; it does not provide a fresh source rebuild. Current-source axioms, compiled artifact identity, and clean replay remain separate questions owned by the exhaustive audit. No global theorem-absence conclusion is drawn from identifier search.

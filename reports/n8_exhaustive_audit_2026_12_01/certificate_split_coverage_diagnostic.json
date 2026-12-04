@@ -1,0 +1,138 @@
+{
+  "created_utc": "2026-12-01T06:39:36.320669+00:00",
+  "input_sha256": {
+    "experiments/n8/bandwin_2529_split_leaves_v1.json": "45334049d25ccf70e56284c4484fa77e6faf7e36414a9d50836d8b92e36f1f0e",
+    "experiments/n8/bandwin_2529_resisters_v1.json": "23cc06640db3726e1d96bfffe760596997cb196f986a7ac491eba72a973b9040",
+    "experiments/n8/bandwin_2529_pieces_v2.jsonl": "e95a455f9a0f69c5f496343935f4fd096c4fa95912092705471268d593399c52"
+  },
+  "method": "Exact rational rectangle subtraction; closed-face membership rechecked for witness against every piece; first 20 roots at most, stops at first hole",
+  "results": [
+    {
+      "root": [
+        2,
+        2,
+        3,
+        5,
+        7,
+        25
+      ],
+      "resister_pieces_intersecting": 2,
+      "positive_volume_holes": 3,
+      "witness": [
+        "1",
+        "183/80",
+        "93/40",
+        "253/80",
+        "403/80",
+        "563/80",
+        "2003/80"
+      ],
+      "witness_strictly_increasing": true,
+      "witness_in_any_closed_resister_piece": false,
+      "witness_in_any_closed_main_piece": false,
+      "combined_positive_volume_holes": 3,
+      "combined_hole_witness": [
+        "1",
+        "183/80",
+        "93/40",
+        "253/80",
+        "403/80",
+        "563/80",
+        "2003/80"
+      ],
+      "cascade_from_R1": {
+        "trace": [
+          {
+            "R": "1",
+            "blocked": [
+              {
+                "reading_rank": 6,
+                "lap": 1,
+                "exit": "720/563"
+              }
+            ],
+            "forced_next": "720/563"
+          },
+          {
+            "R": "720/563",
+            "blocked": [
+              {
+                "reading_rank": 7,
+                "lap": 4,
+                "exit": "2640/2003"
+              }
+            ],
+            "forced_next": "2640/2003"
+          }
+        ],
+        "landing": "2640/2003",
+        "exact_offsets": [
+          "2640/2003",
+          "6039/2003",
+          "6138/2003",
+          "-7675/2003",
+          "-2725/2003",
+          "2555/2003",
+          "1"
+        ],
+        "all_clear": true,
+        "claim": "Point check only; does not classify every omitted point."
+      },
+      "intersecting_resister_pieces": [
+        {
+          "index": 0,
+          "D": 16,
+          "K": [
+            16,
+            32,
+            32,
+            48,
+            80,
+            112,
+            400
+          ],
+          "W": [
+            0,
+            4,
+            4,
+            2,
+            16,
+            16,
+            16
+          ],
+          "failed_coordinates": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "index": 1,
+          "D": 16,
+          "K": [
+            16,
+            36,
+            32,
+            48,
+            80,
+            112,
+            400
+          ],
+          "W": [
+            0,
+            12,
+            16,
+            2,
+            16,
+            16,
+            16
+          ],
+          "failed_coordinates": [
+            3
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Resister and main window-piece union only. Does not test other certificate types, prove failure of isolation, or invalidate conditional Lean piece theorems."
+}

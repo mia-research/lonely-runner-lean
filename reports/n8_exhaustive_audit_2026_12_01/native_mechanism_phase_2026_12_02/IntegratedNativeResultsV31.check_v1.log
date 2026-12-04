@@ -1,0 +1,6 @@
+'N8Review.TailKFreshReaderRollingDec3V8.actual_HJK_endpoint_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailKCSelectedDec4V10.c_selected_K_forces_outsider_by_b_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

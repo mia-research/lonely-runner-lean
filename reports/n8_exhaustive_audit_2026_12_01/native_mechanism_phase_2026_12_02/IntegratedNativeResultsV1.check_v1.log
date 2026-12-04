@@ -1,0 +1,53 @@
+N8Review.H1Caps234Join.stored_caps234_box_physical_adapter {r : N8Review.H1Caps234Join.StoredCapsRoot}
+  (hr : r ∈ N8Review.H1Caps234Join.caps234Rows) {g : Fin 7 → ℝ} (hbox : N8Review.H1Caps234Join.InStoredClosedBox r g)
+  {v : Fin 8 → ℝ} (hv : Fresh.IsArrangement v) {k : Fin 8} {m : ℝ} (hm : Fresh.IsDmin v k m)
+  (himage : Finset.image g Finset.univ = Finset.image (fun d => d / m) (Fresh.disparitySet v k)) :
+  ∃ R,
+    1 ≤ R ∧
+      R ≤ 7 ∧
+        Fresh.IsolatedAt v k (R / (8 * m)) ∧
+          Fresh.Isolation v k ∧ Fresh.CascadeFixes (Fresh.disparitySet v k) (1 / (8 * m))
+N8Review.Parent2529CascadeComposition.parent2529_cascade_fixes {g : Fin 7 → ℝ}
+  (hp : N8Review.Parent2529CascadeV3.Parent g) : Fresh.CascadeFixes (N8Review.Parent2529CascadeV3.readings g) (1 / 8)
+N8Review.ComparableTailApplication.normalized_tail_forced_two_handovers (g : Fin 7 → ℝ) (pin : g 0 = 1)
+  (ordered : Monotone g) (noBand : ¬N8Review.ComparableTailFirstMoves.SavedBandClearPoint g) :
+  ∃ b ∈ Finset.image g Finset.univ,
+    ∃ c ∈ Finset.image g Finset.univ,
+      have B := Fresh.nextOpening b (1 / 8);
+      have C := Fresh.nextOpening c B;
+      b ≠ c ∧
+        Fresh.InWay b (1 / 8) ∧
+          Fresh.InWay c B ∧
+            Fresh.IsMove (Finset.image g Finset.univ) (1 / 8) B ∧
+              Fresh.IsMove (Finset.image g Finset.univ) B C ∧
+                1 / 8 < B ∧
+                  B < 9 / 56 ∧
+                    B < C ∧
+                      C < 23 / 56 ∧
+                        ¬Fresh.InWay b B ∧ ¬Fresh.InWay c C ∧ ∃ e ∈ Finset.image g Finset.univ, e ≠ c ∧ Fresh.InWay e C
+N8Review.Band2529SplitDomain.constrained_partition.{u_1} {ι : Type u_1} (K W : ι → ℝ) (D : ℝ) (mask : ι → Bool)
+  (P : (ι → ℝ) → Prop) (x : ι → ℝ) :
+  P x ∧ N8Review.Band2529ExactSplit.InNode K W D x ↔
+    ∃ bits,
+      P x ∧
+        N8Review.Band2529ExactSplit.InNode (N8Review.Band2529ExactSplit.childK K W mask bits)
+          (N8Review.Band2529ExactSplit.childW W mask) (2 * D) x
+N8Review.Band2529SplitDomain.assemble_children.{u_1} {ι : Type u_1} (K W : ι → ℝ) (D : ℝ) (mask : ι → Bool)
+  (P Q : (ι → ℝ) → Prop)
+  (hchildren :
+    ∀ (bits : ι → Bool) (x : ι → ℝ),
+      P x →
+        N8Review.Band2529ExactSplit.InNode (N8Review.Band2529ExactSplit.childK K W mask bits)
+            (N8Review.Band2529ExactSplit.childW W mask) (2 * D) x →
+          Q x)
+  (x : ι → ℝ) : P x → N8Review.Band2529ExactSplit.InNode K W D x → Q x
+'N8Review.H1Caps234Join.caps234Rows_count' does not depend on any axioms
+'N8Review.H1Caps234Join.stored_caps234_box_physical_adapter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Parent2529CascadeComposition.parent2529_cascade_fixes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ComparableTailApplication.normalized_tail_forced_two_handovers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Band2529SplitDomain.constrained_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Band2529SplitDomain.assemble_children' depends on axioms: [propext, Classical.choice, Quot.sound]

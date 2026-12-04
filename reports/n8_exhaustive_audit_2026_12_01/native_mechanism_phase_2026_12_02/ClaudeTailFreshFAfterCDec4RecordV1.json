@@ -1,0 +1,26 @@
+{
+  "record": "ClaudeTailFreshFAfterCDec4RecordV1",
+  "task": "RW1-FRESH-F-AFTER-C-RECAPTURE",
+  "item": 1,
+  "date": "2026-12-04",
+  "report": "ClaudeTailFreshFAfterCDec4ReportV1.md",
+  "grade": "DRAFT (not compiled, no credit claimed); PARTIAL",
+  "status": "FINAL (frozen; fixes only as new versions)",
+  "files": ["ClaudeTailFreshFAfterCDec4CoreV1.lean", "ClaudeTailFreshFAfterCDec4JoinV1.lean", "ClaudeTailFreshFAfterCDec4ReportV1.md", "ClaudeTailFreshFAfterCDec4RecordV1.json"],
+  "sha256": "owed to root (Read/Write/Glob/Grep cannot compute hashes)",
+  "word": "K -f-> L -c-> M -b-> N -y-> P -c-> R -f-> S [-c-> T]",
+  "supplied_branch_moves": ["IsMove ds L M", "IsMove ds M N", "IsMove ds N P (hypotheses of the join, returned unchanged; not derived)"],
+  "actual_moves_used": ["P -> R (c)", "R -> S (f)", "S -> T (c), in fresh_f_then_c_step"],
+  "derived": ["n_f+1 <= k_f", "3/4 < f(R-L)", "46y < 21f", "k_f-1/8-1/12 < fP <= k_f-1/8", "k_f-1/8 < fR < k_f-1/24", "1/6 < f(S-R) < 1/4", "S-R < 7/60", "1/2 < c(S-R)", "y(S-P) < 3/32+21/184"],
+  "strip_verdict": "not forbidden by the actual history; recorded constraints only",
+  "mechanism": "SAME as LOW y-at-N under (y,b,N,P) -> (f,c,R,S), plus a label advance",
+  "dependency": "imports ClaudeTailFreshYRecaptureDec4CoreV2 (root-created, check pending)",
+  "modules": [
+    {"file": "ClaudeTailFreshFAfterCDec4CoreV1.lean", "namespace": "N8Review.ClaudeTailFreshFAfterCDec4CoreV1",
+     "declarations": ["opening_gap (private)", "own_phase (private)", "ratio_travel (private)", "ratio_travel_le (private)", "gap_time (private)", "clear_after_phase (private)", "recapture_window (private)", "int_step (private)", "chain_bounds (private)", "fresh_f_after_c_recapture", "fresh_f_then_c_step"]},
+    {"file": "ClaudeTailFreshFAfterCDec4JoinV1.lean", "namespace": "N8Review.ClaudeTailFreshFAfterCDec4JoinV1",
+     "declarations": ["actual_word_fresh_f_after_c_join"]}
+  ],
+  "unresolved": ["c recaptured at S not selected; b, outsiders and fresh entrants at S", "steps beyond T", "strip occupancy undecided", "other selectors at P/R", "anchor continuation beyond 7/8 (ZCode)", "supplied L->M, M->N, N->P moves"],
+  "owed": ["root serial compile after CoreV2 acceptance: CoreV1 then JoinV1", "independent maths/frame review", "sha256 by root"]
+}

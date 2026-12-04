@@ -1,0 +1,26 @@
+'N8Review.ZCodeTailKOneActiveDec4CoreV2.own_opening_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV2.own_opening_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV2.scaled_gap_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV2.time_gap_of_speed_lb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV2.speed_ratio_from_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV2.clear_after_own_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV2.one_clear_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV2.actual_max_opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV2.step_or_lonely' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV2.actual_step_at_no_first_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV2.actual_history_c_active_K_separates_x' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV2.actual_history_f_active_K_separates_x' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV2.actual_history_f_fresh_at_M_separates_x' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CoreV2.actual_history_f_fresh_at_N_separates_x' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,27 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYActiveMNDec4V5.lean:102:73: error: Application type mismatch: The argument
+  hyN
+has type
+  InWay y N
+but is expected to have type
+  InWay y (nextOpening b M)
+in the application
+  returned_second_excludes_first hb hy hymem hwbM hyM hmMN' hyN
+'_private.TailFreshOutsiderYActiveMNDec4V5.0.N8Review.TailFreshOutsiderYActiveMNDec4V5.ratio_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFreshOutsiderYActiveMNDec4V5.0.N8Review.TailFreshOutsiderYActiveMNDec4V5.scaled_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFreshOutsiderYActiveMNDec4V5.0.N8Review.TailFreshOutsiderYActiveMNDec4V5.phase_at_next_opening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFreshOutsiderYActiveMNDec4V5.0.N8Review.TailFreshOutsiderYActiveMNDec4V5.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFreshOutsiderYActiveMNDec4V5.0.N8Review.TailFreshOutsiderYActiveMNDec4V5.actual_step_at_no_first_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFreshOutsiderYActiveMNDec4V5.active_y_at_MN_forces_new_at_P' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

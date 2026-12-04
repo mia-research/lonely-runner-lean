@@ -1,0 +1,74 @@
+{
+  "recorded_at_utc": "2026-12-01T10:25:41.542135+00:00",
+  "authorization": "User: Any chance of setting the rest of audit batches to lower or local models?",
+  "scope": "Future delegated workers for this n=8 audit only; current main-chat model and global/project configuration unchanged.",
+  "default_hosted_worker": {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "fork_turns": "none",
+    "tasks": [
+      "bounded source extraction and statement/consumer comparison",
+      "routine evidence inventories",
+      "routine rules and reporting checks"
+    ],
+    "context_packet": [
+      "docs/n8/RULES_n8_v5.md",
+      "AUDIT_CONTROL.md",
+      "CURRENT_STATE.json",
+      "latest completed batch results and verification",
+      "specific task source paths, hashes and relevant prior evidence"
+    ],
+    "requirements": [
+      "source paths/lines and exact premises/conclusions",
+      "distinguish source, reference artifacts, clean replay and ordinary hypotheses",
+      "escalate ambiguity; no unsupported checked-status promotion"
+    ]
+  },
+  "local_worker": {
+    "model": "qwen3.5:4b",
+    "provider": "Ollama",
+    "endpoint": "http://127.0.0.1:11434/api/chat",
+    "wrapper": "/Users/trentpalelei/Desktop/Math Ex/tools/qwen_subagent.py",
+    "thinking": false,
+    "tasks": [
+      "bounded indexing",
+      "candidate deduplication",
+      "log summaries",
+      "draft ledger text"
+    ],
+    "status": "readiness verified: installed tag and wrapper response LOCAL_READY",
+    "server_started_pid": 35689,
+    "mathematical_benchmark_performed": false,
+    "acceptance": "Advisory only; independently check output before using in audit evidence. Do not use wrapper float-threshold prompts as proof standards."
+  },
+  "deterministic_checks": {
+    "engine": [
+      "Python exact integer/Fraction scripts",
+      "isolated pinned Lean4.29.1 controller"
+    ],
+    "model_required": false,
+    "preserve": [
+      "input/output hashes",
+      "ordinary hypotheses",
+      "axiom footprints",
+      "bounded-run checkpoints",
+      "frozen baseline and separate delta ledgers"
+    ]
+  },
+  "stronger_review": {
+    "scope": [
+      "proof-critical quantifier/domain ambiguity",
+      "contradictory source claims or impossible interfaces",
+      "new exception forcing/mechanism interpretation",
+      "universal closure claims and final reconciliation"
+    ],
+    "routing": "Escalate selected evidence only; avoid carrying every clerical task through a large-model full-history worker."
+  },
+  "continuity": [
+    "Existing expensive worker instances are not relabeled; create fresh lower-model workers at next dispatch.",
+    "No audit batch started by this configuration step.",
+    "No global configuration, proof source, generator or other-session process changed.",
+    "Local readiness is not mathematical competence validation."
+  ],
+  "rules_review": "Approved by rules_auditor for per-audit use; final wording distinguishes recorded routing from model configuration changes."
+}

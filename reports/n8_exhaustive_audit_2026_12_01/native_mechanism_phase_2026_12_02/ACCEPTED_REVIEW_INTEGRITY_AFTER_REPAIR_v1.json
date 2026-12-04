@@ -1,0 +1,121 @@
+{
+  "at_utc": "2026-12-03T22:42:34.170445+00:00",
+  "scope": "Bounded validation of review hashes already recorded in current accepted proof-integration state, following the frozen-review overwrite repair; canonical audit not resumed.",
+  "checks": [
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1HistoryPruneReviewV1.md",
+      "expected": "f3d216bb10fb9ca95ad2dce75c2f692eb3d139b2f83bfad7e448fc0ecd6a3b03",
+      "actual": "f3d216bb10fb9ca95ad2dce75c2f692eb3d139b2f83bfad7e448fc0ecd6a3b03",
+      "matches": true
+    },
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1RollingReviewV2.md",
+      "expected": "3dd3e455e54ee18bdd77977f13b96bb5c1a774c3a4ebae7c7dd50237d74e8771",
+      "actual": "3dd3e455e54ee18bdd77977f13b96bb5c1a774c3a4ebae7c7dd50237d74e8771",
+      "matches": true
+    },
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1UEntryReviewV2.md",
+      "expected": "f9b7c5977593c3032229a6a9a5ad5595c46dfe0477d83f76fe922d6d2f8e68b5",
+      "actual": "f9b7c5977593c3032229a6a9a5ad5595c46dfe0477d83f76fe922d6d2f8e68b5",
+      "matches": true
+    },
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1UFreshReviewV1.md",
+      "expected": "9a20b573e3664cea95c2c18395d27c1b9b8a5f215f19e8637019c1bede778e83",
+      "actual": "9a20b573e3664cea95c2c18395d27c1b9b8a5f215f19e8637019c1bede778e83",
+      "matches": true
+    },
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1X4FreshRollingReviewV1.md",
+      "expected": "5a5f50b48272a29b6eea9e01346f74d9d659ef4a472524d81e21297cbb52fd78",
+      "actual": "5a5f50b48272a29b6eea9e01346f74d9d659ef4a472524d81e21297cbb52fd78",
+      "matches": true
+    },
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1X4RollingReviewV1.md",
+      "expected": "d8e58def7446b4698ba5dbeec35b424b9d0c52c22e3340890d34784706bed30e",
+      "actual": "d8e58def7446b4698ba5dbeec35b424b9d0c52c22e3340890d34784706bed30e",
+      "matches": true
+    },
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeTailKFReturnReviewV1.md",
+      "expected": "7c0e56bbbf551046bb9c2b5b8a567a17460ef840cd87238b8412ce20014b2e17",
+      "actual": "7c0e56bbbf551046bb9c2b5b8a567a17460ef840cd87238b8412ce20014b2e17",
+      "matches": true
+    },
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1NativeAnchorsResidualJoinReviewV1.md",
+      "expected": "ebd7d8e1100a775cf29d8e25ede23ac8bfe7efb87e4a907b83e45a751220b0af",
+      "actual": "ebd7d8e1100a775cf29d8e25ede23ac8bfe7efb87e4a907b83e45a751220b0af",
+      "matches": true
+    },
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1NativeAnchorsReviewV1.md",
+      "expected": "187c6b9f7e017a0f38ebfede34d203c604bb0388cc7acaa42c539977d75306d6",
+      "actual": "187c6b9f7e017a0f38ebfede34d203c604bb0388cc7acaa42c539977d75306d6",
+      "matches": true
+    },
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1PhysicalReviewV1.md",
+      "expected": "9026e579d463ef22a419407ccf4b2dbeb2f9a720871292b238cd08c3393b5322",
+      "actual": "9026e579d463ef22a419407ccf4b2dbeb2f9a720871292b238cd08c3393b5322",
+      "matches": true
+    },
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1UClosureReviewV1.md",
+      "expected": "903042925933444c16224117076f6490359f4bc015c0dcba56fb0cc92b48d69d",
+      "actual": "903042925933444c16224117076f6490359f4bc015c0dcba56fb0cc92b48d69d",
+      "matches": true
+    },
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingReviewV2.md",
+      "expected": "245d41268a67e6cbb499837c561e66cc46c7677459a8ff5a0ec3dbe0c847eac7",
+      "actual": "245d41268a67e6cbb499837c561e66cc46c7677459a8ff5a0ec3dbe0c847eac7",
+      "matches": true
+    },
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowReturnRollingReviewV1.md",
+      "expected": "d0512cd28c7763e58bead4a6eeb231280551b085277e1df8493cfa6311c4686e",
+      "actual": "d0512cd28c7763e58bead4a6eeb231280551b085277e1df8493cfa6311c4686e",
+      "matches": true
+    },
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowV2RollingReviewV1.md",
+      "expected": "7c8c328d129efffdee74c664c086070b20731f1b317bccecafc69c5a4cd23220",
+      "actual": "7c8c328d129efffdee74c664c086070b20731f1b317bccecafc69c5a4cd23220",
+      "matches": true
+    },
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteReviewV1.md",
+      "expected": "312d0afa3030954c385ba61010ad0d7c87f02f775373ccf40705ebe34063e2b6",
+      "actual": "312d0afa3030954c385ba61010ad0d7c87f02f775373ccf40705ebe34063e2b6",
+      "matches": true
+    },
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedReviewV1.md",
+      "expected": "a6cc4d9c1af52e8f8d1d44d46db13025b5685beda33659e833eb22f156aea63b",
+      "actual": "a6cc4d9c1af52e8f8d1d44d46db13025b5685beda33659e833eb22f156aea63b",
+      "matches": true
+    },
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderPrefixJoinReviewV1.md",
+      "expected": "32e7265600f7231b74aa7d2beb82cab5837fc7306bf8323199f890024d6730d7",
+      "actual": "32e7265600f7231b74aa7d2beb82cab5837fc7306bf8323199f890024d6730d7",
+      "matches": true
+    },
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFreshReaderRollingReviewV1.md",
+      "expected": "b7515dd7e5cbae9972f6632b00898ebf520422b2f3d2c1c4731a20637b788d4f",
+      "actual": "b7515dd7e5cbae9972f6632b00898ebf520422b2f3d2c1c4731a20637b788d4f",
+      "matches": true
+    },
+    {
+      "path": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingReviewV1.md",
+      "expected": "8d2d1f1384ba9519230f497d9ff5ab7e1715fc44f366f5bb7d77e3ec736c286e",
+      "actual": "8d2d1f1384ba9519230f497d9ff5ab7e1715fc44f366f5bb7d77e3ec736c286e",
+      "matches": true
+    }
+  ],
+  "all_match": true
+}

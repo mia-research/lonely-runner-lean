@@ -1,0 +1,8 @@
+{
+  "pid": 85723,
+  "session_id": "86c6d877-6173-4755-8e4f-8327dd17fde3",
+  "brief": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1PhysicalDec4BriefV1.txt",
+  "log": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1PhysicalDec4StreamV1.jsonl",
+  "stderr": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1PhysicalDec4StderrV1.log",
+  "scope": "RW3 physical per-subject consumer, exact normalized image/time rescale; final anchor module pending"
+}

@@ -1,0 +1,15 @@
+'N8Review.ZCodeTailKFSelectedGeneralDec4V1.f_selected_general_outcome_yields_lonely_or_outsider' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKFSelectedGeneralDec4V1.f_selected_general_outcome_yields_outsider_of_no_first_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKFSelectedGeneralDec4V1.f_selected_general_c_then_b_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKFSelectedGeneralDec4V1.f_selected_K_general_resolves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKFSelectedGeneralDec4V1.actual_prefix_f_selected_general_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

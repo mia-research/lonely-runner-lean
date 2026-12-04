@@ -1,0 +1,16 @@
+APGridView.every_arrangement_viewed.{u_1} {ι : Type u_1} (m : ℝ) (hm : 0 < m) (d : ι → ℝ) (i : ι) :
+  ∃! p, p.2 ∈ Set.Ico (-(1 / 2)) (1 / 2) ∧ d i = m * (↑p.1 + p.2)
+APGridView.clear_iff_status (n : ℤ) (ε : ℝ) (hε : ε ∈ Set.Ico (-(1 / 2)) (1 / 2)) :
+  APGridView.ClearAt ((↑n + ε) / 8) ↔ 2 ≤ n % 8 ∧ n % 8 ≤ 6 ∨ n % 8 = 1 ∧ 0 ≤ ε ∨ n % 8 = 7 ∧ ε ≤ 0
+APGridView.lonelyAt_iff_view (v : Fin 8 → ℝ) (k : Fin 8) (t : ℝ) (ht : 0 < t) :
+  Arrangement.LonelyAt v k t ↔ ∀ (i : Fin 8), i ≠ k → APGridView.StatusOk (1 / (8 * t)) |v i - v k|
+LRC.ArrangementShape.exists_shape (v : Fin 8 → ℝ) (hv : Function.Injective v) :
+  ∃ π A D, 0 < D ∧ ∃ s, ∀ (i : Fin 8), v (π i) = A + D * s.speed i
+LRC.ArrangementShape.reduction_iff :
+  (∀ (s : LRC.ArrangementShape.Shape8) (k : Fin 8), ∃ τ, 0 < τ ∧ Arrangement.LonelyAt s.speed k τ) ↔
+    ∀ (v : Fin 8 → ℝ), Function.Injective v → ∀ (k : Fin 8), ∃ t, 0 < t ∧ Arrangement.LonelyAt v k t
+'APGridView.every_arrangement_viewed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APGridView.clear_iff_status' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APGridView.lonelyAt_iff_view' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.ArrangementShape.exists_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.ArrangementShape.reduction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

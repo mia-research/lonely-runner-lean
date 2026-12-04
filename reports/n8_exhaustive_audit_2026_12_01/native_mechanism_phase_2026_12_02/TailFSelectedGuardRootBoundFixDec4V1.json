@@ -1,0 +1,8 @@
+{
+  "author": "root",
+  "reason": "Explicitly weaken already-proved H<91/228 to H<7/8 when invoking the paid anchor-clear helper. No new mathematical assumption; old submitted versions unchanged. Adapter V1 contained the same guaranteed type mismatch, fixed in new V2 before its first check.",
+  "sources": {
+    "TailFSelectedPremiseDischargeDec4V5.lean": "71c65cccac0a876fc8dd2cc137179a1f10f70d7df80ce01986c97e97e54c0843",
+    "TailFSelectedRecaptureAdapterDec4V2.lean": "9358c7dff51a7641ba118fbe51f7a57e8e3348237301cd8434bb37b491c2b769"
+  }
+}

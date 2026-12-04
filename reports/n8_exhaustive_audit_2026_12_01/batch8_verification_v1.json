@@ -1,0 +1,22 @@
+{
+  "status": "scoped_consistency_checks_passed",
+  "observed_at_utc": "2026-12-01T10:47:26.392720+00:00",
+  "batch": 8,
+  "new_clean_modules": 36,
+  "fresh_clean_modules": 255,
+  "original_clean_modules": 14,
+  "cumulative_clean_modules": 269,
+  "checker_closure_checked": 237,
+  "checker_closure_total": 688,
+  "checker_closure_remaining": 451,
+  "baseline_replay_status_counts": {
+    "checked": 269,
+    "queued": 22980
+  },
+  "printed_fresh_footprints": 1298,
+  "unexpected_printed_axioms": [],
+  "stop_reason": "between_module_wall_budget",
+  "batch_replay_seconds": 906.669,
+  "nonchecked_manifest_records": {},
+  "boundary": "Frozen23249source baseline; source-delta admission and reference-only probes do not increment fresh replay counts. Pinned external compiler/packages trusted; fullaudit open."
+}

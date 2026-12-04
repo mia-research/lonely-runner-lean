@@ -1,0 +1,101 @@
+{
+  "scope": "12 public current-source statements for separately controlled reference artifact comparison; not a binary/replay result",
+  "targets": [
+    {
+      "name": "Fresh.TailStrip49.roots_cover",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Cover.lean",
+      "line": 341,
+      "source_sha256": "48fea4f61058436463d2e9b086649fcbd7afa1507db90c4b39391ac11dd45d8f",
+      "statement": "theorem roots_cover {g : Fin 7 \u2192 \u211d}\n    (pin : g 0 = 1) (ordered : Monotone g) (hmax : g 5 \u2264 51) :\n    \u2203 a b c d e : Nat, 1 \u2264 a \u2227 a \u2264 b \u2227 b \u2264 c \u2227 c \u2264 d \u2227 d \u2264 e \u2227 e \u2264 26 \u2227\n      inBox (root a b c d e) g",
+      "public_source_declaration": true
+    },
+    {
+      "name": "Fresh.TailStrip49.of_checkFirstWith",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Cover.lean",
+      "line": 362,
+      "source_sha256": "48fea4f61058436463d2e9b086649fcbd7afa1507db90c4b39391ac11dd45d8f",
+      "statement": "theorem of_checkFirstWith {accept : Box \u2192 Bool} {P : Prop}\n    (checked : (List.range' 1 26).all (checkFirstWith accept) = true)\n    (g : Fin 7 \u2192 \u211d) (pin : g 0 = 1) (ordered : Monotone g)\n    (hmax : g 5 \u2264 51)\n    (sound : \u2200 box, accept box = true \u2192 inBox box g \u2192 P) : P",
+      "public_source_declaration": true
+    },
+    {
+      "name": "Fresh.TailStrip49.bandClearPoint_of_check",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Cover.lean",
+      "line": 528,
+      "source_sha256": "48fea4f61058436463d2e9b086649fcbd7afa1507db90c4b39391ac11dd45d8f",
+      "statement": "theorem bandClearPoint_of_check (checked : (List.range' 1 26).all checkFirst = true)\n    (g : Fin 7 \u2192 \u211d) (pin : g 0 = 1) (ordered : Monotone g)\n    (hmin : 49 \u2264 g 6) (hmax : g 6 \u2264 51) : Fresh.BandNoCarve.BandClearPoint g",
+      "public_source_declaration": true
+    },
+    {
+      "name": "Fresh.TailStrip49.tailStrip49_lands_of_check",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Cover.lean",
+      "line": 564,
+      "source_sha256": "48fea4f61058436463d2e9b086649fcbd7afa1507db90c4b39391ac11dd45d8f",
+      "statement": "theorem tailStrip49_lands_of_check\n    (stripCheck : (List.range' 1 26).all checkFirst = true)\n    {v : Fin 8 \u2192 \u211d} (hv : Fresh.IsArrangement v)\n    {k : Fin 8} {m : \u211d} (hm : Fresh.IsDmin v k m)\n    (fast : \u2203 d \u2208 disparitySet v k, 49 * m \u2264 d)\n    (bound : \u2200 d \u2208 disparitySet v k, d \u2264 51 * m) :\n    CascadeLandsBelow17 (disparitySet v k) m",
+      "public_source_declaration": true
+    },
+    {
+      "name": "Fresh.TailStrip49Cert.pairN_sound",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Cert.lean",
+      "line": 151,
+      "source_sha256": "678477608e8ac1ce260f3966458e693730a2908c6f9cebdbad563716ee1f939f",
+      "statement": "theorem pairN_sound {box : Box} {c d : Cell} {g : Fin 7 \u2192 \u211d}\n    (check : pairCheckN box c d = true) (hbox : inBox box g) (pin : g 0 = 1) :\n    CellPairFor g",
+      "public_source_declaration": true
+    },
+    {
+      "name": "Fresh.TailStrip49Cert.chunkOK_mem",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Cert.lean",
+      "line": 230,
+      "source_sha256": "678477608e8ac1ce260f3966458e693730a2908c6f9cebdbad563716ee1f939f",
+      "statement": "theorem chunkOK_mem {ts : List (Nat \u00d7 Nat \u00d7 Nat \u00d7 Nat \u00d7 Nat)} {cs : List CertL}\n    (h : chunkOK ts cs = true) {a b c d e : Nat} (hm : (a,b,c,d,e) \u2208 ts) : RootOK a b c d e",
+      "public_source_declaration": true
+    },
+    {
+      "name": "Fresh.TailStrip49Cert.checkCode_sound",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Cert.lean",
+      "line": 301,
+      "source_sha256": "678477608e8ac1ce260f3966458e693730a2908c6f9cebdbad563716ee1f939f",
+      "statement": "theorem checkCode_sound : \u2200 (d : Nat) (box : Box) (code : Nat), checkCode d box code = true \u2192 BoxOK box",
+      "public_source_declaration": true
+    },
+    {
+      "name": "Fresh.TailStrip49Cert.cells_of_slices",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Cert.lean",
+      "line": 370,
+      "source_sha256": "678477608e8ac1ce260f3966458e693730a2908c6f9cebdbad563716ee1f939f",
+      "statement": "theorem cells_of_slices (hs : \u2200 a, 1 \u2264 a \u2192 a \u2264 26 \u2192 \u2200 t \u2208 rootTuples a, BoxOK (rootOf t))\n    (g : Fin 7 \u2192 \u211d) (pin : g 0 = 1) (ordered : Monotone g) (hmax : g 5 \u2264 51) : CellPairFor g",
+      "public_source_declaration": true
+    },
+    {
+      "name": "Fresh.TailWidthCert.widthLeafOK_sound",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailWidthCert.lean",
+      "line": 63,
+      "source_sha256": "1a03e19c4a68aafb942190563be903b345e1d19a3ebf58966e1b430e03e2c09b",
+      "statement": "theorem widthLeafOK_sound {copies cap den : Nat} (hcap1 : 1 \u2264 cap) (hden : 0 < den)\n    {box : Box} {k : Nat} {g : Fin 7 \u2192 \u211d}\n    (hbox : inBox box g) (pin : g 0 = 1) (ordered : Monotone g)\n    (fixed : \u2200 i : Fin 5, i.val < copies \u2192 g (coordinate i) = 1) (hcap : g 5 \u2264 cap)\n    (h : widthLeafOK copies cap den box k = true) :\n    \u2203 L U : \u211d, InBandCell L U \u2227 (1 / (den : \u211d)) \u2264 U - L \u2227\n      \u2200 j : Fin 7, j \u2260 6 \u2192 \u2200 R \u2208 Icc L U, (1 / 8 : \u211d) \u2264 distInt (g j * (R / 8))",
+      "public_source_declaration": true
+    },
+    {
+      "name": "Fresh.TailWidthCert.checkWCode_sound",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailWidthCert.lean",
+      "line": 134,
+      "source_sha256": "1a03e19c4a68aafb942190563be903b345e1d19a3ebf58966e1b430e03e2c09b",
+      "statement": "theorem checkWCode_sound {copies cap den : Nat} (hcap1 : 1 \u2264 cap) (hden : 0 < den) :\n    \u2200 (d : Nat) (box : Box) (code : Nat), checkWCode copies cap den d box code = true \u2192\n      WidthOK copies cap den box",
+      "public_source_declaration": true
+    },
+    {
+      "name": "Fresh.TailWidthCert.widthCells_of_slices",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailWidthCert.lean",
+      "line": 234,
+      "source_sha256": "1a03e19c4a68aafb942190563be903b345e1d19a3ebf58966e1b430e03e2c09b",
+      "statement": "theorem widthCells_of_slices {copies cap den : Nat} (hcap1 : 1 \u2264 cap) (hden : 0 < den)\n    (hcap51 : cap \u2264 51)\n    (hs : \u2200 a, 1 \u2264 a \u2192 a \u2264 26 \u2192 \u2200 t \u2208 rootTuples a, WidthOK copies cap den (rootOf t))\n    (g : Fin 7 \u2192 \u211d) (pin : g 0 = 1) (ordered : Monotone g)\n    (fixed : \u2200 i : Fin 5, i.val < copies \u2192 g (coordinate i) = 1) (hcap : g 5 \u2264 cap) :\n    \u2203 L U : \u211d, InBandCell L U \u2227 (1 / (den : \u211d)) \u2264 U - L \u2227\n      \u2200 j : Fin 7, j \u2260 6 \u2192 \u2200 R \u2208 Icc L U, (1 / 8 : \u211d) \u2264 distInt (g j * (R / 8))",
+      "public_source_declaration": true
+    },
+    {
+      "name": "Fresh.TailWidthCert.bandClearPoint_of_retained_cell",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailWidthCert.lean",
+      "line": 249,
+      "source_sha256": "1a03e19c4a68aafb942190563be903b345e1d19a3ebf58966e1b430e03e2c09b",
+      "statement": "theorem bandClearPoint_of_retained_cell {den : Nat} {g : Fin 7 \u2192 \u211d} {L U : \u211d}\n    (hden : 0 < den) (hW : InBandCell L U) (hwidth : (1 / (den : \u211d)) \u2264 U - L)\n    (hs : \u2200 j : Fin 7, j \u2260 6 \u2192 \u2200 R \u2208 Icc L U, (1 / 8 : \u211d) \u2264 distInt (g j * (R / 8)))\n    (hfast : 2 * (den : \u211d) \u2264 g 6) :\n    Fresh.BandNoCarve.BandClearPoint g",
+      "public_source_declaration": true
+    }
+  ]
+}

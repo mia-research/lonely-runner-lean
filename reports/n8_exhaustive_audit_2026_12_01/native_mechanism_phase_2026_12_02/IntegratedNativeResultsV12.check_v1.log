@@ -1,0 +1,6 @@
+'N8Review.ClaudeRoot1RollingV2Select.rv_V2_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1RollingV2Select.rv_V2_move_to_V1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1RollingCompose.rv_root1_cascade_fixes_ext' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeRoot1RollingCompose.rv_tailN_of_R' depends on axioms: [propext, Classical.choice, Quot.sound]

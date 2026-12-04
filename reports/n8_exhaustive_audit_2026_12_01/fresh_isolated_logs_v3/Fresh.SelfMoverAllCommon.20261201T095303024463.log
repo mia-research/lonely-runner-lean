@@ -1,0 +1,3 @@
+'Fresh.OneMover.lands_of_first' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.delta_mem' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.selfV_eq' depends on axioms: [propext, choice, Quot.sound]

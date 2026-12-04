@@ -1,0 +1,90 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedRawPrefixJoinDec4V5.lean:84:18: error(lean.unknownIdentifier): Unknown identifier `actual_prefix_fresh_pair_K_join`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedRawPrefixJoinDec4V5.lean:72:56: error: unsolved goals
+ds : Finset ℝ
+hno : NoFirstClear ds
+hmin : ∀ u ∈ ds, 1 ≤ u
+b c f x B C D E F G H J : ℝ
+hbmem : b ∈ ds
+hcmem : c ∈ ds
+hfmem : f ∈ ds
+hxmem : x ∈ ds
+hxb : x ≠ b
+hxc : x ≠ c
+hxf : x ≠ f
+hx1 : x ≠ 1
+hb19 : 19 < b
+hc19 : 19 / 3 < c
+hcb : 3 * c < b
+hElo : 1 / 8 < E
+hEhi : E < 1 / 3
+hwbT : InWay b (1 / 8)
+hB : B = nextOpening b (1 / 8)
+hmTB : IsMove ds (1 / 8) B
+hwcB : InWay c B
+hC : C = nextOpening c B
+hwbC : InWay b C
+hmBC : IsMove ds B C
+hD : D = nextOpening b C
+hwfD : InWay f D
+hE : E = nextOpening f D
+hmDE : IsMove ds D E
+hwbE : InWay b E
+hF : F = nextOpening b E
+hmEF : IsMove ds E F
+hwcF : InWay c F
+hfreshC : ¬InWay f (nextOpening c (nextOpening b (1 / 8)))
+hclearcE : ¬InWay c E
+hG : G = nextOpening c F
+hmFG : IsMove ds F G
+hwBG : InWay b G
+hH : H = nextOpening b G
+hmGH : IsMove ds G H
+hwxH : InWay x H
+hJ : J = nextOpening x H
+hmHJ : IsMove ds H J
+hwBJ : InWay b J
+hb : 0 < b
+hc : 0 < c
+hf : 0 < f
+hfreshC' : ¬InWay f C
+hratios : 7 * f < 3 * c ∧ 3 * f < b ∧ ¬InWay c C ∧ ¬InWay f C ∧ ¬InWay c E
+hlate :
+  3 * x < b ∧
+    ¬InWay x G ∧
+      (∃ K, ↑K + 19 / 24 < x * G ∧ x * G ≤ ↑K + 7 / 8 ∧ |x * H - (↑K + 1)| < 1 / 8) ∧
+        ¬InWay x J ∧
+          ¬InWay 1 J ∧
+            ∃ q ∈ ds, q ≠ x ∧ q ≠ 1 ∧ InWay q J ∧ IsMove ds J (nextOpening q J) ∧ nextOpening b J ≤ nextOpening q J
+hHwin : 1 / 8 < H ∧ H < 91 / 228
+⊢ ∃ q ∈ ds,
+    q ≠ x ∧
+      q ≠ 1 ∧
+        InWay q J ∧
+          IsMove ds J (nextOpening q J) ∧
+            nextOpening b J ≤ nextOpening q J ∧
+              (q = b →
+                ∃ K,
+                  K = nextOpening b J ∧
+                    1 / 8 < K ∧
+                      K < 7 / 8 ∧
+                        ¬InWay b K ∧
+                          ¬InWay x K ∧
+                            ¬InWay 1 K ∧
+                              (¬InWay c K ∨
+                                  ∃ n, ↑n - 1 / 8 - c * (K - J) < c * J ∧ c * J ≤ ↑n - 1 / 8 ∧ |c * K - ↑n| < 1 / 8) ∧
+                                (¬InWay f K ∨
+                                    ∃ n, ↑n - 1 / 8 - f * (K - J) < f * J ∧ f * J ≤ ↑n - 1 / 8 ∧ |f * K - ↑n| < 1 / 8) ∧
+                                  ∃ r ∈ ds,
+                                    InWay r K ∧
+                                      ∃ (_ : IsMove ds K (nextOpening r K)),
+                                        InWay c K →
+                                          InWay f K →
+                                            ∃ (_ : 7 * f < 3 * c) (_ : 7 * x < 3 * c) (_ : 3 * x < b) (_ : 1 / 8 < H) (_
+                                              : H < 91 / 228), r = c → cSelectedOutcome ds b c f x K)
+'_private.TailKCSelectedRawPrefixJoinDec4V5.0.N8Review.TailKCSelectedRawPrefixJoinDec4V5.cSelectedOutcome' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailKCSelectedRawPrefixJoinDec4V5.actual_prefix_c_selected_K_continuation' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

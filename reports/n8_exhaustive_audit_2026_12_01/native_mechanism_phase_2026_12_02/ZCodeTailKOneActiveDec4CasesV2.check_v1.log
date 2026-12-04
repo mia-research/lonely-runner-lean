@@ -1,0 +1,18 @@
+'N8Review.ZCodeTailKOneActiveDec4CasesV2.f_only_K_outcome_yields_outsider' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CasesV2.f_only_c_then_b_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CasesV2.f_only_active_K_forces_outsider' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CasesV2.c_only_after_M_f_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CasesV2.c_only_after_M_b_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveDec4CasesV2.c_only_active_K_continues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

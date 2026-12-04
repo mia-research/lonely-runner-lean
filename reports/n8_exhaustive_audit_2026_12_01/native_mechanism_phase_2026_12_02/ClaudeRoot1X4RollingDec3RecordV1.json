@@ -1,0 +1,36 @@
+{
+  "record": "ClaudeRoot1X4RollingDec3RecordV1",
+  "item": 2,
+  "date": "2026-12-03",
+  "report": "ClaudeRoot1X4RollingDec3ReportV1.md",
+  "grade": "DRAFT (not compiled, not accepted)",
+  "fix_staging": [
+    {"file": "ClaudeRoot1RollingDec3V2SelectV2.lean", "namespace": "N8Review.ClaudeRoot1RollingV2Select", "fix": "four not_imp.mp -> _root_.not_imp.mp (V1 lines 41, 46, 50, 57); nothing else changed"},
+    {"file": "ClaudeRoot1RollingDec3ComposeV3.lean", "namespace": "N8Review.ClaudeRoot1RollingCompose", "fix": "ComposeV2 content with import ClaudeRoot1RollingDec3V2SelectV2"}
+  ],
+  "new_modules": [
+    {"file": "ClaudeRoot1X4RollingDec3PhaseV1.lean", "namespace": "N8Review.ClaudeRoot1X4Phase", "imports": "ClaudeRoot1RollingDec3V2SelectV2",
+     "defs": ["X1W", "X5W", "X6Wa", "X6Wb", "X4Clear"],
+     "theorems": ["rx_x3_face", "rx_X4_clear_core", "rx_x1_clear", "rx_x5_clear", "rx_x6_clear", "rx_X4_step_fixed", "rx_X4_fixes", "rx_x1_fresh", "rx_x6a_notB6"]},
+    {"file": "ClaudeRoot1X4RollingDec3MoveV1.lean", "namespace": "N8Review.ClaudeRoot1X4Move", "imports": "ClaudeRoot1X4RollingDec3PhaseV1",
+     "theorems": ["rx_x1_phase", "rx_x5_phase", "rx_x6a_phase", "rx_x6b_phase", "rx_x5_band", "rx_x6_band", "rx_X4_move_to_x1"]},
+    {"file": "ClaudeRoot1X4RollingDec3ComposeV1.lean", "namespace": "N8Review.ClaudeRoot1X4Compose", "imports": ["ClaudeRoot1X4RollingDec3MoveV1", "ClaudeRoot1RollingDec3ComposeV3"],
+     "defs": ["V2TailOKX", "YTailOKX"],
+     "theorems": ["rx_X4_fixes_via_x1", "rx_tailN_of_X", "rx_residual_cascade_fixes", "rx_root1_cascade_fixes_ext"]}
+  ],
+  "script": {"file": "ClaudeRoot1X4RollingDec3CheckV1.py", "rows": 16, "status": "owed: root run"},
+  "main_results": {
+    "rx_X4_fixes": "Root1Domain g -> YEntry g -> 7g5<17g2 -> X4Sel g -> X4Clear g -> CascadeFixes (readings g) (17/g4/8); discharges the X4 antecedent of V2TailOK on the exact subfamily X4Clear; x3 derived from the entry, not assumed",
+    "rx_X4_move_to_x1": "Root1Domain g -> YEntry g -> 7g5<17g2 -> X4Sel g -> X1W g -> IsMove (readings g) (17/g4/8) (9/g1/8); fresh x1 opening dominates all others",
+    "rx_root1_cascade_fixes_ext": "Root1Domain g -> (ReachesX g -> not XClear g -> YEntry g -> YTailOKX g) -> CascadeFixes (readings g) (1/8)"
+  },
+  "scope": "conditional family theorem; NOT unconditional Root1 closure; no strictness claimed; no counting bridge; physical join is consumer work",
+  "not_understood": [
+    "Y->V2->X4->9/g1: landing after fresh x1 return",
+    "Y->V2->X4 with x5 lap 3 and/or x6 lap 10/11 (x1 inactive): selector between them and landing",
+    "Y->V2->81/g6 (X6Sel): landing",
+    "Y->V2->V1 with not V1Clear: x3, x4, x5, x6 blockers",
+    "x1 returns at Y with not VClear1R; x6 lap 8 at Y with not UClear"
+  ],
+  "owed": ["root serial compile: SelectV2, ComposeV3, X4 PhaseV1, MoveV1, ComposeV1", "root reviewer frame/source review", "root run of ClaudeRoot1X4RollingDec3CheckV1.py"]
+}

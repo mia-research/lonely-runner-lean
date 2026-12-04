@@ -1,0 +1,75 @@
+{
+  "captured_at_utc": "2026-12-02T07:25:18.270861+00:00",
+  "retry_command": [
+    "python3",
+    "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+    "Fresh.TailWidthCert",
+    "--limit",
+    "1",
+    "--timeout",
+    "900"
+  ],
+  "managed_exec_session_id": 42946,
+  "replay_pid": 96664,
+  "lean_pid": 96704,
+  "outer_replay_exit_code": 2,
+  "outer_exit_interpretation": "The requested module checked (Lean exit 0); target closure remains incomplete, so the replay driver returned 2.",
+  "module": "Fresh.Nv_OrderSixPropElevenN",
+  "retry_status": "checked",
+  "lean_exit_code": 0,
+  "lean_seconds": 588.385,
+  "source_sha256_before_and_after": "e162308a3d44a89853654d41e45a7aee20a4569928186ba9e08657f33a940def",
+  "source_bytes": 1211339,
+  "source_lines": 17658,
+  "prior_timeout": {
+    "snapshot": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch12_timeout_snapshot_v1.json",
+    "snapshot_sha256": "83adbd4a4fddd87c88d570ccd4dc537fa69ba2d73426246e85887199551bf2e9",
+    "status": "timeout",
+    "seconds": 300.328,
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/fresh_isolated_logs_v3/Fresh.Nv_OrderSixPropElevenN.20261202T032648686098.log",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "retry_attempt_history": [
+    {
+      "status": "timeout",
+      "source_sha256": "e162308a3d44a89853654d41e45a7aee20a4569928186ba9e08657f33a940def",
+      "dependency_output_hashes": {
+        "Fresh.Nv_OrderSixFiveLayerN": "014a498bfc0cbc20281d80bd20e868bc6d3719da089b811bc98e0c01fe1ec445"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/Nv_OrderSixPropElevenN.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixPropElevenN.olean"
+      ],
+      "seconds": 300.328,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/fresh_isolated_logs_v3/Fresh.Nv_OrderSixPropElevenN.20261202T032648686098.log"
+    }
+  ],
+  "retry_log": {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/fresh_isolated_logs_v3/Fresh.Nv_OrderSixPropElevenN.20261202T071259990637.log",
+    "sha256": "1cd932307f8e4c7e9c2e12f84882eb28fc26f6f84850a2c7d25fcaf62d91e9cc",
+    "bytes": 5363
+  },
+  "retry_stdout": {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch12_retry_v1_stdout.log",
+    "sha256": "390e56d8c6a9b9f4610b06a671d1c13464de422336d79b6dd215b7a9a9c5929f",
+    "bytes": 45,
+    "text": "Fresh.Nv_OrderSixPropElevenN checked 588.385\n"
+  },
+  "isolated_olean": {
+    "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixPropElevenN.olean",
+    "sha256": "1be9bdd364b2b00cf86fdded17371b971629d4b6bd241cda09e7412d3e0ea86f",
+    "bytes": 80585992
+  },
+  "compiler": {
+    "path": "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+    "sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+    "version": "Lean (version 4.29.1, arm64-apple-darwin24.6.0, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)"
+  },
+  "canonical_manifest_sha256_after_retry": "ad6c2f77ccd0a58e11033cf5fb8a3149987868d9acdf53929ef06b6841c9469f",
+  "external_trust_boundary": "Pinned compiler/package artifacts trusted; isolated local build used; no campaign build fallback.",
+  "conclusion": "One authorized timeout retry succeeded at module level; prior timeout remains preserved; no timeout-cause inference."
+}

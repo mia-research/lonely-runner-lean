@@ -1,0 +1,16 @@
+Delivered **PARTIAL, uncompiled** in the requested scratch directory:
+
+- `Root50BPhaseWindowsDec4V12.lean`  
+  SHA256: `010f32eb6c6ee2ef50c3ec24899cc525ebdf833df5ee9b57029ec9e89a09a317`
+- `Root50RepairDec4V12Record.json`  
+  SHA256: `5e97979a13d5caa8d9dfacc3419f625c106c7ee0e9bc633a9d3a9878f74185c8`
+
+Repairs:
+
+- **168:8:** introduce explicitly typed `hw0`, then rewrite there.
+- **173:7:** replace the failing multiplication cancellation with arithmetic from named `hupper`.
+- **All seven phase calls:** replace fourteen side proofs with `push_cast` and named-hypothesis arithmetic.
+
+Reviewed the entire V11 file for both fault shapes. Statements and individual axiom prints are preserved. X11 is untouched.
+
+Static checks passed; Lean elaboration, tactic execution, and printed axioms remain unverified pending root’s compiler check.

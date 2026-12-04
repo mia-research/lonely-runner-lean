@@ -1,0 +1,14 @@
+'N8Review.ClaudeRoot1NextReachability.rn_slow_x3_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextReachability.rn_Z_entry_no_slow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextReachability.rn_Z_entry_no_lap8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextReachability.rn_Z_entry_tailOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextReachability.rn_tail_of_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeRoot1NextReachability.rn_residual_cascade_fixes_R' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeRoot1NextReachability.rn_root1_cascade_fixes_ext_R' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeRoot1NextReachability.rn_residual_Z_branch_fixes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

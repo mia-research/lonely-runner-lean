@@ -1,0 +1,12 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 15 | "The first review used about 1.2M tokens on a four-theorem module" | a decimal stated as a fact
+- Rule 17 | "The first review used about 1.2M tokens on a four-theorem module, mostly re-reading framework definitions. I am scoping later reviews to statements and the canonical definitions once." | token use given as the reason to do less
+- Rule 18 | "Whole closed domains for Parent 0, Parent 48, Root 1, Root 2." | verdict word "closed" with no [P] or [L]
+- Rule 18 | "a same-or-different mechanism classification of the four closed domains and Root 50's prefix" | verdict word "closed" with no [P] or [L]
+- Rule 8 | "In the fixed 25 to 29 geometry: 75,897 parents, 6,761 fully covered, 69,136 with open omissions, 1,380,920 symbolic residual cells." | tracked quantities are proxies (counts, cells) with no cascade test named
+- Rule 22 | "Of the ten modules listed as uncompiled, four fail the kernel with three errors each on first contact." | failures given as a count, without (i) distinguishing feature, (ii) what forces the failure, (iii) same or different mechanism, each with a named artifact, and not marked "not understood"
+- Rule 22 | "One source differs from its check record: `TailOutsiderDec3V3.lean`, edited two minutes after its check on 3 Dec." | outlier mentioned without (ii) what forces it or (iii) same or different mechanism, and not marked "not understood"
+
+Existence step named: n/a (no existence claim)

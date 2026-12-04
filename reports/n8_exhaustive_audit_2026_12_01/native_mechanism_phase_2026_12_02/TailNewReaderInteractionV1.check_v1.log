@@ -1,0 +1,14 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailNewReaderInteractionV1.lean:100:39: error: unexpected token ':='; expected term
+'_private.TailNewReaderInteractionV1.0.N8Review.TailNewReaderInteraction.exit_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailNewReaderInteraction.incoming_pair_retains_slow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailNewReaderInteraction.slow_return_requires_fresh_slower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailNewReaderInteraction.normalized_returned_outsider_forces_new' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

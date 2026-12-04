@@ -1,0 +1,43 @@
+{
+  "status": "batch4_complete_full_audit_open",
+  "recorded_at_utc": "2026-12-01T09:10:33.821807+00:00",
+  "new_clean_modules": 62,
+  "cumulative_clean_modules": 134,
+  "queued_source_replays": 23115,
+  "checker_chain_checked": 102,
+  "checker_chain_total": 688,
+  "normal_replay_stop_reason": "between_module_wall_budget",
+  "marker_occurrences": 36,
+  "marker_status_counts": {
+    "current_semantic_branch_conditional": 3,
+    "legacy_route_premise_superseded_or_conditional": 6,
+    "stale_owed_exact_source_discharge": 13,
+    "conditional_filter_target": 2,
+    "existence_target_or_reformulation": 6,
+    "refuted_classifier_same_formula": 1,
+    "conditional_path_route_premise": 3,
+    "not_an_additional_obligation": 2
+  },
+  "matching_rows": 26,
+  "matching_status_counts": {
+    "discharged": 8,
+    "matching-but-unwired": 3,
+    "domain-mismatch": 5,
+    "remaining mathematical premise in inspected consumer": 9,
+    "unverified": 1
+  },
+  "reference_dependency_source_recheck": "existing_source_checked_reference_dependencies",
+  "recheck_source_prefix_identical": true,
+  "recheck_actual_fresh_imports": 681,
+  "recheck_reference_input_drift": [],
+  "recheck_source_baseline_drift": [],
+  "recheck_unexpected_axioms": [],
+  "stored_case_moves": 24,
+  "stored_case_landing_R": "6500/683",
+  "stored_case_all_clear": true,
+  "stored_case_cover_chain_length": 21,
+  "fresh_printed_footprints": 669,
+  "fresh_unexpected_printed_axioms": [],
+  "integration_implemented": false,
+  "full_audit_complete": false
+}

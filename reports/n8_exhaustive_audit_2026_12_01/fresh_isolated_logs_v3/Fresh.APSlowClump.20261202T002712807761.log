@@ -1,0 +1,5 @@
+Fresh/APSlowClump.lean:59:116: warning: unused variable `hη`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.APSlowClump.cluster_transfer_gap_below' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.APSlowClump.ap_slow_clump' depends on axioms: [propext, choice, Quot.sound]

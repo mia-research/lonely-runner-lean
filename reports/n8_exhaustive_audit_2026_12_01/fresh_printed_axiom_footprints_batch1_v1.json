@@ -1,0 +1,600 @@
+[
+  {
+    "module": "Fresh.Framework",
+    "declaration": "Fresh.lonelyRunnerEight_imp_displacementPath",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Framework.log"
+  },
+  {
+    "module": "Fresh.LandingRule",
+    "declaration": "Fresh.LandingRule.landing_rule",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.LandingRule.log"
+  },
+  {
+    "module": "Fresh.LandingRule",
+    "declaration": "Fresh.LandingRule.landing_isLeast",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.LandingRule.log"
+  },
+  {
+    "module": "Fresh.LandingRule",
+    "declaration": "Fresh.LandingRule.landing_nonvacuous",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.LandingRule.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.distInt_le",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.distInt_nonneg",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.distInt_le_half",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.distInt_intCast",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.distInt_neg",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.distInt_add_int",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.distInt_add_one",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.distInt_abs",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.le_distInt_iff",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.clear_of_window",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.clear_iff_fract",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.mem_disparitySet",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.disparity_pos",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.disparitySet_nonempty",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.distInt_abs_mul",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.isolatedAt_iff",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.lonely_ge_bound",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.lastOpening_le",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.clear_between",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.exists_opening_of_lonely",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.localisation",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.candidateScaleClear_iff",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.candidateScaleForm_iff",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.fract_int_div",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.certificate_clear_iff",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.certificate_iff",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.Localisation",
+    "declaration": "Fresh.Localisation.certificate_periodic",
+    "axioms": [
+      "propext"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log"
+  },
+  {
+    "module": "Fresh.WindowFirstOrder",
+    "declaration": "Fresh.WindowFO.window_iff",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.WindowFirstOrder.log"
+  },
+  {
+    "module": "Fresh.WindowFirstOrder",
+    "declaration": "Fresh.WindowFO.window_iff_maxmin",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.WindowFirstOrder.log"
+  },
+  {
+    "module": "Fresh.WindowFirstOrder",
+    "declaration": "Fresh.WindowFO.pInt2_cls",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.WindowFirstOrder.log"
+  },
+  {
+    "module": "Fresh.WindowFirstOrder",
+    "declaration": "Fresh.WindowFO.interior2_window",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.WindowFirstOrder.log"
+  },
+  {
+    "module": "Fresh.WindowFirstOrder",
+    "declaration": "Fresh.WindowFO.interior2_arrangement",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.WindowFirstOrder.log"
+  },
+  {
+    "module": "Fresh.WindowGeneral",
+    "declaration": "Fresh.WindowFO.window_iffP",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.WindowGeneral.log"
+  },
+  {
+    "module": "Fresh.WindowGeneral",
+    "declaration": "Fresh.WindowFO.window_iff_maxminP",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.WindowGeneral.log"
+  },
+  {
+    "module": "Fresh.LandingCert",
+    "declaration": "Fresh.LandingCert.landing_cert",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.LandingCert.log"
+  },
+  {
+    "module": "Fresh.LandingCert",
+    "declaration": "Fresh.LandingCert.landing_cert_alive",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.LandingCert.log"
+  },
+  {
+    "module": "Fresh.LandingCert",
+    "declaration": "Fresh.LandingCert.zone_kill_gen",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.LandingCert.log"
+  },
+  {
+    "module": "Fresh.LandingCert",
+    "declaration": "Fresh.LandingCert.iso_iff_readings",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.LandingCert.log"
+  },
+  {
+    "module": "Fresh.LandingCert",
+    "declaration": "Fresh.LandingCert.reading_dev",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.LandingCert.log"
+  },
+  {
+    "module": "Fresh.Cert.G000S3",
+    "declaration": "Fresh.Cert.G000S3.inst_arr",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Cert.G000S3.log"
+  },
+  {
+    "module": "Fresh.Cert.G029S1",
+    "declaration": "Fresh.Cert.G029S1.inst_arr",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Cert.G029S1.log"
+  },
+  {
+    "module": "Fresh.Cert.G124S2",
+    "declaration": "Fresh.Cert.G124S2.inst_arr",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Cert.G124S2.log"
+  },
+  {
+    "module": "Fresh.CertRR.B28993",
+    "declaration": "Fresh.CertRR.R28993.inst_arr",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.CertRR.B28993.log"
+  },
+  {
+    "module": "Fresh.CertRR.B28993",
+    "declaration": "Fresh.CertRR.R29001.inst_arr",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.CertRR.B28993.log"
+  },
+  {
+    "module": "Fresh.CertRR.B28993",
+    "declaration": "Fresh.CertRR.R29009.inst_arr",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.CertRR.B28993.log"
+  },
+  {
+    "module": "Fresh.CertRR.B28993",
+    "declaration": "Fresh.CertRR.R29016.inst_arr",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.CertRR.B28993.log"
+  },
+  {
+    "module": "Fresh.CertRR.B28993",
+    "declaration": "Fresh.CertRR.R29024.inst_arr",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.CertRR.B28993.log"
+  },
+  {
+    "module": "Fresh.CertRR.B28993",
+    "declaration": "Fresh.CertRR.R29033.inst_arr",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.CertRR.B28993.log"
+  },
+  {
+    "module": "Fresh.CertRR.B28993",
+    "declaration": "Fresh.CertRR.R29040.inst_arr",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.CertRR.B28993.log"
+  },
+  {
+    "module": "Fresh.CertRR.B28993",
+    "declaration": "Fresh.CertRR.R29041.inst_arr",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.CertRR.B28993.log"
+  },
+  {
+    "module": "Fresh.CertRR.B28993",
+    "declaration": "Fresh.CertRR.R29048.inst_arr",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.CertRR.B28993.log"
+  },
+  {
+    "module": "Fresh.CertRR.B28993",
+    "declaration": "Fresh.CertRR.R29049.inst_arr",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.CertRR.B28993.log"
+  },
+  {
+    "module": "Fresh.CertRR.B28993",
+    "declaration": "Fresh.CertRR.R29056.inst_arr",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.CertRR.B28993.log"
+  },
+  {
+    "module": "Fresh.CertRR.B28993",
+    "declaration": "Fresh.CertRR.R29057.inst_arr",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.CertRR.B28993.log"
+  },
+  {
+    "module": "Fresh.CertRS.B29062",
+    "declaration": "Fresh.CertRS.R29062.inst_arr",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.CertRS.B29062.log"
+  },
+  {
+    "module": "Fresh.CertRS.B29062",
+    "declaration": "Fresh.CertRS.R29063.inst_arr",
+    "axioms": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.CertRS.B29062.log"
+  }
+]

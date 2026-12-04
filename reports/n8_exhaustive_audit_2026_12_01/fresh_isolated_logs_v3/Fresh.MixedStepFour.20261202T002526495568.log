@@ -1,0 +1,6 @@
+'Fresh.MixedStepFour.mixed_four_upper_family_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.MixedStepFour.mixed_at_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.MixedStepFour.mixed_four_upper_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.MixedStepFour.mixed_four_two_repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.MixedStepFour.mixed_four_two_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.MixedStepFour.mixed_four_two_tail_readings' depends on axioms: [propext, Classical.choice, Quot.sound]

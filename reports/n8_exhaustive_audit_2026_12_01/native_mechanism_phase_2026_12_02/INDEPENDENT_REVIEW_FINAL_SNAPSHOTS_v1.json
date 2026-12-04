@@ -1,0 +1,17 @@
+{
+  "note": "Final independent review texts copied to fresh versioned paths after pre-integration edits were reported; future verifiers bind only these frozen snapshots.",
+  "snapshots": [
+    {
+      "source": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2WholeParentReviewV1.md",
+      "frozen_snapshot": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2WholeParentReviewV2.md",
+      "sha256": "83d49cfc341e3df74ee0a3f327ac304abce62ea7045223beb334366448e5b45e",
+      "independent_author": "/root/audit_continue_luna"
+    },
+    {
+      "source": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedRawPrefixReviewV1.md",
+      "frozen_snapshot": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKCSelectedRawPrefixReviewV2.md",
+      "sha256": "8e32c2e24d091fd8ccff2d4ab9cfcf688d1ded71a84d78ed83002a9ca63fd232",
+      "independent_author": "/root/audit_continue_luna"
+    }
+  ]
+}

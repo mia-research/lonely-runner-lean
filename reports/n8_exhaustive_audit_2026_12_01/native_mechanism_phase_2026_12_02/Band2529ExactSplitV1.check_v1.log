@@ -1,0 +1,22 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Band2529ExactSplitV1.lean:24:39: warning: This simp argument is unused:
+  Bool.false_and
+
+Hint: Omit it from the simp argument list.
+  simp only [childK, childW, hm, hb, B̵o̵o̵l̵.̵f̵a̵l̵s̵e̵_̵a̵n̵d̵,̵ ̵Bool.true_and, Bool.and_false, Bool.and_true,
+  ̲  ̲ ̲ ̲ ̲ ̲Bool.false_eq_true, if_false, if_true, add_zero] at hi
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Band2529ExactSplitV1.lean:24:55: warning: This simp argument is unused:
+  Bool.true_and
+
+Hint: Omit it from the simp argument list.
+  simp only [childK, childW, hm, hb, Bool.false_and, B̵o̵o̵l̵.̵t̵r̵u̵e̵_̵a̵n̵d̵,̵Bool.and_false, Bool.and_true,
+  ̲  ̲ ̲ ̲ ̲ ̲Bool.false_eq_true, if_false, if_true, add_zero] at hi
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'N8Review.Band2529ExactSplit.child_subset_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Band2529ExactSplit.parent_has_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Band2529ExactSplit.exact_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Band2529ExactSplit.node_division_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Band2529ExactSplit.old_selected_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Band2529ExactSplit.reset_omitted_slab' depends on axioms: [propext, Classical.choice, Quot.sound]

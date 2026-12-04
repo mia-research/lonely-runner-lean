@@ -1,0 +1,9 @@
+'Fresh.ArrangementFamilyJoinsOct26.base_injective_of_affine_relabel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Fresh.ArrangementFamilyJoinsOct26.separated_imp_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.ArrangementFamilyJoinsOct26.noninteger_imp_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.ArrangementFamilyJoinsOct26.openingClump_imp_APCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.ArrangementFamilyJoinsOct26.polynomialPair_imp_pairOpening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,8 @@
+{
+  "author": "root",
+  "reason": "Low CoreV1 terminalfailed line193 same restricted linarith omission as HIGH: weakening9f<b to7f<b requires existing0<f. Added hf only; no mathematical premise added. Namespace/import rebound in new versions, V1 unchanged.",
+  "sources": {
+    "ClaudeTailFreshYLowDec4CoreV2.lean": "9288e8089dcb6859bb859f5cfc8d4219f78f1db78ba8fc5b12ad33ba762c32de",
+    "ClaudeTailFreshYLowDec4JoinV2.lean": "02b91f160a5a59723f6943a44096349c609352c320213d28d2b1030fe0d83642"
+  }
+}

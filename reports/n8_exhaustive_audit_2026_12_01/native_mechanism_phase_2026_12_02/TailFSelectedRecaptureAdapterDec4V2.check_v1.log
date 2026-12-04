@@ -1,0 +1,21 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedRecaptureAdapterDec4V2.lean:36:27: warning: unused variable `hcmem`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedRecaptureAdapterDec4V2.lean:109:73: error: Application type mismatch: The argument
+  hwcL
+has type
+  InWay c L
+but is expected to have type
+  InWay c (nextOpening f K)
+in the application
+  returned_second_excludes_first hf0 hc0 hcmem hfK hcK hmKL hwcL
+'_private.TailFSelectedRecaptureAdapterDec4V2.0.N8Review.TailFSelectedRecaptureAdapterDec4V2.first_opening_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFSelectedRecaptureAdapterDec4V2.0.N8Review.TailFSelectedRecaptureAdapterDec4V2.first_b_return_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFSelectedRecaptureAdapterDec4V2.actual_prefix_f_selected_c_recapture_discharge' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

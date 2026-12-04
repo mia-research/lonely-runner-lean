@@ -1,0 +1,5 @@
+Fresh/APBlockFar.lean:27:35: warning: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.APBlockFar.ap_block_far' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.APBlockFar.apBlockFar_isolation' depends on axioms: [propext, choice, Quot.sound]

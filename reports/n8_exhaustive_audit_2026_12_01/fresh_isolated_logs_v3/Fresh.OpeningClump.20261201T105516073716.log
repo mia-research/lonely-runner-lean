@@ -1,0 +1,5 @@
+'Fresh.OpeningClump.openingAfter_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.OpeningClump.clump_at_opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.OpeningClump.core_clump_opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.OpeningClump.single_slow_opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.OpeningClump.openingClump_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,104 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V4.lean:30:32: error: linarith failed to find a contradiction
+case h
+g : Fin 7 → ℝ
+s : ℝ
+h2Y : 17 * g 2 ≤ 7 * g 5
+h8 : 63 * g 5 < 17 * g 6
+hslow : 7 * g 6 < 65 * s
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 2 ≤ g 2
+h2u : g 2 ≤ 3
+h3l : 4 ≤ g 3
+h3u : g 3 ≤ 5
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+h23 : g 2 ≤ g 3
+hsp : 0 < s
+a✝ : 9 * g 5 < 17 * s
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V4.lean:41:32: error: linarith failed to find a contradiction
+case h
+g : Fin 7 → ℝ
+s : ℝ
+h2Y : 17 * g 2 ≤ 7 * g 5
+h8 : 63 * g 5 < 17 * g 6
+hslow : 7 * g 6 < 65 * s
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 2 ≤ g 2
+h2u : g 2 ≤ 3
+h3l : 4 ≤ g 3
+h3u : g 3 ≤ 5
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+h23 : g 2 ≤ g 3
+hsp : 0 < s
+a✝ : 9 * g 6 < 81 * s
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V4.lean:68:32: error: linarith failed to find a contradiction
+case h
+g : Fin 7 → ℝ
+s : ℝ
+h4U : 65 * g 4 ≤ 15 * g 6
+hslow : 7 * g 6 < 65 * s
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 2 ≤ g 2
+h2u : g 2 ≤ 3
+h3l : 4 ≤ g 3
+h3u : g 3 ≤ 5
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+h23 : g 2 ≤ g 3
+hs : 0 < s
+a✝ : 9 * g 4 < 15 * s
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V4.lean:99:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1USlowLandingRollingDec3V4.lean:99:95: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'N8Review.Root1USlowLandingRollingDec3V4.slow_landing_x5_clear' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1USlowLandingRollingDec3V4.slow_landing_x6_clear' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1USlowLandingRollingDec3V4.V1_x2_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1USlowLandingRollingDec3V4.slow_landing_x4_clear_or_phase' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1USlowLandingRollingDec3V4.V1_clear_except_x4' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1USlowLandingRollingDec3V4.V1_actual_fixed_or_x4_move' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

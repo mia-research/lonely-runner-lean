@@ -1,0 +1,19 @@
+{
+  "targets": [
+    "Fresh.Cert.G000S4",
+    "Fresh.Cert.G000S2",
+    "Fresh.Cert.G000S5",
+    "Fresh.Cert.G032S3",
+    "Fresh.CertRR.B09836",
+    "Fresh.CertRS.B04438"
+  ],
+  "purpose": "Four small untested grid certificates, one preserved-timeout residual retry, one new larger residual certificate. Complete local dependencies hash-validated.",
+  "timeout_seconds": 300,
+  "module_limit": 6,
+  "small_grid_source_bytes": {
+    "Fresh.Cert.G000S4": 9014,
+    "Fresh.Cert.G000S2": 9019,
+    "Fresh.Cert.G000S5": 9019,
+    "Fresh.Cert.G032S3": 9020
+  }
+}

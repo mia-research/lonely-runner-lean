@@ -1,0 +1,311 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:46:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  g 0
+in the target expression
+  1 ≤ g ((fun i => i) ⟨0, ⋯⟩) ∧ g ((fun i => i) ⟨0, ⋯⟩) ≤ g 3
+
+case «0»
+g : Fin 7 → ℝ
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 2 ≤ g 2
+h2u : g 2 ≤ 3
+h3l : 4 ≤ g 3
+h3u : g 3 ≤ 5
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+h23 : g 2 ≤ g 3
+hi : ↑((fun i => i) ⟨0, ⋯⟩) ≤ 3
+⊢ 1 ≤ g ((fun i => i) ⟨0, ⋯⟩) ∧ g ((fun i => i) ⟨0, ⋯⟩) ≤ g 3
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:47:20: error: linarith failed to find a contradiction
+case «1».left.h
+g : Fin 7 → ℝ
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 2 ≤ g 2
+h2u : g 2 ≤ 3
+h3l : 4 ≤ g 3
+h3u : g 3 ≤ 5
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+h23 : g 2 ≤ g 3
+hi : ↑((fun i => i) ⟨1, ⋯⟩) ≤ 3
+a✝ : g ((fun i => i) ⟨1, ⋯⟩) < 1
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:47:20: error: linarith failed to find a contradiction
+case «1».right.h
+g : Fin 7 → ℝ
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 2 ≤ g 2
+h2u : g 2 ≤ 3
+h3l : 4 ≤ g 3
+h3u : g 3 ≤ 5
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+h23 : g 2 ≤ g 3
+hi : ↑((fun i => i) ⟨1, ⋯⟩) ≤ 3
+a✝ : g 3 < g ((fun i => i) ⟨1, ⋯⟩)
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:48:20: error: linarith failed to find a contradiction
+case «2».left.h
+g : Fin 7 → ℝ
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 2 ≤ g 2
+h2u : g 2 ≤ 3
+h3l : 4 ≤ g 3
+h3u : g 3 ≤ 5
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+h23 : g 2 ≤ g 3
+hi : ↑((fun i => i) ⟨2, ⋯⟩) ≤ 3
+a✝ : g ((fun i => i) ⟨2, ⋯⟩) < 1
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:48:20: error: linarith failed to find a contradiction
+case «2».right.h
+g : Fin 7 → ℝ
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 2 ≤ g 2
+h2u : g 2 ≤ 3
+h3l : 4 ≤ g 3
+h3u : g 3 ≤ 5
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+h23 : g 2 ≤ g 3
+hi : ↑((fun i => i) ⟨2, ⋯⟩) ≤ 3
+a✝ : g 3 < g ((fun i => i) ⟨2, ⋯⟩)
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:49:20: error: linarith failed to find a contradiction
+case «3».left.h
+g : Fin 7 → ℝ
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 2 ≤ g 2
+h2u : g 2 ≤ 3
+h3l : 4 ≤ g 3
+h3u : g 3 ≤ 5
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+h23 : g 2 ≤ g 3
+hi : ↑((fun i => i) ⟨3, ⋯⟩) ≤ 3
+a✝ : g ((fun i => i) ⟨3, ⋯⟩) < 1
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:49:20: error: linarith failed to find a contradiction
+case «3».right.h
+g : Fin 7 → ℝ
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 2 ≤ g 2
+h2u : g 2 ≤ 3
+h3l : 4 ≤ g 3
+h3u : g 3 ≤ 5
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+h23 : g 2 ≤ g 3
+hi : ↑((fun i => i) ⟨3, ⋯⟩) ≤ 3
+a✝ : g 3 < g ((fun i => i) ⟨3, ⋯⟩)
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:43:58: error: unsolved goals
+case «5»
+g : Fin 7 → ℝ
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 2 ≤ g 2
+h2u : g 2 ≤ 3
+h3l : 4 ≤ g 3
+h3u : g 3 ≤ 5
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+h23 : g 2 ≤ g 3
+hi : ↑((fun i => i) ⟨5, ⋯⟩) ≤ 3
+⊢ 1 ≤ g ((fun i => i) ⟨5, ⋯⟩) ∧ g ((fun i => i) ⟨5, ⋯⟩) ≤ g 3
+
+case «6»
+g : Fin 7 → ℝ
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 2 ≤ g 2
+h2u : g 2 ≤ 3
+h3l : 4 ≤ g 3
+h3u : g 3 ≤ 5
+h4l : 5 ≤ g 4
+h4u : g 4 ≤ 6
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+h23 : g 2 ≤ g 3
+hi : ↑((fun i => i) ⟨6, ⋯⟩) ≤ 3
+⊢ 1 ≤ g ((fun i => i) ⟨6, ⋯⟩) ∧ g ((fun i => i) ⟨6, ⋯⟩) ≤ g 3
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:53:26: warning: unused variable `hG`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:86:6: error: linarith failed to find a contradiction
+case h
+g : Fin 7 → ℝ
+hp : Root1Domain g
+hA : 9 * g 3 ≤ 7 * g 4
+hG : 41 * g 3 ≤ 7 * g 6
+R : ℝ
+i : Fin 7
+hi : ↑i ≤ 3
+hRlo : 1 ≤ R
+hRhi : R ≤ 7 / 4
+hdlo : 1 ≤ g i
+hdhi : g i ≤ g 3
+hR : R = 1
+h : g i ≤ g 3
+a✝ : 7 < g i
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:88:4: error: Tactic `apply` failed: could not unify the conclusion of `clear_of_product_window hdlo hRlo`
+  1 / 8 ≤ distInt (g i * (R / 8))
+with the goal
+  1 / 8 ≤ distInt (g i * (9 / g 5 / 8))
+
+Note: The full type of `clear_of_product_window hdlo hRlo` is
+  g i * R ≤ 7 → 1 / 8 ≤ distInt (g i * (R / 8))
+
+case inr.inl
+g : Fin 7 → ℝ
+hp : Root1Domain g
+hA : 9 * g 3 ≤ 7 * g 4
+hG : 41 * g 3 ≤ 7 * g 6
+R : ℝ
+i : Fin 7
+hi : ↑i ≤ 3
+hRlo : 1 ≤ R
+hRhi : R ≤ 7 / 4
+hdlo : 1 ≤ g i
+hdhi : g i ≤ g 3
+hR : R = 9 / g 5
+⊢ 1 / 8 ≤ distInt (g i * (9 / g 5 / 8))
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:96:4: error: Tactic `apply` failed: could not unify the conclusion of `clear_of_product_window hdlo hRlo`
+  1 / 8 ≤ distInt (g i * (R / 8))
+with the goal
+  1 / 8 ≤ distInt (g i * (33 / g 6 / 8))
+
+Note: The full type of `clear_of_product_window hdlo hRlo` is
+  g i * R ≤ 7 → 1 / 8 ≤ distInt (g i * (R / 8))
+
+case inr.inr.inl
+g : Fin 7 → ℝ
+hp : Root1Domain g
+hA : 9 * g 3 ≤ 7 * g 4
+hG : 41 * g 3 ≤ 7 * g 6
+R : ℝ
+i : Fin 7
+hi : ↑i ≤ 3
+hRlo : 1 ≤ R
+hRhi : R ≤ 7 / 4
+hdlo : 1 ≤ g i
+hdhi : g i ≤ g 3
+hR : R = 33 / g 6
+⊢ 1 / 8 ≤ distInt (g i * (33 / g 6 / 8))
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:102:4: error: Tactic `apply` failed: could not unify the conclusion of `clear_of_product_window hdlo hRlo`
+  1 / 8 ≤ distInt (g i * (R / 8))
+with the goal
+  1 / 8 ≤ distInt (g i * (9 / g 4 / 8))
+
+Note: The full type of `clear_of_product_window hdlo hRlo` is
+  g i * R ≤ 7 → 1 / 8 ≤ distInt (g i * (R / 8))
+
+case inr.inr.inr.inl
+g : Fin 7 → ℝ
+hp : Root1Domain g
+hA : 9 * g 3 ≤ 7 * g 4
+hG : 41 * g 3 ≤ 7 * g 6
+R : ℝ
+i : Fin 7
+hi : ↑i ≤ 3
+hRlo : 1 ≤ R
+hRhi : R ≤ 7 / 4
+hdlo : 1 ≤ g i
+hdhi : g i ≤ g 3
+hR : R = 9 / g 4
+⊢ 1 / 8 ≤ distInt (g i * (9 / g 4 / 8))
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV1.lean:108:4: error: Tactic `apply` failed: could not unify the conclusion of `clear_of_product_window hdlo hRlo`
+  1 / 8 ≤ distInt (g i * (R / 8))
+with the goal
+  1 / 8 ≤ distInt (g i * (41 / g 6 / 8))
+
+Note: The full type of `clear_of_product_window hdlo hRlo` is
+  g i * R ≤ 7 → 1 / 8 ≤ distInt (g i * (R / 8))
+
+case inr.inr.inr.inr
+g : Fin 7 → ℝ
+hp : Root1Domain g
+hA : 9 * g 3 ≤ 7 * g 4
+hG : 41 * g 3 ≤ 7 * g 6
+R : ℝ
+i : Fin 7
+hi : ↑i ≤ 3
+hRlo : 1 ≤ R
+hRhi : R ≤ 7 / 4
+hdlo : 1 ≤ g i
+hdhi : g i ≤ g 3
+hR : R = 41 / g 6
+⊢ 1 / 8 ≤ distInt (g i * (41 / g 6 / 8))
+'N8Review.Root1EndpointSlowTransfer.clear_of_product_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1EndpointSlowTransfer.endpoint_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1EndpointSlowTransfer.slow_clear_at_fast_endpoint' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,8 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailPairReturnResolutionV2.lean:59:25: error: unexpected token ':='; expected term
+'_private.TailPairReturnResolutionV2.0.N8Review.TailPairReturnResolution.repeated_pair_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailPairReturnResolution.normalized_tail_forces_outsider' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

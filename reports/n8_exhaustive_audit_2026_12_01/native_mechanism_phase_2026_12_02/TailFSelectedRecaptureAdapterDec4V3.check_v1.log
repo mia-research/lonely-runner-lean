@@ -1,0 +1,15 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedRecaptureAdapterDec4V3.lean:37:27: warning: unused variable `hcmem`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFSelectedRecaptureAdapterDec4V3.lean:59:5: warning: unused variable `hmTB`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'_private.TailFSelectedRecaptureAdapterDec4V3.0.N8Review.TailFSelectedRecaptureAdapterDec4V3.first_opening_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFSelectedRecaptureAdapterDec4V3.0.N8Review.TailFSelectedRecaptureAdapterDec4V3.first_b_return_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFSelectedRecaptureAdapterDec4V3.actual_prefix_f_selected_c_recapture_discharge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

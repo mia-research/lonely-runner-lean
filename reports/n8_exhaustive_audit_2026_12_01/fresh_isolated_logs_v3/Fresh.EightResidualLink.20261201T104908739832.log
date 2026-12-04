@@ -1,0 +1,12 @@
+Fresh/EightResidualLink.lean:50:86: warning: unused variable `hinj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.EightResidualLink.hasDisp_dmin' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.EightResidualLink.spread_iff_not_ratio' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.EightResidualLink.nat_clear_iff' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.EightResidualLink.unblocked_iff_resolution' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.EightResidualLink.eight_not_grid' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.EightResidualLink.admissible_iff_not_resolution' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.EightResidualLink.core_imp_admissible' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.EightResidualLink.gap_exact' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.EightResidualLink.admissible_imp_core_fields' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,45 @@
+{
+  "scope": "All namespace instances in existing Cert/CertRR/CertRS instance ledger, exact source-domain extraction; no Lean or generator execution",
+  "families": {
+    "Cert": 1024,
+    "CertRR": 5262,
+    "CertRS": 23802
+  },
+  "total_instances": 30088,
+  "source_files": 2188,
+  "constructors": {
+    "Cert": {
+      "landing_cert_alive": 16,
+      "landing_cert": 1008
+    },
+    "CertRR": {
+      "landing_cert": 5262
+    },
+    "CertRS": {
+      "landing_cert": 23724,
+      "landing_cert_alive": 78
+    }
+  },
+  "radii": {
+    "Cert": {
+      "min": "1/61440",
+      "max": "1/1464",
+      "distinct": 61
+    },
+    "CertRR": {
+      "min": "1/62720",
+      "max": "1/2926",
+      "distinct": 85
+    },
+    "CertRS": {
+      "min": "1/92160",
+      "max": "1/1464",
+      "distinct": 133
+    }
+  },
+  "normalized_arr_proof_shapes": {
+    "d555620330b8ba9c79245bb0d1a5cbe4717333922f24af880071b3ce0667eb86": 30088
+  },
+  "issues": [],
+  "source_drift": []
+}

@@ -1,0 +1,6 @@
+RULES AUDIT
+First line present: n/a (subagent brief; the `Rules:` line is there, and rules 1, 6, 7, 8, 13, 15, 16, 18 and 22 all exist in the rules file)
+Breaches:
+- Rule 13 | "Read the definition of IsMove and the lemma that builds its witness in LonelyRunnerFresh/Fresh/Framework.lean and LonelyRunnerFresh/Fresh/Cascade.lean" | says a lemma exists in the Lean tree, with no search shown
+
+Existence step named: n/a (no existence claim)

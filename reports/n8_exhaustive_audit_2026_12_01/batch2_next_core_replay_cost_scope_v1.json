@@ -1,0 +1,17 @@
+[
+  {
+    "root": "Fresh.TailStrip49Cert",
+    "source_modules": 686,
+    "source_bytes": 11760554
+  },
+  {
+    "root": "Fresh.TailWidthCert",
+    "source_modules": 688,
+    "source_bytes": 11778541
+  },
+  {
+    "root": "Fresh.TailStrip49Kernel",
+    "source_modules": 6405,
+    "source_bytes": 165695122
+  }
+]

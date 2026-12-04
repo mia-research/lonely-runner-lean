@@ -1,0 +1,51 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV3.lean:74:26: warning: unused variable `hG`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.Root1EndpointSlowTransfer.slow_coordinate_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1EndpointSlowTransfer.clear_of_product_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1EndpointSlowTransfer.endpoint_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1EndpointSlowTransfer.slow_clear_at_fast_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV3.lean:238:48: error: unsolved goals
+g : Fin 7 → ℝ
+hp : Root1Domain g
+hA : 9 * g 3 ≤ 7 * g 4
+hG : 41 * g 3 ≤ 7 * g 6
+R : ℝ
+hRtag : FastEndpoint g R
+hRlo : 1 ≤ R
+hRhi : R ≤ 7 / 4
+hrefclear : LonelyAt (readings (reference g)) (R / 8)
+hclear : ∀ (i : Fin 7), 1 / 8 ≤ distInt (g i * (R / 8))
+hpos : ∀ d ∈ readings g, 0 < d
+hlonely : LonelyAt (readings g) (R / 8)
+⊢ 0 < ?m.1174
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV3.lean:241:30: error: Application type mismatch: The argument
+  hN
+has type
+  cascadeSeq (readings g) (R / 8) (N + 1) = cascadeSeq (readings g) (R / 8) N
+but is expected to have type
+  cascadeSeq (readings g) (1 / 8) (N + 1) = cascadeSeq (readings g) (1 / 8) N
+in the application
+  Exists.intro N hN
+Error in Linarith.normalizeDenominatorsLHS: Expr.rewrite may not produce subgoals.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root1EndpointSlowTransferV3.lean:272:4: error: No goals to be solved
+'N8Review.Root1EndpointSlowTransfer.reference_tagged_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1EndpointSlowTransfer.root1_reference_and_slow_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1EndpointSlowTransfer.root1_guarded_cascade_fixes' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1EndpointSlowTransfer.root1_residual_slice_domain_and_guards' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1EndpointSlowTransfer.root1_residual_slice_cascade_fixes' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

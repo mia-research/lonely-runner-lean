@@ -1,0 +1,15 @@
+Rules: 13,15,17,18,20,22.
+
+User requested next two batches. Batch6 root sole compiler session19265 running batch6_replay_core_v1.py (80 modules/900seconds between stages/300seconds per module); no concurrent audit Lean. Batch7 controller prepared but not launched. Finish and reconcile Batch6 before rootBatch7.
+
+Batch6 caps complete/rulesapproved: all234fixedleafdomains recovered fromold290roots andtwoexistingh1sidewindowtypes; exactwholehullfields, signwidths, rivalendpointbadzones andexistingcascadebound explainforcing. Independentroot234x64x2vertexcheckpassed. No actualword/equalityclaim orLeanrecord/wiring. Workitem updated fromnotunderstood tocheckedonlyatthisscope.
+
+Batch6tail complete/rulesapproved: fiveactualhelperbodies recovered18sourcefiles/53decls, exactconsumerdomains; sixnewdirectnativeassertions andoldprimitiveAPI differences. No missingdefinitionmathtask. Historical112/96/108strictprefix andcap26→128dispatcher creditedconditional.
+
+Rootrisk sourceaudit complete:7frozenflagsactualbodies,7sourcecall edges showlegacyDI/ModDIactuallydependonknownfalsefinecelllemma despitecomment. Fixedsourceexample exact90indexdiagnostic plusactualt5/6clearpoint; notnewpopulation/downstreamfalsity/sourceacceptance.
+
+Approvedroot reference probes prepared batch7_reference_flags_probe_v1.py, onlyAFTERBatch6stopped andBEFOREBatch7replay: two180sectimeouts,Fresh3flagmoduleimports thenoriginal2; hashclosuresbeforeafter, print17selecteddeclarations/type/axioms. Nonstandardaxiomsexpectedobservations, notstandardpass; no cleancountincrement. Comparetypeswithsourcebeforeattribution. Thenrunbatch7_replay_core_v1.pysequentially.
+
+Batch7agentsactivelyworking:certificatefull4194stored2941root→8395piececlosedunion/sortedcomplement(no count/volume-onlyshortcut;nooriginaluniversalpopulationclaim); semantic sixnewM4Rung2sourceadmissionevidence, actualbodypremises versusheader andexistingM4ZoneFinal/ReachUtcProof. Neitheragentcompiles/editsactivesources/SQLite. Root controlsledger/baselinecounts.
+
+Alloutputsreportdir, externaltoolchainpackagestrusted. Preserveversions anddateddelta; no commits/generation/integration. Rulesauditoravailablebutcompletedagentsrequirefollowup_task totriggerreviews;send_messagealonequeueswithouttrigger. ReadRULES beforeeveryreply.

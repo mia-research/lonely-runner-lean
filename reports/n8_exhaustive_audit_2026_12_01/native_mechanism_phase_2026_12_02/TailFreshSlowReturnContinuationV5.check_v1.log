@@ -1,0 +1,27 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV5.lean:80:4: error: Application type mismatch: The argument
+  hBClaw.right
+has type
+  c * (nextOpening c (nextOpening b (1 / 8)) - nextOpening b (1 / 8)) < 1 / 4
+but is expected to have type
+  c * (0 - B) < 1 / 4
+in the application
+  late_phase_endpoint_bound (hmin b hbmem) (hmin c hcmem) (hmin f hfmem) hBgap hBT ?m.670 hCDlaw.left ?m.675
+    hBClaw.right
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshSlowReturnContinuationV5.lean:79:32: error: Application type mismatch: The argument
+  hDElaw.left
+has type
+  0 <
+    nextOpening f (nextOpening b (nextOpening c (nextOpening b (1 / 8)))) -
+      nextOpening b (nextOpening c (nextOpening b (1 / 8)))
+but is expected to have type
+  nextOpening b (nextOpening c (nextOpening b (1 / 8))) - nextOpening c (nextOpening b (1 / 8)) <
+    nextOpening f (nextOpening b (nextOpening c (nextOpening b (1 / 8))) - nextOpening c (nextOpening b (1 / 8)))
+in the application
+  late_phase_endpoint_bound (hmin b hbmem) (hmin c hcmem) (hmin f hfmem) hBgap hBT ?m.670 hCDlaw.left hDElaw.left
+'_private.TailFreshSlowReturnContinuationV5.0.N8Review.TailFreshSlowReturnContinuationV5.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFreshSlowReturnContinuationV5.slow_c_return_forces_small_actual_next' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

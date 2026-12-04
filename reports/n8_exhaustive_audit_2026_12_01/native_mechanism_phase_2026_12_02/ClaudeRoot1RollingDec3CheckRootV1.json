@@ -1,0 +1,8 @@
+{
+  "exit_code": 0,
+  "status": "ALL PASS",
+  "exact_comparisons": 22,
+  "script_sha256": "43dd6b2f0e6baf59a7d1d5a7ad4951ec05a15c42adff1be3faa6b187385f23bc",
+  "log_sha256": "6aa6a8116552f10be37ed49235f53a9ac2b79db48eab6cfd94643c0c52eb4caa",
+  "scope": "listed rational constant comparisons only; no cascade/population execution"
+}

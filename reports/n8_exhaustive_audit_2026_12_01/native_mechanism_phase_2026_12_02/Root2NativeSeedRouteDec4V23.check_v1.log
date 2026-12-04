@@ -1,0 +1,100 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V23.lean:113:58: error: Application type mismatch: The argument
+  hX5
+has type
+  X5AtX g
+but is expected to have type
+  7 * g 4 < 9 * g 3
+in the application
+  Wdirect_clear_if_not_band hp hX5
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V23.lean:117:36: error: linarith failed to find a contradiction
+case h
+g : Fin 7 → ℝ
+hp : Root2Domain g
+htimes : 1 ≤ 9 / g 4 ∧ 1 ≤ 33 / g 6 ∧ 1 ≤ 9 / g 3 ∧ 1 ≤ 49 / g 6 ∧ 1 ≤ 17 / g 5 ∧ 1 ≤ 57 / g 6
+hfast : ¬9 * g 6 < 33 * g 4
+hnotfast : ¬(31 * g 4 < 9 * g 6 ∧ 9 * g 6 < 33 * g 4)
+htop : 1 / 8 ≤ distInt (g 6 * (9 / g 4 / 8))
+hx3 : A3AtA g
+hAtoX : IsMove (readings g) (9 / g 4 / 8) (9 / g 3 / 8)
+hX5 : X5AtX g
+hXT : step (readings g) (9 / g 3 / 8) = 17 / g 5 / 8
+hW : WAtT g
+hTF : step (readings g) (17 / g 5 / 8) = 57 / g 6 / 8
+a✝ : g 5 ≤ 0
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V23.lean:117:62: error: linarith failed to find a contradiction
+case h
+g : Fin 7 → ℝ
+hp : Root2Domain g
+htimes : 1 ≤ 9 / g 4 ∧ 1 ≤ 33 / g 6 ∧ 1 ≤ 9 / g 3 ∧ 1 ≤ 49 / g 6 ∧ 1 ≤ 17 / g 5 ∧ 1 ≤ 57 / g 6
+hfast : ¬9 * g 6 < 33 * g 4
+hnotfast : ¬(31 * g 4 < 9 * g 6 ∧ 9 * g 6 < 33 * g 4)
+htop : 1 / 8 ≤ distInt (g 6 * (9 / g 4 / 8))
+hx3 : A3AtA g
+hAtoX : IsMove (readings g) (9 / g 4 / 8) (9 / g 3 / 8)
+hX5 : X5AtX g
+hXT : step (readings g) (9 / g 3 / 8) = 17 / g 5 / 8
+hW : WAtT g
+hTF : step (readings g) (17 / g 5 / 8) = 57 / g 6 / 8
+a✝ : g 6 ≤ 0
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V23.lean:144:38: error: linarith failed to find a contradiction
+case h
+g : Fin 7 → ℝ
+hp : Root2Domain g
+htimes : 1 ≤ 9 / g 4 ∧ 1 ≤ 33 / g 6 ∧ 1 ≤ 9 / g 3 ∧ 1 ≤ 49 / g 6 ∧ 1 ≤ 17 / g 5 ∧ 1 ≤ 57 / g 6
+hfast : ¬9 * g 6 < 33 * g 4
+hnotfast : ¬(31 * g 4 < 9 * g 6 ∧ 9 * g 6 < 33 * g 4)
+htop : 1 / 8 ≤ distInt (g 6 * (9 / g 4 / 8))
+hx3 : A3AtA g
+hAtoX : IsMove (readings g) (9 / g 4 / 8) (9 / g 3 / 8)
+hnoX5 : ¬X5AtX g
+hZ : ZAtX g
+hXY : step (readings g) (9 / g 3 / 8) = 49 / g 6 / 8
+hY5 : Y5AtY g
+hYT : step (readings g) (49 / g 6 / 8) = 17 / g 5 / 8
+hW : WAtT g
+hTF : step (readings g) (17 / g 5 / 8) = 57 / g 6 / 8
+a✝ : g 5 ≤ 0
+⊢ False
+failed
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V23.lean:144:64: error: linarith failed to find a contradiction
+case h
+g : Fin 7 → ℝ
+hp : Root2Domain g
+htimes : 1 ≤ 9 / g 4 ∧ 1 ≤ 33 / g 6 ∧ 1 ≤ 9 / g 3 ∧ 1 ≤ 49 / g 6 ∧ 1 ≤ 17 / g 5 ∧ 1 ≤ 57 / g 6
+hfast : ¬9 * g 6 < 33 * g 4
+hnotfast : ¬(31 * g 4 < 9 * g 6 ∧ 9 * g 6 < 33 * g 4)
+htop : 1 / 8 ≤ distInt (g 6 * (9 / g 4 / 8))
+hx3 : A3AtA g
+hAtoX : IsMove (readings g) (9 / g 4 / 8) (9 / g 3 / 8)
+hnoX5 : ¬X5AtX g
+hZ : ZAtX g
+hXY : step (readings g) (9 / g 3 / 8) = 49 / g 6 / 8
+hY5 : Y5AtY g
+hYT : step (readings g) (49 / g 6 / 8) = 17 / g 5 / 8
+hW : WAtT g
+hTF : step (readings g) (17 / g 5 / 8) = 57 / g 6 / 8
+a✝ : g 6 ≤ 0
+⊢ False
+failed
+'N8Review.Root2NativeSeedRouteDec4V23.root2_readings_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V23.fixed_step_excludes_InWay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V23.root2_seed_time_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V23.root2_lonely_from_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V23.root2_named_A_has_later_clearpoint' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V23.root2_native_cascade_fixes' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,22 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V3.lean:45:38: error: unexpected token ')'; expected term
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V3.lean:118:32: error(lean.unknownIdentifier): Unknown identifier `clear_from_opening`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V3.lean:152:36: error(lean.unknownIdentifier): Unknown identifier `clear_from_opening`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V3.lean:181:40: error(lean.unknownIdentifier): Unknown identifier `clear_from_opening`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V3.lean:192:40: error(lean.unknownIdentifier): Unknown identifier `clear_from_opening`
+'_private.TailFreshClearAtESelectorDec3V3.0.N8Review.TailFreshClearAtESelectorDec3V3.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFreshClearAtESelectorDec3V3.0.N8Review.TailFreshClearAtESelectorDec3V3.active_after_own_exit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshClearAtESelectorDec3V3.lean:233:14: error(lean.unknownIdentifier): Unknown constant `clear_from_opening`
+'_private.TailFreshClearAtESelectorDec3V3.0.N8Review.TailFreshClearAtESelectorDec3V3.anchor_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFreshClearAtESelectorDec3V3.0.N8Review.TailFreshClearAtESelectorDec3V3.actual_step_at_no_first_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFreshClearAtESelectorDec3V3.b_selected_at_E_clear_c_forces_outsider' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

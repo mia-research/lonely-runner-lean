@@ -1,0 +1,511 @@
+{
+  "status": "checked_exact_stored_case_only",
+  "recorded_at_utc": "2026-12-01T09:02:59.186136+00:00",
+  "input_sha256": {
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/experiments/nN/redo/cascade_path_map_v1.py": "9304255e61a57a61d7de14a60bceb81cd1fe2c18055795e9f29f70e3f6a3a3b7",
+    "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/frontier_seam_cover_v1.py": "d48bf874af91e6c894bb3c501b615397c6f6493355fb0c38c00be8332f371902",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/FrontierCarveCapFalse.lean": "d421d89ba53e3502b8b9fe8e157816c794ecba1f548d111f2d9fe4e2295dcf7d"
+  },
+  "input_changed_after_run": [],
+  "readings": [
+    "1",
+    "2767/1000",
+    "749/200",
+    "957/200",
+    "123/20",
+    "683/100",
+    "11889/500"
+  ],
+  "positive_distinct_physical_realization": [
+    "1",
+    "2",
+    "3767/1000",
+    "949/200",
+    "1157/200",
+    "143/20",
+    "783/100",
+    "12389/500"
+  ],
+  "moves": 24,
+  "landing_R": "6500/683",
+  "nearest_lap_offsets": [
+    "1036/683",
+    "3187/1366",
+    "4973/1366",
+    "-3363/1366",
+    "1727/683",
+    "1",
+    "1565/683"
+  ],
+  "all_clear": true,
+  "trace": [
+    {
+      "R": "1",
+      "forced_next": "12500/11889",
+      "setter_rank": 7,
+      "setter_lap": 3,
+      "blocked": [
+        {
+          "rank": 7,
+          "lap": 3,
+          "exit": "12500/11889"
+        }
+      ]
+    },
+    {
+      "R": "12500/11889",
+      "forced_next": "900/683",
+      "setter_rank": 6,
+      "setter_lap": 1,
+      "blocked": [
+        {
+          "rank": 6,
+          "lap": 1,
+          "exit": "900/683"
+        }
+      ]
+    },
+    {
+      "R": "900/683",
+      "forced_next": "60/41",
+      "setter_rank": 5,
+      "setter_lap": 1,
+      "blocked": [
+        {
+          "rank": 5,
+          "lap": 1,
+          "exit": "60/41"
+        },
+        {
+          "rank": 7,
+          "lap": 4,
+          "exit": "5500/3963"
+        }
+      ]
+    },
+    {
+      "R": "60/41",
+      "forced_next": "600/319",
+      "setter_rank": 4,
+      "setter_lap": 1,
+      "blocked": [
+        {
+          "rank": 4,
+          "lap": 1,
+          "exit": "600/319"
+        }
+      ]
+    },
+    {
+      "R": "600/319",
+      "forced_next": "1800/749",
+      "setter_rank": 3,
+      "setter_lap": 1,
+      "blocked": [
+        {
+          "rank": 3,
+          "lap": 1,
+          "exit": "1800/749"
+        }
+      ]
+    },
+    {
+      "R": "1800/749",
+      "forced_next": "1700/683",
+      "setter_rank": 6,
+      "setter_lap": 2,
+      "blocked": [
+        {
+          "rank": 6,
+          "lap": 2,
+          "exit": "1700/683"
+        }
+      ]
+    },
+    {
+      "R": "1700/683",
+      "forced_next": "340/123",
+      "setter_rank": 5,
+      "setter_lap": 2,
+      "blocked": [
+        {
+          "rank": 5,
+          "lap": 2,
+          "exit": "340/123"
+        }
+      ]
+    },
+    {
+      "R": "340/123",
+      "forced_next": "9000/2767",
+      "setter_rank": 2,
+      "setter_lap": 1,
+      "blocked": [
+        {
+          "rank": 2,
+          "lap": 1,
+          "exit": "9000/2767"
+        }
+      ]
+    },
+    {
+      "R": "9000/2767",
+      "forced_next": "3400/957",
+      "setter_rank": 4,
+      "setter_lap": 2,
+      "blocked": [
+        {
+          "rank": 4,
+          "lap": 2,
+          "exit": "3400/957"
+        }
+      ]
+    },
+    {
+      "R": "3400/957",
+      "forced_next": "2500/683",
+      "setter_rank": 6,
+      "setter_lap": 3,
+      "blocked": [
+        {
+          "rank": 6,
+          "lap": 3,
+          "exit": "2500/683"
+        }
+      ]
+    },
+    {
+      "R": "2500/683",
+      "forced_next": "44500/11889",
+      "setter_rank": 7,
+      "setter_lap": 11,
+      "blocked": [
+        {
+          "rank": 7,
+          "lap": 11,
+          "exit": "44500/11889"
+        }
+      ]
+    },
+    {
+      "R": "44500/11889",
+      "forced_next": "500/123",
+      "setter_rank": 5,
+      "setter_lap": 3,
+      "blocked": [
+        {
+          "rank": 5,
+          "lap": 3,
+          "exit": "500/123"
+        }
+      ]
+    },
+    {
+      "R": "500/123",
+      "forced_next": "3400/749",
+      "setter_rank": 3,
+      "setter_lap": 2,
+      "blocked": [
+        {
+          "rank": 3,
+          "lap": 2,
+          "exit": "3400/749"
+        },
+        {
+          "rank": 7,
+          "lap": 12,
+          "exit": "48500/11889"
+        }
+      ]
+    },
+    {
+      "R": "3400/749",
+      "forced_next": "3300/683",
+      "setter_rank": 6,
+      "setter_lap": 4,
+      "blocked": [
+        {
+          "rank": 6,
+          "lap": 4,
+          "exit": "3300/683"
+        }
+      ]
+    },
+    {
+      "R": "3300/683",
+      "forced_next": "5000/957",
+      "setter_rank": 4,
+      "setter_lap": 3,
+      "blocked": [
+        {
+          "rank": 4,
+          "lap": 3,
+          "exit": "5000/957"
+        }
+      ]
+    },
+    {
+      "R": "5000/957",
+      "forced_next": "220/41",
+      "setter_rank": 5,
+      "setter_lap": 4,
+      "blocked": [
+        {
+          "rank": 5,
+          "lap": 4,
+          "exit": "220/41"
+        }
+      ]
+    },
+    {
+      "R": "220/41",
+      "forced_next": "21500/3963",
+      "setter_rank": 7,
+      "setter_lap": 16,
+      "blocked": [
+        {
+          "rank": 7,
+          "lap": 16,
+          "exit": "21500/3963"
+        }
+      ]
+    },
+    {
+      "R": "21500/3963",
+      "forced_next": "17000/2767",
+      "setter_rank": 2,
+      "setter_lap": 2,
+      "blocked": [
+        {
+          "rank": 2,
+          "lap": 2,
+          "exit": "17000/2767"
+        }
+      ]
+    },
+    {
+      "R": "17000/2767",
+      "forced_next": "5000/749",
+      "setter_rank": 3,
+      "setter_lap": 3,
+      "blocked": [
+        {
+          "rank": 3,
+          "lap": 3,
+          "exit": "5000/749"
+        }
+      ]
+    },
+    {
+      "R": "5000/749",
+      "forced_next": "200/29",
+      "setter_rank": 4,
+      "setter_lap": 4,
+      "blocked": [
+        {
+          "rank": 4,
+          "lap": 4,
+          "exit": "200/29"
+        }
+      ]
+    },
+    {
+      "R": "200/29",
+      "forced_next": "4900/683",
+      "setter_rank": 6,
+      "setter_lap": 6,
+      "blocked": [
+        {
+          "rank": 6,
+          "lap": 6,
+          "exit": "4900/683"
+        }
+      ]
+    },
+    {
+      "R": "4900/683",
+      "forced_next": "9",
+      "setter_rank": 1,
+      "setter_lap": 1,
+      "blocked": [
+        {
+          "rank": 1,
+          "lap": 1,
+          "exit": "9"
+        }
+      ]
+    },
+    {
+      "R": "9",
+      "forced_next": "380/41",
+      "setter_rank": 5,
+      "setter_lap": 7,
+      "blocked": [
+        {
+          "rank": 2,
+          "lap": 3,
+          "exit": "25000/2767"
+        },
+        {
+          "rank": 5,
+          "lap": 7,
+          "exit": "380/41"
+        }
+      ]
+    },
+    {
+      "R": "380/41",
+      "forced_next": "6500/683",
+      "setter_rank": 6,
+      "setter_lap": 8,
+      "blocked": [
+        {
+          "rank": 6,
+          "lap": 8,
+          "exit": "6500/683"
+        }
+      ]
+    }
+  ],
+  "strict_overlap_cover_chain": [
+    {
+      "lower": "11500/11889",
+      "upper": "12500/11889",
+      "rank": 7,
+      "lap": 3
+    },
+    {
+      "lower": "700/683",
+      "upper": "900/683",
+      "rank": 6,
+      "lap": 1
+    },
+    {
+      "lower": "140/123",
+      "upper": "60/41",
+      "rank": 5,
+      "lap": 1
+    },
+    {
+      "lower": "1400/957",
+      "upper": "600/319",
+      "rank": 4,
+      "lap": 1
+    },
+    {
+      "lower": "200/107",
+      "upper": "1800/749",
+      "rank": 3,
+      "lap": 1
+    },
+    {
+      "lower": "1500/683",
+      "upper": "1700/683",
+      "rank": 6,
+      "lap": 2
+    },
+    {
+      "lower": "100/41",
+      "upper": "340/123",
+      "rank": 5,
+      "lap": 2
+    },
+    {
+      "lower": "7000/2767",
+      "upper": "9000/2767",
+      "rank": 2,
+      "lap": 1
+    },
+    {
+      "lower": "1000/319",
+      "upper": "3400/957",
+      "rank": 4,
+      "lap": 2
+    },
+    {
+      "lower": "2300/683",
+      "upper": "2500/683",
+      "rank": 6,
+      "lap": 3
+    },
+    {
+      "lower": "14500/3963",
+      "upper": "44500/11889",
+      "rank": 7,
+      "lap": 11
+    },
+    {
+      "lower": "460/123",
+      "upper": "500/123",
+      "rank": 5,
+      "lap": 3
+    },
+    {
+      "lower": "3000/749",
+      "upper": "3400/749",
+      "rank": 3,
+      "lap": 2
+    },
+    {
+      "lower": "3100/683",
+      "upper": "3300/683",
+      "rank": 6,
+      "lap": 4
+    },
+    {
+      "lower": "4600/957",
+      "upper": "5000/957",
+      "rank": 4,
+      "lap": 3
+    },
+    {
+      "lower": "620/123",
+      "upper": "220/41",
+      "rank": 5,
+      "lap": 4
+    },
+    {
+      "lower": "63500/11889",
+      "upper": "21500/3963",
+      "rank": 7,
+      "lap": 16
+    },
+    {
+      "lower": "15000/2767",
+      "upper": "17000/2767",
+      "rank": 2,
+      "lap": 2
+    },
+    {
+      "lower": "4600/749",
+      "upper": "5000/749",
+      "rank": 3,
+      "lap": 3
+    },
+    {
+      "lower": "6200/957",
+      "upper": "200/29",
+      "rank": 4,
+      "lap": 4
+    },
+    {
+      "lower": "4700/683",
+      "upper": "4900/683",
+      "rank": 6,
+      "lap": 6
+    }
+  ],
+  "cover_chain_length": 21,
+  "failed_classifier_inequality": {
+    "31_over_rho6": "3100/683",
+    "73_over_rho7": "36500/11889",
+    "difference": "11926400/8120187",
+    "claimed_leq_is_false": true
+  },
+  "mechanism": {
+    "distinguishing_feature": "Middle-reading zones bridge the proposed last-two-reading seam; the demanded seam inequality fails despite a strict21-zone carve of[1,7].",
+    "forcing": "Each saved max-exit setter remains blocked throughout its interval to the next exit; after24 forced moves every exact offset is clear. The minimum reading blocks(0,1), so this trace also excludes earlier positive normalized isolation.",
+    "same_or_different": "Same latest-opening displacement mechanism; the refuted object is the coarse frontier classifier, not isolation."
+  },
+  "scope": "One existing unchanged rational case. Exact arithmetic validation, not new population search, current Lean refutation replay or integration."
+}

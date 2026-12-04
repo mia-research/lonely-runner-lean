@@ -1,0 +1,35 @@
+'N8Review.Root50XActualSelectorDec4V11.X2AtX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.X5AtX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.ZAtX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.x3_after_A_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V11.lean:50:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V11.lean:50:54: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V11.lean:50:67: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V11.lean:50:58: warning: 'norm_num' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'N8Review.Root50XActualSelectorDec4V11.X_clear_except_2_5_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.X2_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.X2_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.X5_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.X5_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.Z_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.Z_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.X2_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.X5_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.Z_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.B_after_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.T_after_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50XActualSelectorDec4V11.lean:190:26: warning: unused variable `h2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'N8Review.Root50XActualSelectorDec4V11.B_later_than_T_when_X2_X5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root50XActualSelectorDec4V11.X_actual_step_cases' depends on axioms: [propext, Classical.choice, Quot.sound]

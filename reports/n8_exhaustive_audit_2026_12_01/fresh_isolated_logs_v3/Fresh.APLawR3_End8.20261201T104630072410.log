@@ -1,0 +1,4 @@
+'Fresh.OneMover.apLawR3_end0_8' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.apLawR3_end7_8' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.apLawR3_end0_speeds_8' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.apLawR3_end7_speeds_8' depends on axioms: [propext, choice, Quot.sound]

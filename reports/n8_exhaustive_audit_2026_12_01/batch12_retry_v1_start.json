@@ -1,0 +1,30 @@
+{
+  "captured_at_utc": "2026-12-02T07:13:28.816563+00:00",
+  "managed_exec_session_id": 42946,
+  "replay_pid": 96664,
+  "lean_pid": 96704,
+  "retry_command": [
+    "python3",
+    "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+    "Fresh.TailWidthCert",
+    "--limit",
+    "1",
+    "--timeout",
+    "900"
+  ],
+  "source_sha256": "e162308a3d44a89853654d41e45a7aee20a4569928186ba9e08657f33a940def",
+  "module_status": "running",
+  "lean_command": [
+    "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+    "Fresh/Nv_OrderSixPropElevenN.lean",
+    "-R",
+    ".",
+    "-o",
+    "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixPropElevenN.olean"
+  ],
+  "lean_log": null,
+  "canonical_manifest_sha256": "ea42f6148411ad977a33fa1e19e032a0cfb648f2eb00a11a063dc116365c665f",
+  "stdout_capture": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch12_retry_v1_stdout.log",
+  "stdout_bytes_at_capture": 0,
+  "build": "isolated_build; no campaign-build fallback"
+}

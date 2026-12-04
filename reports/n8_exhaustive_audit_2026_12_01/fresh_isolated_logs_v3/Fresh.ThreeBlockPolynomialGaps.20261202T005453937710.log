@@ -1,0 +1,16 @@
+Fresh/ThreeBlockPolynomialGaps.lean:42:57: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPolynomialGaps.lean:48:69: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/ThreeBlockPolynomialGaps.lean:42:57: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockPolynomialGaps.lean:48:69: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.ThreeBlockPolynomialGaps.polynomial_grid' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreeBlockPolynomialGaps.polynomial_all_subjects' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreeBlockPolynomialGaps.threeBlockPolynomialGaps_isolation' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreeBlockPolynomialGaps.comparable_imp_polynomial' depends on axioms: [propext, choice, Quot.sound]

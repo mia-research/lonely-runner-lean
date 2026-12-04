@@ -1,0 +1,51 @@
+Rules: 1, 5, 6, 7, 8, 13, 15, 16, 18, 22.
+Task: RW1-ANCHOR-RETURN-AFTER-A-LEAVES
+Owner: ZCode
+Date: 2026-12-04
+Status: FINAL_READY_FOR_ROOT_SERIAL_CHECK_AND_REVIEW (no compiler/Lean run by worker; ALL prior V1/V2/General/BeyondW1/ComposeV1 artifacts preserved unchanged)
+
+Checked Dependencies Verified (all exit_code=0, standard-3 axioms):
+- ZCodeTailKOneActiveDec4CoreV2 (Common34)
+- ZCodeTailKOneActiveBeyondW1Dec4V1 (checked exit 0)
+- TailThirdHandoverV2 (accepted baseline; provides returned_second_excludes_first & ComparableTailFirstMoves.SavedBandClearPoint)
+Note: Does NOT import pending ZCodeTailKOneActiveComposeDec4V1, so root can check independently.
+
+New Frozen Artifacts (under reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/):
+1. ZCodeTailKAnchorAfterDec4V1.lean
+   SHA-256: ba717b100cbda5b0eab16eb350664de08d52714ba031f013f25e1a8cc5881a6e
+   Declarations (17, all #print axioms, zero sorry/admit/new axioms):
+   - saved_noBand_supplies_second_clear_exclusion
+   - one_clear_at_nine_eighths
+   - anchor_label_window
+   - anchor_clear_label_window
+   - anchor_clear_at_own_opening
+   - active_at_Q_and_9_8_forces_gt_3
+   - c_lap_advance
+   - b_lap_advance
+   - anchor_step_bounds
+   - reader_label_transport
+   - x_phase_ledger_at_anchor_opening
+   - anchor_step_or_isolation
+   - actual_step_at_no_second_clear
+   - repeated_first_late_fresh_at
+   - second_window_forced_three_handovers
+   - anchor_return_continues_after_leaves
+   - anchor_return_normalized_second_window_continuation
+2. ZCodeTailKAnchorAfterDec4ReportV1.md
+   SHA-256: 16d850d58f1da2bb85591b7705793be8f054b0d8836b26c244dd21227c2d9a2f
+3. ZCodeTailKAnchorAfterDec4CheckpointFinalV1.txt (this file)
+
+Key Mathematical Results:
+- Uniform anchor-cycle framing (no new bespoke type): reader 1 (normalized d_min-scaled slowest disparity, NOT a stationary physical runner) opens at 9/8 = 1 + 1/8 with clear window [9/8, 15/8] and next return window (15/8, 17/8) -> 17/8.
+- Exact anchor-step lap ledger from producer leaf bound Q < 2357/2508: delta = 9/8 - Q in (929/5016, 1/4), c*delta > 1, b*delta > 3; exact integer-label phase ledger for x at 9/8 with conditional clearance face x*(9/8 - J) < 3/4 -> not InWay x (9/8); no old reader assumed clear at 9/8 without exact phase proof.
+- Any reader w active at BOTH Q and 9/8 satisfies 3 < w and not InWay 1 (nextOpening w (9/8)) via paid returned_second_excludes_first; all w active at Q satisfy nextOpening w Q <= 9/8.
+- Tail-state-free: LonelyAt ds (9/8) OR actual non-anchor opening V1 in (9/8, 11/8) with v1 and 1 clear there.
+- Under NoSecondClear ds (supplied verbatim by not SavedBandClearPoint g): the EXACT paid ComparableTailFirstMoves + TailThirdHandover three-handover mechanism re-fires on the shifted second window (9/8, 15/8) (9/8 -> V1 -> V2 -> V3 < 15/8, retaining active-only maxima, ties, returned_second, and repeated_first_late_fresh_at).
+
+Explicit Remaining Complements:
+- Root serial Lean verification + independent math/FRAME review (not yet credited).
+- Identifying old vs outsider reader identities among (v1, v2, v3) at 9/8; continuation beyond V3 < 15/8 (and any later k=2 return at 17/8 outside SavedBandClearPoint); explicit physical arrangement/subject/d_min/image/rescale join and universal physical n=8 assembly.
+
+Guardrails Verified:
+- Zero compiler/Lean/lsp/cascade/certifier/generator/sweep/trial runs.
+- Zero edits to any prior submitted artifact (V1/V2/General/BeyondW1/ComposeV1), active/canonical proof sources, data, audit manifest, or SQLite; zero git commits.

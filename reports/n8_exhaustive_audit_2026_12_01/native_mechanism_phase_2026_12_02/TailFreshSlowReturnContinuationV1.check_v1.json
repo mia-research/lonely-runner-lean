@@ -1,0 +1,61 @@
+{
+  "exit_code": 1,
+  "elapsed_seconds": 29.15441674995236,
+  "source_sha256": "15275db7a89de941a426da5a592d755219a80968747971004f6bcf339a6d361b",
+  "output_sha256": null,
+  "log_sha256": "57fbb309dbf81f1b184a9106d5668af11168f2540cc3d10117ed51fe86603ce8",
+  "axiom_rows": [
+    [
+      "N8Review.TailFreshSlowReturnContinuation.late_phase_endpoint_bound",
+      "propext,\n sorryAx,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "N8Review.TailFreshSlowReturnContinuation.late_phase_forces_next_max",
+      "propext,\n sorryAx,\n Classical.choice,\n Quot.sound"
+    ]
+  ],
+  "canonical_dependencies": {
+    "Fresh.Cascade": {
+      "source_sha256": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+      "output_sha256": "465b6a9f2bfe3afee9aaa999eec51357b3c279b8b43eeea0daf6419640100435"
+    },
+    "Fresh.Framework": {
+      "source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "output_sha256": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf"
+    },
+    "Fresh.Localisation": {
+      "source_sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "output_sha256": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0"
+    }
+  },
+  "report_dependencies": {
+    "TailNewReaderInteractionV3": {
+      "source_sha256": "3412b217956da85f27822e146b41519d1a6c13056022f18776450243285e0f0b",
+      "output_sha256": "b3c9e8f2624cdc65a6437d2cef32d86ee11cec47e7f17d71831c822dcffd502b",
+      "record_sha256": "cea885a7f6b650e4bd63af388da71ea71941b1b6c86ac3302e028b04070c3466"
+    },
+    "TailPairReturnResolutionV4": {
+      "source_sha256": "b8cefb493ee9f14ec564033e9d0b1abc149194ba915ebd31a4ba643b24fc073a",
+      "output_sha256": "40dd365205d9421c12b0671bdf2a995d66ab48d74bb3feae82e5ece3fbbd547c",
+      "record_sha256": "fbabceb311b41db010aff2807bc4deca9ba0cc72623baeaa21c8c79c3f7ed3ed"
+    },
+    "TailThirdHandoverV2": {
+      "source_sha256": "11381f148dde5ad936d970ff148219e7ec03e8289562fc1b0ebe6544aa0cab2e",
+      "output_sha256": "4407e655cc4e215d0f0d9275cbbd2fb2289448e5039c775e98fbccb5c0d10bb1",
+      "record_sha256": "a859f9106204589b18ebf21975e21c8f3e0d295e5669a72e78dc647f0bd19818"
+    },
+    "ComparableTailApplicationV1": {
+      "source_sha256": "baca2e3e5b44d586b5033a98cdd67829614693ce59482bc87b8b68e06104762e",
+      "output_sha256": "e057fc495f7c74f1719781f792a53119e1ad00b0a4cde496cd732469f2f32246",
+      "record_sha256": "381f79d6bd99f5e32022261c09ed6a8300e362f079a3ab30fce8dfb730205041"
+    },
+    "ComparableTailFirstMovesV1": {
+      "source_sha256": "d2c6be5199109469ce285d7f77a6ea2a0eede64e2663a5172b8758fc400c7293",
+      "output_sha256": "4c066bda5d64e34ad6d9f5d89673affb2cfb2de05b7625aa71e344e498bd86c7",
+      "record_sha256": "cca900d480be70982afedd46bd6d2ef371a9bb16df45a7e7e6b1f1254a601cff"
+    }
+  },
+  "compiler_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+  "canonical_manifest_unchanged": true,
+  "trust_boundary": "Checked local sources/output hashes; external pinned package/toolchain artifacts trusted."
+}

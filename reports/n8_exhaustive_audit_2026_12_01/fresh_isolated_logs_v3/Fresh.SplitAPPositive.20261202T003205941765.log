@@ -1,0 +1,283 @@
+'Fresh.SplitAPBands.middle_r2_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.middle_r2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fresh/SplitAPPositive.lean:78:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:79:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:78:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:79:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.SplitAPBands.middle_r2_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.middle_r2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.middle_r2_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.middle_r2_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.middle_r2_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.middle_r2_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.middle_r2_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.split_train_positive_r2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.middle_r3_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.middle_r3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fresh/SplitAPPositive.lean:257:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:258:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:259:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:257:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:258:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:259:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.SplitAPBands.middle_r3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.middle_r3_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.middle_r3_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.split_train_positive_r3' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fresh/SplitAPPositive.lean:326:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:327:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:328:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:329:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:326:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:327:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:328:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:329:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.SplitAPBands.middle_r4_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fresh/SplitAPPositive.lean:343:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:344:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:345:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:346:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:343:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:344:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:345:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:346:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.SplitAPBands.middle_r4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.middle_r4_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.middle_r4_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fresh/SplitAPPositive.lean:394:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:395:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:396:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:397:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:394:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:395:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:396:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:397:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.SplitAPBands.middle_r4_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.split_train_positive_r4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fresh/SplitAPPositive.lean:429:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:430:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:431:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:432:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:433:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:429:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:430:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:431:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:432:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:433:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.SplitAPBands.middle_r5_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fresh/SplitAPPositive.lean:446:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:447:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:448:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:449:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:450:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:446:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:447:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:448:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:449:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:450:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.SplitAPBands.middle_r5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fresh/SplitAPPositive.lean:463:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:464:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:465:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:466:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:467:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:463:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:464:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:465:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:466:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:467:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.SplitAPBands.middle_r5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.middle_r5_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fresh/SplitAPPositive.lean:497:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:498:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:499:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:500:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:501:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:497:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:498:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:499:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:500:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:501:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.SplitAPBands.middle_r5_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.middle_r5_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fresh/SplitAPPositive.lean:531:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:532:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:533:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:534:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:535:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SplitAPPositive.lean:531:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:532:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:533:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:534:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SplitAPPositive.lean:535:67: warning: '(push_cast; nlinarith)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.SplitAPBands.middle_r5_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.split_train_positive_r5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.split_train_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

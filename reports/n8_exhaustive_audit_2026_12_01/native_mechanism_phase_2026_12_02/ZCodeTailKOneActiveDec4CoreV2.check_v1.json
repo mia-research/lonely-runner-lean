@@ -1,0 +1,89 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 60.61761204095092,
+  "source_sha256": "f7f969d4e471eddeb46fd5a0aacb66a6183fe4eb57d86d6349a48e98084c58ef",
+  "output_sha256": "76cd1df2963ffee1752842d0a79c1978ee07f57362bc582134c3a002a19640d8",
+  "log_sha256": "a5b6964060196a48b9a4a56a5791cb76c57bc3335caff1799d25b00f5fe4aeca",
+  "axiom_rows": [
+    [
+      "N8Review.ZCodeTailKOneActiveDec4CoreV2.own_opening_phase",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.ZCodeTailKOneActiveDec4CoreV2.own_opening_return",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.ZCodeTailKOneActiveDec4CoreV2.scaled_gap_mul",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.ZCodeTailKOneActiveDec4CoreV2.time_gap_of_speed_lb",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.ZCodeTailKOneActiveDec4CoreV2.speed_ratio_from_interval",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "N8Review.ZCodeTailKOneActiveDec4CoreV2.clear_after_own_exit",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.ZCodeTailKOneActiveDec4CoreV2.one_clear_of_bounds",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.ZCodeTailKOneActiveDec4CoreV2.actual_max_opening",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.ZCodeTailKOneActiveDec4CoreV2.step_or_lonely",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.ZCodeTailKOneActiveDec4CoreV2.actual_step_at_no_first_clear",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "N8Review.ZCodeTailKOneActiveDec4CoreV2.actual_history_c_active_K_separates_x",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "N8Review.ZCodeTailKOneActiveDec4CoreV2.actual_history_f_active_K_separates_x",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "N8Review.ZCodeTailKOneActiveDec4CoreV2.actual_history_f_fresh_at_M_separates_x",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "N8Review.ZCodeTailKOneActiveDec4CoreV2.actual_history_f_fresh_at_N_separates_x",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ]
+  ],
+  "canonical_dependencies": {
+    "Fresh.Cascade": {
+      "source_sha256": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+      "output_sha256": "465b6a9f2bfe3afee9aaa999eec51357b3c279b8b43eeea0daf6419640100435"
+    },
+    "Fresh.Framework": {
+      "source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "output_sha256": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf"
+    },
+    "Fresh.Localisation": {
+      "source_sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "output_sha256": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0"
+    }
+  },
+  "report_dependencies": {
+    "ComparableTailFirstMovesV1": {
+      "source_sha256": "d2c6be5199109469ce285d7f77a6ea2a0eede64e2663a5172b8758fc400c7293",
+      "output_sha256": "4c066bda5d64e34ad6d9f5d89673affb2cfb2de05b7625aa71e344e498bd86c7",
+      "record_sha256": "cca900d480be70982afedd46bd6d2ef371a9bb16df45a7e7e6b1f1254a601cff"
+    }
+  },
+  "compiler_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+  "canonical_manifest_unchanged": true,
+  "trust_boundary": "Checked local sources/output hashes; external pinned package/toolchain artifacts trusted."
+}

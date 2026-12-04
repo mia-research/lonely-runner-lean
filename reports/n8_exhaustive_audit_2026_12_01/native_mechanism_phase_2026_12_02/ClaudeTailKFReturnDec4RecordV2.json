@@ -1,0 +1,26 @@
+{
+  "record": "ClaudeTailKFReturnDec4RecordV2",
+  "task": "RW1-K-F-SELECTED-C-RETURN",
+  "item": 1,
+  "date": "2026-12-04",
+  "report": "ClaudeTailKFReturnDec4ReportV2.md",
+  "grade": "DRAFT (not compiled, not accepted)",
+  "status": "FINAL (frozen; later edits as new versions)",
+  "supersedes_for_compile": {
+    "ClaudeTailKFReturnDec4CoreV1.lean": "TERMINAL FAILED (heartbeats line 196); preserved unchanged",
+    "ClaudeTailKFReturnDec4JoinV1.lean": "not compiled; preserved unchanged"
+  },
+  "fix": "proof engineering only: per-declaration heartbeat budget split into small private helpers; own_phase for phases; ratio_travel/gap_time/clear_after_phase with explicit endpoints; all arithmetic linarith only; field_simp only in opening_gap/own_phase; maxHeartbeats unchanged at 800000",
+  "statement_changes": "none (CoreV2 and JoinV2 public statements identical to V1)",
+  "modules": [
+    {"file": "ClaudeTailKFReturnDec4CoreV2.lean", "namespace": "N8Review.ClaudeTailKFReturnDec4CoreV2",
+     "imports": ["TailKFreshReaderRollingDec3V8"],
+     "declarations": ["opening_gap (private)", "own_phase (private)", "ratio_travel (private)", "gap_time (private)", "clear_after_phase (private)", "one_clear (private)", "step_or_lonely (private)", "resolve_at (private)", "branch_b_at_L (private)", "branch_c_at_L (private)", "f_selected_K_c_active_L_continues"]},
+    {"file": "ClaudeTailKFReturnDec4JoinV2.lean", "namespace": "N8Review.ClaudeTailKFReturnDec4JoinV2",
+     "imports": ["ClaudeTailKFReturnDec4CoreV2", "TailReturningBRollingDec3EntryV5", "TailFreshAtEGapRatioDec3V3", "TailKFreshReaderRollingDec3V4"],
+     "declarations": ["opening_gap (private)", "gap_time (private)", "tail_state_excludes_lonely", "actual_H_window", "actual_prefix_f_selected_c_active_L_join"]}
+  ],
+  "math": "unchanged; independent math/FRAME review of V1 approved actual c-active-at-L branch",
+  "complement": ["outsider continuation after L/M/N", "c clear at L and c selected at K (H1)", "one active at K (ZCode)", "q!=b at J", "reachability not proved", "other domains / global physical n=8"],
+  "owed": ["root serial compile CoreV2 then JoinV2", "confirm V8 accepted"]
+}

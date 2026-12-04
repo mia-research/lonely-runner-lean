@@ -1,0 +1,844 @@
+{
+  "target": "Fresh.TailWidthCert",
+  "source_import_closure": 688,
+  "maximum_new_modules": 80,
+  "between_module_wall_budget_seconds": 900,
+  "per_module_timeout_seconds": 300,
+  "status": "stopped_at_recorded_boundary",
+  "stop_reason": "between_module_wall_budget",
+  "new_checked_modules": [
+    "Fresh.APLawEnd",
+    "Fresh.APLawR3_LeavesA",
+    "Fresh.APLawR3_LeavesB",
+    "Fresh.APLawR3_LeavesC",
+    "Fresh.APLawR3_LeavesD",
+    "Fresh.Nv_Band",
+    "Fresh.Nv_OrderSevenReductionN",
+    "Fresh.RatioLanding",
+    "Fresh.RealCase",
+    "Fresh.S2Below_123",
+    "Fresh.S2Below_1234",
+    "Fresh.S2Below_12345",
+    "Fresh.S2Below_12346",
+    "Fresh.S2Below_12347",
+    "Fresh.S2Below_1235",
+    "Fresh.S2Below_12356",
+    "Fresh.S2Below_12357",
+    "Fresh.S2Below_1236",
+    "Fresh.S2Below_12367",
+    "Fresh.S2Below_124",
+    "Fresh.S2Below_1245",
+    "Fresh.S2Clean_123",
+    "Fresh.S2Clean_1234",
+    "Fresh.S2Clean_124",
+    "Fresh.S2Clean_134",
+    "Fresh.S2Clean_234",
+    "Fresh.S2Clean_2345",
+    "Fresh.S2Clean_23456",
+    "Fresh.S2Clean_23457",
+    "Fresh.S2Clean_23467",
+    "Fresh.S2Clean_23567",
+    "Fresh.S2Clean_24567",
+    "Fresh.S2Clean_34567",
+    "Fresh.S2Later_1456",
+    "Fresh.S2Later_14567",
+    "Fresh.TwoMoverSubjectBand"
+  ],
+  "stages": [
+    {
+      "stage": 1,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Later_1456"
+      ],
+      "seconds": 21.482,
+      "stdout": "Fresh.S2Later_1456 checked 19.314\n",
+      "stderr": "",
+      "closure_checked": 166,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 2,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Later_14567"
+      ],
+      "seconds": 33.054,
+      "stdout": "Fresh.S2Later_14567 checked 31.266\n",
+      "stderr": "",
+      "closure_checked": 167,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 3,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Clean_123"
+      ],
+      "seconds": 9.37,
+      "stdout": "Fresh.S2Clean_123 checked 7.179\n",
+      "stderr": "",
+      "closure_checked": 168,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 4,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Clean_1234"
+      ],
+      "seconds": 8.87,
+      "stdout": "Fresh.S2Clean_1234 checked 7.323\n",
+      "stderr": "",
+      "closure_checked": 169,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 5,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Clean_124"
+      ],
+      "seconds": 10.493,
+      "stdout": "Fresh.S2Clean_124 checked 8.914\n",
+      "stderr": "",
+      "closure_checked": 170,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 6,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Clean_134"
+      ],
+      "seconds": 10.547,
+      "stdout": "Fresh.S2Clean_134 checked 9.087\n",
+      "stderr": "",
+      "closure_checked": 171,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 7,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Clean_234"
+      ],
+      "seconds": 7.393,
+      "stdout": "Fresh.S2Clean_234 checked 5.673\n",
+      "stderr": "",
+      "closure_checked": 172,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 8,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Clean_2345"
+      ],
+      "seconds": 7.832,
+      "stdout": "Fresh.S2Clean_2345 checked 6.358\n",
+      "stderr": "",
+      "closure_checked": 173,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 9,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Clean_23456"
+      ],
+      "seconds": 9.267,
+      "stdout": "Fresh.S2Clean_23456 checked 7.632\n",
+      "stderr": "",
+      "closure_checked": 174,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 10,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Clean_23457"
+      ],
+      "seconds": 10.221,
+      "stdout": "Fresh.S2Clean_23457 checked 8.638\n",
+      "stderr": "",
+      "closure_checked": 175,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 11,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Clean_23467"
+      ],
+      "seconds": 10.932,
+      "stdout": "Fresh.S2Clean_23467 checked 9.107\n",
+      "stderr": "",
+      "closure_checked": 176,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 12,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Clean_23567"
+      ],
+      "seconds": 10.794,
+      "stdout": "Fresh.S2Clean_23567 checked 9.022\n",
+      "stderr": "",
+      "closure_checked": 177,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 13,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Clean_24567"
+      ],
+      "seconds": 8.972,
+      "stdout": "Fresh.S2Clean_24567 checked 7.294\n",
+      "stderr": "",
+      "closure_checked": 178,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 14,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Clean_34567"
+      ],
+      "seconds": 8.524,
+      "stdout": "Fresh.S2Clean_34567 checked 7.012\n",
+      "stderr": "",
+      "closure_checked": 179,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 15,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.TwoMoverSubjectBand"
+      ],
+      "seconds": 8.695,
+      "stdout": "Fresh.TwoMoverSubjectBand checked 7.142\n",
+      "stderr": "",
+      "closure_checked": 180,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 16,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.APLawR3_LeavesA"
+      ],
+      "seconds": 86.732,
+      "stdout": "Fresh.APLawR3_LeavesA checked 85.256\n",
+      "stderr": "",
+      "closure_checked": 181,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 17,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.APLawR3_LeavesB"
+      ],
+      "seconds": 98.159,
+      "stdout": "Fresh.APLawR3_LeavesB checked 95.57\n",
+      "stderr": "",
+      "closure_checked": 182,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 18,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.APLawR3_LeavesC"
+      ],
+      "seconds": 83.516,
+      "stdout": "Fresh.APLawR3_LeavesC checked 81.41\n",
+      "stderr": "",
+      "closure_checked": 183,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 19,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.APLawR3_LeavesD"
+      ],
+      "seconds": 72.408,
+      "stdout": "Fresh.APLawR3_LeavesD checked 69.835\n",
+      "stderr": "",
+      "closure_checked": 184,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 20,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.APLawEnd"
+      ],
+      "seconds": 21.716,
+      "stdout": "Fresh.APLawEnd checked 19.117\n",
+      "stderr": "",
+      "closure_checked": 185,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 21,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.RatioLanding"
+      ],
+      "seconds": 17.671,
+      "stdout": "Fresh.RatioLanding checked 15.739\n",
+      "stderr": "",
+      "closure_checked": 186,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 22,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.Nv_Band"
+      ],
+      "seconds": 5.255,
+      "stdout": "Fresh.Nv_Band checked 3.552\n",
+      "stderr": "",
+      "closure_checked": 187,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 23,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.Nv_OrderSevenReductionN"
+      ],
+      "seconds": 14.484,
+      "stdout": "Fresh.Nv_OrderSevenReductionN checked 12.865\n",
+      "stderr": "",
+      "closure_checked": 188,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 24,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.RealCase"
+      ],
+      "seconds": 27.2,
+      "stdout": "Fresh.RealCase checked 25.352\n",
+      "stderr": "",
+      "closure_checked": 189,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 25,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Below_123"
+      ],
+      "seconds": 13.399,
+      "stdout": "Fresh.S2Below_123 checked 11.741\n",
+      "stderr": "",
+      "closure_checked": 190,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 26,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Below_1234"
+      ],
+      "seconds": 15.762,
+      "stdout": "Fresh.S2Below_1234 checked 13.923\n",
+      "stderr": "",
+      "closure_checked": 191,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 27,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Below_12345"
+      ],
+      "seconds": 18.245,
+      "stdout": "Fresh.S2Below_12345 checked 16.786\n",
+      "stderr": "",
+      "closure_checked": 192,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 28,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Below_12346"
+      ],
+      "seconds": 16.255,
+      "stdout": "Fresh.S2Below_12346 checked 14.345\n",
+      "stderr": "",
+      "closure_checked": 193,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 29,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Below_12347"
+      ],
+      "seconds": 27.272,
+      "stdout": "Fresh.S2Below_12347 checked 25.617\n",
+      "stderr": "",
+      "closure_checked": 194,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 30,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Below_1235"
+      ],
+      "seconds": 23.4,
+      "stdout": "Fresh.S2Below_1235 checked 21.567\n",
+      "stderr": "",
+      "closure_checked": 195,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 31,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Below_12356"
+      ],
+      "seconds": 27.406,
+      "stdout": "Fresh.S2Below_12356 checked 25.404\n",
+      "stderr": "",
+      "closure_checked": 196,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 32,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Below_12357"
+      ],
+      "seconds": 54.668,
+      "stdout": "Fresh.S2Below_12357 checked 52.626\n",
+      "stderr": "",
+      "closure_checked": 197,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 33,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Below_1236"
+      ],
+      "seconds": 32.565,
+      "stdout": "Fresh.S2Below_1236 checked 30.602\n",
+      "stderr": "",
+      "closure_checked": 198,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 34,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Below_12367"
+      ],
+      "seconds": 36.048,
+      "stdout": "Fresh.S2Below_12367 checked 34.231\n",
+      "stderr": "",
+      "closure_checked": 199,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 35,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Below_124"
+      ],
+      "seconds": 24.64,
+      "stdout": "Fresh.S2Below_124 checked 21.913\n",
+      "stderr": "",
+      "closure_checked": 200,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    },
+    {
+      "stage": 36,
+      "command": [
+        "python3",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+        "Fresh.TailWidthCert",
+        "--limit",
+        "1",
+        "--timeout",
+        "300"
+      ],
+      "raw_exit_code": 2,
+      "new_checked": [
+        "Fresh.S2Below_1245"
+      ],
+      "seconds": 21.617,
+      "stdout": "Fresh.S2Below_1245 checked 19.317\n",
+      "stderr": "",
+      "closure_checked": 201,
+      "closure_size": 688,
+      "nonchecked_records": {}
+    }
+  ],
+  "seconds": 914.897,
+  "external_boundary": "Pinned external compiler/package artifacts trusted; every local output rebuilt or hash-validated in isolated build.",
+  "finished_at_utc": "2026-12-01T10:18:52.581856+00:00"
+}

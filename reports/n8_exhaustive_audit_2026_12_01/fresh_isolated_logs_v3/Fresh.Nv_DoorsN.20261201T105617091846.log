@@ -1,0 +1,9 @@
+Fresh/Nv_DoorsN.lean:159:60: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/Nv_DoorsN.lean:710:62: warning: unused variable `hv`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_DoorsN.lean:748:60: warning: unused variable `hv`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

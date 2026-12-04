@@ -1,0 +1,4 @@
+RULES AUDIT
+First line present: yes (this is a subagent brief, so the line is not required; every rule number it cites — 1, 6, 7, 8, 13, 15, 16, 18, 22 — exists in RULES_n8_v5.md)
+Breaches: NONE
+Existence step named: n/a (no existence claim)

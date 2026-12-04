@@ -1,0 +1,4 @@
+'Fresh.ThreeBlockEndpointBounds.left_difference_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.ThreeBlockEndpointBounds.right_difference_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.ThreeBlockEndpointBounds.left_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.ThreeBlockEndpointBounds.right_direct' depends on axioms: [propext, Classical.choice, Quot.sound]

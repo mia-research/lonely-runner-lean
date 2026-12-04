@@ -1,0 +1,45 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeTailNativeRecaptureMapDec4CoreV1.lean:148:16: warning: unused variable `hf`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'_private.ClaudeTailNativeRecaptureMapDec4CoreV1.0.N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailNativeRecaptureMapDec4CoreV1.0.N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.own_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailNativeRecaptureMapDec4CoreV1.0.N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.ratio_travel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailNativeRecaptureMapDec4CoreV1.0.N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.ratio_travel_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailNativeRecaptureMapDec4CoreV1.0.N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.gap_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailNativeRecaptureMapDec4CoreV1.0.N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.clear_after_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailNativeRecaptureMapDec4CoreV1.0.N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.recapture_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailNativeRecaptureMapDec4CoreV1.0.N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.int_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.slow_entry_after_fast_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.retained_through_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.fresh_x_entry_at_T' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.fresh_x_selected_at_T' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailNativeRecaptureMapDec4CoreV1.0.N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.chain_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1.actual_word_fresh_x' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

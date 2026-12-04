@@ -1,0 +1,7 @@
+Fresh/Nv_ResonanceN.lean:403:36: warning: This simp argument is unused:
+  eq_iff_iff
+
+Hint: Omit it from the simp argument list.
+  simp only [Resonant, Nat.Coprime,̵ ̵e̵q̵_̵i̵f̵f̵_̵i̵f̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

@@ -1,0 +1,50 @@
+[
+  {
+    "module": "Fresh.TailStrip49Compute",
+    "oid": "5b1a341f7f13381e128abb65a4bf4a9f4e7f6ea5",
+    "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+    "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+    "path": "LonelyRunnerFresh/Fresh/TailStrip49Compute.lean",
+    "sha256": "71250798dea7409c0c454018eff4e436766789b8dab88af034fb9b27b9518d97",
+    "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/5b1a341f7f13381e128abb65a4bf4a9f4e7f6ea5.lean",
+    "current_source": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Compute.lean",
+    "current_sha256": "5665918bf32b2b3ac8ccb1a5a714f0fdcb876160911e071e2d9c2f3c74174662",
+    "identical_to_current": false
+  },
+  {
+    "module": "Fresh.TailStrip49Cover",
+    "oid": "4c7d60f8c46052c374fcd6ca56009f0cdd550730",
+    "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+    "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+    "path": "LonelyRunnerFresh/Fresh/TailStrip49Cover.lean",
+    "sha256": "4c4e17f6595ad928111521e492333a7101bb3ee6b2f9e92fdb5f404171290f3a",
+    "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/4c7d60f8c46052c374fcd6ca56009f0cdd550730.lean",
+    "current_source": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Cover.lean",
+    "current_sha256": "48fea4f61058436463d2e9b086649fcbd7afa1507db90c4b39391ac11dd45d8f",
+    "identical_to_current": false
+  },
+  {
+    "module": "Fresh.TailSlowWidth",
+    "oid": "93fb17f35035400ba58d9ff9eb68404ac470e84e",
+    "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+    "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+    "path": "LonelyRunnerFresh/Fresh/TailSlowWidth.lean",
+    "sha256": "d59f835fe182b58d401ad825fe72c30ffdfa8bb7d57010072aecdedd9ab470b5",
+    "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/93fb17f35035400ba58d9ff9eb68404ac470e84e.lean",
+    "current_source": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailSlowWidth.lean",
+    "current_sha256": "d59f835fe182b58d401ad825fe72c30ffdfa8bb7d57010072aecdedd9ab470b5",
+    "identical_to_current": true
+  },
+  {
+    "module": "Fresh.TailTwoFast",
+    "oid": "075ec698f6aa38dae95a7719699d9810954027c3",
+    "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+    "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+    "path": "LonelyRunnerFresh/Fresh/TailTwoFast.lean",
+    "sha256": "dce30a6d0efc2ba72d481396de0eb7b87b8a83afa3362652cbcc528479561538",
+    "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/075ec698f6aa38dae95a7719699d9810954027c3.lean",
+    "current_source": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailTwoFast.lean",
+    "current_sha256": "d14426daef81e4a5c75d09e0b54fddb79478faaad8167cbb227eaa6ddc81a0f9",
+    "identical_to_current": false
+  }
+]

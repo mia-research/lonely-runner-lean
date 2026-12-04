@@ -1,0 +1,2 @@
+'Fresh.ClumpClasses.slowOneClump_isolation' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ClumpClasses.apSlowClump_isolation' depends on axioms: [propext, choice, Quot.sound]

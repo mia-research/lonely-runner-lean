@@ -1,0 +1,98 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3EntryV4.lean:71:21: error: Application type mismatch: The argument
+  hfreshC'
+has type
+  ¬InWay f (nextOpening c (nextOpening b (1 / 8)))
+but is expected to have type
+  ¬InWay f C
+in the application
+  actual_event_ratios hb hc hf hwcB hC hwbC hD hwfD hE hwbE hF hwcF hcb hfreshC'
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3EntryV4.lean:109:83: error: No goals to be solved
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailReturningBRollingDec3EntryV4.lean:109:28: error: unsolved goals
+ds : Finset ℝ
+hno : NoFirstClear ds
+hmin : ∀ u ∈ ds, 1 ≤ u
+b c f x C D E F G H J : ℝ
+hbmem : b ∈ ds
+hcmem : c ∈ ds
+hfmem : f ∈ ds
+hxmem : x ∈ ds
+hxb : x ≠ b
+hxc : x ≠ c
+hxf : x ≠ f
+hx1 : x ≠ 1
+hb19 : 19 < b
+hc19 : 19 / 3 < c
+hcb : 3 * c < b
+hElo : 1 / 8 < E
+hEhi : E < 1 / 3
+hwbT : InWay b (1 / 8)
+hwbC : InWay b C
+hD : D = nextOpening b C
+hwfD : InWay f D
+hE : E = nextOpening f D
+hmDE : IsMove ds D E
+hwbE : InWay b E
+hF : F = nextOpening b E
+hmEF : IsMove ds E F
+hwcF : InWay c F
+hfreshC : ¬InWay f (nextOpening c (nextOpening b (1 / 8)))
+hclearcE : ¬InWay c E
+hG : G = nextOpening c F
+hmFG : IsMove ds F G
+hwBG : InWay b G
+hH : H = nextOpening b G
+hmGH : IsMove ds G H
+hwxH : InWay x H
+hJ : J = nextOpening x H
+hmHJ : IsMove ds H J
+hwBJ : InWay b J
+hmTB : IsMove ds (1 / 8) (nextOpening b (1 / 8))
+hwcB : InWay c (nextOpening b (1 / 8))
+hC : C = nextOpening c (nextOpening b (1 / 8))
+hmBC : IsMove ds (nextOpening b (1 / 8)) C
+hb : 0 < b
+hc : 0 < c
+hf : 0 < f
+hx : 0 < x
+hfreshC' : ¬InWay f (nextOpening c (nextOpening b (1 / 8)))
+hratio : 7 * f < 3 * c ∧ 3 * f < b ∧ ¬InWay c C ∧ ¬InWay f C ∧ ¬InWay c E
+hxslow : 3 * x < b
+left✝³ : ¬InWay x G
+left✝² : ∃ K, ↑K + 19 / 24 < x * G ∧ x * G ≤ ↑K + 7 / 8 ∧ |x * H - (↑K + 1)| < 1 / 8
+left✝¹ : ¬InWay x J
+left✝ : ¬InWay 1 J
+hq : b ∈ ds
+hqx : b ≠ x
+hq1 : b ≠ 1
+hwq : InWay b J
+hmq : IsMove ds J (nextOpening b J)
+hqmax : nextOpening b J ≤ nextOpening b J
+K : ℝ := nextOpening b J
+hmove : IsMove ds J K
+hEF : E < F
+hFG : F < G
+hGH : G < H
+hEH : E < H
+hHlo : 1 / 8 < H
+hGapBE : 0 < nextOpening b E - E ∧ b * (nextOpening b E - E) < 1 / 4
+hGapCF : 0 < nextOpening c F - F ∧ c * (nextOpening c F - F) < 1 / 4
+hGapBG : 0 < nextOpening b G - G ∧ b * (nextOpening b G - G) < 1 / 4
+hBEprod : b * (F - E) < 1 / 4
+hCFprod : c * (G - F) < 1 / 4
+hBGprod : b * (H - G) < 1 / 4
+hsmallB : 1 / 4 / b < 1 / 76
+hsmallC : 1 / 4 / c < 3 / 76
+hFgap : F - E < 1 / 4 / b
+hGgap : G - F < 1 / 4 / c
+hHgap : H - G < 1 / 4 / b
+htotal : H - E = F - E + (G - F) + (H - G)
+hbound : H - E < 1 / 19 + 1 / 76
+heq : 1 / 3 + 1 / 19 + 1 / 76 = 91 / 228
+⊢ H < 91 / 228
+'_private.TailReturningBRollingDec3EntryV4.0.N8Review.TailReturningBRollingDec3EntryV4.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailReturningBRollingDec3EntryV4.actual_prefix_qb_resolves_at_K' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

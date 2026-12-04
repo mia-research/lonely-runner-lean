@@ -1,0 +1,6 @@
+'N8Review.ClaudeTailFreshYRecaptureDec4CoreV2.c_recapture_selected_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailFreshYRecaptureDec4JoinV3.actual_prefix_c_recapture_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

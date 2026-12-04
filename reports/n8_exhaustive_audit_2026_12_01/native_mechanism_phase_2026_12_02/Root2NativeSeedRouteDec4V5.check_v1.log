@@ -1,0 +1,24 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V5.lean:41:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root2NativeSeedRouteDec4V5.lean:149:36: error: Application type mismatch: The argument
+  hfastLater
+has type
+  49 / g 6 < 17 / g 5
+but is expected to have type
+  49 / g 6 / 8 < 17 / g 5 / 8
+in the application
+  not_lt_of_ge hmaxT hfastLater
+'N8Review.Root2NativeSeedRouteDec4V5.x3_after_A_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V5.X_clear_except_5_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V5.X5_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V5.X5_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V5.Z_clear_if_not_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V5.Z_band_of_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V5.X5_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V5.Z_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V5.X5_later_than_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V5.X_actual_step_cases' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

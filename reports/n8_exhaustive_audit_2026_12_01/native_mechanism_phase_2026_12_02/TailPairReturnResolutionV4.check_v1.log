@@ -1,0 +1,6 @@
+'_private.TailPairReturnResolutionV4.0.N8Review.TailPairReturnResolution.repeated_pair_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailPairReturnResolution.normalized_tail_forces_outsider' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

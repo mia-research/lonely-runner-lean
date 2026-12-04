@@ -1,0 +1,33 @@
+'N8Review.ZCodeTailKOneActiveComposeDec4V1.actualMoveChain_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveComposeDec4V1.actualMoveChain_trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveComposeDec4V1.genuineOutsider_to_beyondW1Resolved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveComposeDec4V1.beyond_w1_c_then_b_with_source_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveComposeDec4V1.compose_leaf_A1_with_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveComposeDec4V1.compose_leaf_A2_with_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveComposeDec4V1.compose_leaf_A3_with_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveComposeDec4V1.c_only_outcome_composes_beyond_w1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveComposeDec4V1.f_only_outcome_yields_actual_traversal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveComposeDec4V1.actual_prefix_one_active_K_composed_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ZCodeTailKOneActiveComposeDec4V1.normalized_prefix_one_active_K_composed_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

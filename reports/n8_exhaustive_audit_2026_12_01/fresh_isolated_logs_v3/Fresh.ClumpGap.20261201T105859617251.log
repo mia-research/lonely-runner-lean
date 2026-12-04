@@ -1,0 +1,5 @@
+Fresh/ClumpGap.lean:39:72: warning: unused variable `hT`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.ClumpGap.clump_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.ClumpGap.single_slow_clump' depends on axioms: [propext, Classical.choice, Quot.sound]

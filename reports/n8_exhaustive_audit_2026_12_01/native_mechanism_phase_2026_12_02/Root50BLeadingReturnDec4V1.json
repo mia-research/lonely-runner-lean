@@ -1,0 +1,184 @@
+{
+  "title": "Parent 50 B-step leading-opening maximum and return branches",
+  "rules": [
+    1,
+    6,
+    7,
+    8,
+    13,
+    15,
+    18,
+    22
+  ],
+  "claim_status": "Exact symbolic branch analysis on the existing closed parent; not a checked Lean result.",
+  "scope": {
+    "parent_ordinal_zero_based": 50,
+    "parent_tuple": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      25
+    ],
+    "saved_open_residual_cells": 8,
+    "new_arrangements_or_cascades": false
+  },
+  "normalization": "R=8t. Opening expressions below are scaled R values; physical cascade time equals R/8. At any state InWay is tested using d*(R/8), so its integer-window condition is (8n-1)<dR<(8n+1).",
+  "B_at_R_9_over_g2": {
+    "active_phase_guards": [
+      {
+        "reader": "x1",
+        "guard": "7*g2 < 9*g1 < 9*g2",
+        "opening": "O1=9/g1"
+      },
+      {
+        "reader": "x4",
+        "guard": "15*g2 < 9*g4 < 17*g2",
+        "opening": "17/g4"
+      },
+      {
+        "reader": "x5",
+        "guard": "15*g2 < 9*g5 < 17*g2",
+        "opening": "O5early=17/g5"
+      },
+      {
+        "reader": "x5",
+        "guard": "23*g2 < 9*g5 < 25*g2",
+        "opening": "O5late=25/g5"
+      },
+      {
+        "reader": "x6",
+        "guard": "55*g2 < 9*g6 < 57*g2",
+        "opening": "57/g6"
+      },
+      {
+        "reader": "x6",
+        "guard": "63*g2 < 9*g6 < 65*g2",
+        "opening": "65/g6"
+      },
+      {
+        "reader": "x6",
+        "guard": "71*g2 < 9*g6 < 73*g2",
+        "opening": "73/g6"
+      }
+    ],
+    "leading_maximum": "If B1 (x1 active) or B5late (late x5 active), actual B maximum is among O1 and O5late only: O1>=3, O5late>=25/8>3, while 17/g4<=17/6<3, 17/g5<=17/7<3, 57/g6<=57/25<3, 65/g6<=65/25<3, 73/g6<=73/25<3. If both leading candidates are active, O1>O5late iff 9*g5>25*g1; O5late>O1 iff 9*g5<25*g1; equality 9*g5=25*g1 is the exact tied-setter face. All active guards remain required; the argument does not promote a clear reader to candidate.",
+    "when_neither_leading_guard": "If neither x1 nor x5late is active, the actual B maximum is among the remaining active x4, x5early, x6 candidates, or B is fixed if all readers are clear."
+  },
+  "x1_return_C_R_9_over_g1": {
+    "trigger": "The actual B selector returns O1=9/g1 under B1 and either x1 alone is the leading active reader or it ties/wins against active x5late (9*g5>=25*g1).",
+    "clear_readers": "x0 is clear since 9/g1\u2208[3,9/2]\u2282[1,7]; x1 has scaled ratio 9 and is clear; x2 has ratio 9*g2/g1 with 9<9*g2/g1<81/7<15 from B1, so x2 is clear.",
+    "remaining_exact_phase_bands": [
+      {
+        "reader": "x3",
+        "guard": "15*g1 < 9*g3 < 17*g1",
+        "opening": "17/g3"
+      },
+      {
+        "reader": "x4",
+        "guard": "23*g1 < 9*g4 < 25*g1",
+        "opening": "25/g4"
+      },
+      {
+        "reader": "x4",
+        "guard": "31*g1 < 9*g4 < 33*g1",
+        "opening": "33/g4"
+      },
+      {
+        "reader": "x5",
+        "guard": "23*g1 < 9*g5 < 25*g1",
+        "opening": "25/g5"
+      },
+      {
+        "reader": "x5",
+        "guard": "31*g1 < 9*g5 < 33*g1",
+        "opening": "33/g5"
+      },
+      {
+        "reader": "x6",
+        "guard": "79*g1 < 9*g6 < 81*g1",
+        "opening": "81/g6"
+      },
+      {
+        "reader": "x6",
+        "guard": "87*g1 < 9*g6 < 89*g1",
+        "opening": "89/g6"
+      },
+      {
+        "reader": "x6",
+        "guard": "95*g1 < 9*g6 < 97*g1",
+        "opening": "97/g6"
+      },
+      {
+        "reader": "x6",
+        "guard": "103*g1 < 9*g6 < 105*g1",
+        "opening": "105/g6"
+      },
+      {
+        "reader": "x6",
+        "guard": "111*g1 < 9*g6 < 113*g1",
+        "opening": "113/g6"
+      }
+    ],
+    "remaining": "The actual next maximum among these ten possible opening bands and its tie faces have not been ordered. Same/different paid mechanism and clearance remain NOT UNDERSTOOD."
+  },
+  "late_x5_return_D_R_25_over_g5": {
+    "trigger": "The actual B selector returns O5late=25/g5 when B5late is active and it strictly exceeds O1 or x1 is clear.",
+    "clear_readers": "x0 ratio 25/g5 lies in [25/8,25/7]\u2282[1,7]; x2 ratio 25*g2/g5 lies in [75/8,100/7]\u2282[9,15]; x5 own ratio is exactly 25 and is clear.",
+    "remaining_exact_phase_bands": [
+      {
+        "reader": "x1",
+        "guard": "7*g5 < 25*g1 < 9*g5",
+        "opening": "9/g1"
+      },
+      {
+        "reader": "x3",
+        "guard": "15*g5 < 25*g3 < 17*g5",
+        "opening": "17/g3"
+      },
+      {
+        "reader": "x4",
+        "guard": "23*g5 < 25*g4 < 25*g5",
+        "opening": "25/g4"
+      },
+      {
+        "reader": "x6",
+        "guard": "79*g5 < 25*g6 < 81*g5",
+        "opening": "81/g6"
+      },
+      {
+        "reader": "x6",
+        "guard": "87*g5 < 25*g6 < 89*g5",
+        "opening": "89/g6"
+      }
+    ],
+    "remaining": "The next actual maximum and downstream return/clearance remain NOT UNDERSTOOD; this branch is retained separately from the x1 return."
+  },
+  "paid_mechanism_fit": "Parent50 open residual cells have g2>3 and g4>6, so the whole Root2Domain proof (g2<=3) and Root1/SlowCore domains (g4<=6) do not cover these open interiors. Some closed parent faces may separately satisfy one of those boxes if all other bounds hold; no boundary face is inferred from an open-cell statement. No paid endpoint theorem applies merely because B leads to an x1 or x5 return.",
+  "input_hashes": {
+    "root_parents": "23cc06640db3726e1d96bfffe760596997cb196f986a7ac491eba72a973b9040",
+    "parent_status": "b8859f68d5e9c839b3469935e893ba9b6f8135ec81b326b0b69daee95d47ce88",
+    "saved_residual_cells": "6a50f9fa1251629cfd8d60fb9e5fa543a15925ff56bdd470aa7e7de2a356def5",
+    "B_phase_family_draft": "2022d794ceccb428161609b0667933514d8b599274154fc78714ae56f82253c0",
+    "B_selector_draft": "b42b913ce64a6295eaf869c01f8960ac0f26f74e21ceb735e838bdb2710dee9c",
+    "X_selector_draft": "45904bc06a39c89ef45565f36ceff0aa3cb7762328510c22c986d7484e1aa245",
+    "root2_domain": "8f62635ade13a1f18a2fc5aba994acdab8079c823bc50214eada11a8fff0e2e4",
+    "root2_X_selector": "4e6a7b541eed9ad1c8a1fff69fb8dfe448d9591399f7629c82d9ef91245f2ef2",
+    "root50_exact_row_and_phase_checkpoint": "ffe014270f13a880fb11d67974aae56af6c56ee4a1b6d6710eb54f531bebeff6",
+    "rules": "62cd5b6cf837ea422f9eb9fd68f4a4b44ba8577340d70b81e4a2d3c77af62c27"
+  },
+  "stable_read_hashes_after": {
+    "root_parents": "23cc06640db3726e1d96bfffe760596997cb196f986a7ac491eba72a973b9040",
+    "parent_status": "b8859f68d5e9c839b3469935e893ba9b6f8135ec81b326b0b69daee95d47ce88",
+    "saved_residual_cells": "6a50f9fa1251629cfd8d60fb9e5fa543a15925ff56bdd470aa7e7de2a356def5",
+    "B_phase_family_draft": "2022d794ceccb428161609b0667933514d8b599274154fc78714ae56f82253c0",
+    "B_selector_draft": "b42b913ce64a6295eaf869c01f8960ac0f26f74e21ceb735e838bdb2710dee9c",
+    "X_selector_draft": "45904bc06a39c89ef45565f36ceff0aa3cb7762328510c22c986d7484e1aa245",
+    "root2_domain": "8f62635ade13a1f18a2fc5aba994acdab8079c823bc50214eada11a8fff0e2e4",
+    "root2_X_selector": "4e6a7b541eed9ad1c8a1fff69fb8dfe448d9591399f7629c82d9ef91245f2ef2",
+    "root50_exact_row_and_phase_checkpoint": "ffe014270f13a880fb11d67974aae56af6c56ee4a1b6d6710eb54f531bebeff6",
+    "rules": "62cd5b6cf837ea422f9eb9fd68f4a4b44ba8577340d70b81e4a2d3c77af62c27"
+  },
+  "provisional": "No new domain coverage/containment or complement claim is made. These are exact symbolic implications from the closed parent bounds; saved open-cell source references are provenance only."
+}

@@ -1,0 +1,170 @@
+{
+  "created_at_utc": "2026-12-04T01:22:58.351798+00:00",
+  "snapshot_atomic": false,
+  "inputs": {
+    "reports/n8_exhaustive_audit_2026_12_01/ACTIVE_WORKFLOW.json": {
+      "sha256": "5a73625cf043c60ed9fa740b4f990c4b2f50ac0cf12854a19a849b22bc0bb2e4",
+      "bytes": 137212
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/CURRENT_STATE.json": {
+      "sha256": "4beda84d2436fc3ffacd8826172f244913f69458d942121b047150228300d953",
+      "bytes": 105309
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/CONVERSATION_REVIEW_MESSAGE_EVIDENCE_2026_12_04_v1.json": {
+      "sha256": "d2ac3cccc7ceb6a0bc36da70afc8a99ebcc4454d355a373b9a2fd675a735b3fe",
+      "bytes": 208967
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/CONVERSATION_COMPLETENESS_REVIEW_2026_12_04_v1.txt": {
+      "sha256": "0c13a5b6076b3313a326f3903ea36357082971648e8974c19f5874e9b3b158d4",
+      "bytes": 16215
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt": {
+      "sha256": "e9b9fff47c79a681bd370908ec329f0306b7797521170a5d395c9ca718e92145",
+      "bytes": 45200
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeWorkerContract2026_12_04_v1.txt": {
+      "sha256": "0c8ed36994485197641ff640d90b4110f7b356591f92ebd8599b233e5fa9dea2",
+      "bytes": 3422
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeReviewAfterXFastReturn2026_12_04_v1.md": {
+      "sha256": "f375bea1b4699c5d3fc8c3e773ae4832ae25734188c605c8eb99fbb859ce569e",
+      "bytes": 14628
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/zcode_check_modules_2026_12_04_v1.py": {
+      "sha256": "d628637b81244eb18a15ff7d5c380779a92276e12a3f3a14fbe106557c36092c",
+      "bytes": 5177
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v1.json": {
+      "sha256": "0c762cddc0ff5327e8d7e5717de8622cad190490093d79259d9a0b8494143699",
+      "bytes": 5577
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v2.json": {
+      "sha256": "dde3bda8e6e19e229810ca677b05eb96eec2af113c52b289c537f1d3f92a03e0",
+      "bytes": 2788
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/check_native_module_v1.py": {
+      "sha256": "a37336f9302da0cadd1d1737f6cb9758fd16c5ef6425cba4ac01c9d1a74aab27",
+      "bytes": 3958
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/REVIEW_IMMUTABILITY_REPAIR_v1.json": {
+      "sha256": "47e0c1ed452ba89067c8b4dff4dba027e4acf93843e1fc065c99f2b30b5278c7",
+      "bytes": 891
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ACCEPTED_REVIEW_INTEGRITY_AFTER_REPAIR_v1.json": {
+      "sha256": "a5a1705c539363a53ee19c437c06c4d427b8e13998e71b429bf07defe29b1577",
+      "bytes": 6492
+    }
+  },
+  "observations": {
+    "workflow_status": "active_zcode_root_common42_integrated",
+    "workflow_controller": "zcode_root",
+    "workflow_execution": {
+      "refill": "ENABLED: the owner handed workflow control to ZCode root on 2026-12-04; slots refill individually as workers report.",
+      "compiler_owner": "zcode_root",
+      "integration_owner": "zcode_root",
+      "independent_reviewer": "a fresh-context ZCode subagent per item; findings are candidates until root confirms them against the quoted lines",
+      "research_slots": {
+        "claude": 1,
+        "codex": "1, bounded (weekly window 85 percent used at handover, resets 2026-12-10 17:41 AEST)",
+        "zcode_subagents": "repairers and reviewers as needed"
+      },
+      "wakeups": "ZCode root is woken by background-task completion notifications from subagents, claude -p and codex exec. There is no scheduled controller.",
+      "continuation": {
+        "active_goal": true,
+        "automatic_controller_wakeup": true,
+        "mechanism": "ZCode root session in the native UI; completion notifications of the workers it launched",
+        "status": "active"
+      }
+    },
+    "workflow_resume_sequence": [
+      "WAIT for owner resumption; no new process or slot refill.",
+      "Read comprehensive handover v13 and full guarded frame/rules/ARW/current state.",
+      "Inspect actual runtimes to avoid duplicate jobs.",
+      "Follow suspended dependency-aware queue and acceptance gates in handover."
+    ],
+    "workflow_external_poll_policy": "Suspended during wind-down. On explicit resume, inspect external FINAL/runtime at each compiler completion before starting another module; freeze and refill individually only while authorized active.",
+    "workflow_old_task_statuses": [
+      {
+        "id": "RW1-FRESH-F-AFTER-C-RECAPTURE",
+        "owner": "claude",
+        "status": "accepted_integrated_local_branch"
+      },
+      {
+        "id": "RW1-NATIVE-RECAPTURE-MAP",
+        "owner": "claude",
+        "status": "FINAL_frozen_pending_check"
+      },
+      {
+        "id": "RW1-ANCHOR-RETURN-AFTER-A-LEAVES",
+        "owner": "ZCode",
+        "status": "FINAL_frozen_uncompiled_suspended"
+      },
+      {
+        "id": "RW1-AFTER-X-FAST-RETURN",
+        "owner": "claude",
+        "status": "FINAL_frozen_uncompiled_suspended"
+      }
+    ],
+    "workflow_suspended_queue": [
+      "TailFSelectedPremiseDischargeDec4V5",
+      "Root50BSelectorDec4V6",
+      "TailFSelectedRecaptureAdapterDec4V2",
+      "TailFSelectedFreshFAfterCAdapterDec4V1",
+      "TailFreshOutsiderYClearMActiveNDec4V3",
+      "TailFreshOutsiderYClearMActiveNRawJoinDec4V3",
+      "ClaudeTailNativeRecaptureMapDec4CoreV1",
+      "ClaudeTailNativeRecaptureMapDec4JoinV1",
+      "ClaudeTailAfterXFastReturnDec4CoreV1",
+      "ClaudeTailAfterXFastReturnDec4JoinV1",
+      "ZCodeTailKAnchorAfterDec4V1",
+      "Root50XActualSelectorDec4V10",
+      "Root50BPhaseWindowsDec4V10"
+    ],
+    "current_state_status": "active_zcode_root_common42_integrated",
+    "current_state_nested_workflow": {
+      "ledger": "reports/n8_exhaustive_audit_2026_12_01/ACTIVE_WORKFLOW.json",
+      "mode": "active_chat",
+      "controller": "root",
+      "status": "drained_no_refill_user_requested_pause",
+      "protocol": "Research\u2192independentreview\u2192rootserialcheck\u2192integration\u2192individualrefill; unknowns remainexplicit; no schedule",
+      "active_tasks": [],
+      "continuation": "Disabled by owner wind-down instruction; no automatic slot refill until owner resumes.",
+      "goal_draft": "reports/n8_exhaustive_audit_2026_12_01/CASCADE_GOAL_DRAFT_v2.txt",
+      "framework_anchor": "reports/n8_exhaustive_audit_2026_12_01/OWNER_FRAMEWORK_ANCHOR_v1.txt",
+      "drift_control": "Mandatory per-task and post-compaction native-cascade frame gate with independent review; no imported density/global coverage/caps as proof shape.",
+      "goal_status": "paused",
+      "latest_handoff": "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt"
+    },
+    "current_common_pointer": "IntegratedNativeResultsV41.check_v1.json",
+    "zcode_recorded_integration": {
+      "common_import": "IntegratedNativeResultsV42",
+      "check": "exit 0, 21 axiom prints, standard axioms only (ZCODE_ROOT_CHECK_COMMON42_w1.json)",
+      "record": "native_mechanism_phase_2026_12_02/INTEGRATED_NATIVE_RESULTS_V42_VERIFICATION_2026_12_04_v1.json",
+      "modules": [
+        "TailFSelectedPremiseDischargeDec4V5",
+        "Root50BSelectorDec4V6",
+        "TailFSelectedRecaptureAdapterDec4V3",
+        "TailFSelectedFreshFAfterCAdapterDec4V3",
+        "ClaudeTailAfterXFastReturnDec4CoreV1",
+        "ClaudeTailAfterXFastReturnDec4JoinV1"
+      ],
+      "dependency_only": [
+        "ClaudeTailNativeRecaptureMapDec4CoreV1",
+        "ClaudeTailNativeRecaptureMapDec4JoinV1"
+      ],
+      "not_claimed": "no universal arrangement membership, no global budget, no n=8 assembly; G1 and G2 open"
+    },
+    "zcode_recorded_review_gate": {
+      "rules_auditor_claude_agent": "OWED. The rules-auditor agent runs on Claude Code and returned the limit message for owner_report_2026_12_04_v2 at about 11:12 AEST. Until 13:30 AEST new briefs and owner reports are checked by an isolated ZCode subagent running the same agent definition (.claude/agents/rules-auditor.md); outputs carry [PROVISIONAL \u2014 rules-auditor unavailable]. Re-check with the Claude agent after 13:30 AEST."
+    },
+    "zcode_recorded_availability": {
+      "claude": "5-hour usage limit reached at about 11:12 AEST on 2026-12-04 (resets 13:30 AEST). One run lost: the AfterX case-tree launch returned the limit message. Slot empty until the reset.",
+      "codex": "available; bounded tasks only; session 01a23e88-c762-7341-a94f-8b6eaa126292",
+      "zcode_subagents": "unaffected"
+    },
+    "local_codex_goal": "paused, confirmed with get_goal during this audit",
+    "scope_note": "Shared ledgers record ZCode ownership/resumption. No new ZCode UI, runtime or independent mathematical acceptance audit performed. Mixed old/new entries are assessed as representation defects, not proof that ZCode lacks authority."
+  },
+  "active_files_modified_by_this_audit": false,
+  "new_workers_compilers_or_proof_runs": false
+}

@@ -1,0 +1,23 @@
+{
+  "record": "ClaudeTailFreshYRecaptureDec4RecordV1",
+  "task": "RW1-FRESH-Y-RECAPTURE",
+  "item": 1,
+  "date": "2026-12-04",
+  "report": "ClaudeTailFreshYRecaptureDec4ReportV1.md",
+  "grade": "DRAFT (not compiled, no compilation credit claimed); PARTIAL",
+  "status": "FINAL (frozen; later edits as new versions only)",
+  "word": "K -f-> L -c-> M -b-> N; y active at N, P = nextOpening y N; c in way at P and actually selected, R = nextOpening c P; optionally b selected at R, Q = nextOpening b R",
+  "derived_not_assumed": ["3/4 < c(P-M)", "n_c+1 <= m_c (label advance)", "8y < 3c", "R-P < 7/180", "y(R-P) < 3/32", "anchor clear at P when 1 in ds"],
+  "generic_laws": ["retained_under_max", "selected_step_dichotomy", "fresh_entry_strip"],
+  "modules": [
+    {"file": "ClaudeTailFreshYRecaptureDec4CoreV1.lean", "namespace": "N8Review.ClaudeTailFreshYRecaptureDec4CoreV1",
+     "imports": ["TailKFreshReaderRollingDec3V8"],
+     "declarations": ["opening_gap (private)", "own_phase (private)", "ratio_travel (private)", "ratio_travel_le (private)", "gap_time (private)", "clear_after_phase (private)", "recapture_window (private)", "threshold_reader (private)", "label_advance (private)", "one_clear_le (private)", "one_inWay_of_window (private)", "step_or_lonely (private)", "captured_max (private)", "retained_under_max", "selected_step_dichotomy", "fresh_entry_strip", "chain_bounds (private)", "c_recapture_selected_step", "c_then_b_step"]},
+    {"file": "ClaudeTailFreshYRecaptureDec4JoinV1.lean", "namespace": "N8Review.ClaudeTailFreshYRecaptureDec4JoinV1",
+     "imports": ["ClaudeTailFreshYRecaptureDec4CoreV1", "ClaudeTailKFReturnDec4JoinV2", "TailReturningBRollingDec3EntryV5", "TailFreshAtEGapRatioDec3V3", "TailKFreshReaderRollingDec3V4"],
+     "declarations": ["actual_prefix_c_recapture_join"]}
+  ],
+  "tail_state": "NoFirstClear only as chosen conditional hypothesis; removes lonely R only strictly inside (1/8,7/8)",
+  "unresolved": ["b at R (b>3c, neither retained nor excluded)", "fresh f/x entrants at R (strip membership not decided; NOT UNDERSTOOD)", "outsider selector at R or Q", "selectors at P other than c (b without c<=y, f, x, anchor, outsiders)", "anchor continuation beyond 7/8 (ZCode route, not duplicated)", "reachability not proved (not required)"],
+  "owed": ["root serial compile CoreV1 then JoinV1", "independent maths/frame review"]
+}

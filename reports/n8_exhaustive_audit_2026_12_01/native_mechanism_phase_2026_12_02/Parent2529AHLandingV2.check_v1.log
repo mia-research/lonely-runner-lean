@@ -1,0 +1,8 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Parent2529AHLandingV2.lean:23:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'N8Review.Parent2529AHLanding.x4_landing_clear_except_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Parent2529AHLanding.top_phase_at_x4_landing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Parent2529AHLanding.x4_landing_top_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Parent2529AHLanding.x4_landing_step_and_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Parent2529AHLanding.x4_landing_step_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

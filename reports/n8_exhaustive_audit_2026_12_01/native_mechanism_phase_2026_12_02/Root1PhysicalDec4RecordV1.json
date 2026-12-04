@@ -1,0 +1,26 @@
+{
+  "record": "Root1PhysicalDec4RecordV1",
+  "task": "RW3-ROOT1-PHYSICAL",
+  "items": [3, 4],
+  "date": "2026-12-04",
+  "report": "Root1PhysicalDec4ReportV1.md",
+  "grade": "DRAFT (not compiled, not accepted)",
+  "modules": [
+    {"file": "Root1PhysicalTransportDec4V1.lean", "status": "staged for root compile",
+     "namespace": "N8Review.Root1PhysicalTransportDec4V1",
+     "imports": ["Root1EndpointSlowTransferV4"],
+     "theorems": ["lonely_of_cascadeFixes", "normalized_readings_pos", "physical_lonely_of_normalized", "physical_time_after_start", "physical_of_normalized_cascadeFixes"],
+     "local_premise": "CascadeFixes (readings g) (1/8)"},
+    {"file": "Root1PhysicalConsumerDec4V1.lean", "status": "HELD: import placeholder; awaiting root's final anchor version",
+     "namespace": "N8Review.Root1PhysicalConsumerDec4V1",
+     "imports": ["Root1PhysicalTransportDec4V1", "Root1NativeAnchorsDec4V5 (staged candidate, not accepted)"],
+     "theorems": ["root1_physical_isolation_and_cascadeFixes"]}
+  ],
+  "reused_paid": ["Fresh.Cascade.isMove_self_iff", "Fresh.Cascade.start_le_seq", "Fresh.Cascade.disparitySet_pos", "Fresh.Cascade.isolatedAt_iff_lonelyAt", "Fresh.Cascade.cascadeFixes_iff_isolation [PROVISIONAL: counting tool]", "H1PhysicalAdapterV2 image algebra"],
+  "physical_hypotheses": ["hv : IsArrangement v (positive, distinct)", "hm : IsDmin v k m", "hp : Root1Domain g (consumer only)", "himage : image g univ = image (d => d/m) (disparitySet v k)"],
+  "time_rescaling": "t = s/m; d*(s/m) = (d/m)*s",
+  "conclusion": "exists s >= 1/8: normalized LonelyAt s, 1/(8m) <= s/m, IsolatedAt v k (s/m), Isolation v k, CascadeFixes (disparitySet v k) (1/(8m))",
+  "complement": ["global membership: arrangements/subjects without g satisfying Root1Domain and himage NOT covered", "derivation of himage from a raw arrangement NOT provided", "anchor acceptance owed"],
+  "scope": "per-subject physical isolation on the Root1Domain image only; NOT a global n=8 theorem; no covering claim added by the adapter",
+  "owed": ["root compile Transport now", "root names final anchor version, then consumer compile", "root math and frame review"]
+}

@@ -1,0 +1,109 @@
+{
+  "task": "ZCodeBriefAnchorAfterRepair2026_12_04_v2.txt",
+  "rules": "1, 6, 7, 8, 13, 15, 16, 18, 22",
+  "date": "2026-12-04",
+  "worker": "ZCode Lean 4 drafter (no compiler access; ZCode root is the sole serial Lean checker)",
+  "subject": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailKAnchorAfterDec4V1.lean (498 lines; failed with three kernel errors per ZCodeTailKAnchorAfterDec4V1.check_v1.log)",
+  "status": "staged/uncompiled. Worker FINAL means delivered, not accepted. Root serial check, hash-bound review and common integration remain owed.",
+
+  "deliverables": {
+    "lean": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_anchor_2026_12_04/ZCodeTailKAnchorAfterDec4V2.lean",
+    "record": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_anchor_2026_12_04/ZCodeTailKAnchorAfterDec4V2Record.json",
+    "written_only_inside": "D/zcode_scratch_anchor_2026_12_04/ (created this session; no existing file anywhere was modified, renamed or deleted)",
+    "imports": ["ZCodeTailKOneActiveDec4CoreV2", "ZCodeTailKOneActiveBeyondW1Dec4V1", "TailThirdHandoverV2"]
+  },
+
+  "sha256": {
+    "tool": "shasum -a 256",
+    "lean_file": "c39d58fada291aa9b0d9533a2ad00dcb37d410cec7328f659f9b09f5f7509d28  ZCodeTailKAnchorAfterDec4V2.lean",
+    "lean_file_lines": 510,
+    "declarations": 18,
+    "print_axioms_lines": 18
+  },
+
+  "kernel_diagnostics_addressed": [
+    {
+      "site_v1": "328:63",
+      "kernel_output": "Application type mismatch: hw2 has type InWay 1 (9 / 8) but is expected to have type InWay 1 V1, in the application hclV1_1 hw2",
+      "reading": "After `intro he; subst v2` (he : v2 = 1), hw2 arrived as `InWay 1 (9/8)`, i.e. the in-way fact had been bound at the instant 9/8, not at V1. The exclusion v2 = 1 is a V1-instant exclusion: the anchor 1 is clear AT V1 (hclV1_1 : not InWay 1 V1), because V1 lies in (9/8, 11/8) inside the anchor's clear window. The proof line itself was correct for hw2 : InWay v2 V1.",
+      "change": "Pinned the obtain's implicit instant P to V1 with typed haves; no proof line changed. V2 lines 335-337 replace V1 lines 325-326.",
+      "v2_lines": "335-337"
+    },
+    {
+      "site_v1": "329:63",
+      "kernel_output": "Application type mismatch: hw2 has type InWay v1 (9 / 8) but is expected to have type InWay v1 V1, in the application hclV1_v1 hw2",
+      "reading": "After `subst v2` (he : v1 = v2), hw2 arrived as `InWay v1 (9/8)` for the same reason (wrong binding instant). The exclusion v1 = v2 is a V1-instant exclusion: v1 is clear at its own opening V1 (hclV1_v1 : not InWay v1 V1, paid not_inWay_at_nextOpening) while v2 is in the way at V1. InWay v1 (9/8) is true (it is hw1), so no contradiction was derivable at 9/8. The proof line was correct for hw2 : InWay v2 V1.",
+      "change": "Same root cause and same pinning as 328:63. No additional edit.",
+      "v2_lines": "covered by 335-337"
+    },
+    {
+      "site_v1": "331:62",
+      "kernel_output": "Application type mismatch: hV2 has type V2 = nextOpening v2 V1 but is expected to have type ?m.643 = nextOpening v2 (9 / 8), in the application own_opening_phase hv2pos hw2 hV2",
+      "reading": "The paid lemma (read in full from CoreV2, lines 20-22) is own_opening_phase {s U V} (hs : 0 < s) (hw : InWay s U) (hV : V = nextOpening s U) : exists N, s * V = N + 1/8 AND U < V AND s * (V - U) < 1/4. With hw2 wrongly bound at 9/8, its U was pinned to 9/8, so the third argument was demanded as V2 = nextOpening v2 (9/8). With hw2 : InWay v2 V1 the argument hV2 : V2 = nextOpening v2 V1 matches exactly.",
+      "change": "Same root cause and same pinning as 328:63. No additional edit.",
+      "v2_lines": "covered by 335-337"
+    }
+  ],
+
+  "root_cause": "In `second_window_forced_three_handovers` the second and third `actual_step_at_no_second_clear` obtains (V1 lines 325-326 and 339-341) supplied both bounds as untyped delayed `by linarith` tactic holes, leaving the implicit instant `{P : ℝ}` to be solved by the elaborator. The log's bare `Error in Linarith.normalizeDenominatorsLHS: Expr.rewrite may not produce subgoals.` line and the rejected axiom entry in the two downstream printed footprints show those holes failed; the kernel diagnostics then show the resulting state: `hw2 : InWay v2 (9/8)` (after substitution `InWay 1 (9/8)` at 328, `InWay v1 (9/8)` at 329). The in-way facts were thus crossed between the instants 9/8 and V1. The exact elaboration mechanism that defaulted P to 9/8 cannot be reproduced without a compiler; it is irrelevant to V2, in which the instant is pinned syntactically. The first obtain (V1 line 311-312) was never at risk: its `le_rfl` first argument pins P := 9/8 deterministically, and it is the correct instant there (the first move is at 9/8).",
+  "repair": "Before each of the two obtains, the bounds are now typed `have`s, so unification assigns the implicit P deterministically from a metavariable-free type: V2 lines 335-336 (`hlo2 : (9:ℝ)/8 ≤ V1`, `hhi2 : V1 ≤ 15/8`) give `hw2 : InWay v2 V1` and `hm2 : IsMove ds V1 (nextOpening v2 V1)`; V2 lines 350-351 (`hlo3 : V1 ≤ V2`, `hhi3 : V2 ≤ 15/8`) give `hw3 : InWay v3 V2` and `hm3 : IsMove ds V2 (nextOpening v3 V2)`. V1 lines 328/329/331 then typecheck as written, unchanged.",
+
+  "instant_by_instant_table": [
+    {
+      "instant": "Q in (7/8, 2357/2508) subset of (7/8, 9/8)",
+      "reader_in_way": "anchor reader 1 (hw1Q : InWay 1 Q); paid BeyondW1V1.anchor_one_inWay_and_nextOpening gives nextOpening 1 Q = 9/8",
+      "selected_opening": "9/8, the anchor's own opening at integer label k = 1; actual move IsMove ds Q (9/8) is a theorem input",
+      "exclusions": "every active w has nextOpening w Q <= 9/8 (tie-retaining, actual_max_opening); any w active at BOTH Q and 9/8 obeys 3 < w (paid returned_second_excludes_first)"
+    },
+    {
+      "instant": "9/8",
+      "reader_in_way": "v1 in ds, v1 != 1 (hw1 : InWay v1 (9/8)); the anchor 1 is CLEAR at 9/8 (one_clear_at_nine_eighths)",
+      "selected_opening": "V1 = nextOpening v1 (9/8), with 9/8 < V1 < 11/8; move IsMove ds (9/8) V1",
+      "exclusions": "v1 != 1 because the anchor is clear at 9/8 (one_clear_at_nine_eighths hw1)"
+    },
+    {
+      "instant": "V1",
+      "reader_in_way": "v2 in ds, v2 != 1, v2 != v1 (hw2 : InWay v2 V1) — this is the fact the diagnostics found crossed; v2 is in the way AT V1, not at 9/8",
+      "clear_at_V1": "anchor 1 (hclV1_1, V1 inside the anchor's clear window [k+1/8, k+7/8] at k = 1) and v1 (hclV1_v1, v1's own opening, paid not_inWay_at_nextOpening)",
+      "selected_opening": "V2 = nextOpening v2 V1, with V1 < V2 < 13/8; move IsMove ds V1 V2",
+      "exclusions": "v2 != 1 from anchor-clear-AT-V1 (hclV1_1 hw2 after subst); v1 != v2 from v1-clear-at-own-opening-V1 against v2-in-way-at-V1 (hclV1_v1 hw2 after subst)"
+    },
+    {
+      "instant": "V2",
+      "reader_in_way": "v3 in ds, v3 != 1, v3 != v2 (hw3 : InWay v3 V2)",
+      "clear_at_V2": "anchor 1 (hclV2_1) and v2 (hclV2_v2, its own opening)",
+      "selected_opening": "V3 = nextOpening v3 V2, with V2 < V3 < 15/8; move IsMove ds V2 V3",
+      "exclusions": "v3 != 1 from anchor-clear-at-V2 (hclV2_1 hw3 after subst); v3 != v2 from v2-clear-at-V2 (hclV2_v2 hw3 after subst); conditional split: InWay v2 (9/8) -> 3*v1 < v2 and not InWay v1 V2 and v3 != v1 (paid returned_second_excludes_first at T = 9/8); v3 = v1 branch forces the late-fresh face 3*v2 < v1, not InWay v2 (9/8), K0 + 19/24 < v2 * (9/8) <= K0 + 7/8, |v2 * V1 - (K0+1)| < 1/8 (shifted repeated_first_late_fresh_at at T = 9/8)"
+    }
+  ],
+
+  "statement_changes": "NONE. Every theorem/def statement is byte-identical to V1. Changed regions: module header comment (V2 repair note, lines 29-39), namespace renamed ZCodeTailKAnchorAfterDec4V1 -> ZCodeTailKAnchorAfterDec4V2 (line 40; filename and namespace versions must agree), the two obtain sites (V2 335-337 and 350-352), one added print line (V2 492), and the end line (V2 510).",
+  "axiom_print_completeness": "V1 had 18 declarations (1 def + 17 theorems) but only 17 #print axioms lines: its `def NoSecondClear` had none. Contract rule 6 (every declaration including private helpers ends with its own #print axioms line) is restored in V2 by adding `#print axioms NoSecondClear` (V2 line 492, first in the print block, matching declaration order). 18 declarations, 18 print lines. No sorry, admit, native_decide or new axiom anywhere in V2 (source-level scan clean).",
+
+  "hand_verified_but_never_kernel_checked": "Everything in `second_window_forced_three_handovers` from V1 line 332 to 381 never elaborated in V1 (the tactic chain aborted at the 331 error and the declaration was completed with the rejected axiom). V2's corresponding region was verified by hand only: each of the 28 refine components traced against the zeta-expanded conclusion (the let-bound V1/V2/V3 unfold to nextOpening v1 (9/8), nextOpening v2 V1, nextOpening v3 V2); each `simpa only [<- hV...]` rewrite set traced (goal and term side); the linarith steps hV1hi/hV2hi/hV3hi rely on the shared nonlinear atom v_i * (V_i - V_(i-1)) between h1g_i and hgap_i — the identical pattern already compiled in anchor_step_or_isolation; the v3 = v1 branch consumes repeated_first_late_fresh_at exactly at T = 9/8 with arguments (hv1pos, hv2pos, hv2m, hw1, hm1, hw2', hw1ret), each checked against its statement; the paid calls returned_second_excludes_first (at T = 9/8 with hwb := hw1, hwc := hw2T, hm := hm1, hwcB := hw2'), own_opening_phase and anchor_clear_label_window were re-read from their sources and their argument instants confirmed.",
+
+  "unverified_without_compiler": [
+    "The whole V2 file: no Lean/Lake/checker run was made (workers do not compile). Root serial check on this never-checked module version is owed.",
+    "Elaboration of the 28-component refine against the let-bound conclusion of second_window_forced_three_handovers (walked through, not kernel-checked).",
+    "The delayed-tactic-hole failure mechanism that bound P at 9/8 in V1 is inferred from the log and diagnostics, not reproduced; V2's typed haves remove the failure mode regardless.",
+    "Heartbeat behaviour is unchanged from V1 (maxHeartbeats 800000 kept), but total elaboration load is essentially V1's.",
+    "All printed axiom footprints (expected: subsets of propext, Classical.choice, Quot.sound for all 18 declarations) — only observable at root's check."
+  ],
+
+  "complement_explicitly_unresolved": [
+    "Identities of the setters v1, v2, v3 versus the old readers b, c, f, x or genuine outsiders: old readers may complete whole laps across delta = 9/8 - Q (c * delta > 1, b * delta > 3, f and x unbounded above), so no old reader is assumed clear at 9/8 and none is identified.",
+    "Continuation beyond V3 < 15/8, including any arrival in the k = 2 anchor return window (15/8, 17/8) and any 17/8 opening.",
+    "NoSecondClear is supplied only by not SavedBandClearPoint g on R in [9,15]; nothing is derived beyond that hypothesis, and no universal repeat of the handover pattern is claimed at any further cycle.",
+    "Physical per-subject join: arrangement, subject, d_min, normalized-image equality and time rescaling are not supplied here; reader 1 is the normalized d_min-scaled slowest disparity, not a stationary physical runner.",
+    "Universal assembly (ARW1-ARW4) and whole normalized-domain membership remain separate; this module is a conditional tail-state-free continuation at a shifted phase, PARTIAL by construction.",
+    "Root serial Lean check, independent math/FRAME review, hash binding and common integration remain owed before any credit (rule 18; worker contract 10)."
+  ],
+
+  "old_reader_clear_after_whole_lap_or_arbitrary_cycles": {
+    "answer": "No. No statement of V1 or V2 assumes an old reader clear after a whole lap, and no statement extrapolates the handover mechanism to arbitrary cycles.",
+    "quote_1_no_old_reader_assumed_clear": "V1/V2 module header (V2 lines 18-22): 'Across the anchor step `delta = 9/8 - Q in (929/5016, 1/4)`, fast old readers lap (`c * delta > 1`, `b * delta > 3`), and `f`/`x` have no fixed upper bound so they may also lap. No old reader is assumed clear at `9/8` without an explicit phase proof (a conditional exact-phase clearance lemma for `x` is given separately).'",
+    "quote_2_conditional_phase_face_only": "V1 lines 163-166 = V2 lines 173-176 (x_phase_ledger_at_anchor_opening docstring): 'Because `x * (9/8 - Q)` scales with `x`, `x` is NOT claimed clear unconditionally at `9/8`; clearance holds on the exact conditional phase face `x * (9/8 - J) < 3/4`.' The only old-reader clearance anywhere is this conditional face on an exact integer-label identity; it is an implication, never an assumption.",
+    "quote_3_uniform_k_is_anchor_only": "The only integer-general statements are the anchor reader 1's own window laws. V2 lines 86-90 (anchor_clear_label_window): 'theorem anchor_clear_label_window (t : ℝ) (k : ℤ) (hlo : (k : ℝ) + 1 / 8 ≤ t) (hhi : t ≤ (k : ℝ) + 7 / 8) : ¬InWay (1 : ℝ) t' and anchor_label_window at V2 lines 71-74. These are the single reader 1's own distInt window mechanism proved once for every integer label k (the paid clear_of_window/nextOpening_eq algebra), not a statement about old readers and not a cycle iteration; in the conclusions they are used only at k = 1 and k = 2.",
+    "boundary_of_the_shifted_window": "The three-handover conclusion is derived only on (9/8, 15/8) and only under the hypothesis NoSecondClear ds (forall R, 9 <= R -> R <= 15 -> not LonelyAt ds (R/8)), which saved_noBand_supplies_second_clear_exclusion supplies from not SavedBandClearPoint g exactly on R in [9,15]. There is no induction, no cascadeSeq iteration and no claim that the pattern repeats at 17/8 or any later cycle; the handover itself records 'Identities of old vs outsider setters, continuation beyond V3 and any 17/8 return remain unresolved.'"
+  }
+}

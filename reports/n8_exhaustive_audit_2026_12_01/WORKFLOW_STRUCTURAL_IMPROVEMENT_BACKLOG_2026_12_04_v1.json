@@ -1,0 +1,98 @@
+{
+  "created_at_utc": "2026-12-04T01:24:48.236462+00:00",
+  "status": "AUDIT_RECOMMENDATIONS_ONLY_NOT_IMPLEMENTED",
+  "live_controller_unchanged": true,
+  "findings": [
+    {
+      "id": "W01",
+      "priority": "P1",
+      "title": "One authoritative live state and explicit controller transfer",
+      "observation": "ACTIVE_WORKFLOW says zcode_root/running/Common42 while CURRENT_STATE.native_mechanism_phase.current_common_import still says Common41; CURRENT_STATE.active_workflow says root/paused. Old task rows, suspended queue, resume instructions and external poll policy remain paused while the new ZCode overlay is active.",
+      "recommended_change": "Replace competing live fields with one small controller-and-frontier record. Keep old runs under historical run IDs. Each handoff names authorization evidence, old/new controller, controller epoch, execution provider/run handle, scope and acknowledgement. The paused Codex Goal and running ZCode controller are distinct states. Use a single writer and a generation check for publication.",
+      "acceptance_check": "A read-only consistency check must return exactly one active controller per scope, one accepted frontier, no obsolete active task version, and no live instruction to both wait and refill. A stale controller cannot publish or launch a report-build compiler.",
+      "implementation_status": "proposed"
+    },
+    {
+      "id": "W02",
+      "priority": "P1",
+      "title": "Correct two over-restrictive or permissive worker-contract clauses",
+      "observation": "ZCodeWorkerContract rule8 says an actual move comes from an explicit IsMove input taken and returned. That excludes deriving IsMove from paid active-maximum facts if read literally. Rule11 tells a worker to take an assumption and continue when information is truly missing.",
+      "recommended_change": "Use: An actual move must be either an explicit IsMove premise, honestly retained, or derived using the paid maximum-opening criterion; an opening identity alone is insufficient. For missing information distinguish optional notation/engineering choices from essential mathematical/ownership facts. Never invent the latter. Keep a missing mathematical premise explicit and conditional, or report the dependency and continue independent work. Routine authorization remains as already granted.",
+      "acceptance_check": "A task deriving an actual maximum is admissible; a phase-only selected-move claim is rejected. A supplied branch premise stays visible in the conclusion/status, and missing authority cannot be replaced by an assumption.",
+      "implementation_status": "proposed"
+    },
+    {
+      "id": "W03",
+      "priority": "P1",
+      "title": "Separate build closure, review closure and consumer closure",
+      "observation": "The live overlay records NativeMap Core/Join in the Common42 dependency closure with their own reviews running, while AfterX is approved/integrated. The AfterX review does inspect and hash-bind cited NativeMap claims. The bookkeeping does not explicitly state whether that review supplies all needed dependency review coverage.",
+      "recommended_change": "Record build status, correctness review, FRAME review and integration independently. For each newly introduced dependency, name the review and exact declarations it covers, or mark the consumer review-conditional. A downstream review may cover a dependency; do not demand redundant full reviews when the coverage is explicit. Reuse established baseline review evidence.",
+      "acceptance_check": "For an integrated result, every consumed new claim has hash-bound correctness/FRAME evidence or a declared unresolved review gate. Compilation and import membership alone never imply full acceptance. This is a provenance clarification; this audit does not reject Common42 mathematics.",
+      "implementation_status": "proposed"
+    },
+    {
+      "id": "W04",
+      "priority": "P1",
+      "title": "Enforce artifact ownership and protect publication against competing writers",
+      "observation": "History includes post-check whitespace mutation, an accepted review overwritten and restored, and live status replicated across two large JSON files. Current workers already use scratch directories, freezes and root-only checking, which are useful controls.",
+      "recommended_change": "Retain scratch directories but restrict each worker to its own outputs; accepted sources/reviews are read-only inputs. Publish new files with exclusive creation and unique version IDs. The current controller alone promotes packages. Add a report-build compiler lock bound to controller epoch, plus generation-checked atomic status publication. Recover stale locks from observed runtime evidence; do not stop unrelated pipelines.",
+      "acceptance_check": "An overwrite/collision is refused; two report-build launches cannot acquire ownership together; a stale snapshot cannot replace newer state. Failed publication leaves accepted artifacts and the previous valid frontier intact.",
+      "implementation_status": "proposed"
+    },
+    {
+      "id": "W05",
+      "priority": "P1",
+      "title": "Test the acceptance parser separately from Lean proofs",
+      "observation": "ZCode check-queue v1 misclassified standard multi-line axiom strings as nonstandard; v2 corrected it. The generic runner still matches theorem names lexically and compares short names. check_native_module records compiler/hash evidence but does not itself establish the whole independent acceptance gate.",
+      "recommended_change": "Have one reusable verdict evaluator over existing check records and explicit expected declaration manifests. Compare fully qualified names, parse comma/whitespace variation and axiom-free print forms, reject sorryAx, missing prints, timeout, missing output and hash mismatch, and report compiler outcome separately from evaluator failure. Preserve both original and corrected verdict records.",
+      "acceptance_check": "Offline fixtures cover one-line/multi-line/axiom-free prints, private declarations, duplicate short names, a missing print, timeout, nonstandard axiom and mutation. These are tool tests, not new mathematical proof obligations. No fixture or compiler execution is performed by this audit.",
+      "implementation_status": "proposed"
+    },
+    {
+      "id": "W06",
+      "priority": "P2",
+      "title": "Make queue transitions depend on exact versions and actual premises",
+      "observation": "Task rows can remain FINAL/uncompiled after a newer overlay records checked or integrated successors. Repeated new versions and inherited guard assumptions made it easy to queue obsolete adapters or dependent drafts.",
+      "recommended_change": "Use stable task IDs plus immutable artifact/version IDs and explicit supersedes/dependency links. Track runtime state separately from proof state. Every packet names ARW item, native entry, IsMove inputs versus derived IsMoves, remaining premises, reused paid statements, consumer and exception disposition. Queue a module only when its exact imports are ready; prioritize checks, repairs and integration of delivered work before more conditional branches.",
+      "acceptance_check": "No accepted/superseded version appears as actionable work. Fixing an adapter updates only consumers that depend on that exact version. A packet that merely renames a supplied hypothesis cannot mark its parent obligation complete.",
+      "implementation_status": "proposed"
+    },
+    {
+      "id": "W07",
+      "priority": "P2",
+      "title": "Apply resource-aware backpressure and distinguish unavailable from failed",
+      "observation": "The latest ledger records a Claude usage-limit response that lost an AfterX launch, with work reassigned. Earlier bursts produced more staged results than root could check/review, while the owner explicitly requested wind-down near the weekly limit.",
+      "recommended_change": "Record worker availability and queued/acknowledged/running/returned states separately. A launch needs an acknowledged run ID; a limit response is unavailable, not a proof failure. Bound work in progress by review/compiler capacity and current resource steering. When the owner drains, disable refill once and allow only terminal collection/documentation. Reserve available coordination capacity for checking and handover rather than filling every slot.",
+      "acceptance_check": "A limit response leaves one recoverable unstarted packet; reassignment does not duplicate a live run. Drain produces zero new research/check launches after its recorded boundary. No schedule or automatic reset-time restart is introduced.",
+      "implementation_status": "proposed"
+    },
+    {
+      "id": "W08",
+      "priority": "P2",
+      "title": "Make reuse and discharged antecedents the unit of progress",
+      "observation": "The retrospective recovered existing generic laws, finite reductions, family results and historical modules; later work removed unreachable branches and inherited numeric guards. Declaration and saved-cell counts repeatedly risked substituting for progress on universal applicability.",
+      "recommended_change": "Maintain a compact claim-to-consumer index using existing evidence, with paid scope, exact remaining antecedent, source/version, G1 role, G2 relation and physical join. Each new task must say which antecedent it discharges or which rule22 unknown it explains. Record same mechanism, different mechanism, unreachable branch and status still unknown distinctly. Keep optional historical assembly routes explicitly optional.",
+      "acceptance_check": "Before a research assignment, reuse lookup cites the strongest existing applicable statement. Updates show which actual premise/domain is paid, retained or eliminated; theorem counts and geometry counts cannot mark G1/G2 complete.",
+      "implementation_status": "proposed"
+    },
+    {
+      "id": "W09",
+      "priority": "P2",
+      "title": "Generate current handovers from state while preserving the historical explanation",
+      "observation": "V12 needed v13 to restore suspended plans, qualified lower-order reuse, the fast-only ladder correction and held catalogue work. Soon after, v13 became a valid historical Common41 handover while new live overlays recorded Common42.",
+      "recommended_change": "Keep the framework, corrections and reuse map as durable reference content. Generate a short current-run sheet from the authoritative record: as-of time, controller/provider, frontier, exact pending versions, running handles, pause/drain mode and next dependency. A handover is dated evidence; it must never silently override newer owner steering or live acceptance receipts. Version all handovers and preserve their input hashes.",
+      "acceptance_check": "A new session can find the current controller/frontier/queue without reading long historical deltas. The runtime sheet and underlying record agree; the historical suspended tasks do not re-enter the active queue automatically.",
+      "implementation_status": "proposed"
+    },
+    {
+      "id": "W10",
+      "priority": "P2",
+      "title": "Verify wakeups and review-gate availability instead of treating configuration as evidence",
+      "observation": "The original dynamic workflow was a queue, and a status prompt resumed root; explicit Goal activation came later. ZCode later finished idle until the owner noticed. The present overlay separately records a Claude rules-auditor limit and provisional substitute review.",
+      "recommended_change": "State which mechanism actually wakes the current controller and its last observed completion receipt; mark unseen runtime unknown. During an active run, consume completion notifications and inspect external FINAL at existing review/compiler boundaries. Keep rules-auditor/correctness/FRAME gates as distinct capabilities with explicit available, provisional or awaiting-review status. A substitute review cannot silently receive the original gate identity.",
+      "acceptance_check": "Every terminal run has a receipt and a recorded disposition: integrate, repair, hold or refill when authorized. Missed notifications are reconciled before the next assignment. An unavailable required reviewer produces a visible gate; it never becomes automatic approval. No background watcher or periodic automation is created by this audit.",
+      "implementation_status": "proposed"
+    }
+  ],
+  "evidence": "WORKFLOW_STRUCTURAL_AUDIT_EVIDENCE_2026_12_04_v1.json"
+}

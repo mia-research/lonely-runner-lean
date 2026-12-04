@@ -1,0 +1,11 @@
+Fresh/ThreeBlockGridResumption.lean:17:18: warning: unused variable `hh`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/ThreeBlockGridResumption.lean:27:33: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/ThreeBlockGridResumption.lean:28:33: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.ThreeBlockGridResumption.left_grid_clear' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreeBlockGridResumption.left_native_gate_move' depends on axioms: [propext, choice, Quot.sound]

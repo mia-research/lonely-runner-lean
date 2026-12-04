@@ -1,0 +1,110 @@
+[
+  {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "name": "Fresh.LandingRule.landing_rule",
+    "type": "\u2200 {\u03b9 : Type u_1} [inst : LinearOrder \u03b9] (lonely : \u211d \u2192 Prop) (A B mx mn : \u03b9 \u2192 \u211d),\n  (\u2200 (c c' : \u03b9), c < c' \u2192 B c < A c') \u2192\n    (\u2200 (c : \u03b9) (t : \u211d), A c \u2264 t \u2192 t \u2264 B c \u2192 (lonely t \u2194 mx c \u2264 t \u2227 t \u2264 mn c)) \u2192\n      (\u2200 (t : \u211d), lonely t \u2192 \u2203 c, A c \u2264 t \u2227 t \u2264 B c) \u2192\n        (\u2200 (c : \u03b9), Fresh.LandingRule.Alive mx mn c \u2192 A c \u2264 mx c \u2227 mx c \u2264 B c) \u2192\n          \u2200 (c\u2080 : \u03b9),\n            Fresh.LandingRule.Alive mx mn c\u2080 \u2192\n              (\u2200 c < c\u2080, \u00acFresh.LandingRule.Alive mx mn c) \u2192 lonely (mx c\u2080) \u2227 \u2200 (t : \u211d), lonely t \u2192 mx c\u2080 \u2264 t"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "name": "Fresh.LandingRule.landing_isLeast",
+    "type": "\u2200 {\u03b9 : Type u_1} [inst : LinearOrder \u03b9] (lonely : \u211d \u2192 Prop) (A B mx mn : \u03b9 \u2192 \u211d),\n  (\u2200 (c c' : \u03b9), c < c' \u2192 B c < A c') \u2192\n    (\u2200 (c : \u03b9) (t : \u211d), A c \u2264 t \u2192 t \u2264 B c \u2192 (lonely t \u2194 mx c \u2264 t \u2227 t \u2264 mn c)) \u2192\n      (\u2200 (t : \u211d), lonely t \u2192 \u2203 c, A c \u2264 t \u2227 t \u2264 B c) \u2192\n        (\u2200 (c : \u03b9), Fresh.LandingRule.Alive mx mn c \u2192 A c \u2264 mx c \u2227 mx c \u2264 B c) \u2192\n          \u2200 (c\u2080 : \u03b9),\n            Fresh.LandingRule.Alive mx mn c\u2080 \u2192\n              (\u2200 c < c\u2080, \u00acFresh.LandingRule.Alive mx mn c) \u2192 IsLeast {t | lonely t} (mx c\u2080)"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "name": "Fresh.LandingCert.landing_cert",
+    "type": "\u2200 (m : \u2115) (P : \u211d),\n  1 \u2264 P \u2192\n    \u2200 (p x : Fin 7 \u2192 \u211d),\n      (\u2200 (i : Fin 7), 1 \u2264 p i \u2227 p i \u2264 P) \u2192\n        \u2200 (\u03b5 : \u211d),\n          (\u2200 (i : Fin 7), |x i - p i| \u2264 \u03b5) \u2192\n            \u2200 (a b \u03b4 T : Fin m \u2192 \u211d) (Z0 : Fin m \u2192 \u2124),\n              (\u2200 (c : Fin m), a c \u2264 b c) \u2192\n                (\u2200 (c : Fin m), 0 < \u03b4 c) \u2192\n                  (\u2200 (c : Fin m), \u03b4 c \u2264 1 / (4 * P)) \u2192\n                    (\u2200 (c : Fin m), \u03b4 c < a c) \u2192\n                      (\u2200 (c : Fin m), b c + \u03b4 c \u2264 T c) \u2192\n                        (\u2200 (c : Fin m), (P + 1) * T c + 1 \u2264 \u2191(Z0 c)) \u2192\n                          (\u2200 (c : Fin m), 8 * (\u2191(Z0 c) + 1) * \u03b5 \u2264 \u03b4 c) \u2192\n                            (\u2200 (c : Fin m) (i : Fin 7) (z : \u2124),\n                                0 \u2264 z \u2192\n                                  z \u2264 Z0 c \u2192\n                                    (\u2191z + 1 / 8) / p i \u2264 a c - \u03b4 c \u2228\n                                      b c + \u03b4 c \u2264 (\u2191z - 1 / 8) / p i \u2228\n                                        (\u2191z + 1 / 8) / p i = a c \u2228 (\u2191z - 1 / 8) / p i = b c) \u2192\n                              \u2200 (EX EN : Fin m \u2192 Finset (Fin 7 \u00d7 \u2124)) (hEX : \u2200 (c : Fin m), (EX c).Nonempty)\n                                (hEN : \u2200 (c : Fin m), (EN c).Nonempty),\n                                (\u2200 (c : Fin m) (q : Fin 7 \u00d7 \u2124),\n                                    q \u2208 EX c \u2194 0 \u2264 q.2 \u2227 q.2 \u2264 Z0 c \u2227 (\u2191q.2 + 1 / 8) / p q.1 = a c) \u2192\n                                  (\u2200 (c : Fin m) (q : Fin 7 \u00d7 \u2124),\n                                      q \u2208 EN c \u2194 0 \u2264 q.2 \u2227 q.2 \u2264 Z0 c \u2227 (\u2191q.2 - 1 / 8) / p q.1 = b c) \u2192\n                                    (\u2200 (c c' : Fin m), c < c' \u2192 b c + \u03b4 c / 2 < a c' - \u03b4 c' / 2) \u2192\n                                      \u2200 (H : \u211d),\n                                        (\u2200 (c : Fin m), b c + \u03b4 c / 2 \u2264 H) \u2192\n                                          (\u2200 (t : \u211d),\n                                              0 < t \u2192\n                                                t \u2264 H \u2192\n                                                  (\u2200 (c : Fin m), \u00ac(a c - \u03b4 c / 2 \u2264 t \u2227 t \u2264 b c + \u03b4 c / 2)) \u2192\n                                                    \u00ac\u2200 (i : Fin 7), 1 / 8 \u2264 Fresh.distInt (x i * t)) \u2192\n                                            \u2200 (cw : Fin m),\n                                              \u03b4 cw / 2 \u2264 b cw - a cw \u2192\n                                                \u2203 c\u2080,\n                                                  Fresh.LandingRule.Alive (Fresh.LandingCert.mxOf x EX hEX)\n                                                      (Fresh.LandingCert.mnOf x EN hEN) c\u2080 \u2227\n                                                    (\u2200 c < c\u2080,\n                                                        \u00acFresh.LandingRule.Alive (Fresh.LandingCert.mxOf x EX hEX)\n                                                            (Fresh.LandingCert.mnOf x EN hEN) c) \u2227\n                                                      IsLeast\n                                                        {t | 0 < t \u2227 \u2200 (i : Fin 7), 1 / 8 \u2264 Fresh.distInt (x i * t)}\n                                                        (Fresh.LandingCert.mxOf x EX hEX c\u2080)"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "name": "Fresh.LandingCert.landing_cert_alive",
+    "type": "\u2200 (m : \u2115) (P : \u211d),\n  1 \u2264 P \u2192\n    \u2200 (p x : Fin 7 \u2192 \u211d),\n      (\u2200 (i : Fin 7), 1 \u2264 p i \u2227 p i \u2264 P) \u2192\n        \u2200 (\u03b5 : \u211d),\n          (\u2200 (i : Fin 7), |x i - p i| \u2264 \u03b5) \u2192\n            \u2200 (a b \u03b4 T : Fin m \u2192 \u211d) (Z0 : Fin m \u2192 \u2124),\n              (\u2200 (c : Fin m), a c \u2264 b c) \u2192\n                (\u2200 (c : Fin m), 0 < \u03b4 c) \u2192\n                  (\u2200 (c : Fin m), \u03b4 c \u2264 1 / (4 * P)) \u2192\n                    (\u2200 (c : Fin m), \u03b4 c < a c) \u2192\n                      (\u2200 (c : Fin m), b c + \u03b4 c \u2264 T c) \u2192\n                        (\u2200 (c : Fin m), (P + 1) * T c + 1 \u2264 \u2191(Z0 c)) \u2192\n                          (\u2200 (c : Fin m), 8 * (\u2191(Z0 c) + 1) * \u03b5 \u2264 \u03b4 c) \u2192\n                            (\u2200 (c : Fin m) (i : Fin 7) (z : \u2124),\n                                0 \u2264 z \u2192\n                                  z \u2264 Z0 c \u2192\n                                    (\u2191z + 1 / 8) / p i \u2264 a c - \u03b4 c \u2228\n                                      b c + \u03b4 c \u2264 (\u2191z - 1 / 8) / p i \u2228\n                                        (\u2191z + 1 / 8) / p i = a c \u2228 (\u2191z - 1 / 8) / p i = b c) \u2192\n                              \u2200 (EX EN : Fin m \u2192 Finset (Fin 7 \u00d7 \u2124)) (hEX : \u2200 (c : Fin m), (EX c).Nonempty)\n                                (hEN : \u2200 (c : Fin m), (EN c).Nonempty),\n                                (\u2200 (c : Fin m) (q : Fin 7 \u00d7 \u2124),\n                                    q \u2208 EX c \u2194 0 \u2264 q.2 \u2227 q.2 \u2264 Z0 c \u2227 (\u2191q.2 + 1 / 8) / p q.1 = a c) \u2192\n                                  (\u2200 (c : Fin m) (q : Fin 7 \u00d7 \u2124),\n                                      q \u2208 EN c \u2194 0 \u2264 q.2 \u2227 q.2 \u2264 Z0 c \u2227 (\u2191q.2 - 1 / 8) / p q.1 = b c) \u2192\n                                    (\u2200 (c c' : Fin m), c < c' \u2192 b c + \u03b4 c / 2 < a c' - \u03b4 c' / 2) \u2192\n                                      \u2200 (H : \u211d),\n                                        (\u2200 (c : Fin m), b c + \u03b4 c / 2 \u2264 H) \u2192\n                                          (\u2200 (t : \u211d),\n                                              0 < t \u2192\n                                                t \u2264 H \u2192\n                                                  (\u2200 (c : Fin m), \u00ac(a c - \u03b4 c / 2 \u2264 t \u2227 t \u2264 b c + \u03b4 c / 2)) \u2192\n                                                    \u00ac\u2200 (i : Fin 7), 1 / 8 \u2264 Fresh.distInt (x i * t)) \u2192\n                                            (\u2203 c,\n                                                Fresh.LandingRule.Alive (Fresh.LandingCert.mxOf x EX hEX)\n                                                  (Fresh.LandingCert.mnOf x EN hEN) c) \u2192\n                                              \u2203 c\u2080,\n                                                Fresh.LandingRule.Alive (Fresh.LandingCert.mxOf x EX hEX)\n                                                    (Fresh.LandingCert.mnOf x EN hEN) c\u2080 \u2227\n                                                  (\u2200 c < c\u2080,\n                                                      \u00acFresh.LandingRule.Alive (Fresh.LandingCert.mxOf x EX hEX)\n                                                          (Fresh.LandingCert.mnOf x EN hEN) c) \u2227\n                                                    IsLeast {t | 0 < t \u2227 \u2200 (i : Fin 7), 1 / 8 \u2264 Fresh.distInt (x i * t)}\n                                                      (Fresh.LandingCert.mxOf x EX hEX c\u2080)"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "name": "Fresh.Localisation.localisation",
+    "type": "\u2200 {v : Fin 8 \u2192 \u211d},\n  Fresh.IsArrangement v \u2192\n    \u2200 (k : Fin 8), Fresh.Isolation v k \u2194 \u2203 e \u2208 Fresh.disparitySet v k, \u2203 n, Fresh.IsolatedAt v k ((\u2191n + 1 / 8) / e)"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "name": "Fresh.Cert.G000S3.inst_arr",
+    "type": "\u2200 (v : Fin 8 \u2192 \u211d),\n  \u2200 \u03b7 \u2264 1 / 2048,\n    (\u2200 (j : Fin 8), |v j - Fresh.Cert.G000S3.sv j| \u2264 \u03b7) \u2192\n      \u2203 c\u2080,\n        Fresh.LandingRule.Alive\n            (Fresh.LandingCert.mxOf (fun i => |v (Fresh.Cert.G000S3.sg i) - v 3|) Fresh.Cert.G000S3.EXs\n              Fresh.Cert.G000S3.hEXne)\n            (Fresh.LandingCert.mnOf (fun i => |v (Fresh.Cert.G000S3.sg i) - v 3|) Fresh.Cert.G000S3.ENs\n              Fresh.Cert.G000S3.hENne)\n            c\u2080 \u2227\n          (\u2200 c < c\u2080,\n              \u00acFresh.LandingRule.Alive\n                  (Fresh.LandingCert.mxOf (fun i => |v (Fresh.Cert.G000S3.sg i) - v 3|) Fresh.Cert.G000S3.EXs\n                    Fresh.Cert.G000S3.hEXne)\n                  (Fresh.LandingCert.mnOf (fun i => |v (Fresh.Cert.G000S3.sg i) - v 3|) Fresh.Cert.G000S3.ENs\n                    Fresh.Cert.G000S3.hENne)\n                  c) \u2227\n            IsLeast {t | 0 < t \u2227 Fresh.IsolatedAt v 3 t}\n              (Fresh.LandingCert.mxOf (fun i => |v (Fresh.Cert.G000S3.sg i) - v 3|) Fresh.Cert.G000S3.EXs\n                Fresh.Cert.G000S3.hEXne c\u2080)"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "name": "Fresh.Cert.G000S4.inst_arr",
+    "type": "\u2200 (v : Fin 8 \u2192 \u211d),\n  \u2200 \u03b7 \u2264 1 / 2048,\n    (\u2200 (j : Fin 8), |v j - Fresh.Cert.G000S4.sv j| \u2264 \u03b7) \u2192\n      \u2203 c\u2080,\n        Fresh.LandingRule.Alive\n            (Fresh.LandingCert.mxOf (fun i => |v (Fresh.Cert.G000S4.sg i) - v 4|) Fresh.Cert.G000S4.EXs\n              Fresh.Cert.G000S4.hEXne)\n            (Fresh.LandingCert.mnOf (fun i => |v (Fresh.Cert.G000S4.sg i) - v 4|) Fresh.Cert.G000S4.ENs\n              Fresh.Cert.G000S4.hENne)\n            c\u2080 \u2227\n          (\u2200 c < c\u2080,\n              \u00acFresh.LandingRule.Alive\n                  (Fresh.LandingCert.mxOf (fun i => |v (Fresh.Cert.G000S4.sg i) - v 4|) Fresh.Cert.G000S4.EXs\n                    Fresh.Cert.G000S4.hEXne)\n                  (Fresh.LandingCert.mnOf (fun i => |v (Fresh.Cert.G000S4.sg i) - v 4|) Fresh.Cert.G000S4.ENs\n                    Fresh.Cert.G000S4.hENne)\n                  c) \u2227\n            IsLeast {t | 0 < t \u2227 Fresh.IsolatedAt v 4 t}\n              (Fresh.LandingCert.mxOf (fun i => |v (Fresh.Cert.G000S4.sg i) - v 4|) Fresh.Cert.G000S4.EXs\n                Fresh.Cert.G000S4.hEXne c\u2080)"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "name": "Fresh.CertRR.R28993.inst_arr",
+    "type": "\u2200 (v : Fin 8 \u2192 \u211d),\n  \u2200 \u03b7 \u2264 1 / 4096,\n    (\u2200 (j : Fin 8), |v j - Fresh.CertRR.R28993.sv j| \u2264 \u03b7) \u2192\n      \u2203 c\u2080,\n        Fresh.LandingRule.Alive\n            (Fresh.LandingCert.mxOf (fun i => |v (Fresh.CertRR.R28993.sg i) - v 1|) Fresh.CertRR.R28993.EXs\n              Fresh.CertRR.R28993.hEXne)\n            (Fresh.LandingCert.mnOf (fun i => |v (Fresh.CertRR.R28993.sg i) - v 1|) Fresh.CertRR.R28993.ENs\n              Fresh.CertRR.R28993.hENne)\n            c\u2080 \u2227\n          (\u2200 c < c\u2080,\n              \u00acFresh.LandingRule.Alive\n                  (Fresh.LandingCert.mxOf (fun i => |v (Fresh.CertRR.R28993.sg i) - v 1|) Fresh.CertRR.R28993.EXs\n                    Fresh.CertRR.R28993.hEXne)\n                  (Fresh.LandingCert.mnOf (fun i => |v (Fresh.CertRR.R28993.sg i) - v 1|) Fresh.CertRR.R28993.ENs\n                    Fresh.CertRR.R28993.hENne)\n                  c) \u2227\n            IsLeast {t | 0 < t \u2227 Fresh.IsolatedAt v 1 t}\n              (Fresh.LandingCert.mxOf (fun i => |v (Fresh.CertRR.R28993.sg i) - v 1|) Fresh.CertRR.R28993.EXs\n                Fresh.CertRR.R28993.hEXne c\u2080)"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "name": "Fresh.CertRS.R29062.inst_arr",
+    "type": "\u2200 (v : Fin 8 \u2192 \u211d),\n  \u2200 \u03b7 \u2264 1 / 6720,\n    (\u2200 (j : Fin 8), |v j - Fresh.CertRS.R29062.sv j| \u2264 \u03b7) \u2192\n      \u2203 c\u2080,\n        Fresh.LandingRule.Alive\n            (Fresh.LandingCert.mxOf (fun i => |v (Fresh.CertRS.R29062.sg i) - v 6|) Fresh.CertRS.R29062.EXs\n              Fresh.CertRS.R29062.hEXne)\n            (Fresh.LandingCert.mnOf (fun i => |v (Fresh.CertRS.R29062.sg i) - v 6|) Fresh.CertRS.R29062.ENs\n              Fresh.CertRS.R29062.hENne)\n            c\u2080 \u2227\n          (\u2200 c < c\u2080,\n              \u00acFresh.LandingRule.Alive\n                  (Fresh.LandingCert.mxOf (fun i => |v (Fresh.CertRS.R29062.sg i) - v 6|) Fresh.CertRS.R29062.EXs\n                    Fresh.CertRS.R29062.hEXne)\n                  (Fresh.LandingCert.mnOf (fun i => |v (Fresh.CertRS.R29062.sg i) - v 6|) Fresh.CertRS.R29062.ENs\n                    Fresh.CertRS.R29062.hENne)\n                  c) \u2227\n            IsLeast {t | 0 < t \u2227 Fresh.IsolatedAt v 6 t}\n              (Fresh.LandingCert.mxOf (fun i => |v (Fresh.CertRS.R29062.sg i) - v 6|) Fresh.CertRS.R29062.EXs\n                Fresh.CertRS.R29062.hEXne c\u2080)"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "name": "Fresh.Cert.G124S2.inst_arr",
+    "type": "\u2200 (v : Fin 8 \u2192 \u211d),\n  \u2200 \u03b7 \u2264 1 / 7680,\n    (\u2200 (j : Fin 8), |v j - Fresh.Cert.G124S2.sv j| \u2264 \u03b7) \u2192\n      \u2203 c\u2080,\n        Fresh.LandingRule.Alive\n            (Fresh.LandingCert.mxOf (fun i => |v (Fresh.Cert.G124S2.sg i) - v 2|) Fresh.Cert.G124S2.EXs\n              Fresh.Cert.G124S2.hEXne)\n            (Fresh.LandingCert.mnOf (fun i => |v (Fresh.Cert.G124S2.sg i) - v 2|) Fresh.Cert.G124S2.ENs\n              Fresh.Cert.G124S2.hENne)\n            c\u2080 \u2227\n          (\u2200 c < c\u2080,\n              \u00acFresh.LandingRule.Alive\n                  (Fresh.LandingCert.mxOf (fun i => |v (Fresh.Cert.G124S2.sg i) - v 2|) Fresh.Cert.G124S2.EXs\n                    Fresh.Cert.G124S2.hEXne)\n                  (Fresh.LandingCert.mnOf (fun i => |v (Fresh.Cert.G124S2.sg i) - v 2|) Fresh.Cert.G124S2.ENs\n                    Fresh.Cert.G124S2.hENne)\n                  c) \u2227\n            IsLeast {t | 0 < t \u2227 Fresh.IsolatedAt v 2 t}\n              (Fresh.LandingCert.mxOf (fun i => |v (Fresh.Cert.G124S2.sg i) - v 2|) Fresh.Cert.G124S2.EXs\n                Fresh.Cert.G124S2.hEXne c\u2080)"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "name": "Fresh.CertRR.R09836.inst_arr",
+    "type": "\u2200 (v : Fin 8 \u2192 \u211d),\n  \u2200 \u03b7 \u2264 1 / 4096,\n    (\u2200 (j : Fin 8), |v j - Fresh.CertRR.R09836.sv j| \u2264 \u03b7) \u2192\n      \u2203 c\u2080,\n        Fresh.LandingRule.Alive\n            (Fresh.LandingCert.mxOf (fun i => |v (Fresh.CertRR.R09836.sg i) - v 4|) Fresh.CertRR.R09836.EXs\n              Fresh.CertRR.R09836.hEXne)\n            (Fresh.LandingCert.mnOf (fun i => |v (Fresh.CertRR.R09836.sg i) - v 4|) Fresh.CertRR.R09836.ENs\n              Fresh.CertRR.R09836.hENne)\n            c\u2080 \u2227\n          (\u2200 c < c\u2080,\n              \u00acFresh.LandingRule.Alive\n                  (Fresh.LandingCert.mxOf (fun i => |v (Fresh.CertRR.R09836.sg i) - v 4|) Fresh.CertRR.R09836.EXs\n                    Fresh.CertRR.R09836.hEXne)\n                  (Fresh.LandingCert.mnOf (fun i => |v (Fresh.CertRR.R09836.sg i) - v 4|) Fresh.CertRR.R09836.ENs\n                    Fresh.CertRR.R09836.hENne)\n                  c) \u2227\n            IsLeast {t | 0 < t \u2227 Fresh.IsolatedAt v 4 t}\n              (Fresh.LandingCert.mxOf (fun i => |v (Fresh.CertRR.R09836.sg i) - v 4|) Fresh.CertRR.R09836.EXs\n                Fresh.CertRR.R09836.hEXne c\u2080)"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "name": "Fresh.CertRS.R04438.inst_arr",
+    "type": "\u2200 (v : Fin 8 \u2192 \u211d),\n  \u2200 \u03b7 \u2264 1 / 32256,\n    (\u2200 (j : Fin 8), |v j - Fresh.CertRS.R04438.sv j| \u2264 \u03b7) \u2192\n      \u2203 c\u2080,\n        Fresh.LandingRule.Alive\n            (Fresh.LandingCert.mxOf (fun i => |v (Fresh.CertRS.R04438.sg i) - v 6|) Fresh.CertRS.R04438.EXs\n              Fresh.CertRS.R04438.hEXne)\n            (Fresh.LandingCert.mnOf (fun i => |v (Fresh.CertRS.R04438.sg i) - v 6|) Fresh.CertRS.R04438.ENs\n              Fresh.CertRS.R04438.hENne)\n            c\u2080 \u2227\n          (\u2200 c < c\u2080,\n              \u00acFresh.LandingRule.Alive\n                  (Fresh.LandingCert.mxOf (fun i => |v (Fresh.CertRS.R04438.sg i) - v 6|) Fresh.CertRS.R04438.EXs\n                    Fresh.CertRS.R04438.hEXne)\n                  (Fresh.LandingCert.mnOf (fun i => |v (Fresh.CertRS.R04438.sg i) - v 6|) Fresh.CertRS.R04438.ENs\n                    Fresh.CertRS.R04438.hENne)\n                  c) \u2227\n            IsLeast {t | 0 < t \u2227 Fresh.IsolatedAt v 6 t}\n              (Fresh.LandingCert.mxOf (fun i => |v (Fresh.CertRS.R04438.sg i) - v 6|) Fresh.CertRS.R04438.EXs\n                Fresh.CertRS.R04438.hEXne c\u2080)"
+  }
+]

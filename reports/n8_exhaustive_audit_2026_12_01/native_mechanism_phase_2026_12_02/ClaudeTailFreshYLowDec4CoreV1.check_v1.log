@@ -1,0 +1,106 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeTailFreshYLowDec4CoreV1.lean:193:40: error: linarith failed to find a contradiction
+case h
+ds : Finset ℝ
+b c f x H J K L M N : ℝ
+hb : 0 < b
+hc : 0 < c
+hf : 0 < f
+hxlower : 1 ≤ x
+hcmem : c ∈ ds
+hb19 : 19 < b
+hcb : 3 * c < b
+hxf : 15 * x < 7 * f
+hxb : 3 * x < b
+hHlo : 1 / 8 < H
+hHhi : H < 91 / 228
+hwxH : InWay x H
+hJ : J = nextOpening x H
+hwBJ : InWay b J
+hK : K = nextOpening b J
+hcK : InWay c K
+hfK : InWay f K
+hmK : IsMove ds K (nextOpening f K)
+hL : L = nextOpening f K
+hwcL : InWay c L
+hM : M = nextOpening c L
+hwbM : InWay b M
+hN : N = nextOpening b M
+hKbounds : 1 / 8 < K ∧ K < 2869 / 4332
+hJK : J < K
+hbprodJK : b * (K - J) < 1 / 4
+hxJK : x * (K - J) < 1 / 3 * (1 / 4)
+hwcL0 : InWay c (nextOpening f K)
+hret : 3 * f < c ∧ ¬InWay f (nextOpening c (nextOpening f K))
+hfc3 : 3 * f < c
+hKL : K < L
+hLM : L < M
+hMN : M < N
+hfprodKL : f * (L - K) < 1 / 4
+hcprodLM : c * (M - L) < 1 / 4
+hbprodMN : b * (N - M) < 1 / 4
+hxKL : x * (L - K) < 7 / 15 * (1 / 4)
+hxLM : x * (M - L) < 7 / 45 * (1 / 4)
+hxMN : x * (N - M) < 1 / 3 * (1 / 4)
+hcMN : c * (N - M) < 1 / 3 * (1 / 4)
+hfLM : f * (M - L) < 1 / 3 * (1 / 4)
+a✝ : 1 / 7 * b ≤ f
+⊢ False
+failed
+'_private.ClaudeTailFreshYLowDec4CoreV1.0.N8Review.ClaudeTailFreshYLowDec4CoreV1.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV1.0.N8Review.ClaudeTailFreshYLowDec4CoreV1.own_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV1.0.N8Review.ClaudeTailFreshYLowDec4CoreV1.ratio_travel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV1.0.N8Review.ClaudeTailFreshYLowDec4CoreV1.ratio_travel_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV1.0.N8Review.ClaudeTailFreshYLowDec4CoreV1.gap_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV1.0.N8Review.ClaudeTailFreshYLowDec4CoreV1.clear_after_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV1.0.N8Review.ClaudeTailFreshYLowDec4CoreV1.recapture_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV1.0.N8Review.ClaudeTailFreshYLowDec4CoreV1.threshold_reader' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV1.0.N8Review.ClaudeTailFreshYLowDec4CoreV1.one_clear_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV1.0.N8Review.ClaudeTailFreshYLowDec4CoreV1.step_or_lonely' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV1.0.N8Review.ClaudeTailFreshYLowDec4CoreV1.entry_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV1.0.N8Review.ClaudeTailFreshYLowDec4CoreV1.chain_bounds' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailFreshYLowDec4CoreV1.fresh_low_P_state' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailFreshYLowDec4CoreV1.fresh_y_recapture_thresholds' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailFreshYLowDec4CoreV1.fresh_y_wide_P' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailFreshYLowDec4CoreV1.low_b_step_retains_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeTailFreshYLowDec4CoreV1.retained_by_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.ClaudeTailFreshYLowDec4CoreV1.0.N8Review.ClaudeTailFreshYLowDec4CoreV1.low_mid_Q' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailFreshYLowDec4CoreV1.fresh_low_mid_facet' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

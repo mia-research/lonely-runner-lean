@@ -1,0 +1,52 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V6.lean:95:48: error: Application type mismatch: The argument
+  hxb
+has type
+  3 * x < b
+but is expected to have type
+  x < 1 / 3 * b
+in the application
+  (div_lt_iff₀ hb).mpr hxb
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V6.lean:206:53: error: Application type mismatch: The argument
+  hxb
+has type
+  3 * x < b
+but is expected to have type
+  x < 1 / 3 * b
+in the application
+  (div_lt_iff₀ hb).mpr hxb
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V6.lean:212:10: error: Tactic `simp` failed with a nested error:
+(deterministic) timeout at `whnf`, maximum number of heartbeats (800000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V6.lean:214:8: error: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (800000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V6.lean:217:6: error: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (800000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V6.lean:132:2: error: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (800000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailKFSelectedClearLDec4V6.lean:54:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (800000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'_private.TailKFSelectedClearLDec4V6.0.N8Review.TailKFSelectedClearLDec4V6.phase_at_next_opening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailKFSelectedClearLDec4V6.0.N8Review.TailKFSelectedClearLDec4V6.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailKFSelectedClearLDec4V6.0.N8Review.TailKFSelectedClearLDec4V6.actual_step_at_no_first_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailKFSelectedClearLDec4V6.f_selected_K_clear_c_at_L_continues' does not depend on any axioms

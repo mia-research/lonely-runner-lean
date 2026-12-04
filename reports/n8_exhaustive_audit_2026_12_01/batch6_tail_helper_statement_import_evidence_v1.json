@@ -1,0 +1,1260 @@
+{
+  "rules": [
+    13,
+    17,
+    18,
+    20,
+    22
+  ],
+  "observed_utc": "2026-12-01T09:52:16.270292+00:00",
+  "method": "Read-only Git cat-file of indexed historical sources; actual selected declarations/statements/bodies and import source identities inspected. Names are lexical source spellings, not environment-resolved dependency export.",
+  "historical_scope": "existing558historical-only blobs from21ref-tiptrees, plus exact same-tip primitive identities obtained by targeted git ls-tree; historical-only meansnot3proofroot baseline,not necessarilylost.",
+  "current_census_exact_declaration_hits": [],
+  "sources": [
+    {
+      "oid": "075ec698f6aa38dae95a7719699d9810954027c3",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/075ec698f6aa38dae95a7719699d9810954027c3.lean",
+      "sha256": "dce30a6d0efc2ba72d481396de0eb7b87b8a83afa3362652cbcc528479561538",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailTwoFast.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/TailTwoFast.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "imports": [
+        "Fresh.CascadeBlockGaps",
+        "Fresh.TailSlowWidth",
+        "Fresh.TailCellSeparation",
+        "Fresh.TailCommonLap",
+        "Fresh.TailBlockSplit",
+        "Lean"
+      ],
+      "namespace_variable_include_context": [
+        {
+          "line": 8,
+          "source": "namespace Fresh.TailStrip49"
+        },
+        {
+          "line": 10,
+          "source": "open Set"
+        }
+      ],
+      "lexical_errors": [],
+      "lexical_risk_flags": [
+        {
+          "token": "native_decide",
+          "line": 42
+        },
+        {
+          "token": "native_decide",
+          "line": 93
+        }
+      ],
+      "declarations": [
+        {
+          "name": "retained_four_slow",
+          "line": 95,
+          "statement": "theorem retained_four_slow {cap den depth : ℕ}\n    (checked : (List.range' 1 26).all (fun a =>\n      checkFirstAtDepth (paddedCappedWidthCover cap 2 den) a depth) = true)\n    (hden : 0 < den) {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (hmax : g 3 ≤ 51) (hcap : g 3 ≤ cap) :\n    ∃ L U : ℝ, InBandCell L U ∧ (1/(den : ℝ)) ≤ U-L ∧\n      ∀ j : Fin 7, j.val < 4 → ∀ R ∈ Icc L U,\n        (1/8 : ℝ) ≤ distInt (g j * (R/8))",
+          "body_excerpt": "theorem retained_four_slow {cap den depth : ℕ}\n    (checked : (List.range' 1 26).all (fun a =>\n      checkFirstAtDepth (paddedCappedWidthCover cap 2 den) a depth) = true)\n    (hden : 0 < den) {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (hmax : g 3 ≤ 51) (hcap : g 3 ≤ cap) :\n    ∃ L U : ℝ, InBandCell L U ∧ (1/(den : ℝ)) ≤ U-L ∧\n      ∀ j : Fin 7, j.val < 4 → ∀ R ∈ Icc L U,\n        (1/8 : ℝ) ≤ distInt (g j * (R/8)) := by\n  let f : Fin 7 → ℝ := ![1,1,1,g 1,g 2,g 3,g 6]\n  have orderedF : Monotone f := by\n    apply Fin.monotone_iff_le_succ.mpr\n    intro i\n    fin_cases i\n    · exact le_rfl\n    · exact le_rfl\n    · change 1 ≤ g 1\n      rw [← pin]\n      exact ordered (by decide)\n    · exact ordered (show (1 : Fin 7) ≤ 2 by decide)\n    · exact ordered (show (2 : Fin 7) ≤ 3 by decide)\n    · exact ordered (show (3 : Fin 7) ≤ 6 by decide)\n  obtain ⟨L,U,window,wide,slow⟩ :=\n    retainedCell_of_paddedCappedWidth_check (f := f) checked\n      hden rfl orderedF hmax hcap (by intro i hi; fin_cases i <;> first | rfl | (norm_num at hi))\n  refine ⟨L,U,window,wide,?_⟩\n  intro j hj R hR\n  fin_cases j\n  · simpa [f, pin] using slow 0 (by decide) R hR\n  · exact slow 3 (by decide) R hR\n  · exact slow 4 (by decide) R hR\n  · exact slow 5 (by decide) R hR\n  · norm_num at hj\n  · norm_num at hj\n  · norm_num at hj\n\n/-- Four capped slow readings retain a cell of scaled width at least `1/6`.\nThe three leading rates enter only through their joint gap bound. -/\n",
+          "private": false
+        },
+        {
+          "name": "bandClearPoint_of_threeFast_weighted",
+          "line": 146,
+          "statement": "theorem bandClearPoint_of_threeFast_weighted {g : Fin 7 → ℝ} {L U : ℝ}\n    (ordered : Monotone g) (fast : 0 < g 4)\n    (window : InBandCell L U) (width : 2/g 4 + 4/g 5 + 8/g 6 ≤ U-L)\n    (slow : ∀ j : Fin 7, j.val < 4 → ∀ R ∈ Icc L U,\n      (1/8 : ℝ) ≤ distInt (g j * (R/8))) :\n    Fresh.BandNoCarve.BandClearPoint g",
+          "body_excerpt": "theorem bandClearPoint_of_threeFast_weighted {g : Fin 7 → ℝ} {L U : ℝ}\n    (ordered : Monotone g) (fast : 0 < g 4)\n    (window : InBandCell L U) (width : 2/g 4 + 4/g 5 + 8/g 6 ≤ U-L)\n    (slow : ∀ j : Fin 7, j.val < 4 → ∀ R ∈ Icc L U,\n      (1/8 : ℝ) ≤ distInt (g j * (R/8))) :\n    Fresh.BandNoCarve.BandClearPoint g := by\n  apply bandClearPoint_of_threeFast_cell (Fresh.CascadeBlockGaps.triple_gap_weighted fast\n    (ordered (show (4 : Fin 7) ≤ 5 by decide))\n    (ordered (show (5 : Fin 7) ≤ 6 by decide))) window _ slow\n  · rw [show 8 * (1 / (4*g 4) + 2 / (4*g 5) + 4 / (4*g 6)) =\n      2/g 4 + 4/g 5 + 8/g 6 by ring]\n    exact width\n\n/-- A single cutoff suffices when all three leading readings are large. -/\n",
+          "private": false
+        }
+      ],
+      "current_identity": {
+        "module": "Fresh.TailTwoFast",
+        "oid": "075ec698f6aa38dae95a7719699d9810954027c3",
+        "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+        "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+        "path": "LonelyRunnerFresh/Fresh/TailTwoFast.lean",
+        "sha256": "dce30a6d0efc2ba72d481396de0eb7b87b8a83afa3362652cbcc528479561538",
+        "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/075ec698f6aa38dae95a7719699d9810954027c3.lean",
+        "current_source": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailTwoFast.lean",
+        "current_sha256": "d14426daef81e4a5c75d09e0b54fddb79478faaad8167cbb227eaa6ddc81a0f9",
+        "identical_to_current": false
+      },
+      "replay": "not_run_by_semantic_auditor; historical source identity is not present source replay"
+    },
+    {
+      "oid": "0d413d1266a671111df9b7198ef5df1ede4fd345",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/0d413d1266a671111df9b7198ef5df1ede4fd345.lean",
+      "sha256": "647cb5099d59b6374db4cf31a611da4d157c95e2c1845d45b3da66f95d906399",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailPrefix112Replay.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/TailPrefix112Replay.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "imports": [
+        "Fresh.TailPrefixCompute"
+      ],
+      "namespace_variable_include_context": [
+        {
+          "line": 3,
+          "source": "namespace Fresh.TailStrip49"
+        }
+      ],
+      "lexical_errors": [],
+      "lexical_risk_flags": [
+        {
+          "token": "native_decide",
+          "line": 8
+        }
+      ],
+      "declarations": [
+        {
+          "name": "prefix112Checked",
+          "line": 6,
+          "statement": "theorem prefix112Checked : checkPrefix 112 1024 42 = true",
+          "body_excerpt": "theorem prefix112Checked : checkPrefix 112 1024 42 = true := by\n  rw [← checkPrefixParallel_eq]\n  native_decide\n\n#print axioms prefix112Checked\n\nend Fresh.TailStrip49\n",
+          "private": false
+        }
+      ],
+      "current_identity": null,
+      "replay": "not_run_by_semantic_auditor; historical source identity is not present source replay"
+    },
+    {
+      "oid": "0e1c911c3f50eac1391f87f7dd4a5fd36b4f49fa",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/0e1c911c3f50eac1391f87f7dd4a5fd36b4f49fa.lean",
+      "sha256": "31b4aa0cb0a52f5313f9d05ecb2df28aea233d8add43791f40b4908c2cfacb4f",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailPrefixWidth.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/TailPrefixWidth.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "imports": [
+        "Fresh.TailSlowWidth",
+        "Fresh.TailStructuralReduction",
+        "Fresh.TailPrefixCompute"
+      ],
+      "namespace_variable_include_context": [
+        {
+          "line": 5,
+          "source": "namespace Fresh.FiniteRelations"
+        },
+        {
+          "line": 7,
+          "source": "open Set Fresh.TailStrip49"
+        }
+      ],
+      "lexical_errors": [],
+      "lexical_risk_flags": [],
+      "declarations": [
+        {
+          "name": "strict_of_interior_cell",
+          "line": 12,
+          "statement": "theorem strict_of_interior_cell {d L U : ℝ} (hd : 0 < d) (hLU : L < U)\n    (clear : ∀ R ∈ Icc L U, (1/8:ℝ) ≤ distInt (d*(R/8))) :\n    (1/8:ℝ) < distInt (d*((L+U)/2/8))",
+          "body_excerpt": "theorem strict_of_interior_cell {d L U : ℝ} (hd : 0 < d) (hLU : L < U)\n    (clear : ∀ R ∈ Icc L U, (1/8:ℝ) ≤ distInt (d*(R/8))) :\n    (1/8:ℝ) < distInt (d*((L+U)/2/8)) := by\n  let R := (L+U)/2\n  have hL : L < R := by dsimp [R]; linarith\n  have hU : R < U := by dsimp [R]; linarith\n  let z := round (d*(R/8))\n  have hc := clear R ⟨hL.le,hU.le⟩\n  change (1/8:ℝ) ≤ |d*(R/8)-(z:ℝ)| at hc\n  change (1/8:ℝ) < |d*(R/8)-(z:ℝ)|\n  by_contra! h\n  have he := le_antisymm h hc\n  have hpos : 0 < (1:ℝ)/d := by positivity\n  rcases le_total (z:ℝ) (d*(R/8)) with hz | hz\n  · rw [abs_of_nonneg (sub_nonneg.mpr hz)] at he\n    let e := min ((R-L)/2) (1/d)\n    have he0 : 0 < e := lt_min (by linarith) hpos\n    have hl : e ≤ (R-L)/2 := min_le_left _ _\n    have hu : e*d ≤ 1 := (le_div_iff₀ hd).mp (min_le_right _ _)\n    have hc' := (clear (R-e) ⟨by linarith, by linarith⟩).trans\n      (Fresh.Cascade.distInt_le _ z)\n    have hd0 := mul_pos hd he0\n    exact (not_lt_of_ge hc') (abs_lt.mpr ⟨by nlinarith, by nlinarith⟩)\n  · rw [abs_of_nonpos (sub_nonpos.mpr hz)] at he\n    let e := min ((U-R)/2) (1/d)\n    have he0 : 0 < e := lt_min (by linarith) hpos\n    have hl : e ≤ (U-R)/2 := min_le_left _ _\n    have hu : e*d ≤ 1 := (le_div_iff₀ hd).mp (min_le_right _ _)\n    have hc' := (clear (R+e) ⟨by linarith, by linarith⟩).trans\n      (Fresh.Cascade.distInt_le _ z)\n    have hd0 := mul_pos hd he0\n    exact (not_lt_of_ge hc') (abs_lt.mpr ⟨by nlinarith, by nlinarith⟩)\n\n",
+          "private": false
+        },
+        {
+          "name": "strictSixPrefix_of_retained",
+          "line": 45,
+          "statement": "private theorem strictSixPrefix_of_retained {B : ℝ}\n    (retained : ∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → g 5 ≤ B →\n      ∃ L U : ℝ, InBandCell L U ∧ L < U ∧\n        ∀ j, j ≠ 6 → ∀ R ∈ Icc L U, (1/8 : ℝ) ≤ distInt (g j * (R/8))) :\n    StrictSixPrefix B",
+          "body_excerpt": "private theorem strictSixPrefix_of_retained {B : ℝ}\n    (retained : ∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → g 5 ≤ B →\n      ∃ L U : ℝ, InBandCell L U ∧ L < U ∧\n        ∀ j, j ≠ 6 → ∀ R ∈ Icc L U, (1/8 : ℝ) ≤ distInt (g j * (R/8))) :\n    StrictSixPrefix B := by\n  classical\n  intro r low high\n  let s : Fin 5 → ℝ := r ∘ Tuple.sort r\n  have hs : Monotone s := Tuple.monotone_sort r\n  let g : Fin 7 → ℝ := ![1,s 0,s 1,s 2,s 3,s 4,B]\n  have hg : Monotone g := by\n    apply Fin.monotone_iff_le_succ.mpr\n    intro i\n    fin_cases i\n    · exact low _\n    · exact hs (by decide : (0:Fin 5) ≤ 1)\n    · exact hs (by decide : (1:Fin 5) ≤ 2)\n    · exact hs (by decide : (2:Fin 5) ≤ 3)\n    · exact hs (by decide : (3:Fin 5) ≤ 4)\n    · exact high _\n  obtain ⟨L,U,hW,hLU,hslow⟩ := retained g rfl hg (high _)\n  refine ⟨(L+U)/2/8, ?_, ?_⟩\n  · rcases hW.2.2.2 with h | h\n    · exact Or.inl ⟨by linarith [hW.1], by linarith⟩\n    · exact Or.inr ⟨by linarith, by linarith [hW.2.2.1]⟩\n  · intro i\n    let j := (Tuple.sort r).symm i\n    have hj : (j.castSucc.succ : Fin 7) ≠ 6 := by\n      intro h\n      have hv := congrArg Fin.val h\n      simp [Fin.val_succ, Fin.val_castSucc] at hv\n      omega\n    have coord (k : Fin 5) : g k.castSucc.succ = s k := by\n      fin_cases k <;> rfl\n    have he : g j.castSucc.succ = r i := by\n      have hh : s j = r i := by simp [s, j]\n      exact (coord j).trans hh\n    apply strict_of_interior_cell (zero_lt_one.trans_le (low i)) hLU\n    simpa only [he] using hslow j.castSucc.succ hj\n\n/-- The original width table gives strict clearance through 51. -/\n",
+          "private": true
+        },
+        {
+          "name": "prefixRoot_mem",
+          "line": 93,
+          "statement": "private theorem prefixRoot_mem {cap : ℕ} {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (bound : g 5 ≤ cap) :\n    ∃ a b c d e : ℕ, 1 ≤ a ∧ a ≤ b ∧ b ≤ c ∧ c ≤ d ∧ d ≤ e ∧\n      e ≤ (cap+1)/2 ∧ inBox (prefixRoot cap a b c d e) g",
+          "body_excerpt": "private theorem prefixRoot_mem {cap : ℕ} {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (bound : g 5 ≤ cap) :\n    ∃ a b c d e : ℕ, 1 ≤ a ∧ a ≤ b ∧ b ≤ c ∧ c ≤ d ∧ d ≤ e ∧\n      e ≤ (cap+1)/2 ∧ inBox (prefixRoot cap a b c d e) g := by\n  let k (i : Fin 5) : ℕ := ⌊(g (coordinate i) + 1)/2⌋₊\n  have low (i : Fin 5) : 1 ≤ g (coordinate i) := by\n    rw [← pin]\n    exact ordered (by omega)\n  have high (i : Fin 5) : g (coordinate i) ≤ cap :=\n    (ordered (by decide +revert : coordinate i ≤ 5)).trans bound\n  have mono : Monotone k := by\n    intro i j hij\n    apply Nat.floor_mono\n    have h := ordered (show coordinate i ≤ coordinate j from Nat.add_le_add_right hij 1)\n    linarith\n  have hk (i : Fin 5) : 1 ≤ k i := by\n    apply (Nat.le_floor_iff' (by decide : (1 : ℕ) ≠ 0)).mpr\n    norm_num\n    linarith [low i]\n  have capK (i : Fin 5) : k i ≤ (cap+1)/2 := by\n    have h := Nat.floor_le (show 0 ≤ (g (coordinate i)+1)/2 by linarith [low i])\n    change (k i : ℝ) ≤ (g (coordinate i)+1)/2 at h\n    have h' : (2 * k i : ℕ) ≤ cap+1 := by\n      exact_mod_cast (show (2 : ℝ) * k i ≤ (cap : ℝ)+1 by linarith [high i])\n    omega\n  refine ⟨k 0,k 1,k 2,k 3,k 4,hk 0,mono (by decide),mono (by decide),\n    mono (by decide),mono (by decide),capK 4,?_⟩\n  intro i\n  have faces :\n      (((prefixRoot cap (k 0) (k 1) (k 2) (k 3) (k 4)).lo i : ℕ) : ℝ) =\n        (((2*k i-1 : ℕ) * scale : ℕ) : ℝ) ∧\n      (((prefixRoot cap (k 0) (k 1) (k 2) (k 3) (k 4)).hi i : ℕ) : ℝ) =\n        ((min cap (2*k i+1) * scale : ℕ) : ℝ) := by fin_cases i <;> exact ⟨rfl,rfl⟩\n  have hfloor := Nat.floor_le (show 0 ≤ (g (coordinate i)+1)/2 by linarith [low i])\n  have hceil := Nat.lt_floor_add_one ((g (coordinate i)+1)/2)\n  change (k i : ℝ) ≤ (g (coordinate i)+1)/2 at hfloor\n  change (g (coordinate i)+1)/2 < (k i : ℝ)+1 at hceil\n  rw [faces.1, faces.2]\n  push_cast [Nat.cast_sub (show 1 ≤ 2*k i by have := hk i; omega)]\n  have scaleNonneg : (0 : ℝ) ≤ scale := by positivity\n  have hlo : (2 : ℝ)*k i-1 ≤ g (coordinate i) := by linarith\n  have hhi : g (coordinate i) ≤ min (cap : ℝ) (2*k i+1) :=\n    le_min (high i) (by linarith)\n  exact ⟨by simpa [mul_comm] using mul_le_mul_of_nonneg_right hlo scaleNonneg,\n    by simpa [mul_comm] using mul_le_mul_of_nonneg_right hhi scaleNonneg⟩\n\n/-- Soundness of the sorted prefix replay, before choosing a point in the cell. -/\n",
+          "private": true
+        },
+        {
+          "name": "retainedCell_of_prefix_check",
+          "line": 140,
+          "statement": "theorem retainedCell_of_prefix_check {cap den depth : ℕ}\n    (hden : 0 < den) (checked : checkPrefix cap den depth = true)\n    {g : Fin 7 → ℝ} (pin : g 0 = 1) (ordered : Monotone g) (bound : g 5 ≤ cap) :\n    ∃ L U : ℝ, InBandCell L U ∧ 1/(den : ℝ) ≤ U-L ∧\n      ∀ j, j ≠ 6 → ∀ R ∈ Icc L U, (1/8 : ℝ) ≤ distInt (g j * (R/8))",
+          "body_excerpt": "theorem retainedCell_of_prefix_check {cap den depth : ℕ}\n    (hden : 0 < den) (checked : checkPrefix cap den depth = true)\n    {g : Fin 7 → ℝ} (pin : g 0 = 1) (ordered : Monotone g) (bound : g 5 ≤ cap) :\n    ∃ L U : ℝ, InBandCell L U ∧ 1/(den : ℝ) ≤ U-L ∧\n      ∀ j, j ≠ 6 → ∀ R ∈ Icc L U, (1/8 : ℝ) ≤ distInt (g j * (R/8)) := by\n  obtain ⟨a,b,c,d,e,ha,hab,hbc,hcd,hde,he,hbox⟩ := prefixRoot_mem pin ordered bound\n  have inRange {x y z : ℕ} (h₁ : x ≤ y) (h₂ : y ≤ z) :\n      y ∈ List.range' x (z+1-x) := List.mem_range'_1.mpr ⟨h₁, by omega⟩\n  have group := List.all_eq_true.mp checked e\n    (List.mem_range'_1.mpr ⟨by omega, by omega⟩)\n  simp only [checkPrefixGroup, List.all_eq_true] at group\n  have rootChecked := group a (List.mem_range'_1.mpr ⟨ha, by omega⟩)\n    b (inRange hab (hbc.trans (hcd.trans hde))) c (inRange hbc (hcd.trans hde))\n    d (inRange hcd hde)\n  exact coverWith_sound (fun _ cert mem => retainedCell_of_widthCover hden pin cert mem)\n    depth _ rootChecked hbox\n\n/-- Soundness of the four-dimensional replay for the five slow readings. -/\n",
+          "private": false
+        },
+        {
+          "name": "retainedCell_of_fivePrefix_check",
+          "line": 158,
+          "statement": "theorem retainedCell_of_fivePrefix_check {cap den depth : ℕ}\n    (hden : 0 < den) (checked : checkFivePrefix cap den depth = true)\n    {g : Fin 7 → ℝ} (pin : g 0 = 1) (ordered : Monotone g) (bound : g 4 ≤ cap) :\n    ∃ L U : ℝ, InBandCell L U ∧ 1/(den : ℝ) ≤ U-L ∧\n      ∀ j : Fin 7, j.val < 5 → ∀ R ∈ Icc L U,\n        (1/8 : ℝ) ≤ distInt (g j * (R/8))",
+          "body_excerpt": "theorem retainedCell_of_fivePrefix_check {cap den depth : ℕ}\n    (hden : 0 < den) (checked : checkFivePrefix cap den depth = true)\n    {g : Fin 7 → ℝ} (pin : g 0 = 1) (ordered : Monotone g) (bound : g 4 ≤ cap) :\n    ∃ L U : ℝ, InBandCell L U ∧ 1/(den : ℝ) ≤ U-L ∧\n      ∀ j : Fin 7, j.val < 5 → ∀ R ∈ Icc L U,\n        (1/8 : ℝ) ≤ distInt (g j * (R/8)) := by\n  let f : Fin 7 → ℝ := ![1,1,g 1,g 2,g 3,g 4,g 6]\n  have hf : Monotone f := by\n    apply Fin.monotone_iff_le_succ.mpr\n    intro i\n    fin_cases i\n    · exact le_rfl\n    · change 1 ≤ g 1\n      rw [← pin]\n      exact ordered (by decide)\n    · exact ordered (show (1 : Fin 7) ≤ 2 by decide)\n    · exact ordered (show (2 : Fin 7) ≤ 3 by decide)\n    · exact ordered (show (3 : Fin 7) ≤ 4 by decide)\n    · exact ordered (show (4 : Fin 7) ≤ 6 by decide)\n  obtain ⟨a,b,c,d,e,ha,hab,hbc,hcd,hde,he,hbox⟩ :=\n    prefixRoot_mem (g := f) rfl hf bound\n  have inRange {x y z : ℕ} (h₁ : x ≤ y) (h₂ : y ≤ z) :\n      y ∈ List.range' x (z+1-x) := List.mem_range'_1.mpr ⟨h₁, by omega⟩\n  have hroot : inBox (fivePrefixRoot cap b c d e) f := by\n    intro i\n    by_cases hi : i = 0\n    · subst i\n      change (↑((2*1-1)*scale : ℕ) : ℝ) ≤ (scale : ℝ)*1 ∧\n        (scale : ℝ)*1 ≤ (scale : ℝ)\n      simp\n    · have hv : i.val ≠ 0 := fun h => hi (Fin.ext h)\n      have hlt := i.isLt\n      have alternatives : i.val = 1 ∨ i.val = 2 ∨ i.val = 3 ∨ i.val = 4 := by omega\n      rcases alternatives with h | h | h | h <;>\n        simpa [inBox, fivePrefixRoot, prefixRoot, hi, h] using hbox i\n  have group : checkFivePrefixGroup cap den depth e = true := by\n    unfold checkFivePrefix at checked\n    rw [List.all_map] at checked\n    exact List.all_eq_true.mp checked e\n      (List.mem_reverse.mpr (List.mem_range'_1.mpr ⟨by omega, by omega⟩))\n  simp only [checkFivePrefixGroup, List.all_eq_true] at group\n  have rootChecked := group b (inRange (ha.trans hab) (hbc.trans (hcd.trans hde)))\n    c (inRange hbc (hcd.trans hde)) d (inRange hcd hde)\n  obtain ⟨L,U,hW,width,slow⟩ :=\n    coverWith_sound (fun _ cert mem => retainedCell_of_widthCover hden (g := f) rfl cert mem)\n      depth _ rootChecked hroot\n  refine ⟨L,U,hW,width,fun j hj R hR => ?_⟩\n  fin_cases j\n  · simpa [f, pin] using slow 0 (by decide) R hR\n  · exact slow 2 (by decide) R hR\n  · exact slow 3 (by decide) R hR\n  · exact slow 4 (by decide) R hR\n  · exact slow 5 (by decide) R hR\n  · norm_num at hj\n  · norm_num at hj\n\n/-- A width replay on sorted prefix boxes certifies strict clearance over\nthe entire real prefix domain, including repeated readings and face boundaries. -/\n",
+          "private": false
+        },
+        {
+          "name": "strictSixPrefix_of_checked",
+          "line": 216,
+          "statement": "theorem strictSixPrefix_of_checked {cap den depth : ℕ}\n    (hden : 0 < den) (checked : checkPrefix cap den depth = true) :\n    StrictSixPrefix cap",
+          "body_excerpt": "theorem strictSixPrefix_of_checked {cap den depth : ℕ}\n    (hden : 0 < den) (checked : checkPrefix cap den depth = true) :\n    StrictSixPrefix cap := by\n  apply strictSixPrefix_of_retained\n  intro g pin ordered bound\n  obtain ⟨L,U,hW,width,slow⟩ := retainedCell_of_prefix_check hden checked pin ordered bound\n  have hp : (0 : ℝ) < den := by exact_mod_cast hden\n  exact ⟨L,U,hW,by linarith [show (0 : ℝ) < 1/den by positivity],slow⟩\n\n#print axioms strictSixPrefix51\n#print axioms strictSixPrefix_of_checked\n\nend Fresh.FiniteRelations\n",
+          "private": false
+        }
+      ],
+      "current_identity": null,
+      "replay": "not_run_by_semantic_auditor; historical source identity is not present source replay"
+    },
+    {
+      "oid": "25b591e7e1b932fad17698162464b4441a4b4bf8",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/25b591e7e1b932fad17698162464b4441a4b4bf8.lean",
+      "sha256": "5d3545f57317ec5fda116a8b99fa33c32997651fac430bb4364b62d8152b3e81",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailPrefix112.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/TailPrefix112.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "imports": [
+        "Fresh.TailPrefixWidth",
+        "Fresh.TailPrefix112Replay",
+        "Fresh.TailTwoFast",
+        "Fresh.TailFivePrefix96Replay",
+        "Fresh.TailFourPrefix47Replay"
+      ],
+      "namespace_variable_include_context": [
+        {
+          "line": 7,
+          "source": "namespace Fresh.TailStrip49"
+        },
+        {
+          "line": 9,
+          "source": "open Set Fresh.CascadeBlockGaps"
+        },
+        {
+          "line": 43,
+          "source": "namespace Fresh.FiniteRelations"
+        }
+      ],
+      "lexical_errors": [],
+      "lexical_risk_flags": [],
+      "declarations": [
+        {
+          "name": "strictSixPrefix112",
+          "line": 47,
+          "statement": "theorem strictSixPrefix112 : StrictSixPrefix 112",
+          "body_excerpt": "theorem strictSixPrefix112 : StrictSixPrefix 112 :=\n  strictSixPrefix_of_checked (by decide) Fresh.TailStrip49.prefix112Checked\n\n/-- The same width certificate absorbs an arbitrary last reading of at\nleast 2048 over the entire cap-112 slow domain. -/\n",
+          "private": false
+        },
+        {
+          "name": "bandClearPoint_of_slow_cap112",
+          "line": 52,
+          "statement": "theorem bandClearPoint_of_slow_cap112 {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (slow : g 5 ≤ 112) (fast : 2048 ≤ g 6) :\n    Fresh.BandNoCarve.BandClearPoint g",
+          "body_excerpt": "theorem bandClearPoint_of_slow_cap112 {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (slow : g 5 ≤ 112) (fast : 2048 ≤ g 6) :\n    Fresh.BandNoCarve.BandClearPoint g := by\n  obtain ⟨L,U,hW,width,hslow⟩ := retainedCell_of_prefix_check (by decide)\n    Fresh.TailStrip49.prefix112Checked pin ordered slow\n  exact Fresh.TailStrip49.clear_of_retained_width (den := 1024)\n    (by decide) hW width hslow (by norm_num; exact fast)\n\n/-- Above 2048, a failure in both windows must have its sixth reading above 112. -/\n",
+          "private": false
+        },
+        {
+          "name": "slow_above112_of_failure",
+          "line": 61,
+          "statement": "theorem slow_above112_of_failure {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (fast : 2048 ≤ g 6)\n    (failure : ¬ Fresh.BandNoCarve.BandClearPoint g) : 112 < g 5",
+          "body_excerpt": "theorem slow_above112_of_failure {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (fast : 2048 ≤ g 6)\n    (failure : ¬ Fresh.BandNoCarve.BandClearPoint g) : 112 < g 5 :=\n  lt_of_not_ge fun slow => failure (bandClearPoint_of_slow_cap112 pin ordered slow fast)\n\n/-- Above 2048 the cap-112 one-fast certificate and the cap-96\ntwo-fast certificate leave only prefixes above both bounds. -/\n",
+          "private": false
+        },
+        {
+          "name": "large_prefix_of_failure_above2048",
+          "line": 68,
+          "statement": "theorem large_prefix_of_failure_above2048 {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (fast : 2048 ≤ g 6)\n    (failure : ¬ Fresh.BandNoCarve.BandClearPoint g) :\n    96 < g 4 ∧ 112 < g 5",
+          "body_excerpt": "theorem large_prefix_of_failure_above2048 {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (fast : 2048 ≤ g 6)\n    (failure : ¬ Fresh.BandNoCarve.BandClearPoint g) :\n    96 < g 4 ∧ 112 < g 5 := by\n  have slow := slow_above112_of_failure pin ordered fast failure\n  refine ⟨lt_of_not_ge (fun cap => failure ?_), slow⟩\n  obtain ⟨L,U,window,width,retained⟩ := retainedCell_of_fivePrefix_check\n    (by decide) Fresh.TailStrip49.fivePrefix96Checked pin ordered cap\n  apply Fresh.TailStrip49.bandClearPoint_of_twoFast_delay ordered\n    (by linarith : 0 < g 5) window _ retained\n  have hw : (1/50 : ℝ) ≤ U-L := by simpa using width\n  have h₅ : 2 / g 5 ≤ (2 / 112 : ℝ) :=\n    (div_le_iff₀ (by linarith : 0 < g 5)).mpr (by nlinarith only [slow])\n  have h₆ : 4 / g 6 ≤ (4 / 2048 : ℝ) :=\n    (div_le_iff₀ (by linarith : 0 < g 6)).mpr (by nlinarith only [fast])\n  norm_num at hw ⊢\n  linarith\n\n/-- Apply the three-fast delay after the one- and two-fast exclusions.\nA fourth reading capped at 47 also leaves no unbounded last reading. -/\n",
+          "private": false
+        },
+        {
+          "name": "four_slow_above47_of_failure",
+          "line": 88,
+          "statement": "theorem four_slow_above47_of_failure {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (fast : 2048 ≤ g 6)\n    (failure : ¬ Fresh.BandNoCarve.BandClearPoint g) : 47 < g 3",
+          "body_excerpt": "theorem four_slow_above47_of_failure {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (fast : 2048 ≤ g 6)\n    (failure : ¬ Fresh.BandNoCarve.BandClearPoint g) : 47 < g 3 := by\n  obtain ⟨h₄, h₅⟩ := large_prefix_of_failure_above2048 pin ordered fast failure\n  refine lt_of_not_ge (fun cap => failure ?_)\n  obtain ⟨L,U,window,width,slow⟩ := Fresh.TailStrip49.retained_four_slow\n    Fresh.TailStrip49.fourPrefix47Checked (by decide) pin ordered (cap.trans (by norm_num)) cap\n  apply Fresh.TailStrip49.bandClearPoint_of_threeFast_weighted ordered\n    (by linarith : 0 < g 4) window _ slow\n  have w : (1/16 : ℝ) ≤ U-L := by simpa using width\n  have d₄ : 2/g 4 ≤ (2/96 : ℝ) :=\n    (div_le_iff₀ (by linarith : 0 < g 4)).mpr (by nlinarith only [h₄])\n  have d₅ : 4/g 5 ≤ (4/112 : ℝ) :=\n    (div_le_iff₀ (by linarith : 0 < g 5)).mpr (by nlinarith only [h₅])\n  have d₆ : 8/g 6 ≤ (8/2048 : ℝ) :=\n    (div_le_iff₀ (by linarith : 0 < g 6)).mpr (by nlinarith only [fast])\n  norm_num at w ⊢\n  linarith\n\n#print axioms four_slow_above47_of_failure\n#print axioms large_prefix_of_failure_above2048\n\n#print axioms strictSixPrefix112\n#print axioms slow_above112_of_failure\n\nend Fresh.FiniteRelations\n",
+          "private": false
+        }
+      ],
+      "current_identity": null,
+      "replay": "not_run_by_semantic_auditor; historical source identity is not present source replay"
+    },
+    {
+      "oid": "2e804f9b6e963431dd283218af426afc5f50f60e",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/2e804f9b6e963431dd283218af426afc5f50f60e.lean",
+      "sha256": "a1ab575bddf665b127d90d511e21882169ff78dc46edc064a55c766f7e2a03df",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailPrefixCompute.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/TailPrefixCompute.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "imports": [
+        "Fresh.TailStrip49Compute"
+      ],
+      "namespace_variable_include_context": [
+        {
+          "line": 3,
+          "source": "namespace Fresh.TailStrip49"
+        },
+        {
+          "line": 37,
+          "source": "namespace Fresh.TailStrip49"
+        }
+      ],
+      "lexical_errors": [],
+      "lexical_risk_flags": [],
+      "declarations": [
+        {
+          "name": "prefixRoot",
+          "line": 7,
+          "statement": "def prefixRoot (cap a b c d e : Nat) : Box",
+          "body_excerpt": "def prefixRoot (cap a b c d e : Nat) : Box :=\n  let centers (i : Fin 5) := match i.val with\n    | 0 => a\n    | 1 => b\n    | 2 => c\n    | 3 => d\n    | _ => e\n  ⟨fun i => (2 * centers i - 1) * scale,\n   fun i => min cap (2 * centers i + 1) * scale⟩\n\n",
+          "private": false
+        },
+        {
+          "name": "checkPrefixGroup",
+          "line": 17,
+          "statement": "def checkPrefixGroup (cap den depth e : Nat) : Bool",
+          "body_excerpt": "def checkPrefixGroup (cap den depth e : Nat) : Bool :=\n  (List.range' 1 e).all fun a =>\n  (List.range' a (e+1-a)).all fun b =>\n  (List.range' b (e+1-b)).all fun c =>\n  (List.range' c (e+1-c)).all fun d =>\n    coverWith (widthCover den) (prefixRoot cap a b c d e) depth\n\n",
+          "private": false
+        },
+        {
+          "name": "checkPrefix",
+          "line": 24,
+          "statement": "def checkPrefix (cap den depth : Nat) : Bool",
+          "body_excerpt": "def checkPrefix (cap den depth : Nat) : Bool :=\n  (List.range' 1 ((cap+1)/2)).all (checkPrefixGroup cap den depth)\n\n",
+          "private": false
+        },
+        {
+          "name": "checkPrefixParallel",
+          "line": 27,
+          "statement": "def checkPrefixParallel (cap den depth : Nat) : Bool",
+          "body_excerpt": "def checkPrefixParallel (cap den depth : Nat) : Bool :=\n  (((List.range' 1 ((cap+1)/2)).reverse).map\n    (fun e => Task.spawn fun _ => checkPrefixGroup cap den depth e)).all Task.get\n\n",
+          "private": false
+        },
+        {
+          "name": "checkPrefixParallel_eq",
+          "line": 31,
+          "statement": "theorem checkPrefixParallel_eq (cap den depth : Nat) :\n    checkPrefixParallel cap den depth = checkPrefix cap den depth",
+          "body_excerpt": "theorem checkPrefixParallel_eq (cap den depth : Nat) :\n    checkPrefixParallel cap den depth = checkPrefix cap den depth := by\n  simp [checkPrefixParallel, checkPrefix, List.all_map, Function.comp_def, Task.spawn]\n\nend Fresh.TailStrip49\n\nnamespace Fresh.TailStrip49\n\n/-- A five-reading prefix uses the same cells, with a second copy of the\npinned reading in the first unpinned slot. Its root count is four-dimensional. -/\n",
+          "private": false
+        },
+        {
+          "name": "fivePrefixRoot",
+          "line": 41,
+          "statement": "def fivePrefixRoot (cap b c d e : Nat) : Box",
+          "body_excerpt": "def fivePrefixRoot (cap b c d e : Nat) : Box :=\n  let box := prefixRoot cap 1 b c d e\n  ⟨box.lo, fun i => if i = 0 then scale else box.hi i⟩\n\n",
+          "private": false
+        },
+        {
+          "name": "checkFivePrefixGroup",
+          "line": 45,
+          "statement": "def checkFivePrefixGroup (cap den depth e : Nat) : Bool",
+          "body_excerpt": "def checkFivePrefixGroup (cap den depth e : Nat) : Bool :=\n  (List.range' 1 e).all fun b =>\n    (List.range' b (e+1-b)).all fun c =>\n      (List.range' c (e+1-c)).all fun d =>\n        coverWith (widthCover den) (fivePrefixRoot cap b c d e) depth\n\n",
+          "private": false
+        },
+        {
+          "name": "checkFivePrefix",
+          "line": 51,
+          "statement": "def checkFivePrefix (cap den depth : Nat) : Bool",
+          "body_excerpt": "def checkFivePrefix (cap den depth : Nat) : Bool :=\n  (((List.range' 1 ((cap+1)/2)).reverse).map\n    (fun e => Task.spawn fun _ => checkFivePrefixGroup cap den depth e)).all Task.get\n\nend Fresh.TailStrip49\n",
+          "private": false
+        }
+      ],
+      "current_identity": null,
+      "replay": "not_run_by_semantic_auditor; historical source identity is not present source replay"
+    },
+    {
+      "oid": "2f359523d083c19c4f20264df8295347a2285f2c",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/2f359523d083c19c4f20264df8295347a2285f2c.lean",
+      "sha256": "3742f93b86bf3a59adf539198fe35e890c6306c336e658fcfe55a3e8d4b8d5e8",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailFivePrefix108Replay.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/TailFivePrefix108Replay.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "imports": [
+        "Fresh.TailPrefixCompute"
+      ],
+      "namespace_variable_include_context": [
+        {
+          "line": 3,
+          "source": "namespace Fresh.TailStrip49"
+        }
+      ],
+      "lexical_errors": [],
+      "lexical_risk_flags": [
+        {
+          "token": "native_decide",
+          "line": 7
+        }
+      ],
+      "declarations": [
+        {
+          "name": "fivePrefix108Checked",
+          "line": 6,
+          "statement": "theorem fivePrefix108Checked : checkFivePrefix 108 55 36 = true",
+          "body_excerpt": "theorem fivePrefix108Checked : checkFivePrefix 108 55 36 = true := by\n  native_decide\n\n#print axioms fivePrefix108Checked\n\nend Fresh.TailStrip49\n",
+          "private": false
+        }
+      ],
+      "current_identity": null,
+      "replay": "not_run_by_semantic_auditor; historical source identity is not present source replay"
+    },
+    {
+      "oid": "2f49c7ce58ad3b9fc96c2249d20c9b61cb70dcb6",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/2f49c7ce58ad3b9fc96c2249d20c9b61cb70dcb6.lean",
+      "sha256": "d7d66c0ea96ad9ab6f7350fe1e1cf219723aaa1c94f481b3e6517b83260e85d4",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailCap51Dispatch.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/TailCap51Dispatch.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "imports": [
+        "Fresh.TailTwoFast",
+        "Fresh.TailStructuralReduction"
+      ],
+      "namespace_variable_include_context": [
+        {
+          "line": 4,
+          "source": "namespace Fresh.TailStrip49"
+        },
+        {
+          "line": 6,
+          "source": "open Set Fresh.CascadeBlockGaps"
+        },
+        {
+          "line": 117,
+          "source": "namespace Fresh.FiniteRelations"
+        }
+      ],
+      "lexical_errors": [],
+      "lexical_risk_flags": [
+        {
+          "token": "native_decide",
+          "line": 11
+        },
+        {
+          "token": "native_decide",
+          "line": 63
+        }
+      ],
+      "declarations": [
+        {
+          "name": "twoFastCap26WidthCheck",
+          "line": 9,
+          "statement": "theorem twoFastCap26WidthCheck :\n    (List.range' 1 26).all (fun a => checkFirstAtDepth (paddedCappedWidthCover 26 1 14) a 48) = true",
+          "body_excerpt": "theorem twoFastCap26WidthCheck :\n    (List.range' 1 26).all (fun a => checkFirstAtDepth (paddedCappedWidthCover 26 1 14) a 48) = true := by\n  native_decide\n\n",
+          "private": false
+        },
+        {
+          "name": "bandClearPoint_of_twoFast_width_check",
+          "line": 13,
+          "statement": "private theorem bandClearPoint_of_twoFast_width_check {cap den depth : ℕ}\n    (checked : (List.range' 1 26).all (fun a =>\n      checkFirstAtDepth (paddedCappedWidthCover cap 1 den) a depth) = true)\n    (hden : 0 < den) {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (hcap : g 4 ≤ cap)\n    (hmax : g 4 ≤ 51) (ha : 0 < g 5) (hb : 0 < g 6)\n    (fits : 2/g 5 + 4/g 6 ≤ 1/(den:ℝ)) :\n    Fresh.BandNoCarve.BandClearPoint g",
+          "body_excerpt": "private theorem bandClearPoint_of_twoFast_width_check {cap den depth : ℕ}\n    (checked : (List.range' 1 26).all (fun a =>\n      checkFirstAtDepth (paddedCappedWidthCover cap 1 den) a depth) = true)\n    (hden : 0 < den) {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (hcap : g 4 ≤ cap)\n    (hmax : g 4 ≤ 51) (ha : 0 < g 5) (hb : 0 < g 6)\n    (fits : 2/g 5 + 4/g 6 ≤ 1/(den:ℝ)) :\n    Fresh.BandNoCarve.BandClearPoint g := by\n  obtain ⟨L,U,window,width,slow⟩ :=\n    retainedCell_of_twoFast_capped_check checked hden pin ordered hmax hcap\n  have short : 1 / (4 * g 6) ≤ 3 / (4 * g 5) := by\n    have h := one_div_le_one_div_of_le (by positivity : 0 < 4 * g 5)\n      (mul_le_mul_of_nonneg_left (ordered (by decide : (5 : Fin 7) ≤ 6)) (by norm_num : (0:ℝ) ≤ 4))\n    apply h.trans\n    rw [show 3 / (4 * g 5) = 3 * (1 / (4 * g 5)) by ring]\n    have hp : 0 ≤ 1 / (4 * g 5) := by positivity\n    linarith\n  obtain ⟨t,htL,htU,clear⟩ := insert_gap ha short (single_gap hb) (L/8)\n  have hscale : 8 * (2 * (1/(4*g 6)) + 1/(4*g 5)) = 4/g 6 + 2/g 5 := by ring\n  have htL' : L ≤ 8*t := by linarith\n  have htU' : 8*t ≤ U := by linarith\n  refine ⟨8*t, window.1.trans htL', htU'.trans window.2.2.1,\n    window.2.2.2.imp (htU'.trans ·) (·.trans htL'), fun j => ?_⟩\n  have htime : 8*t/8 = t := by ring\n  by_cases hj : j.val < 5\n  · exact slow j hj (8*t) ⟨htL',htU'⟩\n  have htop : j = 5 ∨ j = 6 := by\n    have hval : j.val = 5 ∨ j.val = 6 := by omega\n    simpa only [Fin.ext_iff] using hval\n  rcases htop with rfl | rfl <;> rw [htime] <;> exact clear _ (by simp)\n\n/-- A fifth reading capped at 26 suffices for the effective cutoff 128. -/\n",
+          "private": true
+        },
+        {
+          "name": "bandClearPoint_of_twoFast_cap26",
+          "line": 45,
+          "statement": "theorem bandClearPoint_of_twoFast_cap26 {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (cap : g 4 ≤ 26)\n    (h₅ : 51 ≤ g 5) (h₆ : 128 ≤ g 6) :\n    Fresh.BandNoCarve.BandClearPoint g",
+          "body_excerpt": "theorem bandClearPoint_of_twoFast_cap26 {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (cap : g 4 ≤ 26)\n    (h₅ : 51 ≤ g 5) (h₆ : 128 ≤ g 6) :\n    Fresh.BandNoCarve.BandClearPoint g := by\n  have ha : 0 < g 5 := by linarith\n  have hb : 0 < g 6 := by linarith\n  apply bandClearPoint_of_twoFast_width_check twoFastCap26WidthCheck (by decide)\n    pin ordered cap (by linarith) ha hb\n  have h₅' : 2 / g 5 ≤ (2/51 : ℝ) :=\n    (div_le_iff₀ ha).mpr (by nlinarith only [h₅])\n  have h₆' : 4 / g 6 ≤ (4/128 : ℝ) :=\n    (div_le_iff₀ hb).mpr (by nlinarith only [h₆])\n  norm_num\n  linarith\n\nset_option maxHeartbeats 0 in\n",
+          "private": false
+        },
+        {
+          "name": "twoFastCap47WidthCheck",
+          "line": 61,
+          "statement": "theorem twoFastCap47WidthCheck :\n    (List.range' 1 26).all (fun a => checkFirstAtDepth (paddedCappedWidthCover 47 1 25) a 64) = true",
+          "body_excerpt": "theorem twoFastCap47WidthCheck :\n    (List.range' 1 26).all (fun a => checkFirstAtDepth (paddedCappedWidthCover 47 1 25) a 64) = true := by\n  native_decide\n\n/-- For the wider prefix, the two leading rates enter only through the\njoint delay they need inside the retained cell. -/\n",
+          "private": false
+        },
+        {
+          "name": "bandClearPoint_of_twoFast_cap47",
+          "line": 67,
+          "statement": "theorem bandClearPoint_of_twoFast_cap47 {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (cap : g 4 ≤ 47)\n    (fits : 2/g 5 + 4/g 6 ≤ 1/25) : Fresh.BandNoCarve.BandClearPoint g",
+          "body_excerpt": "theorem bandClearPoint_of_twoFast_cap47 {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (cap : g 4 ≤ 47)\n    (fits : 2/g 5 + 4/g 6 ≤ 1/25) : Fresh.BandNoCarve.BandClearPoint g := by\n  have h₅ := ordered (by decide : (0 : Fin 7) ≤ 5)\n  have h₆ := ordered (by decide : (0 : Fin 7) ≤ 6)\n  rw [pin] at h₅ h₆\n  exact bandClearPoint_of_twoFast_width_check twoFastCap47WidthCheck (by decide)\n    pin ordered cap (by linarith) (by linarith) (by linarith) fits\n\n/-- A wider prefix domain gives a second explicit tail cutoff. -/\n",
+          "private": false
+        },
+        {
+          "name": "large_prefix_of_failure",
+          "line": 101,
+          "statement": "theorem large_prefix_of_failure {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (fast : 128 ≤ g 6)\n    (failure : ¬ Fresh.BandNoCarve.BandClearPoint g) :\n    26 < g 4 ∧ 51 < g 5",
+          "body_excerpt": "theorem large_prefix_of_failure {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (fast : 128 ≤ g 6)\n    (failure : ¬ Fresh.BandNoCarve.BandClearPoint g) :\n    26 < g 4 ∧ 51 < g 5 := by\n  have h₅ : 51 < g 5 := by\n    by_contra! hcap\n    exact failure (bandClearPoint_of_slow_cap51 pin ordered hcap fast)\n  refine ⟨?_,h₅⟩\n  by_contra! hcap\n  exact failure (bandClearPoint_of_twoFast_cap26 pin ordered hcap h₅.le fast)\n\n#print axioms bandClearPoint_of_twoFast_cap26\n#print axioms large_prefix_of_failure\n\nend Fresh.TailStrip49\n\nnamespace Fresh.FiniteRelations\n\n/-- The cap of 26 on the fifth reading suffices to finish both append\nsteps. The line and plane alternatives pass through unchanged. -/\n",
+          "private": false
+        },
+        {
+          "name": "complete_tail_dispatch_cap26",
+          "line": 121,
+          "statement": "theorem complete_tail_dispatch_cap26\n    {line : (Fin 5 → ℝ) → Prop} {six : (Fin 6 → ℝ) → Prop}\n    (dispatch : TailDispatch line six 26 0) :\n    TailDispatch line six 128 2",
+          "body_excerpt": "theorem complete_tail_dispatch_cap26\n    {line : (Fin 5 → ℝ) → Prop} {six : (Fin 6 → ℝ) → Prop}\n    (dispatch : TailDispatch line six 26 0) :\n    TailDispatch line six 128 2 := by\n  intro a b c v ha hab hbc hv ordered\n  rcases dispatch a b c v ha hab hbc hv ordered with clear | lineType | planeType | capped\n  · exact Or.inl clear\n  · exact Or.inr (Or.inl lineType)\n  · exact Or.inr (Or.inr (Or.inl planeType))\n  by_cases fast : 128 ≤ v 2\n  · let g : Fin 7 → ℝ := ![1,a,b,c,v 0,v 1,v 2]\n    have hg : Monotone g := by\n      apply Fin.monotone_iff_le_succ.mpr\n      intro i\n      fin_cases i\n      · exact ha\n      · exact hab\n      · exact hbc\n      · exact hv 0\n      · exact ordered (by decide : (0 : Fin 3) ≤ 1)\n      · exact ordered (by decide : (1 : Fin 3) ≤ 2)\n    have clear : Fresh.BandNoCarve.BandClearPoint g := by\n      by_contra failure\n      exact (not_lt_of_ge capped)\n        (Fresh.TailStrip49.large_prefix_of_failure (g := g) rfl hg fast failure).1\n    obtain ⟨R,h₁,h₁₅,hW,clear⟩ := clear\n    have hpin : (1/8:ℝ) ≤ distInt (R/8) := by simpa [g] using clear 0\n    refine Or.inl ⟨R/8,?_,hpin,clear 1,clear 2,clear 3,fun i => ?_⟩\n    · rcases hW with h | h\n      · exact Or.inl ⟨by linarith,by linarith⟩\n      · exact Or.inr ⟨by linarith,by linarith⟩\n    · fin_cases i\n      · exact clear 4\n      · exact clear 5\n      · exact clear 6\n  · exact Or.inr (Or.inr (Or.inr (le_of_not_ge fast)))\n\n#print axioms complete_tail_dispatch_cap26\n\nend Fresh.FiniteRelations\n",
+          "private": false
+        }
+      ],
+      "current_identity": null,
+      "replay": "not_run_by_semantic_auditor; historical source identity is not present source replay"
+    },
+    {
+      "oid": "2f601c53416496958d4770fde3ba27a33d492bc1",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/2f601c53416496958d4770fde3ba27a33d492bc1.lean",
+      "sha256": "c5211e35399ea2d6d1026a849c4f8affb96ccec627b5518bef27a1bc1cf50a12",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailResidualAssembly.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/TailResidualAssembly.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "imports": [
+        "Fresh.BandBoxChecked",
+        "Fresh.TailCap51Dispatch",
+        "Fresh.SeparatedThreeSlow",
+        "Fresh.TailPrefix112",
+        "Fresh.CappedTail96"
+      ],
+      "namespace_variable_include_context": [
+        {
+          "line": 7,
+          "source": "namespace Fresh.ChainBoxReplay"
+        },
+        {
+          "line": 9,
+          "source": "open Fresh Fresh.FilterAssembly Fresh.BandNoCarve"
+        },
+        {
+          "line": 180,
+          "source": "namespace Fresh.FiniteRelations"
+        },
+        {
+          "line": 182,
+          "source": "open Set"
+        }
+      ],
+      "lexical_errors": [],
+      "lexical_risk_flags": [],
+      "declarations": [
+        {
+          "name": "TailResidual",
+          "line": 12,
+          "statement": "def TailResidual (region : (Fin 7 → ℝ) → Prop",
+          "body_excerpt": "def TailResidual (region : (Fin 7 → ℝ) → Prop := fun _ => True) : Prop :=\n  ∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → 51 < g 6 → 17 < g 5 →\n    (g 4 ≤ 17 → g 5 < 40) →\n    (g 3 ≤ 17 → 1/6 < 8/g 5 + 2/g 4) →\n    (g 4 ≤ 47 → 1/25 < 2/g 5 + 4/g 6) →\n    (128 ≤ g 6 → 26 < g 4 ∧ 51 < g 5) →\n    (2048 ≤ g 6 → 47 < g 3 ∧ 96 < g 4 ∧ 112 < g 5) →\n    (12320 ≤ g 6 → 108 < g 4) →\n    region g → BandClearPoint g\n\n/-- The bounded replay and the checked append ranges suffice everywhere outside\n`TailResidual`. -/\n",
+          "private": false
+        },
+        {
+          "name": "filterAssembly_of_tail_residual",
+          "line": 24,
+          "statement": "theorem filterAssembly_of_tail_residual (residual : TailResidual) : LonelyRunnerEight",
+          "body_excerpt": "theorem filterAssembly_of_tail_residual (residual : TailResidual) : LonelyRunnerEight := by\n  apply filterAssembly_of_tail_above51\n  intro v hv j m hm hex\n  let readings (i : Fin 7) := |v (j.succAbove i) - v j| / m\n  let σ := Tuple.sort readings\n  let g := readings ∘ σ\n  have ordered : Monotone g := Tuple.monotone_sort readings\n  have himage : Finset.image g Finset.univ =\n      Finset.image (fun d => d / m) (disparitySet v j) := by\n    ext d\n    simp only [Finset.mem_image, Finset.mem_univ, true_and]\n    constructor\n    · rintro ⟨i, rfl⟩\n      exact ⟨_, Finset.mem_image_of_mem _ (Finset.mem_erase.mpr\n        ⟨Fin.succAbove_ne _ _, Finset.mem_univ _⟩), rfl⟩\n    · rintro ⟨e, he, rfl⟩\n      obtain ⟨k, hk, rfl⟩ := Finset.mem_image.mp he\n      obtain ⟨i, rfl⟩ := Fin.exists_succAbove_eq (Finset.mem_erase.mp hk).1\n      exact ⟨σ.symm i, by simp [g, readings]⟩\n  have hm0 := Cascade.disparitySet_pos hv j m hm.1\n  have lower (i : Fin 7) : 1 ≤ g i := by\n    have mem : g i ∈ Finset.image (fun d => d / m) (disparitySet v j) := by\n      rw [← himage]\n      exact Finset.mem_image_of_mem _ (Finset.mem_univ _)\n    obtain ⟨d, hd, eq⟩ := Finset.mem_image.mp mem\n    rw [← eq]\n    exact (le_div_iff₀ hm0).mpr (by simpa using hm.2 hd)\n  have pin : g 0 = 1 := by\n    obtain ⟨i, hi⟩ := FilterAssemblyPerBoxV2.pin_of_cover hv hm himage\n    exact le_antisymm ((ordered (Fin.zero_le i)).trans hi.le) (lower 0)\n  have fast : 51 < g 6 := by\n    obtain ⟨d, hd, hfast⟩ := hex\n    have mem : d / m ∈ Finset.image g Finset.univ := by\n      rw [himage]\n      exact Finset.mem_image_of_mem _ hd\n    obtain ⟨i, _, eq⟩ := Finset.mem_image.mp mem\n    have above : 51 < g i := eq ▸ (lt_div_iff₀ hm0).mpr hfast\n    exact above.trans_le (ordered (Fin.le_last i))\n  have witness : BandClearPoint g := by\n    apply TailStrip49.bandClearPoint_above51_of_large_slow _ pin ordered fast\n    intro f fpin fordered ffast fslow\n    by_contra failed\n    have positive : 0 < f 4 := by\n      have h := fordered (by decide : (0 : Fin 7) ≤ 4)\n      linarith\n    exact failed (residual f fpin fordered ffast fslow\n      (fun cap => lt_of_not_ge fun h => failed\n        (TailStrip49.bandClearPoint_of_twoFast fpin fordered cap h))\n      (fun cap => lt_of_not_ge fun h => failed\n        (TailStrip49.bandClearPoint_of_threeFast fpin fordered cap positive h))\n      (fun cap => lt_of_not_ge fun h => failed\n        (TailStrip49.bandClearPoint_of_twoFast_cap47 fpin fordered cap h))\n      (fun h => TailStrip49.large_prefix_of_failure fpin fordered h failed)\n      (fun h => ⟨FiniteRelations.four_slow_above47_of_failure fpin fordered h failed,\n        FiniteRelations.large_prefix_of_failure_above2048 fpin fordered h failed⟩)\n      (fun h => lt_of_not_ge fun cap => failed\n        (FiniteRelations.bandClearPoint_of_fifth_cap108 fpin fordered cap h)) trivial)\n  obtain ⟨s, hL, hU, hW, clear⟩ := witness\n  exact cascadeLandsBelow17_of_clearPoint hv hm s hL hU hW (clear_of_image himage clear)\n\n#print axioms filterAssembly_of_tail_residual\n\n/-- On the normalized tail, the checked dispatcher either clears, enters one\nof its finite kernel families, or bounds the fifth reading in absolute and relative terms. -/\n",
+          "private": false
+        }
+      ],
+      "current_identity": null,
+      "replay": "not_run_by_semantic_auditor; historical source identity is not present source replay"
+    },
+    {
+      "oid": "4c7d60f8c46052c374fcd6ca56009f0cdd550730",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/4c7d60f8c46052c374fcd6ca56009f0cdd550730.lean",
+      "sha256": "4c4e17f6595ad928111521e492333a7101bb3ee6b2f9e92fdb5f404171290f3a",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailStrip49Cover.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        }
+      ],
+      "imports": [
+        "Fresh.TailStrip49Compute",
+        "Fresh.BandClearPoint",
+        "Fresh.CascadeRejection",
+        "Mathlib.Data.Fin.Tuple.Sort"
+      ],
+      "namespace_variable_include_context": [
+        {
+          "line": 6,
+          "source": "namespace Fresh.TailStrip49"
+        },
+        {
+          "line": 8,
+          "source": "open Fresh Set"
+        }
+      ],
+      "lexical_errors": [],
+      "lexical_risk_flags": [],
+      "declarations": [
+        {
+          "name": "retainedCell_of_widthCover",
+          "line": 435,
+          "statement": "theorem retainedCell_of_widthCover {den : Nat} {box : Box} {g : Fin 7 → ℝ}\n    (hden : 0 < den) (pin : g 0 = 1) (hc : widthCover den box = true)\n    (hbox : inBox box g) :\n    ∃ L U : ℝ, InBandCell L U ∧ 1/(den : ℝ) ≤ U-L ∧\n      ∀ j, j ≠ 6 → ∀ R ∈ Icc L U, (1/8 : ℝ) ≤ distInt (g j * (R/8))",
+          "body_excerpt": "theorem retainedCell_of_widthCover {den : Nat} {box : Box} {g : Fin 7 → ℝ}\n    (hden : 0 < den) (pin : g 0 = 1) (hc : widthCover den box = true)\n    (hbox : inBox box g) :\n    ∃ L U : ℝ, InBandCell L U ∧ 1/(den : ℝ) ≤ U-L ∧\n      ∀ j, j ≠ 6 → ∀ R ∈ Icc L U, (1/8 : ℝ) ≤ distInt (g j * (R/8)) := by\n  obtain ⟨c, _, h⟩ := List.any_eq_true.mp hc\n  simp only [Bool.and_eq_true] at h\n  obtain ⟨hw, hs⟩ := h\n  exact ⟨time c.lo, time c.hi, retainedCell_of_wideCell hden pin hw hs hbox⟩\n\n",
+          "private": false
+        },
+        {
+          "name": "clear_of_retained_width",
+          "line": 467,
+          "statement": "theorem clear_of_retained_width {den : Nat} {g : Fin 7 → ℝ} {L U : ℝ}\n    (hden : 0 < den) (hW : InBandCell L U) (hwidth : 1/(den : ℝ) ≤ U-L)\n    (hslow : ∀ j, j ≠ 6 → ∀ R ∈ Icc L U, (1/8 : ℝ) ≤ distInt (g j * (R/8)))\n    (hfast : 2 * (den : ℝ) ≤ g 6) :\n    Fresh.BandNoCarve.BandClearPoint g",
+          "body_excerpt": "theorem clear_of_retained_width {den : Nat} {g : Fin 7 → ℝ} {L U : ℝ}\n    (hden : 0 < den) (hW : InBandCell L U) (hwidth : 1/(den : ℝ) ≤ U-L)\n    (hslow : ∀ j, j ≠ 6 → ∀ R ∈ Icc L U, (1/8 : ℝ) ≤ distInt (g j * (R/8)))\n    (hfast : 2 * (den : ℝ) ≤ g 6) :\n    Fresh.BandNoCarve.BandClearPoint g := by\n  have hd : (0 : ℝ) < den := by exact_mod_cast hden\n  apply clear_of_unblocked hW (by linarith) hslow\n  rintro ⟨j, hj₀, hj₁⟩\n  have ha : 0 < L := by linarith [hW.1]\n  have hb : 0 < U := ha.trans_le hW.2.1\n  have h₀ := (div_lt_iff₀ ha).mp hj₀\n  have h₁ := (lt_div_iff₀ hb).mp hj₁\n  have h₂ := mul_le_mul hfast hwidth (by norm_num) (by linarith : (0:ℝ) ≤ g 6)\n  have hthree : 2 ≤ g 6 * (U - L) := by\n    convert h₂ using 1\n    field_simp\n  linarith [show g 6 * (U - L) =\n    g 6 * U - g 6 * L by ring]\n\n",
+          "private": false
+        },
+        {
+          "name": "retainedCell_of_paddedCappedWidth_check",
+          "line": 496,
+          "statement": "theorem retainedCell_of_paddedCappedWidth_check {cap copies den depth : Nat}\n    (checked : (List.range' 1 26).all (fun a => checkFirstAtDepth (paddedCappedWidthCover cap copies den) a depth) = true)\n    {f : Fin 7 → ℝ} (denPos : 0 < den) (pin : f 0 = 1) (hf : Monotone f)\n    (hmax : f 5 ≤ 51) (hf5 : f 5 ≤ cap) (fixed : ∀ i : Fin 5, i.val < copies → f (coordinate i) = 1) :\n    ∃ L U : ℝ, InBandCell L U ∧ (1 / (den : ℝ)) ≤ U-L ∧\n      ∀ j : Fin 7, j ≠ 6 → ∀ R ∈ Icc L U, (1/8 : ℝ) ≤ distInt (f j * (R/8))",
+          "body_excerpt": "theorem retainedCell_of_paddedCappedWidth_check {cap copies den depth : Nat}\n    (checked : (List.range' 1 26).all (fun a => checkFirstAtDepth (paddedCappedWidthCover cap copies den) a depth) = true)\n    {f : Fin 7 → ℝ} (denPos : 0 < den) (pin : f 0 = 1) (hf : Monotone f)\n    (hmax : f 5 ≤ 51) (hf5 : f 5 ≤ cap) (fixed : ∀ i : Fin 5, i.val < copies → f (coordinate i) = 1) :\n    ∃ L U : ℝ, InBandCell L U ∧ (1 / (den : ℝ)) ≤ U-L ∧\n      ∀ j : Fin 7, j ≠ 6 → ∀ R ∈ Icc L U, (1/8 : ℝ) ≤ distInt (f j * (R/8)) := by\n  apply of_checkFirstWith checked f pin hf hmax\n  intro box h hbox\n  have bounds (i : Fin 5) : (scale : ℝ) * f (coordinate i) ≤ (cap * scale : ℕ) := by\n    push_cast\n    rw [mul_comm (cap : ℝ)]\n    exact mul_le_mul_of_nonneg_left\n      ((hf (by decide +revert : coordinate i ≤ 5)).trans hf5) scale_pos.le\n  have hfirst (i : Fin 5) (hi : i.val < copies) :\n      (scale : ℝ) * f (coordinate i) = scale := by rw [fixed i hi, mul_one]\n  simp only [paddedCappedWidthCover, List.any_eq_true, Bool.or_eq_true, decide_eq_true_eq] at h\n  rcases h with hempty | h\n  · obtain ⟨i, _, hi, hlow⟩ := hempty\n    have h' : (scale : ℝ) < (box.lo i : ℝ) := by exact_mod_cast hlow\n    rw [← hfirst i hi] at h'\n    exact (h'.not_ge (hbox i).1).elim\n  simp only [cappedWidthCover, Bool.or_eq_true, decide_eq_true_eq] at h\n  rcases h with hempty | hw\n  · have h' : ((cap * scale : ℕ) : ℝ) < (box.lo 4 : ℝ) := by exact_mod_cast hempty\n    exact ((h'.trans_le (hbox 4).1).not_ge (bounds 4)).elim\n  have hm : inBox\n      ⟨box.lo, fun i => min (cap * scale) (if i.val < copies then scale else box.hi i)⟩ f := by\n    intro i\n    refine ⟨(hbox i).1, ?_⟩\n    push_cast\n    refine le_min (by simpa only [Nat.cast_mul] using bounds i) ?_\n    by_cases hi : i.val < copies\n    · simpa only [hi, if_true] using (hfirst i hi).le\n    · simpa [hi] using (hbox i).2\n  exact retainedCell_of_widthCover denPos pin hw hm\n\n",
+          "private": false
+        },
+        {
+          "name": "retainedCell_of_twoFast_capped_check",
+          "line": 541,
+          "statement": "theorem retainedCell_of_twoFast_capped_check {cap den depth : Nat}\n    (checked : (List.range' 1 26).all (fun a => checkFirstAtDepth (paddedCappedWidthCover cap 1 den) a depth) = true)\n    {g : Fin 7 → ℝ} (hden : 0 < den) (pin : g 0 = 1) (ordered : Monotone g) (hmax : g 4 ≤ 51) (hcap : g 4 ≤ cap) :\n    ∃ L U : ℝ, InBandCell L U ∧ (1/(den : ℝ)) ≤ U-L ∧\n      ∀ j : Fin 7, j.val < 5 → ∀ R ∈ Icc L U, (1/8 : ℝ) ≤ distInt (g j * (R/8))",
+          "body_excerpt": "theorem retainedCell_of_twoFast_capped_check {cap den depth : Nat}\n    (checked : (List.range' 1 26).all (fun a => checkFirstAtDepth (paddedCappedWidthCover cap 1 den) a depth) = true)\n    {g : Fin 7 → ℝ} (hden : 0 < den) (pin : g 0 = 1) (ordered : Monotone g) (hmax : g 4 ≤ 51) (hcap : g 4 ≤ cap) :\n    ∃ L U : ℝ, InBandCell L U ∧ (1/(den : ℝ)) ≤ U-L ∧\n      ∀ j : Fin 7, j.val < 5 → ∀ R ∈ Icc L U, (1/8 : ℝ) ≤ distInt (g j * (R/8)) := by\n  let f : Fin 7 → ℝ := ![1,1,g 1,g 2,g 3,g 4,g 6]\n  have hf : Monotone f := by\n    apply Fin.monotone_iff_le_succ.mpr\n    intro i\n    fin_cases i\n    · exact le_rfl\n    · change 1 ≤ g 1\n      rw [← pin]\n      exact ordered (by decide)\n    · exact ordered (show (1 : Fin 7) ≤ 2 by decide)\n    · exact ordered (show (2 : Fin 7) ≤ 3 by decide)\n    · exact ordered (show (3 : Fin 7) ≤ 4 by decide)\n    · exact ordered (show (4 : Fin 7) ≤ 6 by decide)\n  have hf5 : f 5 ≤ cap := hcap\n  obtain ⟨L,U,hW,hwid,hs⟩ :=\n    retainedCell_of_paddedCappedWidth_check (copies := 1) checked\n      hden rfl hf hmax hf5 (by intro i hi; fin_cases i <;> first | rfl | (norm_num at hi))\n  refine ⟨L,U,hW,by exact hwid,fun j hj R hR => ?_⟩\n  fin_cases j\n  · simpa [f, pin] using hs 0 (by decide) R hR\n  · exact hs 2 (by decide) R hR\n  · exact hs 3 (by decide) R hR\n  · exact hs 4 (by decide) R hR\n  · exact hs 5 (by decide) R hR\n  · norm_num at hj\n  · norm_num at hj\n\n",
+          "private": false
+        }
+      ],
+      "current_identity": {
+        "module": "Fresh.TailStrip49Cover",
+        "oid": "4c7d60f8c46052c374fcd6ca56009f0cdd550730",
+        "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+        "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+        "path": "LonelyRunnerFresh/Fresh/TailStrip49Cover.lean",
+        "sha256": "4c4e17f6595ad928111521e492333a7101bb3ee6b2f9e92fdb5f404171290f3a",
+        "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/4c7d60f8c46052c374fcd6ca56009f0cdd550730.lean",
+        "current_source": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Cover.lean",
+        "current_sha256": "48fea4f61058436463d2e9b086649fcbd7afa1507db90c4b39391ac11dd45d8f",
+        "identical_to_current": false
+      },
+      "replay": "not_run_by_semantic_auditor; historical source identity is not present source replay"
+    },
+    {
+      "oid": "50aff8ce3d0033adee5c52dcc841a041f3bd9262",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/50aff8ce3d0033adee5c52dcc841a041f3bd9262.lean",
+      "sha256": "05a459e13547d6930d634c39a0e2bc235cf3a41b7f97191f045e40089c53ae67",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/CascadeBlockGaps.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/CascadeBlockGaps.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "imports": [
+        "Fresh.Cascade",
+        "Fresh.Localisation"
+      ],
+      "namespace_variable_include_context": [
+        {
+          "line": 4,
+          "source": "namespace Fresh.CascadeBlockGaps"
+        },
+        {
+          "line": 6,
+          "source": "open Fresh.Cascade"
+        },
+        {
+          "line": 141,
+          "source": "namespace Fresh.CascadeBlockGaps"
+        },
+        {
+          "line": 143,
+          "source": "open Fresh.Cascade"
+        }
+      ],
+      "lexical_errors": [],
+      "lexical_risk_flags": [],
+      "declarations": [
+        {
+          "name": "ClearGap",
+          "line": 9,
+          "statement": "def ClearGap (readings : Finset ℝ) (width : ℝ) : Prop",
+          "body_excerpt": "def ClearGap (readings : Finset ℝ) (width : ℝ) : Prop :=\n  ∀ start, ∃ t, start ≤ t ∧ t ≤ start + width ∧ LonelyAt readings t\n\n/-- From a blocked instant, the next opening is at most one blocked\ninterval away and starts a full clear interval. -/\n",
+          "private": false
+        },
+        {
+          "name": "single_gap",
+          "line": 37,
+          "statement": "theorem single_gap {a : ℝ} (ha : 0 < a) : ClearGap {a} (1 / (4 * a))",
+          "body_excerpt": "theorem single_gap {a : ℝ} (ha : 0 < a) : ClearGap {a} (1 / (4 * a)) := by\n  intro x\n  by_cases blocked : InWay a x\n  · obtain ⟨hl,hu,hc⟩ := opening_window ha blocked\n    exact ⟨nextOpening a x, hl, hu, fun f hf => by\n      rw [Finset.mem_singleton] at hf\n      subst f\n      exact hc _ le_rfl (le_add_of_nonneg_right (by positivity))⟩\n  · refine ⟨x, le_rfl, le_add_of_nonneg_right (by positivity), fun f hf => ?_⟩\n    rw [Finset.mem_singleton] at hf\n    subst f\n    exact not_inWay_iff.mp blocked\n\n/-- At most two short advances and one slow advance are needed. If the\nshort advances do not fit, the faster reading stays clear during the slow one. -/\n",
+          "private": false
+        },
+        {
+          "name": "insert_gap",
+          "line": 104,
+          "statement": "theorem insert_gap {F : Finset ℝ} {a D : ℝ} (ha : 0 < a)\n    (short : D ≤ 3 / (4 * a)) (gap : ClearGap F D) :\n    ClearGap (insert a F) (2 * D + 1 / (4 * a))",
+          "body_excerpt": "theorem insert_gap {F : Finset ℝ} {a D : ℝ} (ha : 0 < a)\n    (short : D ≤ 3 / (4 * a)) (gap : ClearGap F D) :\n    ClearGap (insert a F) (2 * D + 1 / (4 * a)) := by\n  intro x\n  obtain ⟨y, hxy, hy, cy⟩ := gap x\n  have hD : 0 ≤ D := by linarith\n  have hstep : 0 ≤ 1 / (4 * a) := by positivity\n  by_cases blocked : InWay a y\n  · obtain ⟨he, hu, hc⟩ := opening_window ha blocked\n    obtain ⟨t, ht, ht', ct⟩ := gap (nextOpening a y)\n    refine ⟨t, hxy.trans (he.trans ht), by linarith, fun f hf => ?_⟩\n    rcases Finset.mem_insert.mp hf with rfl | hf\n    · exact hc t ht (by linarith)\n    · exact ct f hf\n  · refine ⟨y, hxy, by linarith, fun f hf => ?_⟩\n    rcases Finset.mem_insert.mp hf with rfl | hf\n    · exact le_of_not_gt blocked\n    · exact cy f hf\n\n",
+          "private": false
+        },
+        {
+          "name": "triple_gap_weighted",
+          "line": 147,
+          "statement": "theorem triple_gap_weighted {a b c : ℝ} (ha : 0 < a) (hab : a ≤ b) (hbc : b ≤ c) :\n    ClearGap {a, b, c} (1/(4*a) + 2/(4*b) + 4/(4*c))",
+          "body_excerpt": "theorem triple_gap_weighted {a b c : ℝ} (ha : 0 < a) (hab : a ≤ b) (hbc : b ≤ c) :\n    ClearGap {a, b, c} (1/(4*a) + 2/(4*b) + 4/(4*c)) := by\n  have hb := ha.trans_le hab\n  have hc := hb.trans_le hbc\n  have ba : 1/(4*b) ≤ 1/(4*a) :=\n    one_div_le_one_div_of_le (by positivity) (by linarith)\n  have cb : 1/(4*c) ≤ 1/(4*b) :=\n    one_div_le_one_div_of_le (by positivity) (by linarith)\n  have bwidth : 0 < 1/(4*b) := by positivity\n  have awidth : 0 < 1/(4*a) := by positivity\n  have bclear : 1/(4*c) ≤ 3/(4*b) := by\n    rw [show 3/(4*b) = 3*(1/(4*b)) by ring]\n    linarith\n  have pair := insert_gap hb bclear (single_gap hc)\n  have aclear : 2*(1/(4*c)) + 1/(4*b) ≤ 3/(4*a) := by\n    rw [show 3/(4*a) = 3*(1/(4*a)) by ring]\n    linarith\n  convert insert_gap ha aclear pair using 1 <;> ring\n\n#print axioms triple_gap_weighted\n\nend Fresh.CascadeBlockGaps\n",
+          "private": false
+        }
+      ],
+      "current_identity": null,
+      "replay": "not_run_by_semantic_auditor; historical source identity is not present source replay"
+    },
+    {
+      "oid": "5b1a341f7f13381e128abb65a4bf4a9f4e7f6ea5",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/5b1a341f7f13381e128abb65a4bf4a9f4e7f6ea5.lean",
+      "sha256": "71250798dea7409c0c454018eff4e436766789b8dab88af034fb9b27b9518d97",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailStrip49Compute.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/TailStrip49Compute.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "imports": [
+        "Init"
+      ],
+      "namespace_variable_include_context": [
+        {
+          "line": 7,
+          "source": "namespace Fresh.TailStrip49"
+        }
+      ],
+      "lexical_errors": [],
+      "lexical_risk_flags": [],
+      "declarations": [
+        {
+          "name": "checkFirstAtDepth",
+          "line": 133,
+          "statement": "def checkFirstAtDepth (accept : Box → Bool) (a depth : Nat) : Bool",
+          "body_excerpt": "def checkFirstAtDepth (accept : Box → Bool) (a depth : Nat) : Bool :=\n  (List.range' a (27-a)).all fun b =>\n  (List.range' b (27-b)).all fun c =>\n  (List.range' c (27-c)).all fun d =>\n  (List.range' d (27-d)).all fun e =>\n  coverWith accept (root a b c d e) depth\n\n",
+          "private": false
+        },
+        {
+          "name": "paddedCappedWidthCover",
+          "line": 158,
+          "statement": "def paddedCappedWidthCover (cap copies den : Nat) (box : Box) : Bool",
+          "body_excerpt": "def paddedCappedWidthCover (cap copies den : Nat) (box : Box) : Bool :=\n  (List.finRange 5).any (fun i => decide (i.val < copies ∧ scale < box.lo i)) ||\n    cappedWidthCover cap den ⟨box.lo, fun i => if i.val < copies then scale else box.hi i⟩\n\n",
+          "private": false
+        }
+      ],
+      "current_identity": {
+        "module": "Fresh.TailStrip49Compute",
+        "oid": "5b1a341f7f13381e128abb65a4bf4a9f4e7f6ea5",
+        "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+        "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+        "path": "LonelyRunnerFresh/Fresh/TailStrip49Compute.lean",
+        "sha256": "71250798dea7409c0c454018eff4e436766789b8dab88af034fb9b27b9518d97",
+        "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/5b1a341f7f13381e128abb65a4bf4a9f4e7f6ea5.lean",
+        "current_source": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailStrip49Compute.lean",
+        "current_sha256": "5665918bf32b2b3ac8ccb1a5a714f0fdcb876160911e071e2d9c2f3c74174662",
+        "identical_to_current": false
+      },
+      "replay": "not_run_by_semantic_auditor; historical source identity is not present source replay"
+    },
+    {
+      "oid": "7252f5e7ef3df2208e8e30f753c96faaf85000e0",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/7252f5e7ef3df2208e8e30f753c96faaf85000e0.lean",
+      "sha256": "ec744dc00f29dc01a654f43a39fa0f188583c7027d1b2fb8e424e2b0e4939524",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailFivePrefix96Replay.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/TailFivePrefix96Replay.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "imports": [
+        "Fresh.TailPrefixCompute"
+      ],
+      "namespace_variable_include_context": [
+        {
+          "line": 3,
+          "source": "namespace Fresh.TailStrip49"
+        }
+      ],
+      "lexical_errors": [],
+      "lexical_risk_flags": [
+        {
+          "token": "native_decide",
+          "line": 7
+        }
+      ],
+      "declarations": [
+        {
+          "name": "fivePrefix96Checked",
+          "line": 6,
+          "statement": "theorem fivePrefix96Checked : checkFivePrefix 96 50 42 = true",
+          "body_excerpt": "theorem fivePrefix96Checked : checkFivePrefix 96 50 42 = true := by\n  native_decide\n\n#print axioms fivePrefix96Checked\n\nend Fresh.TailStrip49\n",
+          "private": false
+        }
+      ],
+      "current_identity": null,
+      "replay": "not_run_by_semantic_auditor; historical source identity is not present source replay"
+    },
+    {
+      "oid": "93fb17f35035400ba58d9ff9eb68404ac470e84e",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/93fb17f35035400ba58d9ff9eb68404ac470e84e.lean",
+      "sha256": "d59f835fe182b58d401ad825fe72c30ffdfa8bb7d57010072aecdedd9ab470b5",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailSlowWidth.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        }
+      ],
+      "imports": [
+        "Fresh.TailStrip49Cover",
+        "Lean"
+      ],
+      "namespace_variable_include_context": [
+        {
+          "line": 4,
+          "source": "namespace Fresh.TailStrip49"
+        }
+      ],
+      "lexical_errors": [],
+      "lexical_risk_flags": [
+        {
+          "token": "native_decide",
+          "line": 10
+        },
+        {
+          "token": "native_decide",
+          "line": 23
+        }
+      ],
+      "declarations": [],
+      "current_identity": {
+        "module": "Fresh.TailSlowWidth",
+        "oid": "93fb17f35035400ba58d9ff9eb68404ac470e84e",
+        "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+        "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+        "path": "LonelyRunnerFresh/Fresh/TailSlowWidth.lean",
+        "sha256": "d59f835fe182b58d401ad825fe72c30ffdfa8bb7d57010072aecdedd9ab470b5",
+        "saved_source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/93fb17f35035400ba58d9ff9eb68404ac470e84e.lean",
+        "current_source": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailSlowWidth.lean",
+        "current_sha256": "d59f835fe182b58d401ad825fe72c30ffdfa8bb7d57010072aecdedd9ab470b5",
+        "identical_to_current": true
+      },
+      "replay": "not_run_by_semantic_auditor; historical source identity is not present source replay"
+    },
+    {
+      "oid": "a4bb096ae84c558f2cc0f7ac890744cc0e04ca5d",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/a4bb096ae84c558f2cc0f7ac890744cc0e04ca5d.lean",
+      "sha256": "3f5e10c0ebd89396d3c7e2d21b8cc86d7782953deb15e46a34a24f4c579e4ba1",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/BandClearPoint.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/BandClearPoint.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "imports": [
+        "Fresh.Framework"
+      ],
+      "namespace_variable_include_context": [
+        {
+          "line": 3,
+          "source": "namespace Fresh.BandNoCarve"
+        }
+      ],
+      "lexical_errors": [],
+      "lexical_risk_flags": [],
+      "declarations": [
+        {
+          "name": "BandClearPoint",
+          "line": 9,
+          "statement": "def BandClearPoint (g : Fin 7 → ℝ) : Prop",
+          "body_excerpt": "def BandClearPoint (g : Fin 7 → ℝ) : Prop :=\n  ∃ s : ℝ, 1 ≤ s ∧ s ≤ 15 ∧ (s ≤ 7 ∨ 9 ≤ s) ∧\n    ∀ i, (1 / 8 : ℝ) ≤ distInt (g i * (s / 8))\n\nend Fresh.BandNoCarve\n",
+          "private": false
+        }
+      ],
+      "current_identity": null,
+      "replay": "not_run_by_semantic_auditor; historical source identity is not present source replay"
+    },
+    {
+      "oid": "aac3574475fc6e25170ae5283f935554e25568fa",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/aac3574475fc6e25170ae5283f935554e25568fa.lean",
+      "sha256": "790237771f6a15555e92ee00e421ad3ed2f690e790b7f1f8551b191c642fa0b2",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/CappedTail96.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/CappedTail96.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "imports": [
+        "Fresh.CappedTailCriterion",
+        "Fresh.TailPrefix112",
+        "Fresh.TailFivePrefix108Replay",
+        "Fresh.StrictPrefixReplacement"
+      ],
+      "namespace_variable_include_context": [
+        {
+          "line": 6,
+          "source": "namespace Fresh.FiniteRelations"
+        },
+        {
+          "line": 8,
+          "source": "open Set"
+        }
+      ],
+      "lexical_errors": [],
+      "lexical_risk_flags": [],
+      "declarations": [
+        {
+          "name": "strictFifthCappedPrefix_of_width",
+          "line": 12,
+          "statement": "theorem strictFifthCappedPrefix_of_width {cap den depth : ℕ}\n    (hden : 0 < den) (hd : 2*(den : ℝ) ≤ 112)\n    (checked : Fresh.TailStrip49.checkFivePrefix cap den depth = true) :\n    StrictFifthCappedPrefix cap",
+          "body_excerpt": "theorem strictFifthCappedPrefix_of_width {cap den depth : ℕ}\n    (hden : 0 < den) (hd : 2*(den : ℝ) ≤ 112)\n    (checked : Fresh.TailStrip49.checkFivePrefix cap den depth = true) :\n    StrictFifthCappedPrefix cap := by\n  intro r lower ordered capBound\n  by_cases slow : r 4 ≤ 112\n  · exact strictSixPrefix112 r\n      (fun i => lower.trans (ordered (Fin.zero_le i)))\n      (fun i => (ordered (Fin.le_last i)).trans slow)\n  have fast : 112 < r 4 := lt_of_not_ge slow\n  let g : Fin 7 → ℝ := ![1,r 0,r 1,r 2,r 3,r 4,r 4]\n  have hg : Monotone g := by\n    apply Fin.monotone_iff_le_succ.mpr\n    intro i\n    fin_cases i\n    · exact lower\n    · exact ordered (by decide : (0 : Fin 5) ≤ 1)\n    · exact ordered (by decide : (1 : Fin 5) ≤ 2)\n    · exact ordered (by decide : (2 : Fin 5) ≤ 3)\n    · exact ordered (by decide : (3 : Fin 5) ≤ 4)\n    · exact le_rfl\n  obtain ⟨L,U,window,width,retained⟩ := retainedCell_of_fivePrefix_check\n    (g := g) hden checked rfl hg capBound\n  have hpos : 0 < r 4 := by linarith\n  have product : 1/4 < r 4*(U/8-L/8) := by\n    have dp : (0 : ℝ) < den := by exact_mod_cast hden\n    have gap : (2 : ℝ) < r 4/den := (lt_div_iff₀ dp).mpr (hd.trans_lt fast)\n    have hstep := mul_le_mul_of_nonneg_left width hpos.le\n    rw [show r 4*(1/(den:ℝ)) = r 4/den by ring] at hstep\n    linarith only [hstep,gap,show r 4*(U/8-L/8) = (r 4*(U-L))/8 by ring]\n  obtain ⟨t,ht,hclear⟩ := strict_replacement_of_width hpos product\n  have lowerT : L < 8*t := by linarith [ht.1]\n  have upperT : 8*t < U := by linarith [ht.2]\n  refine ⟨t, ?_, fun i => ?_⟩\n  · rcases window.2.2.2 with h | h\n    · exact Or.inl ⟨by linarith [window.1],by linarith⟩\n    · exact Or.inr ⟨by linarith,by linarith [window.2.2.1]⟩\n  have interior (j : Fin 7) (hj : j.val < 5) (hp : 0 < g j) :\n      (1/8 : ℝ) < distInt (g j*t) := by\n    let e := min (8*t-L) (U-8*t)\n    have ep : 0 < e := lt_min (by linarith) (by linarith)\n    have hsub : Icc (8*t-e) (8*t+e) ⊆ Icc L U := by\n      intro s hs\n      exact ⟨by linarith [hs.1,min_le_left (8*t-L) (U-8*t)],\n        by linarith [hs.2,min_le_right (8*t-L) (U-8*t)]⟩\n    have h := strict_of_interior_cell hp (show 8*t-e < 8*t+e by linarith)\n      (fun R hR => retained j hj R (hsub hR))\n    rw [show (8*t-e+(8*t+e))/2/8 = t by ring] at h\n    exact h\n  fin_cases i\n  · exact interior 1 (by decide) (zero_lt_one.trans_le lower)\n  · exact interior 2 (by decide) (zero_lt_one.trans_le (lower.trans (ordered (by decide : (0 : Fin 5) ≤ 1))))\n  · exact interior 3 (by decide) (zero_lt_one.trans_le (lower.trans (ordered (by decide : (0 : Fin 5) ≤ 2))))\n  · exact interior 4 (by decide) (zero_lt_one.trans_le (lower.trans (ordered (by decide : (0 : Fin 5) ≤ 3))))\n  · exact hclear\n\n",
+          "private": false
+        },
+        {
+          "name": "strictFifthCappedPrefix96",
+          "line": 68,
+          "statement": "theorem strictFifthCappedPrefix96 : StrictFifthCappedPrefix 96",
+          "body_excerpt": "theorem strictFifthCappedPrefix96 : StrictFifthCappedPrefix 96 :=\n  strictFifthCappedPrefix_of_width (by decide) (by norm_num)\n    Fresh.TailStrip49.fivePrefix96Checked\n\n",
+          "private": false
+        },
+        {
+          "name": "strictFifthCappedPrefix108",
+          "line": 72,
+          "statement": "theorem strictFifthCappedPrefix108 : StrictFifthCappedPrefix 108",
+          "body_excerpt": "theorem strictFifthCappedPrefix108 : StrictFifthCappedPrefix 108 :=\n  strictFifthCappedPrefix_of_width (by decide) (by norm_num)\n    Fresh.TailStrip49.fivePrefix108Checked\n\n/-- A quantitative cutoff for the enlarged capped branch. -/\n",
+          "private": false
+        },
+        {
+          "name": "bandClearPoint_of_fifth_cap108",
+          "line": 77,
+          "statement": "theorem bandClearPoint_of_fifth_cap108 {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (cap : g 4 ≤ 108)\n    (fast : 12320 ≤ g 6) : Fresh.BandNoCarve.BandClearPoint g",
+          "body_excerpt": "theorem bandClearPoint_of_fifth_cap108 {g : Fin 7 → ℝ}\n    (pin : g 0 = 1) (ordered : Monotone g) (cap : g 4 ≤ 108)\n    (fast : 12320 ≤ g 6) : Fresh.BandNoCarve.BandClearPoint g := by\n  by_cases slow : g 5 ≤ 112\n  · exact bandClearPoint_of_slow_cap112 pin ordered slow (by linarith)\n  have h₅ := lt_of_not_ge slow\n  obtain ⟨L,U,window,width,retained⟩ := retainedCell_of_fivePrefix_check\n    (by decide) Fresh.TailStrip49.fivePrefix108Checked pin ordered cap\n  apply Fresh.TailStrip49.bandClearPoint_of_twoFast_delay ordered\n    (by linarith : 0 < g 5) window _ retained\n  have d₅ : 2/g 5 ≤ (2/112 : ℝ) :=\n    (div_le_iff₀ (by linarith : 0 < g 5)).mpr (by nlinarith only [h₅])\n  have d₆ : 4/g 6 ≤ (4/12320 : ℝ) :=\n    (div_le_iff₀ (by linarith : 0 < g 6)).mpr (by nlinarith only [fast])\n  norm_num at width ⊢\n  linarith\n\n#print axioms bandClearPoint_of_fifth_cap108\n#print axioms strictFifthCappedPrefix108\n\nend Fresh.FiniteRelations\n",
+          "private": false
+        }
+      ],
+      "current_identity": null,
+      "replay": "not_run_by_semantic_auditor; historical source identity is not present source replay"
+    },
+    {
+      "oid": "b970b41e48b772dfae50872e73f70aac058dd7a8",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/b970b41e48b772dfae50872e73f70aac058dd7a8.lean",
+      "sha256": "81672bc7c72d4e4ca7a2a84fbf01b65e5486db4b50499130768ab43b94dc5c6c",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/CappedTailCriterion.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/CappedTailCriterion.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "imports": [
+        "Fresh.TailStructuralReduction",
+        "Fresh.WindowObstruction",
+        "Fresh.BandClearPoint"
+      ],
+      "namespace_variable_include_context": [
+        {
+          "line": 5,
+          "source": "namespace Fresh.FiniteRelations"
+        },
+        {
+          "line": 7,
+          "source": "open Set Fresh.Harmonic"
+        }
+      ],
+      "lexical_errors": [],
+      "lexical_risk_flags": [],
+      "declarations": [
+        {
+          "name": "StrictFifthCappedPrefix",
+          "line": 11,
+          "statement": "def StrictFifthCappedPrefix (B : ℝ) : Prop",
+          "body_excerpt": "def StrictFifthCappedPrefix (B : ℝ) : Prop :=\n  ∀ r : Fin 5 → ℝ, 1 ≤ r 0 → Monotone r → r 3 ≤ B →\n    ∃ t ∈ Ioo (1/8 : ℝ) (7/8) ∪ Ioo (9/8) (15/8),\n      ∀ i, (1/8 : ℝ) < distInt (r i*t)\n\n/-- Bounded subdomains of the actual prefix domain have uniform append\ncutoffs once pointwise strict clearance is known. -/\n",
+          "private": false
+        },
+        {
+          "name": "strictFifthCappedPrefix_iff_tail_cutoff",
+          "line": 67,
+          "statement": "theorem strictFifthCappedPrefix_iff_tail_cutoff (B : ℝ) :\n    StrictFifthCappedPrefix B ↔\n      ∃ C : ℝ, ∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → g 4 ≤ B →\n        C < g 6 → Fresh.BandNoCarve.BandClearPoint g",
+          "body_excerpt": "theorem strictFifthCappedPrefix_iff_tail_cutoff (B : ℝ) :\n    StrictFifthCappedPrefix B ↔\n      ∃ C : ℝ, ∀ g : Fin 7 → ℝ, g 0 = 1 → Monotone g → g 4 ≤ B →\n        C < g 6 → Fresh.BandNoCarve.BandClearPoint g := by\n  constructor\n  · intro hPrefix\n    obtain ⟨D, append₂⟩ := append_fifth_capped (n := 2) (D := B) (by decide) hPrefix\n    obtain ⟨C, append₁⟩ := append_fifth_capped (n := 1) (D := D) (by decide) hPrefix\n    refine ⟨C, fun g pin ordered cap fast => ?_⟩\n    have lower : 1 ≤ g 1 := pin ▸ ordered (by decide : (0 : Fin 7) ≤ 1)\n    have make (t : ℝ) (ht : t ∈ Ioo (1/8 : ℝ) (7/8) ∪ Ioo (9/8) (15/8))\n        (h : ∀ i : Fin 7, i ≠ 0 → (1/8 : ℝ) ≤ distInt (g i*t)) :\n        Fresh.BandNoCarve.BandClearPoint g := by\n      refine ⟨8*t, ?_, ?_, ?_, fun i => ?_⟩\n      · rcases ht with ht | ht <;> linarith [ht.1]\n      · rcases ht with ht | ht <;> linarith [ht.2]\n      · rcases ht with ht | ht\n        · exact Or.inl (by linarith [ht.2])\n        · exact Or.inr (by linarith [ht.1])\n      rw [show 8*t/8 = t by ring]\n      by_cases hi : i = 0\n      · subst i\n        rw [pin, one_mul]\n        rcases ht with ht | ht\n        · apply Fresh.Localisation.clear_of_window 0 <;> norm_num <;> linarith [ht.1,ht.2]\n        · apply Fresh.Localisation.clear_of_window 1 <;> norm_num <;> linarith [ht.1,ht.2]\n      · exact h i hi\n    by_cases hD : D < g 5\n    · let r : Fin 5 → ℝ := ![g 1,g 2,g 3,g 4,g 4]\n      let v : Fin 2 → ℝ := ![g 5,g 6]\n      have hm : Monotone r := by\n        apply Fin.monotone_iff_le_succ.mpr\n        intro i\n        fin_cases i\n        · exact ordered (by decide : (1 : Fin 7) ≤ 2)\n        · exact ordered (by decide : (2 : Fin 7) ≤ 3)\n        · exact ordered (by decide : (3 : Fin 7) ≤ 4)\n        · exact le_rfl\n      have hf (i : Fin 2) : D < v i := by\n        fin_cases i\n        · exact hD\n        · exact hD.trans_le (ordered (by decide : (5 : Fin 7) ≤ 6))\n      obtain ⟨t,ht,slow,clear⟩ := append₂ r v lower hm cap cap hf\n      apply make t ht\n      intro i hi\n      fin_cases i\n      · exact (hi rfl).elim\n      · exact (slow 0).le\n      · exact (slow 1).le\n      · exact (slow 2).le\n      · exact (slow 3).le\n      · exact (clear 0).le\n      · exact (clear 1).le\n    · let r : Fin 5 → ℝ := ![g 1,g 2,g 3,g 4,g 5]\n      have hm : Monotone r := by\n        apply Fin.monotone_iff_le_succ.mpr\n        intro i\n        fin_cases i\n        · exact ordered (by decide : (1 : Fin 7) ≤ 2)\n        · exact ordered (by decide : (2 : Fin 7) ≤ 3)\n        · exact ordered (by decide : (3 : Fin 7) ≤ 4)\n        · exact ordered (by decide : (4 : Fin 7) ≤ 5)\n      obtain ⟨t,ht,slow,clear⟩ :=\n        append₁ r (fun _ => g 6) lower hm cap (le_of_not_gt hD) (fun _ => fast)\n      apply make t ht\n      intro i hi\n      fin_cases i\n      · exact (hi rfl).elim\n      · exact (slow 0).le\n      · exact (slow 1).le\n      · exact (slow 2).le\n      · exact (slow 3).le\n      · exact (slow 4).le\n      · exact (clear 0).le\n  · rintro ⟨C, cutoff⟩ r lower ordered cap\n    let q : Fin 6 → ℝ := Fin.cons 1 r\n    have qp (i : Fin 6) : 0 < q i := by\n      refine Fin.cases zero_lt_one (fun j => zero_lt_one.trans_le ?_) i\n      exact lower.trans (ordered (Fin.zero_le j))\n    have anchor : ∃ i, q i = 1 := ⟨0,rfl⟩\n    have append : ∃ D : ℝ, ∀ v : Fin 1 → ℝ, (∀ j, D < v j) →\n        ∃ t, InWindows t ∧ (∀ i, (1/8 : ℝ) ≤ distInt (q i*t)) ∧\n          ∀ j, (1/8 : ℝ) ≤ distInt (v j*t) := by\n      refine ⟨max C (r 4), fun v hv => ?_⟩\n      let g : Fin 7 → ℝ := Fin.snoc q (v 0)\n      have hm : Monotone g := by\n        apply Fin.monotone_iff_le_succ.mpr\n        intro i\n        fin_cases i\n        · exact lower\n        · exact ordered (by decide : (0 : Fin 5) ≤ 1)\n        · exact ordered (by decide : (1 : Fin 5) ≤ 2)\n        · exact ordered (by decide : (2 : Fin 5) ≤ 3)\n        · exact ordered (by decide : (3 : Fin 5) ≤ 4)\n        · exact ((le_max_right C (r 4)).trans_lt (hv 0)).le\n      obtain ⟨R,h₁,h₁₅,hW,clear⟩ := cutoff g rfl hm cap ((le_max_left _ _).trans_lt (hv 0))\n      refine ⟨R/8, ?_, fun i => ?_, fun j => ?_⟩\n      · rcases hW with h | h\n        · exact Or.inl ⟨by linarith,by linarith⟩\n        · exact Or.inr ⟨by linarith,by linarith⟩\n      · simpa [g] using clear i.castSucc\n      · have eq : j = 0 := Subsingleton.elim _ _\n        subst j\n        simpa [g] using clear (Fin.last 6)\n    obtain ⟨t,ht,h⟩ := (strict_window_iff_fast_append q qp anchor\n      (by decide : 0 < 1) (by decide : 1 ≤ 3)).mpr append\n    have hp : (1/8 : ℝ) < distInt t := by simpa [q] using h 0\n    refine ⟨t, ?_, fun i => h i.succ⟩\n    have away (z : ℤ) : (1/8 : ℝ) < |t - (z : ℝ)| :=\n      hp.trans_le (Fresh.Localisation.distInt_le t z)\n    have h₀ := away 0\n    have h₁ := away 1\n    have h₂ := away 2\n    norm_num at h₀ h₁ h₂\n    rcases ht with ⟨lo,hi⟩ | ⟨lo,hi⟩\n    · left\n      rw [abs_of_nonneg (by linarith : 0 ≤ t)] at h₀\n      rw [abs_of_nonpos (by linarith : t - 1 ≤ 0)] at h₁\n      exact ⟨h₀,by linarith⟩\n    · right\n      rw [abs_of_nonneg (by linarith : 0 ≤ t - 1)] at h₁\n      rw [abs_of_nonpos (by linarith : t - 2 ≤ 0)] at h₂\n      exact ⟨by linarith,by linarith⟩\n\n#print axioms strictFifthCappedPrefix_iff_tail_cutoff\n\nend Fresh.FiniteRelations\n",
+          "private": false
+        }
+      ],
+      "current_identity": null,
+      "replay": "not_run_by_semantic_auditor; historical source identity is not present source replay"
+    },
+    {
+      "oid": "e1a602d26711c041164ce83aae3fa7d89242ab03",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/e1a602d26711c041164ce83aae3fa7d89242ab03.lean",
+      "sha256": "da4abb8b2b3a4944a6ee083ed4093a95f979a1232976cda46238360565c186b0",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/StrictPrefixReplacement.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/StrictPrefixReplacement.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "imports": [
+        "Fresh.Localisation"
+      ],
+      "namespace_variable_include_context": [
+        {
+          "line": 3,
+          "source": "namespace Fresh.FiniteRelations"
+        },
+        {
+          "line": 5,
+          "source": "open Set"
+        },
+        {
+          "line": 87,
+          "source": "open interval retained by the other readings. -/"
+        }
+      ],
+      "lexical_errors": [],
+      "lexical_risk_flags": [],
+      "declarations": [
+        {
+          "name": "no_strict_replacement_iff_lap",
+          "line": 40,
+          "statement": "theorem no_strict_replacement_iff_lap {a b d : ℝ} (hd : 0 < d) (hab : a < b) :\n    (¬ ∃ t ∈ Ioo a b, (1/8 : ℝ) < distInt (d*t)) ↔\n      ∃ k : ℤ, (k : ℝ)-1/8 ≤ d*a ∧ d*b ≤ (k : ℝ)+1/8",
+          "body_excerpt": "theorem no_strict_replacement_iff_lap {a b d : ℝ} (hd : 0 < d) (hab : a < b) :\n    (¬ ∃ t ∈ Ioo a b, (1/8 : ℝ) < distInt (d*t)) ↔\n      ∃ k : ℤ, (k : ℝ)-1/8 ≤ d*a ∧ d*b ≤ (k : ℝ)+1/8 := by\n  constructor\n  · intro failed\n    let k : ℤ := ⌊d*a+1/8⌋\n    have hk : (k : ℝ) ≤ d*a+1/8 := Int.floor_le _\n    have hk' : d*a+1/8 < (k : ℝ)+1 := Int.lt_floor_add_one _\n    refine ⟨k, by linarith, ?_⟩\n    by_contra! h\n    exact failed (strict_replacement_after_lap hd hab k (by linarith) h)\n  · rintro ⟨k, hl, hu⟩ ⟨t, ht, clear⟩\n    have hnear : |d*t-(k : ℝ)| ≤ 1/8 := by\n      have hlo := mul_lt_mul_of_pos_left ht.1 hd\n      have hhi := mul_lt_mul_of_pos_left ht.2 hd\n      exact abs_le.mpr ⟨by linarith, by linarith⟩\n    exact clear.not_ge ((Fresh.Localisation.distInt_le _ k).trans hnear)\n\n/-- A retained open interval longer than a single blocked lap absorbs\none additional reading at strict clearance. -/\n",
+          "private": false
+        },
+        {
+          "name": "strict_replacement_of_width",
+          "line": 60,
+          "statement": "theorem strict_replacement_of_width {a b d : ℝ} (hd : 0 < d)\n    (width : 1/4 < d*(b-a)) :\n    ∃ t ∈ Ioo a b, (1/8 : ℝ) < distInt (d*t)",
+          "body_excerpt": "theorem strict_replacement_of_width {a b d : ℝ} (hd : 0 < d)\n    (width : 1/4 < d*(b-a)) :\n    ∃ t ∈ Ioo a b, (1/8 : ℝ) < distInt (d*t) := by\n  have hab : a < b := sub_pos.mp (pos_of_mul_pos_right\n    (by linarith : 0 < d*(b-a)) hd.le)\n  by_contra failed\n  obtain ⟨k, hl, hu⟩ := (no_strict_replacement_iff_lap hd hab).mp failed\n  linarith [mul_sub d b a]\n\n/-- If five unpinned readings fail strict clearance, every interval\nretained by four is at most one blocking-lap width of the omitted reading. -/\n",
+          "private": false
+        }
+      ],
+      "current_identity": null,
+      "replay": "not_run_by_semantic_auditor; historical source identity is not present source replay"
+    },
+    {
+      "oid": "ea95f831a3c702ca749f43a2c4e5898e36b28467",
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch6_tail_helper_sources_v1/ea95f831a3c702ca749f43a2c4e5898e36b28467.lean",
+      "sha256": "7e5e675209c31aad16210a92b717f103dac606791dd60b7e934d375affcda308",
+      "locations": [
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+          "path": "LonelyRunnerFresh/Fresh/TailFourPrefix47Replay.lean",
+          "recorded_refs": [
+            "refs/heads/codex/n8-filter-assembly",
+            "refs/remotes/n8cloud/codex/n8-filter-assembly"
+          ]
+        },
+        {
+          "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+          "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+          "path": "LonelyRunnerFresh/Fresh/TailFourPrefix47Replay.lean",
+          "recorded_refs": [
+            "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+          ]
+        }
+      ],
+      "imports": [
+        "Fresh.TailStrip49Compute"
+      ],
+      "namespace_variable_include_context": [
+        {
+          "line": 3,
+          "source": "namespace Fresh.TailStrip49"
+        }
+      ],
+      "lexical_errors": [],
+      "lexical_risk_flags": [
+        {
+          "token": "native_decide",
+          "line": 9
+        }
+      ],
+      "declarations": [
+        {
+          "name": "fourPrefix47Checked",
+          "line": 6,
+          "statement": "theorem fourPrefix47Checked :\n    (List.range' 1 26).all (fun a =>\n      checkFirstAtDepth (paddedCappedWidthCover 47 2 16) a 42) = true",
+          "body_excerpt": "theorem fourPrefix47Checked :\n    (List.range' 1 26).all (fun a =>\n      checkFirstAtDepth (paddedCappedWidthCover 47 2 16) a 42) = true := by\n  native_decide\n\n#print axioms fourPrefix47Checked\n\nend Fresh.TailStrip49\n",
+          "private": false
+        }
+      ],
+      "current_identity": null,
+      "replay": "not_run_by_semantic_auditor; historical source identity is not present source replay"
+    }
+  ]
+}

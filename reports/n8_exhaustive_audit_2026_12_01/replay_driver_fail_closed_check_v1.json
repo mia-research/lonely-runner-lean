@@ -1,0 +1,20 @@
+{
+  "test": "Incomplete/empty replay must return nonzero; no Lean source compilation requested",
+  "command": [
+    "python3",
+    "reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v2.py",
+    "--surface",
+    "nested_fresh",
+    "Fresh.Framework",
+    "--limit",
+    "0",
+    "--timeout",
+    "1"
+  ],
+  "exit_code": 2,
+  "closure_size": 1,
+  "closure_checked": 0,
+  "stdout": "",
+  "stderr": "",
+  "passed": true
+}

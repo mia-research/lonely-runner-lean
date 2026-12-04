@@ -1,0 +1,3 @@
+'Fresh.LandingRule.landing_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.LandingRule.landing_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.LandingRule.landing_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]

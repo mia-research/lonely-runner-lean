@@ -1,0 +1,27 @@
+{
+  "record": "ClaudeTailNativeRecaptureMapDec4RecordV1",
+  "task": "RW1-NATIVE-RECAPTURE-MAP",
+  "item": 1,
+  "date": "2026-12-04",
+  "report": "ClaudeTailNativeRecaptureMapDec4ReportV1.md",
+  "grade": "DRAFT (not compiled, no credit claimed); PARTIAL",
+  "status": "FINAL (frozen; fixes only as new versions)",
+  "files": ["ClaudeTailNativeRecaptureMapDec4CoreV1.lean", "ClaudeTailNativeRecaptureMapDec4JoinV1.lean", "ClaudeTailNativeRecaptureMapDec4ReportV1.md", "ClaudeTailNativeRecaptureMapDec4RecordV1.json"],
+  "sha256": "owed to root (Read/Write/Glob/Grep cannot compute hashes)",
+  "word": "K -f-> L -c-> M -b-> N -y-> P -c-> R -f-> S -c-> T -x-> V",
+  "supplied_branch_moves": ["IsMove ds L M", "IsMove ds M N", "IsMove ds N P", "IsMove ds P R", "IsMove ds R S", "IsMove ds S T (hypotheses of the join, returned unchanged; not derived, not used by the core)"],
+  "actual_moves_used": ["T -> V (x)"],
+  "map": "slow_entry_after_fast_step (q,s,T,U,V): instances (b,y,M,N,P), (c,f,P,R,S), (c,x,S,T,V); q's selection at T not a premise",
+  "derived": ["n_x+1 <= k", "3/4 < x(T-J)", "14y < 15x", "k-1/8-7/180 < xS <= k-1/8", "k-1/8 < xT < k-31/360", "19/90 < x(V-T) < 1/4", "1/2 < c(V-T)", "y(V-P) < 10/21", "y clear at T and V"],
+  "strip_verdict": "occupancy undecided; constraints recorded; conditional coverage, no feasibility claimed",
+  "mechanism": "SAME as LOW y-at-N and fresh f-at-R under relabelling (map instance 3), plus label advance and gap 7/180",
+  "dependency": "imports ClaudeTailFreshYRecaptureDec4CoreV2 (checked, Common38)",
+  "modules": [
+    {"file": "ClaudeTailNativeRecaptureMapDec4CoreV1.lean", "namespace": "N8Review.ClaudeTailNativeRecaptureMapDec4CoreV1",
+     "declarations": ["opening_gap (private)", "own_phase (private)", "ratio_travel (private)", "ratio_travel_le (private)", "gap_time (private)", "clear_after_phase (private)", "recapture_window (private)", "int_step (private)", "chain_bounds (private)", "slow_entry_after_fast_step", "retained_through_step", "fresh_x_entry_at_T", "fresh_x_selected_at_T", "actual_word_fresh_x"]},
+    {"file": "ClaudeTailNativeRecaptureMapDec4JoinV1.lean", "namespace": "N8Review.ClaudeTailNativeRecaptureMapDec4JoinV1",
+     "declarations": ["actual_word_fresh_x_join"]}
+  ],
+  "unresolved": ["f state at V", "c recaptured at V not selected; b, outsiders, fresh entrants at V", "anchor retention at V not exported; anchor beyond 7/8 (ZCode)", "x active at T but not selected", "other selectors at P/R/S", "x strip occupancy undecided", "supplied L->M ... S->T moves"],
+  "owed": ["root serial compile: CoreV1 then JoinV1", "independent maths/frame review", "sha256 by root"]
+}

@@ -1,0 +1,35 @@
+{
+  "observed_utc": "2026-12-01T08:25:30.300752+00:00",
+  "status": "all closure sources read and indexed; no Lean, checker evaluation or proof-term dependency extraction",
+  "width_modules": 688,
+  "strip_modules": 686,
+  "width_only": [
+    "Fresh.TailWidthCert",
+    "Fresh.TailWidthCertCode"
+  ],
+  "source_bytes": 11778541,
+  "local_edges": 2441,
+  "declaration_counts": {
+    "theorem": 6485,
+    "def": 1181,
+    "structure": 15,
+    "instance": 25,
+    "inductive": 8,
+    "abbrev": 1,
+    "lemma": 460
+  },
+  "gate_counts": {
+    "ordinary_decide": 1623,
+    "kernel_decide": 10
+  },
+  "execution_or_trust_candidates": [],
+  "masked_comment_or_string_occurrences": 75,
+  "baseline_drift": [],
+  "read_run_drift": [],
+  "graph_drift": [],
+  "mask_unclosed": [],
+  "baseline_missing_olean": [],
+  "baseline_source_newer_than_olean": [],
+  "printed_axiom_commands": 3666,
+  "standing_owed_comment_markers": 36
+}

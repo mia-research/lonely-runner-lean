@@ -1,0 +1,8 @@
+{
+  "pid": 79069,
+  "session_id": "86c6d877-6173-4755-8e4f-8327dd17fde3",
+  "brief": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1UFreshDec4BriefV1.txt",
+  "log": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1UFreshDec4StreamV1.jsonl",
+  "stderr": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1UFreshDec4StderrV1.log",
+  "scope": "ActualU/V2freshx1wholebranchviaactual25/g5->17/g3->105/g6skipchain,no globalbudget"
+}

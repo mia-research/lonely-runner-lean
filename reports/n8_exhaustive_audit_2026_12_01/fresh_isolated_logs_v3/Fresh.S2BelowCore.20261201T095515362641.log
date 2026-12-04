@@ -1,0 +1,17 @@
+Fresh/S2BelowCore.lean:66:57: warning: unused variable `hT`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Fresh.OneMover.fclear_add_nat' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.fclear_lap' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.ex_of_piece' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.isFirst_char' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.first_in_piece' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.landing_in_piece' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.exists_isFirst_of_lonely' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.landing_of_ex' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.run_lemma' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.small_II' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.small_I_pos' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.small_I_neg' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.small_A' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.near_int' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,61 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeTailAfterXFastReturnDec4CoreV1.lean:115:16: warning: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'_private.ClaudeTailAfterXFastReturnDec4CoreV1.0.N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.opening_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailAfterXFastReturnDec4CoreV1.0.N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.own_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailAfterXFastReturnDec4CoreV1.0.N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.ratio_travel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailAfterXFastReturnDec4CoreV1.0.N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.ratio_travel_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailAfterXFastReturnDec4CoreV1.0.N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.clear_after_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailAfterXFastReturnDec4CoreV1.0.N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.recapture_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.ClaudeTailAfterXFastReturnDec4CoreV1.0.N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.int_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.f_clear_at_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.old_reader_return_in_slow_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.retained_with_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.selected_step_retains2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.selected_step_retains3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.actual_word_f_return_at_V' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.c_selected_at_W' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.b_after_c_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.b_selected_at_W' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.c_fresh_at_b_opening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.chain_c_then_b' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.chain_b_then_c' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.ClaudeTailAfterXFastReturnDec4CoreV1.b_return_after_b_then_c' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,46 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 31.726806916005444,
+  "source_sha256": "52a7cf0454935f85c3fe89276b27712084f9416f92e2de45d97873f982f8b717",
+  "output_sha256": "d016ddf5fa80c463852bd327738c3f1d39fd671cdcbee56fa332cf745bc0251e",
+  "log_sha256": "450b423b80107db5fa7691dfe3c94e283009a8cac2155316afbe9d26075c0ec7",
+  "axiom_rows": [
+    [
+      "N8Review.H1Caps234Join.storedBox_subset_Hull",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.H1Caps234Join.stored_caps234_box_physical_adapter",
+      "propext, Classical.choice, Quot.sound"
+    ]
+  ],
+  "canonical_dependencies": {
+    "Fresh.Cascade": {
+      "source_sha256": "12651793fb4eb39c57641507fd874c94f32297fb8e5c9ea256a15a9ff8b2eb0f",
+      "output_sha256": "465b6a9f2bfe3afee9aaa999eec51357b3c279b8b43eeea0daf6419640100435"
+    },
+    "Fresh.Framework": {
+      "source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "output_sha256": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf"
+    },
+    "Fresh.Localisation": {
+      "source_sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "output_sha256": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0"
+    }
+  },
+  "report_dependencies": {
+    "H1PhysicalAdapterV2": {
+      "source_sha256": "da87dbc0c846d6f5db0d9cb213d1483ce62946cd8de2a9b6396c76d050bf23ac",
+      "output_sha256": "6ac3e62d5e76eeab0eb4d822360f255b2cb5c4ed9ad8961115ac8410bdbd5693",
+      "record_sha256": "84516507cb6d0e46c34173396327dfed59ce7ca79082f3c5bf094c2ec7985537"
+    },
+    "H1HullClearanceV4": {
+      "source_sha256": "725858ad07450910dec80630f606602e638c4059bbc24d0ca462858af30a946f",
+      "output_sha256": "0fde3f8cba14f3b4471e1e178cef25b0919fb746b0c9fe4c4383fec6abef4c61",
+      "record_sha256": "dfe078daf4505d6abaa8d1c50d4ac0c048ccf825da5599e0b58fd50d187db9af"
+    }
+  },
+  "compiler_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+  "canonical_manifest_unchanged": true,
+  "trust_boundary": "Checked local sources/output hashes; external pinned package/toolchain artifacts trusted."
+}

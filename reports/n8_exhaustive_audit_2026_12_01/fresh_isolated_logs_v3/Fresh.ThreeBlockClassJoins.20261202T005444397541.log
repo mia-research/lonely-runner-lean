@@ -1,0 +1,4 @@
+'Fresh.ThreeBlockClassJoins.triangle_into_independent' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreeBlockClassJoins.comparable_into_triangle' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreeBlockClassJoins.comparable_into_independent' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.ThreeBlockClassJoins.near_grid_into_triangle' depends on axioms: [propext, choice, Quot.sound]

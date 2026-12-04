@@ -1,0 +1,179 @@
+{
+  "status": "accepted scoped applications; root1 match independently verified",
+  "modules": {
+    "TailFreshSlowReturnContinuationV2": {
+      "source_sha256": "f7e285bbfc6816c95ddd6bd22bb7c179ef83f8110b742bec2d09df5fc3614b65",
+      "output_sha256": "b96da41cbdea09eaada08a2aa8274d9f63d2b2056b77e403e17ee5fdd97f57df",
+      "acceptance_sha256": "c622e8111cd5eccd2953304de5690c0a75f44c510e37cf4b80f1f86c33188a3d",
+      "footprints": [
+        [
+          "N8Review.TailFreshSlowReturnContinuation.late_phase_endpoint_bound",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ],
+        [
+          "N8Review.TailFreshSlowReturnContinuation.late_phase_forces_next_max",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ]
+      ]
+    },
+    "TailFreshSlowReturnContinuationV7": {
+      "source_sha256": "062ae85e3dbd66e178064bb7c1bdc0868bcb314a11fbcc8e4d6315f3e5624cad",
+      "output_sha256": "344e3717dd340d7493f4d64eb5e3dcc8346d0d52663f91bcb2dc4d4839cc5097",
+      "acceptance_sha256": "cfee2dc117fcd9ec00f9d4bb098ad156982e3b71204bee3348b47016b9cd3dc6",
+      "footprints": [
+        [
+          "_private.TailFreshSlowReturnContinuationV7.0.N8Review.TailFreshSlowReturnContinuationV7.opening_gap",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ],
+        [
+          "N8Review.TailFreshSlowReturnContinuationV7.slow_c_return_forces_small_actual_next",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ]
+      ]
+    },
+    "TailFreshSlowReturnResolutionV12": {
+      "source_sha256": "81c772fe418e326c2b877fbc4995b3a023144c74cbd985444fb8cac8ff10a582",
+      "output_sha256": "74efdd1466eed158a0965d10610f4327f89ac0507562840c2820a58357c350f0",
+      "acceptance_sha256": "41262b8d17c38d683b730be70ace1ca8aaf30a514d707037d17542a263be6dba",
+      "footprints": [
+        [
+          "_private.TailFreshSlowReturnResolutionV12.0.N8Review.TailFreshSlowReturnResolutionV12.opening_gap_local",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ],
+        [
+          "_private.TailFreshSlowReturnResolutionV12.0.N8Review.TailFreshSlowReturnResolutionV12.clear_after_own_exit",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ],
+        [
+          "_private.TailFreshSlowReturnResolutionV12.0.N8Review.TailFreshSlowReturnResolutionV12.choose_outsider",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ],
+        [
+          "N8Review.TailFreshSlowReturnResolutionV12.b_selected_at_E_forces_outsider",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ],
+        [
+          "N8Review.TailFreshSlowReturnResolutionV12.c_selected_intervene_or_resolve",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ]
+      ]
+    },
+    "Root1EndpointSlowTransferV4": {
+      "source_sha256": "f6e1fbddccfbfdb9a6fcd2f55c10d1cd77fd1db773478337c4cd7a9bb94c091f",
+      "output_sha256": "aee2d4410958c54c29e4e279a44496ac2e71d19aa838ad909f7bdddbc16dca1d",
+      "acceptance_sha256": "871fb48de7f7ab93605c0d7dbfba8026e3afed7997c88233e309780e3b861f9f",
+      "footprints": [
+        [
+          "N8Review.Root1EndpointSlowTransfer.slow_coordinate_bounds",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Root1EndpointSlowTransfer.clear_of_product_window",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Root1EndpointSlowTransfer.endpoint_bounds",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Root1EndpointSlowTransfer.slow_clear_at_fast_endpoint",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ],
+        [
+          "N8Review.Root1EndpointSlowTransfer.reference_tagged_terminal",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ],
+        [
+          "N8Review.Root1EndpointSlowTransfer.root1_reference_and_slow_clear",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ],
+        [
+          "N8Review.Root1EndpointSlowTransfer.root1_guarded_cascade_fixes",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ],
+        [
+          "N8Review.Root1EndpointSlowTransfer.root1_residual_slice_domain_and_guards",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ],
+        [
+          "N8Review.Root1EndpointSlowTransfer.root1_residual_slice_cascade_fixes",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ]
+      ]
+    },
+    "IntegratedNativeResultsV4": {
+      "source_sha256": "77c4c47f59e5fee87b83d9fe86cf2939125c1e2c1fa16997d3c650eb0a55195a",
+      "output_sha256": "bb7dde12f8a7327959ded325a4ad0a0f4695b9dfc0739256db1aed915f2e4cfc",
+      "acceptance_sha256": "e1bc1bf4a983c26d28d85f94c9d6fbf125aa299b09a9ebd17c15891b2c69f674",
+      "footprints": [
+        [
+          "N8Review.TailFreshSlowReturnContinuationV7.slow_c_return_forces_small_actual_next",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ],
+        [
+          "N8Review.TailFreshSlowReturnResolutionV12.b_selected_at_E_forces_outsider",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ],
+        [
+          "N8Review.TailFreshSlowReturnResolutionV12.c_selected_intervene_or_resolve",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ],
+        [
+          "N8Review.Root1EndpointSlowTransfer.reference_parent",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "N8Review.Root1EndpointSlowTransfer.root1_guarded_cascade_fixes",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ],
+        [
+          "N8Review.Root1EndpointSlowTransfer.root1_residual_slice_cascade_fixes",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ]
+      ]
+    }
+  },
+  "root1_match": {
+    "parent_id": 1,
+    "within_parent_residual_ordinal": 2,
+    "residual_record": [
+      1,
+      0,
+      4,
+      0,
+      2,
+      0,
+      0,
+      4,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "scope": "[PROVISIONAL: covering] strict nonempty open subbox of one omitted cell; not whole parent/cell",
+    "guard_margins_num_den": [
+      [
+        1,
+        5
+      ],
+      [
+        187,
+        20
+      ]
+    ],
+    "compiled_slice_definition_matches_json": true,
+    "input_match_report_sha256": "e562a97f993851bc6cc26d5e27cc598a4feebf3b610fa7bd9034ce7fa9a8dca1"
+  },
+  "provenance_correction_sha256": "0493f0ccfa0aac43a9597b43a39ec5826571374045ae70d6a051133f202b33aa",
+  "explicit_metadata_correction_checked": {
+    "corrected_source": "Parent2529CascadeCompositionV1.lean",
+    "sha256_computed_from_current_file": "10617b94c762fa5cd34de34395eab0c69768dad545719d6ddd20376acbf181f9",
+    "matching_accepted_check_source_sha256": "10617b94c762fa5cd34de34395eab0c69768dad545719d6ddd20376acbf181f9",
+    "previous_transcribed_value_in_v1_json": "10617b94c762fa5cd34de343935f4fd096c4fa95912092705471268d593399c52",
+    "v1_and_v2_preserved": true,
+    "correction_scope": "metadata only; proof sources, checked result, input data, and mathematical match are unchanged"
+  },
+  "canonical_audit_manifest_unchanged": true,
+  "source_sha256": "53f84d1d2633d4226538892a4e8ee4de038a7be775a913ed5a162120821ae3ff"
+}

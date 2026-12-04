@@ -1,0 +1,3 @@
+Fresh/Nv_OrderSevenC61N.lean:89:58: warning: Try `simp at this` instead of `simpa using this`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`

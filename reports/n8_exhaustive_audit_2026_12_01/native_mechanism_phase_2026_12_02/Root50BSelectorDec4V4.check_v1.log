@@ -1,0 +1,32 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BSelectorDec4V4.lean:35:6: error: linarith failed to find a contradiction
+case «2».hu.h
+g : Fin 7 → ℝ
+h0 : g 0 = 1
+h1l : 2 ≤ g 1
+h1u : g 1 ≤ 3
+h2l : 3 ≤ g 2
+h2u : g 2 ≤ 4
+h3l : 4 ≤ g 3
+h3u : g 3 ≤ 5
+h4l : 6 ≤ g 4
+h4u : g 4 ≤ 7
+h5l : 7 ≤ g 5
+h5u : g 5 ≤ 8
+h6l : 25 ≤ g 6
+h6u : g 6 ≤ 26
+h12 : g 1 ≤ g 2
+hpos : 0 < g 2
+hi : (fun i => i) ⟨2, ⋯⟩ ≠ 1
+hi4 : (fun i => i) ⟨2, ⋯⟩ ≠ 4
+hi5 : (fun i => i) ⟨2, ⋯⟩ ≠ 5
+hi6 : (fun i => i) ⟨2, ⋯⟩ ≠ 6
+a✝ : (8 * ↑1 + 7) * g 2 < 9 * g 2
+⊢ False
+failed
+'N8Review.Root50BSelectorDec4V4.B_clear_0_2_3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.Root50BSelectorDec4V4.B_actual_step_confined' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root50BSelectorDec4V4.B_after_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BSelectorDec4V4.B_T_order_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

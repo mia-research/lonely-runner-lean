@@ -1,0 +1,546 @@
+{
+  "trust_boundary": "Only rebuilt local dependencies; external package/toolchain oleans trusted. No existing campaign build fallback.",
+  "modules": {
+    "Fresh.Framework": {
+      "status": "checked",
+      "source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "dependency_output_hashes": {},
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/Framework.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Framework.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 4.839,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Framework.log",
+      "output_sha256": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf"
+    },
+    "Fresh.Nv_Defs": {
+      "status": "checked",
+      "source_sha256": "be99c20433a71d5eb683f99a1d7a539a4c131aa1795250ecd2ad9b57776d77ea",
+      "dependency_output_hashes": {},
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/Nv_Defs.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_Defs.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 2.817,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Nv_Defs.log",
+      "output_sha256": "ddf8b88de879d84bbd467b0a3d1d4dff6e04bad18bfabb0ea5e0defdef12a10e"
+    },
+    "Fresh.TailStrip49Compute": {
+      "status": "checked",
+      "source_sha256": "5665918bf32b2b3ac8ccb1a5a714f0fdcb876160911e071e2d9c2f3c74174662",
+      "dependency_output_hashes": {},
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/TailStrip49Compute.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/TailStrip49Compute.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 0.451,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.TailStrip49Compute.log",
+      "output_sha256": "19408d653384a21e0f327c2246e85df749187b60cbe439b6569c3023a3946a7c"
+    },
+    "Fresh.LandingRule": {
+      "status": "checked",
+      "source_sha256": "699f73d529219431d391e021f0b39a0c16e5f95ffb5eea454ff5ce40a4b01f45",
+      "dependency_output_hashes": {},
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/LandingRule.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/LandingRule.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 22.022,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.LandingRule.log",
+      "output_sha256": "2441483e7724daa8bf349bcfea37c2937b87b4928daba6ad513f72e0b48dd1da"
+    },
+    "Fresh.Localisation": {
+      "status": "checked",
+      "source_sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "dependency_output_hashes": {
+        "Fresh.Framework": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/Localisation.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Localisation.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 14.437,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Localisation.log",
+      "output_sha256": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0"
+    },
+    "Fresh.TailStrip49CertCode": {
+      "status": "checked",
+      "source_sha256": "7b18e28b5c10f30096d8100d627fd769d791afc7f75dd1dc8511f6d25561700f",
+      "dependency_output_hashes": {
+        "Fresh.TailStrip49Compute": "19408d653384a21e0f327c2246e85df749187b60cbe439b6569c3023a3946a7c"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/TailStrip49CertCode.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/TailStrip49CertCode.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 0.4,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.TailStrip49CertCode.log",
+      "output_sha256": "91781f1e277d0818cc37aa98720ba0f713593d3bfcf14bd86212481e81fe2961"
+    },
+    "Fresh.WindowFirstOrder": {
+      "status": "checked",
+      "source_sha256": "5cc8bd3c148fdde03766e841bae339638a620cf294e158c316a7c19b8afe4cfd",
+      "dependency_output_hashes": {
+        "Fresh.Framework": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf",
+        "Fresh.Localisation": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/WindowFirstOrder.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/WindowFirstOrder.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 18.428,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.WindowFirstOrder.log",
+      "output_sha256": "9775ef8a9fe520b0eb46fb8c87597950e5e515e01e3d750db398fb63d6671f34"
+    },
+    "Fresh.Strip49.S04C0422": {
+      "status": "checked",
+      "source_sha256": "62251329bbdc133918d9eefe28a3dbcb987a9a51b27302acff9b4f0fb870e436",
+      "dependency_output_hashes": {
+        "Fresh.TailStrip49CertCode": "91781f1e277d0818cc37aa98720ba0f713593d3bfcf14bd86212481e81fe2961"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/Strip49/S04C0422.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Strip49/S04C0422.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 23.858,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Strip49.S04C0422.log",
+      "output_sha256": "1a527b188bec75492898db606de52dd033e8a33b5cd8b25776a64a7eb5d69776"
+    },
+    "Fresh.TailWidthCertCode": {
+      "status": "checked",
+      "source_sha256": "6cb924435d46e777a2fae6ec5db47e9c9767598fdaf8d16fa36e6659e1f2f22f",
+      "dependency_output_hashes": {
+        "Fresh.TailStrip49CertCode": "91781f1e277d0818cc37aa98720ba0f713593d3bfcf14bd86212481e81fe2961"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/TailWidthCertCode.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/TailWidthCertCode.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 0.463,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.TailWidthCertCode.log",
+      "output_sha256": "06c42c689b45223be0fd94d31e349c671283ab082608ddb6a3d76c0b32e3ef49"
+    },
+    "Fresh.WindowGeneral": {
+      "status": "checked",
+      "source_sha256": "d1a4c8991518cdf14491523d4664222ca1ea965ee38a09ce4ee0c464bdde68a6",
+      "dependency_output_hashes": {
+        "Fresh.Framework": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf",
+        "Fresh.Localisation": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0",
+        "Fresh.WindowFirstOrder": "9775ef8a9fe520b0eb46fb8c87597950e5e515e01e3d750db398fb63d6671f34"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/WindowGeneral.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/WindowGeneral.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 20.003,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.WindowGeneral.log",
+      "output_sha256": "4011981d1fbe8da566f60266815d321a2d41471ece3dd2ed01f4e9c2b6a6f4a3"
+    },
+    "Fresh.TailW.cap17.S26C0000": {
+      "status": "checked",
+      "source_sha256": "4c7498d53a940c7954139f9c24000192c343a09b0356b1e8c7bc5189e122d1f4",
+      "dependency_output_hashes": {
+        "Fresh.TailWidthCertCode": "06c42c689b45223be0fd94d31e349c671283ab082608ddb6a3d76c0b32e3ef49"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/TailW/cap17/S26C0000.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/TailW/cap17/S26C0000.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 0.349,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.TailW.cap17.S26C0000.log",
+      "output_sha256": "02b475330f8290ebb9b33cbe394923d7c4b80b412abf4fed3745c2edc2f92fc7"
+    },
+    "Fresh.TailW.cap51.S01C0590": {
+      "status": "checked",
+      "source_sha256": "f354603fdfc852ff4c44331a0a38ccbd9b37302e18ef9601d961903bd4342028",
+      "dependency_output_hashes": {
+        "Fresh.TailWidthCertCode": "06c42c689b45223be0fd94d31e349c671283ab082608ddb6a3d76c0b32e3ef49"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/TailW/cap51/S01C0590.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/TailW/cap51/S01C0590.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 26.981,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.TailW.cap51.S01C0590.log",
+      "output_sha256": "7bef7d86f2593e71305f5ae68f680e8c60035e87bf94f8313814ebf01948b498"
+    },
+    "Fresh.LandingCert": {
+      "status": "checked",
+      "source_sha256": "9251895f11801bbbdf90effdf5e36c7a256b8770807cdf8e4a7ecb21e61f7c43",
+      "dependency_output_hashes": {
+        "Fresh.Framework": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf",
+        "Fresh.Localisation": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0",
+        "Fresh.WindowFirstOrder": "9775ef8a9fe520b0eb46fb8c87597950e5e515e01e3d750db398fb63d6671f34",
+        "Fresh.WindowGeneral": "4011981d1fbe8da566f60266815d321a2d41471ece3dd2ed01f4e9c2b6a6f4a3",
+        "Fresh.LandingRule": "2441483e7724daa8bf349bcfea37c2937b87b4928daba6ad513f72e0b48dd1da"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/LandingCert.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/LandingCert.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 26.466,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.LandingCert.log",
+      "output_sha256": "abc2796b265544c197ada67de76c679dc1a148190158eeea0e15e9f3b87b2eac"
+    },
+    "Fresh.Cert.G000S3": {
+      "status": "checked",
+      "source_sha256": "76db46dd92d719c78237a44bcb8b7e558d660fc57214a59f538d9bb30a386758",
+      "dependency_output_hashes": {
+        "Fresh.Framework": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf",
+        "Fresh.Localisation": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0",
+        "Fresh.LandingCert": "abc2796b265544c197ada67de76c679dc1a148190158eeea0e15e9f3b87b2eac"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/Cert/G000S3.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Cert/G000S3.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 9.573,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Cert.G000S3.log",
+      "output_sha256": "cf605d23e3a1d3a798a6645083f5aebd8e9a11a75df6d04491112cd6f87e9534"
+    },
+    "Fresh.Cert.G029S1": {
+      "status": "checked",
+      "source_sha256": "c3896d6e4436bcc076504c68dcaeec6c68113024bdde1dbf4ed76bda079ebb83",
+      "dependency_output_hashes": {
+        "Fresh.Framework": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf",
+        "Fresh.Localisation": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0",
+        "Fresh.LandingCert": "abc2796b265544c197ada67de76c679dc1a148190158eeea0e15e9f3b87b2eac"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/Cert/G029S1.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Cert/G029S1.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 10.575,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Cert.G029S1.log",
+      "output_sha256": "4af0bc4ac96f62536b9b56a38dfbe83cbd97cbd5be115e3931fcfa8687a03581"
+    },
+    "Fresh.Cert.G124S2": {
+      "status": "checked",
+      "source_sha256": "948cd46caf4d58221659948393f1c8e445eb02f9cb27919cda70380a61f42487",
+      "dependency_output_hashes": {
+        "Fresh.Framework": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf",
+        "Fresh.Localisation": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0",
+        "Fresh.LandingCert": "abc2796b265544c197ada67de76c679dc1a148190158eeea0e15e9f3b87b2eac"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/Cert/G124S2.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Cert/G124S2.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 24.071,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.Cert.G124S2.log",
+      "output_sha256": "4fce1722b9cb69b70e0ee2e91a9c007ebef35a25342652da98d4699f98c7a1c4"
+    },
+    "Fresh.CertRR.B09836": {
+      "status": "checked",
+      "source_sha256": "d39e9a557cc7359bdf27efcaa5107f91c4b15bc428b45651c2fdbbbd3cf1c12c",
+      "dependency_output_hashes": {
+        "Fresh.Framework": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf",
+        "Fresh.Localisation": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0",
+        "Fresh.LandingCert": "abc2796b265544c197ada67de76c679dc1a148190158eeea0e15e9f3b87b2eac"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/CertRR/B09836.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/CertRR/B09836.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 188.111,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/fresh_isolated_logs_v3/Fresh.CertRR.B09836.20261201T075845096346.log",
+      "output_sha256": "2611cafbd83217aae07c277caf680d0702fa57af2c2ca166dae1f7687f792395"
+    },
+    "Fresh.CertRR.B28993": {
+      "status": "checked",
+      "source_sha256": "50bef68214f95cab625ab1eba5c8f326aacc07453347f746a271aaafe48ad74a",
+      "dependency_output_hashes": {
+        "Fresh.Framework": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf",
+        "Fresh.Localisation": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0",
+        "Fresh.LandingCert": "abc2796b265544c197ada67de76c679dc1a148190158eeea0e15e9f3b87b2eac"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/CertRR/B28993.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/CertRR/B28993.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 91.663,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.CertRR.B28993.log",
+      "output_sha256": "c2adbbdc96e1eaecc3e8c67cb7717580d7d8f5c39e9213f0685ea6aa1457561e"
+    },
+    "Fresh.CertRS.B29062": {
+      "status": "checked",
+      "source_sha256": "6f52f72064415537155a1b2e08227682b3d57c7d109b83c3adf932cf068f54f0",
+      "dependency_output_hashes": {
+        "Fresh.Framework": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf",
+        "Fresh.Localisation": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0",
+        "Fresh.LandingCert": "abc2796b265544c197ada67de76c679dc1a148190158eeea0e15e9f3b87b2eac"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/CertRS/B29062.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/CertRS/B29062.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 54.394,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.CertRS.B29062.log",
+      "output_sha256": "6958a94a43d7415e587232f1a7402a47da5e0af5be58a26019ea30962494fb8d"
+    },
+    "Fresh.Cert.G000S2": {
+      "status": "checked",
+      "source_sha256": "fcbbcd62a9e43c78deb79a4ebd8e4e3f96faff600c3c4d35436dee7a79745842",
+      "dependency_output_hashes": {
+        "Fresh.Framework": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf",
+        "Fresh.Localisation": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0",
+        "Fresh.LandingCert": "abc2796b265544c197ada67de76c679dc1a148190158eeea0e15e9f3b87b2eac"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/Cert/G000S2.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Cert/G000S2.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 68.981,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/fresh_isolated_logs_v3/Fresh.Cert.G000S2.20261201T075458525501.log",
+      "output_sha256": "4d47a1720559e7976a15b505b73f5c0156dd493891d3504322e08e1c7b204e86"
+    },
+    "Fresh.Cert.G000S4": {
+      "status": "checked",
+      "source_sha256": "7fd98c99d2bdfdcb53d7598975d81312f054c19ae42b445f74f2999146a32a51",
+      "dependency_output_hashes": {
+        "Fresh.Framework": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf",
+        "Fresh.Localisation": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0",
+        "Fresh.LandingCert": "abc2796b265544c197ada67de76c679dc1a148190158eeea0e15e9f3b87b2eac"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/Cert/G000S4.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Cert/G000S4.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 65.923,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/fresh_isolated_logs_v3/Fresh.Cert.G000S4.20261201T075607515972.log",
+      "output_sha256": "f016efaf4fc6c8032c320f61b81872424ec8b956775ddf97f3f75c3f60dec4d5"
+    },
+    "Fresh.Cert.G000S5": {
+      "status": "checked",
+      "source_sha256": "eb8770bd964a111150aa2196b159ce08a24b861a8299465d9a09cd88dfd27945",
+      "dependency_output_hashes": {
+        "Fresh.Framework": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf",
+        "Fresh.Localisation": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0",
+        "Fresh.LandingCert": "abc2796b265544c197ada67de76c679dc1a148190158eeea0e15e9f3b87b2eac"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/Cert/G000S5.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Cert/G000S5.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 41.082,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/fresh_isolated_logs_v3/Fresh.Cert.G000S5.20261201T075713441204.log",
+      "output_sha256": "947a6de9276fa5a3fc3fcf0c7e89071fc7a07fdc38680fee44ac144e778d8419"
+    },
+    "Fresh.Cert.G032S3": {
+      "status": "checked",
+      "source_sha256": "3543d6f46753692e2bbbda78efb5a283378778c3588d8a5ef879f47db7a2105c",
+      "dependency_output_hashes": {
+        "Fresh.Framework": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf",
+        "Fresh.Localisation": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0",
+        "Fresh.LandingCert": "abc2796b265544c197ada67de76c679dc1a148190158eeea0e15e9f3b87b2eac"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/Cert/G032S3.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Cert/G032S3.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 50.568,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/fresh_isolated_logs_v3/Fresh.Cert.G032S3.20261201T075754526023.log",
+      "output_sha256": "aaf4e2d674d9b5759c99d36ef20d961adc18c55114a459b5c79757cf997e2e0d"
+    },
+    "Fresh.CertRS.B04438": {
+      "status": "checked",
+      "source_sha256": "2eb0f288099c59bbc350870561b56b3ef3b5fe7a2805dcc54b8ae1dd9d312333",
+      "dependency_output_hashes": {
+        "Fresh.Framework": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf",
+        "Fresh.Localisation": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0",
+        "Fresh.LandingCert": "abc2796b265544c197ada67de76c679dc1a148190158eeea0e15e9f3b87b2eac"
+      },
+      "command": [
+        "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+        "Fresh/CertRS/B04438.lean",
+        "-R",
+        ".",
+        "-o",
+        "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/CertRS/B04438.olean"
+      ],
+      "exit_code": 0,
+      "seconds": 161.724,
+      "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/fresh_isolated_logs_v3/Fresh.CertRS.B04438.20261201T080153218198.log",
+      "output_sha256": "a4c9a52d50e300d12beb4c2bbb8aa365b2392c36550cbab8bcd36583bb7cbf61"
+    }
+  },
+  "lean_version": "Lean (version 4.29.1, arm64-apple-darwin24.6.0, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)",
+  "external_paths": [
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/Cli/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/batteries/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/Qq/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/aesop/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/proofwidgets/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/importGraph/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/plausible/.lake/build/lib/lean",
+    "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/mathlib/.lake/build/lib/lean",
+    "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/lib/lean"
+  ],
+  "requested_targets": [
+    "Fresh.Cert.G000S4",
+    "Fresh.Cert.G000S2",
+    "Fresh.Cert.G000S5",
+    "Fresh.Cert.G032S3",
+    "Fresh.CertRR.B09836",
+    "Fresh.CertRS.B04438"
+  ],
+  "closure_size": 12,
+  "closure_checked": 12,
+  "context": {
+    "compiler_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+    "lake_manifest_sha256": "4e82765d31334ab5d2f20d9ccaa097ef0c4e1b3986b806aba3adaf37b11396d5",
+    "external_paths": [
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/Cli/.lake/build/lib/lean",
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/batteries/.lake/build/lib/lean",
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/Qq/.lake/build/lib/lean",
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/aesop/.lake/build/lib/lean",
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/proofwidgets/.lake/build/lib/lean",
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/importGraph/.lake/build/lib/lean",
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/plausible/.lake/build/lib/lean",
+      "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/.lake/packages/mathlib/.lake/build/lib/lean",
+      "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/lib/lean"
+    ]
+  },
+  "cache_provenance": "v1 trust-boundary manifest checked against current compiler, pins and package HEADs; each source/output/dependency hash revalidated below.",
+  "surface": "fresh",
+  "attempt_history": {
+    "Fresh.CertRR.B09836": [
+      {
+        "status": "timeout",
+        "source_sha256": "d39e9a557cc7359bdf27efcaa5107f91c4b15bc428b45651c2fdbbbd3cf1c12c",
+        "dependency_output_hashes": {
+          "Fresh.Framework": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf",
+          "Fresh.Localisation": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0",
+          "Fresh.LandingCert": "abc2796b265544c197ada67de76c679dc1a148190158eeea0e15e9f3b87b2eac"
+        },
+        "command": [
+          "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+          "Fresh/CertRR/B09836.lean",
+          "-R",
+          ".",
+          "-o",
+          "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/CertRR/B09836.olean"
+        ],
+        "seconds": 120.12,
+        "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_logs/Fresh.CertRR.B09836.log"
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+'Fresh.TwoSixPhase.two_six_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TwoSixPhase.two_six_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TwoSixPhase.two_six_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TwoSixPhase.two_six_all' depends on axioms: [propext, Classical.choice, Quot.sound]

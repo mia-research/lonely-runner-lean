@@ -1,0 +1,7 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BSelectorDec4V6.lean:35:15: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'N8Review.Root50BSelectorDec4V6.B_clear_0_2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BSelectorDec4V6.B_actual_step_confined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BSelectorDec4V6.B_after_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BSelectorDec4V6.B_T_order_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

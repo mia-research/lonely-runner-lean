@@ -1,0 +1,51 @@
+{
+  "record": "ClaudeRoot1NextDec3RecordV1",
+  "date": "2026-12-03",
+  "author": "Claude (report-only worker, item 2 residual after X)",
+  "grade_key": {
+    "DRAFT-L": "Lean statement with complete proof script, not compiled; root owns compiler",
+    "DERIVED": "exact hand derivation, not in Lean"
+  },
+  "status": "DRAFT-L, uncompiled; no acceptance claimed",
+  "credited_candidate_files": [
+    {"file": "ClaudeRoot1NextDec3SelectorV1.lean", "theorems": 10, "axiom_prints": 10, "imports": "ClaudeRoot1Dec3ResidualStepV1", "review": "isolated reviewer: no defect"},
+    {"file": "ClaudeRoot1NextDec3LandingV2.lean", "theorems": 20, "axiom_prints": 20, "imports": "ClaudeRoot1NextDec3SelectorV1"},
+    {"file": "ClaudeRoot1NextDec3TailV2.lean", "theorems": 5, "axiom_prints": 5, "imports": "ClaudeRoot1NextDec3LandingV2"},
+    {"file": "ClaudeRoot1NextDec3AssemblyV2.lean", "theorems": 7, "axiom_prints": 7, "imports": "ClaudeRoot1NextDec3TailV2", "review": "not re-reviewed"}
+  ],
+  "retained_uncredited": [
+    {"file": "ClaudeRoot1NextDec3LandingV1.lean", "defect": "le_of_not_lt unknown identifier, lines 232, 238"},
+    {"file": "ClaudeRoot1NextDec3TailV1.lean", "defect": "fails only through import of LandingV1"},
+    {"file": "ClaudeRoot1NextDec3AssemblyV1.lean", "defect": "le_of_not_lt unknown identifier, lines 167, 172, 185, 202, 211"},
+    {"file": "ClaudeRoot1NextDec3ReportV1.md", "defect": "rules audit: decimals (rule 15), existence frame unnamed (rule 1)"}
+  ],
+  "script": {"file": "ClaudeRoot1NextDec3CheckV1.py", "status": "owed: root run", "parts": ["Root1 domain constants", "Root1V (g2 >= 49/17) constants", "BoxV2 nonempty", "BoxV1 nonempty"]},
+  "report": "ClaudeRoot1NextDec3ReportV2.md",
+  "main_theorem": {
+    "name": "N8Review.ClaudeRoot1NextAssemblyV2.rn_root1_cascade_fixes_ext",
+    "statement": "Root1Domain g -> (ReachesX g -> not XClear g -> YEntry g -> YTailOK g) -> CascadeFixes (readings g) (1/8)",
+    "scope": "conditional; NOT unconditional Root1 closure",
+    "counting_bridge": "none used"
+  },
+  "selector_at_X": {
+    "Y": "X5Band and (WBand -> 57g5 <= 17g6); step 17/g5",
+    "Z": "not X5Band and ZBand; step 49/g6",
+    "W": "WBand and (X5Band -> 17g6 <= 57g5); step 57/g6",
+    "tie": "17g6 = 57g5 assigned to Y"
+  },
+  "resolved_without_extra_hypothesis": ["X->Z fixed", "X->W fixed", "X->Z->Y fixed", "X->W->Y fixed", "X->(Z|W)->Y->W fixed", "Y fixed"],
+  "slow_return": "at Y, x1 (7g5 < 17g1) -> V1 = 9/g1, else x2 (7g5 < 17g2) -> V2 = 9/g2; fixed under VClear1 / VClear2",
+  "not_understood": {
+    "set": "ReachesX and not XClear and YEntry and not YTailOK",
+    "branches": [
+      "x1 return, not VClear1: next blocker x3 lap 2 (17/g3, Z entry only, g3 > 24/5), x4 lap 2 (17/g4), x6 lap 10 (81/g6); landing not understood",
+      "x2 return, not VClear2: additionally x1 lap 1 (9/g1); landing not understood",
+      "x6 lap 8 at Y, not UClear: x1/x2 lap 1 (9/gi) or x4 lap 2 (17/g4); landing not understood"
+    ]
+  },
+  "owed": [
+    "root compile + #print axioms: SelectorV1, LandingV2, TailV2, AssemblyV2",
+    "root run: ClaudeRoot1NextDec3CheckV1.py"
+  ],
+  "not_claimed": ["saved-cell membership or coverage (band worker)", "item 1 (h1 worker)", "population or gap counts"]
+}

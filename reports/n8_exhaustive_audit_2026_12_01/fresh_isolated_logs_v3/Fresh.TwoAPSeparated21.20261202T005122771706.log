@@ -1,0 +1,8 @@
+Fresh/TwoAPSeparated21.lean:51:15: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Fresh.TwoAPSeparated21.separated_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TwoAPSeparated21.max_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TwoAPSeparated21.separated_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TwoAPSeparated21.separatedTwoAP21_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TwoAPSeparated21.far96_imp_separated21' depends on axioms: [propext, Classical.choice, Quot.sound]

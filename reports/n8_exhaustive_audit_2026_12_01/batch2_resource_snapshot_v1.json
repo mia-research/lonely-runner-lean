@@ -1,0 +1,5 @@
+{
+  "recorded_at_utc": "2026-12-01T07:57:45.593424+00:00",
+  "sysctl": "hw.memsize: 25769803776\nhw.ncpu: 10\nvm.swapusage: total = 8192.00M  used = 6872.88M  free = 1319.12M  (encrypted)\n",
+  "note": "Read-only shared-machine snapshot; not a causal performance test. Other processes remain untouched."
+}

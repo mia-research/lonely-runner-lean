@@ -1,0 +1,14 @@
+{
+  "observed_at_utc": "2026-12-01T10:19:44.356837+00:00",
+  "artifact": "/Users/trentpalelei/Desktop/Math Ex/experiments/n8/bandwin4143_41_43_refined_v1.jsonl",
+  "bytes": 755272,
+  "sha256": "e24998cec55fe04906140633e691e4fc651fe1cfdaf80d559c28f451df9bc4be",
+  "changed_during_read": false,
+  "newline_terminated": true,
+  "stored_lines": 2004,
+  "frozen_baseline_prefix_preserved": true,
+  "batch5_observed_revision_is_exact_prefix": true,
+  "batch5_revision_prefix_file": "batch7_band4143_batch5_revision_prefix_v1.jsonl",
+  "observed_snapshot_file": "batch7_band4143_observed_revision_v1.jsonl",
+  "boundary": "Dated growing-data snapshot, not passB completion, certificate evaluation or universal coverage."
+}

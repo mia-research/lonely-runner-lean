@@ -1,0 +1,76 @@
+{
+  "families": {
+    "Strip49": {
+      "source_files": 5718,
+      "regular_chunks": 4599,
+      "cut_roots": 373,
+      "cut_subtrees": 1093,
+      "aggregate_slices": 26,
+      "expected_full_roots": 142506,
+      "source_units_total_roots": 142506,
+      "parse_or_cut_issues": [],
+      "baseline_source_path_set_difference": {
+        "removed": [],
+        "added": []
+      }
+    },
+    "cap17": {
+      "source_files": 322,
+      "regular_chunks": 235,
+      "cut_roots": 27,
+      "cut_subtrees": 61,
+      "aggregate_slices": 26,
+      "expected_full_roots": 142506,
+      "source_units_total_roots": 142506,
+      "parse_or_cut_issues": [],
+      "baseline_source_path_set_difference": {
+        "removed": [],
+        "added": []
+      }
+    },
+    "cap51": {
+      "source_files": 3394,
+      "regular_chunks": 2999,
+      "cut_roots": 134,
+      "cut_subtrees": 394,
+      "aggregate_slices": 1,
+      "expected_full_roots": 142506,
+      "source_units_total_roots": 122031,
+      "parse_or_cut_issues": [],
+      "baseline_source_path_set_difference": {
+        "removed": [],
+        "added": []
+      }
+    },
+    "twofast": {
+      "source_files": 91,
+      "regular_chunks": 65,
+      "cut_roots": 0,
+      "cut_subtrees": 0,
+      "aggregate_slices": 26,
+      "expected_full_roots": 142506,
+      "source_units_total_roots": 142506,
+      "parse_or_cut_issues": [],
+      "baseline_source_path_set_difference": {
+        "removed": [],
+        "added": []
+      }
+    },
+    "threefast": {
+      "source_files": 70,
+      "regular_chunks": 44,
+      "cut_roots": 0,
+      "cut_subtrees": 0,
+      "aggregate_slices": 26,
+      "expected_full_roots": 142506,
+      "source_units_total_roots": 142506,
+      "parse_or_cut_issues": [],
+      "baseline_source_path_set_difference": {
+        "removed": [],
+        "added": []
+      }
+    }
+  },
+  "issues": [],
+  "hash_drift": []
+}

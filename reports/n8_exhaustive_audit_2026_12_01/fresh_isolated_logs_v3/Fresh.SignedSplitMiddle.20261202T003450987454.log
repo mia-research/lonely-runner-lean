@@ -1,0 +1,140 @@
+'Fresh.SplitAPBands.signed_chart_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_31' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fresh/SignedSplitMiddle.lean:885:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SignedSplitMiddle.lean:887:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SignedSplitMiddle.lean:885:50: warning: 'nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SignedSplitMiddle.lean:887:50: warning: 'nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.SplitAPBands.signed_chart_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_36' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fresh/SignedSplitMiddle.lean:1018:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SignedSplitMiddle.lean:1020:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SignedSplitMiddle.lean:1018:50: warning: 'nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SignedSplitMiddle.lean:1020:50: warning: 'nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.SplitAPBands.signed_chart_37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_39' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_40' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_44' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fresh/SignedSplitMiddle.lean:1224:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SignedSplitMiddle.lean:1226:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SignedSplitMiddle.lean:1228:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SignedSplitMiddle.lean:1224:50: warning: 'nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SignedSplitMiddle.lean:1226:50: warning: 'nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SignedSplitMiddle.lean:1228:50: warning: 'nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.SplitAPBands.signed_chart_45' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fresh/SignedSplitMiddle.lean:1251:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SignedSplitMiddle.lean:1253:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SignedSplitMiddle.lean:1255:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SignedSplitMiddle.lean:1251:50: warning: 'nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SignedSplitMiddle.lean:1253:50: warning: 'nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SignedSplitMiddle.lean:1255:50: warning: 'nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.SplitAPBands.signed_chart_46' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fresh/SignedSplitMiddle.lean:1277:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SignedSplitMiddle.lean:1279:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SignedSplitMiddle.lean:1281:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Fresh/SignedSplitMiddle.lean:1277:50: warning: 'nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SignedSplitMiddle.lean:1279:50: warning: 'nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Fresh/SignedSplitMiddle.lean:1281:50: warning: 'nlinarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Fresh.SplitAPBands.signed_chart_47' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_chart_48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_strip_r1_m5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_strip_r1_m4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_strip_r1_m3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_strip_r1_m2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_strip_r1_m1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_strip_r2_m4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_strip_r2_m3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_strip_r2_m2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_strip_r2_m1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_strip_r3_m3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_strip_r3_m2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_strip_r3_m1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.SplitAPBands.signed_split_middle' depends on axioms: [propext, Classical.choice, Quot.sound]

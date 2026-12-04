@@ -1,0 +1,4 @@
+'Fresh.OneMover.selfland_of_first' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.zone_lo' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.clear_at_end' depends on axioms: [propext, choice, Quot.sound]
+'Fresh.OneMover.inway_before' depends on axioms: [propext, choice, Quot.sound]

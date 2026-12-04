@@ -1,0 +1,4 @@
+'N8Review.Root1LowG4RollingDec3V3.low_g4_excludes_AReached' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1LowG4RollingDec3V3.no_ReachesX_of_low_g4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1LowG4RollingDec3V3.cell1_cascade_fixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1LowG4RollingDec3V3.cell4_cascade_fixes' depends on axioms: [propext, Classical.choice, Quot.sound]

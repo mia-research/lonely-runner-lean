@@ -1,0 +1,36 @@
+{
+  "record": "ClaudeRoot1X4FreshRollingDec3RecordV1",
+  "item": 2,
+  "date": "2026-12-03",
+  "report": "ClaudeRoot1X4FreshRollingDec3ReportV1.md",
+  "grade": "DRAFT (not compiled, not accepted)",
+  "branch": "YEntry; x1 clear at Y; x2 active at Y; Y->V2; X4Sel V2->X4=17/g4; X1W X4->V1f=9/g1 (fresh)",
+  "history_used": ["B4: 15g2<9g4<17g2", "X1W: 7g4<17g1<9g4", "fresh: 9g1<=7g2 ([L] rx_x1_fresh)", "h2: 7g5<17g2"],
+  "not_used": "RollingV1Landing bound g1>343/153 (recapture history)",
+  "modules": [
+    {"file": "ClaudeRoot1X4FreshRollingDec3PhaseV1.lean", "namespace": "N8Review.ClaudeRoot1X4FreshPhase", "imports": "ClaudeRoot1X4RollingDec3MoveV1",
+     "defs": ["F6b", "F6c", "V1fClear"],
+     "theorems": ["rf_g1_bounds", "rf_clear_core", "rf_x3_clear", "rf_x3_phase", "rf_x5_clear", "rf_x5_phase", "rf_x6_clear", "rf_x6a_phase", "rf_step_fixed", "rf_x5_over_x6a", "rf_x3_over_x6c"]},
+    {"file": "ClaudeRoot1X4FreshRollingDec3ComposeV1.lean", "namespace": "N8Review.ClaudeRoot1X4FreshCompose", "imports": ["ClaudeRoot1X4FreshRollingDec3PhaseV1", "ClaudeRoot1RollingDec3ComposeV3"],
+     "defs": ["X4TailF", "V2TailOKF", "YTailOKF"],
+     "theorems": ["rf_X4_fixes_fresh", "rf_X4_fixes_all", "rf_tailN_of_F", "rf_residual_cascade_fixes", "rf_root1_cascade_fixes_ext"]}
+  ],
+  "script": {"file": "ClaudeRoot1X4FreshRollingDec3CheckV1.py", "rows": 17, "status": "owed: root run"},
+  "results": {
+    "automatic_at_V1f": "x0, x1, x2 (lap 1), x4 (lap 2; reading in (17,153/7)) clear on the whole branch",
+    "blockers": "x3 lap 2 iff 9g3<17g1 (17/g3); x5 lap 4 iff 31g1<9g5 (33/g5); x6 lap 12 iff 9g6<97g1 (97/g6), lap 13 F6b (105/g6), lap 14 F6c (113/g6)",
+    "rf_X4_fixes_fresh": "fresh landing resolved on exact subfamily V1fClear",
+    "rf_X4_fixes_all": "X4 antecedent of V2TailOK discharged on X4TailF = (not X1W -> X4Clear) and (X1W -> V1fClear)",
+    "selector_forced": ["33/g5 > 97/g6 (97g5<33g6)", "17/g3 > 113/g6 (17g6<113g3)"],
+    "selector_point_dependent": ["17/g3 vs 33/g5", "17/g3 vs 97/g6", "17/g3 vs 105/g6", "33/g5 vs 105/g6", "33/g5 vs 113/g6"]
+  },
+  "scope": "conditional; NOT Root1 closure; no strictness claimed; physical join owed at its own scope",
+  "not_understood": [
+    "V1f not V1fClear: selector partly forced, no landing",
+    "X4 with x1 inactive, x5 lap 3 / x6 lap 10-11: selector and landing",
+    "V2->81/g6 (X6Sel): landing",
+    "recapture V1 not V1Clear",
+    "x1 returns at Y not VClear1R; x6 lap 8 at Y not UClear"
+  ],
+  "owed": ["root serial compile FreshPhaseV1 then FreshComposeV1", "root run of check script", "root math and frame review"]
+}

@@ -1,0 +1,35 @@
+{
+  "exit_code": 1,
+  "elapsed_seconds": 38.39452308299951,
+  "source_sha256": "222ea2ec59a62620bbc974c75a6a975748ddc96f9d2c907f343d5f69a3f80866",
+  "output_sha256": null,
+  "log_sha256": "63c2cf97369a69ebb04be34dabb2ca503453806ba52fb2bc3f56fa247ab7f607",
+  "axiom_rows": [
+    [
+      "N8Review.Root1EndpointSlowTransfer.clear_of_product_window",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Root1EndpointSlowTransfer.endpoint_bounds",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "N8Review.Root1EndpointSlowTransfer.slow_clear_at_fast_endpoint",
+      "propext,\n sorryAx,\n Classical.choice,\n Quot.sound"
+    ]
+  ],
+  "canonical_dependencies": {
+    "Fresh.Localisation": {
+      "source_sha256": "92c5e69aa07114ebd7cf11221ed3ddba35fba7bbc0d83da4d266d0cd428e9b60",
+      "output_sha256": "e78bf7981fc3d816cdb1ef969dddcd8059b58d03b39307c8ce4e3f093ece3cd0"
+    },
+    "Fresh.Framework": {
+      "source_sha256": "092893c31215d45d238c8231d9c0a5b67dcbc53a9b90e4ab8036a0c36acf5d33",
+      "output_sha256": "4c0cb59e0aa1efe3843eb70fb2a69b744d49d4950e76f656102fc3a9312ea2cf"
+    }
+  },
+  "report_dependencies": {},
+  "compiler_sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+  "canonical_manifest_unchanged": true,
+  "trust_boundary": "Checked local sources/output hashes; external pinned package/toolchain artifacts trusted."
+}

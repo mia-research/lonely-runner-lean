@@ -1,0 +1,33 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYClearMActiveNRawJoinDec4V4.lean:77:13: warning: unused variable `hmK`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYClearMActiveNRawJoinDec4V4.lean:78:13: warning: unused variable `hcK`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYClearMActiveNRawJoinDec4V4.lean:78:31: warning: unused variable `hfK`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYClearMActiveNRawJoinDec4V4.lean:79:15: warning: unused variable `hfc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYClearMActiveNRawJoinDec4V4.lean:79:31: warning: unused variable `hcx`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYClearMActiveNRawJoinDec4V4.lean:79:47: warning: unused variable `hxb'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYClearMActiveNRawJoinDec4V4.lean:80:15: warning: unused variable `hHlo`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/TailFreshOutsiderYClearMActiveNRawJoinDec4V4.lean:80:30: warning: unused variable `hHhi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'_private.TailFreshOutsiderYClearMActiveNRawJoinDec4V4.0.N8Review.TailFreshOutsiderYClearMActiveNRawJoinDec4V4.AtPResult' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.TailFreshOutsiderYClearMActiveNRawJoinDec4V4.0.N8Review.TailFreshOutsiderYClearMActiveNRawJoinDec4V4.FreshAtNOutcome' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.TailFreshOutsiderYClearMActiveNRawJoinDec4V4.actual_prefix_fresh_y_clear_M_active_N' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

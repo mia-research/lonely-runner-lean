@@ -1,0 +1,489 @@
+{
+  "rules": [
+    13,
+    17,
+    18,
+    20,
+    22
+  ],
+  "observed_utc": "2026-12-01T08:49:17.069373+00:00",
+  "scope": "Exact matching across audited assembly, finite reduction and local forcing pieces only; not exhaustive global absence or proof closure. No builds/active edits/integration implementation.",
+  "status_meanings": {
+    "discharged": "The named restricted premise/capability is already supplied by an existing inspected theorem/body. Does not imply all source dependencies replayed.",
+    "matching-but-unwired": "Exact or explicitly described semantic match exists but is not supplied by the inspected current consumer; not automatically trivial to integrate.",
+    "domain-mismatch": "Compared statements have different/overbroad domains or premise direction; valid narrower results remain credited.",
+    "remaining mathematical premise in inspected consumer": "An ordinary premise remains in the inspected theorem body; not a global absence claim.",
+    "unverified": "Verification/source/replay linkage not yet established, distinct from mathematical inexistence."
+  },
+  "input_hashes": {
+    "batch4_integration_source_evidence_v1.json": "f2c3219639cccf4b2452f842d6fdc16e1d2fe13d204f1826cb33dce4fb96f149",
+    "batch4_initial_replay_snapshot_v1.json": "8c54a1eef48ba18a5de90ab9987262e3128b4bc3e417ee09b9da6b9b65f78593",
+    "semantic_findings.md": "48ac062e8003dc617def96845af1b215afe59b1c07b553d484645d907675f710",
+    "target_routes_reconciliation_v1.md": "7ec803f8fa1e6d055b7ad5c650a2b18da746e78f3c4fafe2ba26288988f2eae6",
+    "batch2_landing_semantics_v1.md": "e55b21eca876729181b7847ccbad124bf6a1205147a5782dea586780f179e0b4",
+    "batch3_checker_core_semantics_v1.md": "a6cc3486dc61b1abdb4721629798d864a2141283a293d3c6baae0f8675af4700"
+  },
+  "counts": {
+    "discharged": 8,
+    "matching-but-unwired": 3,
+    "domain-mismatch": 5,
+    "remaining mathematical premise in inspected consumer": 9,
+    "unverified": 1
+  },
+  "source_evidence": "batch4_integration_source_evidence_v1.json",
+  "replay_boundary": "Only rebuilt local dependencies; external package/toolchain oleans trusted. No existing campaign build fallback.",
+  "rows": [
+    {
+      "id": "M4",
+      "status": "discharged",
+      "obligation": "Pinned M4 exclusion input of terminal assembly",
+      "existing_capability": "m4BoxNoCarvePinned_proved; allC_ok and trip_eq feed m4Pinned_of_zchunks",
+      "exact_domain_and_quantifiers": "∀n:Fin7→ℤ, InRange17 n→HasLeast n→¬M1Cond n→¬IsChainBox n→∀g,face bounds→(∃i,gi=1)→NoCarve g",
+      "inspected_consumer": "BandAssembly6.lonelyRunnerEight_of_band_tail6 / filterAssembly_of_bandData6",
+      "matching_disposition": "Exact named premise supplied in actual terminal body; old OWED marker is not this consumer’s remaining mathematical premise. Generated dependency replay separate.",
+      "source_references": [
+        "FilterAssemblyPerBoxV2:34",
+        "M4ZoneFinal:175,178,180",
+        "BandAssembly6:31,43"
+      ],
+      "prior_evidence": [],
+      "provisional_covering": true,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "CHAIN",
+      "status": "discharged",
+      "obligation": "Pinned chain input",
+      "existing_capability": "chainBoxSoundPinned_proved; enumerates73 chain boxes and existing cz_0…cz_72",
+      "exact_domain_and_quantifiers": "∀n,InRange17 n→IsChainBox n→∀g,face bounds→(∃i,gi=1)→NoCarve g ∨∃s∈[9,15],all readers clear",
+      "inspected_consumer": "Same terminal assembly as M4",
+      "matching_disposition": "Exact named premise supplied by actual body; source credit retained without inferring every generated proof replay.",
+      "source_references": [
+        "FilterAssemblyPerBoxV2:40",
+        "ChainZoneFinal:27",
+        "BandAssembly6:43"
+      ],
+      "prior_evidence": [],
+      "provisional_covering": true,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "SORT",
+      "status": "matching-but-unwired",
+      "obligation": "BandComp terminal hSort argument",
+      "existing_capability": "SortPerm7.hSort_discharged, derived from exists_perm_sorted",
+      "exact_domain_and_quantifiers": "∀g:Fin7→ℝ,BandRange g→∃σ:Perm Fin7,BandSorted(g∘σ); stronger general sorter needs no range",
+      "inspected_consumer": "BandComp.lonelyRunnerEight_of_trancheSlots: hSort remains a supplied argument",
+      "matching_disposition": "Exact slot-shape theorem exists. Inspected terminal body does not specialize itself with that theorem; this is a local wiring match, not proof closure or an assertion that every integration is trivial.",
+      "source_references": [
+        "SortPerm7:26,107",
+        "BandComp:762"
+      ],
+      "prior_evidence": [],
+      "provisional_covering": false,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "R1",
+      "status": "domain-mismatch",
+      "obligation": "Universal R=1 zone avoidance in BandComp wrapper",
+      "existing_capability": "Existing per-tuple avoidance case split; BandAssembly6 terminal has no hR1 argument",
+      "exact_domain_and_quantifiers": "hR1 asks ∀g,BandRange g→∀i,AvoidsZonesAtOne(gi), false at [1,8,18,19,20,21,22]",
+      "inspected_consumer": "BandComp:639/693 bodies never use hR1; terminal:762 still takes it",
+      "matching_disposition": "Feature: reading8 lies strictly in lap1 zone(7,9). Forced failure follows7<8<9; the physical positive-distinct realization already recorded. Wrapper-domain defect, different from valid per-tuple mechanism. Direct BandAssembly6 remains conditional on band+tail; it does not prove either.",
+      "source_references": [
+        "BandNoCarve:30,37",
+        "BandComp:639,693,751,762",
+        "BandAssembly6:43"
+      ],
+      "prior_evidence": [
+        "semantic_findings.md"
+      ],
+      "provisional_covering": true,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "CAP17",
+      "status": "domain-mismatch",
+      "obligation": "TailDispatchSlots.cap17",
+      "existing_capability": "Valid cap17 kernel sector already exists",
+      "exact_domain_and_quantifiers": "Field:∀g,BandSorted g→g5≤17→BandClearPoint g. Valid theorem additionally g0=1,Monotone g,50≤g6",
+      "inspected_consumer": "TailDispatchRebuilt.tailAbove51_of_dispatch uses S.cap17 at intended pinned above51 tuple",
+      "matching_disposition": "Feature: overbroad field admits g≡0; it forces1/8≤distInt0=0. Missing pin/fast conditions explain contradiction. Valid sector excludes that tuple; no sector mathematics is disproved.",
+      "source_references": [
+        "TailDispatchRebuilt:121,238,332",
+        "TailSlowWidthKernel:101",
+        "BandNoCarve:37"
+      ],
+      "prior_evidence": [
+        "semantic_findings.md"
+      ],
+      "provisional_covering": true,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "TAIL-SECTORS",
+      "status": "discharged",
+      "obligation": "Slow/two/three-fast sector implications on intended normalized domain",
+      "existing_capability": "Existing cap17,cap51,twoFast,threeFast kernel theorems, consumed by retained-residual router",
+      "exact_domain_and_quantifiers": "Pin g0=1,Monotone g; cap17:g5≤17,g6≥50; cap51:g5≤51,g6≥128; twofast:g4≤17,g5≥40; threefast:g3≤17,0<g4,8/g5+2/g4≤1/6",
+      "inspected_consumer": "TailTwoFastKernel.bandClearPoint_above51_of_retained_residual_kernel",
+      "matching_disposition": "Actual calls discharge these branches; all concrete certificate/source replay remains separate. Above51 and pin/monotonicity provide needed positivity in branch.",
+      "source_references": [
+        "TailSlowWidthKernel:101,112",
+        "TailTwoFastKernel:171,194,251"
+      ],
+      "prior_evidence": [
+        "batch3_checker_core_semantics_v1.md"
+      ],
+      "provisional_covering": true,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "TAIL-RESIDUAL",
+      "status": "remaining mathematical premise in inspected consumer",
+      "obligation": "Remaining above51 clear-point premise",
+      "existing_capability": "Valid retained-residual router narrows failed sectors and near-core branch",
+      "exact_domain_and_quantifiers": "∀g,g0=1→Monotone g→51<g6→17<g5→(g5≤51→g6<128)→(g4≤17→g5<40)→(g3≤17→1/6<8/g5+2/g4)→(∃j≠6,1/1000<|gj−narrowCore j|)→BandClearPoint g",
+      "inspected_consumer": "TailTwoFastKernel:251; strip:123 separately accepts physical above51 landing",
+      "matching_disposition": "This exact residual remains an argument here; historical TailResidual has additional failed-sector conditions and is not silently the same premise. Existing residual reductions are preserved, not assumed paid.",
+      "source_references": [
+        "TailTwoFastKernel:251",
+        "TailStrip49Kernel:123"
+      ],
+      "prior_evidence": [
+        "target_routes_reconciliation_v1.md"
+      ],
+      "provisional_covering": true,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "STRIP",
+      "status": "discharged",
+      "obligation": "Pay [49,51] portion when above51 supplied",
+      "existing_capability": "TailStrip49Kernel.tailBelow17_of_above51",
+      "exact_domain_and_quantifiers": "Above:∀physical v,hv,k,m,hm,(∃d∈disparities,51m<d)→CascadeLandsBelow17; output TailBelow17 handles∃d>49m",
+      "inspected_consumer": "TailDispatchRebuilt.tailBelow17_rebuilt already calls it; strip body separately uses checked strip theorem",
+      "matching_disposition": "Actual reusable assembly already written; does not prove above51 argument.",
+      "source_references": [
+        "TailStrip49Kernel:93,123",
+        "TailDispatchRebuilt:332"
+      ],
+      "prior_evidence": [],
+      "provisional_covering": true,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "PERM",
+      "status": "domain-mismatch",
+      "obligation": "BandComp unrestricted hSwvPerm / hPinchPerm slots",
+      "existing_capability": "Conditional side-window transport and sorted-cover consumers exist",
+      "exact_domain_and_quantifiers": "hSwvPerm:∀g,∀σ,BandSideWindowV(g∘σ)→BandSideWindowV g. Existing side-window theorem needsσ0=0; sorted-cover version needs g0=1 and chosen sort fixing0",
+      "inspected_consumer": "BandComp.bandCertData6_of_tranches; bandSideWindowV_g_of_sortedCover; bandPinch_g_of_sortedCover",
+      "matching_disposition": "Pin-preserving transport cannot be substituted for arbitrary permutation as stated. Sort existence alone supplies no pin-fixing assertion. Pinch consumer explicitly retains unrestricted hPinchPerm. This is a quantified-domain mismatch; no new counterexample asserted.",
+      "source_references": [
+        "BandComp:419,594,609,693"
+      ],
+      "prior_evidence": [],
+      "provisional_covering": false,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "BAND",
+      "status": "remaining mathematical premise in inspected consumer",
+      "obligation": "Extended band datum",
+      "existing_capability": "Six-schema soundness and terminal composition already supplied",
+      "exact_domain_and_quantifiers": "BandCertData6:=∀g,BandRange g→BandCertData5 g∨BandSideWindowV g. BandRange:all gi∈[1,49],some>17,some=1",
+      "inspected_consumer": "BandAssembly6.lonelyRunnerEight_of_band_tail6(hBand)(hTail)",
+      "matching_disposition": "Generic soundness provides clear points and landing from hBand; terminal still takes hBand and TailBelow17. Neither global predicate follows from schema names or existence of recorded pieces alone.",
+      "source_references": [
+        "BandCertDataExt:64,84,92",
+        "BandAssembly6:43"
+      ],
+      "prior_evidence": [],
+      "provisional_covering": true,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "TRANCHES",
+      "status": "remaining mathematical premise in inspected consumer",
+      "obligation": "Domain membership needed by h1723/h2529",
+      "existing_capability": "h1723_discharged / bandWin2529_slot provide actual membership-to-slot implications",
+      "exact_domain_and_quantifiers": "h1723 requires∀sorted BandRange gs with17≤gs6<23,Band1723Cover gs. h2529_slot requires BulkRowCover gs∨one of153 gcov_k gs for each tuple with25≤gs6<29",
+      "inspected_consumer": "BandComp tranche arguments",
+      "matching_disposition": "Do not relabel membership-to-certificate soundness as universal tranche totality. Other tranche slots remain exactly as recorded in full source body; this row does not assert a global absence of alternatives.",
+      "source_references": [
+        "Band1723Tranche:76",
+        "BandWin2529Grand:975",
+        "BandComp:693"
+      ],
+      "prior_evidence": [],
+      "provisional_covering": true,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "SCHEMA-EXPRESSIVITY",
+      "status": "matching-but-unwired",
+      "obligation": "Interpret whether recorded off-plane non-fit proves five-schema proposition false",
+      "existing_capability": "Experimental bandCertData_iff_clear plus current clearPoint_of_bandCert6",
+      "exact_domain_and_quantifiers": "BandCertData↔∀g,BandRange g→BandClearPoint g; reverse constructs singleton FixedClearCert with faces g,g or W1 witness. Current sixth schema also supplies a clear point",
+      "inspected_consumer": "Experimental equivalence versus current BandAssembly6 explanatory header",
+      "matching_disposition": "Recorded0/1018 region fits is not a proof that existential BandCertData is false or that no logical six-to-five implication can exist. The existing implications line up semantically; no new combined theorem is implemented or replayed here, and no universal datum is supplied.",
+      "source_references": [
+        "BandCertSemantics:8",
+        "BandCertDataExt:84",
+        "BandAssembly6:1"
+      ],
+      "prior_evidence": [
+        "batch2_landing_semantics_v1.md"
+      ],
+      "provisional_covering": true,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "SORTED-BAND-ALT",
+      "status": "matching-but-unwired",
+      "obligation": "Consumer-level band premise avoiding position-schema transport",
+      "existing_capability": "Historical BandZoneAssembly supplies sorted-clear-point-to-OutsideBelow17 and terminal assembly",
+      "exact_domain_and_quantifiers": "BandClearSorted:=∀f,f0=1→Monotone f→all fi∈[1,49]→17<f6→BandClearPoint f",
+      "inspected_consumer": "Historical outsideBelow17_of_bandClearSorted and lonelyRunnerEight_of_bandClear_tail",
+      "matching_disposition": "Existing alternative transports actual witness under sorting; it is not an active-tree wired replacement and still takes the universal sorted premise+tail. Historical dependency/replay compatibility unverified.",
+      "source_references": [
+        "historical d2ee88c7:38,43,65,86"
+      ],
+      "prior_evidence": [
+        "target_routes_reconciliation_v1.md"
+      ],
+      "provisional_covering": true,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "ROOTS",
+      "status": "discharged",
+      "obligation": "Real tuple to finite root family",
+      "existing_capability": "TailStrip49.roots_cover",
+      "exact_domain_and_quantifiers": "∀real g:Fin7→ℝ,g0=1→Monotone g→g5≤51→∃1≤a≤b≤c≤d≤e≤26,inBox(root a b c d e)g",
+      "inspected_consumer": "Cert.cells_of_slices and Width.widthCells_of_slices",
+      "matching_disposition": "Actual source calls already connect roots to certificate soundness. Continuous parameters, endpoints and repeated roots included; do not recreate a sampling-to-real-domain reduction.",
+      "source_references": [
+        "TailStrip49Cover:341",
+        "TailStrip49Cert:370",
+        "TailWidthCert:234"
+      ],
+      "prior_evidence": [
+        "batch3_checker_core_source_statements_v1.json",
+        "batch3_reference_signature_comparison_v1.json"
+      ],
+      "provisional_covering": true,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "CONCRETE-CHECKS",
+      "status": "unverified",
+      "obligation": "Present source replay of complete concrete all-slice assertions",
+      "existing_capability": "Existing allSlices / allSlicesCap17/Cap51 / twofast/threefast consumers are written",
+      "exact_domain_and_quantifiers": "Generic code soundness takes checker=true; all-slice theorem quantifies every tuple of all26 slices",
+      "inspected_consumer": "Kernel concrete certificate assemblies",
+      "matching_disposition": "Source availability, generated assertion acceptance, core replay and reference artifact inspection are distinct. Batch4-start snapshot does not record these kernel modules checked. Prior cap51 reconciliation remains applicable; no live-generation completion inferred.",
+      "source_references": [
+        "TailStrip49Kernel:47",
+        "TailSlowWidthKernel:77,88"
+      ],
+      "prior_evidence": [
+        "cap51_source_reconciliation_v1.md",
+        "batch3_checker_core_semantics_v1.md"
+      ],
+      "provisional_covering": true,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "FINITE-RELATION",
+      "status": "remaining mathematical premise in inspected consumer",
+      "obligation": "Per-exact-relation isolation",
+      "existing_capability": "Existing finite catalogue witness-or-exact-relation reduction and target equivalence",
+      "exact_domain_and_quantifiers": "∀m∈catalogue7,∀physical v,hv,∀k,frequency m(disparities)=0→Isolation v k",
+      "inspected_consumer": "FiniteRelations.lonelyRunnerEight_iff_exact_types",
+      "matching_disposition": "Reduction is genuinely proved, including arbitrary real arrangements before fixing; the per-type clearance remains input. It is not merely14 labels after landing. Current transfer artifact already available; historical/source status not fresh replay.",
+      "source_references": [
+        "FiniteRelations transfer:454,478"
+      ],
+      "prior_evidence": [
+        "target_routes_reconciliation_v1.md"
+      ],
+      "provisional_covering": false,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "FINITE-RANK4",
+      "status": "remaining mathematical premise in inspected consumer",
+      "obligation": "Clearance inside finite rank4 exact-kernel family",
+      "existing_capability": "positive_clear_or_exact_four_kernel and lonelyRunnerEight_iff_exact_four_kernels",
+      "exact_domain_and_quantifiers": "∃N,positive vector strictly clears OR lies in rank4 kernel of bounded RowTable; target iff∀rank4 A:RowTable7 4 N,∀physical v,k,disparity vector∈ker(A)→Isolation v k",
+      "inspected_consumer": "ExactFourReduction target equivalence",
+      "matching_disposition": "Continuous parameters remain inside kernels; no isolation-on-all-kernels proof is supplied by reduction itself. Preserve existing finite reduction without treating it as finite cascade-word exhaustion.",
+      "source_references": [
+        "ExactFourReduction transfer:10,70"
+      ],
+      "prior_evidence": [
+        "target_routes_reconciliation_v1.md"
+      ],
+      "provisional_covering": false,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "FINITE-PROFILES",
+      "status": "remaining mathematical premise in inspected consumer",
+      "obligation": "Per-profile modular clearance",
+      "existing_capability": "Existing finite positive-integer profile and ProfileCertificate sufficiency",
+      "exact_domain_and_quantifiers": "∃finite F of positive q:Fin7→ℤ,(∀q∈F,ProfileCertificate q)→ExistenceAt8_cascade∧LonelyRunnerEight",
+      "inspected_consumer": "ExactClassicalBridge.classical_eight_of_finite_certificates",
+      "matching_disposition": "Finite sufficiency already written; does not exhibit newly checked F/certificates in this batch. Historical route, not proposed replacement research.",
+      "source_references": [
+        "ExactClassicalBridge transfer:110,176"
+      ],
+      "prior_evidence": [
+        "target_routes_reconciliation_v1.md"
+      ],
+      "provisional_covering": false,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "APPEND",
+      "status": "discharged",
+      "obligation": "Generic append input of historical complete_tail_dispatch",
+      "existing_capability": "complete_tail_dispatch_of_prefix invokes fast_append_of_open_window for n≤2",
+      "exact_domain_and_quantifiers": "For hB:1≤B,initial TailDispatch line six B 0, and∀B≥1,StrictSixPrefix B, returns∃B′≥B,TailDispatch line six B′ 2",
+      "inspected_consumer": "Historical TailResidualAssembly:186→TailStructuralReduction:29",
+      "matching_disposition": "Append premise already discharged conditionally by actual call for both block sizes. It is not an unwritten generic append theorem. PrefixClear and initial dispatch remain separate arguments.",
+      "source_references": [
+        "historical2f601c53:186",
+        "historical7d9c2d62:29"
+      ],
+      "prior_evidence": [
+        "target_routes_reconciliation_v1.md"
+      ],
+      "provisional_covering": true,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "STRICT-PREFIX",
+      "status": "remaining mathematical premise in inspected consumer",
+      "obligation": "Strict prefix input of the historical append consumer",
+      "existing_capability": "StrictSixPrefix definition and conditional append consumer already present",
+      "exact_domain_and_quantifiers": "∀B≥1,∀r:Fin5→ℝ,all ri∈[1,B]→∃t in OPEN(1/8,7/8)∪(9/8,15/8),∀i,distInt(ri*t)>1/8",
+      "inspected_consumer": "complete_tail_dispatch_of_prefix",
+      "matching_disposition": "Local weak first-isolation theorem does not match this strict all-prefix/open-window assertion. Bounded retained residual also remains a separate premise of other historical assembly. No incompatibility proof or new conjectured gap beyond this consumer is asserted.",
+      "source_references": [
+        "historical7d9c2d62:9",
+        "historical2f601c53:186"
+      ],
+      "prior_evidence": [],
+      "provisional_covering": false,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "LOCAL-INSTANCES",
+      "status": "discharged",
+      "obligation": "Local existence/location on each recorded speed neighbourhood",
+      "existing_capability": "30,088 generated inst_arr results; structural/window/aliveness hypotheses discharged locally",
+      "exact_domain_and_quantifiers": "∀v,η,η≤individual exact radius r,∀j,|vj−baselinej|≤η→first positive IsolatedAt v subject at first-alive mxOf",
+      "inspected_consumer": "Actual inst_arr bodies call local inst at reading deviation2η and transport through iso_iff_readings",
+      "matching_disposition": "These prove local forced existence, not witness packaging. Credit exact closed domains including94point cases, whose existing swapped1/7 pair dichotomy supplies aliveness. Per-file replay remains separate.",
+      "source_references": [
+        "LandingCert:332,343"
+      ],
+      "prior_evidence": [
+        "batch2_landing_semantics_v1.md",
+        "batch2_landing_instances_v1.jsonl"
+      ],
+      "provisional_covering": false,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "LOCAL-GLOBAL",
+      "status": "remaining mathematical premise in inspected consumer",
+      "obligation": "Arbitrary-baseline aliveness/LDC in global-facing local calculus",
+      "existing_capability": "LandingGeneral,LocalDisplacement,LandingArrangement,LandingPath already supply local laws",
+      "exact_domain_and_quantifiers": "landing_general needs alive or wide a≤H−2. landing_arrangement_ldc needs LDC P H pOf at each chosen ordered positive baseline, positive scale c,1≤P,2≤H,all disparities∈[c,Pc]",
+      "inspected_consumer": "LandingPath.landing_arrangement_ldc and isoSet_nbhd_of_ldc",
+      "matching_disposition": "LDC/early aliveness remains an explicit premise. Finite exact relations/kernel/profile membership alone does not supply this predicate by any inspected call; no universal generated-domain-to-arbitrary-arrangement map is credited from file existence.",
+      "source_references": [
+        "LandingGeneral:176",
+        "LandingArrangement:56",
+        "LocalDisplacement:51,56",
+        "LandingPath:27,80"
+      ],
+      "prior_evidence": [
+        "batch2_landing_semantics_v1.md"
+      ],
+      "provisional_covering": false,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "LDC-CASES",
+      "status": "discharged",
+      "obligation": "LDC under already understood wide/pair baseline mechanisms",
+      "existing_capability": "ldc_of_wide and ldc_of_pair",
+      "exact_domain_and_quantifiers": "Wide:∃a∈Aset,a≤H−2,a<bOf a. Pair:two point components≤H−2 with singleton exit/entry reader sets(i,j)and(j,i)",
+      "inspected_consumer": "landing_general_ldc consumes hL atρ=x/p",
+      "matching_disposition": "Pair witness forced byρj≤ρi orρi≤ρj, including equality; same swapped-order mechanism as94generated point cases. Constructors are complete under their stated hypotheses, not universal LDC.",
+      "source_references": [
+        "LocalDisplacement:83,87"
+      ],
+      "prior_evidence": [
+        "batch2_alive_pair_evidence_v1.json"
+      ],
+      "provisional_covering": true,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "LOCALISATION",
+      "status": "domain-mismatch",
+      "obligation": "Use localisation as fresh arbitrary existence input",
+      "existing_capability": "exists_opening_of_lonely/localisation choose last opening from supplied lonely time",
+      "exact_domain_and_quantifiers": "Positive lonely instant is input; output opening≤that time retaining clearance",
+      "inspected_consumer": "Localisation:228,244; distinct from generated certificate aliveness",
+      "matching_disposition": "Can change witness form after existence; cannot supply missing aliveness or strict prefix assertion. This is a premise-direction distinction, not failure of locality.",
+      "source_references": [
+        "Localisation:228,244"
+      ],
+      "prior_evidence": [
+        "batch2_landing_semantics_v1.md"
+      ],
+      "provisional_covering": false,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "TAXONOMY",
+      "status": "domain-mismatch",
+      "obligation": "Use14 labels as pre-landing finite reduction",
+      "existing_capability": "KTaxonomy.arrangement_classified uniquely labels a supplied fixing cascade",
+      "exact_domain_and_quantifiers": "IsArrangement+IsDmin+CascadeFixes→∃!KTag,∃N,StabilizesAtMin∧KClass",
+      "inspected_consumer": "KTaxonomy:1214",
+      "matching_disposition": "Genuine finite outcome classification after fixing. Unlike finite relation/kernel dichotomy, its statement does not obtain fixing by class enumeration alone.",
+      "source_references": [
+        "KTaxonomy:1214"
+      ],
+      "prior_evidence": [],
+      "provisional_covering": false,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    },
+    {
+      "id": "PATH",
+      "status": "remaining mathematical premise in inspected consumer",
+      "obligation": "Universal grid-start path continuation",
+      "existing_capability": "displacementPath_iff and lre_iff_leftClosed already proved",
+      "exact_domain_and_quantifiers": "All admissible grid-start paths/every subject need LeftClosed; or full DisplacementPath. Existing LDC theorem supplies local neighbourhood only where its own predicate holds",
+      "inspected_consumer": "PathForm:177/191; LeftClosedAlone:341/351",
+      "matching_disposition": "Local openness at LDC baselines is not the universal left-closed statement with its different quantifiers. Existing path-to-target proof is complete conditional on path premise; no duplicate assembly needed.",
+      "source_references": [
+        "PathForm:177,191",
+        "LeftClosedAlone:341,351",
+        "LandingPath:80"
+      ],
+      "prior_evidence": [],
+      "provisional_covering": false,
+      "verification": "Current source/previous audited body evidence only. Replay status is per referenced source in frozen batch4 evidence; historical/experimental source is not credited as clean current replay."
+    }
+  ]
+}

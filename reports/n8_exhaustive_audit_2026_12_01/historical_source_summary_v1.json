@@ -1,0 +1,308 @@
+{
+  "status": "git_blob_identity_census_not_historical_semantic_or_replay_audit",
+  "trees": [
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex",
+      "tree": "627b01062e564d6faec1f0daddf60e7ad50f875f",
+      "refs": [
+        "refs/heads/btc-ranked-menu-arc-2026-07-17"
+      ],
+      "source_counts": {
+        "historical_only_blob_requires_role_review": 132
+      }
+    },
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex",
+      "tree": "6c62f9105cbbca5f7848894c61a07fee6017a984",
+      "refs": [
+        "refs/heads/claude/adoring-feistel",
+        "refs/heads/claude/adoring-ritchie",
+        "refs/heads/claude/agitated-booth",
+        "refs/heads/claude/agitated-pike",
+        "refs/heads/claude/amazing-tesla-1d8855",
+        "refs/heads/claude/awesome-curie",
+        "refs/heads/claude/blissful-brown",
+        "refs/heads/claude/busy-darwin",
+        "refs/heads/claude/condescending-morse",
+        "refs/heads/claude/confident-feistel",
+        "refs/heads/claude/cool-spence",
+        "refs/heads/claude/cranky-tereshkova-6c86cd",
+        "refs/heads/claude/crazy-einstein",
+        "refs/heads/claude/crazy-ramanujan-d527c2",
+        "refs/heads/claude/crazy-wilson",
+        "refs/heads/claude/dazzling-bhabha",
+        "refs/heads/claude/dazzling-burnell",
+        "refs/heads/claude/determined-wu",
+        "refs/heads/claude/distracted-satoshi",
+        "refs/heads/claude/elastic-carson",
+        "refs/heads/claude/epic-williams",
+        "refs/heads/claude/fervent-bartik",
+        "refs/heads/claude/goofy-fermat-e2ce56",
+        "refs/heads/claude/gracious-einstein",
+        "refs/heads/claude/great-hamilton",
+        "refs/heads/claude/great-ishizaka",
+        "refs/heads/claude/great-morse",
+        "refs/heads/claude/hardcore-ritchie",
+        "refs/heads/claude/hopeful-hypatia",
+        "refs/heads/claude/hungry-nash",
+        "refs/heads/claude/infallible-dhawan",
+        "refs/heads/claude/inspiring-einstein-1d29b6",
+        "refs/heads/claude/interesting-noyce",
+        "refs/heads/claude/keen-chandrasekhar",
+        "refs/heads/claude/kind-bhabha",
+        "refs/heads/claude/kind-wozniak-7f4438",
+        "refs/heads/claude/laughing-mccarthy",
+        "refs/heads/claude/magical-banach",
+        "refs/heads/claude/mystifying-germain-d71c5b",
+        "refs/heads/claude/mystifying-kapitsa",
+        "refs/heads/claude/nervous-ride",
+        "refs/heads/claude/nervous-zhukovsky",
+        "refs/heads/claude/nice-brahmagupta-1c9726",
+        "refs/heads/claude/nice-goldwasser",
+        "refs/heads/claude/nostalgic-jang",
+        "refs/heads/claude/peaceful-cori",
+        "refs/heads/claude/peaceful-euler",
+        "refs/heads/claude/pedantic-bohr",
+        "refs/heads/claude/pensive-mccarthy",
+        "refs/heads/claude/quizzical-kare-8b8b9b",
+        "refs/heads/claude/recursing-shtern",
+        "refs/heads/claude/relaxed-cartwright",
+        "refs/heads/claude/relaxed-mccarthy",
+        "refs/heads/claude/reverent-zhukovsky",
+        "refs/heads/claude/romantic-shirley",
+        "refs/heads/claude/sad-elbakyan-025502",
+        "refs/heads/claude/sharp-thompson",
+        "refs/heads/claude/sleepy-torvalds",
+        "refs/heads/claude/stoic-wright",
+        "refs/heads/claude/stupefied-hodgkin",
+        "refs/heads/claude/tender-varahamihira",
+        "refs/heads/claude/trusting-goldberg",
+        "refs/heads/claude/upbeat-mcclintock",
+        "refs/heads/claude/vigorous-beaver",
+        "refs/heads/claude/vigorous-hopper",
+        "refs/heads/claude/wizardly-golick",
+        "refs/heads/claude/wonderful-einstein-307d69",
+        "refs/heads/claude/youthful-morse"
+      ],
+      "source_counts": {}
+    },
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex",
+      "tree": "94a0c235397404f499888b5736134a49b698fa5e",
+      "refs": [
+        "refs/heads/claude/happy-dirac-d1e6ea",
+        "refs/heads/claude/jovial-meitner-2744f4",
+        "refs/heads/claude/silly-noyce-1d8e78"
+      ],
+      "source_counts": {}
+    },
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex",
+      "tree": "243c6ffec805ec67fdea4c9b986de9f239ef9532",
+      "refs": [
+        "refs/heads/claude/vigorous-dhawan-a56d9a",
+        "refs/heads/main"
+      ],
+      "source_counts": {}
+    },
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex",
+      "tree": "c655e9be0d2662e26803f767f58412cdf5cdc668",
+      "refs": [
+        "refs/heads/n8-fresh-2026-10-30",
+        "refs/remotes/origin/n8-fresh-2026-10-30"
+      ],
+      "source_counts": {
+        "identical_current_source": 1077,
+        "historical_only_blob_requires_role_review": 208
+      }
+    },
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex",
+      "tree": "9734d6743fb47f61e5d09c452f60c50b9b614398",
+      "refs": [
+        "refs/heads/n8-fresh-2026-11",
+        "refs/remotes/origin/n8-fresh-2026-11"
+      ],
+      "source_counts": {
+        "identical_current_source": 6972,
+        "historical_only_blob_requires_role_review": 217
+      }
+    },
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex",
+      "tree": "b3854dadd392f288c4f70ecd502ccbb440266da3",
+      "refs": [
+        "refs/heads/worktree-n8-handoff-2026-11-23"
+      ],
+      "source_counts": {
+        "identical_current_source": 1210,
+        "historical_only_blob_requires_role_review": 211
+      }
+    },
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex",
+      "tree": "07ccbfb9c2353fb25937c95dbbf8424444c26164",
+      "refs": [
+        "refs/remotes/origin/HEAD",
+        "refs/remotes/origin/n7-case-a5-repr-cases"
+      ],
+      "source_counts": {
+        "historical_only_blob_requires_role_review": 170,
+        "identical_current_source": 1307
+      }
+    },
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex",
+      "tree": "a59be0c54772165f86916d28561ec5f322f9320b",
+      "refs": [
+        "refs/remotes/origin/codex/n8-symbolic-window-replacement"
+      ],
+      "source_counts": {
+        "historical_only_blob_requires_role_review": 53,
+        "identical_current_source": 237
+      }
+    },
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex",
+      "tree": "fe3159a6bfc67218b775d0603732d8df0140aa66",
+      "refs": [
+        "refs/remotes/origin/main"
+      ],
+      "source_counts": {
+        "historical_only_blob_requires_role_review": 21,
+        "identical_current_source": 26
+      }
+    },
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+      "tree": "a5a3f3e4ad76d79a747c6e4132e05eb93fc90414",
+      "refs": [
+        "refs/heads/codex/n8-filter-assembly",
+        "refs/remotes/n8cloud/codex/n8-filter-assembly"
+      ],
+      "source_counts": {
+        "historical_only_blob_requires_role_review": 393,
+        "identical_current_source": 5156
+      }
+    },
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+      "tree": "fe3159a6bfc67218b775d0603732d8df0140aa66",
+      "refs": [
+        "refs/heads/main",
+        "refs/remotes/origin/main"
+      ],
+      "source_counts": {
+        "historical_only_blob_requires_role_review": 21,
+        "identical_current_source": 26
+      }
+    },
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+      "tree": "07ccbfb9c2353fb25937c95dbbf8424444c26164",
+      "refs": [
+        "refs/heads/n7-case-a5-repr-cases",
+        "refs/remotes/origin/HEAD",
+        "refs/remotes/origin/n7-case-a5-repr-cases"
+      ],
+      "source_counts": {
+        "historical_only_blob_requires_role_review": 170,
+        "identical_current_source": 1307
+      }
+    },
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+      "tree": "7a139ad6f457009c2a4ddaf10b62fdfea5bb3608",
+      "refs": [
+        "refs/remotes/n8cloud-union/union"
+      ],
+      "source_counts": {
+        "historical_only_blob_requires_role_review": 37,
+        "identical_current_source": 112
+      }
+    },
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+      "tree": "b63e017b381ee8c8b27dd3f2704b74f76d30b735",
+      "refs": [
+        "refs/remotes/n8cloud/HEAD",
+        "refs/remotes/n8cloud/main"
+      ],
+      "source_counts": {
+        "historical_only_blob_requires_role_review": 248,
+        "identical_current_source": 5143
+      }
+    },
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+      "tree": "cc2a515fd5786e5353001bbfb4869725e477974e",
+      "refs": [
+        "refs/remotes/n8cloud/claude/manuscript-paper-cleanup-ropemz"
+      ],
+      "source_counts": {
+        "historical_only_blob_requires_role_review": 35,
+        "identical_current_source": 110
+      }
+    },
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+      "tree": "4f773245c01e77769b298605393e1af46ad703a2",
+      "refs": [
+        "refs/remotes/n8cloud/claude/n8-pair-moduli-tests"
+      ],
+      "source_counts": {
+        "historical_only_blob_requires_role_review": 33,
+        "identical_current_source": 109
+      }
+    },
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+      "tree": "16ccb97f0c48e43edfe35a06bc1b41b760b6d11e",
+      "refs": [
+        "refs/remotes/n8cloud/claude/vibrant-mayer-tb6aag"
+      ],
+      "source_counts": {
+        "historical_only_blob_requires_role_review": 41,
+        "identical_current_source": 112
+      }
+    },
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+      "tree": "f2c6adeaaf708901e43565a04f51a89367e8b9e2",
+      "refs": [
+        "refs/remotes/n8cloud/codex/n8-order-seven-cloud-replay"
+      ],
+      "source_counts": {
+        "historical_only_blob_requires_role_review": 352,
+        "identical_current_source": 5156
+      }
+    },
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+      "tree": "a59be0c54772165f86916d28561ec5f322f9320b",
+      "refs": [
+        "refs/remotes/origin/codex/n8-symbolic-window-replacement"
+      ],
+      "source_counts": {
+        "historical_only_blob_requires_role_review": 53,
+        "identical_current_source": 237
+      }
+    },
+    {
+      "repository": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner",
+      "tree": "1cd46ee8fc2e8fa0053d1ec307b87b6eabcbac9f",
+      "refs": [
+        "refs/remotes/origin/n8-fresh-2026-10-30"
+      ],
+      "source_counts": {
+        "identical_current_source": 1057,
+        "historical_only_blob_requires_role_review": 212
+      }
+    }
+  ],
+  "unique_historical_lean_blobs": 11718,
+  "historical_only_lean_blobs": 558,
+  "current_sources_changed_since_baseline": [],
+  "seconds": 9.59
+}

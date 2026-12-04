@@ -1,0 +1,8 @@
+{
+  "pid": 86774,
+  "session_id": "86c6d877-6173-4755-8e4f-8327dd17fde3",
+  "brief": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeTailKFReturnDec4BriefV1.txt",
+  "log": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeTailKFReturnDec4StreamV1.jsonl",
+  "stderr": "reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeTailKFReturnDec4StderrV1.log",
+  "scope": "RW1 f-selectedK cACTIVEatL nativecontinuation, disjointH1cClearL"
+}

@@ -1,0 +1,16 @@
+'N8Review.Root1ResidualJoinDec3V3.root1_domain_of_parent1_open_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1ResidualJoinDec3V3.root1_domain_of_saved_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1ResidualJoinDec3V3.saved_cell_main_consumer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1ResidualJoinDec3V3.saved_cell_old_guard_consumer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1ResidualJoinDec3V3.boxXY_inside_saved_cell3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1ResidualJoinDec3V3.boxXY_saved_cell_cascade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root1ResidualJoinDec3V3.old_slice_inside_saved_cell2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root1ResidualJoinDec3V3.old_slice_saved_cell_cascade' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

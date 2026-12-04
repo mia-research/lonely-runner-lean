@@ -1,0 +1,10 @@
+{
+  "at_utc": "2026-12-03T22:49:37.274802+00:00",
+  "status": "FINAL frozen; not compiled or credited",
+  "artifacts": {
+    "ClaudeTailFreshYLowDec4CoreV1.lean": "9d8973dabbadc01b4d51c7143d2ca178aa3cd5812092e34180fe4fb7b6ce354c",
+    "ClaudeTailFreshYLowDec4JoinV1.lean": "c32a085c7cf92cb1b3085d07f27448748d78d5f1c9e7e9073379cfcdbf9135b6",
+    "ClaudeTailFreshYLowDec4ReportV1.md": "44991898180b82050561576f4c04b9d87ce0fa3592481e253c9ad88e43958267",
+    "ClaudeTailFreshYLowDec4RecordV1.json": "14367d93b81738249ccd421aadacd2bac6119406527de3241ea63a2fc16d81e3"
+  }
+}

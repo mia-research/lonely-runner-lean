@@ -1,0 +1,23 @@
+PASS :: g1 lower bound equals 343/153
+PASS :: V2 x0 lap0: 9 <= 7*2
+PASS :: V2 x1 lap0 lower: 3 <= 9*2
+PASS :: V2 x5 lap2 lower: 17*3 <= 9*7
+PASS :: V2 x5 lap2 upper: 9*(17/7) <= 23
+PASS :: V2 x4 lap2 upper: 9*6 <= 23*g2_lo
+PASS :: V2 x4 always >= lap1 top: 9*5 >= 15*3
+PASS :: V2 x6 lap9 lower: 73*3 <= 9*25
+PASS :: V2 x6 lap10 upper: 9*26 <= 87*g2_lo
+PASS :: V1 x0 lap0: 3 <= 9 and 9 <= 7*2
+PASS :: V1 x2 lap1 upper: 81/7 <= 15
+PASS :: V1 x3 lap2 upper: 9*5 <= 23*2
+PASS :: V1 x3 lap1 lower: 9*3 <= 9*4
+PASS :: V1 x4 never lap3+: 9*6 < 25*g1_lo
+PASS :: V1 x5 lap2 lower: 153/7 >= 17
+PASS :: V1 x5 below lap4: 1377/49 <= 31
+PASS :: V1 x6 lap9 lower: 73*3 <= 9*25
+PASS :: V1 x6 below 105: 9*26 < 105*g1_lo
+PASS :: x4a tie: 9*5 == 15*3
+PASS :: x4b: 23*(7/9) >= 17
+PASS :: x4b: 23*g1 < 54 is consistent with g1 > g1_lo
+PASS :: sel V1>=x4>=x6 chain: 9*17 == 153
+ALL PASS

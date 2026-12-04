@@ -1,0 +1,16 @@
+'N8Review.Root2NativeSeedRouteDec4V24.root2_readings_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V24.fixed_step_excludes_InWay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V24.root2_seed_time_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V24.root2_lonely_from_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V24.root2_named_A_has_later_clearpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root2NativeSeedRouteDec4V24.root2_native_cascade_fixes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

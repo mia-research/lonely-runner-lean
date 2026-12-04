@@ -1,0 +1,12 @@
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BSelectorDec4V2.lean:11:5: error: unknown namespace `N8Review.Parent2529Phases`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BSelectorDec4V2.lean:29:10: error(lean.unknownIdentifier): Unknown identifier `ratio_clear`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BSelectorDec4V2.lean:32:10: error(lean.unknownIdentifier): Unknown identifier `ratio_clear`
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BSelectorDec4V2.lean:34:10: error(lean.unknownIdentifier): Unknown identifier `ratio_clear`
+'N8Review.Root50BSelectorDec4V1.B_clear_0_2_3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'N8Review.Root50BSelectorDec4V1.B_actual_step_confined' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'N8Review.Root50BSelectorDec4V1.B_after_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N8Review.Root50BSelectorDec4V1.B_T_order_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Root50BSelectorDec4V2.lean:89:0: error: Invalid name after `end`: Expected `N8Review.Root50BSelectorDec4V1`, but found `N8Review.Root50BSelectorDec4V2`

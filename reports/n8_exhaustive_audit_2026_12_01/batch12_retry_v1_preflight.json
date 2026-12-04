@@ -1,0 +1,67 @@
+{
+  "captured_at_utc": "2026-12-02T07:12:47.793340+00:00",
+  "module": "Fresh.Nv_OrderSixPropElevenN",
+  "source_path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Nv_OrderSixPropElevenN.lean",
+  "source_sha256": "e162308a3d44a89853654d41e45a7aee20a4569928186ba9e08657f33a940def",
+  "source_bytes": 1211339,
+  "source_lines": 17658,
+  "prior_canonical_status": "timeout",
+  "prior_canonical_record": {
+    "status": "timeout",
+    "source_sha256": "e162308a3d44a89853654d41e45a7aee20a4569928186ba9e08657f33a940def",
+    "dependency_output_hashes": {
+      "Fresh.Nv_OrderSixFiveLayerN": "014a498bfc0cbc20281d80bd20e868bc6d3719da089b811bc98e0c01fe1ec445"
+    },
+    "command": [
+      "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean",
+      "Fresh/Nv_OrderSixPropElevenN.lean",
+      "-R",
+      ".",
+      "-o",
+      "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/isolated_build/Fresh/Nv_OrderSixPropElevenN.olean"
+    ],
+    "seconds": 300.328,
+    "log": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/fresh_isolated_logs_v3/Fresh.Nv_OrderSixPropElevenN.20261202T032648686098.log"
+  },
+  "canonical_manifest_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/fresh_isolated_replay_v3.json",
+  "canonical_manifest_sha256_before_retry": "7f79b139a588db973411d422089bdebdaedacc5b997572fecb0b36eca97ad69e",
+  "timeout_snapshot_path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/batch12_timeout_snapshot_v1.json",
+  "timeout_snapshot_sha256": "83adbd4a4fddd87c88d570ccd4dc537fa69ba2d73426246e85887199551bf2e9",
+  "prior_artifacts": {
+    "batch12_verification_v1.json": {
+      "sha256": "1789b4d6eefac274cde68b6140c8001666173fe90bbe6ecb1c15a252261ec5ea",
+      "bytes": 874
+    },
+    "BATCH12_RESULTS_v1.md": {
+      "sha256": "e16ad90b4aaeb1e71453b68c6ae09598d40f8f43073df3e6d73d2a46a7865f9b",
+      "bytes": 1419
+    },
+    "batch12_replay_progress_v1.json": {
+      "sha256": "359391700f9ecceda0bdb2e48505183fdd7eb58b2d416950257ef7d428bf8f23",
+      "bytes": 5021
+    },
+    "batch12_fresh_axiom_footprints_v1.json": {
+      "sha256": "336c3ec4958ea12230f8313685f468751a57dc9bd278dd7656620bd595bd56bf",
+      "bytes": 633269
+    },
+    "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/fresh_isolated_logs_v3/Fresh.Nv_OrderSixPropElevenN.20261202T032648686098.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "/Users/trentpalelei/.elan/toolchains/leanprover--lean4---v4.29.1/bin/lean": {
+      "sha256": "b48bc5ab229bd8b320a224b87e20fc428dba6fa8a1c054bd4fa6def846e19997",
+      "bytes": 49968,
+      "version": "Lean (version 4.29.1, arm64-apple-darwin24.6.0, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)"
+    }
+  },
+  "retry_command": [
+    "python3",
+    "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/replay_isolated_v3.py",
+    "Fresh.TailWidthCert",
+    "--limit",
+    "1",
+    "--timeout",
+    "900"
+  ],
+  "scope": "Single authorized retry of the recorded timeout; no assumption about timeout cause; separate from batch13+ standard 300s module cap."
+}

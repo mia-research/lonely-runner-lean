@@ -1,0 +1,193 @@
+Fresh/Nv_OrderSevenA5N.lean:815:5: warning: unused variable `hndvd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenA5N.lean:816:5: warning: unused variable `hres`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenA5N.lean:819:5: warning: unused variable `hC₂`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenA5N.lean:820:5: warning: unused variable `hC₄`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenA5N.lean:1433:27: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Fresh/Nv_OrderSevenA5N.lean:1026:5: warning: unused variable `hndvd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenA5N.lean:1903:29: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Fresh/Nv_OrderSevenA5N.lean:1503:5: warning: unused variable `hndvd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenA5N.lean:1632:23: warning: This simp argument is unused:
+  Int.cast_natCast
+
+Hint: Omit it from the simp argument list.
+  simp [u_int, I̵n̵t̵.̵c̵a̵s̵t̵_̵n̵a̵t̵C̵a̵s̵t̵,̵ ̵ZMod.natCast_val]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenA5N.lean:1813:23: warning: This simp argument is unused:
+  Int.cast_natCast
+
+Hint: Omit it from the simp argument list.
+  simp [u_int, I̵n̵t̵.̵c̵a̵s̵t̵_̵n̵a̵t̵C̵a̵s̵t̵,̵ ̵ZMod.natCast_val]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenA5N.lean:1893:25: warning: This simp argument is unused:
+  fitsInterval
+
+Hint: Omit it from the simp argument list.
+  simp only [f̵i̵t̵s̵I̵n̵t̵e̵r̵v̵a̵l̵,̵ ̵Finset.mem_insert, Finset.mem_singleton] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenA5N.lean:1967:23: warning: This simp argument is unused:
+  Fin.val_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [F̵i̵n̵.̵v̵a̵l̵_̵z̵e̵r̵o̵,̵ ̵Nat.cast_zero, add_zero, one_mul] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenA5N.lean:1969:23: warning: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  simp only [F̵i̵n̵.̵v̵a̵l̵_̵o̵n̵e̵,̵ ̵Nat.cast_one, one_mul] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenA5N.lean:1971:23: warning: This simp argument is unused:
+  show (⟨2, by omega⟩ : Fin 5).val = 2 from rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [s̵h̵o̵w̵ ̵(̵⟨̵2̵,̵ ̵b̵y̵ ̵o̵m̵e̵g̵a̵⟩̵ ̵:̵ ̵F̵i̵n̵ ̵5̵)̵.̵v̵a̵l̵ ̵=̵ ̵2̵ ̵f̵r̵o̵m̵ ̵r̵f̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵Nat.cast_ofNat, one_mul] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenA5N.lean:1974:23: warning: This simp argument is unused:
+  show (⟨4, by omega⟩ : Fin 5).val = 4 from rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [s̵h̵o̵w̵ ̵(̵⟨̵4̵,̵ ̵b̵y̵ ̵o̵m̵e̵g̵a̵⟩̵ ̵:̵ ̵F̵i̵n̵ ̵5̵)̵.̵v̵a̵l̵ ̵=̵ ̵4̵ ̵f̵r̵o̵m̵ ̵r̵f̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵Nat.cast_ofNat, one_mul] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenA5N.lean:1979:21: warning: This simp argument is unused:
+  Fin.val_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [F̵i̵n̵.̵v̵a̵l̵_̵z̵e̵r̵o̵,̵ ̵Nat.cast_zero, add_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenA5N.lean:2436:29: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Fresh/Nv_OrderSevenA5N.lean:2679:33: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Fresh/Nv_OrderSevenA5N.lean:2954:27: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Fresh/Nv_OrderSevenA5N.lean:3180:37: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Fresh/Nv_OrderSevenA5N.lean:2223:5: warning: unused variable `hndvd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenA5N.lean:2333:15: warning: This simp argument is unused:
+  Fin.val_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [F̵i̵n̵.̵v̵a̵l̵_̵z̵e̵r̵o̵,̵ ̵Nat.cast_zero, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenA5N.lean:3455:31: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Fresh/Nv_OrderSevenA5N.lean:3198:5: warning: unused variable `hndvd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenA5N.lean:3309:15: warning: This simp argument is unused:
+  Fin.val_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [F̵i̵n̵.̵v̵a̵l̵_̵z̵e̵r̵o̵,̵ ̵Nat.cast_zero, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Fresh/Nv_OrderSevenA5N.lean:4869:18: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Fresh/Nv_OrderSevenA5N.lean:4450:5: warning: unused variable `hndvd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenA5N.lean:5590:16: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Fresh/Nv_OrderSevenA5N.lean:5327:5: warning: unused variable `hinj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Fresh/Nv_OrderSevenA5N.lean:5936:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Fresh/Nv_OrderSevenA5N.lean:5944:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Fresh/Nv_OrderSevenA5N.lean:5952:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Fresh/Nv_OrderSevenA5N.lean:5962:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```

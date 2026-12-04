@@ -1,0 +1,19 @@
+Rules: 1, 6, 7, 8, 9, 10, 11, 13, 14, 18, 19, 22.
+TASK (source analysis; read-only except for one new note): same-or-different mechanism classification of the whole domains already discharged, as the reference classes for matching residual domains to paid mechanisms. Item: Actual Remaining Work v4 item 2. Goal: G2, arrangements sorted by how the cascade finds their isolation, modulo d_min, d_max and scale.
+First read D/ZCodeWorkerContract2026_12_04_v1.txt in full and the three frame files it names. Then read reports/n8_exhaustive_audit_2026_12_01/ACTUAL_REMAINING_WORK_v4.md in full. D = reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02 (under /Users/trentpalelei/Desktop/Math Ex).
+SCOPE — these five domains and their modules, all under D. Read statements and module doc comments; read a proof only where the statement does not say what forced a move.
+  Parent 0, (2,2,3,5,7,25): Parent2529CascadeCompositionV1 (parent2529_cascade_fixes).
+  Parent 48 with the slow-core extension, (2,3,3,5,7,25): SlowCore2529ExtensionV2 and the modules around it.
+  Root 1, (2,2,4,5,7,25): the modules with namespace prefix Root1 that the handover's Common26 to Common28 entries name as accepted.
+  Root 2, (2,2,4,6,7,25): the modules the handover's Common32 and Common35 entries name as accepted.
+  Root 50, (2,3,4,6,7,25), PARTIAL only: Root50BSelectorDec4V6, Root50XActualSelectorDec4V11, Root50BPhaseWindowsDec4V12, and the symbolic notes Root50BLeadingReturnDec4V2.md.
+CHECK FIRST for existing comparisons and cite them instead of repeating them: search docs/n8 and reports/n8_exhaustive_audit_2026_12_01 for earlier same-or-different or coalescence results on these domains (names to look for include TwoBlockCoalescence, CatalogueCoalescence, ShapeRoot and the map6 fold) and say which of the five, if any, they already classify.
+FOR EACH DOMAIN, extract from the sources, with a theorem name or file:line for every entry:
+  1. its coordinates and its normalization (which coordinate is 1, what bounds the others).
+  2. the initial handover: which reading is in the way at 1/8 and where the first actual move goes.
+  3. the actual handover word up to the isolation instant or the anchor return, as the theorem states it: who sets each move.
+  4. where the isolation lands (instant, which runner), and whether the statement gives a lonely instant, an anchor return, or an outsider alternative.
+  5. which paid laws did the forcing: the lemmas the proof calls for its moves.
+THEN CLASSIFY, modulo d_min, d_max and scale. For each pair of domains write SAME or DIFFERENT with its evidence: same word shape up to relabelling, same forcing laws, or exactly what differs. For each domain give the triple: (i) its distinguishing feature, (ii) what forces its witness, (iii) whether it is the same mechanism as the others or a different one. If any of the three is missing for a domain, mark that domain NOT UNDERSTOOD and say what is missing.
+CONSTRAINTS: read-only on everything existing; write ONE new file, D/ZCodeClosedDomainMechanismClasses2026_12_04_v1.md; no Lean, no compiler, no runs of anything, no new arrangements, no populations. Exact rationals. Grade every claim: [L] for a statement you read in a Lean module that has a check record with exit 0, [OBS] for an observation from reading, [OWED] for what is not established. Do not write "complete", "full mechanism" or "proved" for anything less than a checked Lean statement. Be brief: one line per finding, tables where a table fits.
+RETURN to me at most 250 words: how many mechanism classes the five domains fall into, which domains share one, what is not understood, and the file path.

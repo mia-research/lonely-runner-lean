@@ -1,0 +1,246 @@
+{
+  "rules": [
+    13,
+    17,
+    18,
+    20,
+    22
+  ],
+  "observed_utc": "2026-12-01T10:43:37.090106+00:00",
+  "scope": "Exact selected current and already recovered source bodies for proof-completion reconciliation; no new compiler/generator/proof source or audit-ledger mutation.",
+  "source_records": [
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean",
+      "sha256": "047dc8253f43578c9eae92dbacd0747094928c7262f59be0e0e6eef70c43c0c0",
+      "name": "filterAssembly_of_bandData6",
+      "line": 31,
+      "source": "theorem filterAssembly_of_bandData6\n    (hM4 : FilterAssemblyPerBoxV2.M4BoxNoCarvePinned)\n    (hChain : FilterAssemblyPerBoxV2.ChainBoxSoundPinned)\n    (hBand : BandCertData6) (hTail : FilterAssembly.TailBelow17) : LonelyRunnerEight :=\n  FilterAssemblyPerBoxV2.filterAssemblyPerBoxPinned hM4 hChain (bandNoCarve6 hBand) hTail\n\n/-- The band-premise reduction, for the record: the original assembly consumes the\nextended data through the proved `bandCertData6_of_bandData` only in the five-schema\ndirection; at six schemas no reduction to `BandCertData` is possible (the off-plane\ncensus), so this is the form the campaign targets. -/\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandAssembly6.lean",
+      "sha256": "047dc8253f43578c9eae92dbacd0747094928c7262f59be0e0e6eef70c43c0c0",
+      "name": "lonelyRunnerEight_of_band_tail6",
+      "line": 41,
+      "source": "theorem lonelyRunnerEight_of_band_tail6\n    (hBand : BandCertData6) (hTail : FilterAssembly.TailBelow17) : LonelyRunnerEight :=\n  filterAssembly_of_bandData6\n    Fresh.M4ZoneChunks.m4BoxNoCarvePinned_proved\n    Fresh.ChainZone.chainBoxSoundPinned_proved hBand hTail\n\n#print axioms Fresh.BandNoCarve.filterAssembly_of_bandData6\n#print axioms Fresh.BandNoCarve.lonelyRunnerEight_of_band_tail6\n\nend Fresh.BandNoCarve\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandComp.lean",
+      "sha256": "227636e53001b6ac6acd2b43095a1fc706d09ecd15fb64694808e368003d370c",
+      "name": "bandCertData6S_of_tranches",
+      "line": 639,
+      "source": "theorem bandCertData6S_of_tranches\n    (hR1 : \u2200 g : Fin 7 \u2192 \u211d, BandRange g \u2192 \u2200 i, AvoidsZonesAtOne (g i))\n    (h1723 : \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192 17 \u2264 gs 6 \u2227 gs 6 < 23 \u2192\n      BandWindowType gs \u2228 (Fresh.Pinch.TangentPlane 11 3 gs \u2227 PinchBoxes gs) \u2228\n        OffBoxes gs)\n    (hX24 : \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192 23 \u2264 gs 6 \u2227 gs 6 < 25 \u2192\n      BandCertData5T gs \u2228 BandSideWindowV gs)\n    (h2529 : \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192 25 \u2264 gs 6 \u2227 gs 6 < 29 \u2192\n      BulkRowCover gs \u2228 BandWindowType gs)\n    (h2941 : \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192 29 \u2264 gs 6 \u2227 gs 6 < 41 \u2192\n      BandCertData5T gs \u2228 BandSideWindowV gs)\n    (h4149 : \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192 41 \u2264 gs 6 \u2227 gs 6 \u2264 49 \u2192\n      BandCertData5T gs \u2228 BandSideWindowV gs) :\n    \u2200 gs : Fin 7 \u2192 \u211d, BandRange gs \u2192 BandSorted gs \u2192\n      BandCertData5 gs \u2228 BandSideWindowV gs := by\n  intro g hr hso\n  -- the R=1 route first: it is per-tuple decidable, no slot needed\n  by_cases havo : \u2200 i, AvoidsZonesAtOne (g i)\n  \u00b7 exact Or.inl (Or.inl (fixedR0_of_clearAtOne fun i =>\n      clearAtOne_coord (g i) (hr.1 i).1 (hr.1 i).2 (havo i)))\n  \u00b7 obtain \u27e8h17, h49, hbands\u27e9 := bandRange_max_in_bands hr hso\n    rcases hbands with hband | hband | hband | hband | hband\n    \u00b7 -- [17,23): window leaves (pending, slot) \u2228 pinch (LANDED) \u2228 off-plane (LANDED)\n      rcases h1723 g hr hso \u27e8le_of_lt h17, hband\u27e9 with hw | \u27e8hplane, hboxes\u27e9 | hboxes\n      \u00b7 exact Or.inl (Or.inr (Or.inl hw))\n      \u00b7 exact Or.inl (Or.inr (Or.inr (Or.inr (Or.inl\n          (bandPinch_tranche_discharged hboxes hplane)))))\n      \u00b7 exact Or.inr (bandCertData6_offplane_slice g hboxes)\n    \u00b7 -- [23,25): X24 (pending, slot)\n      exact (hX24 g hr hso hband).imp (bandCertData5_of_certData5T) id\n    \u00b7 -- [25,29): bulk rows (LANDED) \u2228 window rows (pending, slot)\n      rcases h2529 g hr hso hband with hrow | hw\n      \u00b7 obtain \u27e8row, hrowok, hbox\u27e9 := hrow\n        exact Or.inl (Or.inl (bandBulk_of_mem hrowok hbox))\n      \u00b7 exact Or.inl (Or.inr (Or.inl hw))\n    \u00b7 -- [29,41): window leaves (pending, slot; absorbs the landed [37,39) leaf boxes)\n      exact (h2941 g hr hso hband).imp (bandCertData5_of_certData5T) id\n    \u00b7 -- [41,49]: pending, slot\n      exact (h4149 g hr hso \u27e8hband, h49\u27e9).imp (bandCertData5_of_certData5T) id\n\n#print axioms bandCertData6S_of_tranches\n\n/-! ## The composition at `BandCertData6` strength (the standing \u2200g form) -/\n\n/-- **The band composition at the standing `BandCertData6` strength**: the same five\nper-band slots plus the two permutation-bridge pieces the \u2200g form needs \u2014 the sort\nslot `hSort` (there is a permutation sorting any band tuple; provable but unlanded)\nand the two position-transport slots `hPinchPerm`/`hSwvPerm` (schemas 4 and 6 are\nposition-pinned; schema 6's transport is PROVED conditionally on `\u03c3 0 = 0` in\n`bandSideWindowV_perm_fix0`, and `bandSideWindowV_g_of_sortedCover` shows the\nconditional discharge of the off-plane branch on the pinned tuples).  Every position\nobligation the \u2200g form carries beyond the sorted tranches lives in these two slots \u2014\nnothing else is hidden.  The `hR1` premise is the census's R=1 slot form (see the\nheader; not load-bearing here, the R=1 route is per-tuple). -/\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/Band1723Tranche.lean",
+      "sha256": "c1a6be7b0ae78ffd68fab1c099ab4c9833748eb0565d79c981287b82ff811624",
+      "name": "h1723_discharged",
+      "line": 76,
+      "source": "theorem h1723_discharged\n    (hcovering : \u2200 gs : Fin 7 \u2192 \u211d, Fresh.BandNoCarve.BandRange gs \u2192\n      Fresh.BandNoCarve.BandSorted gs \u2192 17 \u2264 gs 6 \u2227 gs 6 < 23 \u2192 Band1723Cover gs)\n    (gs : Fin 7 \u2192 \u211d) (hr : Fresh.BandNoCarve.BandRange gs)\n    (hso : Fresh.BandNoCarve.BandSorted gs) (hb : 17 \u2264 gs 6 \u2227 gs 6 < 23) :\n    Fresh.BandNoCarve.BandWindowType gs \u2228\n      (Fresh.Pinch.TangentPlane 11 3 gs \u2227 Fresh.BandNoCarve.BandCompBoxes.PinchBoxes gs) \u2228\n      Fresh.BandNoCarve.BandCompBoxes.OffBoxes gs :=\n  h1723_discharge Fresh.BandWindow1723Grand.bandWindow1723_tranche hcovering\n    gs hr hso hb\n\n#print axioms Fresh.Band1723Tranche.tranche_instance\n#print axioms Fresh.Band1723Tranche.h1723_discharge\n#print axioms Fresh.Band1723Tranche.h1723_discharged\n\nend Fresh.Band1723Tranche\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/BandWin2941Tranche.lean",
+      "sha256": "6c4ef2f21ab2a95c463e4e27a083830dfe357f6f15d853e88cae904f0bea3098",
+      "name": "h2941_discharged",
+      "line": 67,
+      "source": "theorem h2941_discharged\n    (hcovering : \u2200 gs : Fin 7 \u2192 \u211d, Fresh.BandNoCarve.BandRange gs \u2192\n      Fresh.BandNoCarve.BandSorted gs \u2192 29 \u2264 gs 6 \u2227 gs 6 < 41 \u2192 Band2941Cover gs)\n    (gs : Fin 7 \u2192 \u211d) (hr : Fresh.BandNoCarve.BandRange gs)\n    (hso : Fresh.BandNoCarve.BandSorted gs) (hb : 29 \u2264 gs 6 \u2227 gs 6 < 41) :\n    Fresh.BandNoCarve.BandCertData5T gs \u2228 Fresh.BandNoCarve.BandSideWindowV gs :=\n  h2941_discharge Fresh.BandWin2941Grand.bandWin2941_tranche hcovering\n    gs hr hso hb\n\n#print axioms Fresh.BandWin2941Tranche.tranche_instance\n#print axioms Fresh.BandWin2941Tranche.h2941_discharge\n#print axioms Fresh.BandWin2941Tranche.h2941_discharged\n\nend Fresh.BandWin2941Tranche\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailTwoFastKernel.lean",
+      "sha256": "90db39fa918c6f0d4bf8342baacbddffd1781d5ce2226a28df7ddd52edb0f797",
+      "name": "bandClearPoint_above51_of_retained_residual_kernel",
+      "line": 251,
+      "source": "theorem bandClearPoint_above51_of_retained_residual_kernel\n    (residual : \u2200 g : Fin 7 \u2192 \u211d, g 0 = 1 \u2192 Monotone g \u2192 51 < g 6 \u2192\n      17 < g 5 \u2192 (g 5 \u2264 51 \u2192 g 6 < 128) \u2192\n      (g 4 \u2264 17 \u2192 g 5 < 40) \u2192\n      (g 3 \u2264 17 \u2192 (1/6 : \u211d) < 8 / g 5 + 2 / g 4) \u2192\n      (\u2203 j, j \u2260 6 \u2227 1/1000 < |g j - Fresh.TailStrip49.narrowCore j|) \u2192\n      Fresh.BandNoCarve.BandClearPoint g)\n    {g : Fin 7 \u2192 \u211d} (pin : g 0 = 1) (ordered : Monotone g) (fast : 51 < g 6) :\n    Fresh.BandNoCarve.BandClearPoint g := by\n  apply Fresh.TailSlowWidthKernel.bandClearPoint_above51_of_large_slow_kernel _ pin ordered fast\n  intro f pinF orderedF fastF slowF\n  by_cases cap51 : f 5 \u2264 51 \u2227 128 \u2264 f 6\n  \u00b7 exact Fresh.TailSlowWidthKernel.bandClearPoint_of_slow_cap51_kernel pinF orderedF\n      cap51.1 cap51.2\n  by_cases pair : f 4 \u2264 17 \u2227 40 \u2264 f 5\n  \u00b7 exact bandClearPoint_of_twoFast_kernel pinF orderedF pair.1 pair.2\n  by_cases triple : f 3 \u2264 17 \u2227 8 / f 5 + 2 / f 4 \u2264 (1/6 : \u211d)\n  \u00b7 have ha : 0 < f 4 := by\n      have h := orderedF (show (0 : Fin 7) \u2264 4 by decide)\n      linarith\n    exact bandClearPoint_of_threeFast_kernel pinF orderedF triple.1 ha triple.2\n  by_cases near : \u2200 j, j \u2260 6 \u2192 |f j - Fresh.TailStrip49.narrowCore j| \u2264 1/1000\n  \u00b7 exact Fresh.TailStrip49.bandClearPoint_of_narrowCore near fastF.le\n  push_neg at near\n  exact residual f pinF orderedF fastF slowF\n    (fun cap => lt_of_not_ge fun hf => cap51 \u27e8cap, hf\u27e9)\n    (fun cap => lt_of_not_ge fun hf => pair \u27e8cap, hf\u27e9)\n    (fun cap => lt_of_not_ge fun hw => triple \u27e8cap, hw\u27e9) near\n\n#print axioms allSlicesTwoFast\n#print axioms allSlicesThreeFast\n#print axioms retainedCell_of_twoFast_kernel\n#print axioms bandClearPoint_of_twoFast_kernel\n#print axioms bandClearPoint_of_twoFast_or_large_core_kernel\n#print axioms bandClearPoint_of_threeFast_kernel\n#print axioms bandClearPoint_of_threeFast_ge60_kernel\n#print axioms bandClearPoint_above51_of_retained_residual_kernel\n\nend Fresh.TailTwoFastKernel\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailFastLadder.lean",
+      "sha256": "a24e9bd6f9778ecee8e6eaea54e70ef8192487d66e0c75238b460799d15ab729",
+      "name": "ClearInRange",
+      "line": 44,
+      "source": "def ClearInRange (k : \u211d) (S : Finset \u211d) : Prop :=\n  \u2203 \u03b8 : \u211d, InRangeK k \u03b8 \u2227 \u2200 s \u2208 S, 1 / k \u2264 distInt (s * \u03b8)\n\n/-- **OWED at each level** (`k = 7` is `NStarAtMostOne`). -/\n-- STANDING: OWED\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailFastLadder.lean",
+      "sha256": "a24e9bd6f9778ecee8e6eaea54e70ef8192487d66e0c75238b460799d15ab729",
+      "name": "NStarK",
+      "line": 49,
+      "source": "def NStarK (k : \u2115) : Prop :=\n  \u2200 S : Finset \u211d, (1 : \u211d) \u2208 S \u2192 (\u2200 s \u2208 S, 1 \u2264 s) \u2192 S.card \u2264 k - 1 \u2192 ClearInRange k S\n\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailFastLadder.lean",
+      "sha256": "a24e9bd6f9778ecee8e6eaea54e70ef8192487d66e0c75238b460799d15ab729",
+      "name": "nStarK_succ_fast",
+      "line": 152,
+      "source": "theorem nStarK_succ_fast {k : \u2115} (hk : 2 \u2264 k) (hN : NStarK k) {S : Finset \u211d} (hS1 : (1 : \u211d) \u2208 S)\n    (hge : \u2200 s \u2208 S, 1 \u2264 s) (hcard : S.card \u2264 k) {V : \u211d} (hVS : V \u2208 S)\n    (hfast : \u2200 s \u2208 S, s \u2260 V \u2192 (k : \u211d) * s < V) :\n    ClearInRange ((k : \u211d) + 1) S := by\n  have hk' : (2 : \u211d) \u2264 k := by exact_mod_cast hk\n  by_cases hV1 : V = 1\n  \u00b7 -- every other reading would be below 1/k: S = {1}\n    have hS : \u2200 s \u2208 S, s = 1 := by\n      intro s hs\n      by_contra hne\n      have h1 := hfast s hs (by rw [hV1]; exact hne)\n      have h2 := hge s hs\n      rw [hV1] at h1; nlinarith\n    refine \u27e81 / 2, Or.inl \u27e8?_, ?_\u27e9, fun s hs => ?_\u27e9\n    \u00b7 rw [div_le_div_iff\u2080 (by linarith) (by norm_num)]; linarith\n    \u00b7 rw [div_le_div_iff\u2080 (by norm_num) (by linarith)]; linarith\n    \u00b7 rw [hS s hs, one_mul, dI_half, div_le_div_iff\u2080 (by linarith) (by norm_num)]; linarith\n  \u00b7 set T := S.erase V with hT\n    have hT1 : (1 : \u211d) \u2208 T := Finset.mem_erase.mpr \u27e8fun h => hV1 h.symm, hS1\u27e9\n    have hTge : \u2200 s \u2208 T, 1 \u2264 s := fun s hs => hge s (Finset.mem_of_mem_erase hs)\n    have hTcard : T.card \u2264 k - 1 := by\n      rw [hT, Finset.card_erase_of_mem hVS]; omega\n    have hTcl := hN T hT1 hTge hTcard\n    have hTpos : \u2200 s \u2208 T, 0 < s := fun s hs => by linarith [hTge s hs]\n    have hTV : \u2200 s \u2208 T, (k : \u211d) * s < V := fun s hs =>\n      hfast s (Finset.mem_of_mem_erase hs) (Finset.ne_of_mem_erase hs)\n    have h := cell_step hk' hT1 hTpos hTV hTcl\n    rwa [hT, Finset.insert_erase hVS] at h\n\n#print axioms nStarK_succ_fast\n\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailFastLadder.lean",
+      "sha256": "a24e9bd6f9778ecee8e6eaea54e70ef8192487d66e0c75238b460799d15ab729",
+      "name": "nStarAtMostOne_fast_of_nStarK_six",
+      "line": 203,
+      "source": "theorem nStarAtMostOne_fast_of_nStarK_six (hN6 : NStarK 6) {S : Finset \u211d} (hS1 : (1 : \u211d) \u2208 S)\n    (hge : \u2200 s \u2208 S, 1 \u2264 s) (hcard : S.card \u2264 6) {V : \u211d} (hVS : V \u2208 S)\n    (hfast : \u2200 s \u2208 S, s \u2260 V \u2192 6 * s < V) :\n    \u2203 \u03b8 : \u211d, ((1 / 7 \u2264 \u03b8 \u2227 \u03b8 \u2264 6 / 7) \u2228 (8 / 7 \u2264 \u03b8 \u2227 \u03b8 \u2264 13 / 7)) \u2227\n      \u2200 s \u2208 S, (1 / 7 : \u211d) \u2264 distInt (s * \u03b8) := by\n  have h := nStarK_succ_fast (k := 6) (by norm_num) hN6 hS1 hge hcard hVS\n    (fun s hs hne => by have := hfast s hs hne; push_cast; linarith)\n  obtain \u27e8\u03b8, h\u03b8, hcl\u27e9 := h\n  refine \u27e8\u03b8, ?_, fun s hs => ?_\u27e9\n  \u00b7 have : InRangeK ((7 : \u2115) : \u211d) \u03b8 := by\n      have e : ((6 : \u2115) : \u211d) + 1 = ((7 : \u2115) : \u211d) := by norm_num\n      rw [\u2190 e]; exact h\u03b8\n    exact (inRangeK_seven \u03b8).mp this\n  \u00b7 have := hcl s hs; norm_num at this \u22a2; exact this\n\n#print axioms nStarAtMostOne_fast_of_nStarK_six\n\nend Fresh.TailFastLadder\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/NStarSixAssemble.lean",
+      "sha256": "425fc5285e390928aedb19bd16e83be099cc7121aadadedd5c5110a319b26613",
+      "name": "nStarK_six_full",
+      "line": 101,
+      "source": "theorem nStarK_six_full\n    (hfi : \u2200 a b c d : \u211d, 1 \u2264 a \u2192 a \u2264 b \u2192 b \u2264 c \u2192 c \u2264 d \u2192 5 * b \u2264 c \u2192 c < 25 * b \u2192 d \u2264 5 * c \u2192\n      ClearInRange 6 ({1, a, b, c, d} : Finset \u211d))\n    (hmid : \u2200 a b c d : \u211d, 1 \u2264 a \u2192 a \u2264 b \u2192 b \u2264 c \u2192 c \u2264 d \u2192 d \u2264 5 * c \u2192 c \u2264 5 * b \u2192\n      \u00ac(5 / 2 \u2264 a \u2227 5 / 2 * a \u2264 b \u2227 5 / 2 * b \u2264 c) \u2192\n      ClearInRange 6 ({1, a, b, c, d} : Finset \u211d))\n    (hct : \u2200 a b c d : \u211d, 1 \u2264 a \u2192 a \u2264 b \u2192 b \u2264 c \u2192 c \u2264 d \u2192 c \u2264 5 / 2 * b \u2192 d \u2264 5 * c \u2192\n      ClearInRange 6 ({1, a, b, c, d} : Finset \u211d)) :\n    NStarK 6 :=\n  nStarK_six_of fun a b c d h1 hab hbc hcd => sorted6_full hfi hmid hct h1 hab hbc hcd\n\n#print axioms nStarK_six_full\n\nend Fresh.NStarSixAssemble\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/TailDispatchRebuilt.lean",
+      "sha256": "44a781543615646e782f95087a3354c3b387dfe854e6f3eb4b7cca941a263b39",
+      "name": "tailAbove51_of_dispatch",
+      "line": 238,
+      "source": "theorem tailAbove51_of_dispatch (S : TailDispatchSlots)\n    (v : Fin 8 \u2192 \u211d) (hv : Fresh.IsArrangement v) (k : Fin 8) (m : \u211d)\n    (hm : Fresh.IsDmin v k m) (hd51 : \u2203 d \u2208 disparitySet v k, 51 * m < d) :\n    Fresh.FilterSkeleton.CascadeLandsBelow17 (disparitySet v k) m := by\n  -- normalize: the disparity tuple and its bookkeeping (the\n  -- tailStrip49_lands_of_check normalization, copied)\n  have hpos : \u2200 d \u2208 disparitySet v k, 0 < d :=\n    Fresh.Cascade.disparitySet_pos hv k\n  have hm0 : 0 < m := hpos m hm.1\n  set g : Fin 7 \u2192 \u211d := fun i => |v (k.succAbove i) - v k| / m with hg\n  have hmem (i : Fin 7) : |v (k.succAbove i) - v k| \u2208 disparitySet v k :=\n    Finset.mem_image.mpr \u27e8k.succAbove i, Finset.mem_erase.mpr\n      \u27e8Fin.succAbove_ne k i, Finset.mem_univ _\u27e9, rfl\u27e9\n  have hge1 (i : Fin 7) : 1 \u2264 g i := by\n    have hle := hm.2 (hmem i)\n    rw [hg]\n    exact (le_div_iff\u2080 hm0).2 (by simpa using hle)\n  have read : \u2200 d \u2208 disparitySet v k, \u2203 i, g i = d / m := by\n    intro d hd\n    obtain \u27e8j, hj, rfl\u27e9 := Finset.mem_image.mp hd\n    obtain \u27e8i, rfl\u27e9 := Fin.exists_succAbove_eq (Finset.mem_erase.mp hj).1\n    exact \u27e8i, rfl\u27e9\n  -- the pinned reading\n  obtain \u27e8i0, hi0\u27e9 := read m hm.1\n  have hpi0 : g i0 = 1 := by rw [hi0]; exact div_self hm0.ne'\n  -- the top reading is past 51\n  obtain \u27e8d, hd, h51\u27e9 := hd51\n  obtain \u27e8s0, hs0\u27e9 := read d hd\n  have habove0 : 51 < g s0 := by\n    rw [hs0]\n    exact (lt_div_iff\u2080 hm0).2 h51\n  -- sort: the dispatch reads the sorted tuple\n  have hmono : Monotone (g \u2218 Tuple.sort g) := Tuple.monotone_sort g\n  have hBS : Fresh.BandNoCarve.BandSorted (g \u2218 Tuple.sort g) := by\n    intro i j hij\n    exact hmono (Fin.le_iff_val_le_val.2 hij)\n  have hpin : (g \u2218 Tuple.sort g) 0 = 1 := by\n    obtain \u27e8j0, hj0\u27e9 := (Tuple.sort g).surjective i0\n    have hle := hmono (Fin.zero_le j0)\n    have e0 : (g \u2218 Tuple.sort g) j0 = g i0 := by simp [hj0]\n    rw [e0, hpi0] at hle\n    have hge : 1 \u2264 (g \u2218 Tuple.sort g) 0 := hge1 (Tuple.sort g 0)\n    exact le_antisymm hle hge\n  have hposgs : \u2200 i, 1 \u2264 (g \u2218 Tuple.sort g) i := fun i => hge1 (Tuple.sort g i)\n  have habove : 51 < (g \u2218 Tuple.sort g) 6 := by\n    obtain \u27e8j6, hj6\u27e9 := (Tuple.sort g).surjective s0\n    have h6le := hmono (Fin.le_last j6)\n    have e6 : (g \u2218 Tuple.sort g) j6 = g s0 := by simp [hj6]\n    rw [e6, hs0] at h6le\n    exact lt_of_lt_of_le ((lt_div_iff\u2080 hm0).2 h51) h6le\n  set gs : Fin 7 \u2192 \u211d := g \u2218 Tuple.sort g with hgsdef\n\n  -- route the sectors through the slots (the bandClearPoint_above51_of_\n  -- retained_residual routing, slot-based)\n  have hBCP : Fresh.BandNoCarve.BandClearPoint gs := by\n    by_cases hg517 : gs 5 \u2264 17\n    \u00b7 exact S.cap17 gs hBS hg517\n    by_cases hcap51 : gs 5 \u2264 51 \u2227 128 \u2264 gs 6\n    \u00b7 exact S.cap51 gs hBS hcap51.1 hcap51.2\n    by_cases hpair : gs 4 \u2264 17 \u2227 40 \u2264 gs 5\n    \u00b7 exact S.twoFast gs hBS hpair.1 hpair.2\n    by_cases htriple : gs 3 \u2264 17 \u2227 8 / gs 5 + 2 / gs 4 \u2264 (1 / 6 : \u211d)\n    \u00b7 exact S.threeFast gs hBS hposgs htriple.1 htriple.2\n    -- the narrow-core certificate (LANDED, kernel-clean) closes the\n    -- near-core sector at every rate \u2265 51\n    by_cases hnear : \u2200 j, j \u2260 6 \u2192 |gs j - narrowCore j| \u2264 (1 / 1000 : \u211d)\n    \u00b7 exact Fresh.TailStrip49.bandClearPoint_of_narrowCore hnear\n        (le_of_lt habove)\n    -- the residue goes to E862's dispatch-closure slot\n    push_neg at hnear\n    obtain \u27e8j, hj1, hj2\u27e9 := hnear\n    exact S.closeResidue gs hBS hpin hposgs habove\n      (not_le.mp hg517)\n      (fun cap => Classical.byContradiction\n        fun hh => (hcap51 \u27e8cap, not_lt.mp hh\u27e9).elim)\n      (fun cap => Classical.byContradiction\n        fun hh => (hpair \u27e8cap, not_lt.mp hh\u27e9).elim)\n      (fun cap => Classical.byContradiction\n        fun hle => (htriple \u27e8cap, not_lt.mp hle\u27e9).elim)\n      \u27e8j, hj1, hj2\u27e9\n  -- the clear point lands the cascade (the tailStrip49_lands_of_check\n  -- conversion)\n  obtain \u27e8s, hs\u2081, hs\u2082, hsw, hcl\u27e9 := hBCP\n  refine Fresh.FilterAssembly.cascadeLandsBelow17_of_clearPoint hv hm s hs\u2081 hs\u2082 hsw ?_\n  intro d hd\n  obtain \u27e8i, hi\u27e9 := read d hd\n  rw [\u2190 hi]\n  have hc := hcl ((Tuple.sort g).symm i)\n  rw [hgsdef] at hc\n  simpa using hc\n\n/-- **The tail rebuilt**: the dispatch slots give the full `TailBelow17` \u2014\nthe [49,51] strip's kernel-clean landing (E937) handles the strip part and the\ndispatch handles the above-51 part.  [L] hypothesis-carrying. -/\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunner/LRC/Spec/RealSevenN.lean",
+      "sha256": "42bebd49193be9533d823f90452ef6993f9c88bcbd6bcae9ee1affc05c934d34",
+      "name": "existenceAtN_seven",
+      "line": 16,
+      "source": "theorem existenceAtN_seven : ExistenceAtN 7 :=\n  LRC.RealTransferN.existenceAtN_of_nat (n := 4) lonely_seven_nat existenceAtN_six\n\n/-- **The Lonely Runner Conjecture at seven runners**, for every injective arrangement of real\nspeeds, proved inside the framework. -/\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunner/LonelyRunner/LRC/Spec/OrderSevenNativeN.lean",
+      "sha256": "91544cb7b73992c556d6f23b6ba998a5717bf5c6f4b91ea55634d79028fbac58",
+      "name": "existenceAtN_seven",
+      "line": 28,
+      "source": "theorem existenceAtN_seven : ExistenceAtN 7 :=\n  OrderSevenGridR.existenceAtN_seven_grid O7U5.absU5 O7U5.absP1 O7P2.absP2\n\n/-- The Lonely Runner Conjecture for seven runners with arbitrary real speeds. -/\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactFourReduction.lean",
+      "sha256": "bef56b4adad09d135480101abe2bb2239b51487e55d0b21ed8077e1d1e7e4c09",
+      "name": "positive_clear_or_exact_four_kernel",
+      "line": 10,
+      "source": "theorem positive_clear_or_exact_four_kernel (n : \u2115) :\n    \u2203 N : \u2115, \u2200 v : Fin n \u2192 \u211d, (\u2200 i, 0 < v i) \u2192\n      (\u2203 t : \u211d, 0 < t \u2227 \u2200 i, (1/8:\u211d) < distInt (v i*t)) \u2228\n      \u2203 A : RowTable n 4 N, v \u2208 LinearMap.ker (evaluate (tableRows A)) \u2227\n        Module.finrank \u211d (LinearMap.range (evaluate (tableRows A))) = 4 := by\n  classical\n  obtain \u27e8N,D,C,hD,hC,h\u27e9 := buffered_clear_or_four_relations n (show (0:\u211d) < 1 by norm_num)\n  refine \u27e8N,fun v hv => ?_\u27e9\n  let f (i : Fin n) := C/v i\n  let g (a : RowTable n 4 N \u00d7 Fin 4) := D/|rowEval (tableRows a.1 a.2) v|\n  have hf (i : Fin n) : 0 \u2264 f i := div_nonneg hC (hv i).le\n  have hg (a : RowTable n 4 N \u00d7 Fin 4) : 0 \u2264 g a := div_nonneg hD.le (abs_nonneg _)\n  have hF : 0 \u2264 \u2211 i, f i := Finset.sum_nonneg fun i _ => hf i\n  have hG : 0 \u2264 \u2211 a, g a := Finset.sum_nonneg fun a _ => hg a\n  let K := 1 + (\u2211 i, f i) + \u2211 a, g a\n  have hK : 0 < K := by dsimp [K]; linarith\n  have hfi (i : Fin n) : f i < K := by\n    have hi := Finset.single_le_sum (f := f) (fun i _ => hf i) (Finset.mem_univ i)\n    dsimp [K]\n    linarith\n  have hga (a : RowTable n 4 N \u00d7 Fin 4) : g a < K := by\n    have ha := Finset.single_le_sum (f := g) (fun i _ => hg i) (Finset.mem_univ a)\n    dsimp [K]\n    linarith\n  let w (i : Fin n) := K * v i\n  have hw (i : Fin n) : C < w i := (div_lt_iff\u2080 (hv i)).mp (hfi i)\n  rcases h w 1 2 (by norm_num) hw with \u27e8t,ht,h1 | h2\u27e9 | \u27e8r,hr,hfreq,hli\u27e9\n  \u00b7 refine Or.inl \u27e8K*t,mul_pos hK (zero_lt_one.trans_le ht.1),fun i => ?_\u27e9\n    convert h1 i using 2\n    dsimp [w]\n    ring\n  \u00b7 refine Or.inl \u27e82*K*t,by have := ht.1; positivity,fun i => ?_\u27e9\n    convert h2 i using 2\n    dsimp [w]\n    ring\n  obtain \u27e8A,hA\u27e9 := tableRows_surj r hr\n  have he (j : Fin 4) : rowEval (tableRows A j) v = 0 := by\n    by_contra hn\n    have hl := (div_lt_iff\u2080 (abs_pos.mpr hn)).mp (hga (A,j))\n    have hh := hfreq j\n    rw [\u2190 hA] at hh\n    have hm : rowEval (tableRows A j) w = K * rowEval (tableRows A j) v := by\n      unfold rowEval\n      rw [Finset.mul_sum]\n      apply Finset.sum_congr rfl\n      intro i _\n      dsimp [w]\n      ring\n    rw [hm,abs_mul,abs_of_pos hK] at hh\n    exact (not_lt_of_ge hh) hl\n  apply Or.inr\n  refine \u27e8A,LinearMap.mem_ker.mpr (funext he),?_\u27e9\n  rw [hA]\n  change (Matrix.rank (fun j i => (r j i : \u211d) : Matrix (Fin 4) (Fin n) \u211d)) = 4\n  rw [Matrix.rank_eq_finrank_span_row]\n  change Module.finrank \u211d (Submodule.span \u211d (range (fun j i => (r j i : \u211d)))) = 4\n  rw [finrank_span_eq_card hli,Fintype.card_fin]\n\n/-- A finite family of exact three-dimensional kernels suffices for\nclassical eight-runner isolation. -/\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/docs/n8/transfer_2026_11_11_v2/lean_kernel/Fresh/ExactFourReduction.lean",
+      "sha256": "bef56b4adad09d135480101abe2bb2239b51487e55d0b21ed8077e1d1e7e4c09",
+      "name": "lonelyRunnerEight_iff_exact_four_kernels",
+      "line": 70,
+      "source": "theorem lonelyRunnerEight_iff_exact_four_kernels :\n    \u2203 N : \u2115, LonelyRunnerEight \u2194\n      \u2200 A : RowTable 7 4 N, Module.finrank \u211d (LinearMap.range (evaluate (tableRows A))) = 4 \u2192\n      \u2200 v : Fin 8 \u2192 \u211d, IsArrangement v \u2192 \u2200 k : Fin 8,\n        (fun i => |v (k.succAbove i)-v k|) \u2208 LinearMap.ker (evaluate (tableRows A)) \u2192\n        Isolation v k := by\n  obtain \u27e8N,h\u27e9 := positive_clear_or_exact_four_kernel 7\n  refine \u27e8N,\u27e8fun h _ _ v hv k _ => h v hv k,?_\u27e9\u27e9\n  intro hc v hv k\n  have hp (i : Fin 7) : 0 < |v (k.succAbove i)-v k| := by\n    exact abs_pos.mpr (sub_ne_zero.mpr (fun he => Fin.succAbove_ne _ _ (hv.2 he)))\n  rcases h _ hp with \u27e8t,ht,hi\u27e9 | \u27e8A,hA,hr\u27e9\n  \u00b7 refine \u27e8t,ht,(Cascade.isolatedAt_iff_lonelyAt v k _).2 ?_\u27e9\n    intro d hd\n    obtain \u27e8l,hl,rfl\u27e9 := Finset.mem_image.mp hd\n    obtain \u27e8i,rfl\u27e9 := Fin.exists_succAbove_eq (Finset.mem_erase.mp hl).1\n    exact (hi i).le\n  \u00b7 exact hc A hr v hv k hA\n\n#print axioms positive_clear_or_exact_four_kernel\n#print axioms lonelyRunnerEight_iff_exact_four_kernels\n\nend Fresh.FiniteRelations\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_retrospective_2026_12_01/recovered_branch/GlobalTailAssembly.lean",
+      "sha256": "31c836b27717aeee927d59d896ae4453df0705355d1486b0b6cc6e35c154ebd9",
+      "name": "SurvivingGlobalTail",
+      "line": 58,
+      "source": "structure SurvivingGlobalTail (g : Fin 7 \u2192 \u211d) : Prop where\n  noBand : \u00ac BandClearPoint g\n  aboveBand : 51 < g 6\n  sixthLarge : 17 < g 5\n  threeComparable : g 4 < (25 / 3 : \u211d) * g 3\n  twoComparable : g 5 < 6 * g 4\n  lastComparable : g 6 < 7 * g 5\n  topComparable : g 6 < 27 * g 4\n  fourthComparable : g 6 < 75 * g 3\n\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_retrospective_2026_12_01/recovered_branch/GlobalTailAssembly.lean",
+      "sha256": "31c836b27717aeee927d59d896ae4453df0705355d1486b0b6cc6e35c154ebd9",
+      "name": "classical_tail_obligations_suffice",
+      "line": 88,
+      "source": "theorem classical_tail_obligations_suffice :\n    \u2203 (B : \u211d) (N N\u2085 N\u2086 : \u2115) (E\u2085 E\u2086 : \u211d), 1 \u2264 B \u2227\n      ((\u2200 g : Fin 7 \u2192 \u211d, g 0 = 1 \u2192 Monotone g \u2192 SurvivingGlobalTail g \u2192\n          ExactFourType N g \u2192\n          NearKernelType N\u2085 E\u2085 (fun i : Fin 5 => g i.succ.succ) \u2192 ClearAnyTime g) \u2192\n       (\u2200 g : Fin 7 \u2192 \u211d, g 0 = 1 \u2192 Monotone g \u2192 SurvivingGlobalTail g \u2192\n          ExactFourType N g \u2192\n          NearKernelType N\u2086 E\u2086 (fun i : Fin 6 => g i.succ) \u2192 ClearAnyTime g) \u2192\n       (\u2200 g : Fin 7 \u2192 \u211d, g 0 = 1 \u2192 Monotone g \u2192 SurvivingGlobalTail g \u2192\n          ExactFourType N g \u2192 g 4 \u2264 B \u2192 g 6 \u2264 27 * B \u2192 ClearAnyTime g) \u2192\n       LonelyRunnerEight) := by\n  obtain \u27e8B,K,L,N\u2085,N\u2086,E\u2085,E\u2086,hB,_,_,_,_,dispatch\u27e9 := tail_clear_or_nearKernel_or_capped\n  obtain \u27e8N, exactDispatch\u27e9 := positive_clear_or_exact_four_kernel 7\n  refine \u27e8B,N,N\u2085,N\u2086,E\u2085,E\u2086,hB,fun line plane bounded => ?_\u27e9\n  apply classical_of_normalized_anyTime\n  intro g pin ordered\n  by_contra failed\n  have h := survivingGlobalTail_of_failure pin ordered failed\n  have positive (i : Fin 7) : 0 < g i :=\n    zero_lt_one.trans_le (pin \u25b8 ordered (Fin.zero_le i))\n  rcases exactDispatch g positive with \u27e8t,ht,strict\u27e9 | hexact\n  \u00b7 exact failed \u27e8t,ht,fun i => (strict i).le\u27e9\n  rcases dispatch g pin ordered with clear | hl | hp | hc\n  \u00b7 exact h.noBand clear\n  \u00b7 exact failed (line g pin ordered h hexact hl)\n  \u00b7 exact failed (plane g pin ordered h hexact hp)\n  \u00b7 exact failed (bounded g pin ordered h hexact hc.1\n      (h.topComparable.le.trans (mul_le_mul_of_nonneg_left hc.1 (by norm_num))))\n\n#print axioms survivingGlobalTail_of_failure\n#print axioms classical_tail_obligations_suffice\n\nend Fresh.ChainBoxReplay\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/2f601c53416496958d4770fde3ba27a33d492bc1.lean",
+      "sha256": "c5211e35399ea2d6d1026a849c4f8affb96ccec627b5518bef27a1bc1cf50a12",
+      "name": "TailResidual",
+      "line": 12,
+      "source": "def TailResidual (region : (Fin 7 \u2192 \u211d) \u2192 Prop := fun _ => True) : Prop :=\n  \u2200 g : Fin 7 \u2192 \u211d, g 0 = 1 \u2192 Monotone g \u2192 51 < g 6 \u2192 17 < g 5 \u2192\n    (g 4 \u2264 17 \u2192 g 5 < 40) \u2192\n    (g 3 \u2264 17 \u2192 1/6 < 8/g 5 + 2/g 4) \u2192\n    (g 4 \u2264 47 \u2192 1/25 < 2/g 5 + 4/g 6) \u2192\n    (128 \u2264 g 6 \u2192 26 < g 4 \u2227 51 < g 5) \u2192\n    (2048 \u2264 g 6 \u2192 47 < g 3 \u2227 96 < g 4 \u2227 112 < g 5) \u2192\n    (12320 \u2264 g 6 \u2192 108 < g 4) \u2192\n    region g \u2192 BandClearPoint g\n\n/-- The bounded replay and the checked append ranges suffice everywhere outside\n`TailResidual`. -/\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/2f601c53416496958d4770fde3ba27a33d492bc1.lean",
+      "sha256": "c5211e35399ea2d6d1026a849c4f8affb96ccec627b5518bef27a1bc1cf50a12",
+      "name": "tail_clear_or_nearKernel_or_capped",
+      "line": 88,
+      "source": "theorem tail_clear_or_nearKernel_or_capped :\n    \u2203 (B K L : \u211d) (N\u2085 N\u2086 : \u2115) (E\u2085 E\u2086 : \u211d), 1 \u2264 B \u2227 0 < K \u2227 0 \u2264 L \u2227 0 \u2264 E\u2085 \u2227 0 \u2264 E\u2086 \u2227\n      \u2200 g : Fin 7 \u2192 \u211d, g 0 = 1 \u2192 Monotone g \u2192\n        BandClearPoint g \u2228\n        FiniteRelations.NearKernelType N\u2085 E\u2085 (fun i : Fin 5 => g i.succ.succ) \u2228\n        FiniteRelations.NearKernelType N\u2086 E\u2086 (fun i : Fin 6 => g i.succ) \u2228 (g 4 \u2264 B \u2227 g 4 \u2264 K*g 3 \u2227 g 3 \u2264 L*g 2) := by\n  obtain \u27e8B, K, L, N\u2085, N\u2086, E\u2085, E\u2086, hB, hK, hL, hE\u2085, hE\u2086, dispatch\u27e9 :=\n    FiniteRelations.normalized_dispatch_with_relative_gap\n  refine \u27e8B, K, L, N\u2085, N\u2086, E\u2085, E\u2086, hB, hK, hL, hE\u2085, hE\u2086, fun g pin ordered => ?_\u27e9\n  let v : Fin 3 \u2192 \u211d := fun i => g i.succ.succ.succ.succ\n  have hv : Monotone v := by\n    intro i j hij\n    exact ordered ((Fin.succ_le_succ_iff.mpr (Fin.succ_le_succ_iff.mpr\n      (Fin.succ_le_succ_iff.mpr (Fin.succ_le_succ_iff.mpr hij)))) :\n      i.succ.succ.succ.succ \u2264 j.succ.succ.succ.succ)\n  have hcv (i : Fin 3) : g 3 \u2264 v i := by\n    fin_cases i <;> exact ordered (by decide)\n  rcases dispatch (g 1) (g 2) (g 3) v\n      (pin \u25b8 ordered (by decide : (0 : Fin 7) \u2264 1))\n      (ordered (by decide)) (ordered (by decide)) hcv hv with\n      \u27e8t, \u27e8hw, h\u2080, h\u2081, h\u2082\u27e9, h\u2083, hf\u27e9 | line | plane | cap\n  \u00b7 left\n    refine \u27e88*t, ?_, ?_, ?_, fun i => ?_\u27e9\n    \u00b7 rcases hw with h | h <;> linarith [h.1]\n    \u00b7 rcases hw with h | h <;> linarith [h.2]\n    \u00b7 rcases hw with h | h\n      \u00b7 exact Or.inl (by linarith [h.2])\n      \u00b7 exact Or.inr (by linarith [h.1])\n    rw [show 8*t/8 = t by ring]\n    fin_cases i\n    \u00b7 simpa [pin] using h\u2080\n    \u00b7 exact h\u2081\n    \u00b7 exact h\u2082\n    \u00b7 exact h\u2083\n    \u00b7 exact hf 0\n    \u00b7 exact hf 1\n    \u00b7 exact hf 2\n  \u00b7 right\n    left\n    have eq : (fun i : Fin 5 => g i.succ.succ) = Fin.cons (g 2) (Fin.cons (g 3) v) := by\n      funext i\n      fin_cases i <;> rfl\n    exact eq \u25b8 line\n  \u00b7 right\n    right\n    left\n    have eq : (fun i : Fin 6 => g i.succ) = Fin.cons (g 1) (Fin.cons (g 2) (Fin.cons (g 3) v)) := by\n      funext i\n      fin_cases i <;> rfl\n    exact eq \u25b8 plane\n  \u00b7 exact Or.inr (Or.inr (Or.inr cap))\n\n#print axioms tail_clear_or_nearKernel_or_capped\n\n/-- Three explicit residual obligations suffice for the full assembly, with\nboth near-kernel branches restricted to the surviving tail domain. -/\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/2f601c53416496958d4770fde3ba27a33d492bc1.lean",
+      "sha256": "c5211e35399ea2d6d1026a849c4f8affb96ccec627b5518bef27a1bc1cf50a12",
+      "name": "tail_obligations_suffice",
+      "line": 144,
+      "source": "theorem tail_obligations_suffice :\n    \u2203 (B K L : \u211d) (N\u2085 N\u2086 : \u2115) (E\u2085 E\u2086 : \u211d), 1 \u2264 B \u2227 0 < K \u2227 0 \u2264 L \u2227 0 \u2264 E\u2085 \u2227 0 \u2264 E\u2086 \u2227\n      (TailResidual (fun g =>\n          FiniteRelations.NearKernelType N\u2085 E\u2085 (fun i : Fin 5 => g i.succ.succ)) \u2192\n        TailResidual (fun g =>\n          FiniteRelations.NearKernelType N\u2086 E\u2086 (fun i : Fin 6 => g i.succ)) \u2192\n        TailResidual (fun g => g 4 \u2264 B \u2227 g 4 \u2264 K*g 3 \u2227 g 3 \u2264 L*g 2) \u2192 LonelyRunnerEight) := by\n  obtain \u27e8B, K, L, N\u2085, N\u2086, E\u2085, E\u2086, hB, hK, hL, hE\u2085, hE\u2086, dispatch\u27e9 := tail_clear_or_nearKernel_or_capped\n  refine \u27e8B, K, L, N\u2085, N\u2086, E\u2085, E\u2086, hB, hK, hL, hE\u2085, hE\u2086, fun line plane capped => ?_\u27e9\n  apply filterAssembly_of_tail_residual\n  intro g pin ordered fast slow pair triple wide above128 above2048 above12320 _\n  rcases dispatch g pin ordered with clear | hl | hp | hc\n  \u00b7 exact clear\n  \u00b7 exact line g pin ordered fast slow pair triple wide above128 above2048 above12320 hl\n  \u00b7 exact plane g pin ordered fast slow pair triple wide above128 above2048 above12320 hp\n  \u00b7 exact capped g pin ordered fast slow pair triple wide above128 above2048 above12320 hc\n\n#print axioms tail_obligations_suffice\n\n/-- The capped obligation splits into strict prefix coverage at the\ndispatcher's own fifth-reading cap and coverage of a bounded residual. -/\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/2f601c53416496958d4770fde3ba27a33d492bc1.lean",
+      "sha256": "c5211e35399ea2d6d1026a849c4f8affb96ccec627b5518bef27a1bc1cf50a12",
+      "name": "complete_tail_dispatch_of_prefix",
+      "line": 186,
+      "source": "theorem complete_tail_dispatch_of_prefix\n    {line : (Fin 5 \u2192 \u211d) \u2192 Prop} {six : (Fin 6 \u2192 \u211d) \u2192 Prop}\n    {B : \u211d} (hB : 1 \u2264 B) (dispatch : TailDispatch line six B 0)\n    (prefixClear : \u2200 B : \u211d, 1 \u2264 B \u2192 StrictSixPrefix B) :\n    \u2203 B' : \u211d, B \u2264 B' \u2227 TailDispatch line six B' 2 := by\n  apply complete_tail_dispatch hB dispatch prefixClear\n  intro n hn C clear\n  obtain \u27e8D, _, hD\u27e9 := fast_append_of_open_window (k := 5) (n := n)\n    (hn.trans (by decide : 2 \u2264 3)) C _ (isOpen_Ioo.union isOpen_Ioo) clear\n  exact \u27e8D, hD\u27e9\n\n#print axioms complete_tail_dispatch_of_prefix\n\nend Fresh.FiniteRelations\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/5b6f4a6ada81a0a8af83e198a1ca375b47625ebd.lean",
+      "sha256": "5ec4497fa55658e64132181645c01bf08c4a99335df504b11ca53d28cd7995b0",
+      "name": "bandRootsChecked",
+      "line": 10,
+      "source": "theorem bandRootsChecked : checkRoots 49 42 = true := by\n  rw [\u2190 checkRootsParallel_eq]\n  native_decide\n\n/-- The bounded band is discharged if the same cover checks through 49. -/\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/historical_route_candidates_v1/5b6f4a6ada81a0a8af83e198a1ca375b47625ebd.lean",
+      "sha256": "5ec4497fa55658e64132181645c01bf08c4a99335df504b11ca53d28cd7995b0",
+      "name": "filterAssembly_of_tail_above51",
+      "line": 45,
+      "source": "theorem filterAssembly_of_tail_above51\n    (tail : \u2200 v : Fin 8 \u2192 \u211d, IsArrangement v \u2192 \u2200 (j : Fin 8) (m : \u211d), IsDmin v j m \u2192\n      (\u2203 d \u2208 disparitySet v j, 51*m < d) \u2192\n        FilterSkeleton.CascadeLandsBelow17 (disparitySet v j) m) :\n    LonelyRunnerEight := by\n  apply filterAssembly_of_tail\n  intro v hv j m hm hex\n  by_cases hcap : \u2200 d \u2208 disparitySet v j, d \u2264 51*m\n  \u00b7 let g (i : Fin 7) := |v (j.succAbove i)-v j|/m\n    have himage : Finset.image g Finset.univ =\n        Finset.image (fun d => d/m) (disparitySet v j) := by\n      ext d\n      simp only [Finset.mem_image,Finset.mem_univ,true_and]\n      constructor\n      \u00b7 rintro \u27e8i,rfl\u27e9\n        exact \u27e8_,Finset.mem_image_of_mem _ (Finset.mem_erase.mpr\n          \u27e8Fin.succAbove_ne _ _,Finset.mem_univ _\u27e9),rfl\u27e9\n      \u00b7 rintro \u27e8e,he,rfl\u27e9\n        obtain \u27e8k,hk,rfl\u27e9 := Finset.mem_image.mp he\n        obtain \u27e8i,rfl\u27e9 := Fin.exists_succAbove_eq (Finset.mem_erase.mp hk).1\n        exact \u27e8i,rfl\u27e9\n    have hm0 := Cascade.disparitySet_pos hv j m hm.1\n    have hmem (i : Fin 7) : |v (j.succAbove i)-v j| \u2208 disparitySet v j :=\n      Finset.mem_image_of_mem _ (Finset.mem_erase.mpr\n        \u27e8Fin.succAbove_ne _ _,Finset.mem_univ _\u27e9)\n    have bounds (i : Fin 7) : 1 \u2264 g i \u2227 g i \u2264 51 :=\n      \u27e8(le_div_iff\u2080 hm0).mpr (by simpa using hm.2 (hmem i)),\n        (div_le_iff\u2080 hm0).mpr (hcap _ (hmem i))\u27e9\n    have fast : \u2203 i, 49 \u2264 g i := by\n      obtain \u27e8d,hd,hr\u27e9 := hex\n      have h : d/m \u2208 Finset.image g Finset.univ := by\n        rw [himage]\n        exact Finset.mem_image_of_mem _ hd\n      obtain \u27e8i,_,hi\u27e9 := Finset.mem_image.mp h\n      exact \u27e8i,hi \u25b8 (le_div_iff\u2080 hm0).mpr hr.le\u27e9\n    obtain \u27e8R,hL,hU,hW,clear\u27e9 := TailStrip49.tailStrip49_clearPoint g bounds\n      (FilterAssemblyPerBoxV2.pin_of_cover hv hm himage) fast\n    exact cascadeLandsBelow17_of_clearPoint hv hm R hL hU hW (clear_of_image himage clear)\n  \u00b7 push Not at hcap\n    exact tail v hv j m hm hcap\n\n#print axioms filterAssembly_of_tail_above51\n\nend Fresh.ChainBoxReplay\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/RouteAssembly.lean",
+      "sha256": "65381a4aa34dcffab0229cf5ae2386f4322c26b5ef5e185be78c7f30ed008aac",
+      "name": "lonelyRunnerEight_of_remainder",
+      "line": 59,
+      "source": "theorem lonelyRunnerEight_of_remainder\n    (hrem : \u2200 v : Fin 8 \u2192 \u211d, \u2200 k, AdmissibleRUp v k \u2192 Isolation v k) : LonelyRunnerEight := by\n  intro v hv k\n  refine isolation_of_ordered (fun w hw j => ?_) hv k\n  by_cases h : TypesProvedRUp w j\n  \u00b7 exact typesProvedRUp_isolation hw h\n  \u00b7 exact hrem w j \u27e8hw, h\u27e9\n\n/-- The hypothesis is exactly what is owed: link 4 on the remainder is equivalent to `LonelyRunnerEight`. -/\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    },
+    {
+      "path": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Fresh/RouteAssembly.lean",
+      "sha256": "65381a4aa34dcffab0229cf5ae2386f4322c26b5ef5e185be78c7f30ed008aac",
+      "name": "remainder_iff",
+      "line": 68,
+      "source": "theorem remainder_iff :\n    (\u2200 v : Fin 8 \u2192 \u211d, \u2200 k, AdmissibleRUp v k \u2192 Isolation v k) \u2194 LonelyRunnerEight := by\n  refine \u27e8lonelyRunnerEight_of_remainder, fun h v k hv => h v ?_ k\u27e9\n  exact \u27e8hv.1.1, hv.1.2.injective\u27e9\n\n#print axioms gridWithDeviation_all\n#print axioms isolation_of_ordered\n#print axioms lonelyRunnerEight_of_remainder\n#print axioms remainder_iff\n\nend Fresh.RouteAssembly\n",
+      "verification": "source inspection only; recorded external/replay evidence separate"
+    }
+  ],
+  "tail_dispatch_actual_slot_projections": [
+    "cap17",
+    "cap51",
+    "closeResidue",
+    "threeFast",
+    "twoFast"
+  ],
+  "critical_domain_comparison": {
+    "lemma": "nStarK_succ_fast",
+    "required_top_conditions": [
+      "g5>6*g4 for six-reading lift",
+      "g6>7*g5 for seven-reading lift"
+    ],
+    "existing_surviving_global_tail": [
+      "g5<6*g4",
+      "g6<7*g5"
+    ],
+    "conclusion": "These particular fast lifts do not discharge the surviving comparable branch; no blanket absence claim about every alternate theorem."
+  },
+  "nonadditive_routes": [
+    "Band/tail assembly",
+    "global exact-kernel/near-kernel residual assembly",
+    "optional all-B strict-prefix append assembly"
+  ],
+  "boundary": "Source premises remaining in these consumers are not asserted absent everywhere in corpus. Reference footprints, fresh replay, actual finite-domain checks and source mathematical credit remain distinct."
+}

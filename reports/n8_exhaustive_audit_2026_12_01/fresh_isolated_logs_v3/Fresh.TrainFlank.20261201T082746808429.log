@@ -1,0 +1,5 @@
+'Fresh.TrainFlank.near_ap_two_slow_train' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TrainFlank.retained_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TrainFlank.train_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TrainFlank.two_slow_train' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.TrainFlank.twoSlowTrain_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]
