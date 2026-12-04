@@ -1,0 +1,18 @@
+Rules: 13,17,18,22.
+
+PREPARED ONLY. No HTTP request has been made. The existing profile was inspected only through whitelisted fields; no credential value was printed, logged, copied into this artifact, or sent to a model.
+
+OFFICIAL ENDPOINT / AUTH / MODEL
+- ZCode docs: https://zcode.z.ai/en/docs/configuration, “Connect With an API Key” → “Z.ai Coding Plan”: API format Anthropic Messages (/v1/messages), Base URL https://api.z.ai/api/anthropic, and use of a Z.ai Coding Plan API key. It distinguishes the separate Z.ai API route as OpenAI-compatible resource-package/account-balance access.
+- Full pinned URL: https://api.z.ai/api/anthropic/v1/messages. HTTPSConnection uses a default verifying SSL context, makes one direct request to api.z.ai, and does not follow redirects.
+- Bundled Anthropic adapter source uses x-api-key for API-key auth and anthropic-version: 2023-06-01. Content-Type and Accept are JSON.
+- Bundled provider schema has access type zhipu-coding-plan-api-key and apiKey as an optional nullable string. Its ApiKeyAccessConfig constructor stores this.apiKey=t.apiKey, and toJSON() emits that direct string field; it is not an opaque credential reference or encrypted wrapper in this provider config serialization. The current profile was checked without outputting the value: providerId zai-api, display name Z.ai Coding Plan, matching access type, nonempty string present, no baseUrl override, and modelOrder contains exact model ID GLM-5.3. The bundled catalog also uses GLM-5.3. No decryption/keychain/client-cipher path is used.
+
+ONE REQUEST
+- Python standard library only; one POST, 30 second timeout, no retries or redirects, no tools/MCP/repository/session/history.
+- Body contains model GLM-5.3, max_tokens:256, and one user message Reply exactly READY.
+- Successful output: HTTP status, returned model, READY boolean, input/output token counts only. HTTP/parse failures report status and error type only; no body, response text, headers, traceback, or credential.
+- No local logging or persistence is configured. The configured key is read into process memory for the standard x-api-key header and not printed or stored by the script.
+
+LIMITS
+- Existing credential/profile and documented endpoint do not establish live authorization, account tier, quota, or Start Plan bonus. No API request has been made.

@@ -17,7 +17,7 @@
   "execution_handle": "Codex chat 01a240a8-e94a-7ec3-95a4-d12cfdfc1af6",
   "mode": "Tail-first active-chat workflow; tail-supporting parallel tasks; fallback item only at a genuine dependency bottleneck; no schedule.",
   "wakeup_mechanism": "Subagent notifications and awaited external process receipts during active chat; no scheduled wakeup or guaranteed continuation after yielding.",
-  "last_runtime_observation": "Allmathworkers/rootcompilers/ownedCLIdiagserver terminal. SingleE2case/rootphysical-gridendpointjoin acceptedsource-only after correctedindependentreviewv2. No newmathjob. NativeZCodetaskstateunknown; isolatedCLIhistoryunloadednotdesktopstatus, defaultprovider404notGLMavailability. Optionaluserwindowrestorequestionpending.",
+  "last_runtime_observation": "Root corrected Coding Plan health probe terminal with HTTP429; bounded lower-cost mathematical delivery and independent exact-source reviews completed. Native ZCode desktop task runtime remains unknown, not terminal by observation timeout. No new external math job dispatched.",
   "frontier": {
     "common_import": "IntegratedNativeResultsV49",
     "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV49.check_v4.json",
@@ -37,7 +37,7 @@
       "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
       "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
     },
-    "next": "Keep full-domain arbitrary-time tailwitness/validemptiness as actual endstate. One savedcase is understood only at its ownscope; stopcase-replay task withoutnewpopulation,narrowfamilyLean,prefix or extrapolation. Wholetrajectory rank/globaldeformation attempts supplied no globalcandidate. Restore legitimateZCodemodel/providerchannel via userwindowstate or bounded officialread-only workspace presentation/schema lookup before any newjob; persistedCLIidleness doesnotprovedesktopidle. No duplicate/refilledmathematicaljob withoutnew full-family input. Preserveallpaidresultsandfour-itemprogramme.",
+    "next": "Derive actual canonical/noBand full-domain forcing or valid whole-domain emptiness. Do not infer global convergence from local conjugate/first-loss transport: the reviewed guarded diagnostic escapes while the canonical cascade clears early. Do not formalize unused real-incoming interfaces or repeat generic continuous AP transport, case replays or broad sweeps. Native window restore remains optional/pending; corrected Coding Plan API probe returned429 and that route is stopped. Retain all paid V49 results and full four-item programme.",
     "state": "Common49 remains checkedfrontier. Onepreviouslyuntraced E2K2record143159 explained bysame24then7mechanism, certificate-positionproxy separated, physical/gridendpointjoin supplied. Universal comparable-tail witness/residualapplicability and programmeitems2-4 remain open. No new theorem promoted.",
     "step_2_displacement_question": {
       "worker": "claude",
@@ -230,6 +230,13 @@
       "luna_attempt": "NONEasnewglobalcandidate; only knownfirstAPcomponentmixed-facecollapse redemonstrated, notnewmathematicalprogress. UnacceptedsourcefileGLOBAL_DEFORMATION_WITNESS_TRANSFER_ATTEMPT_v1.txt preserved.",
       "sol_attempt": "/root/whole_family_deformation_attempt returnedNONE; no wholefamilyclosingargument. Interimrecurrence/opennessidea not accepted orformalized.",
       "next_constraint": "No followupconditional/local-opennesspacket or proofpromotion; actual arbitrary-time witness stillrequired."
+    },
+    "route_diagnostics": {
+      "receipt": "lead_coordination_2026_12_04/TAIL_ROUTE_DIAGNOSTICS_SOURCE_ACCEPTANCE_v1.json",
+      "state": "accepted reasoned/source-level diagnostics only; no new Lean or universal tail conclusion",
+      "ap_components": "lead_coordination_2026_12_04/AP_INCIDENT_COMPONENT_OBSTRUCTION_v2.txt",
+      "reflection_escape": "lead_coordination_2026_12_04/L/GUARDED_REFLECTION_RELAY_ESCAPE_DIAGNOSIS_v1.txt",
+      "limits": "The guarded reflection family fails noBand throughout and its canonical cascade clears in zero/one move; no actual residual counterexample or universal noBand reflection obstruction."
     }
   },
   "running_run_ids": [],
@@ -264,9 +271,9 @@
       "record_snapshot": "ZCODE_CURRENT_RUN_BEFORE_ZCODE_codex_lead_handoff_2026_12_04.json"
     }
   ],
-  "generation": 31,
-  "published_at_utc": "2026-12-04T15:36:16.080955+00:00",
-  "published_by_tag": "codex_single_e2_w17",
+  "generation": 32,
+  "published_at_utc": "2026-12-04T16:40:20.697019+00:00",
+  "published_by_tag": "codex_tail_route_diagnostics_v1",
   "generation_history": [
     {
       "generation": 1,
@@ -422,6 +429,11 @@
       "generation": 31,
       "at_utc": "2026-12-04T15:36:16.080955+00:00",
       "tag": "codex_single_e2_w17"
+    },
+    {
+      "generation": 32,
+      "at_utc": "2026-12-04T16:40:20.697019+00:00",
+      "tag": "codex_tail_route_diagnostics_v1"
     }
   ],
   "running_runs": [],
@@ -674,6 +686,6 @@
       "status": "open"
     }
   ],
-  "cli_readonly_recovery": "lead_coordination_2026_12_04/ZCODE_CLI_READONLY_RECOVERY_RECEIPT_v1.txt",
+  "cli_readonly_recovery": "lead_coordination_2026_12_04/ZCODE_CLI_READONLY_RECOVERY_RECEIPT_v1.txt Later verified-trust Coding Plan API health probe returned HTTP429; no READY/exact quota/native availability inferred; route stopped. See lead_coordination_2026_12_04/ZCODE_CODING_PLAN_HEALTH_RESULT_v2.txt.",
   "artifact_versioning_guard": "Create newversionedartifacts with exclusiveopen(x), deliverhashonce, allsubsequentsourcecorrectionsNEWversion. Independentreviewv1unit/guardtranscription+inplace-editsrejected; correctedexclusivev2accepted; earlierdraftbytesnotretained. Do notrerunfixed-outputone-caseproducer."
 }

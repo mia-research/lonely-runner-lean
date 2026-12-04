@@ -1,0 +1,6 @@
+Rules: 13,17,18,19,20.
+[OBS] Root executed ZCODE_CODING_PLAN_HEALTH_PREP_v1/health_probe.py once; output was {"http_status":null,"error_type":"SSLCertVerificationError"}; no READY response, GLM readiness or quota established.
+[OBS] No retry, provider fallback, TLS weakening, CLI session or mathematical request followed; native task-window restore remains an optional pending user question, not a mathematical failure or global blocker.
+[OBS] Earlier ZCODE_CLI_HEALTH_PREP_v1/PLAN.txt remains unexecuted; direct API health script was executed once and its prepared-only comments are historical.
+[OBS] Luna source audit and process oversight agree period1/2 reduction makes any-time existence equivalent to SavedBandClearPoint on integer/half-integer normalized lattices with anchor1; this is an implicit existing window/source identity and evidence-scope clarification, not new tail progress or a new research branch.
+[OWED] V49 remains accepted; universal comparable-tail forcing and chosen physical/consumer application remain open as item1 of the full four-item programme; no Lean/source/ledger change made by this receipt.

@@ -1,0 +1,30 @@
+{
+  "scope": "ARW item1/full four-item programme; independently reviewed reasoned route diagnostics, not Lean results or tail completion",
+  "sources": {
+    "ap_component_obstruction": {
+      "path": "lead_coordination_2026_12_04/AP_INCIDENT_COMPONENT_OBSTRUCTION_v2.txt",
+      "sha256": "7b20543a90580844d65a308324f42048c9b6937860e5dae00f28a51043b41727"
+    },
+    "reflection_selector_escape": {
+      "path": "lead_coordination_2026_12_04/L/GUARDED_REFLECTION_RELAY_ESCAPE_DIAGNOSIS_v1.txt",
+      "sha256": "ff7fd472872e12237fd16addc20da6a7182185d96463df449385c4edd02c7d27"
+    },
+    "coding_plan_health": {
+      "path": "lead_coordination_2026_12_04/ZCODE_CODING_PLAN_HEALTH_RESULT_v2.txt",
+      "sha256": "d054215c51d6aadcbc80c5b6bd29ac5126fc5cb63fde65a33dfe932fe21d540c"
+    }
+  },
+  "independent_review": "/root/verifier_independent_review: APv1 math/source PASS, APv2 exact normalization delta PASS; reflection escape exact bytes PASS, no correction",
+  "root_review": "Root checked physical positivity/distinctness, actual d_min, phase/cell identities, strict numeric guards, full interval projections, canonical fast-only opening and noBand failure. Process oversight KEEP at route-diagnostic scope only.",
+  "credited": [
+    "No finite-time connected witness component incident to a same-rank physical AP reaches a q>51 noBand endpoint on the fixed-d_min affine path.",
+    "The explicit guarded grid family permits an infinite valid minimal-multiplicative-N7 first-loss reflection relay with times tending to infinity, while its actual cascade fixes in zero or one move."
+  ],
+  "not_credited": [
+    "No noBand member or counterexample is constructed.",
+    "No universal tail witness, emptiness, actual-cascade escape or global failure of every reflection method is proved.",
+    "No new Lean result, common import or four-item completion."
+  ],
+  "decision": "Do not formalize another local real incoming-window/conjugate interface without a concrete full-family consumer; continue actual canonical/noBand forcing.",
+  "frontier": "IntegratedNativeResultsV49 unchanged"
+}

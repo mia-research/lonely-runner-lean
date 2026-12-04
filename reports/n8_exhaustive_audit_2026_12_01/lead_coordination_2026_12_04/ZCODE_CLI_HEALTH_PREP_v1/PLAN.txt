@@ -1,0 +1,22 @@
+Rules: 13,17,18,22.
+
+STATUS: PREPARED FOR ROOT REVIEW ONLY. Nothing in this note was executed. No app-server started, no session created/resumed, no model request sent.
+
+SOURCE-VERIFIED ROUTE
+- CLI help/parser exposes --resume and --prompt but no per-invocation --model switch. The direct CLI path is the supported host path: headless MYn starts the official process provider registry, passes its providerRuntimeHeadersPort and provider registry to createZCodeApp, then submits the prompt. The previous /model 404 proves request routing occurred, not that credentials were valid.
+- Existing personal profile: providerId zai-api, label Z.ai Coding Plan, access type zhipu-coding-plan-api-key, model order GLM-5.3 / GLM-5.3-Flash. Safe bundled route metadata maps this access type to Anthropic Messages at api.z.ai/api/anthropic. This does not establish live readiness, quota, or Lite/Start tier.
+- Official resolver default personal file is ~/.zcode/v2/provider_config.json; avoid exposing or copying any credential value. Provide the built-in path and personal path via their supported env vars.
+- session/create schema supports workspace, mode, model, persistence, toolAllowlist, mcpServers, importedHistory, offPeakToolEnabled and dynamicWorkflowEnabled. Its handler creates a session app, optionally calls app.setModel(model), then returns a snapshot; it does not submit a prompt. Use explicit model selection before any health prompt.
+- session/setModel params are {sessionId, model:{providerId,modelId,options?}, expectedRevision?, persistAsWorkspaceLastUsed?}. Handler calls only that session app's setModel, then emits a state update with scope=session. It performs no model request. Pass persistAsWorkspaceLastUsed:false as requested; no workspace setting call occurs in this handler.
+- Official --resume accepts an explicit session id; CLI runtime is initialized with resume=true and that id. Session resume restores the saved runtime modelSelection before submitPrompt. It has no --model override, hence the owned session metadata is the only supported per-job route found.
+
+ROOT-REVIEWED NEXT ACTION (NOT AUTHORIZED/EXECUTED HERE)
+1. Start the official stdio app-server with cwd /tmp, terminal surface, and env ZCODE_BUILTIN_PROVIDER_CONFIG_FILE=/Applications/ZCode.app/Contents/Resources/config/provider/zcode-builtin.json plus ZCODE_PERSONAL_PROVIDER_CONFIG_FILE=/Users/trentpalelei/.zcode/v2/provider_config.json. Use only the owned server and NDJSON.
+2. Create one fresh session on workspacePath=/tmp, workspaceKey=/tmp, mode=plan, persistence=immediate, titleGenerationEnabled=false, model={providerId:"zai-api",modelId:"GLM-5.3"}, toolAllowlist=[], mcpServers=[], offPeakToolEnabled=false, dynamicWorkflowEnabled=false, importedHistory omitted. Create is a metadata operation; explicit initial model avoids any default Hunter selection before the one eventual request. Immediate persistence is needed to hand this one session to a separate CLI process; it creates one owned diagnostic history row.
+3. Read the returned sessionId/state only. Do not read messages, goals, workspace files, or credentials. Stop the owned server.
+4. Only after root authorizes the health request: run the official CLI with the same provider envs, cwd=/tmp, --resume <owned-sessionId>, --mode plan, --workflow-mode disabled, --toolsearch-mode off, --agent-always-background off, --prompt "Reply with exactly READY." No --target, attachments, memory-bench, imported history, or extra tool flags. Accept only a short status/response summary; never print headers, credential fields, session messages, or traces. Resume must retain the saved session selection. A failed auth/readiness response is terminal for this bounded attempt; no alternate provider or retry.
+5. Inspect the same owned handle for terminal status; no restart or extra prompt. Do not close/delete anything until root reviews the outcome.
+
+LIMITS
+- The proposed flow is source-backed but unexecuted. Provider profile presence and endpoint metadata do not prove usable credentials or available quota.
+- This creates exactly one persisted blank diagnostic session on /tmp, necessary for cross-process --resume; it does not touch Math Ex session history or workspace last-used model. No model request happens before step 4.

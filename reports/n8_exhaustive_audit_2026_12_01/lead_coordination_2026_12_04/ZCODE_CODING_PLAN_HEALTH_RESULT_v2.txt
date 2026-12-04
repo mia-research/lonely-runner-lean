@@ -1,0 +1,6 @@
+Rules: 13,17,18,19,20.
+[OBS] Luna diagnosed framework Python3.14 default trust paths absent and zero loaded CAs; installed certifi provides147 CAs and system Python provides128; no network or provider credentials were used for diagnosis.
+[OBS] Root made exclusive ZCODE_CODING_PLAN_HEALTH_PREP_v2/health_probe.py SHA2565f16f9d68e2c9ef1a65c87b0cd580ed768e6779791139a56671410f902bbfa76 from unchanged v1 by explicitly loading certifi; CERT_REQUIRED and hostname verification remained enabled.
+[OBS] One corrected request returned {"http_status":429,"error_type":"HTTPStatusError"}; no READY response; the exact quota/rate cause, model readiness and native Start Plan availability are unestablished. No further request/provider fallback/reset/TLS weakening occurred.
+[OBS] This supersedes the stop disposition in health resultv1 only because a concrete verified trust correction was found; v1 remains unchanged historical evidence. The Coding Plan API path is now stopped; native task restore question remains optional/pending.
+[OWED] No math result or goal completion follows; native token bonuses/reset availability must be observed through supported actual state, not inferred from HTTP429.

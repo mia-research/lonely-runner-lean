@@ -1,0 +1,24 @@
+Rules: 1,5,8,13,15,18,21,22.
+
+Guarded reflection relay escape [P] — AP/grid displacement, item 1
+
+Physical path and guards. Let B>0 be the subject speed, let 0≤s≤1, and put the other seven physical speeds at B plus the ordered disparities
+    (1, 2h, 3h, 4h, 5h, 22h, f),  h=1+s/56,  f=55+s.
+Since 1≤h≤57/56 and 22h<55≤f, all eight speeds are positive and strictly ordered, including at s=1. The actual d_min is 1 throughout, so t below is physical time and R=8t. At s=0 the indices (0,1,2,3,4,5,22,55) are complete mod 8, giving the paid physical grid. All seven numerical guards hold strictly:
+    51<f,  17<22h,  5h<(25/3)·4h,  22h<6·5h,
+    f≤56<7·22h,  f≤56<27·5h,  f≤56<75·4h.
+
+Exact reflected cells. For n≥0 let
+    K_n=7^(n+1),  τ_n=(8K_n−56)/(8K_n+1),
+    t_n=K_n+1/8,  N_n=56K_n−1.
+At (τ_n,t_n) the anchor is at its lower boundary and the top is at its upper boundary N_n+7/8, since (1−τ_n)t_n=57/8. For each middle coefficient a∈{2,3,4,5,22}, the phase is 57aK_n/56. Its fractional part is (a·7^n mod 8)/8, strictly inside [1/8,7/8]. Thus 8t_n is an exact common period for the seven relative readings at τ_n. Its reflection sends t_n to 7t_n=K_(n+1)+7/8, swaps the anchor and top boundary roles, and leaves the middle readings strictly clear. The top's new phase is N_(n+1)+1/8 because N_(n+1)=7N_n+6. The multiplier 7 is the smallest positive multiplier congruent to 7 mod 8 in the multiplicative-conjugate rule. The physical relative pattern may have a shorter reflecting period.
+
+For τ_n≤s≤τ_(n+1), the new fixed labels are feasible at
+    t(s)=57K_(n+1)/(56+s).
+The time decreases from 7t_n to t_(n+1) within anchor lap K_(n+1). Every middle phase stays equal to 57aK_(n+1)/56. The top phase 57K_(n+1)(1−1/(56+s)) increases from N_(n+1)+1/8 to N_(n+1)+7/8. For s<τ_n, even the anchor's latest same-label time 7t_n puts the top strictly below its new lower boundary. For s>τ_(n+1), even the anchor's earliest same-label time t_(n+1) puts the top strictly above its new upper boundary. The cell therefore projects onto exactly [τ_n,τ_(n+1)] in [0,1]. The reflection at τ_0=0 is supplied explicitly by the grid cell at t_0=57/8. At every subsequent pinch there is an incoming feasible interval of positive parameter length. The replacements repeat indefinitely, with τ_n increasing to 1 and all selected times tending to infinity.
+
+Actual cascade and saved-band exclusion. At t=1/8 the anchor and all five middle readings are clear. The top is clear at s=0, with phase 55/8 on the closing boundary. For s>0 the top is the sole active reading because |f/8−7|=(1−s)/8<1/8. Its actual opening is t*=57/[8(55+s)], or R*=57/(55+s). At t*, the top is on its closed opening boundary and the anchor is clear. At both tested times the factor multiplying each middle coefficient a lies between 1/8 and 57/440. At t* this follows from h·t*=57(56+s)/[448(55+s)], decreasing on [0,1] with minimum 3249/25088 at s=1. Thus the phases for a=2,3,4,5 lie in [1/4,57/88] and that for a=22 lies in [11/4,57/20], within its clear band. The canonical cascade fixes immediately at s=0 and after the one top opening for s>0. Its witness has R in [1,7] for every parameter, so the entire path fails the noBand premise.
+
+Exception disposition. The distinctive feature is the common middle scaling 56+s, which keeps all five middle phases fixed along each selected reflected cell. The opposing anchor and top boundaries force that cell's endpoints and the next right-hand loss. The existing reflection mechanism gives a valid sequence of smallest-multiplier choices whose times diverge despite separated speeds. The actual maximal-opening cascade takes the early top opening, which witnesses existence even at the endpoint. The failure concerns convergence and boundedness of this selector. The true noBand residual remains open.
+
+Source scope. LonelyRunnerFresh/Fresh/Grid.lean:348 (gridGlobalIsolation) supplies the reference grid. LonelyRunnerFresh/Fresh/TouchTheory.lean:266 (wholeset_conjugate) states the multiplicative rule. LonelyRunnerFresh/Fresh/Cascade.lean:100,268 (nextOpening_eq and isMove_step) identifies the actual opening. LonelyRunner/LonelyRunner/LRC/Spec/PinchReflectionN.lean:79, IncomingWindowN.lean:49 and MaximalWindowTransportN.lean:49 give the local reflection, incoming-window and first-loss laws. The phases here establish the relay directly. LonelyRunnerFresh/Fresh/PathLaws.lean:348 (escape_sequence) uses a coalescing pair at the limit. Here the physical speeds stay distinct and the canonical cascade has an early witness at every parameter. ComparableTailFirstMovesV1.lean:14–25 in the December 2 native mechanism reports defines the saved-band condition.
