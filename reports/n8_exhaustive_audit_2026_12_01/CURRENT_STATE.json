@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-04T11:08:04.863504+00:00",
-  "objective": "Explain and prove forced displacement of AP/grid isolation to individual isolation for every subject of every positive pairwise-distinct real eight-speed physical arrangement; G1 actual cascade mechanism and G2 exhaustive finite mechanisms modulo d_min, d_max and scale; end-to-end checked physical Lean assembly without hidden universal premises.",
+  "updated_at_utc": "2026-12-04T11:17:14.579548+00:00",
+  "objective": "Prove n=8 via the owner\u2019s AP/grid forced-displacement framework: G1 explain the actual cascade and G2 exhaustive finite mechanisms modulo d_min,d_max,scale, followed by unconditional physical per-subject Lean assembly. Tail-first is priority within this goal, not a replacement for it.",
   "post_compaction_review_2026_12_02": {
     "read_in_full": [
       "ACTUAL_REMAINING_WORK_v1.md",
@@ -193,10 +193,10 @@
     "live_state_authority": "ZCODE_CURRENT_RUN.json. The other fields of this object are the Codex-rooted controller's record at wind-down."
   },
   "controlling_scope": [
-    "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/GOAL_AND_PROCESS_v2.txt",
+    "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/GOAL_AND_PROCESS_v3.txt",
     "OWNER_FRAMEWORK_ANCHOR_v1.txt",
     "docs/n8/RULES_n8_v5.md",
-    "ACTUAL_REMAINING_WORK_v3.md/v4 plus accepted V46 overlays",
+    "ACTUAL_REMAINING_WORK_v3.md/v4 plus V46 overlays",
     "ZCODE_CURRENT_RUN.json"
   ],
   "latest_checkpoint": "ACTUAL_REMAINING_WORK_v4.md",
@@ -206,9 +206,8 @@
   "active_audit_compiler_sessions": [],
   "other_session_processes": "Observed cap51/proof jobs untouched; live state must be rechecked before any later mutation.",
   "next": [
-    "Collect verifier and source review, reconcile ZCode in-flight receipt, then resolve the actual pattern exceptions using paid laws. No larger population or duplicate post-C algebra.",
-    "Tail-first through universal stated conclusion; fallback only during genuine dependency bottleneck.",
-    "G1/G2 global proof and exhaustive replay remain open; V46 unchanged; no unrelated pipeline restarted."
+    "Independently accept verifier scope, collect ZCode actual pattern/exception artifact, and derive the next native displacement question; preserve items2-4 and all paid work.",
+    "After tail progress retain ARW2residual mechanism matching,ARW3chosenjoins,ARW4fullassembly; do not treat tail as entire programme."
   ],
   "full_audit_complete": false,
   "batch2_targets": "batch2_replay_targets_v1.json",
@@ -566,10 +565,10 @@
     "authority": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json",
     "controller": "codex_lead",
     "controller_epoch": "codex_lead_2026_12_04_01a240a8",
-    "status": "tail_support_running",
+    "status": "tail_first_phase_with_full_goal_retained",
     "mode": "Tail-first active-chat workflow; tail-supporting parallel tasks; fallback item only at a genuine dependency bottleneck; no schedule.",
     "protocol": "Use bounded workers; rules-auditor check, independent correctness/frame review, serial executable check when needed, integration and receipt.",
-    "active_item": "Comparable-tail forced witness mechanism; strongest paid V46 entry retained; eventual physical isolation is the target, two-window consumer optional.",
+    "active_item": "ARW item1: tail displacement mechanism/application; items2-4 remain open under the overarching n8 framework goal.",
     "wakeups": "Subagent notifications and awaited external process receipts during active chat; no scheduled wakeup or guaranteed continuation after yielding.",
     "previous_controller_record": "ZCODE_ROOT_SESSION_SUMMARY_2026_12_04_v2.md at bdd623dc"
   },

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "mode": "active_chat",
-  "updated_at_utc": "2026-12-04T11:08:04.863504+00:00",
-  "objective": "Explain and prove forced displacement of AP/grid isolation to individual isolation for every subject of every positive pairwise-distinct real eight-speed physical arrangement; G1 actual cascade mechanism and G2 exhaustive finite mechanisms modulo d_min, d_max and scale; end-to-end checked physical Lean assembly without hidden universal premises.",
+  "updated_at_utc": "2026-12-04T11:17:14.579548+00:00",
+  "objective": "Prove n=8 via the owner\u2019s AP/grid forced-displacement framework: G1 explain the actual cascade and G2 exhaustive finite mechanisms modulo d_min,d_max,scale, followed by unconditional physical per-subject Lean assembly. Tail-first is priority within this goal, not a replacement for it.",
   "controller": "codex_lead",
   "governing": [
+    "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/GOAL_AND_PROCESS_v3.txt",
     "OWNER_FRAMEWORK_ANCHOR_v1.txt",
     "docs/n8/RULES_n8_v5.md",
-    "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/GOAL_AND_PROCESS_v2.txt",
-    "ACTUAL_REMAINING_WORK_v3.md and v4 plus accepted V46 overlays",
+    "ACTUAL_REMAINING_WORK_v3.md/v4 plus V46 checked overlays",
     "ZCODE_CURRENT_RUN.json"
   ],
   "baseline": {
@@ -34,11 +34,11 @@
     },
     "wakeups": "Subagent notifications and awaited external process receipts during active chat; no scheduled wakeup or guaranteed continuation after yielding.",
     "continuation": {
-      "active_goal": false,
-      "goal_scope": "setup goal currently; tail-first research goal to be registered after setup handoff completes",
+      "active_goal": true,
+      "goal_scope": "tail-phase pursuit within overarching full n8 framework goal; items2-4 remain open",
       "automatic_controller_wakeup": false,
       "mechanism": "active-chat subagent/process receipts; no schedule",
-      "status": "tail support in progress"
+      "status": "tail first in progress"
     }
   },
   "stages": [
@@ -2023,10 +2023,9 @@
     "Process adviser reviews assignment/delivery/handoff; preserve old and other-session scopes."
   ],
   "goal_draft": {
-    "path": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/GOAL_AND_PROCESS_v2.txt",
-    "sha256": "666f9a66dcfdca36c9fd7d170629c512da3e4b5504393904b41cdc738f102dd1",
-    "status": "stable research specification; owner now requests continuing tail-first active-chat work",
-    "historical_goal_specification": "CASCADE_GOAL_DRAFT_v2.txt, prior controller"
+    "path": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/GOAL_AND_PROCESS_v3.txt",
+    "sha256": "1a37d8d635038a14ace94c4b8e50b5f10001285a83d617d1e269a43484e52704",
+    "status": "overarching full-framework specification; current registered pursuit is tail-phase subgoal; all four ARW items retained"
   },
   "framework_anchor": {
     "copy": "reports/n8_exhaustive_audit_2026_12_01/OWNER_FRAMEWORK_ANCHOR_v1.txt",

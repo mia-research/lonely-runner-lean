@@ -1,0 +1,81 @@
+Rules: 1,6,7,8,9,13,15,17,18,19,20,21,22.
+Codex-led n=8 goal and process — 4 December 2026 — v3
+
+Stable research goal
+Explain and prove, in the owner's AP/grid, boundary and cascade framework, why admissible speed changes force global AP/grid isolation to be displaced to an individual isolation for every subject of every eight-runner arrangement with positive pairwise-distinct real physical speeds.
+G1: explain the actual selected-reader/opening/handover mechanism and its forcing at every remaining admissible domain; G2: establish an exhaustive finite classification of those mechanisms modulo d_min, d_max and scale, reusing genuine existing reductions at their exact hypotheses.
+Completion requires those mechanism explanations and an end-to-end checked physical per-subject Lean assembly without unproved universal applicability, membership, clearance or isolation premises; accepted theorem footprints must retain the programme's standard-three-axiom boundary.
+A finite pointwise residue alphabet, sampled agreement, a supplied isolation certificate or renamed isolation premise is not the universal mechanism reduction.
+No fixed first-isolation window, bounded setter word, uniform move/time budget, cap or imported classical lower-order proof becomes a new goal; no stationary-runner convention; exact arithmetic; tied normalized absolute disparities remain allowed.
+A normalized proof's physical join must use the actual arrangement, subject, positive d_min, normalized disparity image and time rescaling; placing all other speeds at a+g_i only realizes a special distinct-reading case.
+Existing owner-approved native/framework results may be reused at their checked statements; an alternative lower-order theorem is not permission to import its proof shape.
+
+The four remaining work items (not four separate research goals)
+1. Continue and complete the remaining tail displacement mechanism/applicability on its actual domain, using the strongest paid prefix/return results; this is the current priority.
+2. Match remaining fixed residual domains to the already paid cascade mechanisms, including actual boundaries, ties, d_min/d_max and scale identifications; prior paid domains stay credited.
+3. Complete only the domain/type/physical/consumer joins needed by the chosen native route; optional stronger consumers are not new global obligations.
+4. Assemble and verify one valid unconditional physical per-subject n=8 route, with its real hypotheses and provenance; no hidden universal clearance or membership premise.
+The overarching goal is the new AP/grid forced-displacement framework stated above; these are its retained implementation/work items. Tail-first orders execution and does not erase items2-4 or replace G1/G2.
+Every packet must name both the overarching framework objective and its ARW item ID; supporting tooling is not completion of that item.
+
+Reconciled starting point
+[OBS] Reviewed the prior chat's message-review/handover, substantive retrospective, ARW v1-v4, exhaustive audit control/checkpoints and Batch13, structural workflow audit, ZCode summary at commit bdd623dc, and this chat's earlier review.
+[L, recorded acceptance] IntegratedNativeResultsV46 remains the accepted common import; this setup adds no Lean result and neither promotes nor demotes any package.
+[TREE] Retain AP/grid views, ordering/normalization/neighbour controls, genuine exact/rank-four reductions, one-reader maximum, prefix and ratio/affine transport, proved one-mover/two-AP-block families and recovered lap/block tools; apply their actual hypotheses rather than rebuild them.
+[L, recorded acceptance] Retain h1/234-box physical adapter, saved-parent cascades, actual tail-prefix and selected-reader return results through V46, and the corrected partition primitive at their recorded scopes.
+[OBS] ARW v3 corrects v1/v2's route-first drift; v4 integrates scoped December2 results; later V2-V46 results supersede v4's early-tail status, so a fresh task cannot restart at two handovers by reading v4 alone.
+[OBS] Mathematical priority is the family-wide forcing/applicability/witness implication, not another generic deformation law or a conditional setter-word interface without a named consumer need.
+[OBS] TailBelow17 demands the first two windows; arbitrary-time isolation is weaker. TailBelow17, cap49, near-kernel/NStar and band joins are chosen-route conditions, not definitions of the owner's goal.
+[T, delivered not independently accepted] Study: 388306 integer tuples through g4<=7 and 474437 half-integer tuples through g4<=9/2; all have SavedBandClearPoint, so NONE instantiates the noBand survivor premise; 1262 selected traces are not all862743 trajectories.
+[OBS] Zero empty window sets means none in those exact boxes, not absence in the full real/unbounded family; a normalized survivor also needs physical realization before refuting a physical consumer.
+[OWED] Independently review the study's exact definitions/boundaries, outcomes and evidence; its verifier v1 incorrectly rejects valid later landings or unresolved traces; correct that in a new version before future reuse.
+[OBS] Exhaustive audit remains incomplete at Batch13:414 baseline replays,382/688 checker closure, EN dependency timeout; these are verification counts, not missing mathematics. No broad replay/cap49/certificate pipeline is restarted by this setup.
+
+Lead, delegation and oversight
+Codex lead owns the stable objective, prioritization, acceptance and publication; a single designated serial checker owns report builds when checking is authorized and actually available.
+Claude and ZCode do bounded source reasoning, mechanism analysis, coding or independent reviews; low-cost Codex workers do bounded source reconciliation, artifact comparisons and tooling; deterministic exact scripts and Lean supply executable evidence.
+Tail first: concentrate on completing the comparable-tail item entirely at its full stated domain and physical conclusion. Keep tail-supporting workers supplied; only when a genuine dependency bottleneck leaves spare capacity may a bounded independent item run, with tail priority restored when the dependency returns. Avoid spreading effort across simultaneous research fronts.
+Each packet names the exact unpaid implication, strongest paid facts, domain and supplied-versus-derived moves, concrete artifact, exceptions, expected consumer/physical join, worker ownership and stopping condition.
+Review against exact versions: delivery -> lead scope/reuse check -> independent correctness and framework review -> serial Lean/evidence check when needed -> integration -> receipt. One reviewer may cover both correctness and framework if coverage is explicit; no ceremonial duplicate full review.
+No proof is accepted from a worker FINAL, a common-import version number, an exit code alone or a process recommendation; mathematical hypotheses, dependency provenance and consumer closure remain distinct.
+The process oversight subagent is independent and advisory: invoke at packet assignment/delivery, controller handoff, exception or route change; return KEEP/CHANGE, evidence, actual progress or duplication, and one useful improvement; it cannot change the goal, dispatch research or promote proofs.
+Process oversight checks repeated work, conditional-lemma proliferation, finite-to-universal overclaims, review bottlenecks, stale status and waste; process/tool work is support, credited separately from mathematics.
+Send n=8 reply drafts, subagent briefs and log entries to a designated rules-auditor; the same adviser may perform that separately identified rules/frame check for process text, but process advice alone is not the gate, and proof correctness/framework review remains independently required.
+Use source references and small task-specific context, not a whole history fork; escalate quantifier/domain/physical-join disputes and genuinely new mechanisms to lead/stronger review.
+Routine retries and versioned repairs are authorized; unavailable tools/reviewers are recorded as unavailable, never as proof failure or automatic approval.
+Exception discipline: feature, forced witness/failure and same/different mechanism with artifact; otherwise NOT UNDERSTOOD and next before another population.
+
+First bounded work packets
+1. Accept the delivered study only at validated finite scope: independent script/source review, verifier outcome fix in a new version, and recorded-row/trace checks; no larger sweep.
+2. Extract named, speed-determined witness/blocker patterns from the delivered numerical envelope and relate them to existing AP/grid deformation faces; explicitly mark noBand-only lemmas inapplicable to these rows. Do not promote sampled patterns to exhaustive types.
+3. Trace the strongest existing reductions/selected-history results to one precise family-wide implication still unpaid; ask whether a paid reference/deformation law supplies its actual hypotheses; do not restart post-C return algebra.
+Only after the first two support a mechanism hypothesis assign a narrow new theorem or domain/physical join; preserve arbitrary-time strength unless the chosen consumer genuinely needs more.
+No global proof countdown, assumed finiteness proof, first-landing formula or cap is added to these packets.
+
+Durable state and resumption
+Retain ZCODE_CURRENT_RUN.json as the one authoritative run record despite its historical filename; preserve old controller/status text as dated history and generate its existing sheet; no second tracker.
+The current owner request authorizes this lightweight goal/process setup and Codex lead role; rule21's self-authored restriction on unrequested architecture is not a reason to ask for the same permission again.
+Publish with existing generation-checked updater and byte snapshots; correct the compatibility views' controller/status and stale run list; do not alter audit.sqlite, canonical proof data, accepted versioned sources or other-session pipelines.
+Execution is active-chat coordination using actual subagent notifications/external process receipts; no periodic automation, unattended schedule or guaranteed wakeup after this chat yields is claimed.
+Before compaction/handoff save the exact frontier, task versions, receipts, pending review and next dependency; existing paused audit/Root50/classification strands do not refill implicitly.
+This setup goal remains distinct from mathematical completion. The owner’s subsequent steering authorizes continuing the tail-first workflow in active chat; no periodic schedule or unrelated pipeline restart is introduced.
+
+Review and execution receipts
+[OBS] Two lower-cost Codex subagents reviewed process and remaining work; Claude Sonnet supplied a bounded independent goal/packet critique; their suggestions were reconciled by the lead, not automatically adopted.
+[OBS] Root rejected stale V46-unintegrated wording, restarting post-C algebra, applying noBand theorems to the study’s clear tuples, and a distinct-reading-only physical join as the general completion interface.
+[OBS] Process oversight review: KEEP with rules-auditor wording clarified above; review source is PROCESS_OVERSIGHT_REVIEW_v1.txt.
+[OBS] Claude returned successfully. ZCode CLI help was available, but three headless attempts failed before a worker response (provider discovery twice, then provider/API execution); the bounded source-application brief is ready and that channel is unavailable here. No ZCode research delivery or old-root acknowledgement is claimed.
+[OBS] A new Codex lead epoch is authorized by this chat; former root receipts remain historical. Other sessions’ proof/data pipelines are untouched and cannot be assumed stopped.
+
+Owner steering incorporated after v1 review
+[OBS] Tail completion is primary; use another independent item only during a genuine dependency bottleneck, not merely to fill slots.
+[OBS] Use an available ZCode weekly token reset when tokens get low; claim free bonus-token offers encountered during normal instructions; no promotion-monitoring schedule.
+[OBS] Owner supplied a screenshot of an already claimed100M GLM-5.4 weekend allowance; rely on ZCode’s actual availability indicator, not assume it is immediately usable.
+[OBS] Existing CLI channel failure does not establish the native app is unavailable; keep that distinction explicit and use a supported app/control channel when verified.
+
+Owner correction after v2
+[OBS] The owner supplied the original framework again and clarified that the tail pursuit is item1of4, not the entire programme. The lead accepts that correction; this version makes the hierarchy explicit.
+[OBS] We pursue the owner’s framework-specific explanation, not a classical proof template: AP/grid isolation is paid, and the remaining task is to explain and prove why admissible deviations force its relocation to each individual isolation through the cascade’s own readers/openings.
+[OBS] The app’s current registered pursuit text is a tail-phase goal. Available goal tools change status only, and computer use refuses access to the Codex app; its wording has not been edited. The corrected overarching objective and all four open items are authoritative here and in the live run record.
+[OBS] The full research goal is not achieved when a tail task or this coordination correction finishes; all remaining chosen-route obligations and G1/G2 must be accounted for.
+[OBS] RH examples and general multi-agent research concern staffing/coordination only; they import no mathematical proof shape or obligation into this framework.

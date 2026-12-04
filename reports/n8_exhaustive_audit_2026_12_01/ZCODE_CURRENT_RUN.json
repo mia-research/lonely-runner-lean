@@ -10,13 +10,14 @@
     "owner message, 2026-12-04 (evening): \"I don't think you need my input for a commit\". Standing instruction, in the root's reading: the root commits the record whenever it judges fit, without asking and without a per-commit request; this line is the request that RULES_n8_v5 rule 16 refers to. Pushing is not covered and stays unasked-for.",
     "Owner message in Review zcode proof workflow, 2026-12-04: requests Codex lead coordinating Claude/ZCode/lower-cost Codex, stable goal, prior-work reconciliation and independent process oversight.",
     "Subsequent owner steering in this chat: concentrate on tail completion before moving on; use another item only at a genuine dependency bottleneck; continue active-chat work.",
-    "Subsequent owner steering: use available ZCode weekly reset when low, claim free bonus-token offers encountered during normal work; supplied already-claimed100M allowance screenshot and Claude capacity."
+    "Subsequent owner steering: use available ZCode weekly reset when low, claim free bonus-token offers encountered during normal work; supplied already-claimed100M allowance screenshot and Claude capacity.",
+    "Owner correction in this chat: tail pursuit is item1of4 of Actual Remaining Work; preserve the overarching new framework and remaining items2-4; original framework reattached."
   ],
   "execution_provider": "Codex lead; lower-cost Codex verifier worker and Claude independent source reviewer; native ZCode current session reached and handoff delivered; CLI worker channel failed.",
   "execution_handle": "Codex chat 01a240a8-e94a-7ec3-95a4-d12cfdfc1af6",
   "mode": "Tail-first active-chat workflow; tail-supporting parallel tasks; fallback item only at a genuine dependency bottleneck; no schedule.",
   "wakeup_mechanism": "Subagent notifications and awaited external process receipts during active chat; no scheduled wakeup or guaranteed continuation after yielding.",
-  "last_runtime_observation": "Native ZCode UI displayed lead instruction as a new turn and began processing it after Steer; explicit worker acknowledgement/receipt pending. Claude study reviewer and lower-cost verifier implementer running.",
+  "last_runtime_observation": "ZCode native session explicitly acknowledged lead handoff, dropped its queued ledger publication and left duplicate source review unlaunched; continues bounded pattern packet. Verifier delivered producer report, independent acceptance pending; Claude source review delivered and root reconciled.",
   "frontier": {
     "common_import": "IntegratedNativeResultsV46",
     "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV46.check_v1.json",
@@ -28,7 +29,7 @@
     "G1_G2": "G1 and G2 are both open globally"
   },
   "active_item": {
-    "item": "Comparable-tail forced witness mechanism; strongest paid V46 entry retained; eventual physical isolation is the target, two-window consumer optional.",
+    "item": "ARW item1: tail displacement mechanism/application; items2-4 remain open under the overarching n8 framework goal.",
     "step_1_definition_of_done": {
       "worker": "codex",
       "note": "native_mechanism_phase_2026_12_02/zcode_scratch_codex_tail_2026_12_04/ZCodeComparableTailTarget2026_12_04_v1.md",
@@ -36,7 +37,7 @@
       "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
       "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
     },
-    "next": "Collect verifier and source review, reconcile ZCode in-flight receipt, then resolve the actual pattern exceptions using paid laws. No larger population or duplicate post-C algebra.",
+    "next": "Independently accept verifier scope, collect ZCode actual pattern/exception artifact, and derive the next native displacement question; preserve items2-4 and all paid work.",
     "state": "Tail-supporting verifier repair and independent source review dispatched; ZCode preserving in-flight tail-pattern/exception work under delivered lead handoff; acknowledgement pending.",
     "step_2_displacement_question": {
       "worker": "claude",
@@ -93,11 +94,12 @@
     }
   },
   "running_run_ids": [
-    "codex_verifier_repair_v1",
-    "claude_study_source_review_v1",
-    "zcode_tail_handoff_pending"
+    "zcode_tail_pattern_v1",
+    "claude_native_R0_hypothesis_review_v1"
   ],
-  "ready_packet_ids": [],
+  "ready_packet_ids": [
+    "independent_verifier_v2_acceptance"
+  ],
   "paused": [
     "Root50 leading-return corollaries (brief audited, held)",
     "AfterX case tree (subagent stopped at the usage limit; not resumed)",
@@ -111,9 +113,9 @@
   ],
   "owner_decisions_pending": [],
   "worker_availability": {
-    "claude": "Goal critique returned; independent study source-review process running, exec session75772.",
-    "low_cost_codex": "Verifier repair/support packet dispatched to /root/remaining_work_reconciliation; new files only verifier_repair_v1/.",
-    "zcode": "Native app/control channel verified; existing tail session received lead handoff and is processing it; CLI channel failed. Await receipt before claiming acknowledgement.",
+    "claude": "Study source review delivered; independent local R0 hypothesis check pending, no proof credit.",
+    "low_cost_codex": "Verifier delivered under verifier_repair_v1; producer idle pending independent acceptance.",
+    "zcode": "Native UI worker acknowledgement observed; bounded pattern/exception packet underway. CLI remains unavailable; no shared-ledger/compiler ownership.",
     "process_oversight": "/root/process_oversight completed initial independent advisory and separately identified rules check; invoked at boundaries, no daemon"
   },
   "historical_controllers": [
@@ -128,9 +130,9 @@
       "record_snapshot": "ZCODE_CURRENT_RUN_BEFORE_ZCODE_codex_lead_handoff_2026_12_04.json"
     }
   ],
-  "generation": 15,
-  "published_at_utc": "2026-12-04T11:08:04.863504+00:00",
-  "published_by_tag": "codex_lead_handoff",
+  "generation": 16,
+  "published_at_utc": "2026-12-04T11:17:14.579548+00:00",
+  "published_by_tag": "full_goal_hierarchy",
   "generation_history": [
     {
       "generation": 1,
@@ -206,29 +208,29 @@
       "generation": 15,
       "at_utc": "2026-12-04T11:08:04.863504+00:00",
       "tag": "codex_lead_handoff"
+    },
+    {
+      "generation": 16,
+      "at_utc": "2026-12-04T11:17:14.579548+00:00",
+      "tag": "full_goal_hierarchy"
     }
   ],
   "running_runs": [
     {
-      "id": "codex_verifier_repair_v1",
-      "provider": "lower-cost Codex subagent /root/remaining_work_reconciliation",
-      "state": "dispatched",
-      "outputs": "lead_coordination_2026_12_04/verifier_repair_v1/",
-      "scope": "existing recorded tuples/traces and outcome verifier fixtures only"
+      "id": "zcode_tail_pattern_v1",
+      "provider": "native ZCode session",
+      "state": "lead handoff acknowledged; pattern worker underway",
+      "ARW_item": 1,
+      "outputs": "lead_coordination_2026_12_04/ worker output; exact receipt pending",
+      "scope": "existing numerical-envelope patterns and exceptions; no global proof acceptance or ledger ownership"
     },
     {
-      "id": "claude_study_source_review_v1",
-      "provider": "Claude Sonnet CLI",
-      "state": "running",
-      "handle": "exec session75772",
-      "outputs": "lead_coordination_2026_12_04/CLAUDE_STUDY_SOURCE_REVIEW_v1.txt"
-    },
-    {
-      "id": "zcode_tail_handoff_pending",
-      "provider": "native ZCode session n=8 Proof Handover with Codex/Claude Subagents",
-      "state": "instruction received as active new UI turn; explicit acknowledgement pending",
-      "outputs": "lead_coordination_2026_12_04/ZCODE_TAIL_WORKER_RECEIPT_v1.txt",
-      "scope": "preserve existing tail in-flight work, report receipts/exceptions; no shared-ledger or compiler publication"
+      "id": "claude_native_R0_hypothesis_review_v1",
+      "provider": "Claude CLI",
+      "state": "bounded mathematical hypothesis review pending",
+      "handle": "exec session63613",
+      "ARW_item": 1,
+      "scope": "conditional local handover explanation only; not chosen governing existence proof"
     }
   ],
   "schema_notes": [
@@ -311,6 +313,13 @@
       "receipt": "Delivered RESULTS_v1.md, run_summary_v1.json and FINAL read during Codex lead setup",
       "root_disposition": "finite delivered evidence; independent review pending; no universal or physical conclusion credited",
       "scope": "A388306/C474437;1262 selected traces; all window-clear; noBand membership zero"
+    },
+    {
+      "id": "codex_verifier_repair_v1",
+      "state": "delivered_not_accepted",
+      "ARW_item": 1,
+      "artifact": "lead_coordination_2026_12_04/verifier_repair_v1/run_v2i/verifier_v2_report.json",
+      "claim": "862743primary rows and1262recorded traces checked by producer; independent review owed"
     }
   ],
   "usage_limit_events_2026_12_04": [
@@ -340,15 +349,16 @@
   },
   "stable_goal": {
     "objective": "Explain and prove forced displacement of AP/grid isolation to individual isolation for every subject of every positive pairwise-distinct real eight-speed physical arrangement; G1 actual cascade mechanism and G2 exhaustive finite mechanisms modulo d_min, d_max and scale; end-to-end checked physical Lean assembly without hidden universal premises.",
-    "document": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/GOAL_AND_PROCESS_v2.txt",
-    "document_sha256": "666f9a66dcfdca36c9fd7d170629c512da3e4b5504393904b41cdc738f102dd1",
+    "document": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/GOAL_AND_PROCESS_v3.txt",
+    "document_sha256": "1a37d8d635038a14ace94c4b8e50b5f10001285a83d617d1e269a43484e52704",
     "mathematical_goal_complete": false,
-    "registered_goal_this_turn": "Review/setup goal completes after publication; owner subsequently authorizes continuing the tail-first active-chat workflow; global proof remains open.",
+    "registered_goal_this_turn": "Active registered pursuit is the tail-phase subgoal. Owner explicitly retains full n8 framework goal and all four ARW items; active goal wording has not been editable through available controls.",
     "done": [
       "G1 forced-displacement mechanism on all relevant domains",
       "G2 universal finite mechanism classification with actual reductions and boundary/tie handling",
       "checked physical per-subject assembly and dependency/axiom provenance without hidden isolation premises"
-    ]
+    ],
+    "overarching_goal": "Prove n=8 via the owner\u2019s AP/grid forced-displacement framework: G1 explain the actual cascade and G2 exhaustive finite mechanisms modulo d_min,d_max,scale, followed by unconditional physical per-subject Lean assembly. Tail-first is priority within this goal, not a replacement for it."
   },
   "delegation_policy": {
     "lead": "codex_lead",
@@ -357,7 +367,8 @@
     "acceptance": "independent correctness and framework review, serial checks when needed, exact-version integration; process advice alone never accepts",
     "goal_changes": "require owner steering; routine task and worker choices do not change stable objective",
     "tail_priority": "Tail through complete stated domain first; independent fallback only at a genuine dependency bottleneck, return capacity to tail when dependency resolves.",
-    "resource_policy": "Use available weekly ZCode reset when low; claim free bonus tokens encountered during normal instructions; bonus pending until native UI marks usable. No promotion schedule."
+    "resource_policy": "Use available weekly ZCode reset when low; claim free bonus tokens encountered during normal instructions; bonus pending until native UI marks usable. No promotion schedule.",
+    "packet_goal_mapping": "Every packet names overarching framework objective plus ARW item ID; no classical proof template imported."
   },
   "process_oversight": {
     "agent": "/root/process_oversight",
@@ -378,5 +389,27 @@
     "weekend_bonus": "100M GLM-5.4 already claimed; Start Plan pending Dec5 01:00 as displayed; expires Dec7 11:00 as displayed",
     "claude": "capacity shown by owner; no precise remaining percentage inferred",
     "action": "keep working tail with available workers; reserve weekly reset until needed; use bonus when enabled"
-  }
+  },
+  "remaining_work_items": [
+    {
+      "id": 1,
+      "item": "Tail displacement mechanism/applicability",
+      "status": "open_current_priority"
+    },
+    {
+      "id": 2,
+      "item": "Match fixed residual domains to paid mechanisms",
+      "status": "open_preserve_paid_scopes"
+    },
+    {
+      "id": 3,
+      "item": "Complete chosen consumer/domain/physical joins",
+      "status": "open_route_specific"
+    },
+    {
+      "id": 4,
+      "item": "Assemble and verify one valid full n8 native route",
+      "status": "open"
+    }
+  ]
 }
