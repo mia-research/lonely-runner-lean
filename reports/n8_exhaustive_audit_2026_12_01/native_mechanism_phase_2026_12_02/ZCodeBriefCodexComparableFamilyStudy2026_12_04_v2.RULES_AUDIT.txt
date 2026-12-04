@@ -1,0 +1,7 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 7 | "So the clear set is the window minus the union of the seven interval families, itself a union of closed intervals with rational endpoints. SavedBandClearPoint holds exactly when that set is not empty." | This complement statement decides whether a clear point exists, and it has no [PROVISIONAL: covering] tag at the step naming the claim it supports. The only covering tag in the draft sits in AUTHORIZATION, not at this step.
+- Rule 13 | "These are the hypotheses of `canonical_initial_three_handovers` in D/ZCodeTailCanonicalHandoversDec4V4.lean, lines 47 to 51." | This states what a Lean file contains, but no search is shown. The draft shows grep/sed output for the other Lean claims, not this one.
+
+Existence step named: n/a (no existence claim)

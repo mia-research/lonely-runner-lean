@@ -5,13 +5,14 @@
   "owner_authorization_ref": [
     "owner message, 2026-12-04 (root session): control handed to ZCode root, allocating work to codex, claude and subagents",
     "owner message, 2026-12-04 about 12:57 AEST: codex released; commit as we go; concentrate on one item (CURRENT_STATE.zcode_root_2026_12_04.owner_instructions_2026_12_04_1257_aest)",
-    "owner message, 2026-12-04 after 13:18 AEST: no stationary runner; no references to proofs known not to extend to 8 runners (contract v2 rules 9 and 13)"
+    "owner message, 2026-12-04 after 13:18 AEST: no stationary runner; no references to proofs known not to extend to 8 runners (contract v2 rules 9 and 13)",
+    "owner message, 2026-12-04 (evening), reply 'Do it' to owner_report_2026_12_04_v28.txt. The root reads it as authorizing the bounded exact-rational cascade script for the comparable family that Decision 1 described, and nothing else: not the cap-49 gate, not a ruling on the run sheet, not the choice of tail target."
   ],
   "execution_provider": "ZCode root session. Workers: ZCode Agent subagents, codex exec, claude -p. The root is the only Lean checker, promoter and publisher.",
   "execution_handle": "ZCode session sess_72321b82-ec74-4ae8-a910-290085ae2cca",
   "mode": "active; the concentration item only (the comparable tail). Other strands are paused and do not refill without owner direction.",
   "wakeup_mechanism": "Background-task completion notifications in the ZCode root session (subagents, codex exec, claude -p). No scheduler and no periodic automation. Last receipt: codex exec codex_tail_target_v1, rc 0, 2026-12-04T03:20:39Z.",
-  "last_runtime_observation": "2026-12-04 about 19:25 AEST: evaluator v3 and builder v5 verified by the root and adopted; no worker running.",
+  "last_runtime_observation": "2026-12-04 about 19:50 AEST: the owner wrote 'Do it'; the comparable-family study launched on codex after its brief passed the Claude rules-auditor; no completion receipt yet.",
   "frontier": {
     "common_import": "IntegratedNativeResultsV46",
     "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV46.check_v1.json",
@@ -31,8 +32,8 @@
       "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
       "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
     },
-    "next": "Everything mathematical now waits on the owner: the rule-22 artifact for the comparable family (a script that executes the cascade, which ACTIVE_WORKFLOW.json:69 forbids), the tail target, rule 21, the cap-49 gate. No worker is running.",
-    "state": "targets 1 and 2 and the six anchor inequalities credited (Common46); the core has no statement; the family's rule-22 triple has (ii) and (iii) NOT UNDERSTOOD and no artifact; put to the owner",
+    "next": "Collect the study at its notification. Send the script and the results to an independent review against the Lean definitions before any of it is relied on. Then the rule-22 triple of the comparable family from what the study shows.",
+    "state": "the pattern step for the comparable family is running under the owner's authorization; everything else waits on the owner",
     "step_2_displacement_question": {
       "worker": "claude",
       "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
@@ -59,9 +60,22 @@
       "ii": "NOT UNDERSTOOD",
       "iii": "NOT UNDERSTOOD",
       "artifact": "none in the record searched; it would be a script that executes the cascade, which ACTIVE_WORKFLOW.json:69 forbids"
+    },
+    "study_2026_12_04": {
+      "brief": "native_mechanism_phase_2026_12_02/ZCodeBriefCodexComparableFamilyStudy2026_12_04_v4.txt",
+      "state": "running",
+      "design": [
+        "step 1: the clear set as the closed complement of the seven in-the-way interval families inside [1,7] union [9,15], exact; SavedBandClearPoint fails exactly when it is empty",
+        "step 2: the cascade from 1/8 exactly, with setters and the fixing instant",
+        "step 3: the cascade checks the test: fix iff lonely; the fix equals the smallest clear instant; each step satisfies IsMove",
+        "data sets: A every integer tuple of the family with g4 at most 60; B the cascade on the empty-clear-set tuples, the 200 smallest clear lengths, every 997th; C the same with half-integer readings",
+        "pruning by witness only"
+      ]
     }
   },
-  "running_run_ids": [],
+  "running_run_ids": [
+    "codex_family_study_v1"
+  ],
   "ready_packet_ids": [],
   "paused": [
     "Root50 leading-return corollaries (brief audited, held)",
@@ -73,10 +87,9 @@
     "OWED: Claude rules-auditor re-check of owner reports v5, v6, v7 and of two substitute-audited briefs. Owner reports v8, v11, v13 audited by the Claude agent; the open item is rule 21 on the run sheet, put to the owner."
   ],
   "owner_decisions_pending": [
-    "the comparable family (rule 22, (ii) and (iii) NOT UNDERSTOOD): whether to pursue them now with a script that executes the cascade, which ACTIVE_WORKFLOW.json:69 forbids; bounded, exact rationals, outputs in the report tree",
     "the tail target: the canonical premise TailBelow17 as it stands, or isolation at arbitrary time",
     "rule 21: whether the run record and the generated run sheet stay",
-    "cap-49 gate: whether to run checkRoots 49 42 = true by native_decide"
+    "cap-49 gate: whether to run checkRoots 49 42 = true by native_decide (a certifier run; the theorem would depend on Lean.ofReduceBool). The owner's 'Do it' is not read as covering it."
   ],
   "worker_availability": {
     "claude": "available again; first audit answer at 13:41 AEST on 2026-12-04; one worker run launched (claude_tail_forcing_v1)",
@@ -89,9 +102,9 @@
       "state": "paused; wound down 2026-12-04. Its record: COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt and the historical_runs blocks of the two ledgers. Not actionable."
     }
   ],
-  "generation": 12,
-  "published_at_utc": "2026-12-04T10:29:56.487274+00:00",
-  "published_by_tag": "tooling_adopted",
+  "generation": 13,
+  "published_at_utc": "2026-12-04T10:40:41.699077+00:00",
+  "published_by_tag": "family_study",
   "generation_history": [
     {
       "generation": 1,
@@ -152,9 +165,24 @@
       "generation": 12,
       "at_utc": "2026-12-04T10:29:56.487274+00:00",
       "tag": "tooling_adopted"
+    },
+    {
+      "generation": 13,
+      "at_utc": "2026-12-04T10:40:41.699077+00:00",
+      "tag": "family_study"
     }
   ],
-  "running_runs": [],
+  "running_runs": [
+    {
+      "id": "codex_family_study_v1",
+      "provider": "codex exec",
+      "brief": "native_mechanism_phase_2026_12_02/ZCodeBriefCodexComparableFamilyStudy2026_12_04_v4.txt",
+      "task_dir": "comparable_family_study_2026_12_04/",
+      "deliverable": "study_exact_v1.py, raw outputs, RESULTS_v1.md: the exact test of SavedBandClearPoint over the whole first-two-windows interval for every integer tuple of the comparable family with g4 at most 60 (and the half-integer tuples), and the framework cascade run exactly on what it finds, as the check of the test",
+      "antecedent_discharged": "the rule-22 artifact for the comparable family: (ii) what forces its members or their absence, (iii) same mechanism or different",
+      "authorization": "owner, 2026-12-04, reply 'Do it' to owner_report_2026_12_04_v28.txt Decision 1"
+    }
+  ],
   "schema_notes": [
     "running_run_ids is a list of run ids (strings). The details of each run sit in running_runs, one object per id."
   ],

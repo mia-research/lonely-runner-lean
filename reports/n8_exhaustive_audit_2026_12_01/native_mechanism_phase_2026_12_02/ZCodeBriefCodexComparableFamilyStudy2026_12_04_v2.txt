@@ -1,0 +1,50 @@
+Rules: 1, 6, 7, 8, 9, 12, 13, 14, 15, 16, 18, 22.
+BRIEF — codex — the comparable family, pattern step: an exact-rational script that decides the band-clear-point definition over the whole window, and the framework cascade as its check — 2026-12-04 v2
+(v1 was refused by rules-auditor: its pruning rule established a clear instant by comparing covered lengths, a covering argument, and named no step of the existence frame.)
+
+AUTHORIZATION. [PROVISIONAL: covering] The run asked for here rests on a window bound. The owner lifted the wind-down constraint for it. On 2026-12-04 the root wrote, in reports/n8_exhaustive_audit_2026_12_01/zcode_runs/owner_report_2026_12_04_v28.txt (Decision 1): "Do you want (ii) and (iii) pursued now? Under rule 22 that takes a script as the artifact. ... A script like that executes the cascade, and ACTIVE_WORKFLOW.json:69 forbids cascade runs. So nothing happens unless you say so; if you do, it would be bounded, in exact rationals, with outputs in the report tree and proof data untouched." The owner replied: "Do it". The root reads that as authorizing this script and nothing else: no other family, no certifier, no generator, no Lean run, no edit to any proof file.
+
+First read in full: D/ZCodeWorkerContract2026_12_04_v2.txt and the three frame files it names. Paths are relative to /Users/trentpalelei/Desktop/Math Ex. D = reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02.
+Your task directory, in the report tree, which you create: reports/n8_exhaustive_audit_2026_12_01/comparable_family_study_2026_12_04/ . You write only there.
+
+THE OBJECTS, as the canonical source defines them. Searches run by the root on 2026-12-04:
+```
+$ grep -n "def distInt\|def InWay\|def nextOpening\|def IsMove" LonelyRunnerFresh/Fresh/Framework.lean
+26:noncomputable def distInt (x : ℝ) : ℝ := |x - (round x : ℝ)|
+121:def InWay (d t : ℝ) : Prop := distInt (d * t) < 1 / 8
+124:noncomputable def nextOpening (d t : ℝ) : ℝ := (((⌈d * t - 1 / 8⌉ : ℤ) : ℝ) + 1 / 8) / d
+128:def IsMove (ds : Finset ℝ) (t t' : ℝ) : Prop :=
+$ sed -n "129,130p" LonelyRunnerFresh/Fresh/Framework.lean
+  ((∀ d ∈ ds, ¬ InWay d t) ∧ t' = t) ∨
+  (∃ d ∈ ds, InWay d t ∧ t' = nextOpening d t ∧ ∀ d' ∈ ds, InWay d' t → nextOpening d' t ≤ t')
+$ grep -n "def LonelyAt\|noncomputable def step\|noncomputable def cascadeSeq" LonelyRunnerFresh/Fresh/Cascade.lean
+157:def LonelyAt (ds : Finset ℝ) (s : ℝ) : Prop := ∀ d ∈ ds, (1 / 8 : ℝ) ≤ distInt (d * s)
+266:noncomputable def step (ds : Finset ℝ) (t : ℝ) : ℝ := Classical.choose (exists_isMove ds t)
+274:noncomputable def cascadeSeq (ds : Finset ℝ) (t₀ : ℝ) (n : ℕ) : ℝ := (step ds)^[n] t₀
+$ sed -n "14,16p" D/ComparableTailFirstMovesV1.lean
+noncomputable def SavedBandClearPoint (g : Fin 7 → ℝ) : Prop :=
+  ∃ R : ℝ, 1 ≤ R ∧ R ≤ 15 ∧ (R ≤ 7 ∨ 9 ≤ R) ∧
+    ∀ i, (1/8 : ℝ) ≤ distInt (g i * (R/8))
+```
+
+THE FAMILY. Seven readings g 0 … g 6 with g 0 = 1, monotone, ties allowed, and: 51 < g 6; 17 < g 5; g 4 < (25/3)·g 3; g 5 < 6·g 4; g 6 < 7·g 5; g 6 < 27·g 4; g 6 < 75·g 3. These are the hypotheses of `canonical_initial_three_handovers` in D/ZCodeTailCanonicalHandoversDec4V4.lean, lines 47 to 51.
+
+WHAT TO COMPUTE. Exact rationals only: fractions.Fraction or integers. No float anywhere (rule 15). The cascade is deterministic; nothing is random (rule 14).
+ 1. The exact test of SavedBandClearPoint over the whole window, not a sampling. Reading g is in the way at scaled instant R (R = 8t) exactly when R lies in one of the open intervals ((8k−1)/g, (8k+1)/g) for an integer k. The window is [1,7] ∪ [9,15], closed. So the clear set is the window minus the union of the seven interval families, itself a union of closed intervals with rational endpoints. SavedBandClearPoint holds exactly when that set is not empty. Per tuple record: whether it is empty; the total length of the clear set; its smallest point; its number of components.
+ 2. The cascade, exactly, from t₀ = 1/8, with ds the image of g. At each instant: the readers in the way. If none, the sequence fixes there. Otherwise the next instant is the greatest nextOpening among the readers in the way. Record every instant of the sequence in scaled form 8t, every setter at each step (each reader attaining the greatest opening), and the instant where it fixes. If the sequence has not fixed after 10,000 steps, stop and report "no fix within 10,000 steps". That is a report about the simulation. It is not a conclusion.
+ 3. The check of the test against the cascade (rule 8), for every tuple the cascade runs on: (a) the sequence fixes exactly at a lonely instant, where every reading has distInt(g·t) ≥ 1/8; (b) the fixing instant equals the smallest point of the clear set from step 1; (c) no earlier instant of the sequence is lonely; (d) each step satisfies IsMove: its target is the nextOpening of a reader in the way and is at least the nextOpening of every reader in the way. Every disagreement is an exception. List each, and for each give (i) the feature that sets it apart, (ii) what forces it, (iii) same mechanism as the rest or a different one, or mark it NOT UNDERSTOOD (rule 22).
+
+THE DATA SETS (rule 14: each is taken whole, and its bound is stated).
+ A. Every integer tuple in the family with g 4 ≤ 60. Count them. Run step 1 on every one. Report how many have an empty clear set, and list every such tuple exactly.
+ B. Steps 2 and 3 on: every tuple of A with an empty clear set; the 200 tuples of A with the smallest clear-set length; every 997th tuple of A in your enumeration order. Report the fixing instants and the setters.
+ C. The half-integer reading tuples of the family: g i = h i / 2 with h 0 = 2, h integers, h 4 ≤ 60. Step 1 over all of them. Steps 2 and 3 on the same three groups.
+
+PRUNING is allowed only by witness. A tuple may be skipped only when the script has produced a rational scaled instant R in the window, exactly, at which all seven readings are clear; the instant is recorded with the tuple. Suggested order, which you may improve: test a short list of candidate instants taken from the intervals where the five slow readings are clear; if one is clear for g 5 and g 6 as well, that is the witness; otherwise compute the full clear set from step 1. No prune by comparing lengths is used. Show that the pruned run and the unpruned run agree on the whole of a smaller box, g 4 ≤ 20: the same count of tuples with an empty clear set, and the same list.
+
+If the full box of a data set cannot be computed whole within the run, deliver the largest bound g 4 ≤ G that was computed whole, say so, and mark the rest PARTIAL with the bound reached.
+
+SELF-TESTS, written into the output: the arithmetic progression (1,2,3,4,5,6,7) fixes at scaled instant 1; and two further tuples of your choice whose cascade you show by hand, step by step. The tuple (1,2,4,6,10,20,80) is in the family (D/comparable_tail_handover_v1.md, line 34, which does not say whether it has a clear point): it lies in data set A, and its result gets a line of its own.
+
+DELIVERABLES, all in your task directory: study_exact_v1.py; the raw outputs as JSON or TSV, one row per tuple; RESULTS_v1.md in the owner's grades ([L] a checked Lean statement quoted; [T n/N] a recorded test with its counts; [OBS] your reading; [OWED] needed and unsupplied), one line per finding (rule 19): for each data set the bound, the count and what was found, every exception of step 3 under rule 22, and a line on how to re-run it.
+
+You do not run lean, lake, the canonical checker, any certifier or generator, and you modify no file outside your task directory (contract rules 3 and 4; this script is the one run the owner allowed). Say only what you did (contract rule 10). FINAL means delivered, not accepted.

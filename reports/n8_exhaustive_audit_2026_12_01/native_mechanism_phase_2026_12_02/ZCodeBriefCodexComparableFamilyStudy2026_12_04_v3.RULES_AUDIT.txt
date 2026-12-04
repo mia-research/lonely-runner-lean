@@ -1,0 +1,6 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 7 | "AUTHORIZATION. [PROVISIONAL: covering] The run asked for here rests on a window bound." | 7(b): the [PROVISIONAL: covering] tag is used here without naming the claim it supports. Step 1 does name its claim ("supports one claim: the exact decision of SavedBandClearPoint for a single tuple"); this step does not.
+
+Existence step named: n/a (no existence claim)

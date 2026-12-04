@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "active_chat",
-  "updated_at_utc": "2026-12-04T10:29:56.487274+00:00",
+  "updated_at_utc": "2026-12-04T10:40:41.699077+00:00",
   "objective": "Keep advancing the n=8 Actual Remaining Work list towards a Lean proof of n=8 through the owner cascade/framework, explaining forced individual displacement.",
   "controller": "zcode_root",
   "governing": [
@@ -2375,8 +2375,8 @@
         "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
         "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
       },
-      "next": "Everything mathematical now waits on the owner: the rule-22 artifact for the comparable family (a script that executes the cascade, which ACTIVE_WORKFLOW.json:69 forbids), the tail target, rule 21, the cap-49 gate. No worker is running.",
-      "state": "targets 1 and 2 and the six anchor inequalities credited (Common46); the core has no statement; the family's rule-22 triple has (ii) and (iii) NOT UNDERSTOOD and no artifact; put to the owner",
+      "next": "Collect the study at its notification. Send the script and the results to an independent review against the Lean definitions before any of it is relied on. Then the rule-22 triple of the comparable family from what the study shows.",
+      "state": "the pattern step for the comparable family is running under the owner's authorization; everything else waits on the owner",
       "step_2_displacement_question": {
         "worker": "claude",
         "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
@@ -2403,6 +2403,17 @@
         "ii": "NOT UNDERSTOOD",
         "iii": "NOT UNDERSTOOD",
         "artifact": "none in the record searched; it would be a script that executes the cascade, which ACTIVE_WORKFLOW.json:69 forbids"
+      },
+      "study_2026_12_04": {
+        "brief": "native_mechanism_phase_2026_12_02/ZCodeBriefCodexComparableFamilyStudy2026_12_04_v4.txt",
+        "state": "running",
+        "design": [
+          "step 1: the clear set as the closed complement of the seven in-the-way interval families inside [1,7] union [9,15], exact; SavedBandClearPoint fails exactly when it is empty",
+          "step 2: the cascade from 1/8 exactly, with setters and the fixing instant",
+          "step 3: the cascade checks the test: fix iff lonely; the fix equals the smallest clear instant; each step satisfies IsMove",
+          "data sets: A every integer tuple of the family with g4 at most 60; B the cascade on the empty-clear-set tuples, the 200 smallest clear lengths, every 997th; C the same with half-integer readings",
+          "pruning by witness only"
+        ]
       }
     },
     "owner_steering_2026_12_04_after_1318_aest": {
@@ -2437,7 +2448,7 @@
       "generation 3 (updater v3, tag common44_w01_fix): the misspelled key dropped, the wind-down block scoped. A corrective fragment built from generation 1 was refused by the generation check while the live record stood at generation 2."
     ],
     "publication_notes_2026_12_04_addendum": [
-      "generation 12 (tag tooling_adopted): codex tooling round 3 verified by root probes and adopted; no worker running."
+      "generation 13 (tag family_study): owner authorization 'Do it' recorded; the comparable-family exact study launched."
     ],
     "commits_2026_12_04": [
       "aed2a367",

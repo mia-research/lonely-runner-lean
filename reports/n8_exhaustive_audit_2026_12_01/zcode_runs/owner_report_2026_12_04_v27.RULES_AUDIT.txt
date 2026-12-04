@@ -1,0 +1,6 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 13 | "the displacement step these theorems expose is the cascade's actual step, `step` and `isMove_step` (`Fresh/Cascade.lean:266` and `:268`)" | This is a claim about what the Lean tree contains, but the draft shows no search for it. The greps shown cover only `ZCodeTailCanonicalHandoversDec4V4.lean`, `BATCH2_RESULTS_v2.md`, `comparable_tail_handover_v1.md`, `ACTIVE_WORKFLOW.json` and `CASCADE_GOAL_DRAFT_v2.txt`. None of them touches `Fresh/Cascade.lean`.
+
+Existence step named: n/a (no existence claim)

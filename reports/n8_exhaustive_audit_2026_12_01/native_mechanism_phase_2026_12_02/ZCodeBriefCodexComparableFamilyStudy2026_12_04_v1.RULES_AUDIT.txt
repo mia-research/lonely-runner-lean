@@ -1,0 +1,7 @@
+RULES AUDIT
+First line present: yes (this is a brief, so the line is not required; it is there, and every rule number it cites exists in RULES_n8_v5.md)
+Breaches:
+- Rule 7 | "inside an interval J of length ℓ where the five slow readings are clear, the in-the-way sets of g 5 and g 6 cover a length of at most ℓ/4 + 2/g 5 + ℓ/4 + 2/g 6; if that is below ℓ, a clear instant exists in J." | This step argues that a clear instant exists by comparing covered length with interval length, which is a covering statement with slack. It has no [PROVISIONAL: covering] tag at the step and does not name the claim it supports. The only tag in the brief sits on the AUTHORIZATION paragraph, not on this step.
+- Rule 1 | "if that is below ℓ, a clear instant exists in J" | This claims a clear point exists without naming which step of the displacement frame it uses. It rests on covering instead.
+
+Existence step named: none. The only existence claim is in the pruning rule, and it names no step of rules 1 to 4.
