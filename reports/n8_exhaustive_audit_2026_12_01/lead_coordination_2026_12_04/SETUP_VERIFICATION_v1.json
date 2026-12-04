@@ -1,0 +1,75 @@
+{
+  "created_at_utc": "2026-12-04T11:09:28.161864+00:00",
+  "scope": "lead setup/reconciliation; no new proof acceptance",
+  "frontier": "IntegratedNativeResultsV46",
+  "G1_G2_complete": false,
+  "current_run_generation": 15,
+  "live_consistency": "passed all checks",
+  "owner_latest_steering": "tail first; bounded fallback only at dependency bottleneck; available reset/bonus use during normal work",
+  "delegation": {
+    "low_cost_codex": "two setup reviews completed; verifier support implementation now in progress",
+    "claude": "goal critique completed; independent study source review delivered, root reconciliation in progress",
+    "zcode": "CLI failed; native UI reached, coordination handoff active as new turn, ack pending",
+    "process_oversight": "advisory and separately identified rules checks complete; no proof promotion"
+  },
+  "root_rejected_suggestions": [
+    "restart paid post-C algebra",
+    "V46 still unintegrated",
+    "apply noBand-only theorems to window-clear study tuples",
+    "special distinct a+g_i realization as general physical join",
+    "sample agreement or grep as universal G2/assembly acceptance"
+  ],
+  "boundaries": {
+    "new_Lean_build": false,
+    "new_population_or_cascade_search": false,
+    "canonical_audit_resumed": false,
+    "canonical_manifest_or_SQLite_changed": false,
+    "other_sessions_stopped_or_claimed_complete": false
+  },
+  "inputs": {
+    "docs/n8/RETROSPECTIVE_2026_12_01_v1.md": {
+      "sha256": "9fa9f479d56f9671f8b5a73ec6ef35916ea727c9553153c9857c936d3ef3185c",
+      "bytes": 21897
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/ACTUAL_REMAINING_WORK_v1.md": {
+      "sha256": "31921d7ffe408dfbe43ba1bc7468321d6ca07603eef462dfc22d62ece1226dd1",
+      "bytes": 8050
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/ACTUAL_REMAINING_WORK_v2.md": {
+      "sha256": "ebdacb5df7d1a521f016fcfea6b0d4b8c8707c9a66d05a332e77da1fe449a121",
+      "bytes": 8878
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/ACTUAL_REMAINING_WORK_v3.md": {
+      "sha256": "6e05bd7dd062f3e0e919f99b999c48ce5f74d9683fdb95a1454139f6342c7f61",
+      "bytes": 7736
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/ACTUAL_REMAINING_WORK_v4.md": {
+      "sha256": "79ed68c39f2678f9681e0259f176f5349b135b2d60d4059d0cd10c800c792a15",
+      "bytes": 7905
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/BATCH13_RESULTS_v1.md": {
+      "sha256": "e0da79777692835aa27054c34717beb912ec8defa5f05b48dcc4a636dff6d16c",
+      "bytes": 1266
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/WORKFLOW_STRUCTURAL_AUDIT_2026_12_04_v1.txt": {
+      "sha256": "ebfa6b42cee53dc7ebd359bb5e5748d84d2156022689d7a650c1b2f0338f6c1d",
+      "bytes": 18213
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/ZCODE_ROOT_SESSION_SUMMARY_2026_12_04_v2.md": {
+      "sha256": "c5cd3f689cc5e60df04931a71cdc085da1432f395e800f29c43dd5687dd70e9f",
+      "bytes": 11489
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/GOAL_AND_PROCESS_v2.txt": {
+      "sha256": "666f9a66dcfdca36c9fd7d170629c512da3e4b5504393904b41cdc738f102dd1",
+      "bytes": 11266
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/PROCESS_OVERSIGHT_REVIEW_v1.txt": {
+      "sha256": "ed1cef1bdd569e2b0e9fdbbb9110c3fef7e610cd75c12b611b05f3cf4ccc1e19",
+      "bytes": 1522
+    },
+    "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/LIVE_HANDOFF_CONSISTENCY_v1.json": {
+      "sha256": "9629fc7ca09c5b72f8b2ed4c3ae54ec7dcad3154fd89ae77dd1ab13abf57eebc",
+      "bytes": 1659
+    }
+  }
+}

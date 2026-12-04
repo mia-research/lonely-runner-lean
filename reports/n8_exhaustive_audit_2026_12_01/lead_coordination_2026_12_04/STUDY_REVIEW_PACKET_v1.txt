@@ -1,0 +1,13 @@
+Rules: 1,7,8,13,14,15,18,19,22.
+READY PACKET — study_review_and_verifier_v2 — not yet dispatched
+Owner scope: support the comparable-tail forced-witness investigation; no larger population, new cascade trajectory, Lean build, proof/data edit or canonical audit change.
+Inputs: ../comparable_family_study_2026_12_04/{study_exact_v1.py,verify_outputs_v1.py,RESULTS_v1.md,artifact_manifest_v1.json,run_v1/}; canonical Framework InWay/nextOpening/IsMove and Cascade LonelyAt definitions; report ComparableTailFirstMovesV1 SavedBandClearPoint.
+Unpaid implication: the delivered exact tuple decisions/traces faithfully implement those definitions at their finite reported scope, and the acceptance tool recognizes legitimate later-landed and unresolved outcomes without assuming a window witness.
+Paid facts to reuse: actual active-maximum criterion, strict InWay and closed clearance boundaries, already recorded first-isolation bridge; no new generic cascade or one-reader law.
+Worker: lower-cost Codex for a NEW verifier version and narrowly necessary outcome fixtures; independent Claude/source reviewer for exact definitions/quantifiers/boundaries and scope, with lead reconciliation.
+Write ownership: only a new versioned worker scratch subdirectory below this lead directory; existing study/outputs and accepted files immutable. Never run the study main or manufacture a new proof claim.
+Deliverable: new verifier source and report distinguishing (a) window landing, (b) exact lonely later landing when window clear set empty, (c) no fix at recorded cutoff, (d) genuine predicate/active-set/maximum/tie/record mismatch. Undefined window minimum is inapplicable; resource cutoff is not mathematical failure. Validate existing recorded tuples/traces, not new trajectories. Fixture traces are tool inputs, not empirical findings.
+Completeness check: integer tuple ordering/uniqueness and delivered shell membership, selection groups, exact recorded witness activity/maxima and boundaries; do not claim every clear length was independently recomputed unless it was.
+Scope:862743 numerical-envelope tuples,1262 selected traces; all delivered tuples have SavedBandClearPoint, so none satisfies noBand survivor. Larger boxes and all-real/unbounded conclusions remain unpaid.
+Exceptions: distinguish feature, forced witness/failure, same/different mechanism with exact artifact or NOT UNDERSTOOD; no additional sweep before disposition.
+Stop: return deliverables and unresolved premises; no commit/promotion/worker refill. Lead handles review and publication. This packet does not discharge the universal comparable-tail witness.

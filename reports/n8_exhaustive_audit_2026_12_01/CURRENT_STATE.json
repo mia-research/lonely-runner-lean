@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-04T10:46:37.168713+00:00",
-  "objective": "Advance n8 Actual Remaining Work toward unconditional physical Lean proof through owner AP/grid/native cascade framework",
+  "updated_at_utc": "2026-12-04T11:08:04.863504+00:00",
+  "objective": "Explain and prove forced displacement of AP/grid isolation to individual isolation for every subject of every positive pairwise-distinct real eight-speed physical arrangement; G1 actual cascade mechanism and G2 exhaustive finite mechanisms modulo d_min, d_max and scale; end-to-end checked physical Lean assembly without hidden universal premises.",
   "post_compaction_review_2026_12_02": {
     "read_in_full": [
       "ACTUAL_REMAINING_WORK_v1.md",
@@ -22,7 +22,7 @@
     "rules_review": "/root/h1_handover_mechanism approved the synthesis with scoped h1 and 25\u201329 wording.",
     "historical_status_boundaries_at_review": "Latest h1 v2 is an exact scoped landing derivation, not Lean acceptance or universal closure. The 25\u201329 parent report is partial; its claimed terminal tied-setter branch was flagged for an infeasibility correction. Existing audit jobs continue."
   },
-  "status": "active_zcode_root_common46_integrated",
+  "status": "active_codex_lead_common46_integrated",
   "native_mechanism_phase": {
     "client_date": "2026-12-02",
     "directory": "native_mechanism_phase_2026_12_02",
@@ -193,10 +193,11 @@
     "live_state_authority": "ZCODE_CURRENT_RUN.json. The other fields of this object are the Codex-rooted controller's record at wind-down."
   },
   "controlling_scope": [
-    "CASCADE_GOAL_DRAFT_v2.txt (activated)",
+    "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/GOAL_AND_PROCESS_v2.txt",
     "OWNER_FRAMEWORK_ANCHOR_v1.txt",
     "docs/n8/RULES_n8_v5.md",
-    "ACTUAL_REMAINING_WORK_v4.md plus checked overlays/Common28"
+    "ACTUAL_REMAINING_WORK_v3.md/v4 plus accepted V46 overlays",
+    "ZCODE_CURRENT_RUN.json"
   ],
   "latest_checkpoint": "ACTUAL_REMAINING_WORK_v4.md",
   "baseline_source_inventory": "inventory_summary.json",
@@ -205,11 +206,9 @@
   "active_audit_compiler_sessions": [],
   "other_session_processes": "Observed cap51/proof jobs untouched; live state must be rechecked before any later mutation.",
   "next": [
-    "Check submitted actualtailbranches: cselectedKhelperV8paid/mainV8queued; fselectedcClearLV4live; ClaudefselectedcActiveLCoreV1/JoinV1FINAL frozenqueued. ContinueoutliersatfreshcNface, nofalsecNclear.",
-    "Whole closedRoot1 +allsixsavedcells +physicalper-subjectconsumer PAID under explicit domain/image identification. Otherdomains/globalmembership remain; do not reopen oldY/Uguards.",
-    "Match other admissible residual domains to paid native mechanisms; universal membership remains explicit.",
-    "Assemble unconditional per-subject physical n8 through chosen native route; no new budgets or imported framework.",
-    "Canonical audit remains stopped Batch13."
+    "Collect verifier and source review, reconcile ZCode in-flight receipt, then resolve the actual pattern exceptions using paid laws. No larger population or duplicate post-C algebra.",
+    "Tail-first through universal stated conclusion; fallback only during genuine dependency bottleneck.",
+    "G1/G2 global proof and exhaustive replay remain open; V46 unchanged; no unrelated pipeline restarted."
   ],
   "full_audit_complete": false,
   "batch2_targets": "batch2_replay_targets_v1.json",
@@ -565,14 +564,14 @@
   },
   "active_workflow": {
     "authority": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json",
-    "controller": "zcode_root",
-    "controller_epoch": "zcode_root_2026_12_04",
-    "status": "active",
-    "mode": "active; the concentration item only (the comparable tail). Other strands are paused and do not refill without owner direction.",
-    "protocol": "Research, independent correctness and frame review, root serial check, integration, ledger. Unknowns stay explicit. No schedule.",
-    "active_item": "Comparable tail: the content of TailBelow17 after the paid separations. The one item the owner asked to concentrate on.",
-    "wakeups": "Background-task completion notifications in the ZCode root session (subagents, codex exec, claude -p). No scheduler and no periodic automation. Last receipt: codex exec codex_tail_target_v1, rc 0, 2026-12-04T03:20:39Z.",
-    "previous_controller_record": "historical_runs.codex_goal_winddown_2026_12_04"
+    "controller": "codex_lead",
+    "controller_epoch": "codex_lead_2026_12_04_01a240a8",
+    "status": "tail_support_running",
+    "mode": "Tail-first active-chat workflow; tail-supporting parallel tasks; fallback item only at a genuine dependency bottleneck; no schedule.",
+    "protocol": "Use bounded workers; rules-auditor check, independent correctness/frame review, serial executable check when needed, integration and receipt.",
+    "active_item": "Comparable-tail forced witness mechanism; strongest paid V46 entry retained; eventual physical isolation is the target, two-window consumer optional.",
+    "wakeups": "Subagent notifications and awaited external process receipts during active chat; no scheduled wakeup or guaranteed continuation after yielding.",
+    "previous_controller_record": "ZCODE_ROOT_SESSION_SUMMARY_2026_12_04_v2.md at bdd623dc"
   },
   "rolling_cell0_2026_12_03": {
     "status": "accepted reviewed integrated",
@@ -1210,8 +1209,8 @@
       }
     },
     "goal_status": "paused",
-    "applies_to": "the Codex-rooted controller, wound down on 2026-12-04",
-    "superseded_for_new_work_by": "zcode_root",
+    "applies_to": "Historical Codex proof-goal winddown; retained paused audit/cap49/other-session scope, not this owner-requested lead review/setup.",
+    "superseded_for_new_work_by": "codex_lead",
     "pending_statuses_superseded_by": "CURRENT_STATE.zcode_root_2026_12_04.resume_queue_status"
   },
   "conversation_completeness_review": {
@@ -1660,7 +1659,8 @@
       ],
       "verdict_of_record": "zcode_verdict_eval_2026_12_04_v3.py over the canonical checker's output, with a manifest from manifest_builder_2026_12_04_v5.py"
     },
-    "owner_instructions_commits_2026_12_04_evening": "owner message, 2026-12-04 (evening): \"I don't think you need my input for a commit\". Standing instruction, in the root's reading: the root commits the record whenever it judges fit, without asking and without a per-commit request; this line is the request that RULES_n8_v5 rule 16 refers to. Pushing is not covered and stays unasked-for."
+    "owner_instructions_commits_2026_12_04_evening": "owner message, 2026-12-04 (evening): \"I don't think you need my input for a commit\". Standing instruction, in the root's reading: the root commits the record whenever it judges fit, without asking and without a per-commit request; this line is the request that RULES_n8_v5 rule 16 refers to. Pushing is not covered and stays unasked-for.",
+    "scope_note": "Historical ZCode controller receipts; accepted frontier remains V46. Current lead/goal/queue are in ZCODE_CURRENT_RUN.json."
   },
   "historical_runs": {
     "codex_goal_winddown_2026_12_04": {
@@ -1717,6 +1717,14 @@
         "Follow suspended dependency-aware queue and acceptance gates in handover."
       ],
       "external_worker_poll_policy": "Suspended during wind-down. On explicit resume, inspect external FINAL/runtime at each compiler completion before starting another module; freeze and refill individually only while authorized active."
+    },
+    "zcode_lead_2026_12_04": {
+      "controller": "zcode_root",
+      "epoch": "zcode_root_2026_12_04",
+      "summary_commit": "bdd623dc",
+      "frontier": "IntegratedNativeResultsV46",
+      "snapshot": "ZCODE_CURRENT_RUN_BEFORE_ZCODE_codex_lead_handoff_2026_12_04.json",
+      "note": "Owner requests Codex lead now; no old-root live acknowledgement claimed."
     }
   },
   "current_run_authority": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json"

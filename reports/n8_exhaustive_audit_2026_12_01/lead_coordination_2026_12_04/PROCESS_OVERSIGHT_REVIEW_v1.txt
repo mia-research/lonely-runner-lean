@@ -1,0 +1,13 @@
+Rules: 1, 8, 9, 13, 15, 18, 21, 22.
+
+# Process oversight review
+
+**Reviewed file:** `GOAL_AND_PROCESS_DRAFT_v1.txt` in this directory. This is advisory process review, not mathematical proof review or proof acceptance.
+
+**KEEP** lines 5–11 preserve the AP/grid G1/G2 objective and universal positive, pairwise-distinct physical-speed target. Lines 16–19 and 43 reuse paid post-C results and generic deformation laws. Line 21 correctly says all 862,743 delivered tuples have SavedBandClearPoint, so none instantiate the noBand survivor premise; 1,262 traces are selected, not exhaustive. The draft makes no stale claim that ZCode is available; for this setup its CLI reached provider/API execution and failed, so that channel is unavailable here.
+
+**CHANGE line 35** to: “Send n=8 reply drafts, subagent briefs and log entries to a designated rules-auditor; the same adviser may perform that separately identified rules/frame check for process text, but process advice alone is not the gate, and proof correctness/framework review remains independently required.” This is adequate: it honors the rules file’s introductory review requirement, identifies the distinct check, and keeps proof review separate.
+
+One improvement: at assignment, name the exact unpaid implication and strongest applicable paid result to catch duplicate work and conditional interfaces that do not advance the universal implication.
+
+Advisory only. No authority to change the goal, dispatch research, alter live state, or promote proofs.

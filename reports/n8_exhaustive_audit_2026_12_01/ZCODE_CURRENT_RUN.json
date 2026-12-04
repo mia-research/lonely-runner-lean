@@ -1,19 +1,22 @@
 {
   "scope": "n=8 Lonely Runner programme: the report-only native mechanism workflow under reports/n8_exhaustive_audit_2026_12_01/ and its native_mechanism_phase_2026_12_02/ directory. Active proof data, the canonical audit manifest and SQLite are outside this scope.",
-  "controller_id": "zcode_root",
-  "controller_epoch": "zcode_root_2026_12_04",
+  "controller_id": "codex_lead",
+  "controller_epoch": "codex_lead_2026_12_04_01a240a8",
   "owner_authorization_ref": [
     "owner message, 2026-12-04 (root session): control handed to ZCode root, allocating work to codex, claude and subagents",
     "owner message, 2026-12-04 about 12:57 AEST: codex released; commit as we go; concentrate on one item (CURRENT_STATE.zcode_root_2026_12_04.owner_instructions_2026_12_04_1257_aest)",
     "owner message, 2026-12-04 after 13:18 AEST: no stationary runner; no references to proofs known not to extend to 8 runners (contract v2 rules 9 and 13)",
     "owner message, 2026-12-04 (evening), reply 'Do it' to owner_report_2026_12_04_v28.txt. The root reads it as authorizing the bounded exact-rational cascade script for the comparable family that Decision 1 described, and nothing else: not the cap-49 gate, not a ruling on the run sheet, not the choice of tail target.",
-    "owner message, 2026-12-04 (evening): \"I don't think you need my input for a commit\". Standing instruction, in the root's reading: the root commits the record whenever it judges fit, without asking and without a per-commit request; this line is the request that RULES_n8_v5 rule 16 refers to. Pushing is not covered and stays unasked-for."
+    "owner message, 2026-12-04 (evening): \"I don't think you need my input for a commit\". Standing instruction, in the root's reading: the root commits the record whenever it judges fit, without asking and without a per-commit request; this line is the request that RULES_n8_v5 rule 16 refers to. Pushing is not covered and stays unasked-for.",
+    "Owner message in Review zcode proof workflow, 2026-12-04: requests Codex lead coordinating Claude/ZCode/lower-cost Codex, stable goal, prior-work reconciliation and independent process oversight.",
+    "Subsequent owner steering in this chat: concentrate on tail completion before moving on; use another item only at a genuine dependency bottleneck; continue active-chat work.",
+    "Subsequent owner steering: use available ZCode weekly reset when low, claim free bonus-token offers encountered during normal work; supplied already-claimed100M allowance screenshot and Claude capacity."
   ],
-  "execution_provider": "ZCode root session. Workers: ZCode Agent subagents, codex exec, claude -p. The root is the only Lean checker, promoter and publisher.",
-  "execution_handle": "ZCode session sess_72321b82-ec74-4ae8-a910-290085ae2cca",
-  "mode": "active; the concentration item only (the comparable tail). Other strands are paused and do not refill without owner direction.",
-  "wakeup_mechanism": "Background-task completion notifications in the ZCode root session (subagents, codex exec, claude -p). No scheduler and no periodic automation. Last receipt: codex exec codex_tail_target_v1, rc 0, 2026-12-04T03:20:39Z.",
-  "last_runtime_observation": "2026-12-04 about 19:50 AEST: the owner wrote 'Do it'; the comparable-family study launched on codex after its brief passed the Claude rules-auditor; no completion receipt yet.",
+  "execution_provider": "Codex lead; lower-cost Codex verifier worker and Claude independent source reviewer; native ZCode current session reached and handoff delivered; CLI worker channel failed.",
+  "execution_handle": "Codex chat 01a240a8-e94a-7ec3-95a4-d12cfdfc1af6",
+  "mode": "Tail-first active-chat workflow; tail-supporting parallel tasks; fallback item only at a genuine dependency bottleneck; no schedule.",
+  "wakeup_mechanism": "Subagent notifications and awaited external process receipts during active chat; no scheduled wakeup or guaranteed continuation after yielding.",
+  "last_runtime_observation": "Native ZCode UI displayed lead instruction as a new turn and began processing it after Steer; explicit worker acknowledgement/receipt pending. Claude study reviewer and lower-cost verifier implementer running.",
   "frontier": {
     "common_import": "IntegratedNativeResultsV46",
     "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV46.check_v1.json",
@@ -25,7 +28,7 @@
     "G1_G2": "G1 and G2 are both open globally"
   },
   "active_item": {
-    "item": "Comparable tail: the content of TailBelow17 after the paid separations. The one item the owner asked to concentrate on.",
+    "item": "Comparable-tail forced witness mechanism; strongest paid V46 entry retained; eventual physical isolation is the target, two-window consumer optional.",
     "step_1_definition_of_done": {
       "worker": "codex",
       "note": "native_mechanism_phase_2026_12_02/zcode_scratch_codex_tail_2026_12_04/ZCodeComparableTailTarget2026_12_04_v1.md",
@@ -33,8 +36,8 @@
       "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
       "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
     },
-    "next": "Collect the study at its notification. Send the script and the results to an independent review against the Lean definitions before any of it is relied on. Then the rule-22 triple of the comparable family from what the study shows.",
-    "state": "the pattern step for the comparable family is running under the owner's authorization; everything else waits on the owner",
+    "next": "Collect verifier and source review, reconcile ZCode in-flight receipt, then resolve the actual pattern exceptions using paid laws. No larger population or duplicate post-C algebra.",
+    "state": "Tail-supporting verifier repair and independent source review dispatched; ZCode preserving in-flight tail-pattern/exception work under delivered lead handoff; acknowledgement pending.",
     "step_2_displacement_question": {
       "worker": "claude",
       "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
@@ -48,8 +51,9 @@
     "tail_premise_question_2026_12_04": {
       "verified_statements": "[L] Cascade.lean:430 cascadeFixes_iff_isolation (isolation equals the cascade's fixing, no condition on where); :415 fixed_is_first_isolation (the fix is the first lonely instant); FilterSkeleton.lean:145 InWindow01 (the scaled instant lies in [1,7] or [9,15]); FilterAssembly.lean:1102 TailBelow17, consumed by BandAssembly6.lean:41 lonelyRunnerEight_of_band_tail6.",
       "root_reading": "[PROVISIONAL: covering] TailBelow17 says every disparity set with a reading above 49 times d_min has a lonely instant in the first two windows. For the comparable family, which has none there by definition, it says the family is empty: stronger than an isolation. ACTUAL_REMAINING_WORK_v3.md line 23 adds no fixed time window as a condition of n=8.",
-      "owed": "[OWED] codex's reading that the separated results conclude a lonely instant at arbitrary time and not a landing in the first two windows, not verified by root. [OWED] whether a comparable arrangement with no clear point in the first two windows is known to exist: the record search is running.",
-      "owner_decision": "which target the tail item has: the canonical premise as it stands (the family must be shown empty), or isolation at arbitrary time (a new terminal theorem in a new file)."
+      "owed": "Full real/unbounded survivor/witness implication, chosen consumer joins and independent source reviews remain open; bounded study does not settle them.",
+      "owner_decision": "No decision needed for this setup; no stronger route selected.",
+      "lead_policy": "Stable owner goal is arbitrary-time isolation; stronger TailBelow17 remains optional and unproved. No physical counterexample is established by finite zero-survivor evidence."
     },
     "record_search_2026_12_04": {
       "file": "native_mechanism_phase_2026_12_02/RECORD_SEARCH_SURVIVOR_EXISTENCE_2026_12_04_v1.md",
@@ -57,55 +61,76 @@
       "consequence": "the record cannot settle whether the comparable family has a member; no saved cascade data reach readings above 51. The pattern step of the owner's method has not been taken for this family."
     },
     "rule_22_triple_comparable_family": {
-      "i": "seven conditions on the readings and no clear point in the first two windows [PROVISIONAL: covering]",
+      "i": "Actual survivor includes pin/order, seven numerical conditions AND noBand; search envelope omits noBand until evaluated.",
       "ii": "NOT UNDERSTOOD",
       "iii": "NOT UNDERSTOOD",
-      "artifact": "none in the record searched; it would be a script that executes the cascade, which ACTIVE_WORKFLOW.json:69 forbids"
+      "artifact": "Delivered study is an exact numerical-envelope artifact, with zero noBand members at completed bounds; global survivor mechanism remains NOT UNDERSTOOD."
     },
     "study_2026_12_04": {
       "brief": "native_mechanism_phase_2026_12_02/ZCodeBriefCodexComparableFamilyStudy2026_12_04_v4.txt",
-      "state": "running",
+      "state": "delivered_PARTIAL_not_independently_accepted",
       "design": [
         "step 1: the clear set as the closed complement of the seven in-the-way interval families inside [1,7] union [9,15], exact; SavedBandClearPoint fails exactly when it is empty",
         "step 2: the cascade from 1/8 exactly, with setters and the fixing instant",
         "step 3: the cascade checks the test: fix iff lonely; the fix equals the smallest clear instant; each step satisfies IsMove",
         "data sets: A every integer tuple of the family with g4 at most 60; B the cascade on the empty-clear-set tuples, the 200 smallest clear lengths, every 997th; C the same with half-integer readings",
         "pruning by witness only"
-      ]
+      ],
+      "results": "comparable_family_study_2026_12_04/RESULTS_v1.md",
+      "scope": {
+        "A": {
+          "tuples": 388306,
+          "g4_bound": "7"
+        },
+        "C": {
+          "tuples": 474437,
+          "g4_bound": "9/2"
+        },
+        "selected_traces": 1262,
+        "empty_window_sets": 0,
+        "noBand_members": 0
+      }
     }
   },
   "running_run_ids": [
-    "codex_family_study_v1"
+    "codex_verifier_repair_v1",
+    "claude_study_source_review_v1",
+    "zcode_tail_handoff_pending"
   ],
   "ready_packet_ids": [],
   "paused": [
     "Root50 leading-return corollaries (brief audited, held)",
     "AfterX case tree (subagent stopped at the usage limit; not resumed)",
     "closed-domain mechanism classification (not resumed)",
-    "band and tranche residue (other sessions' pipelines)"
+    "band and tranche residue (other sessions' pipelines)",
+    "Canonical exhaustive replay Batch13 and cap49 gate: not restarted by lead setup"
   ],
   "review_gate_ids": [
-    "OWED: Claude rules-auditor re-check of owner reports v5, v6, v7 and of two substitute-audited briefs. Owner reports v8, v11, v13 audited by the Claude agent; the open item is rule 21 on the run sheet, put to the owner."
+    "OWED: Claude rules-auditor re-check of owner reports v5, v6, v7 and of two substitute-audited briefs. Owner reports v8, v11, v13 audited by the Claude agent; the open item is rule 21 on the run sheet, put to the owner.",
+    "Delivered comparable-family study: independent definition/boundary/outcome review pending; verifier v1 later-landing/unresolved cases need versioned repair."
   ],
-  "owner_decisions_pending": [
-    "the tail target: the canonical premise TailBelow17 as it stands, or isolation at arbitrary time",
-    "rule 21: whether the run record and the generated run sheet stay",
-    "cap-49 gate: whether to run checkRoots 49 42 = true by native_decide (a certifier run; the theorem would depend on Lean.ofReduceBool). The owner's 'Do it' is not read as covering it."
-  ],
+  "owner_decisions_pending": [],
   "worker_availability": {
-    "claude": "available again; first audit answer at 13:41 AEST on 2026-12-04; one worker run launched (claude_tail_forcing_v1)",
-    "codex": "available; two runs in flight (codex_tools_v1, codex_canon_v1); earlier run codex_tail_target_v1 completed at 13:20 AEST with rc 0",
-    "zcode_subagents": "available; none running; used for the independent reviews of the packets"
+    "claude": "Goal critique returned; independent study source-review process running, exec session75772.",
+    "low_cost_codex": "Verifier repair/support packet dispatched to /root/remaining_work_reconciliation; new files only verifier_repair_v1/.",
+    "zcode": "Native app/control channel verified; existing tail session received lead handoff and is processing it; CLI channel failed. Await receipt before claiming acknowledgement.",
+    "process_oversight": "/root/process_oversight completed initial independent advisory and separately identified rules check; invoked at boundaries, no daemon"
   },
   "historical_controllers": [
     {
       "controller": "codex_root (Codex Goal, CASCADE_GOAL_DRAFT_v2)",
       "state": "paused; wound down 2026-12-04. Its record: COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt and the historical_runs blocks of the two ledgers. Not actionable."
+    },
+    {
+      "controller": "zcode_root",
+      "epoch": "zcode_root_2026_12_04",
+      "state": "previous lead; owner now requests Codex lead. Summary bdd623dc; study delivered. No old-root acknowledgement or stopped-other-session claim.",
+      "record_snapshot": "ZCODE_CURRENT_RUN_BEFORE_ZCODE_codex_lead_handoff_2026_12_04.json"
     }
   ],
-  "generation": 14,
-  "published_at_utc": "2026-12-04T10:46:37.168713+00:00",
-  "published_by_tag": "commit_standing",
+  "generation": 15,
+  "published_at_utc": "2026-12-04T11:08:04.863504+00:00",
+  "published_by_tag": "codex_lead_handoff",
   "generation_history": [
     {
       "generation": 1,
@@ -176,17 +201,34 @@
       "generation": 14,
       "at_utc": "2026-12-04T10:46:37.168713+00:00",
       "tag": "commit_standing"
+    },
+    {
+      "generation": 15,
+      "at_utc": "2026-12-04T11:08:04.863504+00:00",
+      "tag": "codex_lead_handoff"
     }
   ],
   "running_runs": [
     {
-      "id": "codex_family_study_v1",
-      "provider": "codex exec",
-      "brief": "native_mechanism_phase_2026_12_02/ZCodeBriefCodexComparableFamilyStudy2026_12_04_v4.txt",
-      "task_dir": "comparable_family_study_2026_12_04/",
-      "deliverable": "study_exact_v1.py, raw outputs, RESULTS_v1.md: the exact test of SavedBandClearPoint over the whole first-two-windows interval for every integer tuple of the comparable family with g4 at most 60 (and the half-integer tuples), and the framework cascade run exactly on what it finds, as the check of the test",
-      "antecedent_discharged": "the rule-22 artifact for the comparable family: (ii) what forces its members or their absence, (iii) same mechanism or different",
-      "authorization": "owner, 2026-12-04, reply 'Do it' to owner_report_2026_12_04_v28.txt Decision 1"
+      "id": "codex_verifier_repair_v1",
+      "provider": "lower-cost Codex subagent /root/remaining_work_reconciliation",
+      "state": "dispatched",
+      "outputs": "lead_coordination_2026_12_04/verifier_repair_v1/",
+      "scope": "existing recorded tuples/traces and outcome verifier fixtures only"
+    },
+    {
+      "id": "claude_study_source_review_v1",
+      "provider": "Claude Sonnet CLI",
+      "state": "running",
+      "handle": "exec session75772",
+      "outputs": "lead_coordination_2026_12_04/CLAUDE_STUDY_SOURCE_REVIEW_v1.txt"
+    },
+    {
+      "id": "zcode_tail_handoff_pending",
+      "provider": "native ZCode session n=8 Proof Handover with Codex/Claude Subagents",
+      "state": "instruction received as active new UI turn; explicit acknowledgement pending",
+      "outputs": "lead_coordination_2026_12_04/ZCODE_TAIL_WORKER_RECEIPT_v1.txt",
+      "scope": "preserve existing tail in-flight work, report receipts/exceptions; no shared-ledger or compiler publication"
     }
   ],
   "schema_notes": [
@@ -263,6 +305,12 @@
       "receipt": "rc 0, 2026-12-04T08:40:28Z",
       "delivered": "native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools3_2026_12_04/: evaluator v3, manifest builder v5 with a command line, 11 hardening fixtures, replay",
       "root_disposition": "verified by the root's own probes and a clean-copy run of all 56 fixtures; evaluator v3 and builder v5 adopted; hashes in ZCODE_TOOLING_ADOPTION_2026_12_04_v1.json"
+    },
+    {
+      "id": "codex_family_study_v1",
+      "receipt": "Delivered RESULTS_v1.md, run_summary_v1.json and FINAL read during Codex lead setup",
+      "root_disposition": "finite delivered evidence; independent review pending; no universal or physical conclusion credited",
+      "scope": "A388306/C474437;1262 selected traces; all window-clear; noBand membership zero"
     }
   ],
   "usage_limit_events_2026_12_04": [
@@ -289,5 +337,46 @@
     "cascade_runs": "owner, 2026-12-04 ('Do it'): the bounded exact-rational script for the comparable family only",
     "no_stationary_runner": "owner, 2026-12-04: no stationary runner in any form; no proof from fewer runners cited or used (contract v2, rules 9 and 13)",
     "delegation": "owner, 2026-12-04: mechanical and research work goes to codex, Claude and subagents; the root keeps the single-writer steps"
+  },
+  "stable_goal": {
+    "objective": "Explain and prove forced displacement of AP/grid isolation to individual isolation for every subject of every positive pairwise-distinct real eight-speed physical arrangement; G1 actual cascade mechanism and G2 exhaustive finite mechanisms modulo d_min, d_max and scale; end-to-end checked physical Lean assembly without hidden universal premises.",
+    "document": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/GOAL_AND_PROCESS_v2.txt",
+    "document_sha256": "666f9a66dcfdca36c9fd7d170629c512da3e4b5504393904b41cdc738f102dd1",
+    "mathematical_goal_complete": false,
+    "registered_goal_this_turn": "Review/setup goal completes after publication; owner subsequently authorizes continuing the tail-first active-chat workflow; global proof remains open.",
+    "done": [
+      "G1 forced-displacement mechanism on all relevant domains",
+      "G2 universal finite mechanism classification with actual reductions and boundary/tie handling",
+      "checked physical per-subject assembly and dependency/axiom provenance without hidden isolation premises"
+    ]
+  },
+  "delegation_policy": {
+    "lead": "codex_lead",
+    "one_active_mathematical_item": true,
+    "default": "bounded Claude/ZCode/low-cost Codex workers; deterministic evidence and lead reconciliation",
+    "acceptance": "independent correctness and framework review, serial checks when needed, exact-version integration; process advice alone never accepts",
+    "goal_changes": "require owner steering; routine task and worker choices do not change stable objective",
+    "tail_priority": "Tail through complete stated domain first; independent fallback only at a genuine dependency bottleneck, return capacity to tail when dependency resolves.",
+    "resource_policy": "Use available weekly ZCode reset when low; claim free bonus tokens encountered during normal instructions; bonus pending until native UI marks usable. No promotion schedule."
+  },
+  "process_oversight": {
+    "agent": "/root/process_oversight",
+    "role": "advisory process oversight; separately identified rules-auditor for this setup process text; no proof acceptance",
+    "triggers": [
+      "assignment",
+      "delivery",
+      "handoff",
+      "route change",
+      "exception"
+    ],
+    "format": "KEEP/CHANGE; evidence; progress/duplication; one useful improvement",
+    "review": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/PROCESS_OVERSIGHT_REVIEW_v1.txt"
+  },
+  "token_allowances": {
+    "evidence": "owner screenshots and native settings observed in ordinary coordination",
+    "zcode_weekly_remaining_at_owner_screenshot": "30% plus1reset",
+    "weekend_bonus": "100M GLM-5.4 already claimed; Start Plan pending Dec5 01:00 as displayed; expires Dec7 11:00 as displayed",
+    "claude": "capacity shown by owner; no precise remaining percentage inferred",
+    "action": "keep working tail with available workers; reserve weekly reset until needed; use bonus when enabled"
   }
 }

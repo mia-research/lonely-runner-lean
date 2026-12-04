@@ -1,0 +1,46 @@
+Rules: 1,6,7,8,9,13,14,15,18,19,22 checked. This is source-only review with no execution, not proof acceptance and not a new common-import credit.
+
+## Verdict
+The definitions, closed/strict boundaries, tie handling and enumeration are correct as written. The main expected defect is confirmed, but it does not touch the delivered result.
+
+## Definitions and boundaries (read against Framework.lean and SavedBandClearPoint)
+- **Clear band.** The Lean condition is `1/8 ≤ distInt(g i · R/8)`, which means `d·R ∈ [8k+1, 8k+7]`, closed. `intersect_clear` (study:27-40) uses `lo=ceil((da-7)/8)`, `hi=floor((db-1)/8)` and keeps `left<=right`. I re-derived both bounds and they are correct. Singletons survive, and the two window pieces stay disjoint.
+- **Window.** `WINDOW=[1,7]∪[9,15]` matches `1≤R≤15 ∧ (R≤7 ∨ 9≤R)`.
+- **Rational witnesses.** The clear set is a finite union of closed intervals with rational endpoints. If it is nonempty it contains a rational point, so deciding over Fractions is exact.
+- **Strict InWay.** `active_mod` (study:58-62) tests `rem<den ∨ rem>7·den`, which is `distInt<1/8` strictly. It is complementary to `distance>=1/8`.
+- **Scaled opening.** The Lean `nextOpening` in t-units is `(⌈dt−1/8⌉+1/8)/d`. Multiplying by 8 for R=8t gives `(8⌈(dR−1)/8⌉+1)/d`, which is `opening` (study:64-65). Setters are the exact-equality maximisers, so ties among setters are recorded correctly. `sorted(set(g))` and the finset collapse give the same loneliness on tied readings.
+- **Enumeration.**
+  - `3h4<25h3` becomes `h3 ≥ ⌊3h4/25⌋+1`, which is correct.
+  - The h6 upper bound `min(7h5,27h4,75h3)−1` is correct and the h5 range is correct.
+  - Ties are allowed and each non-decreasing tuple is generated once.
+  - `expected_shell` (verify:13-21) is C(n+1,2) times the h6 count, which is right.
+  - The verifier encodes the same inequalities as the study. It is independent in code but not in reading of the family. I could not check the family inequalities against the canonical Lean source, since that was not supplied.
+- **Smallest-200 ranking.** The key `(-length,-count)` in a min-heap keeps the shortest lengths, with ties going to the lower index. `sorted` reproduces this. Length 0 (singleton-only sets) ranks smallest and ties are cut by index. The results do not report how many length-0 rows exist, so the 200 may hide more of them.
+
+## Concrete bugs
+1. **Empty-window later isolation is rejected, not classified.** `verify_outputs_v1.py:62-64` asserts `not c['exceptions']`, `all(c['checks'].values())` and `c['fix']==row['clear']['smallest']`. With an empty window, `checks['b']` is `None` (study:126), which fails `all`, and `fix` is not `None`, so `smallest` is `None` and the equality fails. The study does classify this case (study:111-117) as `understood=True`. That `mechanism` string is a fixed literal, not derived. Only `fix_outside_window` and the distances are computed. The study also does not split a fix in the gap (7,9) from a fix above 15.
+2. **Unresolved cutoff is not an exception.** At `n==limit` (study:86-89), `problems` gains nothing, because check b requires `fix is not None`. The exceptions list stays empty and only `status` and `checks['a']=False` show it. Verify:63 then fails, and verify:61 counts `fix is not None` as fixed. A cutoff row would be rejected without a class.
+3. **Neither defect bit.** There are zero empty rows and every trace fixed, so neither branch ran. These are untested branches, not evidence against the result.
+4. **Minor.**
+   - Verify does not recompute `clear_length` or `components`, and the study's own empty flag is the only source of the empty count.
+   - Row uniqueness is not checked. A duplicate row replacing a missing one would preserve the shell counts.
+   - `requested_h4_bound:60` is hardcoded at verify:66.
+   - The comparison is nearly tautological off the witness branch, since both sides call `full_clear`. The witness branch is sound because `r` lies in the five-reading set and passes all seven distances.
+
+## Source versus test evidence
+- **Source-level (derived by me, not tested).** The cascade from R=1 reaches the least clear R ≥ 1 on the whole line. Between R and the setter's opening the setter's phase increases monotonically through the in-way arc, so no clear point lies in that interval. The setter's opening is the maximum, so the first clear point is at or beyond the target. The cascade fixes at a clear point, so it is the least one. Checks (a)–(d) and `fix==smallest` over the 1262 traces therefore test the code's transcription of the definitions. They are not independent evidence about the tail. The comparison step also depends on the cascade rule being the Lean definition.
+- **Per-row certification.** The verifier re-checks, in exact arithmetic, that every delivered row's `smallest_R` lies in the window and clears all seven readings. That certifies SavedBandClearPoint for each of the 862,743 rows by witness. This is the real content, and it is sound at the finite level. Study 'complete' means a finite decision per grid tuple, nothing more.
+
+## What can and cannot be learned toward the universal tail
+- **Learned.** There is no noBand survivor among rational readings of denominator 1 with g4≤7, or denominator 2 with g4≤9/2, in this family. The ¬SavedBandClearPoint hypothesis feeding `saved_noBand_supplies_first_clear_exclusion` is empty on these grids.
+- **Not learned.**
+  - Real tuples. A real survivor set is relatively open, because clear points persist under closed conditions on a compact window. It is not excluded by grid points of spacing 1/2 or 1.
+  - Any g4 beyond the bound.
+  - Whether a survivor exists at all. The data contain no survivor to study and say nothing of a margin to one.
+- **Envelope versus survivor.** The envelope in the study is clear-set length and smallest R. It is a Lebesgue measure in R over tuples that have a clear point. It is not a distance in g-space to the noBand open set. Small length does not mean near a survivor, and a nonempty row is never a survivor. Two readings of the existing records bear on this.
+  - Rows with `smallest_R ≥ 9` have no clear point in [1,7] but pass the band. They are NoFirstClear without being noBand, and the TSV already records them.
+  - Singleton-only rows (length 0, nonempty) sit on an endpoint coincidence, which is codimension one. A one-sided real perturbation can empty such a row. That is where grid artefacts and true boundary mechanisms look alike, so it needs a mechanism check, not a count.
+- **Physical scope.** The study covers normalised readings with g0=1 for one subject. Physical per-subject disparities |v_j−v_k| may tie across sides, and `a+g_i` with distinct readings is not the general join. Tied readings collapse, so a tied tuple's loneliness equals that of its distinct subset, which may not lie in the family. The join from eight positive distinct speeds to this family is not exhibited. Completion needs a universal proof on the actual domain, and neither grid agreement nor a grep of assumptions supplies one.
+
+## One source-facing next mechanism question
+For a delivered singleton-only row, take the nearest `APGridView` reading of g and the deformation from that grid view to g. Which grid residue classes carry the clear instant, and what quantity in the deformation must stay under the slack of 1/8 times the scaled instant for that instant to persist? Equivalently: which axiom fails first (residue completeness of the grid view, or the displacement bound), and does the family's inequality set block the perturbation direction that empties the row? The question is posed on the grid view as a possible deformation reference only. It is not assumed to be a clear complete-residue reference.

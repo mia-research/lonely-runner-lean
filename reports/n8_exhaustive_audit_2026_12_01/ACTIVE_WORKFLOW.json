@@ -1,13 +1,15 @@
 {
   "schema_version": 1,
   "mode": "active_chat",
-  "updated_at_utc": "2026-12-04T10:46:37.168713+00:00",
-  "objective": "Keep advancing the n=8 Actual Remaining Work list towards a Lean proof of n=8 through the owner cascade/framework, explaining forced individual displacement.",
-  "controller": "zcode_root",
+  "updated_at_utc": "2026-12-04T11:08:04.863504+00:00",
+  "objective": "Explain and prove forced displacement of AP/grid isolation to individual isolation for every subject of every positive pairwise-distinct real eight-speed physical arrangement; G1 actual cascade mechanism and G2 exhaustive finite mechanisms modulo d_min, d_max and scale; end-to-end checked physical Lean assembly without hidden universal premises.",
+  "controller": "codex_lead",
   "governing": [
+    "OWNER_FRAMEWORK_ANCHOR_v1.txt",
     "docs/n8/RULES_n8_v5.md",
-    "reports/n8_exhaustive_audit_2026_12_01/ACTUAL_REMAINING_WORK_v4.md",
-    "reports/n8_exhaustive_audit_2026_12_01/CURRENT_STATE.json"
+    "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/GOAL_AND_PROCESS_v2.txt",
+    "ACTUAL_REMAINING_WORK_v3.md and v4 plus accepted V46 overlays",
+    "ZCODE_CURRENT_RUN.json"
   ],
   "baseline": {
     "common_import": "IntegratedNativeResultsV8.check_v1.json",
@@ -20,21 +22,23 @@
     }
   },
   "execution": {
-    "refill": "ENABLED for the concentration item only. Paused strands do not refill without owner direction.",
-    "compiler_owner": "zcode_root",
-    "integration_owner": "zcode_root",
-    "independent_reviewer": "a fresh-context ZCode subagent per item; findings are candidates until root confirms them against the quoted lines",
+    "refill": "Tail-first supporting packets; fallback item only at real dependency bottleneck; no unrelated pipeline restart.",
+    "compiler_owner": "codex_lead",
+    "compiler_state": "No compiler launched; reserve a serial report-check owner if later needed.",
+    "integration_owner": "codex_lead",
+    "independent_reviewer": "correctness/framework reviewer distinct from producer; explicit coverage; process adviser has no promotion authority",
     "research_slots": {
-      "claude": "0 at publication (limit reset time passed; availability not yet observed)",
-      "codex": "released by the owner on 2026-12-04; no bound",
-      "zcode_subagents": "repairers and reviewers; at most three heavy subagents at a time"
+      "default_workers": "Claude, ZCode when verified available, low-cost Codex",
+      "process_oversight": "boundary-triggered advisory review",
+      "priority": "Tail support first; bounded fallback only at genuine dependency bottleneck."
     },
-    "wakeups": "ZCode root is woken by background-task completion notifications from subagents, claude -p and codex exec. There is no scheduled controller.",
+    "wakeups": "Subagent notifications and awaited external process receipts during active chat; no scheduled wakeup or guaranteed continuation after yielding.",
     "continuation": {
-      "active_goal": true,
-      "automatic_controller_wakeup": true,
-      "mechanism": "ZCode root session in the native UI; completion notifications of the workers it launched",
-      "status": "active"
+      "active_goal": false,
+      "goal_scope": "setup goal currently; tail-first research goal to be registered after setup handoff completes",
+      "automatic_controller_wakeup": false,
+      "mechanism": "active-chat subagent/process receipts; no schedule",
+      "status": "tail support in progress"
     }
   },
   "stages": [
@@ -67,12 +71,12 @@
   ],
   "constraints": [
     "No new vectors, populations, sweeps, cascade/certifier/generator runs.",
-    "No active proof/data/canonical audit manifest/SQLite edits or commits.",
     "New uniquely versioned report-only artifacts; compiled/submitted sources immutable.",
     "Exact rational/symbolic facts; every new theorem #print axioms.",
     "Only active readers enter the maximum; preserve ties and closed/open boundary distinctions.",
     "Counting bridge tagged [PROVISIONAL: counting tool]; domain containment/complement claims tagged [PROVISIONAL: covering].",
-    "Never promote a local result to whole-cell, whole-family or universal closure without its actual premises."
+    "Never promote a local result to whole-cell, whole-family or universal closure without its actual premises.",
+    "No active proof/data/canonical audit manifest/SQLite edits; owner-standing report commits permitted, own files only; do not stage other-session changes."
   ],
   "open_items": {
     "1": "OPEN: actual outsider histories and subsequent interactions; accepted local slices remain paid.",
@@ -2010,21 +2014,19 @@
       "new_research_jobs": false
     }
   ],
-  "status": "active_zcode_root_common46_integrated",
+  "status": "active_codex_lead_common46_integrated",
   "resume_sequence": [
-    "Authority: reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json; run zcode_consistency_check_2026_12_04_v1.py before acting.",
-    "Work the concentration item only (the comparable tail). Paused strands do not refill without owner direction.",
-    "Every task brief names contract v2 (ZCodeWorkerContract2026_12_04_v2.txt) and the antecedent it discharges.",
-    "Per module: brief, rules-auditor, worker in its own scratch directory, root drift gate and serial check, independent correctness and frame review, root confirmation, common import, ledger (updater v2), commit.",
-    "Read each external worker's FINAL at its completion notification before the next assignment."
+    "Read the stable goal/process note and authoritative current-run record; run zcode_consistency_check_2026_12_04_v2.py.",
+    "Retain V46 and all paid work at exact scopes; use later overlays rather than stale ARWv4 prefix status.",
+    "Collect running tail-support verifier/source reviews and ZCode receipt; resolve exceptions before new populations.",
+    "Use bounded workers; rules-auditor check, independent correctness/frame review, serial executable check when needed, integration and receipt.",
+    "Process adviser reviews assignment/delivery/handoff; preserve old and other-session scopes."
   ],
   "goal_draft": {
-    "path": "reports/n8_exhaustive_audit_2026_12_01/CASCADE_GOAL_DRAFT_v2.txt",
-    "sha256": "bc5b03de9802c69e158d8a3c3be9447aa5b6112c0aab9f66fe19a5f32666de8b",
-    "status": "ACTIVATED by user; historical draft footer superseded by registered Goal",
-    "prior_versions_preserved": [
-      "reports/n8_exhaustive_audit_2026_12_01/CASCADE_GOAL_DRAFT_v1.txt"
-    ]
+    "path": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/GOAL_AND_PROCESS_v2.txt",
+    "sha256": "666f9a66dcfdca36c9fd7d170629c512da3e4b5504393904b41cdc738f102dd1",
+    "status": "stable research specification; owner now requests continuing tail-first active-chat work",
+    "historical_goal_specification": "CASCADE_GOAL_DRAFT_v2.txt, prior controller"
   },
   "framework_anchor": {
     "copy": "reports/n8_exhaustive_audit_2026_12_01/OWNER_FRAMEWORK_ANCHOR_v1.txt",
@@ -2070,7 +2072,7 @@
   },
   "latest_handoff": "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt",
   "latest_check_delta": "Common46 integrated: anchor window V4 (codex), target 2 with the six paid inequalities; review APPROVE-WITH-NOTES confirmed.",
-  "external_worker_poll_policy": "Active for zcode_root. codex exec and claude -p runs carry a run tag under zcode_runs/ with a stdout log, a FINAL file and a meta file. The FINAL is read at the completion notification before any disposition. A usage-limit answer is unavailable, not failed.",
+  "external_worker_poll_policy": "Collect actual process/subagent receipts; native ZCode handoff delivered, acknowledgement pending; CLI failed. FINAL delivered is not acceptance. No scheduled wakeup.",
   "suspended_resume_queue": [],
   "conversation_completeness_review": {
     "report": "reports/n8_exhaustive_audit_2026_12_01/CONVERSATION_COMPLETENESS_REVIEW_2026_12_04_v1.txt",
@@ -2487,7 +2489,8 @@
       ],
       "verdict_of_record": "zcode_verdict_eval_2026_12_04_v3.py over the canonical checker's output, with a manifest from manifest_builder_2026_12_04_v5.py"
     },
-    "owner_instructions_commits_2026_12_04_evening": "owner message, 2026-12-04 (evening): \"I don't think you need my input for a commit\". Standing instruction, in the root's reading: the root commits the record whenever it judges fit, without asking and without a per-commit request; this line is the request that RULES_n8_v5 rule 16 refers to. Pushing is not covered and stays unasked-for."
+    "owner_instructions_commits_2026_12_04_evening": "owner message, 2026-12-04 (evening): \"I don't think you need my input for a commit\". Standing instruction, in the root's reading: the root commits the record whenever it judges fit, without asking and without a per-commit request; this line is the request that RULES_n8_v5 rule 16 refers to. Pushing is not covered and stays unasked-for.",
+    "scope_note": "Historical ZCode controller receipts; accepted frontier remains V46. Current lead/goal/queue are in ZCODE_CURRENT_RUN.json."
   },
   "suspended_resume_queue_disposition": {
     "TailFSelectedPremiseDischargeDec4V5": "Common42",
