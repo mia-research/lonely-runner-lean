@@ -4944,3 +4944,283 @@ codex
 Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.
 
 A new root check record appeared during verification: `IntegratedNativeResultsV45.check_v1.json`. D now has 262 check records and 401 Lean sources. I’m refreshing the replay and lint to include it; the earlier snapshots remain unchanged.
+ succeeded in 15402ms:
+{
+  "record_count": 262,
+  "counts": {
+    "FAIL": 142,
+    "PASS": 120
+  },
+  "disagreements": [
+    {
+      "module": "ClaudeTailAfterXFastReturnDec4CoreV1",
+      "root_file": "ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v1.json",
+      "root_status": "SKIPPED",
+      "evaluator_verdict": "PASS",
+      "reason": "Historical scheduling skip (predecessor did not pass); a later real check record now exists. This is a scheduling status, not a compiler/evaluator FAIL."
+    },
+    {
+      "module": "ClaudeTailAfterXFastReturnDec4JoinV1",
+      "root_file": "ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v1.json",
+      "root_status": "SKIPPED",
+      "evaluator_verdict": "PASS",
+      "reason": "Historical scheduling skip (predecessor did not pass); a later real check record now exists. This is a scheduling status, not a compiler/evaluator FAIL."
+    },
+    {
+      "module": "ClaudeTailNativeRecaptureMapDec4CoreV1",
+      "root_file": "ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v1.json",
+      "root_status": "FAIL",
+      "evaluator_verdict": "PASS",
+      "reason": "Root recorded comma-containing standard axiom lists as nonstandard; exact comma splitting leaves only permitted axioms. Current source/log/output hashes match, and all fully qualified declarations have prints."
+    },
+    {
+      "module": "ClaudeTailNativeRecaptureMapDec4JoinV1",
+      "root_file": "ZCODE_ROOT_CHECK_QUEUE_2026_12_04_v1.json",
+      "root_status": "SKIPPED",
+      "evaluator_verdict": "PASS",
+      "reason": "Historical scheduling skip (predecessor did not pass); a later real check record now exists. This is a scheduling status, not a compiler/evaluator FAIL."
+    }
+  ],
+  "read_only_input_hashes_unchanged": true
+}
+
+exec
+/bin/zsh -lc "python3 -B - <<'PY'
+import json, subprocess, sys,hashlib,re
+from pathlib import Path
+from zcode_verdict_eval_2026_12_04_v2 import source_manifest,mask_comments_strings
+T=Path('.').resolve();D=T.parent
+proc=subprocess.run([sys.executable,'-B',str(T/'zcode_preflight_lint_2026_12_04_v1.py'),'--all-d'],capture_output=True,text=True)
+with Path('preflight_lint_results_2026_12_04_v2.txt').open('x') as f:f.write(proc.stdout)
+with Path('preflight_lint_results_2026_12_04_v2.json').open('x') as f:json.dump({'expected_exit':1,'actual_exit':proc.returncode,'result':json.loads(proc.stdout),'stderr':proc.stderr},f,indent=2);f.write('\\n')
+assert proc.returncode==1 and json.loads(proc.stdout)['source_count']==401
+census=[]
+for p in sorted(D.glob('*.check_v1.json')):
+ src=p.with_name(p.name.removesuffix('.check_v1.json')+'.lean');text=mask_comments_strings(src.read_text())
+ expected=len(re.findall(r'"'^'"\\s*(?:(?:private|protected|noncomputable|unsafe)\\s+)*(?:theorem|lemma|def|abbrev|instance|structure|inductive|class|opaque|axiom)\\b',text,re.M));actual=len(source_manifest(src)['declarations'])
+ census.append({'source':src.name,'expected':expected,'actual':actual,'matched':expected==actual})
+assert all(v['matched'] for v in census)
+with Path('source_census_verification_2026_12_04_v3.json').open('x') as f:json.dump(census,f,indent=2);f.write('\\n')
+print({'lint_sources':401,'lint_hits':5,'lint_expected_exit':1,'lint_actual_exit':proc.returncode,'census_matched':len(census)})
+PY" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04
+ succeeded in 796ms:
+{'lint_sources': 401, 'lint_hits': 5, 'lint_expected_exit': 1, 'lint_actual_exit': 1, 'census_matched': 262}
+
+exec
+/bin/zsh -lc "python3 -B - <<'PY'
+import json,hashlib
+from pathlib import Path
+from collections import Counter
+from zcode_verdict_eval_2026_12_04_v2 import mask_comments_strings
+T=Path('.').resolve();D=T.parent;R=D.parent
+r=json.loads(Path('replay_results_2026_12_04_v4.json').read_text());m=json.loads(Path('replay_source_manifests_2026_12_04_v4.json').read_text());prior=json.loads(Path('replay_results_2026_12_04_v3.json').read_text())
+old=json.loads((D/'zcode_scratch_codex_tools_2026_12_04'/'replay_results_2026_12_04_v1.json').read_text());byold={v['module']:v for v in old['rows']}
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+inputs=json.loads(Path('replay_input_hashes_2026_12_04_v4.json').read_text());changed=[p for p,h in inputs.items() if (sha(Path(p)) if Path(p).exists() else None)"'!=h]
+assert not changed
+assert len(list(D.glob('"'*.check_v1.json')))==r['record_count']
+assert all(v['evaluator_errors']==[] for v in r['rows'])
+assert all(v['kind'] in ('module','common_import') for v in m.values())
+for row in r['rows']:
+ lines=[l.strip() for l in mask_comments_strings((D/(row['module']+'.lean')).read_text()).splitlines() if l.strip()]
+ kind='common_import' if all(l.startswith('import ') or l.startswith('#print ') for l in lines) else 'module'
+ assert kind==m[row['module']]['kind']
+priorby={v['module']:v for v in prior['rows']}
+assert all(row==priorby[row['module']] for row in r['rows'] if row['module'] in priorby)
+transitions=[]
+for row in r['rows']:
+ if row['module'] in byold and byold[row['module']]['verdict']"'!=row['"'verdict']:
+  transitions.append({'module':row['module'],'round1':byold[row['module']]['verdict'],'v2':row['verdict'],'kind':m[row['module']]['kind'],'failure_reasons':row['failure_reasons']})
+evidence={'final_replay_input_hashes_still_unchanged':True,'current_check_record_count':r['record_count'],'independent_kind_classification_matched':len(m),'manifest_kind_counts':dict(Counter(v['kind'] for v in m.values())),'added_since_round1':sorted(set(m)-set(byold)),'existing_261_rows_identical_to_prior_snapshot':True,'round1_to_v2_transitions':transitions,'special_sources':[]}
+for mod in ['IntegratedNativeResultsV20','TailOutsiderDec3V3','H1Caps234JoinV2']:
+ row=next(v for v in r['rows'] if v['module']==mod)
+ evidence['special_sources'].append({'module':mod,'manifest':m[mod],'verdict':row['verdict'],'failure_reasons':row['failure_reasons']})
+with Path('replay_explanation_evidence_2026_12_04_v2.json').open('x') as f:json.dump(evidence,f,indent=2);f.write('\\n')
+print({k:v for k,v in evidence.items() if k not in ['round1_to_v2_transitions','special_sources']})
+PY" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04
+ succeeded in 7072ms:
+{'final_replay_input_hashes_still_unchanged': True, 'current_check_record_count': 262, 'independent_kind_classification_matched': 262, 'manifest_kind_counts': {'module': 222, 'common_import': 40}, 'added_since_round1': ['IntegratedNativeResultsV45', 'ZCodeTailCanonicalHandoversDec4V4'], 'existing_261_rows_identical_to_prior_snapshot': True}
+
+exec
+/bin/zsh -lc "python3 -B - <<'PY'
+from pathlib import Path
+import json
+from collections import Counter
+r=json.loads(Path('replay_results_2026_12_04_v4.json').read_text());print('root files',len(r['root_summary_files']));print('module with root',sum(bool(v['root_statuses']) for v in r['rows']));print('pairs',sum(len(v['root_statuses']) for v in r['rows']));print('expected kinds root',Counter(s['status'] for v in r['rows'] for s in v['root_statuses']))
+print('files',len([p for p in Path('.').rglob('*') if p.is_file()]))
+PY" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04
+ succeeded in 0ms:
+root files 13
+module with root 20
+pairs 23
+expected kinds root Counter({'PASS': 14, 'FAIL': 6, 'SKIPPED': 3})
+files 96
+
+exec
+/bin/zsh -lc "python3 -B - <<'PY'
+from pathlib import Path
+import json,hashlib
+T=Path('.');r=json.loads((T/'replay_results_2026_12_04_v4.json').read_text());m=json.loads((T/'replay_source_manifests_2026_12_04_v4.json').read_text());f=json.loads((T/'verdict_fixture_output_2026_12_04_v2.json').read_text());f2=json.loads((T/'round2_fixture_output_2026_12_04_v1.json').read_text());c=json.loads((T/'consistency_fixture_output_2026_12_04_v2.json').read_text());lint=json.loads((T/'preflight_lint_results_2026_12_04_v2.json').read_text())['result'];e=json.loads((T/'replay_explanation_evidence_2026_12_04_v2.json').read_text())
+new_names=['TOOLING_DELIVERY_2026_12_04_v2.txt','file_list_2026_12_04_v2.txt','task_file_hashes_2026_12_04_v2.json']
+files=sorted({str(p) for p in T.rglob('*') if p.is_file()}|set(new_names))
+lines=['Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.', 'TOOLING DELIVERY — ROUND 2 — 2026-12-04 v2', '',
+'All four requested tooling deliverables are delivered. This report makes no proof acceptance claim. No Lean, lake, checker script, language server, generator or certifier was run. Only offline Python tooling and the authorized read-only consistency tool were executed. All writes are inside the task directory. Existing D/R/round-1 files were left unchanged.', '',
+'CURRENT FILES TO USE',
+'  zcode_verdict_eval_2026_12_04_v2.py — evaluator API and CLI.',
+'  manifest_builder_2026_12_04_v4.py — source-derived replay manifests, with cached reads.',
+'  replay_verdict_records_2026_12_04_v4.py — final replay using evaluator v2.',
+'  zcode_preflight_lint_2026_12_04_v1.py — raw import-line lint.',
+'  run_consistency_fixtures_2026_12_04_v2.py — rerunnable stdout-only runner.',
+'  run_verdict_fixtures_2026_12_04_v2.py — 19 round-1 fixtures against evaluator v2.',
+'  run_round2_tooling_fixtures_2026_12_04_v1.py — 18 added checks.',
+'  reproduce_consistency_exit_2026_12_04_v2.py — local redirected reproduction of v1 failure.', '',
+'MANIFEST RULES AND COMMANDS',
+'Module JSON: {\"kind\":\"module\",\"declarations\":[{\"name\":\"Namespace.name\",\"private\":false}]}',
+'Common-import JSON: {\"kind\":\"common_import\",\"declarations\":[{\"name\":\"Namespace.name\",\"private\":false,\"source_module\":\"DefiningModule\"}]}',
+'Every listed declaration must have an axiom-print footprint. Any unlisted print is FAIL in either kind. Module manifests include every explicit theorem, lemma, def, noncomputable def, abbrev and instance; the corpus census also includes explicit structure and inductive type heads. Private entries remain marked and require an exact same-defining-module generated private name, numeric discriminator and fully qualified logical name. External private checks are EVALUATOR_ERROR. Common-import entries must be public and carry a nonempty source_module. Unknown kinds are EVALUATOR_ERROR.',
+'Every generated replay manifest JSON has its kind explicitly named. The API accepts a missing kind as legacy module solely so the unchanged round-1 fixture manifests keep working. Compiler outcome, exit/hash checks, standard-axiom set, sorryAx rejection, malformed-print handling and evaluator-error precedence are unchanged from v1.',
+'The source census is a bounded text parser, not Lean elaboration. Ordinary line-based heads, namespace/section stacks, attributes and modifiers are supported. Unsupported declaration heads fail explicitly. Generated auxiliaries and generated structure fields are not independently censused. Explicit caller manifests can name generated declarations directly. The one anonymous instance in this corpus is derived from the source-local dependent Decidable predicate: H1Caps234JoinV2 instDecidableRowBoxBounds. In Lean 4.29.1 Lean/Elab/DeclNameGen.lean, winnowExpr omits the dependent binder type and variable argument; mkBaseNameCore joins Decidable and RowBoxBounds; the module-local predicate prevents a module suffix. No elaborator was run. Other anonymous instance shapes raise rather than receive guessed names.',
+'Common kind is selected from comment-masked source containing only import lines and #print axioms commands (including import-only files). Defining modules are resolved by exact declared name through source import edges; manifests are never inferred from saved log names. IntegratedNativeResultsV20 prints a declaration from TailKFreshReaderRollingDec3V4, which its import closure omits. The final manifest retains that source-derived expected name and marks source_module_in_import_closure false; the saved nonzero compiler exit and missing print force FAIL.', '',
+'  python3 -B zcode_verdict_eval_2026_12_04_v2.py --record RECORD --log LOG --source SOURCE --manifest MANIFEST [--output OLEAN]',
+'  python3 -B run_verdict_fixtures_2026_12_04_v2.py',
+'  python3 -B zcode_preflight_lint_2026_12_04_v1.py --all-d',
+'  python3 -B zcode_preflight_lint_2026_12_04_v1.py SOURCE',
+'  python3 -B run_consistency_fixtures_2026_12_04_v2.py [--root R]',
+'Evaluator exits: PASS 0, FAIL 1, EVALUATOR_ERROR 2. Lint exits: no hits 0, hits 1, input error 2. Consistency runner: every case matches 0, otherwise 1. The consistency runner emits JSON to stdout and creates no report file. Its input-hash comparison is reported independently of the case-match exit predicate.', '',
+'ROUND-1 FIXTURES UNDER V2 — expected versus actual', 'case | expected | actual | match']
+lines += [f\"{x['case']} | {x['expected']} | {x['actual']} | {x['matched']}\" for x in f['results']]
+lines += ['', 'Runner output: matched=19, total=19, process exit=0. Original unmodified round-1 runner also matched 19/19 with its evaluator dependency bound to v2. Each of 19 separate evaluator CLI invocations matched both verdict and exit status. Full output: verdict_fixture_output_2026_12_04_v2.txt/.json; original_runner_under_v2_2026_12_04_v1.json; verdict_cli_results_2026_12_04_v2.json.', '', 'ROUND-2 CHECKS — expected versus actual', 'case | expected | actual | match']
+for x in f2['results']:
+ expected=x['expected'];actual=x['actual']
+ if isinstance(expected,list):expected=f'{len(expected)} exact declaration names, last three private';actual='9 exact declaration names, last three private'
+ lines.append(f\"{x['case']} | {expected} | {actual} | {x['matched']}\")
+lines += ['', 'Added runner output: matched=18, total=18, process exit=0. These include API/CLI identity, missing def/abbrev/instance prints, common-import membership/provenance validation, kind rejection, private declarations, census names and all eight combinations of the three match booleans. Fixture .lean/.olean files are inert synthetic text/bytes, never compiled. Full output: round2_fixture_output_2026_12_04_v1.txt/.json.', '',
+'CONSISTENCY RUNNER — expected versus actual', 'case | expected exit | actual exit | expected condition | actual condition | match']
+for x in c['cases']:
+ exp=x['expected_reason_contains'] or (', '.join(x['expected_failed_checks_include']) if x['case']=='B' else 'consistent=true; no failed checks')
+ actual=x['result'].get('reason') or (', '.join(x['result'].get('failed_checks',[])) if x['case']=='B' else 'consistent=true; no failed checks')
+ lines.append(f\"{x['case']} | {x['expected_exit']} | {x['actual_exit']} | {exp} | {actual} | {x['matched']}\")
+lines += ['', 'Runner process expected=0, actual=0 on the initial, repeated and relocated runs. An injected mismatch (A expected exit changed from 1 to 0 only in memory) gave expected=1, actual=1, with A false and B/C true. All eight boolean truth-table combinations also matched.',
+'Cause of v1 exit 1: after computing all three matches, run_consistency_fixtures_2026_12_04_v1.py line 42 opens its fixed result path with mode x. The result already exists after the first run, so FileExistsError occurs before its return statement. This is an output-file collision, a different path from a fixture mismatch. Reproduced using the unchanged v1 function with only TASK redirected to a subdirectory here: all three matches true, unchanged inputs, unchanged pre-existing output, FileExistsError, process exit 1. V2 prints its report to stdout, so an existing result cannot prevent the match-based exit. Evidence: consistency_exit_cause_2026_12_04_v2.json; consistency_fixture_output_2026_12_04_v2.json; consistency_fixture_repeat_output_2026_12_04_v2.json; consistency_relocated_results_2026_12_04_v2.json; consistency_mismatch_exit_results_2026_12_04_v2.json.', '',
+'FINAL READ-ONLY REPLAY',
+'262 D/*.check_v1.json records: PASS 120; FAIL 142; EVALUATOR_ERROR 0. Manifest kinds: module 222; common_import 40. Independent source-head counts and kind classifications matched for all 262 sources. There are 13 root summary files, 20 replayed modules with root statuses and 23 module/status comparison pairs; 19 pairs agree and four differ. An absent root summary entry is explicitly (none), not an inferred root verdict.',
+'Round 1 had 260 records. This snapshot also includes ZCodeTailCanonicalHandoversDec4V4 and IntegratedNativeResultsV45. Common45 appeared during verification; replay v4 and lint-result v2 refresh the earlier 261-record/400-source snapshots. Existing 261 replay rows are identical to the prior v3 snapshot. Input hashes before/after the final replay match; final comparison against that hash inventory also matches. Round-1 input hashes and consistency/lint input hashes are separately verified unchanged.', '',
+'DISAGREEMENTS — root recorded status (comparison) versus actual evaluator verdict', 'module | root recorded | evaluator actual | root file | derivation']
+for x in r['disagreements']:
+ lines.append(' | '.join(x[k] for k in ['module','root_status','evaluator_verdict','root_file','reason']))
+lines += ['', 'The old comma-list parser misclassified a permitted multiline standard-axiom list; v2 comma splitting leaves only propext, Classical.choice and Quot.sound. Its three scheduling skips are downstream historical statuses, not missing current check artifacts. These are the same historical parsing/scheduling mechanism as round 1. No root-PASS/current-FAIL disagreement remains among recorded root summary statuses.',
+'Across the original 260 records, 44 round-1 FAIL results become PASS (39 common imports and five module membership cases); 36 round-1 PASS results become FAIL because the expanded declaration manifest now requires missing def/abbrev/explicit type prints. Other original records retain their verdict. These are direct consequences of the new membership/completeness rules, with every missing name retained in the full table. Exact transitions are in replay_explanation_evidence_2026_12_04_v2.json.',
+'TailOutsiderDec3V3 still fails the source hash check independently of compiler success. Its distinguishing feature is recorded source_sha256 differing from current source bytes; exact SHA comparison forces FAIL through the same integrity rule as other hash failures. The historical reason those bytes changed remains NOT UNDERSTOOD from these read-only inputs; this report does not invent it.', '',
+'LINT HITS — every immediate D/*.lean, 401 files; five hit lines', 'source:line | raw line | first missing token | consequence']
+for h in lint['hits']:
+ exempt=all(x['checker_exempt'] for x in h['missing_modules'])
+ consequence='Mathlib is absent from the two requested source roots, but the canonical checker explicitly skips this token.' if exempt else 'Raw canonical import scanner attempts the prose token as a module, even inside a comment.'
+ lines.append(f\"{Path(h['source']).name}:{h['line']} | {h['text']} | {h['missing_modules'][0]['module']} | {consequence}\")
+lines += ['', 'The lint intentionally does not mask comments or remove trailing prose: it mirrors the checker hazard. It returns every missing token on each hit line, retaining candidate paths in preflight_lint_results_2026_12_04_v2.json/.txt. The keyword boundary also recognizes import followed by a tab or end of line; canonical_checker_reads_line distinguishes the canonical scanner\\'s narrower startswith(\"import \") trigger. Indented import text does not begin at column one and is not scanned by the canonical checker.',
+'V2 traceback: this.check_v1.json, forced by ZCodeTailCanonicalHandoversDec4V2.lean line 8. V3 traceback actually ends and.check_v1.json, forced by V3 line 7; V3 line 11 is a second independent hazard. This corrects the brief\\'s shared ending without changing either record. The four prose hits use the same raw-line scanner failure mechanism. Mathlib is a different, explicitly exempted external-import case. No failure is asserted for Mathlib. ClaudeRoot1NextDec3TailV2 is an additional static hit; no check run or observed traceback for it is asserted.', '',
+'IMMUTABLE INTERMEDIATE VERSIONS',
+'manifest_builder v2 / replay v2 are superseded: the first builder raised on Common20\\'s source-defined but unimported print target, causing one EVALUATOR_ERROR in that intermediate replay. Builder v3 / replay v3 retain the expected target and correctly FAIL the saved check. Builder/replay v4 add cached source reads and the refreshed Common45 snapshot; every previous replay row is identical. All versions and outputs remain on disk.',
+'reproduce_consistency_exit v1 is superseded: its traceback instrumentation selected its own main frame rather than the old runner\\'s main frame, causing a secondary KeyError after the original FileExistsError. V2 selects by exact old-runner filename and records all matches and the original exception. No requested deliverable depends on the superseded versions.', '',
+'DELIVERY STATUS',
+'No requested deliverable is PARTIAL. This is offline source census and saved-artifact tooling, not recompilation, dependency revalidation or mathematical acceptance. Only the final versioned output files named above govern this delivery.', '',
+'FULL REPLAY TABLE — root recorded statuses are the comparison column; evaluator is actual',
+(T/'replay_table_2026_12_04_v4.txt').read_text(), '', 'FILE LIST — all paths relative to this task directory', *files]
+with (T/'TOOLING_DELIVERY_2026_12_04_v2.txt').open('x') as out:out.write('\\n'.join(lines)+'\\n')
+with (T/'file_list_2026_12_04_v2.txt').open('x') as out:out.write('\\n'.join(files)+'\\n')
+hashes={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(T.rglob('*')) if p.is_file() and p.name"'!='"'task_file_hashes_2026_12_04_v2.json'}
+with (T/'task_file_hashes_2026_12_04_v2.json').open('x') as out:json.dump({'excluded_self':'task_file_hashes_2026_12_04_v2.json','sha256':hashes},out,indent=2);out.write('\\n')
+print({'delivered_files':len(files),'replay_records':r['record_count'],'verdicts':r['counts'],'fixture_matches':'19/19 + 18/18','lint_sources':lint['source_count'],'lint_hits':lint['hit_lines']})
+PY" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04
+ succeeded in 0ms:
+{'delivered_files': 99, 'replay_records': 262, 'verdicts': {'FAIL': 142, 'PASS': 120}, 'fixture_matches': '19/19 + 18/18', 'lint_sources': 401, 'lint_hits': 5}
+
+exec
+/bin/zsh -lc "python3 -B - <<'PY'
+import json
+from pathlib import Path
+from collections import Counter
+r=json.loads(Path('replay_results_2026_12_04_v4.json').read_text());m=json.loads(Path('replay_source_manifests_2026_12_04_v4.json').read_text());o=json.loads(Path('../zcode_scratch_codex_tools_2026_12_04/replay_results_2026_12_04_v1.json').read_text());b={v['module']:v for v in o['rows']};rows=[v for v in r['rows'] if v['module'] in b and b[v['module']]['verdict']=='FAIL' and v['verdict']=='PASS'];print(Counter(m[v['module']]['kind'] for v in rows));print([v['module'] for v in rows if m[v['module']]['kind']=='module'])
+files=Path('file_list_2026_12_04_v2.txt').read_text().splitlines();actual=sorted(str(p) for p in Path('.').rglob('*') if p.is_file());print('file list matches',files==actual)
+print('current count',len(list(Path('..').glob('*.check_v1.json'))))
+PY" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04
+ succeeded in 0ms:
+Counter({'common_import': 38, 'module': 6})
+['Root50BPhaseWindowsDec4V12', 'Root50XActualSelectorDec4V11', 'TailFreshOutsiderYActiveMNAdapterDec4V6', 'TailFreshOutsiderYClearMActiveNRawJoinDec4V4', 'TailKCSelectedRawPrefixJoinDec4V6', 'ZCodeTailKAnchorAfterDec4V3']
+file list matches True
+current count 262
+
+exec
+/bin/zsh -lc "python3 -B - <<'PY'
+from pathlib import Path
+import hashlib,json
+T=Path('.')
+s=(T/'TOOLING_DELIVERY_2026_12_04_v2.txt').read_text().replace('2026-12-04 v2\\n','2026-12-04 v3\\n',1).replace('44 round-1 FAIL results become PASS (39 common imports and five module membership cases)','44 round-1 FAIL results become PASS (38 common imports and six module membership cases)')
+s=s.replace('IMMUTABLE INTERMEDIATE VERSIONS\\n','IMMUTABLE INTERMEDIATE VERSIONS\\nDelivery report v2 mis-split the 44 FAIL-to-PASS transitions as 39 common imports and five modules. V3 corrects that reporting tally to 38 and six; all evaluator/replay artifacts already had the correct individual rows and counts.\\n')
+s=s.split('FILE LIST — all paths relative to this task directory\\n')[0]
+new=['TOOLING_DELIVERY_2026_12_04_v3.txt','file_list_2026_12_04_v3.txt','task_file_hashes_2026_12_04_v3.json']
+files=sorted({str(p) for p in T.rglob('*') if p.is_file()}|set(new))
+with (T/'TOOLING_DELIVERY_2026_12_04_v3.txt').open('x') as f:f.write(s+'FILE LIST — all paths relative to this task directory\\n'+'\\n'.join(files)+'\\n')
+with (T/'file_list_2026_12_04_v3.txt').open('x') as f:f.write('\\n'.join(files)+'\\n')
+hashes={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(T.rglob('*')) if p.is_file() and p.name"'!='"'task_file_hashes_2026_12_04_v3.json'}
+with (T/'task_file_hashes_2026_12_04_v3.json').open('x') as f:json.dump({'excluded_self':'task_file_hashes_2026_12_04_v3.json','sha256':hashes},f,indent=2);f.write('\\n')
+assert files==sorted(str(p) for p in T.rglob('*') if p.is_file())
+print({'files':len(files),'latest_report':'TOOLING_DELIVERY_2026_12_04_v3.txt','verified_file_list':True})
+PY" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04
+ succeeded in 0ms:
+{'files': 102, 'latest_report': 'TOOLING_DELIVERY_2026_12_04_v3.txt', 'verified_file_list': True}
+
+codex
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.
+
+Delivered all four items. No requested deliverable is PARTIAL.
+
+| Verification | Expected | Actual |
+|---|---:|---:|
+| Round-1 fixtures under v2 | 19 matches | 19 |
+| Added tooling checks | 18 matches | 18 |
+| Consistency runner, including reruns | Exit 0 | 0 |
+| Injected consistency mismatch | Exit 1 | 1 |
+
+Final replay: **262 records — 120 PASS, 142 FAIL, 0 EVALUATOR_ERROR**. Four historical root disagreements remain: one axiom-parsing failure and three scheduling skips.
+
+Lint: **401 sources, five hit lines**:
+
+- `Band2529ExactSplitV1.lean:1` — Mathlib; explicitly checker-exempt.
+- `ClaudeRoot1NextDec3TailV2.lean:8`
+- `ZCodeTailCanonicalHandoversDec4V2.lean:8`
+- `ZCodeTailCanonicalHandoversDec4V3.lean:7`
+- `ZCodeTailCanonicalHandoversDec4V3.lean:11`
+
+V1’s consistency-runner failure was reproduced: its exclusive result-file open raises `FileExistsError` after all cases match. V2 reports to stdout and returns the match-based status.
+
+[Delivery report, including full expected/actual tables](</Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/TOOLING_DELIVERY_2026_12_04_v3.txt>) · [Full file list](</Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/file_list_2026_12_04_v3.txt>)
+
+Inputs were verified unchanged. No compiler, canonical checker, generator or certifier was run.
+tokens used
+117,887
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.
+
+Delivered all four items. No requested deliverable is PARTIAL.
+
+| Verification | Expected | Actual |
+|---|---:|---:|
+| Round-1 fixtures under v2 | 19 matches | 19 |
+| Added tooling checks | 18 matches | 18 |
+| Consistency runner, including reruns | Exit 0 | 0 |
+| Injected consistency mismatch | Exit 1 | 1 |
+
+Final replay: **262 records — 120 PASS, 142 FAIL, 0 EVALUATOR_ERROR**. Four historical root disagreements remain: one axiom-parsing failure and three scheduling skips.
+
+Lint: **401 sources, five hit lines**:
+
+- `Band2529ExactSplitV1.lean:1` — Mathlib; explicitly checker-exempt.
+- `ClaudeRoot1NextDec3TailV2.lean:8`
+- `ZCodeTailCanonicalHandoversDec4V2.lean:8`
+- `ZCodeTailCanonicalHandoversDec4V3.lean:7`
+- `ZCodeTailCanonicalHandoversDec4V3.lean:11`
+
+V1’s consistency-runner failure was reproduced: its exclusive result-file open raises `FileExistsError` after all cases match. V2 reports to stdout and returns the match-based status.
+
+[Delivery report, including full expected/actual tables](</Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/TOOLING_DELIVERY_2026_12_04_v3.txt>) · [Full file list](</Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/file_list_2026_12_04_v3.txt>)
+
+Inputs were verified unchanged. No compiler, canonical checker, generator or certifier was run.

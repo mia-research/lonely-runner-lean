@@ -1,0 +1,18 @@
+Rules: 1, 6, 8, 13, 15, 16, 18, 22.
+BRIEF — record search — is a comparable arrangement with no clear point in the first two windows known to exist? — 2026-12-04 v1
+
+Read-only. You modify nothing. You run no lean, lake, checker, generator or certifier, and no cascade run. You read and search the existing record, and you write one file: your findings.
+
+Paths are relative to /Users/trentpalelei/Desktop/Math Ex. D = reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02.
+Search: docs/n8, all of it and not a sample; reports/n8_exhaustive_audit_2026_12_01, in particular COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt, ACTUAL_REMAINING_WORK_v3.md and ACTUAL_REMAINING_WORK_v4.md; reports/n8_retrospective_2026_12_01; and the headers of the Lean files under D whose names contain Tail, Surviving or Residual.
+
+The object. In the normalized form of the programme (seven readings, g 0 = 1 and monotone), the family in question has: 51 < g 6; 17 < g 5; g 4 < (25/3)·g 3; g 5 < 6·g 4; g 6 < 7·g 5; g 6 < 27·g 4; g 6 < 75·g 3; and no clear point in the first two windows. [PROVISIONAL: covering] That last condition rests on the window bound: no scaled instant R in [1,7] ∪ [9,15] has every reading at distance at least 1/8 from the integers. In the record it goes under the names SurvivingGlobalTail, Residual, comparable tail and survivor.
+
+Questions. Answer each with file and line, quoting what you find, or write NOT FOUND and list the searches you ran.
+ 1. Does the record exhibit a concrete arrangement in this family, by exact speeds or readings? If so: where, from which cascade run, and where the cascade landed for it.
+ 2. Does the record say that the family is empty, that it is not empty, or that this is undecided? Quote the sentence and give its date.
+ 3. In the record's own words, what did the cascade do on members of the family: landing label, handovers, setters? Cite the strongest existing statement.
+ 4. Is there a saved dataset of cascade landings that covers this family (name, size, location), so that the question could be answered from existing data without a new run?
+ 5. Where does the record forbid or permit new exact cascade runs on this family? Quote it, with its date.
+
+Write D/RECORD_SEARCH_SURVIVOR_EXISTENCE_2026_12_04_v1.md and nothing else. Grade every statement [L] (a checked Lean statement), [T n/N] (a recorded test), [OBS] (your reading) or [OWED]. FINAL means delivered, not accepted.

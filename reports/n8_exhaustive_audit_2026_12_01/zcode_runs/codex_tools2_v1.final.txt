@@ -1,0 +1,26 @@
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.
+
+Delivered all four items. No requested deliverable is PARTIAL.
+
+| Verification | Expected | Actual |
+|---|---:|---:|
+| Round-1 fixtures under v2 | 19 matches | 19 |
+| Added tooling checks | 18 matches | 18 |
+| Consistency runner, including reruns | Exit 0 | 0 |
+| Injected consistency mismatch | Exit 1 | 1 |
+
+Final replay: **262 records — 120 PASS, 142 FAIL, 0 EVALUATOR_ERROR**. Four historical root disagreements remain: one axiom-parsing failure and three scheduling skips.
+
+Lint: **401 sources, five hit lines**:
+
+- `Band2529ExactSplitV1.lean:1` — Mathlib; explicitly checker-exempt.
+- `ClaudeRoot1NextDec3TailV2.lean:8`
+- `ZCodeTailCanonicalHandoversDec4V2.lean:8`
+- `ZCodeTailCanonicalHandoversDec4V3.lean:7`
+- `ZCodeTailCanonicalHandoversDec4V3.lean:11`
+
+V1’s consistency-runner failure was reproduced: its exclusive result-file open raises `FileExistsError` after all cases match. V2 reports to stdout and returns the match-based status.
+
+[Delivery report, including full expected/actual tables](</Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/TOOLING_DELIVERY_2026_12_04_v3.txt>) · [Full file list](</Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/zcode_scratch_codex_tools2_2026_12_04/file_list_2026_12_04_v3.txt>)
+
+Inputs were verified unchanged. No compiler, canonical checker, generator or certifier was run.

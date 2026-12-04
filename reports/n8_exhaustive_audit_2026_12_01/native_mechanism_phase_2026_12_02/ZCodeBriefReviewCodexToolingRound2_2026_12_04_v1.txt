@@ -1,0 +1,15 @@
+Rules: 1, 6, 7, 8, 13, 15, 16, 18, 22.
+BRIEF — independent review — codex tooling round 2: the verdict evaluator v2, its manifest builder, the pre-flight lint, the consistency fixture runner v2 — 2026-12-04 v1
+
+You are a fresh-context reviewer of tooling. Review only: no existing file modified; no lean, lake, canonical checker or ledger updater run. You may run the scripts named below inside a copy. Copy to a directory under /tmp first, scripts and fixture directories only, without the saved result files: the runners create their outputs exclusively and refuse to overwrite. Never run them in place.
+
+Read first: D/ZCodeWorkerContract2026_12_04_v2.txt. Paths are relative to /Users/trentpalelei/Desktop/Math Ex. D = reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02. The brief that was answered: D/ZCodeBriefCodexToolingRound2_2026_12_04_v1.txt. The delivery: D/zcode_scratch_codex_tools2_2026_12_04/, in particular TOOLING_DELIVERY_2026_12_04_v3.txt, zcode_verdict_eval_2026_12_04_v2.py, the latest manifest_builder, zcode_preflight_lint_2026_12_04_v1.py, run_consistency_fixtures_2026_12_04_v2.py and the saved results.
+
+Answer each question with the command you ran and its output.
+ 1. Can the evaluator return PASS for a record that should FAIL? Probe at least: a sorryAx that appears only inside a multi-line axiom list; a declaration whose print is missing but whose short name equals that of another printed name in a different namespace; a record whose source hash matches but whose log hash does not; a manifest of kind common_import that lists a name the file does not print; exit code 0 with an error line in the log.
+ 2. Does the manifest builder choose the kind common_import for IntegratedNativeResultsV42, V43, V44 and V45 in D, and the kind module for ZCodeTailCanonicalHandoversDec4V4 and TailFreshOutsiderYClearMActiveNRawJoinDec4V4?
+ 3. Re-run the replay in your copy. How many records, how many PASS, how many FAIL? Is every FAIL explained by a real defect of that record (nonzero exit, sorryAx, a retained failed version) and not by the evaluator?
+ 4. The pre-flight lint: does it flag a comment line that begins with the Lean import keyword and leave a real import alone? Does it write anything outside its output directory?
+ 5. Does any script write outside its own directory or modify an input? Show your checks.
+
+The first line of your review is exactly one of: APPROVE-EXACT-SCOPE, APPROVE-WITH-NOTES, REJECT. Then a findings table: id, file:line, severity (BLOCK, MAJOR, MINOR), verbatim quote, why. Write only D/ZCodeReviewCodexToolingRound2_2026_12_04_v1.md. FINAL means delivered, not accepted.

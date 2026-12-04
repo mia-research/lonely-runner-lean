@@ -1,0 +1,6 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 13 | "Not found in what I read today: whether a comparable arrangement with no clear point in the first two windows is known to exist." | This says what is known to exist, but it rests only on what was read today. No search of `docs/n8` or the Lean library is shown. Decision 1 then proposes a new study on this basis ("Its first question is whether a comparable tuple with no clear point in the first two windows exists"), without the full record being checked first or anything reusable being looked for.
+
+Existence step named: n/a (no existence claim)

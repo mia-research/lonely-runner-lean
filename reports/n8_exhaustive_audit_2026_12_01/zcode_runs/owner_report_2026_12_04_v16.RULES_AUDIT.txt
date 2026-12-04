@@ -1,0 +1,7 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 13 | "Its three negative findings stand as it states them: no AP or grid reference for a comparable tuple, every framework lemma about landing takes the lonely instant as a hypothesis, and the comparable conditions enter nothing paid." | Claims about what exists in `docs/n8` or Lean need a search shown. The draft endorses these absence claims with no search for them; the search it shows covers only the six cited lemma locations, and the same paragraph says "I did not check its other citations".
+- Rule 16 | "integrated as Common45 (commit `a7370540`)" | "nothing is committed unless the owner asks". The draft shows a Lean commit but no owner request for it.
+
+Existence step named: n/a (no existence claim)

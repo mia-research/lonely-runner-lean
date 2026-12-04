@@ -1,0 +1,261 @@
+{
+  "expected_exit": 1,
+  "actual_exit": 1,
+  "result": {
+    "source_count": 401,
+    "hit_lines": 5,
+    "hits": [
+      {
+        "source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Band2529ExactSplitV1.lean",
+        "line": 1,
+        "text": "import Mathlib",
+        "canonical_checker_reads_line": true,
+        "missing_modules": [
+          {
+            "module": "Mathlib",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Mathlib.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Mathlib.lean",
+            "checker_exempt": true
+          }
+        ]
+      },
+      {
+        "source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ClaudeRoot1NextDec3TailV2.lean",
+        "line": 8,
+        "text": "import of LandingV1). Proofs unchanged; import, opens and namespace renamed.",
+        "canonical_checker_reads_line": true,
+        "missing_modules": [
+          {
+            "module": "of",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/of.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/of.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "LandingV1).",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/LandingV1)..lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/LandingV1)/.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "Proofs",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/Proofs.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/Proofs.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "unchanged;",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/unchanged;.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/unchanged;.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "import,",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/import,.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/import,.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "opens",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/opens.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/opens.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "and",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/and.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/and.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "namespace",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/namespace.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/namespace.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "renamed.",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/renamed..lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/renamed/.lean",
+            "checker_exempt": false
+          }
+        ]
+      },
+      {
+        "source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailCanonicalHandoversDec4V2.lean",
+        "line": 8,
+        "text": "import this V2 file instead of the V1 draft, never both.",
+        "canonical_checker_reads_line": true,
+        "missing_modules": [
+          {
+            "module": "this",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/this.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/this.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "V2",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/V2.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/V2.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "file",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/file.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/file.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "instead",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/instead.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/instead.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "of",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/of.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/of.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "the",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/the.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/the.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "V1",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/V1.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/V1.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "draft,",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/draft,.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/draft,.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "never",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/never.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/never.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "both.",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/both..lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/both/.lean",
+            "checker_exempt": false
+          }
+        ]
+      },
+      {
+        "source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailCanonicalHandoversDec4V3.lean",
+        "line": 7,
+        "text": "import and aborted before compiling (ZCODE_ROOT_CHECK_CANON_V2_w1.json).",
+        "canonical_checker_reads_line": true,
+        "missing_modules": [
+          {
+            "module": "and",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/and.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/and.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "aborted",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/aborted.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/aborted.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "before",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/before.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/before.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "compiling",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/compiling.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/compiling.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "(ZCODE_ROOT_CHECK_CANON_V2_w1.json).",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/(ZCODE_ROOT_CHECK_CANON_V2_w1.json)..lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/(ZCODE_ROOT_CHECK_CANON_V2_w1/json)/.lean",
+            "checker_exempt": false
+          }
+        ]
+      },
+      {
+        "source": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/ZCodeTailCanonicalHandoversDec4V3.lean",
+        "line": 11,
+        "text": "import the V2 file instead of the V1 draft, never both.",
+        "canonical_checker_reads_line": true,
+        "missing_modules": [
+          {
+            "module": "the",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/the.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/the.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "V2",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/V2.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/V2.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "file",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/file.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/file.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "instead",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/instead.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/instead.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "of",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/of.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/of.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "the",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/the.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/the.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "V1",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/V1.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/V1.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "draft,",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/draft,.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/draft,.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "never",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/never.lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/never.lean",
+            "checker_exempt": false
+          },
+          {
+            "module": "both.",
+            "report_candidate": "/Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02/both..lean",
+            "fresh_candidate": "/Users/trentpalelei/Desktop/Math Ex/LonelyRunnerFresh/both/.lean",
+            "checker_exempt": false
+          }
+        ]
+      }
+    ]
+  },
+  "stderr": ""
+}

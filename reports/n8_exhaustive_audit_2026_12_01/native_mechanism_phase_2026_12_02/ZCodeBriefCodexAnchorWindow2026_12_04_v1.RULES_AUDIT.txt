@@ -1,0 +1,6 @@
+RULES AUDIT
+First line present: yes (not required for a brief)
+Breaches:
+- Rule 18 | "the paid theorem proves six inequalities that your target 2 does not carry" | uses a verdict word ("proves", a form of "proved") with no [P] or [L] grade
+
+Existence step named: n/a (no existence claim)

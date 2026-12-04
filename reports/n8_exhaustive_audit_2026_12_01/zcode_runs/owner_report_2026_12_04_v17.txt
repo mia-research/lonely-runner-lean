@@ -1,0 +1,47 @@
+Rules: 1, 2, 6, 7, 8, 9, 13, 15, 16, 17, 18, 19, 20, 21, 22.
+
+**Since the reset**
+- [L] Codex's comparable-tail theorems are credited at exact scope and integrated as Common45 (commit `a7370540`, on your instruction to commit as we go): kernel exit 0, 3 axiom prints within the three standard axioms; review APPROVE-WITH-NOTES, and I confirmed all three notes against the quoted lines. Target 2 leaves out six inequalities that the paid theorem states, the bounds 11/8, 13/8 and 15/8 on the three handover instants. Codex is writing the version that carries them.
+- Correction to my last reply. I cited the unused guards at lines 48 to 51 of the V4 file. Those are V2's lines. In V4 they are at 53 to 56 and 89 to 92.
+- Claude's note is now read in full. [L] I checked that six of the lemmas it cites sit at the lines it gives (search below); I did not check its other citations. It reports three negative findings: no AP or grid reference for a comparable tuple, every framework lemma about landing takes the lonely instant as a hypothesis, and the comparable conditions enter nothing paid. [OWED] I have not confirmed them. They are absences, and confirming an absence takes a search of the full record. The record search running now covers part of that.
+
+**A question about what the tail item asks.** It follows from statements I verified today, and it decides what "resolved" means for the item you asked me to concentrate on.
+```
+$ grep -n "theorem isMove_self_iff\|theorem fixed_is_first_isolation\|theorem cascadeFixes_iff_isolation\|theorem exists_fixed_of_lonely\|def Isolation\|def InWindow01\|def CascadeLandsBelow17" LonelyRunnerFresh/Fresh/Cascade.lean LonelyRunnerFresh/Fresh/Framework.lean LonelyRunnerFresh/Fresh/FilterSkeleton.lean
+Framework.lean:62:def Isolation (v : Fin 8 → ℝ) (k : Fin 8) : Prop :=
+Cascade.lean:225:theorem isMove_self_iff {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d) {t : ℝ} :
+Cascade.lean:346:theorem exists_fixed_of_lonely {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d) {t₀ s : ℝ} (ht₀ : 0 < t₀)
+Cascade.lean:415:theorem fixed_is_first_isolation {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d) {m : ℝ} (hm : m ∈ ds)
+Cascade.lean:430:theorem cascadeFixes_iff_isolation {v : Fin 8 → ℝ} (hv : IsArrangement v) {k : Fin 8} {m : ℝ}
+FilterSkeleton.lean:145:def InWindow01 (m T : ℝ) : Prop :=
+FilterSkeleton.lean:193:def CascadeLandsBelow17 (ds : Finset ℝ) (m : ℝ) : Prop :=
+$ grep -n "def TailBelow17\|theorem lonelyRunnerEight_of_band_tail6" LonelyRunnerFresh/Fresh/FilterAssembly.lean LonelyRunnerFresh/Fresh/BandAssembly6.lean
+BandAssembly6.lean:41:theorem lonelyRunnerEight_of_band_tail6
+FilterAssembly.lean:1102:def TailBelow17 : Prop :=
+$ sed -n "1102,1105p" LonelyRunnerFresh/Fresh/FilterAssembly.lean
+def TailBelow17 : Prop :=
+  ∀ v : Fin 8 → ℝ, Fresh.IsArrangement v → ∀ (k : Fin 8) (m : ℝ), Fresh.IsDmin v k m →
+    (∃ d ∈ disparitySet v k, 49 * m < d) →
+      Fresh.FilterSkeleton.CascadeLandsBelow17 (disparitySet v k) m
+$ sed -n "41,42p" LonelyRunnerFresh/Fresh/BandAssembly6.lean
+theorem lonelyRunnerEight_of_band_tail6
+    (hBand : BandCertData6) (hTail : FilterAssembly.TailBelow17) : LonelyRunnerEight :=
+$ grep -n -i "time window" reports/n8_exhaustive_audit_2026_12_01/ACTUAL_REMAINING_WORK_v3.md
+23:The target is an individual isolation for every subject; no closed-form first-isolation formula, full setter word, fixed time window, uniform move budget or global cap is added as a condition of n=8.
+```
+- [L] `cascadeFixes_iff_isolation` (`Fresh/Cascade.lean:430`): a subject's isolation is equivalent to the cascade's fixing, with no condition on where.
+- [L] `fixed_is_first_isolation` (`:415`): the cascade's fix is the first lonely instant.
+- [L] `InWindow01` (`Fresh/FilterSkeleton.lean:145`): the scaled instant lies in [1,7] or in [9,15].
+- [L] `TailBelow17` (`Fresh/FilterAssembly.lean:1102`) is the tail premise of your canonical terminal theorem: a reading above 49·d_min makes the cascade land in those two windows.
+- [PROVISIONAL: covering] My reading of those four together, with the window bound as the covering step: the premise says that every disparity set with a reading above 49·d_min has a lonely instant in the first two windows. The comparable family has none there by definition. So for it, the premise says that the family is empty. That is stronger than an isolation. Your anchor says the conjecture needs only an isolation, and Actual Remaining Work v3 adds no fixed time window as a condition of n=8.
+- [OWED] Codex's reading of the historical snapshot, which I have not verified: the separated results give a lonely instant at arbitrary time, not a landing in the first two windows. If that is right, they do not supply this premise for separated inputs either.
+- [OWED] Whether a comparable arrangement with no clear point in the first two windows is known to exist. I have not established it. Before any study is proposed, the record is being searched for it (docs/n8, the handover, the retrospective, the saved landing data): a read-only packet is running. If the record shows none exists, the premise is true and "the family is empty" is the target. If it exhibits one, the premise is false as stated, and the tail has to be stated at isolation strength.
+
+**Decisions for you**
+1. **The tail.** Two things.
+   - If the record search does not settle it: allow one bounded study of the comparable family in exact rationals, outputs in the report tree, proof data untouched. [PROVISIONAL: covering] Its questions, whether such a tuple exists and where the cascade lands on it, rest on the window bound. I am not asking for it before the record search returns.
+   - Say which target you want: the canonical premise as it stands (so the family must be shown empty), or isolation at arbitrary time. The second would be a new terminal theorem in a new file, taking the tail premise at that strength.
+2. **Rule 21, the run sheet.** Unchanged from my last reply: strike it and I remove it and stop generating it.
+3. **The cap-49 gate.** Unchanged. Not run.
+
+**Running now:** the record search; the independent review of codex's tooling (evaluator, manifest builder, lint), which would replace my short-name runner's verdicts if it passes; and the review of the six-inequalities theorem. [L] That theorem, by codex, is kernel-clean (exit 0, standard axioms) and not credited yet. Codex's tooling round 2 reports every item delivered; not adopted until its review returns.

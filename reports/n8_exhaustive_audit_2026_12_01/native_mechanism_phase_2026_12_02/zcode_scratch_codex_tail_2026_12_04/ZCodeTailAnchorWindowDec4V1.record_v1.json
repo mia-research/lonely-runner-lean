@@ -1,0 +1,46 @@
+{
+  "rules": [
+    1,
+    6,
+    7,
+    8,
+    9,
+    13,
+    15,
+    16,
+    18,
+    22
+  ],
+  "grade": "[P]",
+  "status": "PARTIAL; delivered source; uncompiled; not accepted",
+  "source": "ZCodeTailAnchorWindowDec4V1.lean",
+  "sha256": "e5f2e63c3f75fba08ef41991ad881f7f79560e060ad629b9fefd9b36a176af20",
+  "namespace": "N8Review.ZCodeTailAnchorWindowDec4V1",
+  "common_import": "IntegratedNativeResultsV45",
+  "theorem": {
+    "name": "canonical_anchor_three_handovers",
+    "takes": "Exactly V4 target 2 premises: g : Fin 7 → ℝ; pin; ordered; noBand; all seven residual numerical guards; n : ℕ; canonical entry T n = 9/8. Numerical guards are retained and unused.",
+    "returns": "Every V4 target 2 clause, extended with 9/8 < T(n+1), T(n+1) < 11/8, T(n+1) < T(n+2), T(n+2) < 13/8, T(n+2) < T(n+3), T(n+3) < 15/8. Same reader membership, activity, non-anchor/distinct facts, opening identities, actual edges, anchor clearance, returned-second implication and exact third-setter split.",
+    "paid_reuse": [
+      "N8Review.ZCodeTailKAnchorAfterDec4V3.saved_noBand_supplies_second_clear_exclusion",
+      "N8Review.ZCodeTailKAnchorAfterDec4V3.second_window_forced_three_handovers",
+      "Fresh.Cascade.isMove_unique",
+      "Fresh.Cascade.cascadeSeq_isMove"
+    ],
+    "derived_inputs": "pin/order gives every image member ≥1; paid noBand exclusion supplies NoSecondClear. No assumption of old-reader clearance at entry.",
+    "move_origin": "All three IsMove edges derived through paid ACTIVE-reader maximum-opening criterion; no IsMove input. cascadeSeq_isMove uses isMove_step for the actual step; uniqueness identifies the endpoints.",
+    "inequality_origin": "Six named conjuncts extracted from the exact paid conclusion and transported by canonical equalities; no inequality re-proved."
+  },
+  "verification": {
+    "compiler_run": false,
+    "checker_or_language_server_run": false,
+    "source_only": "Clause comparison against V4 passed after deleting exactly the six added inequalities. One theorem, one immediately following #print axioms, no helper. Only the actual import line begins with import. Printed axioms not evaluated."
+  },
+  "missing_mathematical_premises": [],
+  "complement": [
+    "Root serial compilation, printed-axiom inspection, acceptance and integration remain pending.",
+    "Canonical entry at 9/8 is conditional; no universal reachability, continuation beyond the three steps or eventual isolation is established.",
+    "Physical per-subject use still needs arrangement, subject, positive d_min, normalized-image equality and time rescaling."
+  ],
+  "excluded_support": "No fewer-runner, stationary-runner or literature result used as a proof step; no cap or window-floor argument added."
+}

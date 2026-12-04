@@ -1,0 +1,7 @@
+RULES AUDIT
+First line present: yes
+Breaches:
+- Rule 13 | "[L] `TailBelow17` (`Fresh/FilterAssembly.lean:1102`) is the tail premise of your canonical terminal theorem" | A claim about what exists in Lean with no search shown. The grep in the draft does not search for `TailBelow17` and does not cover `FilterAssembly.lean`.
+- Rule 13 | "Actual Remaining Work v3 adds no fixed time window as a condition of n=8." | A claim about what a `docs/n8` document does not contain, with no search shown.
+
+Existence step named: n/a (no existence claim)

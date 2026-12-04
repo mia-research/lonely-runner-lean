@@ -1,0 +1,5 @@
+Rules: 1, 6, 7, 8, 9, 13, 15, 16, 18, 22.
+
+[P] Delivered [module](ZCodeTailAnchorWindowDec4V1.lean) and [record JSON](ZCodeTailAnchorWindowDec4V1.record_v1.json). The single theorem retains every V4 target-2 clause, carries all six paid inequalities, and has its own `#print axioms`.
+
+Uncompiled as instructed. PARTIAL: entry reachability, later continuation and physical per-subject joins remain outside this result.

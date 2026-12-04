@@ -1,0 +1,20 @@
+Rules: 1, 6, 7, 8, 9, 13, 15, 16, 18, 22.
+BRIEF — codex — comparable tail: target 2 carrying the paid handover inequalities — 2026-12-04 v2
+(v1 was refused by rules-auditor under rule 18: a verdict word without a grade.)
+
+First read in full, before anything else: D/ZCodeWorkerContract2026_12_04_v2.txt and the three frame files it names. Paths are relative to /Users/trentpalelei/Desktop/Math Ex. D = reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02.
+PAID: D/IntegratedNativeResultsV45.lean.
+
+Background. Your module ZCodeTailCanonicalHandoversDec4V2, with header lines reworded by the root, is integrated as ZCodeTailCanonicalHandoversDec4V4. Its review is D/ZCodeReviewCanonicalHandoversV4_2026_12_04_v1.md, APPROVE-WITH-NOTES. Note F1 of that review: [L] the paid theorem states six inequalities that your target 2 does not carry. Search run by the root on 2026-12-04:
+```
+$ sed -n "314,316p" D/ZCodeTailKAnchorAfterDec4V3.lean
+      (9 : ℝ) / 8 < V1 ∧ V1 < (11 : ℝ) / 8 ∧
+      V1 < V2 ∧ V2 < (13 : ℝ) / 8 ∧
+      V2 < V3 ∧ V3 < (15 : ℝ) / 8 ∧
+```
+
+TASK: one new module, D/zcode_scratch_codex_tail_2026_12_04/ZCodeTailAnchorWindowDec4V1.lean, namespace N8Review.ZCodeTailAnchorWindowDec4V1, with one theorem: target 2 of ZCodeTailCanonicalHandoversDec4V4 with its conclusion extended by those six inequalities, written for the canonical sequence: 9/8 < T (n+1), T (n+1) < 11/8, T (n+1) < T (n+2), T (n+2) < 13/8, T (n+2) < T (n+3), T (n+3) < 15/8. Every other clause as in V4.
+The displacement step is the cascade's actual step, `step` and `isMove_step`; the searches are in your earlier brief D/ZCodeBriefCodexTailCanonicalHandovers2026_12_04_v3.txt, block (c).
+Rules as before. Reuse the paid theorem at its exact statement and do not prove handover algebra again. Each move is an explicit IsMove premise or derived through the paid criterion, and the header says which (contract rule 8). Every theorem and private helper ends with its own #print axioms line (contract rule 6). Contract rule 13 holds without exception. The three bounds are the paid theorem's own conclusions: carried, not proved. No cap and no window-floor argument is added.
+No line of the file may begin with the Lean import keyword except its import lines. The canonical checker reads every such line as an import.
+You do not compile (contract rule 3). Deliver with the module a short record JSON as before.

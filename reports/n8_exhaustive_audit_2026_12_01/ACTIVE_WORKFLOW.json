@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "active_chat",
-  "updated_at_utc": "2026-12-04T07:54:11.853594+00:00",
+  "updated_at_utc": "2026-12-04T08:03:10.082711+00:00",
   "objective": "Keep advancing the n=8 Actual Remaining Work list towards a Lean proof of n=8 through the owner cascade/framework, explaining forced individual displacement.",
   "controller": "zcode_root",
   "governing": [
@@ -2375,8 +2375,8 @@
         "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
         "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
       },
-      "next": "Collect codex tooling round 2 at its notification; review and adopt, or send back. Then the core of the comparable tail, on the owner's three decisions (cascade study in exact rationals; rule 21; cap-49 gate). Read Claude's displacement note in full and confirm or correct it against quoted lines.",
-      "state": "targets 1 and 2 credited; the core has no statement",
+      "next": "Collect the record search, the tooling review and the six-inequalities review at their notifications. Credit ZCodeTailAnchorWindowDec4V1 only on APPROVE with root confirmation, then integrate as Common46. Adopt the evaluator only on APPROVE. Put the tail-premise question and the cascade study to the owner; no study before the record search returns.",
+      "state": "targets 1 and 2 credited; the six inequalities kernel-clean under review; the core has no statement; a question about what the canonical tail premise asks is put to the owner",
       "step_2_displacement_question": {
         "worker": "claude",
         "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
@@ -2385,7 +2385,13 @@
       },
       "step_3_targets_1_2": {
         "state": "[L] credited at exact scope in IntegratedNativeResultsV45",
-        "owed": "a later version of target 2 carrying the six inequalities the paid theorem proves (9/8 < V1 < 11/8, V1 < V2 < 13/8, V2 < V3 < 15/8)"
+        "owed": "resolved at the kernel by ZCodeTailAnchorWindowDec4V1 (review running)"
+      },
+      "tail_premise_question_2026_12_04": {
+        "verified_statements": "[L] Cascade.lean:430 cascadeFixes_iff_isolation (isolation equals the cascade's fixing, no condition on where); :415 fixed_is_first_isolation (the fix is the first lonely instant); FilterSkeleton.lean:145 InWindow01 (the scaled instant lies in [1,7] or [9,15]); FilterAssembly.lean:1102 TailBelow17, consumed by BandAssembly6.lean:41 lonelyRunnerEight_of_band_tail6.",
+        "root_reading": "[PROVISIONAL: covering] TailBelow17 says every disparity set with a reading above 49 times d_min has a lonely instant in the first two windows. For the comparable family, which has none there by definition, it says the family is empty: stronger than an isolation. ACTUAL_REMAINING_WORK_v3.md line 23 adds no fixed time window as a condition of n=8.",
+        "owed": "[OWED] codex's reading that the separated results conclude a lonely instant at arbitrary time and not a landing in the first two windows, not verified by root. [OWED] whether a comparable arrangement with no clear point in the first two windows is known to exist: the record search is running.",
+        "owner_decision": "which target the tail item has: the canonical premise as it stands (the family must be shown empty), or isolation at arbitrary time (a new terminal theorem in a new file)."
       }
     },
     "owner_steering_2026_12_04_after_1318_aest": {
@@ -2420,11 +2426,13 @@
       "generation 3 (updater v3, tag common44_w01_fix): the misspelled key dropped, the wind-down block scoped. A corrective fragment built from generation 1 was refused by the generation check while the live record stood at generation 2."
     ],
     "publication_notes_2026_12_04_addendum": [
-      "generation 8 (tag common45_fix): the ledgers' compatibility field frontier.last_integrated_common_import set to IntegratedNativeResultsV45. In generation 7 the root merged the run record's frontier keys, which are named differently, so the old value V44 survived there; the consistency check refused generation 7."
+      "generation 9 (tag three_reviews): codex tooling round 2 and the six-inequalities module collected; three review or search packets running; the tail-premise question put to the owner."
     ],
     "commits_2026_12_04": [
       "aed2a367",
-      "7c6bcf52"
+      "7c6bcf52",
+      "d92b8f75",
+      "a7370540"
     ],
     "integration_v45": {
       "common_import": "IntegratedNativeResultsV45",

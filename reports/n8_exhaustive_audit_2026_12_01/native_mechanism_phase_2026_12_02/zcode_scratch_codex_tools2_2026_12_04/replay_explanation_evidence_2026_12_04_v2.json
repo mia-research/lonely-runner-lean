@@ -1,0 +1,882 @@
+{
+  "final_replay_input_hashes_still_unchanged": true,
+  "current_check_record_count": 262,
+  "independent_kind_classification_matched": 262,
+  "manifest_kind_counts": {
+    "module": 222,
+    "common_import": 40
+  },
+  "added_since_round1": [
+    "IntegratedNativeResultsV45",
+    "ZCodeTailCanonicalHandoversDec4V4"
+  ],
+  "existing_261_rows_identical_to_prior_snapshot": true,
+  "round1_to_v2_transitions": [
+    {
+      "module": "Band2529ExactSplitV1",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.Band2529ExactSplit.InNode",
+        "expected declaration has no print line: N8Review.Band2529ExactSplit.childK",
+        "expected declaration has no print line: N8Review.Band2529ExactSplit.childW"
+      ]
+    },
+    {
+      "module": "ClaudeRoot1Dec3HandoverV1",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ClaudeRoot1Dec3Handover.XClear",
+        "expected declaration has no print line: N8Review.ClaudeRoot1Dec3Handover.AReached",
+        "expected declaration has no print line: N8Review.ClaudeRoot1Dec3Handover.ReachesX",
+        "expected declaration has no print line: N8Review.ClaudeRoot1Dec3Handover.BoxE",
+        "expected declaration has no print line: N8Review.ClaudeRoot1Dec3Handover.BoxAX",
+        "expected declaration has no print line: N8Review.ClaudeRoot1Dec3Handover.BoxAGX"
+      ]
+    },
+    {
+      "module": "ClaudeRoot1Dec3ResidualStepV1",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ClaudeRoot1Dec3ResidualStep.BoxXY"
+      ]
+    },
+    {
+      "module": "ClaudeRoot1HistoryPruneDec3ComposeV2",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ClaudeRoot1HistoryPruneCompose.X4TailP",
+        "expected declaration has no print line: N8Review.ClaudeRoot1HistoryPruneCompose.V1ClearP",
+        "expected declaration has no print line: N8Review.ClaudeRoot1HistoryPruneCompose.V2TailOKP",
+        "expected declaration has no print line: N8Review.ClaudeRoot1HistoryPruneCompose.YTailOKP"
+      ]
+    },
+    {
+      "module": "ClaudeRoot1NextDec3AssemblyV3",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ClaudeRoot1NextAssemblyV2.VClear2",
+        "expected declaration has no print line: N8Review.ClaudeRoot1NextAssemblyV2.VClear1",
+        "expected declaration has no print line: N8Review.ClaudeRoot1NextAssemblyV2.UClear",
+        "expected declaration has no print line: N8Review.ClaudeRoot1NextAssemblyV2.YTailOK",
+        "expected declaration has no print line: N8Review.ClaudeRoot1NextAssemblyV2.YEntry"
+      ]
+    },
+    {
+      "module": "ClaudeRoot1NextDec3ReachabilityV2",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ClaudeRoot1NextReachability.VClear1R",
+        "expected declaration has no print line: N8Review.ClaudeRoot1NextReachability.VClear2R",
+        "expected declaration has no print line: N8Review.ClaudeRoot1NextReachability.YTailOKR"
+      ]
+    },
+    {
+      "module": "ClaudeRoot1NextDec3SelectorV1",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ClaudeRoot1NextSelector.X5Band",
+        "expected declaration has no print line: N8Review.ClaudeRoot1NextSelector.ZBand",
+        "expected declaration has no print line: N8Review.ClaudeRoot1NextSelector.WBand",
+        "expected declaration has no print line: N8Review.ClaudeRoot1NextSelector.rnShift"
+      ]
+    },
+    {
+      "module": "ClaudeRoot1RollingDec3ComposeV3",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ClaudeRoot1RollingCompose.YTailOKN"
+      ]
+    },
+    {
+      "module": "ClaudeRoot1RollingDec3V1LandingV1",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ClaudeRoot1RollingV1Landing.W3",
+        "expected declaration has no print line: N8Review.ClaudeRoot1RollingV1Landing.W4a",
+        "expected declaration has no print line: N8Review.ClaudeRoot1RollingV1Landing.W4b",
+        "expected declaration has no print line: N8Review.ClaudeRoot1RollingV1Landing.W5",
+        "expected declaration has no print line: N8Review.ClaudeRoot1RollingV1Landing.W6a",
+        "expected declaration has no print line: N8Review.ClaudeRoot1RollingV1Landing.W6b",
+        "expected declaration has no print line: N8Review.ClaudeRoot1RollingV1Landing.W6c",
+        "expected declaration has no print line: N8Review.ClaudeRoot1RollingV1Landing.W6d",
+        "expected declaration has no print line: N8Review.ClaudeRoot1RollingV1Landing.V1Clear"
+      ]
+    },
+    {
+      "module": "ClaudeRoot1RollingDec3V2PhaseV1",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ClaudeRoot1RollingV2Phase.B1",
+        "expected declaration has no print line: N8Review.ClaudeRoot1RollingV2Phase.B4",
+        "expected declaration has no print line: N8Review.ClaudeRoot1RollingV2Phase.B6"
+      ]
+    },
+    {
+      "module": "ClaudeRoot1RollingDec3V2SelectV2",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ClaudeRoot1RollingV2Select.V1Sel",
+        "expected declaration has no print line: N8Review.ClaudeRoot1RollingV2Select.X4Sel",
+        "expected declaration has no print line: N8Review.ClaudeRoot1RollingV2Select.X6Sel",
+        "expected declaration has no print line: N8Review.ClaudeRoot1RollingV2Select.V2TailOK"
+      ]
+    },
+    {
+      "module": "ClaudeRoot1UEntryDec4TerminalV2",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ClaudeRoot1UEntryTerminal.YTailOKFU"
+      ]
+    },
+    {
+      "module": "ClaudeRoot1UFreshDec4PhaseV1",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ClaudeRoot1UFresh.UFCtx"
+      ]
+    },
+    {
+      "module": "ClaudeRoot1X4FreshRollingDec3ComposeV2",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ClaudeRoot1X4FreshCompose.X4TailF",
+        "expected declaration has no print line: N8Review.ClaudeRoot1X4FreshCompose.V2TailOKF",
+        "expected declaration has no print line: N8Review.ClaudeRoot1X4FreshCompose.YTailOKF"
+      ]
+    },
+    {
+      "module": "ClaudeRoot1X4FreshRollingDec3PhaseV1",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ClaudeRoot1X4FreshPhase.F6b",
+        "expected declaration has no print line: N8Review.ClaudeRoot1X4FreshPhase.F6c",
+        "expected declaration has no print line: N8Review.ClaudeRoot1X4FreshPhase.V1fClear"
+      ]
+    },
+    {
+      "module": "ClaudeRoot1X4FreshRollingDec3PhaseV2",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ClaudeRoot1X4FreshPhase.F6b",
+        "expected declaration has no print line: N8Review.ClaudeRoot1X4FreshPhase.F6c",
+        "expected declaration has no print line: N8Review.ClaudeRoot1X4FreshPhase.V1fClear"
+      ]
+    },
+    {
+      "module": "ClaudeRoot1X4RollingDec3ComposeV1",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ClaudeRoot1X4Compose.V2TailOKX",
+        "expected declaration has no print line: N8Review.ClaudeRoot1X4Compose.YTailOKX"
+      ]
+    },
+    {
+      "module": "ClaudeRoot1X4RollingDec3PhaseV1",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ClaudeRoot1X4Phase.X1W",
+        "expected declaration has no print line: N8Review.ClaudeRoot1X4Phase.X5W",
+        "expected declaration has no print line: N8Review.ClaudeRoot1X4Phase.X6Wa",
+        "expected declaration has no print line: N8Review.ClaudeRoot1X4Phase.X6Wb",
+        "expected declaration has no print line: N8Review.ClaudeRoot1X4Phase.X4Clear"
+      ]
+    },
+    {
+      "module": "H1Caps234AxiomsV1",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "H1HullClearanceV4",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.H1Hull.Hull",
+        "expected declaration has no print line: N8Review.H1Hull.positiveLap",
+        "expected declaration has no print line: N8Review.H1Hull.negativeLap"
+      ]
+    },
+    {
+      "module": "IntegratedNativeResultsV10",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV11",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV12",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV13",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV14",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV15",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV16",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV17",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV18",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV19",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV21",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV22",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV23",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV24",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV25",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV26",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV27",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV28",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV29",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV30",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV31",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV32",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV33",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV34",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV35",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV36",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV37",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV38",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV39",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV40",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV41",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV42",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV43",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV44",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV7",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV8",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "IntegratedNativeResultsV9",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "common_import",
+      "failure_reasons": []
+    },
+    {
+      "module": "Parent2529CascadeV3",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.Parent2529CascadeV3.Parent",
+        "expected declaration has no print line: N8Review.Parent2529CascadeV3.readings"
+      ]
+    },
+    {
+      "module": "Parent2529TerminalV1",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.Parent2529Terminal.terminalLap"
+      ]
+    },
+    {
+      "module": "Root1ResidualJoinDec3V3",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.Root1ResidualJoinDec3V3.Parent1OpenBox",
+        "expected declaration has no print line: N8Review.Root1ResidualJoinDec3V3.StrictParent1Order",
+        "expected declaration has no print line: N8Review.Root1ResidualJoinDec3V3.Root1Cell0",
+        "expected declaration has no print line: N8Review.Root1ResidualJoinDec3V3.Root1Cell1",
+        "expected declaration has no print line: N8Review.Root1ResidualJoinDec3V3.Root1Cell2",
+        "expected declaration has no print line: N8Review.Root1ResidualJoinDec3V3.Root1Cell3",
+        "expected declaration has no print line: N8Review.Root1ResidualJoinDec3V3.Root1Cell4",
+        "expected declaration has no print line: N8Review.Root1ResidualJoinDec3V3.Root1Cell5",
+        "expected declaration has no print line: N8Review.Root1ResidualJoinDec3V3.Root1SavedCell"
+      ]
+    },
+    {
+      "module": "Root1UClosureDec4V4",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.Root1UClosureDec4V4.YTailNoU"
+      ]
+    },
+    {
+      "module": "Root2NativeSeedRouteDec4V16",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.Root2NativeSeedRouteDec4V16.Y5AtY",
+        "expected declaration has no print line: N8Review.Root2NativeSeedRouteDec4V16.WAtT"
+      ]
+    },
+    {
+      "module": "Root2NativeSeedRouteDec4V2",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.Root2NativeSeedRouteDec4V2.Root2Domain"
+      ]
+    },
+    {
+      "module": "Root2NativeSeedRouteDec4V22",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.Root2NativeSeedRouteDec4V22.A3AtA"
+      ]
+    },
+    {
+      "module": "Root2NativeSeedRouteDec4V8",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.Root2NativeSeedRouteDec4V8.X5AtX",
+        "expected declaration has no print line: N8Review.Root2NativeSeedRouteDec4V8.ZAtX"
+      ]
+    },
+    {
+      "module": "Root2ResidualJoinDec4V2",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.Root2ResidualJoinDec4V2.Parent2OpenBox",
+        "expected declaration has no print line: N8Review.Root2ResidualJoinDec4V2.StrictParent2Order",
+        "expected declaration has no print line: N8Review.Root2ResidualJoinDec4V2.Root2Cell0",
+        "expected declaration has no print line: N8Review.Root2ResidualJoinDec4V2.Root2Cell1",
+        "expected declaration has no print line: N8Review.Root2ResidualJoinDec4V2.Root2Cell2",
+        "expected declaration has no print line: N8Review.Root2ResidualJoinDec4V2.Root2Cell3",
+        "expected declaration has no print line: N8Review.Root2ResidualJoinDec4V2.Root2Cell4",
+        "expected declaration has no print line: N8Review.Root2ResidualJoinDec4V2.Root2Cell5",
+        "expected declaration has no print line: N8Review.Root2ResidualJoinDec4V2.Root2Cell6",
+        "expected declaration has no print line: N8Review.Root2ResidualJoinDec4V2.Root2SavedCell"
+      ]
+    },
+    {
+      "module": "Root50BPhaseWindowsDec4V12",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "module",
+      "failure_reasons": []
+    },
+    {
+      "module": "Root50BSelectorDec4V6",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.Root50BSelectorDec4V6.Root50Domain"
+      ]
+    },
+    {
+      "module": "Root50XActualSelectorDec4V11",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "module",
+      "failure_reasons": []
+    },
+    {
+      "module": "SlowCore2529ExtensionV3",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.SlowCore2529Extension.Extended",
+        "expected declaration has no print line: N8Review.SlowCore2529Extension.Parent48",
+        "expected declaration has no print line: N8Review.SlowCore2529Extension.reference"
+      ]
+    },
+    {
+      "module": "TailFSelectedFreshFAfterCAdapterDec4V3",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.TailFSelectedFreshFAfterCAdapterDec4V3.FSelectedDerivedGuards",
+        "expected declaration has no print line: N8Review.TailFSelectedFreshFAfterCAdapterDec4V3.FreshFAfterCOutcome"
+      ]
+    },
+    {
+      "module": "TailFreshClearAtESelectorDec3V4",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.TailFreshClearAtESelectorDec3V4.OutsiderAt"
+      ]
+    },
+    {
+      "module": "TailFreshOutsiderYActiveMNAdapterDec4V6",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "module",
+      "failure_reasons": []
+    },
+    {
+      "module": "TailFreshOutsiderYClearMActiveNRawJoinDec4V4",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "module",
+      "failure_reasons": []
+    },
+    {
+      "module": "TailKCSelectedRawPrefixJoinDec4V6",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "module",
+      "failure_reasons": []
+    },
+    {
+      "module": "ZCodeTailKAnchorAfterDec4V3",
+      "round1": "FAIL",
+      "v2": "PASS",
+      "kind": "module",
+      "failure_reasons": []
+    },
+    {
+      "module": "ZCodeTailKFSelectedGeneralDec4V1",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ZCodeTailKFSelectedGeneralDec4V1.GenuineOutsiderAt",
+        "expected declaration has no print line: N8Review.ZCodeTailKFSelectedGeneralDec4V1.LonelyOrOutsiderAt",
+        "expected declaration has no print line: N8Review.ZCodeTailKFSelectedGeneralDec4V1.FreshEntryFace",
+        "expected declaration has no print line: N8Review.ZCodeTailKFSelectedGeneralDec4V1.FSelectedGeneralOutcome"
+      ]
+    },
+    {
+      "module": "ZCodeTailKOneActiveBeyondW1Dec4V1",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ZCodeTailKOneActiveBeyondW1Dec4V1.GenuineOutsiderAtAny",
+        "expected declaration has no print line: N8Review.ZCodeTailKOneActiveBeyondW1Dec4V1.AnchorReturnAt",
+        "expected declaration has no print line: N8Review.ZCodeTailKOneActiveBeyondW1Dec4V1.FreshEntryFace",
+        "expected declaration has no print line: N8Review.ZCodeTailKOneActiveBeyondW1Dec4V1.BeyondW1ResolvedAt"
+      ]
+    },
+    {
+      "module": "ZCodeTailKOneActiveComposeDec4V1",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ZCodeTailKOneActiveComposeDec4V1.ActualMoveChain"
+      ]
+    },
+    {
+      "module": "ZCodeTailKOneActiveDec4CasesV2",
+      "round1": "PASS",
+      "v2": "FAIL",
+      "kind": "module",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.ZCodeTailKOneActiveDec4CasesV2.GenuineOutsiderAt",
+        "expected declaration has no print line: N8Review.ZCodeTailKOneActiveDec4CasesV2.FreshEntryFace",
+        "expected declaration has no print line: N8Review.ZCodeTailKOneActiveDec4CasesV2.FOnlyKOutcome",
+        "expected declaration has no print line: N8Review.ZCodeTailKOneActiveDec4CasesV2.COnlyKOutcome"
+      ]
+    }
+  ],
+  "special_sources": [
+    {
+      "module": "IntegratedNativeResultsV20",
+      "manifest": {
+        "kind": "common_import",
+        "declarations": [
+          {
+            "name": "N8Review.TailKFreshReaderRollingDec3V3.actual_fresh_return_speed_separation",
+            "private": false,
+            "source_module": "TailKFreshReaderRollingDec3V3",
+            "source_module_in_import_closure": true
+          },
+          {
+            "name": "N8Review.TailKFreshReaderRollingDec3V4.actual_history_fresh_returns_separate_from_x",
+            "private": false,
+            "source_module": "TailKFreshReaderRollingDec3V4",
+            "source_module_in_import_closure": false
+          },
+          {
+            "name": "N8Review.TailKFreshReaderRollingDec3V5.fresh_pair_actual_K_resolution",
+            "private": false,
+            "source_module": "TailKFreshReaderRollingDec3V5",
+            "source_module_in_import_closure": true
+          }
+        ],
+        "imports": [],
+        "source_census_notes": []
+      },
+      "verdict": "FAIL",
+      "failure_reasons": [
+        "nonzero exit code: 1",
+        "expected declaration has no print line: N8Review.TailKFreshReaderRollingDec3V4.actual_history_fresh_returns_separate_from_x"
+      ]
+    },
+    {
+      "module": "TailOutsiderDec3V3",
+      "manifest": {
+        "kind": "module",
+        "declarations": [
+          {
+            "name": "N8Review.TailOutsiderDec3V3.opening_gap",
+            "private": true,
+            "line": 16,
+            "form": "theorem"
+          },
+          {
+            "name": "N8Review.TailOutsiderDec3V3.clear_from_opening",
+            "private": true,
+            "line": 28,
+            "form": "theorem"
+          },
+          {
+            "name": "N8Review.TailOutsiderDec3V3.actual_step_at_no_first_clear",
+            "private": true,
+            "line": 39,
+            "form": "theorem"
+          },
+          {
+            "name": "N8Review.TailOutsiderDec3V3.active_at_G_forces_second_outsider",
+            "private": false,
+            "line": 61,
+            "form": "theorem"
+          }
+        ],
+        "source_census_notes": []
+      },
+      "verdict": "FAIL",
+      "failure_reasons": [
+        "source_sha256 mismatch: TailOutsiderDec3V3.lean"
+      ]
+    },
+    {
+      "module": "H1Caps234JoinV2",
+      "manifest": {
+        "kind": "module",
+        "declarations": [
+          {
+            "name": "N8Review.H1Caps234Join.StoredCapsRoot",
+            "private": false,
+            "line": 13,
+            "form": "structure"
+          },
+          {
+            "name": "N8Review.H1Caps234Join.caps234Rows",
+            "private": false,
+            "line": 24,
+            "form": "def"
+          },
+          {
+            "name": "N8Review.H1Caps234Join.RowBoxBounds",
+            "private": false,
+            "line": 261,
+            "form": "def"
+          },
+          {
+            "name": "N8Review.H1Caps234Join.InStoredClosedBox",
+            "private": false,
+            "line": 270,
+            "form": "def"
+          },
+          {
+            "name": "N8Review.H1Caps234Join.instDecidableRowBoxBounds",
+            "private": false,
+            "form": "instance",
+            "line": 279,
+            "name_derivation": "local dependent Decidable predicate; Lean 4.29.1 DeclNameGen"
+          },
+          {
+            "name": "N8Review.H1Caps234Join.caps234Rows_count",
+            "private": false,
+            "line": 283,
+            "form": "theorem"
+          },
+          {
+            "name": "N8Review.H1Caps234Join.caps234Rows_leafIds_nodup",
+            "private": false,
+            "line": 286,
+            "form": "theorem"
+          },
+          {
+            "name": "N8Review.H1Caps234Join.caps234Rows_withinHullBounds",
+            "private": false,
+            "line": 289,
+            "form": "theorem"
+          },
+          {
+            "name": "N8Review.H1Caps234Join.closed_interval_inside_hull",
+            "private": false,
+            "line": 292,
+            "form": "lemma"
+          },
+          {
+            "name": "N8Review.H1Caps234Join.storedBox_subset_Hull",
+            "private": false,
+            "line": 303,
+            "form": "theorem"
+          },
+          {
+            "name": "N8Review.H1Caps234Join.stored_caps234_box_physical_adapter",
+            "private": false,
+            "line": 333,
+            "form": "theorem"
+          }
+        ],
+        "source_census_notes": []
+      },
+      "verdict": "FAIL",
+      "failure_reasons": [
+        "expected declaration has no print line: N8Review.H1Caps234Join.StoredCapsRoot",
+        "expected declaration has no print line: N8Review.H1Caps234Join.caps234Rows",
+        "expected declaration has no print line: N8Review.H1Caps234Join.RowBoxBounds",
+        "expected declaration has no print line: N8Review.H1Caps234Join.InStoredClosedBox",
+        "expected declaration has no print line: N8Review.H1Caps234Join.instDecidableRowBoxBounds",
+        "expected declaration has no print line: N8Review.H1Caps234Join.closed_interval_inside_hull"
+      ]
+    }
+  ]
+}

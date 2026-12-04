@@ -1,0 +1,19 @@
+Rules: 1, 6, 7, 8, 9, 13, 15, 16, 18, 22.
+BRIEF — independent review — ZCodeTailAnchorWindowDec4V1.lean, correctness and framework frame — 2026-12-04 v1
+
+You are a fresh-context reviewer. Review only: no repair, no existing file modified, no lean, lake, checker script or language server. You read, you search, and you write one file: your review.
+
+Read first, in full: D/ZCodeWorkerContract2026_12_04_v2.txt and the three frame files it names. Paths are relative to /Users/trentpalelei/Desktop/Math Ex. D = reports/n8_exhaustive_audit_2026_12_01/native_mechanism_phase_2026_12_02.
+Subject: D/ZCodeTailAnchorWindowDec4V1.lean, with its check record D/ZCodeTailAnchorWindowDec4V1.check_v1.json and its log of the same stem.
+Where it came from: codex, under D/ZCodeBriefCodexAnchorWindow2026_12_04_v2.txt. It is target 2 of D/ZCodeTailCanonicalHandoversDec4V4.lean, whose review is D/ZCodeReviewCanonicalHandoversV4_2026_12_04_v1.md, with six inequalities added from the paid `second_window_forced_three_handovers` in D/ZCodeTailKAnchorAfterDec4V3.lean.
+
+Answer each, quoting file and line.
+ 1. Is every clause of the V4 target 2 present? Is each of the six inequalities exactly the paid theorem's, with V1, V2, V3 replaced by T (n+1), T (n+2), T (n+3) and 9/8 by T n? Is anything stronger claimed?
+ 2. Is each move an explicit IsMove premise kept as supplied, or derived through the paid criterion over ACTIVE readers only (contract rule 8)? Is any move selected from an opening identity?
+ 3. Is each use of `isMove_unique` and `cascadeSeq_isMove` at the lemma's exact hypotheses?
+ 4. Are the seven comparable guards unused by the proof, and is that disclosed in the header?
+ 5. Banned shapes (contract rules 7, 9 and 13): show your searches and what they returned.
+ 6. Declarations against print lines, and the axioms printed.
+
+The first line of your review is exactly one of: APPROVE-EXACT-SCOPE, APPROVE-WITH-NOTES, REJECT. Then a findings table: id, file:line, severity (BLOCK, MAJOR, MINOR), verbatim quote, why. Then the hashes you reviewed, from `shasum -a 256`.
+Write the review to D/ZCodeReviewAnchorWindowV1_2026_12_04_v1.md and nothing else. FINAL means delivered, not accepted.

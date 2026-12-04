@@ -1,0 +1,1574 @@
+[
+  {
+    "source": "Band2529ExactSplitV1.lean",
+    "expected": 9,
+    "actual": 9,
+    "matched": true
+  },
+  {
+    "source": "Band2529SplitDomainV1.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1Dec3HandoverV1.lean",
+    "expected": 52,
+    "actual": 52,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1Dec3ResidualStepV1.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1HistoryPruneDec3ComposeV2.lean",
+    "expected": 9,
+    "actual": 9,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1HistoryPruneDec3V2.lean",
+    "expected": 7,
+    "actual": 7,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1NextDec3AssemblyV3.lean",
+    "expected": 12,
+    "actual": 12,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1NextDec3LandingV2.lean",
+    "expected": 20,
+    "actual": 20,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1NextDec3ReachabilityV2.lean",
+    "expected": 11,
+    "actual": 11,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1NextDec3SelectorV1.lean",
+    "expected": 14,
+    "actual": 14,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1NextDec3TailV3.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1RollingDec3ComposeV3.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1RollingDec3V1LandingV1.lean",
+    "expected": 18,
+    "actual": 18,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1RollingDec3V2PhaseV1.lean",
+    "expected": 14,
+    "actual": 14,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1RollingDec3V2SelectV1.lean",
+    "expected": 9,
+    "actual": 9,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1RollingDec3V2SelectV2.lean",
+    "expected": 9,
+    "actual": 9,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1UEntryDec4TerminalV2.lean",
+    "expected": 9,
+    "actual": 9,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1UEntryDec4V1.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1UFreshDec4LandingV1.lean",
+    "expected": 14,
+    "actual": 14,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1UFreshDec4PhaseV1.lean",
+    "expected": 10,
+    "actual": 10,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1X4FreshRollingDec3ComposeV2.lean",
+    "expected": 8,
+    "actual": 8,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1X4FreshRollingDec3PhaseV1.lean",
+    "expected": 14,
+    "actual": 14,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1X4FreshRollingDec3PhaseV2.lean",
+    "expected": 14,
+    "actual": 14,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1X4RollingDec3ComposeV1.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1X4RollingDec3MoveV1.lean",
+    "expected": 7,
+    "actual": 7,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1X4RollingDec3PhaseV1.lean",
+    "expected": 14,
+    "actual": 14,
+    "matched": true
+  },
+  {
+    "source": "ClaudeRoot1YSlow1Dec4PhaseV1.lean",
+    "expected": 8,
+    "actual": 8,
+    "matched": true
+  },
+  {
+    "source": "ClaudeTailAfterXFastReturnDec4CoreV1.lean",
+    "expected": 20,
+    "actual": 20,
+    "matched": true
+  },
+  {
+    "source": "ClaudeTailAfterXFastReturnDec4JoinV1.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "ClaudeTailFreshFAfterCDec4CoreV1.lean",
+    "expected": 11,
+    "actual": 11,
+    "matched": true
+  },
+  {
+    "source": "ClaudeTailFreshFAfterCDec4JoinV1.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "ClaudeTailFreshYDec4CoreV1.lean",
+    "expected": 13,
+    "actual": 13,
+    "matched": true
+  },
+  {
+    "source": "ClaudeTailFreshYDec4CoreV2.lean",
+    "expected": 13,
+    "actual": 13,
+    "matched": true
+  },
+  {
+    "source": "ClaudeTailFreshYDec4JoinV2.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "ClaudeTailFreshYLowDec4CoreV1.lean",
+    "expected": 19,
+    "actual": 19,
+    "matched": true
+  },
+  {
+    "source": "ClaudeTailFreshYLowDec4CoreV2.lean",
+    "expected": 19,
+    "actual": 19,
+    "matched": true
+  },
+  {
+    "source": "ClaudeTailFreshYLowDec4JoinV2.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "ClaudeTailFreshYRecaptureDec4CoreV1.lean",
+    "expected": 19,
+    "actual": 19,
+    "matched": true
+  },
+  {
+    "source": "ClaudeTailFreshYRecaptureDec4CoreV2.lean",
+    "expected": 19,
+    "actual": 19,
+    "matched": true
+  },
+  {
+    "source": "ClaudeTailFreshYRecaptureDec4JoinV3.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "ClaudeTailKFReturnDec4CoreV1.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "ClaudeTailKFReturnDec4CoreV2.lean",
+    "expected": 11,
+    "actual": 11,
+    "matched": true
+  },
+  {
+    "source": "ClaudeTailKFReturnDec4JoinV2.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "ClaudeTailNativeRecaptureMapDec4CoreV1.lean",
+    "expected": 14,
+    "actual": 14,
+    "matched": true
+  },
+  {
+    "source": "ClaudeTailNativeRecaptureMapDec4JoinV1.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "ComparableTailApplicationV1.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "ComparableTailFirstMovesV1.lean",
+    "expected": 7,
+    "actual": 7,
+    "matched": true
+  },
+  {
+    "source": "H1Caps234AxiomsV1.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "H1Caps234JoinV1.lean",
+    "expected": 10,
+    "actual": 10,
+    "matched": true
+  },
+  {
+    "source": "H1Caps234JoinV2.lean",
+    "expected": 11,
+    "actual": 11,
+    "matched": true
+  },
+  {
+    "source": "H1HullClearanceV1.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "H1HullClearanceV2.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "H1HullClearanceV3.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "H1HullClearanceV4.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "H1PhysicalAdapterV1.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "H1PhysicalAdapterV2.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV1.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV10.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV11.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV12.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV13.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV14.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV15.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV16.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV17.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV18.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV19.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV2.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV20.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV21.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV22.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV23.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV24.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV25.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV26.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV27.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV28.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV29.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV3.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV30.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV31.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV32.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV33.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV34.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV35.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV36.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV37.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV38.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV39.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV4.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV40.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV41.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV42.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV43.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV44.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV45.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV6.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV7.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV8.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "IntegratedNativeResultsV9.lean",
+    "expected": 0,
+    "actual": 0,
+    "matched": true
+  },
+  {
+    "source": "Parent2529AHLandingV2.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "Parent2529BoundedClearV1.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "Parent2529BoundedClearV2.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "Parent2529CascadeBranchesV1.lean",
+    "expected": 14,
+    "actual": 14,
+    "matched": true
+  },
+  {
+    "source": "Parent2529CascadeChainsV1.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "Parent2529CascadeCompositionV1.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "Parent2529CascadeV2.lean",
+    "expected": 14,
+    "actual": 14,
+    "matched": true
+  },
+  {
+    "source": "Parent2529CascadeV3.lean",
+    "expected": 14,
+    "actual": 14,
+    "matched": true
+  },
+  {
+    "source": "Parent2529MovesV1.lean",
+    "expected": 9,
+    "actual": 9,
+    "matched": true
+  },
+  {
+    "source": "Parent2529PhasesV1.lean",
+    "expected": 7,
+    "actual": 7,
+    "matched": true
+  },
+  {
+    "source": "Parent2529StartV1.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "Parent2529TerminalV1.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "Root1Cell0RollingDec3V1.lean",
+    "expected": 8,
+    "actual": 8,
+    "matched": true
+  },
+  {
+    "source": "Root1Cell0RollingDec3V2.lean",
+    "expected": 8,
+    "actual": 8,
+    "matched": true
+  },
+  {
+    "source": "Root1EndpointSlowTransferV1.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "Root1EndpointSlowTransferV2.lean",
+    "expected": 10,
+    "actual": 10,
+    "matched": true
+  },
+  {
+    "source": "Root1EndpointSlowTransferV3.lean",
+    "expected": 14,
+    "actual": 14,
+    "matched": true
+  },
+  {
+    "source": "Root1EndpointSlowTransferV4.lean",
+    "expected": 14,
+    "actual": 14,
+    "matched": true
+  },
+  {
+    "source": "Root1LowG4RollingDec3V2.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "Root1LowG4RollingDec3V3.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "Root1NativeAnchorsDec4V2.lean",
+    "expected": 8,
+    "actual": 8,
+    "matched": true
+  },
+  {
+    "source": "Root1NativeAnchorsDec4V5.lean",
+    "expected": 8,
+    "actual": 8,
+    "matched": true
+  },
+  {
+    "source": "Root1NativeAnchorsResidualJoinDec4V1.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "Root1PhysicalConsumerDec4V1.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "Root1PhysicalTransportDec4V1.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "Root1ResidualJoinDec3ExtendedV1.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "Root1ResidualJoinDec3ExtendedV2.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "Root1ResidualJoinDec3V2.lean",
+    "expected": 17,
+    "actual": 17,
+    "matched": true
+  },
+  {
+    "source": "Root1ResidualJoinDec3V3.lean",
+    "expected": 17,
+    "actual": 17,
+    "matched": true
+  },
+  {
+    "source": "Root1Slow12RollingDec3V1.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "Root1UClosureDec4V2.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "Root1UClosureDec4V4.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "Root1USlowLandingRollingDec3V1.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "Root1USlowLandingRollingDec3V2.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "Root1USlowLandingRollingDec3V4.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "Root1USlowLandingRollingDec3V5.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "Root1USlowReturnRollingDec3V2.lean",
+    "expected": 8,
+    "actual": 8,
+    "matched": true
+  },
+  {
+    "source": "Root1USlowV2RollingDec4V12.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "Root1USlowV2RollingDec4V13.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "Root1USlowV2RollingDec4V2.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "Root1USlowV2RollingDec4V5.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "Root1USlowV2RollingDec4V6.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "Root1USlowV2RollingDec4V8.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "Root2NativeSeedRouteDec4V16.lean",
+    "expected": 13,
+    "actual": 13,
+    "matched": true
+  },
+  {
+    "source": "Root2NativeSeedRouteDec4V19.lean",
+    "expected": 11,
+    "actual": 11,
+    "matched": true
+  },
+  {
+    "source": "Root2NativeSeedRouteDec4V2.lean",
+    "expected": 7,
+    "actual": 7,
+    "matched": true
+  },
+  {
+    "source": "Root2NativeSeedRouteDec4V22.lean",
+    "expected": 11,
+    "actual": 11,
+    "matched": true
+  },
+  {
+    "source": "Root2NativeSeedRouteDec4V23.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "Root2NativeSeedRouteDec4V24.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "Root2NativeSeedRouteDec4V3.lean",
+    "expected": 12,
+    "actual": 12,
+    "matched": true
+  },
+  {
+    "source": "Root2NativeSeedRouteDec4V5.lean",
+    "expected": 12,
+    "actual": 12,
+    "matched": true
+  },
+  {
+    "source": "Root2NativeSeedRouteDec4V8.lean",
+    "expected": 12,
+    "actual": 12,
+    "matched": true
+  },
+  {
+    "source": "Root2NativeSeedRouteDec4V9.lean",
+    "expected": 13,
+    "actual": 13,
+    "matched": true
+  },
+  {
+    "source": "Root2PhysicalConsumerDec4V1.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "Root2PhysicalConsumerDec4V2.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "Root2ResidualJoinDec4V2.lean",
+    "expected": 14,
+    "actual": 14,
+    "matched": true
+  },
+  {
+    "source": "Root50BPhaseWindowsDec4V10.lean",
+    "expected": 17,
+    "actual": 17,
+    "matched": true
+  },
+  {
+    "source": "Root50BPhaseWindowsDec4V11.lean",
+    "expected": 17,
+    "actual": 17,
+    "matched": true
+  },
+  {
+    "source": "Root50BPhaseWindowsDec4V12.lean",
+    "expected": 17,
+    "actual": 17,
+    "matched": true
+  },
+  {
+    "source": "Root50BSelectorDec4V1.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "Root50BSelectorDec4V2.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "Root50BSelectorDec4V3.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "Root50BSelectorDec4V4.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "Root50BSelectorDec4V6.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "Root50XActualSelectorDec4V10.lean",
+    "expected": 18,
+    "actual": 18,
+    "matched": true
+  },
+  {
+    "source": "Root50XActualSelectorDec4V11.lean",
+    "expected": 18,
+    "actual": 18,
+    "matched": true
+  },
+  {
+    "source": "Root50XActualSelectorDec4V9.lean",
+    "expected": 17,
+    "actual": 17,
+    "matched": true
+  },
+  {
+    "source": "SlowCore2529ExtensionV2.lean",
+    "expected": 10,
+    "actual": 10,
+    "matched": true
+  },
+  {
+    "source": "SlowCore2529ExtensionV3.lean",
+    "expected": 10,
+    "actual": 10,
+    "matched": true
+  },
+  {
+    "source": "TailFSelectedFreshFAfterCAdapterDec4V2.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailFSelectedFreshFAfterCAdapterDec4V3.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailFSelectedPremiseDischargeDec4V3.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailFSelectedPremiseDischargeDec4V4.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailFSelectedPremiseDischargeDec4V5.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailFSelectedRecaptureAdapterDec4V2.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailFSelectedRecaptureAdapterDec4V3.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailFreshAtEGapRatioDec3V1.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "TailFreshAtEGapRatioDec3V3.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailFreshClearAtESelectorDec3V3.lean",
+    "expected": 7,
+    "actual": 7,
+    "matched": true
+  },
+  {
+    "source": "TailFreshClearAtESelectorDec3V4.lean",
+    "expected": 7,
+    "actual": 7,
+    "matched": true
+  },
+  {
+    "source": "TailFreshClearEntryDec3V2.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "TailFreshClearJoinDec3V3.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "TailFreshClearJoinDec3V4.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "TailFreshOutsiderRollingDec3EntryV4.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "TailFreshOutsiderRollingDec3V3.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "TailFreshOutsiderRollingDec3V4.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "TailFreshOutsiderYActiveMNAdapterDec4V5.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailFreshOutsiderYActiveMNAdapterDec4V6.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailFreshOutsiderYActiveMNDec4V4.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "TailFreshOutsiderYActiveMNDec4V5.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "TailFreshOutsiderYActiveMNDec4V6.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "TailFreshOutsiderYActiveMNRawJoinDec4V6.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "TailFreshOutsiderYActiveMNRawJoinDec4V7.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "TailFreshOutsiderYClearMActiveNDec4V3.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "TailFreshOutsiderYClearMActiveNDec4V4.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "TailFreshOutsiderYClearMActiveNRawJoinDec4V4.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailFreshSlowReturnContinuationV1.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "TailFreshSlowReturnContinuationV2.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "TailFreshSlowReturnContinuationV3.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "TailFreshSlowReturnContinuationV4.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "TailFreshSlowReturnContinuationV5.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "TailFreshSlowReturnContinuationV6.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "TailFreshSlowReturnContinuationV7.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "TailFreshSlowReturnResolutionV10.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "TailFreshSlowReturnResolutionV11.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "TailFreshSlowReturnResolutionV12.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "TailFreshSlowReturnResolutionV7.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "TailFreshSlowReturnResolutionV9.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "TailKCSelectedDec4V10.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "TailKCSelectedDec4V3.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailKCSelectedDec4V4.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailKCSelectedDec4V5.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailKCSelectedDec4V6.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailKCSelectedDec4V7.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailKCSelectedDec4V8.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "TailKCSelectedDec4V9.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "TailKCSelectedRawPrefixJoinDec4V5.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "TailKCSelectedRawPrefixJoinDec4V6.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "TailKFSelectedClearLDec4V2.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailKFSelectedClearLDec4V3.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailKFSelectedClearLDec4V4.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailKFSelectedClearLDec4V6.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "TailKFreshReaderRollingDec3JoinV4.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "TailKFreshReaderRollingDec3JoinV5.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "TailKFreshReaderRollingDec3JoinV6.lean",
+    "expected": 1,
+    "actual": 1,
+    "matched": true
+  },
+  {
+    "source": "TailKFreshReaderRollingDec3V3.lean",
+    "expected": 5,
+    "actual": 5,
+    "matched": true
+  },
+  {
+    "source": "TailKFreshReaderRollingDec3V4.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailKFreshReaderRollingDec3V5.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "TailKFreshReaderRollingDec3V7.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "TailKFreshReaderRollingDec3V8.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "TailNewReaderInteractionV1.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "TailNewReaderInteractionV2.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "TailNewReaderInteractionV3.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "TailOutsiderDec3EntryV5.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "TailOutsiderDec3EntryV6.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "TailOutsiderDec3V1.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "TailOutsiderDec3V2.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "TailOutsiderDec3V3.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "TailOutsiderDec3V4.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "TailPairReturnResolutionV1.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "TailPairReturnResolutionV2.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "TailPairReturnResolutionV3.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "TailPairReturnResolutionV4.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "TailReturningBRollingDec3EntryCoreV1.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailReturningBRollingDec3EntryV2.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "TailReturningBRollingDec3EntryV4.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "TailReturningBRollingDec3EntryV5.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  },
+  {
+    "source": "TailReturningBRollingDec3V2.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "TailReturningBRollingDec3V3.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "TailReturningBRollingDec3V4.lean",
+    "expected": 4,
+    "actual": 4,
+    "matched": true
+  },
+  {
+    "source": "TailThirdHandoverV1.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "TailThirdHandoverV2.lean",
+    "expected": 6,
+    "actual": 6,
+    "matched": true
+  },
+  {
+    "source": "ZCodeTailCanonicalHandoversDec4V4.lean",
+    "expected": 3,
+    "actual": 3,
+    "matched": true
+  },
+  {
+    "source": "ZCodeTailKAnchorAfterDec4V1.lean",
+    "expected": 18,
+    "actual": 18,
+    "matched": true
+  },
+  {
+    "source": "ZCodeTailKAnchorAfterDec4V3.lean",
+    "expected": 18,
+    "actual": 18,
+    "matched": true
+  },
+  {
+    "source": "ZCodeTailKFSelectedGeneralDec4V1.lean",
+    "expected": 9,
+    "actual": 9,
+    "matched": true
+  },
+  {
+    "source": "ZCodeTailKOneActiveBeyondW1Dec4V1.lean",
+    "expected": 12,
+    "actual": 12,
+    "matched": true
+  },
+  {
+    "source": "ZCodeTailKOneActiveComposeDec4V1.lean",
+    "expected": 12,
+    "actual": 12,
+    "matched": true
+  },
+  {
+    "source": "ZCodeTailKOneActiveDec4CasesV2.lean",
+    "expected": 10,
+    "actual": 10,
+    "matched": true
+  },
+  {
+    "source": "ZCodeTailKOneActiveDec4CoreV1.lean",
+    "expected": 13,
+    "actual": 13,
+    "matched": true
+  },
+  {
+    "source": "ZCodeTailKOneActiveDec4CoreV2.lean",
+    "expected": 14,
+    "actual": 14,
+    "matched": true
+  },
+  {
+    "source": "ZCodeTailKOneActiveDec4JoinV2.lean",
+    "expected": 2,
+    "actual": 2,
+    "matched": true
+  }
+]
