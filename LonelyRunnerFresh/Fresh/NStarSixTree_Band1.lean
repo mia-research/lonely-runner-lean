@@ -90,7 +90,6 @@ namespace Fresh.NStarSixTree_Band1Total
 
 open Fresh.NStarSixTreeAux
 
-/-- the band totality -/
 set_option maxHeartbeats 2000000 in
 theorem nst6band_1 (a b c d : ℝ) (h1 : 1 ≤ a) (hcd : c ≤ d) (hcl : c < 5 * b)
     (hres : ∀ x y z w : ℝ, 1 ≤ x → z ≤ w →
