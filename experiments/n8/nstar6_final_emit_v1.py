@@ -83,16 +83,20 @@ def emit(bands):
         N *= 2
     # balanced or-tree over parts (padding: False)
     def gen(l, r, prefix):
+        # returns (is_name, text): leaves are APPLIED terms; or-nodes are NAMES to apply
         if r - l == 1:
-            return f"({parts[l][0]})" if l < n else "False"
+            return (False, f"({parts[l][0]})" if l < n else "False")
         m = (l + r) // 2
-        ln = gen(l, m, prefix + "l")
-        rn = gen(m, r, prefix + "r")
+        lk, ln = gen(l, m, prefix + "l")
+        rk, rn = gen(m, r, prefix + "r")
+        lnt = ln if not lk else f"{ln} a s t"
+        rnt = rn if not rk else f"{rn} a s t"
         nm = f"trez_or_{prefix}"
         L.append(f"def {nm} (a s t : ℝ) : Prop :=")
-        L.append(f"  {ln} a s t ∨ {rn} a s t")
-        return nm
-    root = gen(0, N, "r")
+        L.append(f"  {lnt} ∨ {rnt}")
+        return (True, nm)
+    rk, root = gen(0, N, "r")
+    root = f"{root} a s t" if rk else root
     L.append("")
     L.append("/- the tree-uncovered cluster region predicate -/")
     L.append("def TreeResid (a s t : ℝ) : Prop :=")
@@ -173,7 +177,7 @@ def emit(bands):
     L.append("theorem hct_of_bands (hfi : ∀ a b c d : ℝ, 1 ≤ a → a ≤ b → b ≤ c → c ≤ d →")
     L.append("      5 * b ≤ c → c < 25 * b → d ≤ 5 * c → ClearInRange 6 ({1, a, b, c, d} : Finset ℝ))")
     L.append("    (hres : ∀ a b c d : ℝ, 1 ≤ a → c ≤ d → TreeResid a (b - a) (c - b) →")
-    L.append("      ClearInRange 6 (insert d ({1, a, b, c} : Finset ℝ)))")
+    L.append("      ClearInRange 6 (insert d ({1, a, b, c} : Finset ℝ))) :")
     L.append("    ∀ a b c d : ℝ, 1 ≤ a → a ≤ b → b ≤ c → c ≤ d → c ≤ 5 / 2 * b → d ≤ 5 * c →")
     L.append("      ClearInRange 6 ({1, a, b, c, d} : Finset ℝ) := by")
     L.append("  intro a b c d h1 hab hbc hcd hcm hslow")
@@ -187,7 +191,7 @@ def emit(bands):
     L.append("theorem hmid_of_bands (hfi : ∀ a b c d : ℝ, 1 ≤ a → a ≤ b → b ≤ c → c ≤ d →")
     L.append("      5 * b ≤ c → c < 25 * b → d ≤ 5 * c → ClearInRange 6 ({1, a, b, c, d} : Finset ℝ))")
     L.append("    (hres : ∀ a b c d : ℝ, 1 ≤ a → c ≤ d → TreeResid a (b - a) (c - b) →")
-    L.append("      ClearInRange 6 (insert d ({1, a, b, c} : Finset ℝ)))")
+    L.append("      ClearInRange 6 (insert d ({1, a, b, c} : Finset ℝ))) :")
     L.append("    ∀ a b c d : ℝ, 1 ≤ a → a ≤ b → b ≤ c → c ≤ d → d ≤ 5 * c → c ≤ 5 * b →")
     L.append("      ClearInRange 6 ({1, a, b, c, d} : Finset ℝ) := by")
     L.append("  intro a b c d h1 hab hbc hcd hslow hcl'")
