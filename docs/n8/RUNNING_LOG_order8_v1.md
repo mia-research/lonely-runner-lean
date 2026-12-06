@@ -24406,3 +24406,585 @@ Existence step named (rule 1): none made. Existence at the AP is the owner's fra
 ## E1022 (2026-12-02, ZCode session): the resister tranche COMPLETE via the two-level architecture — 1,103 chunks → 11 sub-Grands → top Grand2, all standard-three, TOTAL QUEUE WALL 12.1 MINUTES (the projection was 15-27 h) [L; commits to ae450446; DONE marker RSUBGRAND_DONE_v1]. (1) Sub-Grands compiled at ~102-131 s EACH, not the projected 2.5 h: the killed monolith's cost was its single 141,111-piece theorem statement + 1,103-way rcases in one elaboration context — the two-level split elaborates each 100-chunk sub-Grand cheaply against the COMPILED chunk oleans (gcovR_c mirrors consumed by exact up to delta; rcases 100-way into the landed wchunk_R{c}_total). The top Grand2: 726 s, three theorems (`bandWin2529R_tranche` → BandWindowType, `_noCarve` → NoCarve, `bandWin2529R_slot` in the h2529 shape), subcovAll = the 11 subcov_S disjoined. (2) **THE ARCHITECTURE RESULT: the two-level chunk→sub-Grand→top pattern is a 40×+ effective speedup over monolithic Grands and is now THE template.** The emitter's CHUNK_SIZE=128 / SUB_GRAND_CHUNKS=100 constants are the reuse knobs: the [41,43) d1 bulk (18,305 chunks → 183 sub-Grands, remainder folded into the last) projects at ~183 × ~2 min ≈ **6-7 h at CONC=2** — collapsing the earlier 10-12-day projection by two orders of magnitude. The [41,43) pass-B output feeds the same emitter. (3) The h2529 slot now has BOTH halves landed (main tranche Grand E997 + resister tranche Grand2); the wiring file (the Band1723Tranche pattern) is the last small piece. Three runner-bugs found-and-fixed en route (jobs-in-substitution invisibility, launch-count race, gcovR docstring parse) — zero gates affected. (4) Under E1021's v3 reconciliation this is consumer discharge (P3) — logged as support work; the architecture finding is the entry's real content
 ## E1023 (2026-12-02, ZCode session): h2529 WIRED (`0bc305c6`) — `Fresh/Band2529Tranche.lean`, both strata's covering-conditional disjunction composed [L; three footprints standard-three from one complete run]. Band2529Cover = BulkRowCover ∨ (main 153-gcov chain) ∨ (R subcovAll) — the union of the two Grand slot theorems' covering hypotheses; h2529_discharge(d) produce the slot's verbatim form (`BulkRowCover gs ∨ BandWindowType gs` — the wiring agent caught the brief's stale parenthetical: the slot's conclusion is NOT the BandCertData5T/BandSideWindowV form at this slot; both Grands were built to the actual shape). Minimal import surface (RGrand2's slot theorem wraps its chunk face names internally). Rule 7(b) covering note carried. Slot inventory after this wiring: h1723 ✓, hX24 ✓, h2529 ✓, h2941 ✓, h4149 ✓landed (recorded portion; its wiring dispatched — the [41,43) remainder will extend Band4149Cover or ride the slot's other disjuncts). **BandCertData6's band-side residue is now ONLY the [41,43) sub-band** (pass B streaming; d1 bulk emission via the two-level emitter ~6-7 h projected) plus its wiring extension
 ## E1024 (2026-12-02, ZCode session): h4149 WIRED (`557619e5`) — `Fresh/BandWin4149Tranche.lean`, the recorded-leaf tranche's 563-piece disjunction composed [L; three footprints standard-three from one complete run; 4.9 s user]. **ALL FIVE band slots are now wired**: h1723/hX24/h2529/h2941/h4149 each with their Cover predicate + discharge theorem verified against BandComp's slot forms — including a DIRECT slot-unification check (`h4149_discharged hcov` plugs verbatim into `bandCertData6S_of_tranches`, `bandCertData6_of_tranches`, and `lonelyRunnerEight_of_trancheSlots`). The band-side residue is exactly the [41,43) sub-band: pass B (streaming) → d1+refined emission (two-level emitter, ~6-7 h projected) → extend `Band4149Cover` as a multi-stratum union (the agent documented the extension shape). Then `BandCertData6S` is the assembly file. Note: the h4149 slot's conclusion proved to be `BandCertData5T gs ∨ BandSideWindowV gs` with the Grand already concluding it directly (no adapter disjunct) — the per-slot conclusion forms differ across slots and each wiring matched its own verbatim
+## E1025 (2026-12-05, ZCode lead session): owner correction accepted; rule 1 frame restored (existence is proved at the AP/grid); the lead's failure-framed integer-clearance target retired (briefs A/B v1). Read: RULES v5, ANCHOR v1, GOAL v3, ARW v4 and the log lines cited. Recorded tail cascades (1,262 traces; `lead_coordination_2026_12_05_zcode/apgrid_map_v1/`): all 726 handovers are an opening (8n+1)/v of the setter, the readers by ratio (E964/E965; `inWay_at_stop_iff`, `isMove_mem_openings` [L; statements read, not re-compiled]) [T 726/726]; AP readings set in E963's AP-chain order [T 173/173]; of 207 traces with two or more moves, 179 are a grid reading then a reading one unit short of its grid point (in the way at (a+1)/a exactly when x < 2a, x below 7a [P; 186/186]), 28 others in rows 7, 2, 19 (`map14_v1`; handovers written out in `map13_v3_handovers.txt`). Rule 22 on the 28: row 7 as the main kind in its second handover, different in its first; row 2's second setter already in the way at R = 1; row 19 the main kind's arc condition, starting after R = 1. Worker results read by the lead, not re-proved: B Lemmas 1, 4, 5, 6, 9 (E, F read, no artifact; both carry PROVISIONAL steps); A Theorem 3.3's phase intervals (a [PROVISIONAL: covering] step; a [PROVISIONAL: counting tool] step in its pair lemma); rule 8: A's cell lonely on 205 of 205 recorded members, the cascade landing inside in 1. The December study stopped at g4 at most 7 on its budget; integer shells 8 to 10 hold 3,097,425 tuples (dry run: 143,020 in 112 s). NOT UNDERSTOOD: why the relay ends in general (the bound on the landing; E974, E938 item 2); what marks off the 7-move record (1,4,5,6,7,26,136; nearest source: the second-core note, takeover item 46). Process: earlier replies and briefs went to no rules-auditor; v7 was sent while its audit ran (the lead's call); five audit passes reconciled (v7: ten block findings, its own 28-for-16 count corrected by `map12_v1`; v8b: five, and four on v8a; v8c: overlapping groups, (iii) missing; v8d: a wrong reading, truncated labels, the lemma's range, the rule-22 order; v8e and this entry: wording). Capstone compile run2 harness-invalid, stopped and labelled. Proposed, not started: the 7-move record's single-runner family, then the study continuation through g4 = 10.
+
+## E1026 (2026-12-05): owner asks to try to make the cascade run forever, to see why it cannot. Three exact break attempts; where a break could happen at all [P derivation below; T exact finite observations; scripts `experiments/n8/break_attempt_v1/`]
+
+Owner, chat, verbatim: *"We can't make the cascade keep going for ever... try it.  Maybe if we try and break the cascade we will see why we cannot"*. Rules v6.
+
+**0. What "forever" can mean.** (a) One arrangement whose cascade never stops. By `lonely_iff_run_ends` (`Iteration.lean:772`, [L]; axioms checked this entry: propext, Classical.choice, Quot.sound) that is the same as a counterexample. (b) A family of arrangements whose landings grow without bound. That contradicts nothing. It becomes (a) only at a limit arrangement.
+
+**1. Where a break must happen [P, derivation in this entry; it is the hypothesis pair of `DeformationN.lonely_along_path` read as a failure dichotomy; not in Lean as stated].** Take a continuous path of arrangements from the AP (lonely) to a hypothetical counterexample, and let s* be the infimum of the parameters where loneliness fails. Then one of two things happens at s*:
+- (A) Escape: p(s*) is not lonely. It is approached by lonely arrangements whose landings go to infinity. Reason: blocked on a compact window `[c, T]` is an open condition in the arrangement, because each blocker's inequality is strict, so blocked windows can be finitely covered. This is the failure of `hbound`.
+- (B) Collapse: p(s*) is lonely, but it has no lonely instant with positive margin. Otherwise `eventually_lonely_of_margin` ([L]; axioms checked: the standard three) makes loneliness hold on a neighbourhood. Call such an arrangement fully tight: every clear component is a single point. This is the failure of `hopen`.
+
+`lonelyAt_of_limit` ([L]; axioms checked: the standard three) is the reason a bounded push cannot break anything: a limit of arrangements whose landings stay in `[c, T]` is lonely in `[c, T]`.
+
+**2. Attempt A, pushing the longest chain to its limit [T exact; `approach_vertex_v1.py` / `.out`].** E319's 27-move chain, with supremum `26433/2209`, was approached along a segment from an interior point of its cell (found by exact perturbation, trial 5582) to the vertex V. At each of the 12 sampled values λ = 2^−k (k = 0..11) the landing is about 11.966, after all 27 moves [T 12/12 sampled points, not the whole segment]. At λ = 0 the cascade lands at `R = 2673/2209 = 9/ρ₇` after one move (7.1). Readings 6 and 7 are both at exactly 1 there (margin 0): the first link (7.1 → 6.1) has become a touch. At the touch instant the margin goes to 0 from below, roughly linearly in λ (−6.8e−7 at λ = 1, −3.3e−10 at λ = 1/2048; float print of exact values). C1 (the landing equals the first lonely instant computed from clear intervals without the move rule) agrees on all 13 points. The clear set of V on `R ∈ [1, 200]` has 31 single points (the touches, among them `2673/2209`, `225/47`, `297/47` and `9`) and 108 intervals. The first interval starts at exactly `26433/2209`, which is the limit of the chain's landings. So the push ends at a touch, and the touch is an isolation. V is not fully tight.
+
+**3. Where (B) could occur: fully tight integer sets [T exact; `tight_census_v1.py`, `_N20.out`, `_N24.out`].** Every 7-subset of `{1..N}` with gcd 1 was checked (integer readings, so the clear set lies in `[0,1]` and is mirror-symmetric about 1/2). For N = 24 that is 345,304 sets. No set has an empty clear set. Exactly 3 are fully tight: `(1,2,3,4,5,6,7)`, `(1,2,3,4,5,7,12)` and `(1,4,5,6,7,11,13)`. Each is clear only at `t = 1/8, 3/8` (and their mirrors), the grid instants `k/8` with k a unit of Z/8. Rule 10 on the three:
+- (i) Feature: no reading is ≡ 0 mod 8, and the residues include all four units 1, 3, 5, 7.
+- (ii) What forces the witness: at `t = k/8` (k odd) every reading ≢ 0 mod 8 is clear. A reading with `kd ≡ 1` sits at +1/8 and blocks the instants just before; one with `kd ≡ −1` blocks those just after. For k = 1 this needs residues 1 and 7; for k = 3 it needs 3 and 5 [P]. That the rest of `(0, 1/2]` is blocked is observed, not derived.
+- (iii) Same mechanism: the grid isolation of `isolation_iff_coprime`.
+
+**4. Attempt B, deforming the fully tight sets [T exact; `deform_tight_v1.py` / `.out`, `deform_tight_scaling_v1.py` / `.out`].** Each set got 3,056 exact deformations: one reading at a time and all seven at once, shifts of 10^−2 to 10^−6. C1 disagreed 0 times. Every landing is the nearest grid instant, R = 1, 3, 5 or 7, plus an offset. Only the largest offset per shift size was measured (1,000 random all-reading shifts per size, `deform_tight_scaling_v1.py`). For k = 2 to 9, that largest offset divided by 10^−k stays in 5.6–6.0 for the first two sets and 7.4–7.9 for the third. So the largest displacement found is proportional to the shift size, within those ranges [T, maxima only]. None of the deformations destroyed the isolation [T 3,056/3,056 per set].
+
+**Consequence (scope stated).** In these populations, the only arrangements where a collapse (B) is possible are the grid sets, which are isolated at the grid instants. In the deformations tested, the isolation was displaced, never destroyed, and the largest displacement found per shift size was proportional to it [T, finite exact observation]. A push toward escape (A) ends at a touch, and the touch is an isolation. This matches the owner's premise (existence at the grid; deformation displaces). It does not prove it. Owed:
+- (B) beyond integer sets ≤ 24: rational sets with larger entries, and irrational fully tight arrangements.
+- The linear displacement, beyond the scoped `ProgressionPairN.pair_law` (`|d_j − j·c| ≤ c/20`).
+- (A) for ρ₇ > 25. Escape within ρ₇ ≤ 25 is excluded only by E319/E320/E322, with their floating-point LP caveat.
+- Whether "fully tight ⇒ a grid set" holds in general. It holds for 3 of 3 here, which is an exact observation, not a theorem.
+
+## E1027 (2026-12-05): E1026 continued. Fully tight sets searched further: none new among integer sets up to 48; 52 sampled members of the AP's real touch-preserving family regain margin [T exact on the sets and members named; scripts `experiments/n8/break_attempt_v1/`]
+
+Owner, chat, verbatim: *"Yes, search further"*. Later, during the run: *"Comenserate and irrational are not a problem for the cascade they just provide a irrational locaiton"*. Rules v6.
+
+**0. Withdrawn at the owner's direction.** One step reduced irrational arrangements to integer ones by the orbit closure on the torus (`tight_plane_check_v1.py`). It is withdrawn. It is not a route, and its output is not used below. The integer census that follows is a finite enumeration only. Integers are not treated as special for the cascade. E1026's owed item "irrational fully tight arrangements" now reads "real arrangements", with no split by commensurability.
+
+**1. Integer census, shells 25 to 48 [T exact; `tight_census_v2.py`, `tight_census_v2_check_7_24.out`, `tight_census_v2_25_48.out`].** v2 has the same object and test as v1, with integer-only comparisons. Its check run to 24 reproduces v1: 345,304 sets and the same 3 fully tight sets. Shells 25 to 48 hold 72,926,196 sets with gcd 1. None of them has an empty clear set, and none is fully tight. Up to 48 that makes 73,271,500 sets in all. Exactly 3 are fully tight, the sets of E1026 item 3, and none has an entry above 13. Rule 10: no new exception.
+
+**2. Real search: keep the AP's touches, move everything else [T exact on sampled members; `touch_family_v1.py`, `touch_family_open_v1.py` / `.out`].** The AP's clear points are touches at R = 1, 3, 5 and 7 (readings 1 and 7, then 3 and 5). Keeping all four touches imposes ρ₇ = 7 and ρ₅/ρ₃ = 5/3. That leaves a 4-parameter real family in ρ₂, ρ₃, ρ₄ and ρ₆. Members were drawn as exact rational samples, and the touch equations hold exactly at each one.
+- On the window R ∈ [1, 64], with 400 members per shift size, the number with every clear component a single point was: 0 at shifts up to 1/10, 11 at 1/100, and 400 at both 1/1000 and 10⁻⁶.
+- Scanning beyond the window, every sampled member opened a clear component of positive length. At shift scale 1/100 that was 40 of 40, at R from 14.2 to 62.5, with R_open × max|shift| between 0.115 and 0.453. At scale 1/1000 it was 12 of 12, at R from 97.8 to 475.6, with the product between 0.091 and 0.241. These are float prints of exact values.
+
+Conjecture, not derived: the tightness seen inside the window lasts only until the drift (shift × R) builds up. It rests on these 52 members, whose R_open × max|shift| ranges from 0.091 to 0.453 without settling on a value. Each of the 52 has a lonely instant with positive margin, so by E1026 item 1 (`eventually_lonely_of_margin`) a collapse cannot occur at any of them [T 52/52]. The 400 members at shift 10⁻⁶, and the window-tight members of `touch_family_v1`, were checked on [1, 64] only.
+
+**Consequence (scope stated).** Up to 48, the integer sets with zero slack are the three grid sets, isolated at the grid instants. The 52 members of the AP's touch-preserving family scanned beyond the window (scales 1/100 and 1/1000) all have positive margin by R = 476.
+
+**Owed:**
+- Fully tight real arrangements outside the AP's touch family. This includes the touch families of the other two grid sets, which were not sampled.
+- A derivation of R_open from the drift, in place of the sampled range.
+- The items E1026 left open on displacement and on escape when ρ₇ > 25.
+
+## E1028 (2026-12-05): the opening located — links are exactly linear in the slowest runner's cycle; touches come in mirror pairs of opposite sign; the other two grid sets tested [P identities; T exact checks; scripts `experiments/n8/break_attempt_v1/`]
+
+Owner, chat, verbatim: *"Yes derive the opening and then test the other two"*; *"I was hoping we would discover something new if we understood why it never fails.  It occassionally takes a couple of slowest runner cycles but we can't construct an arrangement that makes it keep deferring the isolation"*. Rules v6.
+
+**1. Links and their continuation [P, algebra; `links_v1.py`].** S is a grid set: integer readings, so the zone pattern has period 8 in R. A link is an ordered pair of zones (y, j) → (z, l) in which z enters no later than y exits, and no third zone meets the closed overlap. Its margin is m = exit_y − entry_z ≥ 0. A touch is a link with m = 0, and S's clear points are its touches. For real readings ρ (runners at s + ρ·d_min, s > 0), continue the link to cycle K of the slowest runner as (y, j + s_y K) → (z, l + s_z K). Its overlap is then exactly
+
+  overlap_K = A + K·B, with A = (8j+1)/ρ_y − (8l−1)/ρ_z and B = 8(s_y/ρ_y − s_z/ρ_z).
+
+So the link first leaves a gap between y's exit and z's entry at K* = 0 if A < 0, at K* = ⌊A/(−B)⌋ + 1 if A ≥ 0 and B < 0, and never if A ≥ 0 and B ≥ 0. The slope B depends only on whether the two readings' ratios to their grid values, ρ/s, agree.
+
+**2. The opening, checked [T exact; `links_predict_v1.py` / `.out`].** Prediction: the first positive-length clear component begins at the exit of the earliest broken link and lies inside that link's gap. Test populations were the touch families, where every touch pair keeps ρ_y/s_y = ρ_z/s_z. For the AP: ρ₇ = 7 and ρ₅/5 = ρ₃/3. For A = (1,2,3,4,5,7,12): the reading 7 stays at 7 and ρ(5)/5 = ρ(3)/3. For B = (1,4,5,6,7,11,13): the reading 7 stays at 7 and ρ(5)/5 = ρ(11)/11 = ρ(13)/13. All other readings were free; members were exact rationals.
+- The prediction was exact for 240 of 240 members: 60 per set at shift 1/100 and 20 per set at shift 1/1000.
+- First openings: AP at R 6.24–74.1 and 46.2–531.6; A at 6.24–83.6 and 22.6–265.4; B at 2.83–28.4 and 18.8–116.2 (for the two shift sizes; float prints).
+- On these 240 members, the identity of item 1 locates the opening exactly; E1027's ratio R_open × shift is now explained on them by A/(−B). The prediction rests on the no-intrusion hypothesis (no third zone enters the broken link's gap). The hypothesis is not proved for the families, which are infinite [T 240/240].
+
+**3. Touches come in mirror pairs [P, algebra; T exact; `touch_pairs_v1.py` / `.out`].** Take a touch at x (x·s_y = 8j+1 and x·s_z = 8l−1). Continued to cycle K its overlap is (x + 8K)·μ, where μ = s_y/ρ_y − s_z/ρ_z. Its mirror, where z exits and y enters at 8 − x, has overlap −(8 − x + 8K)·μ. So when μ ≠ 0, in every cycle exactly one of the pair has negative overlap. It is open (a clear component) in that cycle provided no third zone meets the gap. That hypothesis holds in cycle 0 for every deformation tested below, and is not proved for later cycles or larger deformations. When μ = 0 both remain touches, and each touch is an isolation under the same hypothesis.
+
+Check: 500 general deformations per set at each of three sizes (10⁻², 10⁻³, 10⁻⁶), all readings moved, 4,500 in all. For each touch instant, the predicted open component, from the latest exit to the earliest entry, was a component of the exact clear set in 4,500 of 4,500. No deformation left every touch instant closed in cycle 0 (0 of 4,500).
+
+**4. Mirror links [T exact; `mirror_links_v1.py` / `.out`].** Each link (y, j) → (z, l) has a mirror (z, s_z − l) → (y, s_y − j), with z exiting at 8 − entry_z and the same margin. Its slope is −B. The sets have 18, 16 and 20 links in R ∈ [1, 9), and no mirror is missing. Each set's link graph connects all seven readings (3 of 3, `links_v1.py`).
+
+**Rule 10 (B's touches).**
+- (i) Two readings share each touch instant: at R = 3, readings 5 and 13 both enter; at R = 5 both leave. Both are ≡ 5 mod 8.
+- (ii) What forces the outcome: the instant is open exactly when the latest exit precedes the earliest entry. At R = 3 that means 11 exits before both 5 and 13 enter, which by item 3's identity is μ(11,5) < 0 and μ(11,13) < 0, i.e. ρ₁₁/11 above both ρ₅/5 and ρ₁₃/13. At R = 5 the reverse holds. When ρ₁₁/11 lies between the other two ratios, neither instant opens, and the cycle-0 isolation comes from the (1, 7) pair. That pair always opens one side, or stays a touch, by item 3 [P, algebra; same no-intrusion hypothesis]. The open-component predictions for B match the exact clear set in 1,500 of 1,500 deformations [T].
+- (iii) Same mechanism as item 3, applied per instant with the latest exit and earliest entry [P, algebra; T 1,500/1,500].
+
+**Instrument corrections in this entry.** `touch_pairs_v1.py` first grouped touches by the reading that leaves, and so failed on B in 1,056 of 1,500 deformations (338, 356 and 362 at the three sizes); it now groups by instant. `mirror_links_v1.py` first placed the mirror's exit at 8 − exit_y instead of 8 − entry_z. Both scripts as committed to the folder are the corrected versions, and every figure above comes from them.
+
+**Consequence (scope: the three grid sets and deformations small enough that their link structure persists).**
+- Deforming a grid set strengthens one link of each mirror pair and weakens the other, by the slope B per cycle. Every link holds in every cycle only if B = 0 on every linked pair. The link graph is connected, so that means ρ/s is constant on all seven readings: the deformation is a scaling of S [P, under the persistence hypothesis].
+- On the touch pairs this forces an isolation in cycle 0: either one of the pair opens (μ ≠ 0), or it stays a touch, which is itself an isolation (μ = 0) [P under the same hypothesis; T 4,500/4,500].
+- So, for deformations within the (owed) persistence domain, the isolation cannot be deferred past cycle 0 [P conditional on persistence; observed in 4,500 of 4,500 deformations up to size 10⁻², T]. The domain itself is not established.
+
+**Conjecture, not derived: why deferral in general lasts only a few cycles.** Holding a chain of links for K cycles needs |B| ≤ A/K on each of them, which means the ratios ρ/s agree across the chain to within A/(8K). As K grows, this pulls the arrangement towards a scaled integer set on the chain. Integer sets up to 48 all have a lonely instant (E1027). At the tight ones, item 3 opens a touch. Not established: what happens when the link structure changes because zones cross, which is where the record landings around 12 live (E319). No proposition here covers arrangements far from a grid set.
+
+**Owed:**
+- The domain of persistence: an explicit bound on deformations under which the links of each grid set survive.
+- A Lean statement of items 1 and 3 with that bound. Item 3 extends `ProgressionPairN.pair_law`, which is scoped to |d_j − j·c| ≤ c/20, to all touch pairs of the three grid sets.
+- The conjecture above.
+
+## E1029 (2026-12-05): the record chain in link form — its own handovers forbid any extension (78/78 exact certificates); in general they do not (sampled) [T exact; scripts `experiments/n8/break_attempt_v1/`]
+
+Owner, chat, verbatim: *"Yes, the record chain"*. Rules v6.
+
+**1. Links of the record chain at V [T exact; `record_links_v1.py` / `.out`].** E319's 27-move chain, with links as in E1028: each move's next setter is in the way at the previous setter's exit. In u = 1/ρ, each link is two homogeneous linear forms. At the vertex V, 6 of the 27 entry overlaps are touches: links 2 (6.1), 14 (3.2), 18 (7.6), 21 (5.6), 23 (2.3) and 26 (4.6). This agrees with E344's six exit-equals-entry equalities. The other 21 margins range from about 0.0172 (link 27, 7.11) to about 0.279 (link 7, 6.2); these are float prints of exact rationals held in the script.
+
+**2. No arrangement making these 27 handovers has a runner in the way at its landing [T exact; `record_farkas_v1.py` / `.out`].** The relaxation keeps only the chain's links and the ordering u₁ > … > u₇ > 0. It drops the max choice and the clearance of runners that did not set, so it is a necessary condition for the move sequence. An extension asks for some reading w to be in the way at the landing 89u₇ in lap k. Since u_w > u₇, this forces 0 ≤ k ≤ 11, so every w in 1..6 and k in 0..12 was tested (78 cases); w = 7 at k = 11 is the landing itself.
+- All 78 cases have an exact Gordan certificate: positive rational weights on 3 to 7 forms whose sum is identically zero, re-checked in Fractions.
+- 26 of the 78 certificates use at least one of V's touch links.
+- Commonest forms across the 78 certificates: the order u₃ > u₄ in 66, link 7's exit form (6.2) in 65, link 26 in 61 and link 27 in 52. All four appear together in 39. This is a count, not a rule: the remaining certificates use other links (link 12, link 18 or the order u₂ > u₃ among them).
+
+So the landing is clear for every arrangement whose cascade makes this sequence, not only near V [P, by the certificates; scope: this one move sequence].
+
+**3. Does every chain force its landing this way? No (sampled) [T exact per verdict; `chain_forces_landing_v2.py`, `_v2_named.out`, `_v2_int24long.out`, `_v2_random.out`, `chain_forces_classify_v1.py` / `.out`].** Same test, run on each set's own move sequence. v2 decides every verdict exactly or labels it:
+- The lap range comes from a bound B on ρ₇, certified exactly (a Gordan certificate for the relaxation together with u₇ < u₁/B).
+- FORCED means every extension in that range has an exact certificate.
+- NOT FORCED means at least one extension has an exact rational witness: a point satisfying every strict form of the relaxation plus the extension.
+- UNBOUNDED-OR-UNCERTIFIED means no bound on ρ₇ was certified. That outcome is decided by a float LP, is not counted, and is unresolved.
+- No verdict was UNDECIDED.
+
+v1 (`chain_forces_landing_v1.py`) took its NOT FORCED and UNBOUNDED verdicts from float LP status and its lap range from a float bound. It is superseded, and its tallies, reproduced by v2, are not cited.
+- Named sets: the two DoorFirstLap sets (28 and 23 moves) are FORCED. The 7-move record (1,4,5,6,7,26,136) is NOT FORCED, with exact witnesses for reading 4 (value 6) at lap 2 and reading 7 (value 136) at laps 33 and up.
+- 300 sampled integer 7-sets ≤ 24 with at least 6 moves (5,594 such sets in all; seed 1): 5 FORCED (one with 5 distinct setters, four with 6), 259 NOT FORCED, 36 UNBOUNDED-OR-UNCERTIFIED.
+- 300 random rational arrangements with readings in (1, 25) (seed 2): 0 FORCED, 92 NOT FORCED, 166 UNBOUNDED-OR-UNCERTIFIED, 42 with zero moves.
+
+Rule 10 on the NOT FORCED integer sets:
+- (i) Feature: in all 259 the landing has margin 0, a touch. In 250 of them, among the first 8 exact witnesses printed per set, at least one blocking reading never set or set only once in the chain.
+- (ii) What forces the actual clearance: unresolved. What is shown is that the links do not force it: each set has an exact witness of the relaxation in which a reading blocks the landing. In the actual arrangement that reading is clear, so whatever forces it lies outside the links: in the max choice, or in the clearance of readings at instants where they did not set. Which of these it is has not been determined [owed]. A touch at the landing does not by itself prevent forcing: both DoorFirstLap landings have margin 0 and are FORCED (`setter_counts_v1.out`).
+- (iii) Not settled. In the record and both DoorFirstLap chains every reading sets: reading 1 exactly once, every other reading at least twice (record (1,3,2,5,6,5,5); DoorFirstLap A (1,4,5,4,5,4,5); B (1,3,3,4,4,4,4) times for readings 1..7) [T 3/3, `setter_counts_v1.py` / `.out`]. But the 5 FORCED integer sets have 5 or 6 distinct setters, so this feature does not separate FORCED from NOT FORCED.
+
+For the 7-move record: the landing R = 5/2 is a touch (26 exits at 65/26 as 6 enters at 15/6), and reading 136 sets only once (move 1). For the random set, the classification was not run (owed).
+
+**Instrument note.** sympy's `lpmax`/`lpmin` gave wrong results here in two ways. First, `u[0] == 1` is Python structural equality, so the constraint list received the value False. Second, symbols declared nonnegative make `l >= 0` evaluate to True, so those bounds were silently dropped. Both are fixed or bypassed: the strict-slack values in `record_links_v1.out` use `sp.Eq`, and the certificates take their support from scipy HiGHS with weights solved exactly on that support. No reported figure depends on the faulty calls.
+
+**Consequence (scope stated).** The record chain cannot be extended for a reason internal to its handovers: its 27 links alone certify the clearance of its landing, through the 78 certificates. Its landing is clear for every arrangement that makes those handovers [P via 78 certificates]. This is not the general case. In 259 of 300 sampled long integer chains and 92 of 300 random arrangements, the links alone do not force the landing clear [T, exact witnesses]. What completes the clearance there is unresolved.
+
+**Owed:**
+- Classification of the random NOT FORCED sets.
+- What separates FORCED from NOT FORCED. Every reading setting is not necessary: 5 integer FORCED sets have 5 or 6 distinct setters. Whether it is sufficient (reading 1 at least once, the others at least twice) is a conjecture from 3 chains.
+- The UNBOUNDED-OR-UNCERTIFIED sets (36 integer, 166 random): (ii) and (iii) are not done. They are decided by a float LP and are unresolved.
+- A statement of the non-setter condition that completes the landing's clearance.
+
+## E1030 (2026-12-05): what completes the landing's clearance — in 45 of 352 chains the max choice or the bystanders at earlier moves; in 261 the transcript's conditions admit a reading in the way at the landing, and in 5 sets checked by exact cascade such arrangements make the same moves, defer and land later [T exact; scripts `experiments/n8/break_attempt_v1/`]
+
+Owner, chat, verbatim: *"Yes, find it"* (E1029 owed item: the condition beyond the links that completes the landing's clearance). Rules v6.
+
+**Map:** the place is the landing instant of each set's cascade. The question is whether anything the cascade read at its earlier move instants already decides the clearance there.
+
+**1. Three constraint families, exact [`landing_completion_v1.py`].** In u = 1/ρ with u₁ = 1, for a set's own exact cascade:
+- **L**: the links and the order, as in E1029 (all strict).
+- **M** (max choice): at each move instant R, every other reading in the way is strictly inside its zone on its actual lap, and it leaves no later than the chosen setter (exit_y ≤ exit_w, non-strict).
+- **C** (bystanders): every reading clear at a move instant R is inside its clear window on its actual lap k: (8k+1)u_y ≤ R ≤ (8k+7)u_y.
+
+Together, L + M + C is the transcript: every condition the cascade evaluates at every move instant, on the same side as for this set. The extension is some reading w in the way at the landing, lap k, with the lap range taken from E1029's certified bound on ρ₇. Certificates are Motzkin: λ ≥ 0, Σλa = 0, total weight 1 on strict forms, with support from scipy HiGHS and weights solved exactly on that support. Witnesses are exact rational points.
+
+**2. Population run, non-strict transcript [T exact per verdict; `landing_completion_v1.out`, `.time`].** 352 sets: the 7-move record, E1029's 259 integer NOT FORCED sets and its 92 random NOT FORCED sets. Verdicts for L + M + C:
+- FORCED: 45 (41 integer, 4 random). Of these, L + M alone forces 19, L + C alone forces 30 (9 are forced by both), and 5 are forced only by L + M + C together.
+- NOT FORCED (exact witness): 259 (176 integer, 83 random), the 7-move record among them.
+- UNDECIDED (no certificate, no witness found): 48 (43 integer, 5 random). Two of these, (1,4,7,13,16,17,24) and the 8th random set, have exact strict witnesses in section 3, so they are NOT FORCED. The other 46 are unresolved.
+The run took 24 min 24 s.
+
+**3. Open transcript cell (every form strict) [T exact; `landing_completion_strict_v1.py`, `_rand8.out`, `_first6.out`].** Tested on the first 8 random NOT FORCED sets of E1029 and on 6 integer sets: the 7-move record and the first 5 integer NOT FORCED sets.
+- Non-vacuity: each open cell has an exact rational point. The 8 random sets lie in their own open cell, with 0 tight forms. Of the integer sets, 3 lie in their own open cell. The other 3 (the record, (1,4,7,13,16,17,24) and (3,12,15,17,20,21,24)) each sit on 2 of their own forms with equality.
+- In all 14 sets the landing is NOT FORCED in the open cell: every uncertified extension has an exact strict witness, and none is UNDECIDED.
+
+**4. The witnesses make the same moves [T exact; `landing_completion_witness_v1.py` / `.out`, `landing_completion_interior_v2.py` / `.out`].** I ran the exact cascade on each witness ρ = 1/u.
+- One boundary witness per set, for the record and the 4 integer sets: the first n moves are identical, the blocking reading is in the way at the old landing instant, and the witness's cascade then makes 1 to 4 more moves before it lands.
+- 101 points of each open cell, from a hit-and-run walk started at an interior point, each re-checked exactly (505 points over 5 sets): all 505 reproduce the n moves. They then make 1 to 7 more moves; the counts per set are in the `.out` file.
+- At the later landing, the margin over the readings other than the final setter is positive in 504 of 505 points. The remaining point is an exact touch. The smallest positive value is about 8.0e-5 (record); the other four sets' smallest values range from about 0.009 to 0.017 (floats of exact values).
+
+So, for these 5 sets, arrangements that agree with the set on every condition at every move instant include some that are blocked at the old landing instant, continue, and land later [T, exact cascade, 5 sets]. For the other 9 sets of section 3 and the 259 of section 2, what is shown is only a witness that satisfies the transcript's linear conditions with a reading in the way at the old landing [T, exact witness]. Whether each such witness makes the same moves and where it lands was not run.
+
+The one touch among the 505 points is not understood: its distinguishing feature, what forces it and whether it is the same mechanism as the 14 integer touches of section 6 were not examined [owed].
+
+**5. Rule 10.**
+Two classes, by section 2.
+- **Class F (45 sets): the transcript forces the landing.** (i) Feature: a certificate exists once the max choice (19), the bystander windows (30), or both together (5) are added to the links. (ii) What forces it: the certificate's forms. Which forms each certificate uses was not extracted [owed]. (iii) Same mechanism within class F: not settled. The three sub-routes (M, C, both) are at least three, and their forms are not compared.
+- **Class N (261 sets: 259 with a non-strict witness plus the 2 resolved in section 3): the transcript does not force it.** (i) Feature: the transcript's linear conditions do not exclude a reading in the way at the landing; the set itself is clear there [T, exact witnesses, 261 sets]. That the blocked part of the cell makes the same moves, defers and lands later is shown for 5 sets (section 4). (ii) What forces the actual clearance: the arrangement's own positions at the landing instant. That condition is not implied by any condition the cascade read before it, at the level of linear consequence. (iii) Same mechanism within class N: as far as tested, yes. In the 14 sets of section 3 the witnesses lie inside the open cell and are not confined to faces. The other 247 have non-strict witnesses only, and whether those lie on faces was not tested.
+- What separates class F from class N is not determined.
+- The 46 UNDECIDED sets are unclassified; they are listed as not understood.
+
+**6. Correction to E1029, rule 10 (i) and (ii) [T exact; `touch_recheck_v1.py` / `.out`].** `cascade_exact.margin` includes the final setter. That setter sits at position 8l+1 at the landing by construction, so `margin()` is 0 at every landing (checked on all 264 integer sets of E1029). E1029's "in all 259 the landing has margin 0, a touch" therefore reports this construction, not a property of the sets. The same holds for its sentence that both DoorFirstLap landings have margin 0. Recomputed with the bystander margin (a second reading at an edge):
+- NOT FORCED integer sets: 14 of 259 are touches; 245 have a positive bystander margin.
+- FORCED integer sets: 0 of 5 are touches.
+- DoorFirstLap A: bystander margin 295/234. DoorFirstLap B: 11/32. Neither is a touch.
+- The 7-move record: bystander margin 0, a touch, in agreement with E1029's description (26 exits as 6 enters at R = 5/2).
+
+E1029's conclusion that a touch does not prevent forcing is withdrawn, because its evidence was the construction. Whether a touch interacts with forcing is not tested here. E1029's other figures (certificates, witnesses, tallies) do not use `margin()` and stand. `chain_forces_classify_v1.out`'s "landing-touch" column uses `margin()` and is void.
+
+**Instrument note.** The first strict runs reported every open cell VACUOUS and every interior search empty. The cause was an identically zero form: at R = 1 the slowest reading sits at position 1, so its lower clear form is 0 − 0. As a strict form it is unsatisfiable, and as a non-strict form it is harmless. `extra_forms` now drops it. The non-strict population run in 2 started before the fix, and its verdicts are unaffected, since 0 ≥ 0 holds and the form adds nothing to a certificate. The reruns wrote to the same file names and overwrote the faulty outputs. Those outputs were regenerated under versioned names with the zero form restored (environment flag `KEEP_ZERO_FORM=1`): `landing_completion_strict_v1_first6_zeroform_superseded.out` (6 of 6 VACUOUS) and `landing_completion_interior_v1_zeroform_superseded.out` (9 of 9 extensions with no interior point). Both match the faulty results line for line. The first zero-form random-set run (8 of 8 UNCERTIFIED, printed before the strict-witness search was added) was not regenerated, because the script has since changed. `landing_completion_interior_v1.out` is the zero-form-free run that still uses `margin()`. It is superseded by `_interior_v2.out` and kept.
+
+**7. What this says about the cascade not deferring forever [derivation on paper, unaudited; not Lean].** In class N no finite history forces the landing, so "never defers forever" is not a step-local fact there. Let K_n be the set of u (u₁ = 1, 0 < u ≤ 1) whose cascade makes a given first n moves. Each K_n is cut out by finitely many linear forms, strict and non-strict, and K_{n+1} ⊆ K_n. If an infinite transcript has every K_n non-empty, the closures are nested and compact, so some u* lies in every closure. Either u* lies in every K_n, in which case its cascade never stops and it is a counterexample by `lonely_iff_run_ends`; or, for some N, u* lies in cl(K_N) but not in K_N. In the second case one of K_N's strict forms vanishes at u*: a reading exactly at the edge of its zone at a move instant, two equal speeds, or u*₇ = 0 (a reading at infinite speed). This restates E1026's dichotomy (escape or collapse onto an exact coincidence) in transcript-cell terms. It is not progress on the conjecture, and it is not checked against E1026's statement form by form [owed].
+
+**Consequence (scope stated).** The answer to "what completes it" splits. In 45 of 352 chains it is the max choice or the bystanders' clear windows at earlier move instants [T, exact certificates]. In 261 it is nothing in the chain at the level of linear consequence: the transcript's conditions admit a reading in the way at the landing [T, exact witnesses], and in the 5 sets run by exact cascade such arrangements defer and land later [T, 5 sets]. 46 are undecided. For class N, whether and where the cascade stops is not decided by any finite chain. Whether it always stops is the open question; section 7 restates it as a statement about infinite nested transcript cells, whose limit points would have to be counterexamples, exact coincidences or escapes.
+
+**Owed:**
+- The open-cell test (section 3) on the full NOT FORCED population; 14 sets so far.
+- Section 7 checked form by form against E1026 and stated in Lean.
+- The forms used by each class F certificate, and what separates class F (and E1029's FORCED sets) from class N.
+- The 46 UNDECIDED sets.
+- The exact cascade on the witnesses of the remaining 256 class N sets (same moves? later landing?).
+- The one touch among the 505 interior points (rule 10).
+- E1029's remaining owed items stand (random classification, UNBOUNDED-OR-UNCERTIFIED sets).
+
+## E1031 (2026-12-05): every class N witness makes the same moves and lands later (619/619, 302 sets); class F splits into wrong-lap cases, max-choice cases (an exact identity) and next-zone cases, and nothing tested separates the last from class N [T exact, P identity; scripts `experiments/n8/break_attempt_v1/`]
+
+Owner, chat, verbatim: *"Run all witnesses then separate f from n"*. Rules v6.
+
+**Map:** the place is each set's landing instant R_n, and the blocking zone (w, k) of each extension, read against w's position at the last move instant R_{n−1}.
+
+**1. All witnesses run [T exact; `witness_all_v1.py`, `.jsonl`, `.log`, `witness_all_summary_v1.py` / `.out`].** The sets are the 259 NOT FORCED and 48 UNDECIDED sets of E1030 section 2 (L + M + C verdicts in `landing_completion_v1.out`). For every extension with no certificate on L + M + C, a witness was taken: strict if one exists (every form > 0, the open cell), otherwise non-strict. The exact cascade was then run on ρ = 1/u, with a cap of 10,000 moves.
+- 625 extensions: 618 strict witnesses, 1 non-strict, 6 with neither a certificate nor a witness found.
+- All 619 witnesses make the set's first n moves exactly, have w in the way at the old landing on lap k, and land within the cap. They take 1 to 9 more moves (176, 226, 138, 45, 18, 6, 6, 2 and 2 witnesses for 1 to 9).
+- At the witness's own landing, the margin over readings other than its final setter is positive in 610 and exactly 0 in 9. The 9 touches are not understood [owed].
+- NOT FORCED: all 259 sets have every one of their witnesses doing this. UNDECIDED: 43 of 48 resolve the same way. The other 5 keep 6 extensions with neither a certificate nor a witness, and stay unresolved.
+
+So class N is 302 sets: in each, the earlier move instants do not force the landing, and every witness defers and lands [T exact]. This replaces E1030's 5-set scope. Class F is 45 sets and 5 are unresolved, for a total of 352.
+
+**2. Class F certificates [T exact; `separate_FN_v1.py`, `separate_FN_v2.py` / `.jsonl`, `separate_FN_summary_v1.py` / `.out`].** The 45 class F sets have 99 extensions that the links alone leave open. Each has an exact Motzkin certificate on L + M + C, with every non-link form named by its instant and reading. These are the certificates found (HiGHS minimum total weight), one per extension, and other certificates may exist.
+- Non-link forms per certificate: 1 in 68, 2 in 22, 3 in 7, 4 in 2. Links per certificate: 0 to 4.
+- 76 of 99 use an earlier observation of the blocking reading w itself.
+- Form types: inway-exit 38, inway-entry 33, clear-hi 32, clear-lo 27, max 11. Instants range from 1 to 10 moves before the landing.
+- In 27 of the 45 sets, every open extension has a certificate with one non-link form.
+- Forward-propagation test (`separate_FN_forward_v1.py` / `.out`): 77 certificates use only links between the observation and the landing, and 22 use an earlier link. The certificates are therefore not all forward propagation of one observation.
+
+**3. Separating F from N [T exact; `separate_FN_zone_v1.py`, `_zone_v2.py`, `_gap_v1.py`, each with `.out`].** The comparison is between the 99 extensions that class F certifies and the 619 extensions class N leaves open. dz is k minus the lap of w's next zone at R_{n−1}.
+- **Wrong-lap extensions.** dz is 0 in 614 of 619 N extensions and 1 in the other 5. In F, dz is −2 (2), −1 (24), 0 (60), 1 (12) and 2 (1). So 39 of F's 99 open extensions ask w to be in a zone it has already passed or a zone beyond its next one [T exact, counts]. The reading that these are cut out by an M or C form recording w's lap is inferred from the dz values. Each certificate was not matched to such a form [owed].
+- **The 5 N extensions with dz = 1 (`separate_FN_zone_v3.out`).** They come from 1 integer set, (1,5,7,11,15,19,24) (two extensions), and 3 random sets. In all 5, w is faster than the last setter, and its strict witness makes the same moves, is blocked and lands 1 to 3 moves later. What allows w to reach the zone after its next one inside the cell, and whether that is the same mechanism as F's 13 dz ≥ 1 extensions, is not understood [owed].
+- **Max-choice extensions [P identity; T exact, `separate_FN_zone_v3.py` / `.out`].** If w is in the way at R_{n−1}, its next zone is the zone it is in, of lap j, and an extension with dz = 0 has k = j. The max form at R_{n−1} is (8l+1)u_x − (8j+1)u_w ≥ 0, where R_n = (8l+1)u_x. The extension's exit form is (8j+1)u_w − (8l+1)u_x > 0. These two sum to zero identically, so the max choice excludes every such extension. Class N therefore never contains one (0 of 614). Class F has 6. In 3 of them the certificate found is exactly this max form; in the other 3 the solver found a different certificate, and the identity applies to all 6.
+- **Next-zone extensions with w not in the way at R_{n−1} (dz = 0): 54 in F, 614 in N.** No separator was found among:
+  - side of the zone at the landing and speed relative to the last setter: (short of the zone, slower) in 45 of 60 F and 473 of 614 N;
+  - having set a move: 34 of 60 F against 192 of 614 N (dz = 0, `separate_FN_zone_v3.out`). This is a tendency, not a separation;
+  - three gap measures, computed only on the (short of the zone, slower) subset, 45 F and 473 N (`separate_FN_gap_v1.out`): the gap short of the zone (F 0.417 to 4.833, inside N's 0.007 to 5.811), the gap over the last move's advance of w, and the last move's length over its maximum 2u_x. The F and N ranges overlap on all three.
+- Set-level features (`separate_FN_summary_v1.out`): moves, distinct setters, ρ₇, landing R and bystander margin overlap between F and N. No F set has a bystander touch at its landing; 13 NOT FORCED and 2 UNDECIDED sets do. The F median bystander margin is 0.625, against 0.212 for NOT FORCED.
+
+**4. Rule 10.**
+- Class N (302 sets). (i) Feature: some extension at w's next zone (dz = 0 in 614 of 619) is open, and the arrangement there makes the same moves, is blocked, and lands 1 to 9 moves later. (ii) What forces the set's own clearance: its position at the landing instant. No condition read earlier forces it, at the level of linear consequence. (iii) The same in all 302, as far as tested.
+- Class F, wrong lap (39 of 99 extensions). (i) The zone is passed or beyond the next one [T]. (ii) and (iii): inferred from the dz values to be lap bookkeeping by an M or C form, not matched certificate by certificate, so not established [owed].
+- Class F, max choice (6 of 99). (i) w is in the way at R_{n−1}, and the zone is the one it is in. (ii) The max form plus the extension's exit form sum to zero [P identity]. (iii) One mechanism for all 6.
+- Class F, remaining next zone (54 of 99). (i), (ii) and (iii) are not understood. Their certificates exist, but what distinguishes them from the 614 open N extensions with the same profile was not found among the features tested.
+- The 5 dz = 1 N extensions, the 5 unresolved sets, the 9 witness touches (section 1) and the touch among E1030's 505 points are not understood.
+
+**Consequence (scope stated).** Over this population, the earlier move instants exclude a blocker in three ways. Wrong lap covers 39 extensions, with the mechanism inferred. Max choice covers 6 and is an exact identity: a reading in the way at the last move instant cannot block the landing in that zone. A next-zone exclusion covers 54, and its distinguishing feature is not found. Where neither applies (302 sets), every witness defers and lands 1 to 9 moves later [T exact, 619/619]. No witness in this population failed to land within 10,000 moves.
+
+**Owed:**
+- The separator for the 54 remaining next-zone F extensions against the 614 open N extensions.
+- The 5 N extensions with dz = 1.
+- A match of each wrong-lap certificate to its recording form.
+- The 5 unresolved sets.
+- The 9 witness touches, and E1030's single touch.
+- E1030's remaining owed items stand.
+
+## E1032 (2026-12-05): the F/N separator for next-zone extensions is the transcript's interval for one speed ratio; class F's interval is fixed by an observation two or more moves before the landing, class N's mostly by the last move instant or by no single observation [P reformulation; T exact verdicts, LP floats labelled; scripts `experiments/n8/break_attempt_v1/`]
+
+Owner, chat, verbatim: *"Yes, find the separator"* (E1031 owed item: the 54 next-zone class F extensions against the 614 open class N extensions). Rules v6.
+
+**Map:** the place is the landing R_n = c·u_x (x the last setter) and the blocker w's next zone, lap k.
+
+**1. Certificate shapes [T exact; `sep54_dump_v1.py` / `.out`].** The 54 certificates (E1031) have 51 distinct shapes: their non-link forms, links and order forms. No common shape exists. The simplest shape (3 extensions, one non-link form and nothing else) reads directly. In (2,10,11,14,17,18,24) the extension is w = 4 (value 14), k = 2, and the landing is R_6 = 25u₇. At instant R_2 = 9u₄, reading 7 was in the way: 9u₄ > 15u₇. Scaled by 5/3 this gives 15u₄ > 25u₇, which places w's zone entry 15u₄ after the landing 25u₇. The landing's lap pair (15, 25) is the earlier observation's pair (9, 15) scaled by 5/3.
+
+**2. Exact reformulation [P].** The extension (w, k) is the pair (8k−1)u_w < c·u_x < (8k+1)u_w. This is a condition on one ratio only, t = u_w/u_x = ρ_x/ρ_w:
+  c/(8k+1) < t < c/(8k−1).
+Every transcript form (links, order, M, C) is homogeneous linear in u, so the transcript cell is a convex cone, and its projection on t is an interval J. Therefore the extension is excluded if and only if J misses the open window. This is exact, with J taken over the cell's closure and the window open.
+
+Write t* for the set's own ratio and e for the window edge on t*'s side. Then δ = |t* − e|/t* is how far the arrangement is from the window, and α = |t* − (J's edge on that side)|/t* is how far the transcript lets t move toward it. The extension is excluded exactly when α ≤ δ.
+
+**3. Computed on all 668 next-zone extensions [T, verdicts exact from E1031; J by scipy HiGHS on the closed cone with u_x = 1, FLOATS; `sep54_ratio_v2.py` / `.out` / `.json`, `sep54_threshold_v1.py` / `.out`].**
+- α ≤ δ in 54 of 54 F and in 0 of 614 N, as the reformulation requires.
+- A single threshold on α (0.1303) puts 53 of 54 F at or below and 444 of 614 N above; balanced accuracy 0.852. A single threshold on δ (0.2000): 52 of 54 F and 182 of 614 N; balanced accuracy 0.630.
+- Medians: δ is 0.093 for F and 0.105 for N; α is 0.056 for F and 0.191 for N. F's α is at most 0.150, while N's reaches 0.849.
+
+So the separation is carried mainly by α, the transcript's precision on the ratio ρ_x/ρ_w, rather than by δ, the arrangement's distance from the window. In class N the transcript mostly pins the ratio too loosely.
+
+**4. Where J's edge comes from [T, LP duals, FLOATS; `sep54_threshold_v1.out`].** These are the non-link forms with nonzero dual at the LP optimum. Each LP gives one optimum, and a degenerate vertex can have other binding sets. For each extension, the instant of its binding non-link form nearest the landing:
+- F: −2 (10), −3 (8), −4 (17), −5 (9), −6 (7), −7 (2), −10 (1). That is never −1 (0 of 54): in class F the edge is always fixed two or more moves back.
+- N: −1, the last move instant (347); −2 to −11 (121); no binding non-link form at all, so links and order alone fix the edge (146).
+- Binding form types are mostly clear-hi in both classes: F 34 of 83 binding forms, N 397 of 508.
+
+Why the last move instant cannot exclude by itself [derivation for the single-form case, not general]. The forms at R_{n−1} record where readings stand before the last move. w's own clear-hi form there, R_{n−1} ≤ (8k−1)u_w, together with the last link, (8l−1)u_x < R_{n−1} with R_n = (8l+1)u_x, admits (8k−1)u_w anywhere in (R_{n−1}, R_n), which lies inside the window. To place w's zone entry after R_n, the cell needs a relation from an earlier instant: carried through links in 44 of the 54 certificates, and without links in 10. In 4 of those 10 it is a direct u_w : u_x relation, such as section 1's pair (9, 15) at R_2; the other 6 use order forms. That no combination of last-instant forms alone ever excludes the next zone has not been proved [owed].
+
+**5. Rule 10.**
+- Class F next zone (54). (i) Feature: J's edge is fixed by an observation at −2 or earlier (54 of 54, LP duals), and α ≤ δ. (ii) What forces exclusion: an earlier observation that bounds the ratio ρ_x/ρ_w away from the window (section 2 identity). Of the 54 certificates, 44 use at least one link and 10 use none (`sep54_exactcheck_v1.out`). Of the 10 link-free certificates, 4 are one in-way form about x and nothing else: 3 at offset −4, the section 1 shape (9u₄ > 15u₇), and 1 at offset −5. Each is a direct u_w : u_x relation. The other 6 combine non-link forms with order forms. One of these uses a form about a third reading, and one uses a clear-hi form about w with a max form about x (`sep54_exactcheck_v1.out` line (c), counted mechanically from `sep54_dump_v1.out`). (iii) Same mechanism in all 54 at the level of section 2; the 51 certificate shapes differ in which observation and which links, if any.
+- Class N (614). (i) Feature: α > δ. J's edge is fixed by the last move instant (347), by links and order alone (146), or by an earlier observation that is not tight enough (121). (ii) and (iii): for the 347, consistent with the section 4 derivation, not proved. The 146 and the 121 are not understood: why the links leave the ratio loose there, and why the earlier observation is loose, were not examined [owed].
+- The minimum α in class F prints as 0.0000 from the LP float. Whether J's edge equals t* exactly was not checked [owed].
+
+**6. Instrument note.** `sep54_ratio_v1.py` decided the side of t* with a float `>`. Four N extensions have t* exactly on the window edge (a touch at the landing: the blocker reaches its zone edge exactly at R_n). v1 misfiled them as "after", which gave α ≤ δ in 4 N cases. `sep54_anomaly_v1.out` gives the recomputation in floats. The equality was checked exactly for the 7-move record's (w = 4, k = 2): t* = ρ₆/ρ₄ = 26/6 = 13/3, and the window's upper edge is 65/15 = 13/3 [T exact, `sep54_exactcheck_v1.py` / `.out`]. v2 decides the side in Fractions and labels these "edge" (17 in N). `sep54_ratio_v1.out` and `.json` are kept and are superseded.
+
+**Consequence (scope stated).** For next-zone extensions, F against N is one inequality on one speed ratio. The landing is forced clear of reading w exactly when the transcript's interval for ρ_x/ρ_w stops short of w's zone window [P]. Over this population, what makes the interval short is an observation two or more moves before the landing (54 of 54 F, LP duals). That observation is combined with links in 44 certificates. The other 10 use no link: 4 are a direct u_w : u_x relation, and 6 combine observations with order forms. Where the binding observation is the last move instant or no single observation, the interval reaches the window (493 of 614 N) [T, LP floats].
+
+**Owed:**
+- A proof, or a counterexample, that forms at the last move instant alone never exclude a next-zone extension.
+- The 146 N extensions whose J edge is fixed by links and order alone, and the 121 whose binding earlier observation is loose.
+- An exact check of the F extension whose α prints as 0.0000.
+- Exact (rational) J edges in place of the LP floats.
+
+## E1033 (2026-12-05): the last-instant lemma — without the order forms, the last move instant alone excludes a next-zone blocker only when the blocker set the previous move and k ≤ 3l, and then by links alone [P, paper; T exact on all 2,042 next-zone extensions; scripts `experiments/n8/break_attempt_v1/`]
+
+Owner, chat, verbatim: *"Yes, prove it"* (E1032 owed item: whether forms at the last move instant alone can exclude a next-zone extension). Rules v6.
+
+**Map:** the place is the last move instant P = R_{n−1} and the landing R_n, with the blocker w's next zone.
+
+**1. Statement.** Readings ρ_y > 0 with u_y = 1/ρ_y and ρ₁ = 1 the least. The cascade's moves are (x_m, l_m), with instants R₀ = 1 and R_m = (8l_m+1)u_{x_m}. Fix n ≥ 1 and write x = x_n, l = l_n, and x′ = x_{n−1}, l′ = l_{n−1} (x′ = reading 1 and l′ = 0 when n = 1). So P = (8l′+1)u_{x′} and R_n = (8l+1)u_x. Since P ≥ 1 and every ρ_y ≥ 1, the last setter's lap is l ≥ 1 and every lap j_y of a reading in the way at P is ≥ 1. The previous setter x′ sits exactly at position 8l′+1 at P, so it is clear there and x′ ≠ x.
+
+The system S has unknowns v ∈ (0, ∞)⁷, with P(v) = (8l′+1)v_{x′} and every index taken from the actual arrangement:
+- (L) link n: (8l−1)v_x < P(v) < (8l+1)v_x.
+- (I) for each y ≠ x in the way at P, on lap j_y: (8j_y−1)v_y < P(v) < (8j_y+1)v_y, and the max form (8j_y+1)v_y ≤ (8l+1)v_x.
+- (C) for each y ≠ x clear at P, on lap k_y = ⌊ρ_y P/8⌋: (8k_y+1)v_y ≤ P(v) ≤ (8k_y+7)v_y. For x′ the lower form is an identity.
+- (E) the next-zone extension: w clear at P, k = k_w + 1 (the zone ahead of w), (8k−1)v_w < (8l+1)v_x < (8k+1)v_w.
+
+**Lemma [P, paper].** S is infeasible if and only if w = x′ and k ≤ 3l. In that case (L)'s entry and (E)'s entry are inconsistent on their own.
+
+**Proof.**
+- *Infeasible case.* w = x′ gives k = l′+1 and P(v) = (8k−7)v_w. (L)'s entry gives (8l+1)v_x/P(v) < (8l+1)/(8l−1). (E)'s entry gives (8l+1)v_x/P(v) > (8k−1)/(8k−7). Since (8k−1)(8l−1) − (8l+1)(8k−7) = 48l − 16k + 8 > 0 for k ≤ 3l, these are inconsistent.
+- *Construction, case A (w ≠ x′).* Scale P(v) = 1, so v_{x′} = 1/(8l′+1).
+  - Take ε = ½·min(2/(8l−1), 8/(8k−7)), r = 1 + ε and v_x = r/(8l+1). Then (L) holds, since 1 < r < (8l+1)/(8l−1).
+  - For y in the way: d_y = ½·min(ε, 2/(8j_y−1)) and v_y = (1+d_y)/(8j_y+1). Its exit 1 + d_y lies in (1, r], so its entry form and its max form hold.
+  - For every other clear y except w: v_y = 1/(8k_y+4), the middle of its window.
+  - For w: v_w is the midpoint of (max(1/(8k−1), r/(8k+1)), min(1/(8k−7), r/(8k−1))). This interval is non-empty because r < 1 + 8/(8k−7), and its points satisfy both (C) and (E) for w.
+- *Construction, case B (w = x′, k ≥ 3l+1).* v_w = 1/(8k−7), so P(v) = 1. Take r strictly between (8k−1)/(8k−7) and min((8k+1)/(8k−7), (8l+1)/(8l−1)). This interval is non-empty because 48l − 16k + 8 < 0. Set v_x = r/(8l+1), and treat the other readings as in case A with d_y = ½·min(r−1, 2/(8j_y−1)).
+
+Scope: S does not contain the order forms v₁ > … > v₇ or distinctness, and the lemma says nothing about systems that include them. Section 3 records the adversarial review.
+
+**2. Exact check on the population [T exact; `last_instant_construct_v2.py` / `.out`, `zone_convention_recount_v1.py` / `.out`].** I ran every next-zone extension of the 352 sets of E1030 (w ≠ x, w clear at R_{n−1}, k its zone ahead): 2,042 extensions.
+- Predicted feasible (1,692): case A or case B, built in Fractions, satisfies every form of S exactly in all 1,692. Case B occurs twice.
+- Predicted infeasible (w = x′, k ≤ 3l; 350): all 350 have an exact Motzkin certificate, and in all 350 link n and the extension alone are certified infeasible.
+- No construction failures and no contradictions.
+
+**3. Adversarial review [independent context; `last_instant_review_sweep_v1.py` / `.out`].** A subagent received only the statement and the proof, and was asked what would have to be true for them to be wrong. It tried ten attacks and none succeeded:
+- the key identity;
+- a division by a non-positive quantity or a flipped direction;
+- (L), (I) (including the max form and j_y = 1), (C) (including k_y = 0) and (E) in each case;
+- the w-interval's non-emptiness;
+- a hidden constraint from x′;
+- case B's r-interval;
+- misuse of the partition.
+
+Its exact sweep (Fractions) of case A over l ∈ 1..14, k ∈ 1..49, l′ ∈ 0..5, j_y ∈ {1, 2, 7, 40} and k_y ∈ {0, 1, 9} gave 49,392 instances and 0 failures. Case B's interval is non-empty exactly when k ≥ 3l+1. Its one wording note, that case B names no value of r, is addressed by taking the midpoint, which is what the population check uses.
+
+**4. What the lemma says.** Read on its own, the last move instant (link n and everything observed at R_{n−1}, without the order forms and distinctness) excludes a blocker at its next zone in one case only. The blocker must be the reading that set the previous move, which sits exactly at its zone exit at R_{n−1}, and its zone ahead must have lap k ≤ 3l. Then the last move is too short to carry it across its six-unit clear stretch, and the exclusion uses links only.
+
+Without the order forms, every other next-zone exclusion needs an observation from before R_{n−1}; whether the order forms can supply one is owed. This is consistent with E1032 section 4, where class F's J edge is never fixed at the last move instant (0 of 54). The 350 lemma cases are excluded by the links, so none is among class F's 99 link-open extensions.
+
+**5. Correction to E1031 and E1032: the next-zone convention [T exact for the recount, `zone_convention_recount_v1.out`; LP FLOATS for the E1032 recomputation, `sep54_ratio_v3.py` / `.out`, `sep54_threshold_v2.py` / `.out`].** E1031 and E1032 took w's next zone at R_{n−1} as ⌈(p−1)/8⌉. When w is clear at p = 8m+1 exactly (w has just left zone m), that returns m, the zone just left, instead of m+1. The corrected convention is: the zone w is in if it is in the way, else ⌊p/8⌋ + 1. My first lemma check used the old convention: all of its 351 "w = x′" cases were the zone just left, and two "contradictions" came from it. That check (`last_instant_lemma_v1.py`, `_v2.py`, `last_instant_construct_v1.py`, outputs kept) is superseded by section 2.
+
+Effect on earlier entries:
+- Class F: no change (no F extension has w at 8m+1). The 99, 54, 60, the dz distribution and the 6 max-choice extensions stand.
+- Class N: 2 extensions with w exactly at 25 and 33 move from dz = 1 to the next zone. N's next-zone count is 616, not 614, and its dz = 1 count is 3, not 5.
+- E1032 recomputed on 616 [LP floats, tolerance 1e-12; dual cutoff 1e-9]: α ≤ δ in 54 of 54 F and 0 of 616 N.
+  - α threshold: 53 of 54 F and 444 of 616 N, balanced accuracy 0.851.
+  - δ threshold: 52 of 54 F and 182 of 616 N, balanced accuracy 0.629.
+  - N's J edge: the last move instant 347, earlier 122, no single observation 147.
+  - E1032's other figures stand.
+- E1031's 5 dz = 1 N extensions: 2 were this artefact. The remaining 3, from (1,5,7,11,15,19,24) (two) and one random set, stay not understood.
+
+**Consequence (scope stated).** Without the order forms and distinctness, the last move instant cannot by itself place a next-zone blocker's entry after the landing, except for the previous setter with k ≤ 3l, which the links already handle [P, paper; T exact on 2,042]. Whether adding the order forms changes this is owed. In this population, class F's J edges are fixed two or more moves back (54 of 54) [LP floats, E1032]. The lemma shows that the last instant, without order forms, could not have done it alone.
+
+**Owed:**
+- The lemma in Lean (rule 12).
+- The lemma with the order forms included.
+- The 3 remaining dz = 1 N extensions.
+- E1032's remaining owed items stand.
+
+## E1034 (2026-12-05): the last-instant lemma in Lean — `Fresh.LastInstant.lastInstant_iff`, axiom-clean [L; `LonelyRunnerFresh/Fresh/LastInstantLemma.lean`]
+
+Owner, chat, verbatim: *"Lemma in Lean"* (E1033 owed item, rule 12). Rules v6.
+
+**Map:** the same place as E1033: the last move instant P = R_{n−1} and the landing R_n, with a blocker at its zone ahead.
+
+**1. What is in Lean [L].** `LonelyRunnerFresh/Fresh/LastInstantLemma.lean` (new file, uncommitted), namespace `Fresh.LastInstant`:
+- `P x' l' v = (8l'+1)·v x'`, the last move instant written through the previous setter.
+- `S I x x' w l l' k j kk v` (tagged `-- STANDING: DEFINITION`), the system of E1033 section 1: (L) link n; (I) for y ∈ I, the entry, exit and max forms; (C) for every y ≠ x not in I, its clear window on lap `kk y`; (E) the extension at lap k. The order forms are not included.
+- `prev_setter_two_forms`: (L)'s entry and (E)'s entry alone, with w = x′ (so P = (8l′+1)v_w and l′+1 = k), v_w > 0, 1 ≤ l and k ≤ 3l, give False. This states E1033's "on their own" clause as a theorem.
+- `not_S_of_prev_setter`: under kk w + 1 = k, kk x′ = l′ and 1 ≤ l, if w = x′ and k ≤ 3l then no positive v satisfies S. It is proved through `prev_setter_two_forms`.
+- `vfun`, `vfun_core`: the construction. It scales P = 1, sets (8l+1)v_x = r and v_{x′} = 1/(8l′+1); a reading y in the way gets (1 + (r−1)/(2j_y))/(8j_y+1), w (when w ≠ x′) gets 1/(8k−1), and every other clear y gets 1/(8kk_y+4). Under the same hypotheses as `lastInstant_iff` below (x′ ≠ x, x′ ∉ I, x ∉ I, w ≠ x, w ∉ I, kk w + 1 = k, kk x′ = l′, 1 ≤ l, and 1 ≤ j y for y ∈ I), the construction is positive, gives P = 1 and (8l+1)v_x = r, and satisfies (L), (I) and (C) whenever 1 < r, (8l−1)r < 8l+1 and r − 1 < 1/2.
+- `lastInstant_iff`: for any type ι with decidable equality, finite I, and hypotheses x′ ≠ x, x′ ∉ I, x ∉ I, w ≠ x, w ∉ I, kk w + 1 = k, kk x′ = l′, 1 ≤ l, and 1 ≤ j y for y ∈ I:
+  (∃ v, (∀ y, 0 < v y) ∧ S …) ↔ ¬(w = x′ ∧ k ≤ 3l).
+  - Case A (w ≠ x′) uses r = 1 + 1/(8(l+k)) and v_w = 1/(8k−1).
+  - Case B (w = x′, k ≥ 3l+1) uses r = (8k − 1 + 1/(8l))/(8k−7).
+
+These choices differ from E1033's paper construction (midpoints and min expressions): they are closed forms chosen so the Lean proof needs no min or max. Both constructions prove the same statement.
+
+**2. Gate [`./check.sh Fresh/LastInstantLemma.lean`; `experiments/n8/break_attempt_v1/last_instant_lean_axioms_v1.out`].**
+- check.sh type-checks the file with no errors and no warnings.
+- Its scan reports sorry 0, native_decide 0, axiom 0, admit 0 and unsafe 0, and the Prop registry reports 0 untagged.
+- `#print axioms` gives `[propext, Classical.choice, Quot.sound]` for `lastInstant_iff`, `not_S_of_prev_setter`, `prev_setter_two_forms` and `vfun_core`.
+- The `#check` of `lastInstant_iff` is recorded in the same output.
+
+**3. Faithfulness to E1033 [independent context, read-only].** A subagent compared `P`, `S`, `lastInstant_iff` and `not_S_of_prev_setter` with E1033 section 1, clause by clause. Result: clean. No clause differs in meaning; strictness, quantifier domains and index conventions agree, and the order forms are absent from both. It also compiled a scratch copy and got the same axioms. It recorded three points:
+- **Generality.** The Lean statement is more general. `kk` and `j` are arbitrary index functions, and ι is any type with decidable equality, so E1033's lemma is the instance ι = Fin 7 with the arrangement's laps.
+- **Hypotheses.** Facts E1033 derives from the arrangement enter Lean as hypotheses: x′ ≠ x, x′ ∉ I, w ≠ x, w ∉ I, kk x′ = l′, l ≥ 1 and j_y ≥ 1. Lean has no ρ and no cascade, so the step from an arrangement to these hypotheses is not formalised. l ≥ 1 and j_y ≥ 1 do not follow from S alone: at l = 0, (L) is satisfiable.
+- **"On their own".** This clause was witnessed only by the proof term. It is now stated by `prev_setter_two_forms`, added after the check and re-gated as in section 2.
+
+**4. Bridge to the population check.** E1033 section 2 checked the same system in Fractions on 2,042 extensions, using the Python encoding (`last_instant_lemma_v1.py`'s `last_instant_rows`). Lean's `S` and that encoding are matched by reading them side by side; no mechanical link between the two exists [owed if needed]. The Lean theorem does not depend on the population check.
+
+**Consequence (scope stated).** E1033's lemma is now a Lean theorem, axiom-clean, for systems without the order forms [L]. With the order forms included it remains owed. The file is new and uncommitted in `LonelyRunnerFresh/`.
+
+**Owed:**
+- The lemma with the order forms.
+- A Lean link from an arrangement and its cascade to the hypotheses of `lastInstant_iff` (section 3).
+- The 3 remaining dz = 1 N extensions.
+- E1032's remaining owed items stand.
+
+## E1035 (2026-12-05): from the real cascade to the last-instant lemma in Lean — `Fresh.LastInstantBridge.arrangement_lastInstant`, axiom-clean [L; `LonelyRunnerFresh/Fresh/LastInstantBridge.lean`]
+
+Owner, chat, verbatim: *"Lets formalise it"*, then the option *"Arrangement to hypotheses (Recommended)"* (E1034 owed item: a Lean link from an arrangement and its cascade to the hypotheses of `lastInstant_iff`). Rules v6.
+
+**Map:** the same place as E1033 and E1034: the move instant P = R_{n−1}, the landing R_n, and a clear reading w at its zone ahead. This entry supplies that place from the cascade itself.
+
+**1. What is in Lean [L].** `LonelyRunnerFresh/Fresh/LastInstantBridge.lean` (new file, uncommitted, 365 lines), namespace `Fresh.LastInstantBridge`. It imports `Fresh.Framework`, `Fresh.Cascade` and `Fresh.LastInstantLemma`, and uses their `InWay`, `nextOpening`, `IsMove`, `cascadeSeq`, `disparitySet`, `IsDmin`, `IsArrangement`, `P`, `S` and `lastInstant_iff` unchanged.
+
+Dictionary: E1033's instant R is 8t in Framework time, and the reading ρ_y is the disparity y, so u_y = 1/y. E1033's start R₀ = 1 with ρ₁ = 1 is the Framework start t₀ = 1/(8m), with m the least disparity. The index type is the subtype of the disparity set.
+
+Objects:
+- `lap t y = round(y·t)` (as ℕ), the lap of a reading in the way, which is E1033's j_y.
+- `zone t y = ⌊y·t⌋₊`, the lap of a clear reading, which is E1033's k_y = ⌊ρ_y P/8⌋.
+- `inWaySet x t`, the readings other than x in the way at t, which is E1033's I.
+- `uv y = 1/y`.
+
+Theorems, all at one move tP ↦ tL with setter x and previous setter x′ on lap l′:
+- `inWay_lap`: a reading in the way at t, with position ≥ 1/8, is within 1/8 of a lap ≥ 1.
+- `clear_zone`: a reading not in the way, at position ≥ 0, lies in [⌊y t⌋₊ + 1/8, ⌊y t⌋₊ + 7/8].
+- `prev_setter_pos`: if tP = (l′ + 1/8)/x′ then x′ stands at l′ + 1/8, is not in the way, and is in zone l′.
+- `bridge_scale`: P = 8tP and (8l+1)u_x = 8tL.
+- `bridge_hyps`: x′ ≠ x, x′ ∉ I, x ∉ I, zone x′ = l′, l ≥ 1, and j_y ≥ 1 for y ∈ I.
+- `bridge_link`, `bridge_LIC`: the arrangement's own u = 1/ρ satisfies (L), (I) (with the max form, from `IsMove`'s maximality) and (C).
+- `lastInstant_bridge_iff`: `lastInstant_iff` on these data, for every w ≠ x not in the way at tP, with k = zone w + 1.
+- `prev_setter_not_at_lap`: if l′ + 1 ≤ 3l, then |x′·tL − (l′+1)| < 1/8 is false. That is, the previous setter is not in the way at the landing on lap l′+1. It uses link n and the extension's entry only, through `prev_setter_two_forms`.
+
+From the cascade:
+- `cascade_pos_eighth`: at every instant of `cascadeSeq ds (1/(8m))`, every reading is at position ≥ 1/8 (from `start_le_seq`).
+- `cascade_move_data`: every move n ↦ n+1 of `cascadeSeq ds (1/(8m))` with tL ≠ tP has tP = (l′ + 1/8)/x′ for some reading x′ and some l′ : ℕ, and a setter x in the way at tP with tL its next opening, the largest. For n = 0, x′ = m and l′ = 0. For n ≥ 1, x′ is the setter of move n−1; the case where move n−1 is fixed is excluded because then nothing is in the way at tP.
+- `PrevSetter` (tagged `-- STANDING: DEFINITION`): x′ on lap l′ is the previous setter. At n = 0 it is m on lap 0. At n ≥ 1 it is a reading in the way at instant n−1 whose next opening is instant n and is the largest there.
+- `LastInstantData` (tagged `-- STANDING: DEFINITION`): the conjunction of:
+  - the move data;
+  - the hypotheses above;
+  - the two scalings;
+  - (L), (I), (C) for u = 1/ρ;
+  - the lemma for every clear w ≠ x;
+  - in the infeasible case (w = x′, k ≤ 3l), the inconsistency of (L)'s entry and (E)'s entry for every positive v;
+  - the previous-setter exclusion.
+- `cascade_lastInstant`: for a finite set ds of positive disparities with least element m, every non-fixed move of `cascadeSeq ds (1/(8m))` has x, x′, l′ with `PrevSetter` and `LastInstantData`.
+- `arrangement_lastInstant`: the same for `IsArrangement v`, a subject k and `IsDmin v k m`, with ds = `disparitySet v k`.
+
+Hypotheses of the top theorem: `IsArrangement v`, `IsDmin v k m`, a move index n, and that move n is not a fixed point. Nothing E1033 derives (x′ clear on lap l′, x′ ≠ x, the partition, l ≥ 1, j_y ≥ 1, (L), (I), (C)) is a hypothesis; each is proved.
+
+**2. Gate [`./check.sh Fresh/LastInstantBridge.lean`; `experiments/n8/break_attempt_v1/last_instant_bridge_axioms_v3.out`].**
+- check.sh type-checks the file with no errors and no warnings.
+- Its scan reports sorry 0, native_decide 0, axiom 0, admit 0 and unsafe 0. The Prop registry lists `LastInstantData` as DEFINITION and reports 0 untagged.
+- `#print axioms` gives `[propext, Classical.choice, Quot.sound]` for all 13 theorems listed in section 1. The output also records the `#check` of `arrangement_lastInstant` and the `#print` of `LastInstantData` and `PrevSetter`.
+- Two earlier outputs are kept and superseded: `last_instant_bridge_axioms_v1.out` (before `LastInstantData`) and `_v2.out` (before the section 3 fixes).
+
+**3. Faithfulness to E1033 [independent context, read-only].** A subagent compared the file with E1033 section 1, given only the statement, the files and a dictionary to check. It found (a) the hypotheses of `lastInstant_iff`, (b) (L), (I), (C) for u = 1/ρ, (c) the lemma for every clear w ≠ x, and (d) the previous-setter exclusion all present and derived; no hypothesis of the top theorems is something E1033 derives. It checked that `lap`, `zone` and `inWaySet` are j_y, k_y and I under R = 8t, that the n = 1 case gives x′ = m and l′ = 0, and that S is homogeneous, so the scale m does not matter. The Lean move n ↦ n+1 is E1033's move n+1. It reported two findings, both fixed and re-gated as in section 2:
+- **F1.** x′ was existential, tied only by tP = (l′ + 1/8)/x′, so the statement did not say that x′ is the previous setter. Fixed by `PrevSetter` in the conclusion. When two readings tie for the largest next opening, x and x′ are each some maximiser; `step` carries no setter identity.
+- **F2.** E1033's clause "(L)'s entry and (E)'s entry are inconsistent on their own" was not in `LastInstantData`. Fixed by adding it as a conjunct, proved through `prev_setter_two_forms`.
+It also reported the index-set difference in section 4, as asked, without grading it.
+
+**4. Scope.**
+- **The index set is the disparity set.** The Framework's cascade runs on the Finset `disparitySet v k`. For an injective arrangement, two runners have equal disparity |v_i − v_k| exactly when the subject is their midpoint, and they are then one reading.
+  - The cascade's instants do not change, because `InWay` and `nextOpening` depend on the value only.
+  - The system S built here has one unknown per distinct disparity, while E1033 has one per runner. Lean's S is E1033's S restricted to equal unknowns for equal readings. When the seven disparities are distinct, the two systems coincide.
+  - They classify differently in one case: w is the twin of x′. E1033 calls that S feasible, because w ≠ x′ as runners and v_w is free. Lean merges the two, so w = x′ holds and S is infeasible when k ≤ 3l.
+  - The previous-setter exclusion at the landing is a statement about the value x′, so in Lean it covers the twin too. That is a fact about the arrangement, not about S.
+  - Whether runner-indexed or value-indexed S is the right object for a reading's twin was not examined [owed if needed].
+- **No mechanical link to the Python population.** E1033 section 2's encoding and `cascadeSeq` are matched by reading them; no script compares their transcripts [owed if needed].
+- **The order forms are still excluded,** as in E1033 and E1034.
+- **Termination is not used.** The theorem applies to every non-fixed move. It does not assert that the cascade reaches a fixed point (rule 4).
+
+**Consequence (scope stated).** E1033's lemma now applies in Lean to the real cascade: at every non-fixed move of the cascade from 1/(8 d_min), for any arrangement of eight runners and any subject, its hypotheses hold with x′ the previous setter, and the arrangement satisfies the last-instant forms [L]. The system is indexed by distinct disparities (section 4). In particular, the previous setter never blocks the landing at its zone ahead when that lap is at most 3l [L]. What this does not give is unchanged from E1033: with the order forms, the lemma remains owed.
+
+**Owed:**
+- The lemma with the order forms.
+- The 3 remaining dz = 1 N extensions.
+- A mechanical comparison of `cascadeSeq` with the Python transcripts, if needed.
+- Runner-indexed against value-indexed S when a reading has a twin, if needed.
+- E1032's remaining owed items stand.
+
+## E1036 (2026-12-05): the last-instant lemma with the order forms — the same condition, ¬(w = x′ ∧ k ≤ 3l); in Lean on the real cascade, axiom-clean [P, paper; T exact on 2,042; L `LonelyRunnerFresh/Fresh/LastInstantOrder.lean`]
+
+Owner, chat, verbatim: *"Now prove it with the order forms"* (E1033 to E1035 owed item). Rules v6.
+
+**Map:** the same place as E1033 to E1035: the move instant P = R_{n−1}, the landing R_n, and a clear reading w at its zone ahead. The order forms are added to the system at that place.
+
+**1. Exact check first [T exact; `experiments/n8/break_attempt_v1/order_forms_v1.py` / `.out`].** I took E1033 section 2's 2,042 next-zone extensions and added the order forms u_a > u_b for ρ_a < ρ_b (strict; every set has distinct readings, asserted in the script).
+- Predicted infeasible (w = x′, k ≤ 3l): 350, each with an exact certificate on S alone.
+- Predicted feasible: 1,692.
+  - No exact certificate on S plus the order forms was found for any of them.
+  - The section 2 construction (v₀ + δu, δ halved from 1/2) satisfies every form of S and every order form exactly in all 1,692.
+  - v₀ is weakly order-consistent in all 1,692.
+- Failures and contradictions: 0.
+
+The script's construction is section 2's, except two choices that differ from the Lean file: case B's r is the midpoint of its interval, and δ is found by halving. Case A's q_w, ((8k−1)/r + 8k−1)/2, is the same number as the Lean file's (8k−1)(2+ε)/(2(1+ε)).
+
+**2. Statement and proof [P, paper].**
+
+**Statement.** Readings ρ_y > 0, pairwise distinct, u_y = 1/ρ_y. At a move of the cascade, P = R_{n−1} = (8l′+1)u_{x′}, R_n = (8l+1)u_x. The system S (unknowns v > 0, P(v) = (8l′+1)v_{x′}):
+- (L) (8l−1)v_x < P(v) < (8l+1)v_x.
+- (I) for each y ≠ x in the way at P, on lap j_y: (8j_y−1)v_y < P(v) < (8j_y+1)v_y and (8j_y+1)v_y ≤ (8l+1)v_x.
+- (C) for each y ≠ x clear at P, on lap k_y = ⌊ρ_y P/8⌋: (8k_y+1)v_y ≤ P(v) ≤ (8k_y+7)v_y.
+- (E) w clear at P, w ≠ x, k = k_w + 1: (8k−1)v_w < (8l+1)v_x < (8k+1)v_w.
+
+The order forms (O): v_a > v_b whenever ρ_a < ρ_b.
+
+**Lemma (with the order forms).** S together with (O) is infeasible if and only if w = x′ and k ≤ 3l, the same condition as for S alone (E1033).
+
+**Proof.**
+
+*Only if.* Adding forms cannot make an infeasible system feasible, and S alone is infeasible when w = x′ and k ≤ 3l (E1033).
+
+*If, step 1: mixing.* The arrangement's own u = 1/ρ satisfies (L), (I), (C) (E1035) and (O) strictly. Suppose v₀ > 0 satisfies S and (O) weakly: ρ_a < ρ_b implies v₀_a ≥ v₀_b.
+- Every form of (L), (I), (C) is linear in v and holds at v₀ and at u, so it holds at v₀ + δu for every δ ≥ 0; a strict form stays strict.
+- (E)'s two forms are strict at v₀. Write them as A₀ > 0 and B₀ > 0 at v₀, and A₁, B₁ at u. They hold at v₀ + δu for 0 < δ ≤ min(A₀/(|A₁|+1), B₀/(|B₁|+1)), since A₀ + δA₁ ≥ A₀ − δ|A₁| ≥ δ > 0, and likewise for B.
+- (O): v₀_b ≤ v₀_a and u_b < u_a give v₀_b + δu_b < v₀_a + δu_a for δ > 0.
+
+So v₀ + δu satisfies S and (O).
+
+*If, step 2: an order-respecting v₀.* Scale P = 1 and give each reading a position q_y = 1/v₀_y:
+- x′ at 8l′+1;
+- x at (8l+1)/r;
+- a reading in the way on lap j at (8j+1)/(1 + (r−1)/(2j));
+- case A (w ≠ x′): w at q_w, and every clear reading in w's zone whose position is above w's at (q_w + 8k−1)/2;
+- every other clear reading at 8k_y + 4, the middle of its zone.
+
+Parameters:
+- Case A: r = 1 + ε with ε = 1/(8(l+k)), and q_w = (8k−1)(2+ε)/(2(1+ε)). Then 8k−4 < q_w < 8k−1 and 8k−1 < r·q_w < 8k+1.
+- Case B (w = x′, k ≥ 3l+1): r = (8k − 1 + 1/(8l))/(8k−7). Then 8k−1 < r(8k−7) < 8k+1.
+
+In both cases 1 < r, (8l−1)r < 8l+1 and r − 1 < 1/2.
+
+*Class bounds.* Every q_y lies in its reading's class: (8j−1, 8j+1) for a reading in the way on lap j, and [8k_y+1, 8k_y+7] for a clear reading. For the in-way formula, (8j−1)(r−1)/(2j) < 4(r−1) < 2. The class bounds give (L), (I)'s two forms and (C). The max form: (8j+1)/q_y = 1 + (r−1)/(2j) ≤ r for j ≥ 1. (E): (8l+1)v₀_x = r; in case A by the q_w inequalities, in case B because q_w = 8l′+1 = 8k−7.
+
+*Weak order.* The actual positions p_y = ρ_y P are ordered as ρ.
+- If p_a < p_b and the readings are in different classes, the class intervals are ordered, so q_a ≤ q_b.
+- Same in-way lap: x is lowest, because the max choice gives p_y ≥ p_x for every y on lap l. Its position (8l+1)/r is at most the common value; the others are equal.
+- Same clear zone: x′ is lowest, at the zone's bottom 8l′+1. In w's zone (case A), readings below w are at 8k−4 < q_w < (q_w + 8k−1)/2, the value for readings above w. Every other zone is constant.
+
+Steps 1 and 2 give a point of S and (O) whenever ¬(w = x′ ∧ k ≤ 3l). ∎
+
+**3. Lean [L; `LonelyRunnerFresh/Fresh/LastInstantOrder.lean`, new file, uncommitted, 525 lines].** It imports `Fresh.LastInstantBridge` and uses its objects unchanged.
+- `Fresh.LastInstant.order_feasible` (abstract, any index type ι and relation `lt`): step 1. Hypotheses: v₀ > 0 satisfies `S` and is weakly ordered by `lt`; u > 0 satisfies (L), (I), (C) and is strictly ordered by `lt`. Conclusion: some v > 0 satisfies `S` and is strictly ordered. δ is the explicit minimum of section 2.
+- `Qf`: step 2's positions.
+- `Q_bounds`: the class bounds.
+- `Q_pos`: positions are positive.
+- `Q_mono`: the weak order (ρ_a < ρ_b ⇒ q_a ≤ q_b), all cases of section 2.
+- `Q_S`: the construction satisfies `S`.
+- `lastInstantOrder_bridge_iff`: on the real data at one move, for w ≠ x not in the way at tP, with k = zone w + 1, (∃ v > 0, `S` ∧ ∀ a b, (a : ℝ) < b → v b < v a) ↔ ¬(w = x′ ∧ k ≤ 3l).
+- `cascade_lastInstant_order`, `arrangement_lastInstant_order`: at every non-fixed move of the cascade from 1/(8 d_min), there are x, x′, l′ with `PrevSetter`, `LastInstantData` (E1035) and the order-forms iff for every clear w ≠ x. Hypotheses: `IsArrangement v`, `IsDmin v k m`, the move index, and that the move is not a fixed point.
+
+**4. Gate [`./check.sh Fresh/LastInstantOrder.lean`; `experiments/n8/break_attempt_v1/last_instant_order_axioms_v1.out`].**
+- check.sh type-checks the file with no errors and no warnings. Its scan reports sorry 0, native_decide 0, axiom 0, admit 0 and unsafe 0; the Prop registry reports 0 untagged (the file adds no `Prop` definition).
+- `#print axioms` gives `[propext, Classical.choice, Quot.sound]` for all 10 theorems: `comb_lt`, `comb_le`, `order_feasible`, `Q_bounds`, `Q_pos`, `Q_mono`, `Q_S`, `lastInstantOrder_bridge_iff`, `cascade_lastInstant_order`, `arrangement_lastInstant_order`. The output also records the `#check` of `order_feasible` and of `arrangement_lastInstant_order`.
+
+**5. Adversarial review and faithfulness [independent context].** A subagent was given only the statement and proof (section 2) and the Lean file, and asked what would have to be true for them to be wrong, and whether the Lean states the lemma. Result: clean.
+- **Attacks tried, none succeeded:**
+  - mixing (linearity, x′'s identity form, δ > 0, (E), (O));
+  - the parameter inequalities in both cases, including k = 3l+1 and zone 0;
+  - the class bounds for every branch;
+  - the weak order in every cross-class and same-class case, including x′ in w's zone and w at the top or bottom of its zone.
+- **Parameter grid [T exact; `order_forms_review_params_v1.py` / `.out`].** l = 1..399; k = 1..11, 3l, 3l+1, 3l+2 and 10l+5. 0 failures. The same script confirms that (L)'s entry and (E)'s entry with w = x′ are jointly feasible exactly when k ≥ 3l+1.
+- **Random exact sweep [T exact; `order_forms_review_sweep_v1.py` / `.out`, seeds 1 to 3, 20,000 draws each].** Laps and positions are drawn under the class constraints and the max choice, then the construction is built.
+  - 51,702 constructed configurations: 35,660 case A, 16,042 case B.
+  - Among them: 15,351 with x′ in w's zone, 7,558 with w at its zone's top, 4,989 at its bottom, and 1,147 with w in zone 0.
+  - 0 failures of the class bounds, of S or of the weak order at v₀, and 0 failures of S or the strict order after mixing.
+  - The script's own `edges` counter reads 0 in all three runs, so positions exactly at a class endpoint other than w's are not shown to be covered by this sweep.
+- **Faithfulness.** `lastInstantOrder_bridge_iff` states the lemma, with (O) as `∀ a b : Rd ds, (a : ℝ) < b → v b < v a`. Every clause of S matches in strictness and index convention. `order_feasible` is step 1 as written.
+  - Every hypothesis of the three top theorems is an input property: the readings, the least reading, the move data or max choice, and w clear and ≠ x. Everything else is derived.
+  - In the cascade versions, x and x′ are "some" witnesses. The bridge theorem holds for any x meeting the move data, so the iff holds for every tied setter.
+- **One unstated premise in section 2, not a gap.** "j ≥ 1" for the in-way formula needs every position ≥ 1, which holds at every move of the cascade. In Lean it is `h0`, derived by `cascade_pos_eighth`.
+
+**6. Scope.**
+- The order forms are over the distinct disparities (E1035 section 4): (O) is ∀ a b, a < b → v_b < v_a over the disparity set. For seven distinct readings this is E1033's v₁ > … > v₇.
+- E1033 section 4 and E1032 section 4 said that, without the order forms, the last move instant cannot exclude a next-zone blocker except in the previous-setter case. That now holds with the order forms too [P, L]. A class F exclusion with J's edge two or more moves back (E1032, 54 of 54 [LP floats]) needs forms from before R_{n−1}.
+- Termination is not used (rule 4).
+
+**Consequence (scope stated).** At every non-fixed move of the cascade from 1/(8 d_min), for any arrangement of eight runners and any subject, the forms observed at the move instant (link n, in-way, max, clear, and the order of the readings) exclude a blocker at its zone ahead only when the blocker is the previous setter with k ≤ 3l, and then by link n and the extension's entry alone [P; L]. Every other next-zone exclusion in the transcript must use a form from an earlier instant.
+
+**Owed:**
+- The 3 remaining dz = 1 N extensions.
+- Which earlier forms supply class F's exclusions, as a statement (E1032 section 4 gives where J's edge is fixed, in LP floats).
+- A mechanical comparison of `cascadeSeq` with the Python transcripts, if needed.
+- E1032's remaining owed items stand.
+
+## E1037 (2026-12-06, ZCode session): the NStarK 6 cluster-band tree pipeline, built and landing — emitter v6 (range fix + strip carve + pointwise-resistance terminal + deep-sibling merge), bands 1-11 run, the Lean chunk pipeline (Aux landed; band-1's 74 chunks emitted, pilot gating), the assembly emitter written [in progress; this entry is the resumable state]
+
+**Scope note.** The task resumed the E987/E988 line (paused at E1000 by the owner's "window from the cascade" ruling; E1021's ACTUAL_REMAINING_WORK_v3 keeps NStar6/7 as consumer discharge with the NStar correction narrowing what they close). The three named hypotheses (`Fresh/NStarSixAssemble.lean`): hfi (strip 5b ≤ c < 25b, 4-var pieces), hmid (cluster ∧ ¬wide), hct (c ≤ (5/2)b). This session builds the cluster-band trees that discharge hmid+hct over the region they cover; what the trees cannot certify is named exactly (the residue hypothesis `hres`), so the honest end-state is: hfi + rotation-backward + `hres` (the tree-uncovered cluster residue), NOT only hfi + rotation-backward.
+
+**1. Emitter audit found a LATENT v3 bug; emitters v4/v5/v6 (all new instruments, nothing replaced).** `nstar6_tree_emit_v3.py`'s `R_LO/R_HI` were reading-1 arc EDGES packed as tuples, but `certify_box` enumerated them as HUNTING RANGES [1/6, 7/6] and [5/6, 11/6] — ranges sticking out of reading 1's good arcs [n+1/6, n+5/6] (the payload's hr1/hr2). Measured LATENT: 0/12,870 v3 leaves violate the reading-1 arc (bands 1-3, so v3's landed counts stand). v4 = v3 with the true arcs ((1/6, 5/6), (7/6, 11/6)) + the strip carve (cells fully in c ≥ 5b dropped — the hmid/hct region is c < 5b). v5 = + plane-aligned pre-cut at t = 4a+4s + certification-aware split score (width × reading magnitude). v6 = + the pointwise-resistance terminal rule and the deep-sibling merge: a box whose CENTER point has NO cap-1 window (exact point evaluation) cannot be partitioned into certifying leaves — its subtree is residue; the rule is depth-floored at DRES = 12 after the pilot caught shallow fires collapsing 1/16 of band 1's volume into one residue box (the resistant POINT is exact, the whole BOX is not — below DRES the tree bisects on to isolate the point). Merge: a split whose children are both residue becomes one residue box (sound; residue region only grows). Measured (MAXD 14, bands 1-3): band 1: 5,770 leaves / 0 resist / 1,209 deep / 89 strip; band 2: 5,550 / 0 / 1,806 / 124; band 3: 2,811 / 0 / 1,566 / 118 — total 13,958 leaves + 4,439 residue boxes; every leaf passes the emitter's exact corner re-check (117,833 checks, 0 violations; reading-1 arc + shift arcs at the box endpoints + cap-1 length at c_lo). The pointwise-resistant set is TINY (≤ 88 boxes/band at MAXD 26): the E987 census's "residual needs the d-split" zone is box-resistance (pointwise windows exist; the box-level mixed-endpoint window shrinks) — the residue is boundary-straddling slivers, refinable additively by extending the tree at the residue nodes.
+
+**2. The region arithmetic (what the trees cover, exactly).** Band A root cell: a ∈ [A, A+1], s = b−a ∈ [0, 4(A+1)], t = c−b ∈ [0, 8(A+1)], c < 5b. Union over A = 1..N covers the cluster with b ≲ 5a and c − b ≤ 8(⌊a⌋+1). TWO region gaps are outside ALL cells and cannot be closed by any finite number of these bands: U1 = {b/a ≳ 5, c/b < 5/2} (unbounded b; the ¬wide part of the cluster at large b), U2 = {b ∈ (2(A+1), 2.5(A+1)), c − b > 8(A+1)} (the c/b ∈ (~3.2, 5) corner with b/a ∈ (2, 2.5)). These go to `hres` (the residue hypothesis) — they need either extended-cell bands (t-root up to 20(A+1), which explodes leaf counts) or a NEW analytic family (the k=5 `w1_band`/torus analogue). ALSO the band cutoff: bands 4-11 emit, beyond that a ≥ 12 goes to `hres` pending an analytic tail (the census's 100%-sampled success at a ≥ 12 is not a proof).
+
+**3. The Lean pipeline (new files only; the landed payload untouched).** `Fresh/NStarSixTreeAux.lean` LANDED [L; `win_leaf6_cap_n1`, `leaf_cap1_r0`, `leaf_cap1_r1`, `leaf_cap1`, all `[propext, choice, Quot.sound]`, one complete run, 81s]: the W1 payload (window inside reading 1's SECOND arc [7/6, 11/6] — the emitted range-1 leaves; `win_leaf6_cap` is W0-only) and the ONE-CALL leaf wrapper (`leaf_cap1`, rn ∈ {0,1} dispatch): box bounds as explicit args (literals at call sites), arc conditions stated AT THE BOUNDS — every emitted leaf closes by norm_num/linarith only. Per band: `Fresh/NStarSixTree_Band<A>Res.lean` (the residue region defs — ob_<A>_<k> = InBox6 over the k-th openlist box, balanced or-tree for O(log n) dispatch; defs only), `Fresh/NStarSixTree_B<A>c<j>.lean` (≤128-leaf subtree chunks: per-leaf theorems + the subtree totality by rcases recursion mirroring the emitted bisection; residue nodes dispatch to the chunk's hres via the or-tree path; strip nodes contradict c < 5*b), `Fresh/NStarSixTree_Band<A>.lean` (the band totality over the root cell). Bands 1-3 emit: 74 + 63 + 37 = 174 chunks. Emitter `nstar6_tree_lean_emit_v1.py`; four pilot bugs caught by the first compile gate and fixed (fraction literals need outer parens; Res def ordering (padding leaves before the or-tree); missing namespace opens; leaf-call arg alignment + the hwl proof type must match the instantiated argument shape syntactically — Real literal sums are not defeq-normalizing).
+
+**4. Resumable state.** Instruments: `nstar6_tree_emit_v6.py` (per band: `python3 -I nstar6_tree_emit_v6.py A MAXD nstar6_bandA_v6.json`; band ≥ 4 needs MAXD ≈ 14 + ⌈log2 A⌉ — MAXD 14 collapses at A ≥ 4), `nstar6_tree_lean_emit_v1.py` (per band json → Res + chunks + band file), `nstar6_final_emit_v1.py` (band list → `Fresh/NStarSixTreeFinal.lean` with `nStarK_six_data_of_tree (hfi) (hres)`), queue `nstar6_queue_bands_v2.sh A...` (sequential, resumable, gates rc + errlines + axiom print). Compile recipe: the fresh-tree LEAN_PATH chain, `-o` into LonelyRunnerFresh/build. Done this session: Aux compiled ✓; Band1Res compiled ✓ (78s); B1c0 compiling under heavy load (cap51's batch at load 64-119, 23 lean processes — one compile at a time on this side honored). Next: gate c0 → queue band 1 → bands 2-3 → emit+gate `NStarSixTreeFinal.lean` (bands 1-3) → bands 4-11 emit + queue.
