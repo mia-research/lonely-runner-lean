@@ -1,0 +1,12 @@
+Rules: 1, 7, 8, 14, 15, 18, 22.
+
+Delivered [script](study_exact_v1.py), [results](RESULTS_v1.md) and [raw-output index](artifact_manifest_v1.json).
+
+**PARTIAL:**
+
+- A: 388,306 tuples, all g4 ≤ 7.
+- C: 474,437 tuples, all g4 ≤ 9/2.
+
+No empty clear sets were found. All 1,262 selected cascades passed checks (a)–(d).
+
+The larger requested boxes and the whole g4 ≤ 20 pruning comparison remain **OWED**. Delivered, not accepted.

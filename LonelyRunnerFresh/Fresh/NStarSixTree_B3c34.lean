@@ -1122,7 +1122,6 @@ theorem nst6l_3_2594 (a b c d : ℝ) (h1 : 1 ≤ a) (hcd : c ≤ d)
     ⟨by norm_num, by norm_num⟩
     (by norm_num : 1 / (3 * ((3 : ℝ) + ((31 : ℝ) / 2) + ((467 : ℝ) / 16))) ≤ ((53 : ℝ) / 297) - ((56 : ℝ) / 327))
 
-/-- the chunk's totality over its box -/
 set_option maxHeartbeats 2000000 in
 theorem nst6sub_3_34 (a b c d : ℝ) (h1 : 1 ≤ a) (hcd : c ≤ d) (hcl : c < 5 * b)
     (hres : ∀ x y z w : ℝ, 1 ≤ x → z ≤ w →

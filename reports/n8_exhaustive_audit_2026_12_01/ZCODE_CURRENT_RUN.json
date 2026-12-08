@@ -1,7 +1,7 @@
 {
   "scope": "n=8 Lonely Runner programme: the report-only native mechanism workflow under reports/n8_exhaustive_audit_2026_12_01/ and its native_mechanism_phase_2026_12_02/ directory. Active proof data, the canonical audit manifest and SQLite are outside this scope.",
-  "controller_id": "codex_lead",
-  "controller_epoch": "codex_lead_2026_12_04_01a240a8",
+  "controller_id": "zcode_lead",
+  "controller_epoch": "zcode_lead_2026_12_05_b69be099",
   "owner_authorization_ref": [
     "owner message, 2026-12-04 (root session): control handed to ZCode root, allocating work to codex, claude and subagents",
     "owner message, 2026-12-04 about 12:57 AEST: codex released; commit as we go; concentrate on one item (CURRENT_STATE.zcode_root_2026_12_04.owner_instructions_2026_12_04_1257_aest)",
@@ -11,13 +11,14 @@
     "Owner message in Review zcode proof workflow, 2026-12-04: requests Codex lead coordinating Claude/ZCode/lower-cost Codex, stable goal, prior-work reconciliation and independent process oversight.",
     "Subsequent owner steering in this chat: concentrate on tail completion before moving on; use another item only at a genuine dependency bottleneck; continue active-chat work.",
     "Subsequent owner steering: use available ZCode weekly reset when low, claim free bonus-token offers encountered during normal work; supplied already-claimed100M allowance screenshot and Claude capacity.",
-    "Owner correction in this chat: tail pursuit is item1of4 of Actual Remaining Work; preserve the overarching new framework and remaining items2-4; original framework reattached."
+    "Owner correction in this chat: tail pursuit is item1of4 of Actual Remaining Work; preserve the overarching new framework and remaining items2-4; original framework reattached.",
+    "Owner message, 2026-12-05 (ZCode native session): 'lets start' on reports/n8_exhaustive_audit_2026_12_01/ZCODE_TAKEOVER_2026_12_05_v1.txt (sha256 44b469b2048f91dc57c07ee803278a3f339935274e07205dec507884b73615b2). ZCode claims the successor controller/epoch under items 51 and 60; standing instructions of the record (path-scoped commits without asking; no pushing; no stationary runner; no imported proof shapes) carry over."
   ],
-  "execution_provider": "Codex stopped by owner; ZCode designated successor, no native task dispatched by Codex",
-  "execution_handle": "none active; Codex chat01a240a8-e94a-7ec3-95a4-d12cfdfc1af6 stopped; handover pending ZCode pickup",
-  "mode": "codex_stopped_owner_requested_zcode_takeover",
-  "wakeup_mechanism": "none for Codex: pursuit goal paused; no schedule or automatic resume",
-  "last_runtime_observation": "At owner STOP: all root compiler/Claude jobs terminal and all Codex subagents completed. Common50 remains accepted; full tail/open programme remain incomplete. Native ZCode reported idle by owner; Codex access timed out and no allowance task was dispatched.",
+  "execution_provider": "ZCode native session is lead and sole serial Lean compiler owner; bounded tasks go to ZCode subagents (Start Plan / GLM bonus allowance per owner) and to Claude only when verified available; Codex research stopped by owner",
+  "execution_handle": "ZCode session sess_b69be099-b016-45e4-b8fe-184b91074524, active chat",
+  "mode": "zcode_lead_active_tail_first",
+  "wakeup_mechanism": "active chat: subagent notifications and awaited local process receipts; no timer, schedule or automation",
+  "last_runtime_observation": "2026-12-05, after the owner's correction: the generation-38 `next` had turned the tail into a stand-alone clearance statement; retired. The 1,262 recorded tail cascades are read through the cascade's own rule (apgrid_map_v1); the relay's end is not understood; the December study stopped at g4 at most 7 on its budget; a single-runner family run on the 7-move record, then a continuation through g4 = 10, are proposed and await the owner's go.",
   "frontier": {
     "common_import": "IntegratedNativeResultsV50",
     "check_record": "native_mechanism_phase_2026_12_02/IntegratedNativeResultsV50.check_v4.json",
@@ -39,8 +40,8 @@
       "state": "promoted verbatim to native_mechanism_phase_2026_12_02/ZCodeComparableTailTarget2026_12_04_v1.md (read-only copy, same sha256); read by root in full",
       "result": "Paid without named readers or supplied moves: normalized_tail_forced_two_handovers; normalized_tail_third_handover; step_or_lonely; second_window_forced_three_handovers. Core NOT UNDERSTOOD: no smaller forcing statement found. Honest specification S_iso: every normalized tuple with g 0 = 1, monotone, in the comparable family, has a lonely instant at some time. The note says S_iso does not supply TailBelow17."
     },
-    "next": "ZCode: read reports/n8_exhaustive_audit_2026_12_01/ZCODE_TAKEOVER_2026_12_05_v1.txt and claim successor controller/epoch before shared-state writes; take over the original tail-first programme. Codex must not resume research automatically.",
-    "state": "OWNER STOP: Codex research stopped and goal paused. Common50 physical dichotomy is checked, full comparable tail and global programme still open. Transfer document ready; ZCode is owner-authorized successor but native pickup is not falsely claimed.",
+    "next": "ZCode lead, item 1 (ARW v4 item 1), in the owner's frame (RULES v5 rule 1; owner correction 2026-12-05: existence is proved at the AP/grid, and the task is the forced displacement). From the two actual moves 1/8 -> B -> C: classify the reader at C and follow the cascade by its own rule (E964/E965) to the isolation. The pattern on the 1,262 recorded tail cascades is read (lead_coordination_2026_12_05_zcode/apgrid_map_v1) and the recorded exceptions are tabulated (map14_v1). Owed: why the relay ends for a general arrangement (the bound on the landing; E974; E938 item 2). Pending the owner's go, in rule 22 order: (1) one bounded single-runner family run on the 7-move record (1,4,5,6,7,26,136) and its neighbours, no other member of that family being recorded; (2) the authorized comparable-family study on the integer family through g4 = 10 (shells 8 to 10, 3,097,425 tuples), then map those cascades. No stand-alone clearance targets. Every reply, brief and log entry goes to the rules-auditor before it is sent.",
+    "state": "ZCODE LEAD ACTIVE (epoch zcode_lead_2026_12_05_b69be099). Re-anchored on the owner's displacement frame 2026-12-05 after the owner's correction. Pattern step done on the 1,262 recorded tail cascades; the relay's end is NOT UNDERSTOOD. Common import IntegratedNativeResultsV50 unchanged; TailResidualIntegerProfileV1 and V2 (packaging of a retired clearance target) are not integrated. The tail and the global programme are open.",
     "step_2_displacement_question": {
       "worker": "claude",
       "note": "claude_scratch_2026_12_04/ZCodeComparableTailForcingNote2026_12_04_v1.md",
@@ -257,6 +258,47 @@
       "result": "lead_coordination_2026_12_04/Q80_NOBAND_SINGLE_FEASIBILITY_v1/RESULT_v2.json",
       "stop": "No adjacent-core series, broader sweep or partial-helper formalization follows.",
       "handover": "lead_coordination_2026_12_04/LEAD_HANDOVER_Q80_FEASIBILITY_UNSAT_v2.txt"
+    },
+    "zcode_lead_reanchor_2026_12_05": {
+      "owner_correction": "owner message 2026-12-05: \"we've lost the plot here ... some agent is telling me we don't have existence? phi (n) proves existence\"",
+      "source_of_the_message": "the lead's worker briefs A and B (ZCodeLeadBrief_A/B_..._v1) turned the record's domain (commensurate integer profile, D arbitrary; this key's former `next`) into a stand-alone clearance statement to be proved by assuming failure",
+      "retired": "integer clearance target of briefs A/B v1; no further work in that frame. Worker A stopped after PACKET_A_RESULT_v1; worker B delivered PACKET_B_RESULT_v3",
+      "not_integrated": [
+        "native_mechanism_phase_2026_12_02/TailResidualIntegerProfileV1.lean (kernel exit 0, verdict of record FAIL: two defs unprinted)",
+        "native_mechanism_phase_2026_12_02/TailResidualIntegerProfileV2.lean (verdict of record PASS; packaging of the retired target)"
+      ],
+      "pattern": {
+        "files": "lead_coordination_2026_12_05_zcode/apgrid_map_v1/ (map_v1, map2_v1, map3_v3, map4_v1, map5_v1, map6_v1, map7_v1, map8_v1, map9_v1, map10_v3, map11_v2, map12_v1, map13_v3, map14_v1; map3_v1, map3_v2, map10_v1, map13_v1, map13_v2 are superseded versions kept on disk)",
+        "scope": "the 1,262 recorded selected traces of comparable_family_study_2026_12_04 (integer g4 at most 7; half-integer g4 at most 9/2); not the full family",
+        "findings": [
+          "nobody in the way at R = 1 in 878 traces, and 0 moves exactly then (full boxes: PATTERN_v2 section 1, isolatedAt_grid_iff [L])",
+          "one or two readings in the way in 384 traces; the first move goes to the largest of their openings; 177 fix there",
+          "all 726 recorded handovers land on an opening (8n+1)/v of the setter v, the readers being those with x/v within 1/(8n+1) of 8k/(8n+1) = E964/E965; Lean isMove_mem_openings, inWay_at_stop_iff [L; statements read by the lead, not re-compiled] [T 726/726]",
+          "in all 173 traces where an AP reading sets a move the AP readings set in the AP chain's order of E963, the first always 7 at R = 9/7 [T 173/173]",
+          "of the 207 traces with two or more moves [T 207/207 on the first setter]: 179 have a grid reading then a slower reading one unit short of its grid point (in the way at (a+1)/a exactly when x < 2a, x below 7a [P; 186 of 186]); 28 others in rows 7, 2, 19 (map14_v1); every handover written out through the rule (map13_v3_handovers.txt)",
+          "33 setter-word shapes by rank; 8 among every word of at most two moves (observation on recorded traces)"
+        ],
+        "rule_22_on_the_28": "row 7 (first setter half a unit off the grid): its second handover is the main kind's, its first differs; row 2 (second setter on a grid point, in the way at R = 1): different from the main kind's second handover; row 19 (second setter clear at R = 1, its first arc after R = 1 holding the first opening): the main kind's second setter is the boundary case of the same thing",
+        "not_understood": [
+          "why the relay ends for a general arrangement (the bound on the landing; E974; E938 item 2)",
+          "what marks off the 7-move record (1,4,5,6,7,26,136); no other member of its family is recorded; nearest source: the second-core note, same first six setters (takeover item 46)"
+        ]
+      },
+      "worker_deliveries": {
+        "A": "PACKET_A_RESULT_v1: Theorem 3.3 (cores (1,3,4,5,7) and (1,4,5,6,7), integers 18 <= e < f, f >= 52, not 3e < f < 56: a lonely instant in the core cell [25/56, 15/32]) [P; a PROVISIONAL: covering step and a PROVISIONAL: counting tool step in the pair lemma]; rule 8: the cell holds a lonely instant on 205 of 205 recorded members, the cascade lands inside it in 1",
+        "B": "PACKET_B_RESULT_v3: Lemmas 1, 4, 5, 6, E, F, 9 (D = 1, strictly increasing integer profile); Lemma 9 hypotheses hold on no recorded trace with seven distinct integer readings",
+        "lead_check": "read by the lead, not re-proved: B Lemmas 1, 4, 5, 6, 9 (E and F read without an artifact; both carry PROVISIONAL steps); A Theorem 3.3's phase intervals; no second reader yet"
+      },
+      "study_scope": "the December study stopped at g4 at most 7 (integer) and h4 = 9 (half-integer) on its 120-second budget; every recorded cascade has at most two readings above 7; integer shells 8 to 10 hold 3,097,425 tuples; timing dry run at bound 6 into study_timing_dryrun_v1/: 143,020 integer tuples in 112 s",
+      "proposal_pending_owner_go": "rule 22 order: (1) one bounded single-runner family run on the 7-move record (1,4,5,6,7,26,136) and its neighbours; (2) the authorized study on the integer family through g4 = 10 (new output directory, same selection groups; its per-tuple decision is PROVISIONAL: covering, only its cascades would be used), then map those cascades; neither started",
+      "rules_audit": "replies and briefs before owner report v7 went to no rules-auditor; v7 was sent while its audit was running (the lead's call); five audit passes reconciled: v7 (ten block-level findings, corrected in v8a; its own 28-for-16 count corrected by map12_v1), v8b (five block findings) and v8a (four small findings), v8c (overlapping groups; (iii) missing), v8d (a wrong reading, truncated artifact labels, the lemma's range, the rule-22 order), v8e and the log entry (wording); v8f is v8e with the last two replacements and was sent after that pass; briefs A/B v1 were dispatched before any audit returned",
+      "capstone_compile": "capstone_check_v1 run2 is harness-invalid (driver v4: new oleans not on the search path; ChainBoxCompute fails in its own right, undiagnosed); stopped and labelled in records/run2/README_HARNESS_INVALID_v1.txt; no verdict on those theorems",
+      "owner_reports": [
+        "owner_report_sent_v7.md",
+        "owner_report_sent_v8a.md",
+        "owner_report_sent_v8f.md"
+      ],
+      "log_entry": "docs/n8/RUNNING_LOG_order8_v1.md E1025: WRITTEN"
     }
   },
   "running_run_ids": [],
@@ -267,18 +309,20 @@
     "closed-domain mechanism classification (not resumed)",
     "band and tranche residue (other sessions' pipelines)",
     "Canonical exhaustive replay Batch13 and cap49 gate: not restarted by lead setup",
-    "Owner2026-12-05 stopped Codex and paused its research goal; ZCode takeover document ready."
+    "Codex research goal paused by owner 2026-12-05; Codex must not resume automatically."
   ],
   "review_gate_ids": [
     "OWED: Claude rules-auditor re-check of owner reports v5, v6, v7 and of two substitute-audited briefs. Owner reports v8, v11, v13 audited by the Claude agent; the open item is rule 21 on the run sheet, put to the owner.",
-    "E3 p26/q136 selected-trace source explanation and explicit complete-residue grid anchor: accepted bounded source evidence in E3_P26_Q136_SOURCE_EVIDENCE_ACCEPTANCE_v1.json. E2/E4 untraced mechanisms and the universal comparable-survivor mechanism remain unresolved."
+    "E3 p26/q136 selected-trace source explanation and explicit complete-residue grid anchor: accepted bounded source evidence in E3_P26_Q136_SOURCE_EVIDENCE_ACCEPTANCE_v1.json. E2/E4 untraced mechanisms and the universal comparable-survivor mechanism remain unresolved.",
+    "Recorded 2026-12-05 (zcode_lead_reanchor): owner report v7 sent before its rules audit returned; five audit passes reconciled (see active_item.zcode_lead_reanchor_2026_12_05.rules_audit); v8f sent after the last pass.",
+    "OWED: a second reader for the worker deliveries A and B at the scope used (the lead read B Lemmas 1, 4, 5, 6, 9 and E, F without artifact, and A Theorem 3.3's phase intervals; the pair lemma and its bound were not re-proved)."
   ],
   "owner_decisions_pending": [],
   "worker_availability": {
-    "claude": "Source reviews and candidate hand derivations DELIVERED; no Claude process currently claimed running.",
-    "low_cost_codex": "Corrected source application DELIVERED with hash; new report Lean family implementation WORKING. Independent record reviewer finished bounded RAW22 check.",
-    "zcode": "Native session working on pattern v4 repair; next mathematical grid-reference question queued. CLI failure remains separate.",
-    "process_oversight": "/root/process_oversight completed initial independent advisory and separately identified rules check; invoked at boundaries, no daemon"
+    "claude": "normal OAuth CLI gave one 41 s Sonnet response on 2026-12-04 (Codex observation); not yet exercised by the ZCode lead; standalone CodingPlan API route stopped (HTTP 429), no retry.",
+    "low_cost_codex": "stopped by owner 2026-12-05; not used by the ZCode lead.",
+    "zcode": "ZCode native session is lead; ZCode subagents are the bounded workers (owner reports the 100M Start Plan / GLM bonus allowance unused).",
+    "process_oversight": "ZCode subagent in the advisory process-oversight role; invoked at assignment, delivery, handoff, route change and exception; no daemon."
   },
   "historical_controllers": [
     {
@@ -290,11 +334,17 @@
       "epoch": "zcode_root_2026_12_04",
       "state": "previous lead; owner now requests Codex lead. Summary bdd623dc; study delivered. No old-root acknowledgement or stopped-other-session claim.",
       "record_snapshot": "ZCODE_CURRENT_RUN_BEFORE_ZCODE_codex_lead_handoff_2026_12_04.json"
+    },
+    {
+      "controller": "codex_lead (epoch codex_lead_2026_12_04_01a240a8)",
+      "epoch": "codex_lead_2026_12_04_01a240a8",
+      "state": "stopped by owner 2026-12-05; research goal paused; all its workers and jobs terminal. Transfer document ZCODE_TAKEOVER_2026_12_05_v1.txt. Historical receipts retained; not actionable; no Codex acknowledgement needed.",
+      "record_snapshot": "ZCODE_CURRENT_RUN_BEFORE_ZCODE_zcode_lead_claim_2026_12_05.json"
     }
   ],
-  "generation": 37,
-  "published_at_utc": "2026-12-04T20:24:19.942199+00:00",
-  "published_by_tag": "owner_zcode_takeover",
+  "generation": 39,
+  "published_at_utc": "2026-12-04T23:11:12.450671+00:00",
+  "published_by_tag": "zcode_lead_reanchor_2026_12_05",
   "generation_history": [
     {
       "generation": 1,
@@ -480,6 +530,16 @@
       "generation": 37,
       "at_utc": "2026-12-04T20:24:19.942199+00:00",
       "tag": "owner_zcode_takeover"
+    },
+    {
+      "generation": 38,
+      "at_utc": "2026-12-04T20:34:44.755734+00:00",
+      "tag": "zcode_lead_claim_2026_12_05"
+    },
+    {
+      "generation": 39,
+      "at_utc": "2026-12-04T23:11:12.450671+00:00",
+      "tag": "zcode_lead_reanchor_2026_12_05"
     }
   ],
   "running_runs": [],
@@ -674,7 +734,7 @@
     "overarching_goal": "Prove n=8 via the owner\u2019s AP/grid forced-displacement framework: G1 explain the actual cascade and G2 exhaustive finite mechanisms modulo d_min,d_max,scale, followed by unconditional physical per-subject Lean assembly. Tail-first is priority within this goal, not a replacement for it."
   },
   "delegation_policy": {
-    "lead": "codex_lead",
+    "lead": "zcode_lead",
     "one_active_mathematical_item": true,
     "default": "bounded Claude/ZCode/low-cost Codex workers; deterministic evidence and lead reconciliation",
     "acceptance": "independent correctness and framework review, serial checks when needed, exact-version integration; process advice alone never accepts",
@@ -685,7 +745,7 @@
     "artifact_readiness": "Distinguish WORKING, QUEUED, DELIVERED and ACCEPTED. Integration reads a frozen delivered artifact/hash receipt; do not treat changing intermediate outputs as final evidence."
   },
   "process_oversight": {
-    "agent": "/root/process_oversight",
+    "agent": "ZCode subagent (advisory process oversight; separately identified rules check); no proof acceptance",
     "role": "advisory process oversight; separately identified rules-auditor for this setup process text; no proof acceptance",
     "triggers": [
       "assignment",
@@ -738,7 +798,7 @@
     "owner_instruction": "STOP Codex research; prepare transfer; ZCode is to take over",
     "codex_goal_status": "paused",
     "codex_execution_status": "stopped",
-    "successor": "ZCode owner-authorized lead, pickup pending",
+    "successor": "ZCode owner-authorized lead; pickup claimed 2026-12-05 by publication zcode_lead_claim_2026_12_05",
     "handover_document": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_TAKEOVER_2026_12_05_v1.txt",
     "handover_sha256": "44b469b2048f91dc57c07ee803278a3f339935274e07205dec507884b73615b2",
     "accepted_frontier": "IntegratedNativeResultsV50",
@@ -748,6 +808,19 @@
     "live_Lean_or_Claude_jobs": [],
     "native_ZCode_task_started_by_Codex": false,
     "proof_compiler_ownership": "ZCode lead on pickup; Codex no longer compiling",
-    "instruction_to_successor": "Read the handover, verify local accepted artifacts, then claim controller/epoch with the existing publisher before writing shared state. No further Codex permission needed."
+    "instruction_to_successor": "Read the handover, verify local accepted artifacts, then claim controller/epoch with the existing publisher before writing shared state. No further Codex permission needed.",
+    "zcode_pickup_2026_12_05": {
+      "session": "sess_b69be099-b016-45e4-b8fe-184b91074524",
+      "verified_before_claim": {
+        "takeover_sha256": "44b469b2048f91dc57c07ee803278a3f339935274e07205dec507884b73615b2",
+        "TailNativeCommensurabilityReductionV1.lean": "17ba7c1963af4219e813ea4dc36b12f053957489e408b3d14a936b276d54f551 (match)",
+        "TailNativeCommensurabilityPhysicalV1.lean": "6133d67316339f502614d45d98301108e90794e1e9e4d4f678ef0ad6b08b302e (match)",
+        "NEWdependency_replay_v5.json": "a364c288fd69172aed1640fc4e23bfdfd97f4c400ec81a5625856cf840357fa5 (match)",
+        "check_native_module_order_overlay_v5.py": "202360c3536f747001231c57bd857390b7c7319079e04f3a0e5a447474cd35fb (match)",
+        "IntegratedNativeResultsV50 chain": "source 27f101df..., olean 7ba841d2..., check_v4 19bd28cb..., verdict 8351a4e2... (PASS, three standard axioms), manifest 4797f4b5... (all match COMMON50 acceptance)"
+      },
+      "live_jobs_at_pickup": "none (no lean/lake/claude process; Codex app idle)",
+      "first_work": "item1 tail forcing on the commensurate integer profile"
+    }
   }
 }

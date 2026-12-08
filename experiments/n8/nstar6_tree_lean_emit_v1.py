@@ -241,7 +241,6 @@ def emit_chunk(band, root, box, j, leaf_ids, nleaves):
             L.append(f"    (by norm_num : 1 / (3 * ({lit(a0)} + {lit(s0)} + {lit(t0)})) ≤ {lit(w1)} - {lit(w0)})")
             L.append("")
     (a0, a1), (s0, s1), (t0, t1) = box
-    L.append("/-- the chunk's totality over its box -/")
     L.append("set_option maxHeartbeats 2000000 in")
     L.append(f"theorem nst6sub_{Aint}_{j} (a b c d : ℝ) (h1 : 1 ≤ a) (hcd : c ≤ d) (hcl : c < 5 * b)")
     L.append("    (hres : ∀ x y z w : ℝ, 1 ≤ x → z ≤ w →")

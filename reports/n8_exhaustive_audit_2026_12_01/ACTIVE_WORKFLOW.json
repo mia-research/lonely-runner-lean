@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "mode": "active_chat",
-  "updated_at_utc": "2026-12-04T20:24:19.942199+00:00",
+  "updated_at_utc": "2026-12-04T23:11:12.450671+00:00",
   "objective": "Prove n=8 via the owner\u2019s AP/grid forced-displacement framework: G1 explain the actual cascade and G2 exhaustive finite mechanisms modulo d_min,d_max,scale, followed by unconditional physical per-subject Lean assembly. Tail-first is priority within this goal, not a replacement for it.",
-  "controller": "codex_lead",
+  "controller": "zcode_lead",
   "governing": [
     "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/GOAL_AND_PROCESS_v3.txt",
     "OWNER_FRAMEWORK_ANCHOR_v1.txt",
@@ -23,12 +23,12 @@
   },
   "execution": {
     "refill": "Tail-first supporting packets; fallback item only at real dependency bottleneck; no unrelated pipeline restart.",
-    "compiler_owner": "codex_lead",
-    "compiler_state": "Rootsolecompiler; Common49/normalizerV2 checks complete. No compiler active.",
-    "integration_owner": "codex_lead",
+    "compiler_owner": "zcode_lead",
+    "compiler_state": "ZCode lead is sole serial compiler owner; Common50 checks complete; no compiler active at pickup.",
+    "integration_owner": "zcode_lead",
     "independent_reviewer": "correctness/framework reviewer distinct from producer; explicit coverage; process adviser has no promotion authority",
     "research_slots": {
-      "default_workers": "Claude, ZCode when verified available, low-cost Codex",
+      "default_workers": "ZCode subagents; Claude only when verified available; Codex stopped by owner",
       "process_oversight": "boundary-triggered advisory review",
       "priority": "Tail support first; bounded fallback only at genuine dependency bottleneck."
     },
@@ -38,7 +38,7 @@
       "goal_scope": "tail-phase pursuit within overarching full n8 framework goal; items2-4 remain open",
       "automatic_controller_wakeup": false,
       "mechanism": "active-chat subagent/process receipts; no schedule",
-      "status": "tail first in progress"
+      "status": "ZCode lead active; tail first in progress"
     }
   },
   "stages": [
@@ -2014,13 +2014,12 @@
       "new_research_jobs": false
     }
   ],
-  "status": "stopped_codex_common50_zcode_takeover_ready",
+  "status": "zcode_lead_active_common50",
   "resume_sequence": [
-    "Read the stable goal/process note and authoritative current-run record; run zcode_consistency_check_2026_12_04_v2.py.",
-    "Retain V46 and all paid work at exact scopes; use later overlays rather than stale ARWv4 prefix status.",
-    "Collect running tail-support verifier/source reviews and ZCode receipt; resolve exceptions before new populations.",
-    "Use bounded workers; rules-auditor check, independent correctness/frame review, serial executable check when needed, integration and receipt.",
-    "Process adviser reviews assignment/delivery/handoff; preserve old and other-session scopes."
+    "Read docs/n8/RULES_n8_v5.md, ZCODE_TAKEOVER_2026_12_05_v1.txt and ZCODE_CURRENT_RUN.json; run zcode_consistency_check_2026_12_04_v2.py.",
+    "Retain Common50 and all paid work at exact scopes; use the takeover document rather than stale earlier ARW prefix status.",
+    "Item1 tail first: forcing on the commensurate integer profile; bounded ZCode workers; rules-auditor check, independent correctness/framework review, serial Lean check by the ZCode lead, integration and receipt.",
+    "Process oversight subagent reviews assignment, delivery and handoff; preserve old and other-session scopes; no broad sweep, cap49 or audit restart."
   ],
   "goal_draft": {
     "path": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_04/GOAL_AND_PROCESS_v3.txt",
@@ -2071,7 +2070,7 @@
   },
   "latest_handoff": "reports/n8_exhaustive_audit_2026_12_01/COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt",
   "latest_check_delta": "Common47 integrated: exact GridTop54To56V7 physical continuous slice and ConsumerV4 SavedBandClearPoint exclusion accepted at stated scope; V46 paid imports retained; universal tail and G1/G2 remain open.",
-  "external_worker_poll_policy": "Collect actual process/subagent receipts; native ZCode handoff delivered, acknowledgement pending; CLI failed. FINAL delivered is not acceptance. No scheduled wakeup.",
+  "external_worker_poll_policy": "ZCode lead collects actual subagent notifications and local process receipts during active chat. No scheduled wakeup. Codex research stopped by owner.",
   "suspended_resume_queue": [],
   "conversation_completeness_review": {
     "report": "reports/n8_exhaustive_audit_2026_12_01/CONVERSATION_COMPLETENESS_REVIEW_2026_12_04_v1.txt",
@@ -2563,6 +2562,23 @@
       "native_ZCode_task_started_by_Codex": false,
       "proof_compiler_ownership": "ZCode lead on pickup; Codex no longer compiling",
       "instruction_to_successor": "Read the handover, verify local accepted artifacts, then claim controller/epoch with the existing publisher before writing shared state. No further Codex permission needed."
+    },
+    "zcode_lead_pickup_2026_12_05": {
+      "controller": "zcode_lead",
+      "epoch": "zcode_lead_2026_12_05_b69be099",
+      "at": "2026-12-05",
+      "basis": "ZCODE_TAKEOVER_2026_12_05_v1.txt sha256 44b469b2048f91dc57c07ee803278a3f339935274e07205dec507884b73615b2",
+      "verified": "pinned hashes and V50 chain match; verdict PASS; consistency check green at generation 37; no live compiler",
+      "state": "claimed; tail-first item1 in progress; no completion flag changed"
+    },
+    "zcode_lead_reanchor_2026_12_05": {
+      "controller": "zcode_lead",
+      "epoch": "zcode_lead_2026_12_05_b69be099",
+      "at": "2026-12-05",
+      "owner_correction": "rule 1 frame restored: existence is proved at the AP/grid; the task is the forced displacement; the failure-framed integer clearance target is retired",
+      "record": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_05_zcode/ (apgrid_map_v1 maps; owner reports v7, v8a, v8f)",
+      "authority": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json, active_item.zcode_lead_reanchor_2026_12_05",
+      "log_entry": "E1025 (WRITTEN)"
     }
   },
   "suspended_resume_queue_disposition": {

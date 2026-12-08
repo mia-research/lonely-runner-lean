@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-04T20:24:19.942199+00:00",
+  "updated_at_utc": "2026-12-04T23:11:12.450671+00:00",
   "objective": "Prove n=8 via the owner\u2019s AP/grid forced-displacement framework: G1 explain the actual cascade and G2 exhaustive finite mechanisms modulo d_min,d_max,scale, followed by unconditional physical per-subject Lean assembly. Tail-first is priority within this goal, not a replacement for it.",
   "post_compaction_review_2026_12_02": {
     "read_in_full": [
@@ -22,7 +22,7 @@
     "rules_review": "/root/h1_handover_mechanism approved the synthesis with scoped h1 and 25\u201329 wording.",
     "historical_status_boundaries_at_review": "Latest h1 v2 is an exact scoped landing derivation, not Lean acceptance or universal closure. The 25\u201329 parent report is partial; its claimed terminal tied-setter branch was flagged for an infeasibility correction. Existing audit jobs continue."
   },
-  "status": "stopped_codex_common50_zcode_takeover_ready",
+  "status": "zcode_lead_active_common50",
   "native_mechanism_phase": {
     "client_date": "2026-12-02",
     "directory": "native_mechanism_phase_2026_12_02",
@@ -573,14 +573,14 @@
   },
   "active_workflow": {
     "authority": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json",
-    "controller": "codex_lead",
-    "controller_epoch": "codex_lead_2026_12_04_01a240a8",
-    "status": "tail_first_phase_with_full_goal_retained",
-    "mode": "Tail-first active-chat workflow; tail-supporting parallel tasks; fallback item only at a genuine dependency bottleneck; no schedule.",
+    "controller": "zcode_lead",
+    "controller_epoch": "zcode_lead_2026_12_05_b69be099",
+    "status": "zcode_lead_active_tail_first",
+    "mode": "Tail-first active-chat workflow under the ZCode lead; tail-supporting parallel bounded workers; fallback item only at a genuine dependency bottleneck; no schedule.",
     "protocol": "Use bounded workers; rules-auditor check, independent correctness/frame review, serial executable check when needed, integration and receipt.",
     "active_item": "ARW item1: tail displacement mechanism/application; items2-4 remain open under the overarching n8 framework goal.",
-    "wakeups": "Subagent notifications and awaited external process receipts during active chat; no scheduled wakeup or guaranteed continuation after yielding.",
-    "previous_controller_record": "ZCODE_ROOT_SESSION_SUMMARY_2026_12_04_v2.md at bdd623dc"
+    "wakeups": "ZCode subagent notifications and awaited local process receipts during active chat; no scheduled wakeup or guaranteed continuation after yielding.",
+    "previous_controller_record": "codex_lead epoch codex_lead_2026_12_04_01a240a8 stopped by owner; transfer ZCODE_TAKEOVER_2026_12_05_v1.txt; earlier: ZCODE_ROOT_SESSION_SUMMARY_2026_12_04_v2.md at bdd623dc"
   },
   "rolling_cell0_2026_12_03": {
     "status": "accepted reviewed integrated",
@@ -1219,7 +1219,7 @@
     },
     "goal_status": "paused",
     "applies_to": "Historical Codex proof-goal winddown; retained paused audit/cap49/other-session scope, not this owner-requested lead review/setup.",
-    "superseded_for_new_work_by": "codex_lead",
+    "superseded_for_new_work_by": "zcode_lead",
     "pending_statuses_superseded_by": "CURRENT_STATE.zcode_root_2026_12_04.resume_queue_status"
   },
   "conversation_completeness_review": {
@@ -1743,6 +1743,23 @@
       "native_ZCode_task_started_by_Codex": false,
       "proof_compiler_ownership": "ZCode lead on pickup; Codex no longer compiling",
       "instruction_to_successor": "Read the handover, verify local accepted artifacts, then claim controller/epoch with the existing publisher before writing shared state. No further Codex permission needed."
+    },
+    "zcode_lead_pickup_2026_12_05": {
+      "controller": "zcode_lead",
+      "epoch": "zcode_lead_2026_12_05_b69be099",
+      "at": "2026-12-05",
+      "basis": "ZCODE_TAKEOVER_2026_12_05_v1.txt sha256 44b469b2048f91dc57c07ee803278a3f339935274e07205dec507884b73615b2",
+      "verified": "pinned hashes and V50 chain match; verdict PASS; consistency check green at generation 37; no live compiler",
+      "state": "claimed; tail-first item1 in progress; no completion flag changed"
+    },
+    "zcode_lead_reanchor_2026_12_05": {
+      "controller": "zcode_lead",
+      "epoch": "zcode_lead_2026_12_05_b69be099",
+      "at": "2026-12-05",
+      "owner_correction": "rule 1 frame restored: existence is proved at the AP/grid; the task is the forced displacement; the failure-framed integer clearance target is retired",
+      "record": "reports/n8_exhaustive_audit_2026_12_01/lead_coordination_2026_12_05_zcode/ (apgrid_map_v1 maps; owner reports v7, v8a, v8f)",
+      "authority": "reports/n8_exhaustive_audit_2026_12_01/ZCODE_CURRENT_RUN.json, active_item.zcode_lead_reanchor_2026_12_05",
+      "log_entry": "E1025 (WRITTEN)"
     }
   },
   "historical_runs": {

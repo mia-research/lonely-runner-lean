@@ -1,2 +1,4 @@
 root population: 2592513
 pass A: D=1-certified 2342959, refined-remainder 249554, D=1 signatures 172426, 5109s
+/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-xazkqq83', '/mp-fk97nihw', '/mp-jg42hx3m', '/mp-eaemg_jt', '/mp-ap0wcnl7', '/mp-v1xt_4mv'}
+  warnings.warn(

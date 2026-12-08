@@ -1459,3 +1459,92 @@ exec
  succeeded in 38011ms:
 {"A": {"requested_h4_bound": 60, "requested_total_tuple_count": 126713164274, "delivered_h4_bound": 7, "delivered_count": 388306, "checked_rows": 388306, "selected_rows_checked": 589, "fixed_count": 589, "named_tuple_rows_in_box": 0, "whole_shell_counts": {"1": 0, "2": 0, "3": 0, "4": 6522, "5": 33766, "6": 102732, "7": 245286, "8": 507684, "9": 948171, "10": 1641570, "11": 2678799, "12": 4164788, "13": 6235793, "14": 9046976, "15": 12767315, "16": 17614022, "17": 23795548, "18": 31609507, "19": 41249171, "20": 53085819, "21": 67477989, "22": 84833331, "23": 105549965, "24": 130122863, "25": 158978775, "26": 192806904, "27": 232174879, "28": 277716120, "29": 330071775, "30": 390062730, "31": 458441610, "32": 536044470, "33": 623849325, "34": 722422740, "35": 833439372, "36": 957735188, "37": 1096299027, "38": 1250488657, "39": 1421588297, "40": 1610759287, "41": 1819629592, "42": 2048890747, "43": 2301403852, "44": 2578312502, "45": 2881145637, "46": 3211725493, "47": 3572090492, "48": 3963876359, "49": 4389345304, "50": 4849277596, "51": 5348256708, "52": 5887656628, "53": 6469756954, "54": 7096738560, "55": 7771639948, "56": 8496856678, "57": 9275046709, "58": 10109502434, "59": 11000087707, "60": 11955327601}, "status": "passed"}, "C": {"requested_h4_bound": 60, "requested_total_tuple_count": 118796645238, "delivered_h4_bound": 9, "delivered_count": 474437, "checked_rows": 474437, "selected_rows_checked": 673, "fixed_count": 673, "named_tuple_rows_in_box": 0, "whole_shell_counts": {"2": 0, "3": 0, "4": 0, "5": 0, "6": 2053, "7": 33439, "8": 122538, "9": 316407, "10": 673162, "11": 1264307, "12": 2180267, "13": 3539153, "14": 5480316, "15": 8161671, "16": 11783841, "17": 16563335, "18": 22746606, "19": 30598078, "20": 40411416, "21": 52528797, "22": 67338246, "23": 85229799, "24": 106677862, "25": 132152362, "26": 162219262, "27": 197479822, "28": 238556692, "29": 286087966, "30": 340869392, "31": 403650067, "32": 475258483, "33": 556651667, "34": 648538201, "35": 752307139, "36": 867813233, "37": 996917325, "38": 1140922225, "39": 1301076124, "40": 1478529189, "41": 1674844504, "42": 1890942133, "43": 2129149363, "44": 2390798339, "45": 2677399599, "46": 2990730919, "47": 3332769483, "48": 3705143837, "49": 4110047923, "50": 4548637039, "51": 5024643243, "52": 5539770043, "53": 6096261433, "54": 6696256125, "55": 7342694080, "56": 8037943685, "57": 8784617445, "58": 9585913055, "59": 10442355587, "60": 11361046961}, "status": "passed"}}
 
+exec
+/bin/zsh -lc "cat > RESULTS_v1.md <<'MD'
+Rules: 1, 6, 7, 8, 9, 12, 13, 14, 15, 16, 18, 19, 22.
+
+[OBS] FINAL means delivered, not accepted; this is a PARTIAL finite normalized-reading study under the user's 2026-12-04 v4 authorization.
+[OBS] Read the worker contract v2 and all three named frame files; inspected the supplied Framework, Cascade, SavedBandClearPoint and canonical-family source lines; no Lean/compiler/checker/certifier/generator was run and no proof file was edited.
+[OBS] [PROVISIONAL: covering] The named claim is the exact per-tuple decision of SavedBandClearPoint in its defining first two closed windows [1,7] ∪ [9,15]; the script intersects seven closed rational clear-band families, retaining singleton components.
+[OBS] study_exact_v1.py uses integer/Fraction arithmetic, deterministic enumeration and active-reader maximum openings; primary decisions use no pruning and every primary row records emptiness, full clear length, minimum and component count.
+[OBS] The preset resource policy was 120 integer seconds per dataset, stopping only after the first entire h4 shell reaching that budget; comparison bound h4≤6 was fixed before outcomes; timings use integer nanoseconds.
+[T 388306/126713164274] A PARTIAL: all 388,306 integer family tuples with g4≤7 were decided; empty clear sets=0, empty-tuple list=[]; g4=8..60 remains unprocessed.
+[T 474437/118796645238] C PARTIAL: all 474,437 half-integer family tuples with h4≤9 (g4≤9/2) were decided; empty clear sets=0, empty-tuple list=[]; h4=10..60 (g4=5..30) remains unprocessed; requested h4≤60 means g4≤30.
+[OBS] Independent integer summation counts the requested boxes as A=126,713,164,274 and C=118,796,645,238 tuples; these are population counts, not interval-decision counts; the shell table and derivation code are in run_v1/independent_record_verification_v1.json and verify_outputs_v1.py.
+[OBS] Counting derivation: at fixed s,h4,h3, n=h3−s+1 gives n(n+1)/2 choices of h1≤h2; for each h5 the h6 count is max(0,min(7h5,27h4,75h3)−max(h5,51s+1)); sum over the script's strict integer ranges, with s=1 for A and s=2 for C.
+[T 589/589] B on delivered A: empty group=0, smallest-length group=200, every-997th group=389, union=589; all fixed, all checks (a)–(d) passed, exception list=[], no 10,000-step cap reached; every instant, active reader and setter is in run_v1/A_cascades_v1.jsonl.
+[T 673/673] Cascade on delivered C: empty group=0, smallest-length group=200, every-997th group=475, union=673 (two overlapping records); all fixed, all checks (a)–(d) passed, exception list=[], no 10,000-step cap reached; every instant, active reader and setter is in run_v1/C_cascades_v1.jsonl.
+[OBS] Enumeration is increasing h4,h3,h2,h1,h5,h6, with 1-based indices; equal clear lengths are ranked by index; the 200-smallest groups refer to the delivered boxes only.
+[T 143020/143020] [PROVISIONAL: covering] A witness-pruned and unpruned SavedBandClearPoint decisions agree over the whole g4≤6 box: 142,379 recorded rational pruning witnesses; both empty counts=0 and both empty lists=[]; disagreements=[].
+[T 2053/2053] [PROVISIONAL: covering] C witness-pruned and unpruned SavedBandClearPoint decisions agree over the whole h4≤6 (g4≤3) box: 2,049 recorded rational pruning witnesses; both empty counts=0 and both empty lists=[]; disagreements=[].
+[OBS] Comparison pruning checks rational endpoints/midpoints from the five-reading clear set against all seven distances and skips a decision only on an explicit witness; otherwise it calculates the full clear set; all pruning witnesses and their tuples are in run_v1/comparison_s1_witnesses_v1.tsv.gz and comparison_s2_witnesses_v1.tsv.gz.
+[OWED] The requested pruned/unpruned agreement over the whole g4≤20 box in each dataset was not run; delivered comparison bounds are g4≤6 for A and g4≤3 for C.
+[OWED] Interval decisions for A g4=8..60 and C h4=10..60, and the resulting full-box empty-tuple groups, 200-smallest groups and every-997th cascade groups, remain unsupplied.
+[T 862743/862743] Independent record validation passed for every delivered primary row: family membership, shell counts, nonempty minimum-point clearance, and selection rankings; it also checked every selected cascade record; it does not independently recompute every clear length/component count or establish row uniqueness.
+[T 1/1] AP self-test (1,2,3,4,5,6,7): R=1 has phases 1/8,..,7/8, all distances≥1/8, so the cascade fixes at R=1.
+[T 1/1] Hand self-test (1,1,1,1,1,1,8): at R=1 only reading 8 is active; ceil((8−1)/8)=1 forces R'=9/8; there the six slow phases are 9/64 and the top phase is 9/8, with distances 9/64 and 1/8, so it fixes.
+[T 1/1] Hand self-test (1,1,1,1,1,1,16): at R=1 only reading 16 is active; ceil((16−1)/8)=2 forces R'=17/16; there the six slow phases are 17/128 and the top phase is 17/8, with distances 17/128 and 1/8, so it fixes.
+[T 1/1] Separately requested tuple (1,2,4,6,10,20,80) is in the family: clear length=21/10, minimum=81/80, components=36; R=1→81/80, sole setter reading 80 (index 6), then fixed; checks (a)–(d) pass; run_v1/named_tuple_v1.json records every component; this named test lies outside delivered A's g4≤7 box.
+[T 2/2] Independent event-partition membership checks passed for AP and the named tuple at every exact boundary and intervening segment midpoint; singleton endpoint tests also passed; derivations and traces are in run_v1/self_tests_v1.json.
+[OBS] No observed cascade disagreement requires a rule-22 exception derivation; no universal real-family or physical per-subject conclusion is inferred from these finite records, and no [L] claim is made by this worker.
+[OBS] The initial pre-read commentary omitted the required Rules prefix and preceded rules-auditor review; subsequent progress and this report were reviewed by rules_auditor; that conduct deviation is recorded rather than retroactively removed.
+[OBS] Reproduce delivered bounds into a fresh directory: python3 study_exact_v1.py --out replay_v1 --seconds-per-dataset 999999999 --integer-bound 7 --half-h4-bound 9 --comparison-h4-bound 6 ; then python3 verify_outputs_v1.py replay_v1; existing files/directories are never overwritten by these scripts.
+MD" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/comparable_family_study_2026_12_04
+ succeeded in 0ms:
+exec
+/bin/zsh -lc "python3 - <<'PY'
+import ast
+import hashlib
+import json
+from pathlib import Path
+root=Path.cwd()
+artifacts=[root/'study_exact_v1.py',root/'verify_outputs_v1.py',root/'RESULTS_v1.md']+sorted((root/'run_v1').glob('*'))
+inputs=[root.parent/'native_mechanism_phase_2026_12_02'/'ZCodeWorkerContract2026_12_04_v2.txt',root.parent/'OWNER_FRAMEWORK_ANCHOR_v1.txt',root.parents[2]/'docs/n8/RULES_n8_v5.md',root.parent/'COMPREHENSIVE_HANDOVER_2026_12_04_v13.txt',root.parents[2]/'LonelyRunnerFresh/Fresh/Framework.lean',root.parents[2]/'LonelyRunnerFresh/Fresh/Cascade.lean',root.parent/'native_mechanism_phase_2026_12_02'/'ComparableTailFirstMovesV1.lean',root.parent/'native_mechanism_phase_2026_12_02'/'ZCodeTailCanonicalHandoversDec4V4.lean']
+def record(p):
+    data=p.read_bytes()
+    return {'path':str(p),'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()}
+float_counts={p.name:sum(isinstance(n,ast.Constant) and isinstance(n.value,float) for n in ast.walk(ast.parse(p.read_text()))) for p in artifacts if p.suffix=='.py'}
+assert not any(float_counts.values())
+manifest={'scope':'report-only delivery hashes; not the canonical audit manifest',
+          'source_hash_scope':'input bytes read at delivery, not a compiler/proof check',
+          'artifacts':[record(p) for p in artifacts],
+          'inputs':[record(p) for p in inputs],
+          'python_float_literal_counts':float_counts,
+          'run_command':'python3 study_exact_v1.py --out run_v1 --seconds-per-dataset 120 --comparison-h4-bound 6',
+          'verification_command':'python3 verify_outputs_v1.py run_v1',
+          'primary_records':862743,'selected_cascade_records':1262,
+          'status':'PARTIAL; delivered, not accepted'}
+with (root/'artifact_manifest_v1.json').open('x') as f:
+    json.dump(manifest,f,indent=2); f.write('\\n')
+print(json.dumps({'artifact_count':len(artifacts),'source_count':len(inputs),'float_literal_counts':float_counts}))
+PY" in /Users/trentpalelei/Desktop/Math Ex/reports/n8_exhaustive_audit_2026_12_01/comparable_family_study_2026_12_04
+ succeeded in 0ms:
+{"artifact_count": 17, "source_count": 8, "float_literal_counts": {"study_exact_v1.py": 0, "verify_outputs_v1.py": 0}}
+
+codex
+Rules: 1, 7, 8, 14, 15, 18, 22.
+
+Delivered [script](study_exact_v1.py), [results](RESULTS_v1.md) and [raw-output index](artifact_manifest_v1.json).
+
+**PARTIAL:**
+
+- A: 388,306 tuples, all g4 ≤ 7.
+- C: 474,437 tuples, all g4 ≤ 9/2.
+
+No empty clear sets were found. All 1,262 selected cascades passed checks (a)–(d).
+
+The larger requested boxes and the whole g4 ≤ 20 pruning comparison remain **OWED**. Delivered, not accepted.
+tokens used
+124,666
+Rules: 1, 7, 8, 14, 15, 18, 22.
+
+Delivered [script](study_exact_v1.py), [results](RESULTS_v1.md) and [raw-output index](artifact_manifest_v1.json).
+
+**PARTIAL:**
+
+- A: 388,306 tuples, all g4 ≤ 7.
+- C: 474,437 tuples, all g4 ≤ 9/2.
+
+No empty clear sets were found. All 1,262 selected cascades passed checks (a)–(d).
+
+The larger requested boxes and the whole g4 ≤ 20 pruning comparison remain **OWED**. Delivered, not accepted.

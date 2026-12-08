@@ -48,15 +48,15 @@ def trez_out_2 (a s t : ℝ) : Prop :=
 def trez_out_3 (a s t : ℝ) : Prop :=
   (16 : ℝ) < s ∨ (32 : ℝ) < t
 def trez_or_rll (a s t : ℝ) : Prop :=
-  (trez_cut a s t) a s t ∨ (trez_out_1 a s t) a s t
+  (trez_cut a s t) ∨ (trez_out_1 a s t)
 def trez_or_rlr (a s t : ℝ) : Prop :=
-  (Fresh.NStarSixTree_Band1.OpenRes a s t) a s t ∨ (trez_out_2 a s t) a s t
+  (Fresh.NStarSixTree_Band1.OpenRes a s t) ∨ (trez_out_2 a s t)
 def trez_or_rl (a s t : ℝ) : Prop :=
   trez_or_rll a s t ∨ trez_or_rlr a s t
 def trez_or_rrl (a s t : ℝ) : Prop :=
-  (Fresh.NStarSixTree_Band2.OpenRes a s t) a s t ∨ (trez_out_3 a s t) a s t
+  (Fresh.NStarSixTree_Band2.OpenRes a s t) ∨ (trez_out_3 a s t)
 def trez_or_rrr (a s t : ℝ) : Prop :=
-  (Fresh.NStarSixTree_Band3.OpenRes a s t) a s t ∨ False a s t
+  (Fresh.NStarSixTree_Band3.OpenRes a s t) ∨ False
 def trez_or_rr (a s t : ℝ) : Prop :=
   trez_or_rrl a s t ∨ trez_or_rrr a s t
 def trez_or_r (a s t : ℝ) : Prop :=
@@ -64,7 +64,7 @@ def trez_or_r (a s t : ℝ) : Prop :=
 
 /- the tree-uncovered cluster region predicate -/
 def TreeResid (a s t : ℝ) : Prop :=
-  trez_or_r
+  trez_or_r a s t
 
 set_option maxHeartbeats 2000000 in
 /- **The cluster dispatch over the landed bands.**  `d` is unrestricted above `c`
@@ -131,7 +131,7 @@ set_option maxHeartbeats 2000000 in
 theorem hct_of_bands (hfi : ∀ a b c d : ℝ, 1 ≤ a → a ≤ b → b ≤ c → c ≤ d →
       5 * b ≤ c → c < 25 * b → d ≤ 5 * c → ClearInRange 6 ({1, a, b, c, d} : Finset ℝ))
     (hres : ∀ a b c d : ℝ, 1 ≤ a → c ≤ d → TreeResid a (b - a) (c - b) →
-      ClearInRange 6 (insert d ({1, a, b, c} : Finset ℝ)))
+      ClearInRange 6 (insert d ({1, a, b, c} : Finset ℝ))) :
     ∀ a b c d : ℝ, 1 ≤ a → a ≤ b → b ≤ c → c ≤ d → c ≤ 5 / 2 * b → d ≤ 5 * c →
       ClearInRange 6 ({1, a, b, c, d} : Finset ℝ) := by
   intro a b c d h1 hab hbc hcd hcm hslow
@@ -145,7 +145,7 @@ slot, so no ¬wide hypothesis is needed here). -/
 theorem hmid_of_bands (hfi : ∀ a b c d : ℝ, 1 ≤ a → a ≤ b → b ≤ c → c ≤ d →
       5 * b ≤ c → c < 25 * b → d ≤ 5 * c → ClearInRange 6 ({1, a, b, c, d} : Finset ℝ))
     (hres : ∀ a b c d : ℝ, 1 ≤ a → c ≤ d → TreeResid a (b - a) (c - b) →
-      ClearInRange 6 (insert d ({1, a, b, c} : Finset ℝ)))
+      ClearInRange 6 (insert d ({1, a, b, c} : Finset ℝ))) :
     ∀ a b c d : ℝ, 1 ≤ a → a ≤ b → b ≤ c → c ≤ d → d ≤ 5 * c → c ≤ 5 * b →
       ClearInRange 6 ({1, a, b, c, d} : Finset ℝ) := by
   intro a b c d h1 hab hbc hcd hslow hcl'
