@@ -25,7 +25,7 @@ In this project specifically:
 
 ## READ EVERY TURN (n=8 work)
 
-**`docs/n8/RULES_n8_v5.md` is read before every reply on Order 8**, including after compaction, and each reply opens with its one-line `Rules:` check. It outranks memory notes and earlier documents where they differ. If it is not in context, read it first. Every Order 8 reply draft, subagent brief and log entry goes through the **`rules-auditor`** agent before it is sent (draft only; it returns verbatim quotes with rule numbers, or CLEAN).
+**`docs/n8/RULES_n8_v6.md` is read before every reply on Order 8**, including after compaction. It is the working frame from 2026-12-05 and outranks memory notes and earlier documents where they differ (v1–v5 are historical records). If it is not in context, read it first. Every Order 8 reply draft, subagent brief and log entry goes through the **`rules-auditor-v6`** agent before it is sent (draft only; it returns verbatim quotes with rule numbers, or CLEAN).
 
 ---
 
@@ -69,7 +69,7 @@ needs an independent eye.
 | **Promoting any consolidated / handover / master / summary document** — **mandatory, before promotion** | **`compile-diff`** |
 | **ECC work only** (`btc_puzzle_investigation/`, `secp256k1_arithmetic/`): **before running any leakage test, sweep, scan, or anomaly drill** — **mandatory, pre-registration**. Not for LRC or any other work (owner: *"you don't need prereg, that was just for the ECC work"*, 2026-09-24; *"prereg is only for ecc work"*, 2026-09-26) | **`experiment-designer`** |
 | **Writing or revising any `feedback_*` / `project_*` memory** — **mandatory** | **`memory-drafter`** |
-| **Any Order 8 (n=8) reply, subagent brief or log entry** — **mandatory, before sending** | **`rules-auditor`** (checks the draft against `docs/n8/RULES_n8_v5.md`) |
+| **Any Order 8 (n=8) reply, subagent brief or log entry** — **mandatory, before sending** | **`rules-auditor-v6`** (checks the draft against `docs/n8/RULES_n8_v6.md`) |
 
 Trust-but-verify: a subagent's summary is what it intended to do, not always
 what it did. After a subagent writes or edits, spot-check the diff.
@@ -219,7 +219,7 @@ own treatment was read (e.g. (1,±2) → BHK Cases 5.2.9/5.2.11, a plain pigeonh
 De-risk scripts and structural sweeps come AFTER the source, and only for the
 gaps the source genuinely glosses — not as the first move.
 
-**Exceptions are understood, always** (owner 2026-11-01, all work). Every exception, counterexample and outlier gets (i) its distinguishing feature, (ii) what forces it, (iii) same or different mechanism, each with an artifact; otherwise it is marked *not understood* and is the next step, before any new run or sweep. A count of exceptions is not an understanding of them. Order 8: `RULES_n8_v5.md` rule 22.
+**Exceptions are understood, always** (owner 2026-11-01, all work). Every exception, counterexample and outlier gets (i) its distinguishing feature, (ii) what forces it, (iii) same or different mechanism, each with an artifact; otherwise it is marked *not understood* and is the next step, before any new run or sweep. A count of exceptions is not an understanding of them. Order 8: `RULES_n8_v6.md` rule 10 (formerly v5 rule 22).
 
 **No editorializing — state facts, not difficulty verdicts.** Do not label steps
 "research-grade", "hardest piece", "biggest chunk", "huge", "great news", or rank
@@ -337,10 +337,15 @@ reuse the n=6 BHK geometry; it does not transfer.
   success (2485 jobs) without compiling n=6 or n=7 at all. The real target is
   `lake build LonelyRunner.LRC.SmallN.IntLRC_7` (3368 jobs). Historical
   "build clean, N jobs" notes predating 2026-09 did not exercise this tree.
-- **The project sits under `~/Desktop`, which is iCloud-synced**, so build
-  artefacts get evicted: a dataless `.olean` reads as `invalid header` while
-  lake's traces still call it up to date. Gate step [0] handles it; expect
-  recurrence.
+- **The project lives at `~/Math Ex`, which is not iCloud-synced** (moved off
+  the iCloud-synced Desktop on 2026-12-08; `~/Desktop/Math Ex` is a symlink to
+  it). Before the move, iCloud evicted build artefacts: a dataless `.olean`
+  read as `invalid header` while lake's traces still called it up to date.
+  Gate step [0] handled that and is harmless to keep. Four `.olean` files that
+  were cloud-only at the move did not copy and need a rebuild:
+  `IntLRC_7_BS/Case_A5` and `Spec/{OrderSevenA5N,OrderSixPropElevenN,OrderSixSecFiveEN}`.
+  Backups are now the private GitHub remote `backup`
+  (`mia-research/math-ex-backup`) and `~/Desktop/Math Ex Backup 2026-12-08`.
 - **`§7` (`m = 1`) is not in `Case_A5.lean`.** `five_avoid_m1` was deleted, not
   proved — the statement is false. `five_avoid`/`five_band` require `2 ≤ m`, and
   `m = 1` is handled in `Reduction.lean` jointly with `d₆` via `five_band_m1` →
