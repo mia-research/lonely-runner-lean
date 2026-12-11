@@ -14,6 +14,10 @@ Readings in units of the slowest one: `ds = {1, r, s}` with `1 < r < s`; the bou
   opening `(k + 1/4)/r` or `(k + 1/4)/s`.  The slowest reading's clearance comes from the
   view-coordinate inequalities `slow_coord_step`, `slow_window_two`, `slow_window_srs`; the proof
   does not use `four_stops_within_three_moves`.
+* `move_image_mul`, `iterate_image_mul` — the cascade commutes with scale: readings `c·d` at time
+  `t/c` move exactly as readings `d` at time `t`, divided by `c` (every `n`).
+* `chain_places_general` — `chain_places` for any three readings `0 < a < x < y`, from the bound
+  `1/(4a)`, with `a·T < 3/4`; `chain_two_general` — the same for two readings `0 < a < y`.
 * `row_none`, `row_s`, `row_sr`, `row_srs`, `row_r`, `row_rs` — the table of §4A: each region's
   conditions, stated as the cascade's in-the-way tests at the visited instants, give its word and
   its place, with every intermediate instant and the fixed landing.
@@ -390,5 +394,160 @@ theorem row_rs (hr : 1 < r) (hrs : r < s) {B C : ℤ} (hrw : |r * (1 / 4) - B| <
       (by linarith) (by linarith) hrs hP hs1 (one_clear_at hs0 h3.le h4.le)
 
 end
+
+/-! ## Scale -/
+
+section Scale
+variable {n : ℕ} [Fact (2 ≤ n)]
+
+omit [Fact (2 ≤ n)] in
+theorem inWay_mul_iff {c d t : ℝ} (hc : 0 < c) : inWay n (c * d) (t / c) ↔ inWay n d t := by
+  unfold inWay
+  have e : c * d * (t / c) = d * t := by field_simp
+  rw [e]
+
+omit [Fact (2 ≤ n)] in
+theorem nextOpening_mul {c d t : ℝ} (hc : 0 < c) (hd : 0 < d) :
+    nextOpening n (c * d) (t / c) = nextOpening n d t / c := by
+  unfold nextOpening
+  have e : c * d * (t / c) = d * t := by field_simp
+  rw [e]; field_simp
+
+/-- **The cascade commutes with scale.** -/
+theorem move_image_mul {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d) {c : ℝ} (hc : 0 < c) (t : ℝ) :
+    move n (ds.image (fun d => c * d)) (t / c) = move n ds t / c := by
+  apply le_antisymm
+  · rcases move_eq_self_or_opening (n := n) (ds.image (fun d => c * d)) (t / c) with
+      h | ⟨d', hd', hw, hm⟩
+    · rw [h]; exact div_le_div_of_nonneg_right (le_move ds t) hc.le
+    · obtain ⟨d, hd, rfl⟩ := Finset.mem_image.mp hd'
+      rw [hm, nextOpening_mul hc (hpos d hd)]
+      exact div_le_div_of_nonneg_right
+        (nextOpening_le_move hd ((inWay_mul_iff hc).mp hw)) hc.le
+  · rcases move_eq_self_or_opening (n := n) ds t with h | ⟨d, hd, hw, hm⟩
+    · rw [h]; exact le_move _ _
+    · rw [hm, ← nextOpening_mul hc (hpos d hd)]
+      exact nextOpening_le_move (Finset.mem_image.mpr ⟨d, hd, rfl⟩) ((inWay_mul_iff hc).mpr hw)
+
+theorem iterate_image_mul {ds : Finset ℝ} (hpos : ∀ d ∈ ds, 0 < d) {c : ℝ} (hc : 0 < c)
+    (t : ℝ) (N : ℕ) :
+    (move n (ds.image (fun d => c * d)))^[N] (t / c) = (move n ds)^[N] t / c := by
+  induction N with
+  | zero => rfl
+  | succ N ih =>
+    rw [Function.iterate_succ_apply', Function.iterate_succ_apply', ih, move_image_mul hpos hc]
+
+end Scale
+
+theorem image_three {a x y : ℝ} (ha : 0 < a) :
+    ({1, x / a, y / a} : Finset ℝ).image (fun d => a * d) = {a, x, y} := by
+  simp only [Finset.image_insert, Finset.image_singleton, mul_one]
+  congr 2 <;> field_simp
+
+/-- **`chain_places` at any scale.**  Three readings `0 < a < x < y`, from the bound `1/(4a)`. -/
+theorem chain_places_general {a x y : ℝ} (ha : 0 < a) (hax : a < x) (hxy : x < y) :
+    let ds : Finset ℝ := {a, x, y}
+    let T := (move 4 ds)^[3] (1 / ((4 : ℕ) * a))
+    move 4 ds T = T ∧ Lonely 4 ds T ∧ a * T < 3 / 4 ∧
+      (T = 1 / ((4 : ℕ) * a) ∨ ∃ k : ℤ, T = ((k : ℝ) + h₄) / x ∨ T = ((k : ℝ) + h₄) / y) := by
+  intro ds T
+  have hr : 1 < x / a := by rw [lt_div_iff₀ ha]; linarith
+  have hrs : x / a < y / a := div_lt_div_of_pos_right hxy ha
+  obtain ⟨hfix, hl, hlt, hplace⟩ := chain_places hr hrs
+  set d1 : Finset ℝ := {1, x / a, y / a} with hd1
+  have hpos1 : ∀ d ∈ d1, 0 < d := pos_ds hr hrs
+  have himg : d1.image (fun d => a * d) = ds := image_three ha
+  have hb : (1 : ℝ) / ((4 : ℕ) * a) = (1 / 4) / a := by push_cast; field_simp
+  set T0 := move 4 d1 (move 4 d1 (move 4 d1 (1 / 4))) with hT0
+  have hTe : T = T0 / a := by
+    have := iterate_image_mul (n := 4) hpos1 ha (1 / 4) 3
+    rw [himg, ← hb] at this
+    exact this
+  have hfixT : move 4 ds T = T := by
+    rw [hTe, ← himg, move_image_mul hpos1 ha]
+    exact congrArg (· / a) hfix
+  have hposds : ∀ d ∈ ds, 0 < d := by
+    rw [← himg]; intro d hd
+    obtain ⟨e, he, rfl⟩ := Finset.mem_image.mp hd
+    exact mul_pos ha (hpos1 e he)
+  refine ⟨hfixT, lonely_of_fixed hposds hfixT, ?_, ?_⟩
+  · rw [hTe]
+    have : a * (T0 / a) = T0 := by field_simp
+    rw [this]; exact hlt
+  · rcases hplace with h0 | ⟨k, hk | hk⟩
+    · left; rw [hTe, h0, hb]
+    · right; refine ⟨k, Or.inl ?_⟩; rw [hTe, hk]; field_simp
+    · right; refine ⟨k, Or.inr ?_⟩; rw [hTe, hk]; field_simp
+
+/-- **Two readings, normalised.**  `ds = {1, s}`, `1 < s`: at most one move, by `s`. -/
+theorem chain_two {s : ℝ} (hs : 1 < s) :
+    let ds : Finset ℝ := {1, s}
+    let t1 := move 4 ds (1 / 4)
+    move 4 ds t1 = t1 ∧ Lonely 4 ds t1 ∧ t1 < 3 / 4 ∧
+      (t1 = 1 / 4 ∨ ∃ k : ℤ, t1 = ((k : ℝ) + h₄) / s) := by
+  intro ds t1
+  have hpos : ∀ d ∈ ds, 0 < d := by
+    intro d hd
+    have : d = 1 ∨ d = s := by simpa [ds] using hd
+    rcases this with rfl | rfl <;> linarith
+  rcases step_cases (n := 4) hpos (1 / 4) with e1 | ⟨x, hx, k, hk, e1⟩
+  · have f : t1 = 1 / 4 := e1
+    refine ⟨by rw [f]; exact e1, by rw [f]; exact lonely_of_fixed hpos e1, by rw [f]; norm_num,
+      Or.inl f⟩
+  have hxs : x = s := by
+    have : x = 1 ∨ x = s := by simpa [ds] using hx
+    rcases this with rfl | h
+    · exact absurd hk (one_not_near (by norm_num) (by norm_num) k)
+    · exact h
+  subst hxs
+  have hx0 : 0 < x := by linarith
+  have ht1 : t1 = ((k : ℝ) + h₄) / x := e1
+  obtain ⟨-, h1, h2⟩ := first_lap hs.le hk
+  have hl : Lonely 4 ds t1 := by
+    intro d hd
+    have : d = 1 ∨ d = x := by simpa [ds] using hd
+    rcases this with h | h <;> rw [h, ht1]
+    · exact one_clear_at hx0 h1.le (by linarith)
+    · exact opening_clear (isOpening_of_eq hx0 rfl)
+  have h4t : 4 * t1 < 3 := by rw [ht1, four_opening hx0]; linarith
+  exact ⟨move_eq_self_of_lonely hl, hl, by linarith, Or.inr ⟨k, ht1⟩⟩
+
+/-- **Two readings at any scale.** -/
+theorem chain_two_general {a y : ℝ} (ha : 0 < a) (hay : a < y) :
+    let ds : Finset ℝ := {a, y}
+    let T := move 4 ds (1 / ((4 : ℕ) * a))
+    move 4 ds T = T ∧ Lonely 4 ds T ∧ a * T < 3 / 4 ∧
+      (T = 1 / ((4 : ℕ) * a) ∨ ∃ k : ℤ, T = ((k : ℝ) + h₄) / y) := by
+  intro ds T
+  have hs : 1 < y / a := by rw [lt_div_iff₀ ha]; linarith
+  obtain ⟨hfix, hl, hlt, hplace⟩ := chain_two hs
+  set d1 : Finset ℝ := {1, y / a} with hd1
+  have hpos1 : ∀ d ∈ d1, 0 < d := by
+    intro d hd
+    have : d = 1 ∨ d = y / a := by simpa [d1] using hd
+    rcases this with rfl | rfl <;> linarith
+  have himg : d1.image (fun d => a * d) = ds := by
+    simp only [d1, ds, Finset.image_insert, Finset.image_singleton, mul_one]
+    congr 1; field_simp
+  have hb : (1 : ℝ) / ((4 : ℕ) * a) = (1 / 4) / a := by push_cast; field_simp
+  set T0 := move 4 d1 (1 / 4) with hT0
+  have hTe : T = T0 / a := by
+    have := move_image_mul (n := 4) hpos1 ha (1 / 4)
+    rw [himg, ← hb] at this
+    exact this
+  have hfixT : move 4 ds T = T := by
+    rw [hTe, ← himg, move_image_mul hpos1 ha]
+    exact congrArg (· / a) hfix
+  have hposds : ∀ d ∈ ds, 0 < d := by
+    intro d hd
+    have : d = a ∨ d = y := by simpa [ds] using hd
+    rcases this with rfl | rfl <;> linarith
+  refine ⟨hfixT, lonely_of_fixed hposds hfixT, ?_, ?_⟩
+  · rw [hTe]
+    have : a * (T0 / a) = T0 := by field_simp
+    rw [this]; exact hlt
+  · rcases hplace with h0 | ⟨k, hk⟩
+    · left; rw [hTe, h0, hb]
+    · right; refine ⟨k, ?_⟩; rw [hTe, hk]; field_simp
 
 end LRC.SpecN.OrderFourRegions
