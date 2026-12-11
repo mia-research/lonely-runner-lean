@@ -22,6 +22,11 @@ This module states the same order in the displacement frame, as places:
   `1/3`, readings `{m, M}`, started at the bound `1/(3m)`): in A the start is fixed; in B the first
   move lands exactly at `(3k+1)/(3M)` and that instant is fixed.  So the cascade's landing is the
   place, and by `place_A`/`place_B` it is the subject's first lonely instant.
+* `subject_iff_pair`, `arrangement_place_A`, `arrangement_place_B` — the reduction from an
+  arrangement `v : Fin 3 → ℝ` (injective; the conjecture's form, `LonelyRunnerAtN`) and a subject
+  `k` to its two reading sizes `m = min`, `M = max` of `|v i − v k|`, `|v j − v k|`: the subject is
+  lonely at `t` iff `LonelyPair m M t`, so the places and their first-instant property hold at
+  arrangement level.
 
 No `sorry`, no `native_decide`, no new axioms.
 -/
@@ -212,5 +217,76 @@ theorem cascade_place_B {m M : ℝ} (hm : 0 < m) (hmM : m ≤ M) (k : ℤ)
       rw [three_inv]; field_simp
     rw [← e, ← hopen]
     exact nextOpening_le_move hmem hw
+
+/-! ## The reduction from an arrangement to its two reading sizes -/
+
+/-- The conjecture's lonely predicate for subject `k` at time `t` (as in `LonelyRunnerAtN 3`). -/
+def SubjectLonely (v : Fin 3 → ℝ) (k : Fin 3) (t : ℝ) : Prop :=
+  ∀ l : Fin 3, l ≠ k → ((3 : ℕ) : ℝ)⁻¹ ≤ circDist (v l * t - v k * t)
+
+theorem fin3_other (i j k l : Fin 3) (hij : i ≠ j) (hik : i ≠ k) (hjk : j ≠ k) (hl : l ≠ k) :
+    l = i ∨ l = j := by
+  revert i j k l; decide
+
+/-- A reading enters only through its size. -/
+theorem circDist_diff_abs (x y t : ℝ) : circDist (x * t - y * t) = circDist (|x - y| * t) := by
+  rcases le_or_gt 0 (x - y) with h | h
+  · rw [abs_of_nonneg h]; ring_nf
+  · rw [abs_of_neg h, ← circDist.symm_neg]; ring_nf
+
+/-- **The reduction.**  For distinct runners `i, j, k`, subject `k` is lonely at `t` exactly when
+its two reading sizes, ordered as `m ≤ M`, are both clear at `t`. -/
+theorem subject_iff_pair (v : Fin 3 → ℝ) {i j k : Fin 3} (hij : i ≠ j) (hik : i ≠ k)
+    (hjk : j ≠ k) (t : ℝ) :
+    SubjectLonely v k t ↔
+      LonelyPair (min |v i - v k| |v j - v k|) (max |v i - v k| |v j - v k|) t := by
+  have key : SubjectLonely v k t ↔
+      ((1 : ℝ) / 3 ≤ circDist (|v i - v k| * t) ∧ (1 : ℝ) / 3 ≤ circDist (|v j - v k| * t)) := by
+    constructor
+    · intro h
+      have hi := h i hik
+      have hj := h j hjk
+      rw [three_inv, circDist_diff_abs] at hi hj
+      exact ⟨hi, hj⟩
+    · rintro ⟨hi, hj⟩ l hl
+      rw [three_inv, circDist_diff_abs]
+      rcases fin3_other i j k l hij hik hjk hl with rfl | rfl
+      · exact hi
+      · exact hj
+  rw [key]
+  unfold LonelyPair
+  rcases le_total |v i - v k| |v j - v k| with h | h
+  · rw [min_eq_left h, max_eq_right h]
+  · rw [min_eq_right h, max_eq_left h]; exact And.comm
+
+/-- For an injective arrangement, the smaller reading size is positive. -/
+theorem min_pos_of_injective {v : Fin 3 → ℝ} (hv : Function.Injective v) {i j k : Fin 3}
+    (hik : i ≠ k) (hjk : j ≠ k) : 0 < min |v i - v k| |v j - v k| := by
+  have h1 : v i - v k ≠ 0 := sub_ne_zero.mpr (fun h => hik (hv h))
+  have h2 : v j - v k ≠ 0 := sub_ne_zero.mpr (fun h => hjk (hv h))
+  exact lt_min (abs_pos.mpr h1) (abs_pos.mpr h2)
+
+/-- **Arrangement level, outcome A.** -/
+theorem arrangement_place_A {v : Fin 3 → ℝ} (hv : Function.Injective v) {i j k : Fin 3}
+    (hij : i ≠ j) (hik : i ≠ k) (hjk : j ≠ k) (q : ℤ)
+    (h1 : 3 * (q : ℝ) + 1 ≤ max |v i - v k| |v j - v k| / min |v i - v k| |v j - v k|)
+    (h2 : max |v i - v k| |v j - v k| / min |v i - v k| |v j - v k| ≤ 3 * (q : ℝ) + 2) :
+    SubjectLonely v k (1 / (3 * min |v i - v k| |v j - v k|)) ∧
+    ∀ t, 0 < t → t < 1 / (3 * min |v i - v k| |v j - v k|) → ¬ SubjectLonely v k t := by
+  obtain ⟨hA, hfirst⟩ := place_A (min_pos_of_injective hv hik hjk) q h1 h2
+  exact ⟨(subject_iff_pair v hij hik hjk _).mpr hA,
+    fun t ht htb h => hfirst t ht htb ((subject_iff_pair v hij hik hjk t).mp h)⟩
+
+/-- **Arrangement level, outcome B.** -/
+theorem arrangement_place_B {v : Fin 3 → ℝ} (hv : Function.Injective v) {i j k : Fin 3}
+    (hij : i ≠ j) (hik : i ≠ k) (hjk : j ≠ k) (q : ℤ)
+    (hq : |max |v i - v k| |v j - v k| / min |v i - v k| |v j - v k| - 3 * (q : ℝ)| < 1) :
+    SubjectLonely v k ((3 * q + 1) / (3 * max |v i - v k| |v j - v k|)) ∧
+    ∀ t, 0 < t → t < (3 * q + 1) / (3 * max |v i - v k| |v j - v k|) →
+      ¬ SubjectLonely v k t := by
+  obtain ⟨-, -, hB, hfirst⟩ :=
+    place_B (min_pos_of_injective hv hik hjk) (min_le_max) q hq
+  exact ⟨(subject_iff_pair v hij hik hjk _).mpr hB,
+    fun t ht htb h => hfirst t ht htb ((subject_iff_pair v hij hik hjk t).mp h)⟩
 
 end LRC.SpecN.OrderThreePlace
