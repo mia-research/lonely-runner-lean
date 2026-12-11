@@ -18,7 +18,8 @@ import LonelyRunner.LRC.Spec.DoorsN
 
 **The slow window in view coordinates.**  In units of the slow reading (`m = 1`) and `R = 4mt`, the
 slow reading's coordinate in the view through a setter `x` at lap `k` is `(4k+1)/x`, the landing's
-`R`.  It is clear iff that coordinate is in `[1, 3]` (mod 4).
+`R`.  It is clear iff that coordinate lies in `[1, 3]` mod 4; along these chains it starts at `1`
+and stays below `3`, so mod 4 is not needed there.
 * `slow_coord_step` — one move multiplies the coordinate by less than `5/3`, because an in-way
   reading at lap `k ≥ 1` exits at `(4k+1)/x < R·(4k+1)/(4k−1) ≤ 5R/3`.
 * `slow_window_two` — after at most two moves from `R = 1` the coordinate is below `25/9 < 3`.
@@ -109,12 +110,12 @@ theorem slow_coord_step {x R : ℝ} {k : ℤ} (hx : 0 < x) (hxR : 1 ≤ x * R)
 /-- **Two moves from the bound stay inside the slow window.** -/
 theorem slow_window_two {x y : ℝ} {k₁ k₂ : ℤ} (hx : 1 ≤ x) (hy : 1 ≤ y)
     (h1 : |x * 1 - 4 * k₁| < 1) (h2 : |y * ((4 * k₁ + 1) / x) - 4 * k₂| < 1) :
-    1 < (4 * k₂ + 1) / y ∧ (4 * k₂ + 1) / y < 3 := by
+    1 < (4 * k₂ + 1) / y ∧ (4 * k₂ + 1) / y < 25 / 9 ∧ (4 * k₂ + 1) / y < 3 := by
   obtain ⟨-, hR1lo, hR1hi⟩ := slow_coord_step (by linarith) (by linarith) h1
   have hR10 : 0 < (4 * (k₁ : ℝ) + 1) / x := by linarith
   have hyR : 1 ≤ y * ((4 * k₁ + 1) / x) := by nlinarith
   obtain ⟨-, hR2lo, hR2hi⟩ := slow_coord_step (by linarith) hyR h2
-  constructor <;> linarith
+  refine ⟨by linarith, by linarith, by linarith⟩
 
 /-- **The word `srs` stays inside the slow window.**  Laps `a, b, c` of `s`, `r`, `s`. -/
 theorem slow_window_srs {r s : ℝ} {a b c : ℤ} (hr : 1 ≤ r) (hrs : r < s)
