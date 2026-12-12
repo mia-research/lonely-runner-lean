@@ -6,8 +6,8 @@ import LonelyRunner.LRC.Spec.OrderFourWordsN
 2026-12-12.  Companion to `docs/n8/lower/ORDER5_DISPLACEMENT_v9.md` §20.  Every statement is for a
 general order `n ≥ 2` (threshold `1/n`), so it applies at order eight unchanged.
 
-* `clear_of_mod`, `mod_of_clear` — a reading at the instant `z/(n b)` (integers, `b > 0`) is clear
-  exactly when `b ≤ z mod (n b) ≤ (n − 1) b`.
+* `clear_of_mod`, `mod_of_clear` — a reading whose position (reading times instant) is `z/(n b)`
+  (integers, `b > 0`) is clear exactly when `b ≤ z mod (n b) ≤ (n − 1) b`.
 * `clear_of_int_not_dvd`, `grid_global` — the `φ(n)` global isolation of every grid: integer speeds
   pairwise distinct mod `n` are lonely, for every runner, at `u/n` for every `u` coprime to `n`.
 * `word_left_end` — a lonely instant with lap word `m` can be moved left to the word's left end,
