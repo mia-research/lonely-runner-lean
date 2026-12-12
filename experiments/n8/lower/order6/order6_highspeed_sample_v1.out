@@ -1,0 +1,5 @@
+b in [4,8], ratios to b in [1,2]: moves distribution [(0, 421), (1, 1159), (2, 882), (3, 427), (4, 70), (5, 32), (6, 7), (7, 1), (8, 1)]; max landing 3.011; slowest sets a move 0/3000; distinct words 54
+b in [8,16], ratios to b in [1,2]: moves distribution [(0, 673), (1, 1129), (2, 607), (3, 350), (4, 141), (5, 62), (6, 25), (7, 7), (8, 3), (9, 2), (10, 1)]; max landing 2.062; slowest sets a move 0/3000; distinct words 124
+b in [16,32], ratios to b in [1,2]: moves distribution [(0, 590), (1, 1169), (2, 677), (3, 348), (4, 133), (5, 51), (6, 24), (7, 3), (8, 5)]; max landing 1.517; slowest sets a move 0/3000; distinct words 124
+b in [40,80], ratios to b in [1,2]: moves distribution [(0, 546), (1, 1230), (2, 723), (3, 308), (4, 112), (5, 48), (6, 23), (7, 5), (8, 2), (10, 1), (11, 1), (13, 1)]; max landing 1.251; slowest sets a move 0/3000; distinct words 128
+b in [100,200], ratios to b in [1,2]: moves distribution [(0, 580), (1, 1188), (2, 679), (3, 336), (4, 139), (5, 46), (6, 24), (7, 3), (8, 3), (9, 1), (10, 1)]; max landing 1.099; slowest sets a move 0/3000; distinct words 127

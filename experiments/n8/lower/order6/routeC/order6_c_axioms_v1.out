@@ -1,0 +1,5 @@
+'LRC.SpecN.OrderSixActual.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixActual.fix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixActual.lands_of_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixActual.lands_of_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixActual.treeB1_2' depends on axioms: [propext, Classical.choice, Quot.sound]

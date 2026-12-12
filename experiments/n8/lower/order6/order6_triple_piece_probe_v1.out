@@ -1,0 +1,13 @@
+B=50 offsets<=8: 9/4000 lack a piece of length 2/d
+  c - b = 53/74 (0.716), d - c = 63/52 (1.212), b = 70186/883, longest common piece x d = 1.9385
+  c - b = 17/23 (0.739), d - c = 94/81 (1.160), b = 43075/472, longest common piece x d = 1.9809
+  c - b = 26/35 (0.743), d - c = 118/87 (1.356), b = 93385/984, longest common piece x d = 1.8997
+  c - b = 75/98 (0.765), d - c = 118/87 (1.356), b = 38523/689, longest common piece x d = 1.8529
+  c - b = 77/100 (0.770), d - c = 27/22 (1.227), b = 44421/566, longest common piece x d = 1.9896
+  c - b = 46/59 (0.780), d - c = 117/95 (1.232), b = 77159/908, longest common piece x d = 1.9882
+  c - b = 83/98 (0.847), d - c = 8/7 (1.143), b = 42206/717, longest common piece x d = 1.9380
+  c - b = 63/61 (1.033), d - c = 90/97 (0.928), b = 69217/944, longest common piece x d = 1.8876
+  c - b = 21/17 (1.235), d - c = 47/73 (0.644), b = 43713/847, longest common piece x d = 1.9974
+B=200 offsets<=8: 2/2000 lack a piece of length 2/d
+  c - b = 75/98 (0.765), d - c = 118/87 (1.356), b = 132622/593, longest common piece x d = 1.8379
+  c - b = 83/98 (0.847), d - c = 8/7 (1.143), b = 74405/316, longest common piece x d = 1.9634
