@@ -25,6 +25,7 @@ import LonelyRunner.LRC.Spec.UnitResidueWallsN
   speed vectors near `v` the subject is lonely at some `θ > 0`.  The positive readings
   `|v_j − v_s|` put at most two readings at residues `±1` (`abs_pm_one`, distinctness); none at
   `n − 1` is case A with `u = 1`, none at `1` is case A with `u = n − 1`, one at each is case B.
+  `grid_nbhd_all`: one neighbourhood serves every subject.
 
 No `sorry`, no `native_decide`, no new axioms.
 -/
@@ -446,5 +447,12 @@ theorem grid_nbhd {n : ℕ} (hn : 3 ≤ n) (v : Fin n → ℤ)
   rcases abs_cases (w j - w s) with ⟨e, -⟩ | ⟨e, -⟩
   · rwa [e] at hj'
   · rwa [e, neg_mul, circDist.symm_neg] at hj'
+
+/-- **All subjects at once.**  One neighbourhood of the grid on which every runner is lonely. -/
+theorem grid_nbhd_all {n : ℕ} (hn : 3 ≤ n) (v : Fin n → ℤ)
+    (hv : ∀ i j, i ≠ j → ¬ (n : ℤ) ∣ (v i - v j)) :
+    ∀ᶠ w in 𝓝 (fun j => (v j : ℝ)), ∀ s : Fin n, ∃ θ : ℝ, 0 < θ ∧
+      ∀ j, j ≠ s → (n : ℝ)⁻¹ ≤ circDist ((w j - w s) * θ) :=
+  eventually_all.mpr (fun s => grid_nbhd hn v hv s)
 
 end LRC.SpecN.UnitResidueNbhd
