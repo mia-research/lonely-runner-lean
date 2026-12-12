@@ -16,9 +16,12 @@ Readings `1 ≤ b ≤ c ≤ d ≤ e` in units of the slowest; at order six `R = 
 * `exists_clear_before_six` — a closed interval of length `≥ 2/e` holds an `e`-clear instant before its end.
 * `six_high_fast` — for real `1 ≤ b ≤ c ≤ d ≤ e` with `5d ≤ e`, some `R ∈ [1, 5)` has `{1, b, c, d, e}`
   lonely at `R/6`.  The order-five premise is `landed_sorted` (route C, E1065), an explicit dependency.
-* `six_high_fast_landed` — there the cascade from `t = 1/6` lands below `t = 5/6`, at the first lonely time.
+* `six_high_fast_landed` — there the cascade from `t = 1/6` lands below `t = 5/6`, at the first lonely time
+  (`Landed6`, via `landed6_of_clear`).
+* `six_near_ap`, `six_near_ap_landed` — on a box around the AP end subject's readings `1, 2, 3, 4, 5`, one of
+  the two φ(6) anchors (`R = 1`, or the shifted `R = 25/e`) is clear; the landing is below `R = 5`.
 
-Not covered: `d ≤ e < 5d`.  There the slow window fails (`ORDER6_DISPLACEMENT_v1.md` §1).
+Not covered: the rest of `d ≤ e < 5d`.  There the slow window fails (`ORDER6_DISPLACEMENT_v1.md` §1).
 
 No `sorry`, no `native_decide`, no new axioms.
 -/
@@ -136,21 +139,15 @@ theorem six_high_fast {b c d e : ℝ} (hb : 1 ≤ b) (hbc : b ≤ c) (hcd : c �
     simp only [Finset.mem_insert, Finset.mem_singleton] at hq ⊢
     tauto
 
-/-- **The cascade's landing in the cone `e ≥ 5d`.**  From `t = 1/6` the cascade reaches a fixed point below
-`t = 5/6`, lonely there, and no positive lonely instant precedes it. -/
-theorem six_high_fast_landed {b c d e : ℝ} (hb : 1 ≤ b) (hbc : b ≤ c) (hcd : c ≤ d) (hde : 5 * d ≤ e) :
-    ∃ N : ℕ, move 6 {1, b, c, d, e} ((move 6 {1, b, c, d, e})^[N] (1 / 6)) =
-        (move 6 {1, b, c, d, e})^[N] (1 / 6) ∧
-      Lonely 6 {1, b, c, d, e} ((move 6 {1, b, c, d, e})^[N] (1 / 6)) ∧
-      (move 6 {1, b, c, d, e})^[N] (1 / 6) < 5 / 6 ∧
-      ∀ s, 0 < s → Lonely 6 {1, b, c, d, e} s → (move 6 {1, b, c, d, e})^[N] (1 / 6) ≤ s := by
-  set ds : Finset ℝ := {1, b, c, d, e} with hds
-  have hpos : ∀ q ∈ ds, 0 < q := by
-    intro q hq
-    simp only [hds, Finset.mem_insert, Finset.mem_singleton] at hq
-    rcases hq with rfl | rfl | rfl | rfl | rfl <;> linarith
-  have h1 : (1 : ℝ) ∈ ds := by simp [hds]
-  obtain ⟨R, hR1, hR5, hl⟩ := six_high_fast hb hbc hcd hde
+/-- The cascade from `R = 1` lands below `R = 5`, at the first lonely time. -/
+def Landed6 (ds : Finset ℝ) : Prop :=
+  ∃ N : ℕ, move 6 ds ((move 6 ds)^[N] (1 / 6)) = (move 6 ds)^[N] (1 / 6) ∧
+    Lonely 6 ds ((move 6 ds)^[N] (1 / 6)) ∧ (move 6 ds)^[N] (1 / 6) < 5 / 6 ∧
+    ∀ s, 0 < s → Lonely 6 ds s → (move 6 ds)^[N] (1 / 6) ≤ s
+
+/-- A clear instant in `[1, 5)` gives the landing below `5`, at the first lonely time. -/
+theorem landed6_of_clear {ds : Finset ℝ} (hpos : ∀ q ∈ ds, 0 < q) (h1 : (1 : ℝ) ∈ ds) {R : ℝ}
+    (hR1 : 1 ≤ R) (hR5 : R < 5) (hl : Lonely 6 ds (R / 6)) : Landed6 ds := by
   have hcap := iterate_le_of_lonely (n := 6) hpos hl (show 1 / 6 ≤ R / 6 by linarith)
   obtain ⟨N, hfix⟩ := exists_fixed_of_capped (n := 6) hpos (by norm_num : (0 : ℝ) < 1 / 6) hcap
   have e6 : (1 : ℝ) / ((6 : ℕ) * 1) = 1 / 6 := by norm_num
@@ -159,5 +156,58 @@ theorem six_high_fast_landed {b c d e : ℝ} (hb : 1 ≤ b) (hbc : b ≤ c) (hcd
   refine ⟨N, hfix, hfirst.1, ?_, hfirst.2⟩
   have := hfirst.2 (R / 6) (by linarith) hl
   linarith
+
+theorem pos5 {b c d e : ℝ} (hb : 1 ≤ b) (hbc : b ≤ c) (hcd : c ≤ d) (hde : d ≤ e) :
+    ∀ q ∈ ({1, b, c, d, e} : Finset ℝ), 0 < q := by
+  intro q hq
+  simp only [Finset.mem_insert, Finset.mem_singleton] at hq
+  rcases hq with h | h | h | h | h <;> rw [h] <;> linarith
+
+/-- **The cascade's landing in the cone `e ≥ 5d`.**  From `t = 1/6` the cascade reaches a fixed point below
+`t = 5/6`, lonely there, and no positive lonely instant precedes it. -/
+theorem six_high_fast_landed {b c d e : ℝ} (hb : 1 ≤ b) (hbc : b ≤ c) (hcd : c ≤ d) (hde : 5 * d ≤ e) :
+    Landed6 {1, b, c, d, e} := by
+  obtain ⟨R, hR1, hR5, hl⟩ := six_high_fast hb hbc hcd hde
+  exact landed6_of_clear (pos5 hb hbc hcd (by linarith)) (by simp) hR1 hR5 hl
+
+/-- **Near the AP: the two φ(6) anchors.**  On the box `9/5 ≤ b ≤ 11/5`, `14/5 ≤ c ≤ 16/5`,
+`39/10 ≤ d ≤ 41/10`, `49/10 ≤ e ≤ 51/10` (around the end subject's readings `1, 2, 3, 4, 5`), the anchor
+`R = 1` is clear when `e ≤ 5` and the shifted second anchor `R = 25/e` is clear when `e > 5`.  The note's §4
+(colleague, relayed 2026-12-13). -/
+theorem six_near_ap {b c d e : ℝ} (hb1 : 9 / 5 ≤ b) (hb2 : b ≤ 11 / 5) (hc1 : 14 / 5 ≤ c) (hc2 : c ≤ 16 / 5)
+    (hd1 : 39 / 10 ≤ d) (hd2 : d ≤ 41 / 10) (he1 : 49 / 10 ≤ e) (he2 : e ≤ 51 / 10) :
+    ∃ R, 1 ≤ R ∧ R < 5 ∧ Lonely 6 {1, b, c, d, e} (R / 6) := by
+  by_cases he5 : e ≤ 5
+  · refine ⟨1, le_rfl, by norm_num, ?_⟩
+    intro q hq
+    simp only [Finset.mem_insert, Finset.mem_singleton] at hq
+    rcases hq with h | h | h | h | h <;> rw [h] <;>
+      exact clear_six 0 (by push_cast; linarith) (by push_cast; linarith)
+  · rw [not_le] at he5
+    have he0 : 0 < e := by linarith
+    have key : ∀ q : ℝ, q * (25 / e) = 25 * q / e := fun q => by ring
+    refine ⟨25 / e, ?_, ?_, ?_⟩
+    · rw [le_div_iff₀ he0]; linarith
+    · rw [div_lt_iff₀ he0]; linarith
+    · intro q hq
+      simp only [Finset.mem_insert, Finset.mem_singleton] at hq
+      rcases hq with h | h | h | h | h <;> rw [h]
+      · exact clear_six 0 (by rw [key, le_div_iff₀ he0]; push_cast; linarith)
+          (by rw [key, div_le_iff₀ he0]; push_cast; linarith)
+      · exact clear_six 1 (by rw [key, le_div_iff₀ he0]; push_cast; linarith)
+          (by rw [key, div_le_iff₀ he0]; push_cast; linarith)
+      · exact clear_six 2 (by rw [key, le_div_iff₀ he0]; push_cast; linarith)
+          (by rw [key, div_le_iff₀ he0]; push_cast; linarith)
+      · exact clear_six 3 (by rw [key, le_div_iff₀ he0]; push_cast; linarith)
+          (by rw [key, div_le_iff₀ he0]; push_cast; linarith)
+      · exact clear_six 4 (by rw [key, le_div_iff₀ he0]; push_cast; linarith)
+          (by rw [key, div_le_iff₀ he0]; push_cast; linarith)
+
+theorem six_near_ap_landed {b c d e : ℝ} (hb1 : 9 / 5 ≤ b) (hb2 : b ≤ 11 / 5) (hc1 : 14 / 5 ≤ c)
+    (hc2 : c ≤ 16 / 5) (hd1 : 39 / 10 ≤ d) (hd2 : d ≤ 41 / 10) (he1 : 49 / 10 ≤ e) (he2 : e ≤ 51 / 10) :
+    Landed6 {1, b, c, d, e} := by
+  obtain ⟨R, hR1, hR5, hl⟩ := six_near_ap hb1 hb2 hc1 hc2 hd1 hd2 he1 he2
+  exact landed6_of_clear (pos5 (by linarith) (by linarith) (by linarith) (by linarith)) (by simp)
+    hR1 hR5 hl
 
 end LRC.SpecN.OrderSixLift
