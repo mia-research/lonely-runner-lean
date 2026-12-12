@@ -1,0 +1,4 @@
+319875 triples (seed 9185).
+Cell A: 1578 meet the derived conditions, all with word d2c1b1d5c2d6, instants 1, 11/d, 6/c, 6/b, 26/d, 11/c, 31/d, and R_4 < 26/9, R_5 < 121/36, R* < 31/9; 1578 have the word, all meet the in-way conditions.
+Cell B: 188 meet the derived conditions, all with word d2c1d3b1c2d6, instants 1, 11/d, 6/c, 16/d, 6/b, 11/c, 31/d, and R_5 < 88/27, R* < 31/9; 188 have the word, all meet the in-way conditions.
+All asserts passed (exact).

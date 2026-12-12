@@ -1,3 +1,5 @@
+> **Superseded by `ORDER5_DISPLACEMENT_v14.md` (2026-12-12). Retained unchanged below as the record.**
+
 # Order five: the displacement of the AP's isolation, located by the cascade (v13)
 
 2026-12-12. v13 supersedes v12 (retained). **v13 changes.** §24: the class left by §22–§23 (a

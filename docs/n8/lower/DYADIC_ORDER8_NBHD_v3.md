@@ -1,3 +1,5 @@
+> **Superseded by `DYADIC_ORDER8_NBHD_v4.md` (2026-12-12). Retained unchanged below as the record.**
+
 # Order eight, dyadic families: real neighbourhoods, cap, radius, landing, walls, point-only sets, landing continuity (v3)
 
 2026-12-12. First file of a separate order-eight dyadic series (the earlier dyadic sections are §22–§24 of

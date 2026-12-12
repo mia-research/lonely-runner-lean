@@ -1,0 +1,47 @@
+== Witness A (cell d2 c1 b1 d5 c2 d6) ==
+readings (1, 113/50, 337/100, 91/10)
+  word d2 c1 b1 d5 c2 d6
+  R_0 = 1  a:1(clear,lap 0)  b:113/50(clear,lap 0)  c:337/100(clear,lap 1)  d:91/10(W,lap 2)
+  R_1 = 110/91  a:110/91(clear,lap 0)  b:1243/455(clear,lap 1)  c:3707/910(W,lap 1)  d:11(clear,lap 2)
+  R_2 = 600/337  a:600/337(clear,lap 0)  b:1356/337(W,lap 1)  c:6(clear,lap 1)  d:5460/337(clear,lap 3)
+  R_3 = 300/113  a:300/113(clear,lap 1)  b:6(clear,lap 1)  c:1011/113(clear,lap 2)  d:2730/113(W,lap 5)
+  R_4 = 20/7  a:20/7(clear,lap 1)  b:226/35(clear,lap 1)  c:337/35(W,lap 2)  d:26(clear,lap 5)
+  R_5 = 1100/337  a:1100/337(clear,lap 1)  b:2486/337(clear,lap 1)  c:11(clear,lap 2)  d:10010/337(W,lap 6)
+  R_6 = 310/91  a:310/91(clear,lap 1)  b:3503/455(clear,lap 2)  c:10447/910(clear,lap 2)  d:31(clear,lap 6)
+  return at move 4: d lap 5, separator 'cb', s_(i-1) = 3, R_(i-1) = 300/113 = 2.654867; R_(i-1)/((22/27)(3/2)^s) = 1200/1243 (holds); R_i = 20/7, R_i/(3/2)^s_i = 160/189 (holds)
+  return at move 5: c lap 2, separator 'bd', s_(i-1) = 3, R_(i-1) = 20/7 = 2.857143; R_(i-1)/((22/27)(3/2)^s) = 80/77 (FAILS); R_i = 1100/337, R_i/(3/2)^s_i = 8800/9099 (holds)
+  return at move 6: d lap 6, separator 'c', s_(i-1) = 3, R_(i-1) = 1100/337 = 3.264095; R_(i-1)/((22/27)(3/2)^s) = 400/337 (FAILS); R_i = 310/91, R_i/(3/2)^s_i = 2480/2457 (FAILS)
+  landing R* = 310/91 = 3.406593 = brute-force first lonely instant: True; R* vs 27/8: R* > 27/8
+
+== Witness B (cell d2 c1 d3 b1 c2 d6) ==
+readings (1, 227/100, 341/100, 181/20)
+  word d2 c1 d3 b1 c2 d6
+  R_0 = 1  a:1(clear,lap 0)  b:227/100(clear,lap 0)  c:341/100(clear,lap 1)  d:181/20(W,lap 2)
+  R_1 = 220/181  a:220/181(clear,lap 0)  b:2497/905(clear,lap 1)  c:3751/905(W,lap 1)  d:11(clear,lap 2)
+  R_2 = 600/341  a:600/341(clear,lap 0)  b:1362/341(clear,lap 1)  c:6(clear,lap 1)  d:5430/341(W,lap 3)
+  R_3 = 320/181  a:320/181(clear,lap 0)  b:3632/905(W,lap 1)  c:5456/905(clear,lap 1)  d:16(clear,lap 3)
+  R_4 = 600/227  a:600/227(clear,lap 1)  b:6(clear,lap 1)  c:2046/227(W,lap 2)  d:5430/227(clear,lap 5)
+  R_5 = 100/31  a:100/31(clear,lap 1)  b:227/31(clear,lap 1)  c:11(clear,lap 2)  d:905/31(W,lap 6)
+  R_6 = 620/181  a:620/181(clear,lap 1)  b:7037/905(clear,lap 2)  c:10571/905(clear,lap 2)  d:31(clear,lap 6)
+  return at move 3: d lap 3, separator 'c', s_(i-1) = 2, R_(i-1) = 600/341 = 1.759531; R_(i-1)/((22/27)(3/2)^s) = 3600/3751 (holds); R_i = 320/181, R_i/(3/2)^s_i = 1280/1629 (holds)
+  return at move 5: c lap 2, separator 'db', s_(i-1) = 3, R_(i-1) = 600/227 = 2.643172; R_(i-1)/((22/27)(3/2)^s) = 2400/2497 (holds); R_i = 100/31, R_i/(3/2)^s_i = 800/837 (holds)
+  return at move 6: d lap 6, separator 'bc', s_(i-1) = 3, R_(i-1) = 100/31 = 3.225806; R_(i-1)/((22/27)(3/2)^s) = 400/341 (FAILS); R_i = 620/181, R_i/(3/2)^s_i = 4960/4887 (FAILS)
+  landing R* = 620/181 = 3.425414 = brute-force first lonely instant: True; R* vs 27/8: R* > 27/8
+
+== Approach to the cell sups (exact sequences) ==
+Cell A: d = 9 + e, c = 4d/11 + e/10, b = (2c/3 + d/4)/2.  Sups: c-return pre-instant 26/9, d-return pre-instant 121/36, landing 31/9.
+  e=1e-2: word d2c1b1d5c2d6; R_4 = 26/d, 26/9 - R_4 = 3.206e-03; R_5 = 11/c, 121/36 - R_5 = 4.755e-03; 31/9 - R* = 3.823e-03
+  e=1e-3: word d2c1b1d5c2d6; R_4 = 26/d, 26/9 - R_4 = 3.210e-04; R_5 = 11/c, 121/36 - R_5 = 4.761e-04; 31/9 - R* = 3.827e-04
+  e=1e-4: word d2c1b1d5c2d6; R_4 = 26/d, 26/9 - R_4 = 3.210e-05; R_5 = 11/c, 121/36 - R_5 = 4.762e-05; 31/9 - R* = 3.827e-05
+  e=1e-5: word d2c1b1d5c2d6; R_4 = 26/d, 26/9 - R_4 = 3.210e-06; R_5 = 11/c, 121/36 - R_5 = 4.762e-06; 31/9 - R* = 3.827e-06
+  e=1e-6: word d2c1b1d5c2d6; R_4 = 26/d, 26/9 - R_4 = 3.210e-07; R_5 = 11/c, 121/36 - R_5 = 4.762e-07; 31/9 - R* = 3.827e-07
+  e=1e-7: word d2c1b1d5c2d6; R_4 = 26/d, 26/9 - R_4 = 3.210e-08; R_5 = 11/c, 121/36 - R_5 = 4.762e-08; 31/9 - R* = 3.827e-08
+Cell B: d = 9 + e, c = 3d/8 + e/10, b = (d/4 + 2c/3)/2.  Sups: d-return pre-instant 88/27, landing 31/9.
+  e=1e-2: word d2c1d3b1c2d6; R_5 = 11/c, 88/27 - R_5 = 4.581e-03; 31/9 - R* = 3.823e-03
+  e=1e-3: word d2c1d3b1c2d6; R_5 = 11/c, 88/27 - R_5 = 4.586e-04; 31/9 - R* = 3.827e-04
+  e=1e-4: word d2c1d3b1c2d6; R_5 = 11/c, 88/27 - R_5 = 4.587e-05; 31/9 - R* = 3.827e-05
+  e=1e-5: word d2c1d3b1c2d6; R_5 = 11/c, 88/27 - R_5 = 4.587e-06; 31/9 - R* = 3.827e-06
+  e=1e-6: word d2c1d3b1c2d6; R_5 = 11/c, 88/27 - R_5 = 4.587e-07; 31/9 - R* = 3.827e-07
+  e=1e-7: word d2c1d3b1c2d6; R_5 = 11/c, 88/27 - R_5 = 4.587e-08; 31/9 - R* = 3.827e-08
+Each approach row asserts exactly: 11/4 < pre-return instant < its sup, and 27/8 < R* < 31/9.
+All asserts passed (exact).

@@ -1,0 +1,34 @@
+149949 four-distinct samples (seed 4242) without an exit tie (2 with an exit tie excluded); a sets no move.
+class (x, s_(i-1), separator): count, exact max of R_(i-1)/((22/27)(3/2)^s) [float display], status on samples
+  ('d', 3, 'c'): 302, 20000/16653 [1.200985], FAILS
+      witness b, c, d = 2813/1250, 16653/5000, 91583/10000; word d2c1b1d5c2d6; return at move 6
+  ('d', 3, 'bc'): 477, 40000/36059 [1.109293], FAILS
+      witness b, c, d = 23961/10000, 36059/10000, 95729/10000; word d2c1d3b1c2d6; return at move 6
+  ('c', 3, 'bd'): 1371, 1040000/1007413 [1.032347], FAILS
+      witness b, c, d = 2813/1250, 16653/5000, 91583/10000; word d2c1b1d5c2d6; return at move 5
+  ('d', 3, 'cb'): 1842, 30000/30943 [0.969525], below 1
+      witness b, c, d = 2813/1250, 16653/5000, 91583/10000; word d2c1b1d5c2d6; return at move 4
+  ('c', 3, 'db'): 643, 20000/20779 [0.962510], below 1
+      witness b, c, d = 5667/2500, 35907/10000, 90273/10000; word d2c1d3b1c2; return at move 5
+  ('c', 2, 'b'): 552, 2000/2079 [0.962001], below 1
+      witness b, c, d = 1701/500, 9019/1000, 10433/1000; word c2b1c3; return at move 3
+  ('d', 2, 'b'): 664, 120000/124993 [0.960054], below 1
+      witness b, c, d = 34089/10000, 7263/2000, 90739/10000; word d2b1d3; return at move 3
+  ('d', 2, 'c'): 1248, 200/209 [0.956938], below 1
+      witness b, c, d = 141/80, 171/50, 45129/5000; word d2c1d3; return at move 3
+  ('d', 3, 'cbc'): 62, 12800/16357 [0.782540], below 1
+      witness b, c, d = 29/10, 1487/200, 9027/1000; word d2c2b1c3d4; return at move 5
+  ('c', 3, 'b'): 175, 240/319 [0.752351], below 1
+      witness b, c, d = 29/10, 1487/200, 9027/1000; word d2c2b1c3d4; return at move 4
+  ('b', 3, 'dc'): 411, 6400/8943 [0.715644], below 1
+      witness b, c, d = 3623/500, 813/100, 2317/250; word d2c2b2d3c3b3d4; return at move 6
+  ('d', 3, 'b'): 106, 2991/4378 [0.683189], below 1
+      witness b, c, d = 3184/997, 9195/997, 15945/997; word c2d4b1d6; return at move 4
+  ('c', 3, 'dbd'): 43, 40877/66363 [0.615961], below 1
+      witness b, c, d = 12969/997, 14812/997, 24132/997; word c3b3d6c4d7b4d8c5; return at move 8
+  ('b', 3, 'dcd'): 11, 123628/203093 [0.608726], below 1
+      witness b, c, d = 8352/997, 10156/997, 18463/997; word c2b2d5c3d6b3c4; return at move 6
+  ('b', 3, 'cd'): 25, 51844/106029 [0.488961], below 1
+      witness b, c, d = 14137/997, 16790/997, 19278/997; word b3c4d5b4c5d6; return at move 4
+max landing: 310000/91583 [3.384908] at (Fraction(2813, 1250), Fraction(16653, 5000), Fraction(91583, 10000)) word d2c1b1d5c2d6
+max R_i/(3/2)^s_i over all moves: 2480000/2472741 [1.002936] at (Fraction(2813, 1250), Fraction(16653, 5000), Fraction(91583, 10000), 'd2c1b1d5c2d6', 6)
