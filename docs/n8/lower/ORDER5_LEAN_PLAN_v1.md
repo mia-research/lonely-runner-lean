@@ -1,3 +1,5 @@
+> **Superseded by `ORDER5_LEAN_PLAN_v2.md` (2026-12-13). Retained unchanged below as the record.**
+
 # Order five in Lean: plan, what is in place, and what is missing (v1)
 
 2026-12-12. Owner, chat 2026-12-12: *"We should now be able to formalise order 5"*, with the external note
