@@ -1,0 +1,6 @@
+LRC.SpecN.OrderFiveWindow.lands_at_place_five: 12560 constants; matches []
+LRC.SpecN.OrderFiveWindow.window_of_place: 12561 constants; matches []
+LRC.SpecN.OrderFiveWindow.third_iterate_lt: 12401 constants; matches []
+LRC.SpecN.OrderFivePlace.five_first_isolation: 23143 constants; matches [LRC.SpecN.existenceAtN_four,
+
+# Superseded by order5_depclosure_v2.out: this copy was cut after the first match by a formatting step (sed). Retained as the record.

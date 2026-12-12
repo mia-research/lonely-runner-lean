@@ -1,0 +1,4 @@
+'LRC.SpecN.OrderFiveFirstWindow.clear_of_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFiveFirstWindow.lonely_of_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFiveFirstWindow.exists_clear_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFiveFirstWindow.first_window_landing' depends on axioms: [propext, Classical.choice, Quot.sound]

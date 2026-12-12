@@ -25430,3 +25430,17 @@ Rules audit (rules-auditor-v6). Amendment 2's "settles, in Lean, the part of E10
 
 - Correction (rule 11): "point-only" includes a set with no lonely instant, so finiteness alone does not imply integer existence. [P] The statement "the point-only primitive sets are exactly these three" implies that every subject of every integer arrangement at order eight is lonely; finiteness alone reduces that to a finite check. The entry's "[P] It implies …" and the Consequence's "finiteness implies the integer obligation" are to be read this way (note v4 §13 edited before release).
 - Correction (rule 11): "the tie case is closed natively" overstates it. The tie result (at most three distinct readings: landing below `9/4`) is a producer derivation from [L] lemmas, checked on seeded samples, not accepted and not in Lean.
+
+## E1062 (2026-12-12): order five in Lean: plan, dependency closure, first-window reductions [L; T exact]
+
+**Map:** `docs/n8/lower/ORDER5_LEAN_PLAN_v1.md`; ORDER5 v14 §25 (closedness (C) open); the external A–D note (`~/Downloads/Order-five A–D — unified displacement theorem and verification boundary.md`), which states `R* < 4` for every subject by a computer-assisted proof (B: 75 + 236 rational cells and `c ≥ 44` lemmas; C: a 4,878-state tree). Owner, chat 2026-12-12: *"We should now be able to formalise order 5"*.
+
+- [T exact] Dependency closure (`experiments/n8/lower/order5_lean/order5_depclosure_v2.out`; see amendment 1): `lands_at_place_five`, `window_of_place`, `third_iterate_lt` do not reach `existenceAtN_five`, `existenceAtN_four`, `five_first_isolation` or `target_forms_agree`; `five_first_isolation` reaches all three. So the A–D note's first-event step (A2) is already [L] without the imported theorem.
+- [L] `LRC/Spec/OrderFiveFirstWindowN.lean` (nested `aa199c97`; 2,580 jobs; standard axioms, `order5_firstwindow_axioms_v1.out`): `clear_of_band`, `lonely_of_bands` (band witnesses give `Lonely 5 ds (R/5)`), `exists_clear_before` (a closed interval of length `≥ 2/d` holds a `d`-clear instant before its right end: the A–D note's A4 width step), `first_window_landing` (readings `≥ 1`: a clear `R ∈ [1, 4)` puts the landing of the cascade from `t = 1/5` below `t = 4/5`).
+- Owed: the pair lemma, the four-reading residual `c ≤ d < 2c`, the `c ≥ 44` lemmas, normalisation and assembly. The certificate data, the verifier scripts and the proofs of the `c ≥ 44` lemmas are not on disk; the A–D note's B3 and C are [external, not rerun] here.
+
+**Consequence:** If the A–D note's pair lemma and B3 hold, the Lean route to native order-five existence with `R* < 4` (which is (C) of ORDER5 §18.6) is: certificate trees in reciprocal coordinates with `linarith` leaves feeding `lonely_of_bands`, the `c ≥ 44` lemmas, `first_window_landing`, normalisation and assembly. It is not yet a proof. The missing files decide whether the certificate is replayed or rebuilt.
+
+### E1062 amendment 1 (2026-12-12, rules audit)
+
+- Correction: `experiments/n8/lower/order5_lean/order5_depclosure_v1.out` was cut by a formatting step after the first match, so it listed only `existenceAtN_four` for `five_first_isolation`. It is retained, stamped superseded, and the untruncated run is `order5_depclosure_v2.out`: the closure of `five_first_isolation` contains `existenceAtN_four`, `existenceAtN_five` and `target_forms_agree`, as the entry states. The three `matches []` lines are unchanged.
