@@ -21,8 +21,9 @@ classes read across `D` laps.  A positive integer reading `K` is clear at `u/M` 
   of the set either divisible by `2^(t+2)` and clear at `u`, or of valuation in `[k, k+2]`: some
   `u + ℓ 2^(k+1−t)` is clear for the whole set.
 * `four_high` — every reading has valuation `≤ k+2`, at most three have valuation `< k`: lonely.
+  `four_high_clr` gives the clear odd numerator itself.
 * `layered` — valuations cut into clusters of at most three, each lower cluster separated from
-  the ones above by an empty level: lonely.
+  the ones above by an empty level: lonely.  `layered_clr` gives the clear odd numerator itself.
 
 No `sorry`, no `native_decide`, no new axioms.
 -/
@@ -248,21 +249,28 @@ theorem circ_of_clr (k : ℕ) {K u : ℤ} (h : Clr k K u) :
 theorem odd_lift {u : ℤ} (hu : Odd u) (ℓ : ℕ) (e : ℕ) : Odd (u + (ℓ : ℤ) * 2 ^ (e + 2)) :=
   hu.add_even ⟨(ℓ : ℤ) * 2 ^ (e + 1), by ring⟩
 
+/-- **`four_high`, with its odd numerator.**  The witness of `four_high` as a clear odd
+numerator `u` at scale `2^k`. -/
+theorem four_high_clr {ι : Type*} [Fintype ι] [DecidableEq ι] (K : ι → ℤ) (hK : ∀ j, K j ≠ 0)
+    (k : ℕ) (htop : ∀ j, ¬ (2 : ℤ) ^ (k + 3) ∣ K j)
+    (hlow : (Finset.univ.filter (fun j => ¬ (2 : ℤ) ^ k ∣ K j)).card ≤ 3) :
+    ∃ u : ℤ, Odd u ∧ 0 < u ∧ ∀ j, Clr k (K j) u := by
+  rcases k with _ | t
+  · exact ⟨1, odd_one, one_pos, fun j => clr_middle 0 (u := 1) odd_one (by simp) (htop j)⟩
+  · obtain ⟨ℓ, hℓ⟩ := lift_cluster Finset.univ (Finset.univ.filter (fun j => ¬ (2 : ℤ) ^ (t + 1) ∣ K j))
+      hlow K (t + 1) t 0 rfl 1 odd_one
+      (fun j hj => ⟨hK j, (Finset.mem_filter.mp hj).2⟩)
+      (fun j _ hj => Or.inr ⟨by simpa using hj, htop j⟩)
+    exact ⟨1 + (ℓ : ℤ) * 2 ^ (0 + 2), odd_lift odd_one ℓ 0, by positivity,
+      fun j => hℓ j (Finset.mem_univ j)⟩
+
 /-- **At most three readings below the top valuation window: lonely.** -/
 theorem four_high {ι : Type*} [Fintype ι] [DecidableEq ι] (K : ι → ℤ) (hK : ∀ j, K j ≠ 0) (k : ℕ)
     (htop : ∀ j, ¬ (2 : ℤ) ^ (k + 3) ∣ K j)
     (hlow : (Finset.univ.filter (fun j => ¬ (2 : ℤ) ^ k ∣ K j)).card ≤ 3) :
     ∃ θ : ℝ, 0 < θ ∧ ∀ j, (8 : ℝ)⁻¹ ≤ circDist ((K j : ℝ) * θ) := by
-  rcases k with _ | t
-  · refine ⟨(1 : ℤ) / 2 ^ (0 + 3), by positivity, fun j => ?_⟩
-    have := circ_of_clr 0 (clr_middle 0 (u := 1) odd_one (by simp) (htop j))
-    simpa using this
-  · obtain ⟨ℓ, hℓ⟩ := lift_cluster Finset.univ (Finset.univ.filter (fun j => ¬ (2 : ℤ) ^ (t + 1) ∣ K j))
-      hlow K (t + 1) t 0 rfl 1 odd_one
-      (fun j hj => ⟨hK j, (Finset.mem_filter.mp hj).2⟩)
-      (fun j _ hj => Or.inr ⟨by simpa using hj, htop j⟩)
-    refine ⟨((1 + (ℓ : ℤ) * 2 ^ (0 + 2) : ℤ) : ℝ) / 2 ^ (t + 1 + 3), by positivity,
-      fun j => circ_of_clr (t + 1) (hℓ j (Finset.mem_univ j))⟩
+  obtain ⟨u, -, hu0, hcl⟩ := four_high_clr K hK k htop hlow
+  exact ⟨(u : ℝ) / 2 ^ (k + 3), by positivity, fun j => circ_of_clr k (hcl j)⟩
 
 theorem cuts_anti {m : ℕ} {c : ℕ → ℕ} (hdec : ∀ i < m, c (i + 1) < c i) :
     ∀ a b, a ≤ b → b ≤ m → c b ≤ c a := by
@@ -278,15 +286,14 @@ theorem cuts_le {m k : ℕ} {c : ℕ → ℕ} (hc0 : c 0 = k) (hdec : ∀ i < m,
   | zero => intro _; omega
   | succ i ih => intro hi; have := hdec i (by omega); have := ih (by omega); omega
 
-/-- **Layered valuations: lonely.**  Cuts `k = c 0 > c 1 > ⋯ > c m = 0`; between consecutive cuts
-at most three readings; below every cut but the top one the level `c i − 1` is empty. -/
-theorem layered {ι : Type*} [Fintype ι] [DecidableEq ι] (K : ι → ℤ) (hK : ∀ j, K j ≠ 0)
+/-- **`layered`, with its odd numerator.** -/
+theorem layered_clr {ι : Type*} [Fintype ι] [DecidableEq ι] (K : ι → ℤ) (hK : ∀ j, K j ≠ 0)
     (k m : ℕ) (c : ℕ → ℕ) (hc0 : c 0 = k) (hcm : c m = 0) (hdec : ∀ i < m, c (i + 1) < c i)
     (htop : ∀ j, ¬ (2 : ℤ) ^ (k + 3) ∣ K j)
     (hgap : ∀ i, 0 < i → i < m → ∀ j, (2 : ℤ) ^ (c i - 1) ∣ K j → (2 : ℤ) ^ c i ∣ K j)
     (hsize : ∀ i < m, (Finset.univ.filter
       (fun j => (2 : ℤ) ^ c (i + 1) ∣ K j ∧ ¬ (2 : ℤ) ^ c i ∣ K j)).card ≤ 3) :
-    ∃ θ : ℝ, 0 < θ ∧ ∀ j, (8 : ℝ)⁻¹ ≤ circDist ((K j : ℝ) * θ) := by
+    ∃ u : ℤ, Odd u ∧ 0 < u ∧ ∀ j, Clr k (K j) u := by
   have hle := cuts_le hc0 hdec
   have claim : ∀ i, i ≤ m → ∃ u : ℤ, Odd u ∧ 0 < u ∧
       ∀ j, (2 : ℤ) ^ c i ∣ K j → Clr k (K j) u := by
@@ -342,8 +349,19 @@ theorem layered {ι : Type*} [Fintype ι] [DecidableEq ι] (K : ι → ℤ) (hK 
             have : (2 : ℤ) ^ c i ∣ K j := by
               by_contra hc; exact hjG (Finset.mem_filter.mpr ⟨Finset.mem_univ j, hS, hc⟩)
             exact ⟨by rwa [show c i - 2 + 2 = c i by omega], hcl j this⟩
-  obtain ⟨u, -, hu0, hcl⟩ := claim m le_rfl
-  refine ⟨(u : ℝ) / 2 ^ (k + 3), by positivity, fun j => circ_of_clr k (hcl j ?_)⟩
-  rw [hcm]; simp
+  obtain ⟨u, hu, hu0, hcl⟩ := claim m le_rfl
+  exact ⟨u, hu, hu0, fun j => hcl j (by rw [hcm]; simp)⟩
+
+/-- **Layered valuations: lonely.**  Cuts `k = c 0 > c 1 > ⋯ > c m = 0`; between consecutive cuts
+at most three readings; below every cut but the top one the level `c i − 1` is empty. -/
+theorem layered {ι : Type*} [Fintype ι] [DecidableEq ι] (K : ι → ℤ) (hK : ∀ j, K j ≠ 0)
+    (k m : ℕ) (c : ℕ → ℕ) (hc0 : c 0 = k) (hcm : c m = 0) (hdec : ∀ i < m, c (i + 1) < c i)
+    (htop : ∀ j, ¬ (2 : ℤ) ^ (k + 3) ∣ K j)
+    (hgap : ∀ i, 0 < i → i < m → ∀ j, (2 : ℤ) ^ (c i - 1) ∣ K j → (2 : ℤ) ^ c i ∣ K j)
+    (hsize : ∀ i < m, (Finset.univ.filter
+      (fun j => (2 : ℤ) ^ c (i + 1) ∣ K j ∧ ¬ (2 : ℤ) ^ c i ∣ K j)).card ≤ 3) :
+    ∃ θ : ℝ, 0 < θ ∧ ∀ j, (8 : ℝ)⁻¹ ≤ circDist ((K j : ℝ) * θ) := by
+  obtain ⟨u, -, hu0, hcl⟩ := layered_clr K hK k m c hc0 hcm hdec htop hgap hsize
+  exact ⟨(u : ℝ) / 2 ^ (k + 3), by positivity, fun j => circ_of_clr k (hcl j)⟩
 
 end LRC.SpecN.DyadicScale
