@@ -1,0 +1,307 @@
+b        start ['4', '7', '8'] target ['24/5', '69/10', '7']
+   global word (0, 2, 4, 4) on lam ['0', '10/13']; at lam=10/13 its lonely R = [91/30, 91/30] ~3.03333
+   relay word (0, 2, 3, 3) on lam ['60/131', '1']; at the death point its R = [2.38333, 2.62766]
+b        start ['8', '14', '17'] target ['229/23', '33414/2231', '937874/60237']
+   global word (0, 3, 5, 6) on lam ['0', '3553983/4323155']; at lam=3553983/4323155 its lonely R = [864631/441358, 864631/441358] ~1.95902
+   relay word (0, 5, 8, 8) on lam ['4879197/6122195', '1']; at the death point its R = [2.76965, 2.78055]
+b        start ['4', '7', '8'] target ['47/10', '59/10', '33/5']
+   global word (0, 2, 4, 4) on lam ['0', '20/43']; at lam=20/43 its lonely R = [301/93, 301/93] ~3.23656
+   relay word (0, 1, 2, 2) on lam ['0', '1']; at the death point its R = [1.69534, 1.90506]
+b        start ['9', '13', '22'] target ['507/50', '27509/1850', '2308899/112850']
+   global word (0, 3, 5, 8) on lam ['0', '2764825/4288414']; at lam=2764825/4288414 its lonely R = [8576828/4394487, 8576828/4394487] ~1.95172
+   relay word (0, 2, 3, 5) on lam ['0', '1']; at the death point its R = [1.23768, 1.33751]
+b        start ['4', '7', '8'] target ['51/10', '32/5', '38/5']
+   global word (0, 3, 5, 6) on lam ['0', '5/8']; at lam=5/8 its lonely R = [4, 4] ~4.00000
+   relay word (0, 1, 2, 2) on lam ['0', '1']; at the death point its R = [1.66038, 1.80645]
+b        start ['4', '7', '8'] target ['27/5', '57/10', '8']
+   global word (0, 3, 5, 6) on lam ['0', '5/13']; at lam=5/13 its lonely R = [4, 4] ~4.00000
+   relay word (0, 1, 1, 2) on lam ['50/143', '1']; at the death point its R = [1.37500, 1.38462]
+bc       start ['4', '17', '33'] target ['39/8', '12515/744', '74497/2232']
+   global word (0, 3, 13, 26) on lam ['0', '28737/29983']; at lam=28737/29983 its lonely R = [239864/61085, 239864/61085] ~3.92673
+   relay word (0, 3, 11, 23) on lam ['26784/40537', '1']; at the death point its R = [3.47710, 3.50592]
+bc       start ['4', '12', '23'] target ['5', '1088/91', '106282/4277']
+   global word (0, 3, 9, 18) on lam ['0', '149695/190789']; at lam=149695/190789 its lonely R = [190789/49628, 190789/49628] ~3.84438
+   relay word (0, 2, 5, 11) on lam ['1456/2683', '1']; at the death point its R = [2.29904, 2.41296]
+bc       start ['4', '12', '23'] target ['196/37', '10946/851', '173402/7659']
+   global word (0, 2, 7, 13) on lam ['0', '222111/347173']; at lam=222111/347173 its lonely R = [347173/119774, 347173/119774] ~2.89857
+   relay word (0, 3, 9, 16) on lam ['191475/340817', '1']; at the death point its R = [3.66481, 3.68909]
+bc       start ['9', '22', '23'] target ['283/30', '8807/420', '160219/7140']
+   global word (0, 3, 8, 9) on lam ['0', '54740/72781']; at lam=54740/72781 its lonely R = [218343/107171, 218343/107171] ~2.03733
+   relay word (0, 2, 5, 5) on lam ['0', '1']; at the death point its R = [1.22499, 1.28441]
+bcd      start ['9', '13', '17'] target ['21/2', '1791/130', '196319/11570']
+   global word (0, 7, 10, 13) on lam ['0', '20470/29741']; at lam=20470/29741 its lonely R = [386633/99458, 386633/99458] ~3.88740
+   relay word (0, 6, 8, 10) on lam ['474370/948671', '1']; at the death point its R = [3.08998, 3.18060]
+bcd      start ['4', '22', '28'] target ['150/31', '52564/2573', '5031044/187829']
+   global word (0, 1, 8, 11) on lam ['0', '1314803/2718854']; at lam=1314803/2718854 its lonely R = [1359427/665453, 1359427/665453] ~2.04286
+   relay word (0, 1, 5, 7) on lam ['20584/43417', '1']; at the death point its R = [1.36191, 1.36533]
+bcd      start ['17', '23', '39'] target ['828/55', '75912/3245', '11807942/295295']
+   global word (0, 6, 9, 15) on lam ['0', '19784765/27209352']; at lam=19784765/27209352 its lonely R = [27209352/13679633, 27209352/13679633] ~1.98904
+   relay word (0, 4, 6, 11) on lam ['295295/2447846', '1']; at the death point its R = [1.40995, 1.46010]
+bcd      start ['7', '18', '34'] target ['129/23', '15514/851', '2126098/60421']
+   global word (0, 2, 7, 13) on lam ['0', '181263/270670']; at lam=181263/270670 its lonely R = [406005/204742, 406005/204742] ~1.98301
+   relay word (0, 1, 5, 10) on lam ['1027157/1644440', '1']; at the death point its R = [1.46570, 1.48313]
+bcdbcd   start ['17', '19', '23'] target ['763/48', '10001/528', '80039/3696']
+   global word (0, 3, 3, 4) on lam ['0', '3344/3527']; at lam=3344/3527 its lonely R = [10581/10550, 10581/10550] ~1.00294
+   relay word (0, 6, 7, 8) on lam ['0', '1']; at the death point its R = [1.94319, 2.02529]
+bd       start ['4', '7', '13'] target ['46/9', '637/90', '10252/765']
+   global word (0, 3, 5, 10) on lam ['0', '32895/37517']; at lam=32895/37517 its lonely R = [37517/9822, 37517/9822] ~3.81969
+   relay word (0, 1, 2, 4) on lam ['0', '1']; at the death point its R = [1.57281, 1.79750]
+bd       start ['4', '7', '8'] target ['59/12', '65/12', '529/60']
+   global word (0, 1, 2, 3) on lam ['0', '57/73']; at lam=57/73 its lonely R = [292/153, 292/153] ~1.90850
+   relay word (0, 1, 1, 2) on lam ['24/71', '1']; at the death point its R = [1.27349, 1.56150]
+bd       start ['4', '7', '8'] target ['24/5', '61/10', '38/5']
+   global word (0, 3, 5, 6) on lam ['0', '5/9']; at lam=5/9 its lonely R = [4, 4] ~4.00000
+   relay word (0, 1, 2, 2) on lam ['0', '1']; at the death point its R = [1.69231, 1.80000]
+bdc      start ['19', '32', '48'] target ['509/25', '35312/1075', '571182/11825']
+   global word (0, 11, 19, 28) on lam ['0', '4300/5409']; at lam=4300/5409 its lonely R = [5409/1841, 5409/1841] ~2.93808
+   relay word (0, 4, 7, 10) on lam ['0', '1']; at the death point its R = [1.10178, 1.11938]
+bdc      start ['9', '27', '28'] target ['621/62', '10624/403', '471743/17329']
+   global word (0, 5, 16, 16) on lam ['0', '43524/81245']; at lam=43524/81245 its lonely R = [81245/26739, 81245/26739] ~3.03845
+   relay word (0, 2, 6, 6) on lam ['17329/373424', '1']; at the death point its R = [1.16286, 1.23262]
+bdc      start ['4', '7', '8'] target ['53/10', '36/5', '8']
+   global word (0, 3, 5, 6) on lam ['0', '280/403']; at lam=280/403 its lonely R = [31/8, 31/8] ~3.87500
+   relay word (0, 1, 2, 2) on lam ['0', '1']; at the death point its R = [1.54084, 1.75000]
+bdc      start ['4', '7', '8'] target ['51/10', '34/5', '79/10']
+   global word (0, 3, 5, 6) on lam ['0', '7/9']; at lam=7/9 its lonely R = [90/23, 90/23] ~3.91304
+   relay word (0, 1, 2, 2) on lam ['0', '1']; at the death point its R = [1.60714, 1.76718]
+bdc      start ['4', '7', '8'] target ['22/5', '32/5', '67/10']
+   global word (0, 2, 4, 4) on lam ['0', '5/6']; at lam=5/6 its lonely R = [42/13, 42/13] ~3.23077
+   relay word (0, 2, 3, 3) on lam ['40/73', '1']; at the death point its R = [2.53846, 2.74699]
+bdc      start ['4', '7', '8'] target ['5', '13/2', '39/5']
+   global word (0, 3, 5, 6) on lam ['0', '70/87']; at lam=70/87 its lonely R = [87/22, 87/22] ~3.95455
+   relay word (0, 1, 2, 2) on lam ['0', '1']; at the death point its R = [1.66725, 1.78592]
+bdcb     start ['19', '22', '28'] target ['385/19', '12904/589', '1198261/42408']
+   global word (0, 15, 17, 22) on lam ['0', '4368024/5089925']; at lam=4368024/5089925 its lonely R = [5089925/1294001, 5089925/1294001] ~3.93348
+   relay word (0, 8, 9, 12) on lam ['0', '1']; at the death point its R = [2.16164, 2.19080]
+bdcbd    start ['17', '18', '19'] target ['142/9', '773/45', '854/45']
+   global word (0, 3, 3, 3) on lam ['0', '285/343']; at lam=285/343 its lonely R = [1029/1028, 1029/1028] ~1.00097
+   relay word (0, 4, 4, 5) on lam ['270/469', '1']; at the death point its R = [1.36975, 1.38594]
+bdcd     start ['14', '22', '38'] target ['15', '989/45', '671/18']
+   global word (0, 8, 13, 22) on lam ['0', '90/137']; at lam=90/137 its lonely R = [1507/502, 1507/502] ~3.00199
+   relay word (0, 4, 6, 11) on lam ['0', '1']; at the death point its R = [1.49232, 1.54648]
+bdcd     start ['9', '13', '27'] target ['647/69', '1639/138', '88861/3450']
+   global word (0, 5, 7, 16) on lam ['0', '186300/229681']; at lam=186300/229681 its lonely R = [229681/73701, 229681/73701] ~3.11639
+   relay word (0, 3, 4, 10) on lam ['5750/10521', '1']; at the death point its R = [1.96217, 1.98528]
+bdcd     start ['4', '8', '12'] target ['403/84', '10471/1596', '1234621/106932']
+   global word (0, 2, 4, 7) on lam ['0', '1283184/1875179']; at lam=1283184/1875179 its lonely R = [1875179/608872, 1875179/608872] ~3.07976
+   relay word (0, 2, 3, 5) on lam ['35644/62659', '1']; at the death point its R = [2.41981, 2.48092]
+bdcd     start ['9', '17', '33'] target ['263/26', '1309/78', '2479/78']
+   global word (0, 5, 10, 19) on lam ['0', '78/145']; at lam=78/145 its lonely R = [145/48, 145/48] ~3.02083
+   relay word (0, 5, 9, 18) on lam ['117/1331', '1']; at the death point its R = [2.81343, 2.90237]
+bdcdb    start ['14', '17', '28'] target ['820/53', '9207/530', '1149369/40810']
+   global word (0, 11, 13, 22) on lam ['0', '3999380/6272009']; at lam=3999380/6272009 its lonely R = [6272009/1588034, 6272009/1588034] ~3.94954
+   relay word (0, 11, 13, 21) on lam ['1155/4159', '1']; at the death point its R = [3.82897, 3.87838]
+bdcdb    start ['14', '17', '28'] target ['160/11', '14136/869', '1588898/59961']
+   global word (0, 8, 10, 16) on lam ['0', '14773/26101']; at lam=14773/26101 its lonely R = [26101/8488, 26101/8488] ~3.07505
+   relay word (0, 7, 8, 14) on lam ['0', '1']; at the death point its R = [2.61507, 2.65298]
+bdcdbc   start ['9', '12', '23'] target ['835/81', '17111/1377', '405584/17901']
+   global word (0, 5, 7, 13) on lam ['0', '33048/47849']; at lam=33048/47849 its lonely R = [47849/16341, 47849/16341] ~2.92816
+   relay word (0, 5, 6, 12) on lam ['15147/63803', '1']; at the death point its R = [2.67977, 2.76548]
+bdcdbc   start ['14', '17', '33'] target ['136/9', '10607/612', '19787/612']
+   global word (0, 8, 10, 19) on lam ['0', '16524/20819']; at lam=16524/20819 its lonely R = [41638/14083, 41638/14083] ~2.95661
+   relay word (0, 5, 6, 12) on lam ['0', '1']; at the death point its R = [1.87868, 1.94868]
+bdcdbdc  start ['19', '23', '42'] target ['99/5', '877/40', '15013/360']
+   global word (0, 11, 13, 25) on lam ['0', '30240/42601']; at lam=30240/42601 its lonely R = [42601/14129, 42601/14129] ~3.01515
+   relay word (0, 5, 6, 11) on lam ['0', '1']; at the death point its R = [1.39408, 1.41185]
+bdcdbdcd start ['14', '18', '32'] target ['338/23', '11835/713', '1673351/53475']
+   global word (0, 8, 10, 19) on lam ['0', '855600/1309139']; at lam=855600/1309139 its lonely R = [2618278/860143, 2618278/860143] ~3.04400
+   relay word (0, 5, 6, 12) on lam ['534750/3283559', '1']; at the death point its R = [1.93421, 1.99013]
+bdcdbdcd start ['14', '18', '32'] target ['845/58', '25831/1566', '831149/26622']
+   global word (0, 8, 10, 19) on lam ['0', '425952/591833']; at lam=425952/591833 its lonely R = [1183666/387637, 1183666/387637] ~3.05354
+   relay word (0, 5, 6, 12) on lam ['1740/11363', '1']; at the death point its R = [1.94027, 2.00984]
+c        start ['3', '4', '7'] target ['33/10', '57/10', '6']
+   global word (0, 2, 3, 5) on lam ['0', '145/316']; at lam=145/316 its lonely R = [632/159, 632/159] ~3.97484
+   relay word (0, 0, 1, 1) on lam ['2/5', '1']; at the death point its R = [1.25521, 1.27484]
+c        start ['3', '4', '7'] target ['8/5', '29/5', '6']
+   global word (0, 1, 2, 4) on lam ['0', '10/37']; at lam=10/37 its lonely R = [259/83, 259/83] ~3.12048
+   relay word (0, 0, 1, 1) on lam ['10/37', '1']; at the death point its R = [1.33735, 1.33735]
+c        start ['3', '4', '7'] target ['5309/2500', '4377/1000', '15247/2500']
+   global word (0, 1, 2, 4) on lam ['0', '10000/14667']; at lam=10000/14667 its lonely R = [102669/31219, 102669/31219] ~3.28867
+   relay word (0, 1, 2, 3) on lam ['5000/85381', '1']; at the death point its R = [2.58396, 2.97546]
+c        start ['3', '4', '7'] target ['21/10', '49/10', '59/10']
+   global word (0, 1, 2, 4) on lam ['0', '20/49']; at lam=20/49 its lonely R = [343/107, 343/107] ~3.20561
+   relay word (0, 1, 2, 3) on lam ['5/146', '1']; at the death point its R = [2.51869, 2.90031]
+cb       start ['2', '3', '4'] target ['7/2', '41/10', '9/2']
+   global word (0, 1, 1, 2) on lam ['0', '15/38']; at lam=15/38 its lonely R = [76/29, 76/29] ~2.62069
+   relay word (0, 1, 2, 2) on lam ['20/99', '25/33']; at the death point its R = [3.20307, 3.33542]
+cb       start ['2', '3', '4'] target ['18/5', '23/5', '26/5']
+   global word (0, 1, 1, 2) on lam ['0', '15/34']; at lam=15/34 its lonely R = [17/7, 17/7] ~2.42857
+   relay word (0, 1, 2, 2) on lam ['5/23', '1']; at the death point its R = [2.96825, 3.09091]
+cb       start ['2', '3', '4'] target ['19/5', '21/5', '22/5']
+   global word (0, 1, 1, 2) on lam ['0', '5/16']; at lam=5/16 its lonely R = [8/3, 8/3] ~2.66667
+   relay word (0, 1, 2, 2) on lam ['5/31', '5/9']; at the death point its R = [3.25926, 3.39394]
+cbc      start ['2', '8', '29'] target ['82/21', '2267/231', '54095/1848']
+   global word (0, 1, 6, 23) on lam ['0', '53592/403793']; at lam=53592/403793 its lonely R = [403793/101074, 403793/101074] ~3.99502
+   relay word (0, 1, 4, 15) on lam ['14784/137531', '20328/30335']; at the death point its R = [2.66335, 2.72075]
+cbc      start ['8', '19', '37'] target ['87/10', '702/35', '58437/1610']
+   global word (0, 3, 7, 14) on lam ['0', '151340/165029']; at lam=151340/165029 its lonely R = [165029/84501, 165029/84501] ~1.95298
+   relay word (0, 3, 7, 13) on lam ['64400/95891', '1']; at the death point its R = [1.85144, 1.89797]
+cbc      start ['17', '33', '39'] target ['291/16', '19049/560', '242859/6160']
+   global word (0, 10, 19, 23) on lam ['0', '18480/42433']; at lam=18480/42433 its lonely R = [42433/14334, 42433/14334] ~2.96030
+   relay word (0, 7, 14, 16) on lam ['0', '1']; at the death point its R = [2.12305, 2.14367]
+cbcd     start ['17', '28', '44'] target ['161/9', '3398/117', '36305/819']
+   global word (0, 13, 22, 35) on lam ['0', '36036/109567']; at lam=36036/109567 its lonely R = [109567/27459, 109567/27459] ~3.99020
+   relay word (0, 10, 17, 26) on lam ['4368/15217', '1']; at the death point its R = [3.03426, 3.03800]
+cbcd     start ['12', '28', '44'] target ['193/14', '16249/546', '73993/1638']
+   global word (0, 7, 16, 26) on lam ['0', '15288/72103']; at lam=15288/72103 its lonely R = [216309/73064, 216309/73064] ~2.96054
+   relay word (0, 7, 16, 25) on lam ['6552/34241', '1']; at the death point its R = [2.90824, 2.91534]
+cbdc     start ['2', '3', '4'] target ['29861/10000', '42329/10000', '48147/10000']
+   global word (0, 1, 1, 2) on lam ['0', '3750/7787']; at lam=3750/7787 its lonely R = [62296/24875, 62296/24875] ~2.50436
+   relay word (0, 1, 2, 2) on lam ['20000/82989', '1']; at the death point its R = [3.06089, 3.18737]
+cbdc     start ['2', '3', '4'] target ['28219/10000', '4161/1000', '12117/2500']
+   global word (0, 1, 2, 3) on lam ['0', '10000/13823']; at lam=10000/13823 its lonely R = [13823/3985, 13823/3985] ~3.46876
+   relay word (0, 1, 2, 2) on lam ['1250/4337', '1']; at the death point its R = [2.86465, 3.03516]
+cbdc     start ['2', '3', '4'] target ['29787/10000', '42529/10000', '411/80']
+   global word (0, 1, 1, 2) on lam ['0', '7500/8861']; at lam=7500/8861 its lonely R = [35444/15991, 35444/15991] ~2.21650
+   relay word (0, 1, 2, 2) on lam ['20000/50281', '1']; at the death point its R = [2.70905, 2.82100]
+cbdc     start ['2', '3', '4'] target ['14829/5000', '41949/10000', '25289/5000']
+   global word (0, 1, 1, 2) on lam ['0', '10000/12079']; at lam=10000/12079 its lonely R = [12079/5354, 12079/5354] ~2.25607
+   relay word (0, 1, 2, 2) on lam ['1250/3183', '1']; at the death point its R = [2.75742, 2.87136]
+cbdc     start ['12', '23', '39'] target ['353/26', '27451/1118', '216633/5590']
+   global word (0, 2, 4, 7) on lam ['0', '1118/1737']; at lam=1118/1737 its lonely R = [1, 1] ~1.00000
+   relay word (0, 6, 12, 19) on lam ['47515/78651', '1']; at the death point its R = [2.54167, 2.54882]
+cbdc     start ['2', '3', '4'] target ['30593/10000', '1701/400', '5119/1000']
+   global word (0, 1, 1, 2) on lam ['0', '2000/2471']; at lam=2000/2471 its lonely R = [2471/1102, 2471/1102] ~2.24229
+   relay word (0, 1, 2, 2) on lam ['1000/2613', '1']; at the death point its R = [2.74057, 2.85382]
+cd       start ['2', '4', '8'] target ['19/10', '9/2', '7']
+   global word (0, 1, 2, 4) on lam ['0', '10/11']; at lam=10/11 its lonely R = [22/7, 22/7] ~3.14286
+   relay word (0, 1, 3, 5) on lam ['24/61', '1']; at the death point its R = [3.66667, 4.00000]
+cd       start ['12', '24', '43'] target ['710/63', '1535/63', '2669/63']
+   global word (0, 4, 9, 17) on lam ['0', '2709/3938']; at lam=2709/3938 its lonely R = [3938/1949, 3938/1949] ~2.02052
+   relay word (0, 6, 13, 23) on lam ['0', '1']; at the death point its R = [2.72536, 2.79584]
+cd       start ['12', '14', '23'] target ['451/42', '197/14', '2395/112']
+   global word (0, 4, 5, 9) on lam ['0', '2576/5617']; at lam=2576/5617 its lonely R = [5617/2718, 5617/2718] ~2.06659
+   relay word (0, 3, 4, 7) on lam ['0', '1']; at the death point its R = [1.61733, 1.66356]
+cd       start ['2', '4', '8'] target ['9/5', '24/5', '37/5']
+   global word (0, 0, 1, 3) on lam ['0', '40/91']; at lam=40/91 its lonely R = [91/44, 91/44] ~2.06818
+   relay word (0, 1, 3, 5) on lam ['15/41', '1']; at the death point its R = [3.67677, 3.74858]
+cdb      start ['17', '19', '33'] target ['523/29', '37241/1827', '4417703/133371']
+   global word (0, 10, 11, 19) on lam ['0', '16404633/16745084']; at lam=16404633/16745084 its lonely R = [4186271/1444303, 4186271/1444303] ~2.89847
+   relay word (0, 12, 14, 23) on lam ['1822737/3465346', '1']; at the death point its R = [3.50232, 3.55290]
+cdbcd    start ['3', '4', '22'] target ['163/49', '15643/3038', '1893659/88102']
+   global word (0, 2, 3, 17) on lam ['0', '6519548/9553669']; at lam=6519548/9553669 its lonely R = [9553669/2405598, 9553669/2405598] ~3.97143
+   relay word (0, 2, 3, 15) on lam ['151032/414821', '1']; at the death point its R = [3.50964, 3.64818]
+cdbcd    start ['17', '19', '28'] target ['17', '498/25', '26822/975']
+   global word (0, 10, 11, 16) on lam ['0', '50/69']; at lam=50/69 its lonely R = [3, 3] ~3.00000
+   relay word (0, 7, 8, 11) on lam ['26325/72521', '1']; at the death point its R = [2.11765, 2.13422]
+cdbcd    start ['13', '14', '32'] target ['1003/81', '1192/81', '41185/1296']
+   global word (0, 7, 8, 19) on lam ['0', '20736/25429']; at lam=20736/25429 its lonely R = [50858/16857, 50858/16857] ~3.01703
+   relay word (0, 8, 10, 22) on lam ['3807/5102', '1']; at the death point its R = [3.49701, 3.52095]
+cdbdcd   start ['13', '14', '32'] target ['1018/81', '11989/810', '662849/21060']
+   global word (0, 7, 8, 19) on lam ['0', '336960/526757']; at lam=336960/526757 its lonely R = [1053514/347481, 1053514/347481] ~3.03186
+   relay word (0, 5, 6, 14) on lam ['0', '1']; at the death point its R = [2.24231, 2.27923]
+d        start ['2', '3', '4'] target ['3/2', '9/5', '11/2']
+   global word (0, 1, 1, 2) on lam ['0', '1/4']; at lam=1/4 its lonely R = [16/5, 16/5] ~3.20000
+   relay word (0, 0, 0, 1) on lam ['5/33', '1']; at the death point its R = [1.37143, 1.48148]
+d        start ['2', '3', '4'] target ['19/10', '12/5', '49/10']
+   global word (0, 1, 1, 2) on lam ['0', '10/17']; at lam=10/17 its lonely R = [34/11, 34/11] ~3.09091
+   relay word (0, 0, 0, 1) on lam ['5/18', '1']; at the death point its R = [1.32468, 1.51111]
+d        start ['18', '22', '34'] target ['53/3', '440/21', '65998/1869']
+   global word (0, 14, 17, 27) on lam ['0', '21/44']; at lam=21/44 its lonely R = [4, 4] ~4.00000
+   relay word (0, 3, 4, 7) on lam ['1869/34508', '1']; at the death point its R = [1.03968, 1.06497]
+d        start ['9', '12', '23'] target ['669/64', '12013/1088', '185547/7616']
+   global word (0, 3, 4, 9) on lam ['0', '175168/311881']; at lam=175168/311881 its lonely R = [311881/161130, 311881/161130] ~1.93559
+   relay word (0, 2, 2, 5) on lam ['6528/33607', '1']; at the death point its R = [1.12060, 1.22026]
+db       start ['2', '3', '4'] target ['29/10', '37/10', '41/10']
+   global word (0, 1, 1, 2) on lam ['0', '15/34']; at lam=15/34 its lonely R = [68/25, 68/25] ~2.72000
+   relay word (0, 1, 2, 2) on lam ['20/87', '1']; at the death point its R = [3.32444, 3.46182]
+db       start ['2', '3', '4'] target ['29/10', '19/5', '21/5']
+   global word (0, 1, 1, 2) on lam ['0', '3/7']; at lam=3/7 its lonely R = [35/13, 35/13] ~2.69231
+   relay word (0, 1, 2, 2) on lam ['2/9', '1']; at the death point its R = [3.29060, 3.42657]
+db       start ['2', '3', '4'] target ['31/10', '37/10', '43/10']
+   global word (0, 1, 1, 2) on lam ['0', '3/5']; at lam=3/5 its lonely R = [50/19, 50/19] ~2.63158
+   relay word (0, 1, 2, 2) on lam ['4/13', '25/29']; at the death point its R = [3.21637, 3.34928]
+db       start ['2', '9', '13'] target ['32/9', '2714/279', '145337/10323']
+   global word (0, 1, 5, 7) on lam ['0', '8091/9457']; at lam=8091/9457 its lonely R = [1351/500, 1351/500] ~2.70200
+   relay word (0, 2, 6, 9) on lam ['464535/664324', '1']; at the death point its R = [3.30386, 3.51933]
+db       start ['2', '3', '4'] target ['16/5', '39/10', '41/10']
+   global word (0, 1, 1, 2) on lam ['0', '1/3']; at lam=1/3 its lonely R = [30/11, 30/11] ~2.72727
+   relay word (0, 1, 2, 2) on lam ['4/23', '50/51']; at the death point its R = [3.33333, 3.47107]
+db       start ['2', '3', '4'] target ['17/5', '7/2', '41/10']
+   global word (0, 1, 1, 2) on lam ['0', '15/23']; at lam=15/23 its lonely R = [46/17, 46/17] ~2.70588
+   relay word (0, 2, 2, 3) on lam ['15/28', '1']; at the death point its R = [3.93583, 4.00000]
+dbc      start ['13', '27', '39'] target ['265/19', '33088/1273', '2671507/66196']
+   global word (0, 5, 10, 15) on lam ['0', '9532224/9853577']; at lam=9532224/9853577 its lonely R = [9853577/5028225, 9853577/5028225] ~1.95965
+   relay word (0, 6, 12, 19) on lam ['99294/189937', '1']; at the death point its R = [2.38135, 2.44315]
+dbc      start ['8', '17', '19'] target ['795/89', '38375/2403', '1110910/55269']
+   global word (0, 3, 6, 7) on lam ['0', '4089906/4105741']; at lam=4089906/4105741 its lonely R = [4105741/2115595, 4105741/2115595] ~1.94070
+   relay word (0, 4, 8, 10) on lam ['55269/179984', '1']; at the death point its R = [2.56674, 2.68713]
+dbc      start ['13', '32', '44'] target ['738/53', '1639/53', '45663/1007']
+   global word (0, 5, 12, 17) on lam ['0', '82574/89521']; at lam=82574/89521 its lonely R = [89521/45506, 89521/45506] ~1.96724
+   relay word (0, 5, 12, 18) on lam ['96672/185273', '1']; at the death point its R = [2.01144, 2.06398]
+dbcd     start ['18', '32', '34'] target ['19', '2861/93', '35749/1023']
+   global word (0, 7, 12, 13) on lam ['0', '68541/73136']; at lam=68541/73136 its lonely R = [73136/36977, 73136/36977] ~1.97788
+   relay word (0, 6, 10, 12) on lam ['118668/129383', '1']; at the death point its R = [1.74856, 1.75091]
+dbd      start ['18', '22', '39'] target ['1690/89', '74453/3560', '5612827/138840']
+   global word (0, 7, 8, 15) on lam ['0', '9649380/10017487']; at lam=9649380/10017487 its lonely R = [20034974/10239181, 20034974/10239181] ~1.95670
+   relay word (0, 5, 6, 12) on lam ['2221440/15933871', '1']; at the death point its R = [1.51087, 1.53015]
+dbdc     start ['18', '32', '44'] target ['962/51', '29447/969', '1348907/30039']
+   global word (0, 7, 12, 17) on lam ['0', '2463198/2982725']; at lam=2463198/2982725 its lonely R = [2982725/1499658, 2982725/1499658] ~1.98894
+   relay word (0, 4, 7, 10) on lam ['0', '1']; at the death point its R = [1.17380, 1.20677]
+dbdc     start ['13', '27', '29'] target ['14', '608/21', '23881/798']
+   global word (0, 5, 10, 11) on lam ['0', '21546/23671']; at lam=21546/23671 its lonely R = [47342/25229, 47342/25229] ~1.87649
+   relay word (0, 6, 13, 13) on lam ['6783/9788', '1']; at the death point its R = [2.29349, 2.31211]
+dbdc     start ['17', '24', '28'] target ['555/31', '28871/1178', '291051/10013']
+   global word (0, 10, 14, 16) on lam ['0', '280364/331091']; at lam=280364/331091 its lonely R = [331091/113926, 331091/113926] ~2.90619
+   relay word (0, 6, 8, 10) on lam ['0', '1']; at the death point its R = [1.76447, 1.80102]
+dbdcd    start ['18', '32', '49'] target ['19', '1562/51', '25667/510']
+   global word (0, 7, 12, 19) on lam ['0', '91290/110597']; at lam=91290/110597 its lonely R = [110597/55964, 110597/55964] ~1.97622
+   relay word (0, 8, 13, 22) on lam ['29070/41471', '1']; at the death point its R = [2.21576, 2.23539]
+dc       start ['3', '4', '7'] target ['11407/5000', '4959/1250', '59379/10000']
+   global word (0, 0, 0, 1) on lam ['0', '10000/10129']; at lam=10000/10129 its lonely R = [10129/10047, 10129/10047] ~1.00816
+   relay word (0, 1, 2, 3) on lam ['10000/110599', '1']; at the death point its R = [2.77244, 3.19251]
+dc       start ['3', '9', '12'] target ['17/12', '1825/204', '4381/408']
+   global word (0, 0, 1, 2) on lam ['0', '3672/4393']; at lam=3672/4393 its lonely R = [4393/4371, 4393/4371] ~1.00503
+   relay word (0, 0, 2, 3) on lam ['0', '1']; at the death point its R = [1.46187, 1.56338]
+dcbc     start ['7', '23', '24'] target ['287/34', '77921/3298', '941439/37927']
+   global word (0, 4, 13, 14) on lam ['0', '5992466/6264481']; at lam=5992466/6264481 its lonely R = [6264481/2186982, 6264481/2186982] ~2.86444
+   relay word (0, 6, 18, 19) on lam ['51/98', '1']; at the death point its R = [3.87305, 3.98313]
+dcbc     start ['2', '8', '24'] target ['27/8', '1947/232', '16861/696']
+   global word (0, 1, 4, 14) on lam ['0', '1856/5205']; at lam=1856/5205 its lonely R = [15615/5296, 15615/5296] ~2.94845
+   relay word (0, 1, 4, 12) on lam ['1856/10051', '1']; at the death point its R = [2.57990, 2.65776]
+dcbcd    start ['2', '8', '24'] target ['219/61', '3729/427', '319278/13237']
+   global word (0, 1, 4, 14) on lam ['0', '105896/650753']; at lam=105896/650753 its lonely R = [650753/220152, 650753/220152] ~2.95593
+   relay word (0, 1, 4, 12) on lam ['52948/334399', '1244278/1269679']; at the death point its R = [2.65632, 2.66450]
+dcbcd    start ['8', '22', '29'] target ['407/48', '21205/912', '133841/4560']
+   global word (0, 3, 8, 11) on lam ['0', '16720/20753']; at lam=16720/20753 its lonely R = [249036/130223, 249036/130223] ~1.91238
+   relay word (0, 6, 18, 23) on lam ['684/1141', '1']; at the death point its R = [3.96136, 4.00000]
+dcbdc    start ['2', '3', '4'] target ['5/2', '7/2', '21/5']
+   global word (0, 1, 1, 2) on lam ['0', '30/37']; at lam=30/37 its lonely R = [37/14, 37/14] ~2.64286
+   relay word (0, 1, 2, 2) on lam ['5/12', '1']; at the death point its R = [3.23016, 3.36364]
+dcbdc    start ['2', '3', '4'] target ['5/2', '37/10', '41/10']
+   global word (0, 1, 2, 3) on lam ['0', '40/71']; at lam=40/71 its lonely R = [71/18, 71/18] ~3.94444
+   relay word (0, 1, 2, 2) on lam ['20/87', '1']; at the death point its R = [3.24066, 3.45139]
+dcbdc    start ['2', '3', '4'] target ['22863/10000', '419/125', '40479/10000']
+   global word (0, 1, 2, 3) on lam ['0', '40000/41497']; at lam=40000/41497 its lonely R = [41497/10494, 41497/10494] ~3.95435
+   relay word (0, 1, 2, 2) on lam ['20000/44011', '1']; at the death point its R = [3.29410, 3.46006]
+dcbdc    start ['2', '3', '4'] target ['1586/625', '35647/10000', '5271/1250']
+   global word (0, 1, 1, 2) on lam ['0', '6000/8521']; at lam=6000/8521 its lonely R = [42605/16084, 42605/16084] ~2.64891
+   relay word (0, 1, 2, 2) on lam ['2000/5521', '1']; at the death point its R = [3.23755, 3.37133]
+dcbdc    start ['2', '3', '4'] target ['2467/1000', '18143/5000', '5081/1250']
+   global word (0, 1, 2, 3) on lam ['0', '5000/8611']; at lam=5000/8611 its lonely R = [8611/2173, 8611/2173] ~3.96272
+   relay word (0, 1, 2, 2) on lam ['5000/20219', '1']; at the death point its R = [3.26895, 3.46738]
+dcbdc    start ['2', '3', '4'] target ['24763/10000', '4309/1250', '10213/2500']
+   global word (0, 1, 1, 2) on lam ['0', '7500/10381']; at lam=7500/10381 its lonely R = [10381/3833, 10381/3833] ~2.70832
+   relay word (0, 1, 2, 2) on lam ['5000/13309', '1']; at the death point its R = [3.31017, 3.44696]
+dcbdc    start ['2', '3', '4'] target ['5161/2000', '17761/5000', '21577/5000']
+   global word (0, 1, 1, 2) on lam ['0', '7500/8089']; at lam=7500/8089 its lonely R = [16178/6313, 16178/6313] ~2.56265
+   relay word (0, 1, 2, 2) on lam ['10000/21307', '1']; at the death point its R = [3.13213, 3.26155]
+dcbdc    start ['2', '3', '4'] target ['62/25', '18361/5000', '40499/10000']
+   global word (0, 1, 2, 3) on lam ['0', '40000/72309']; at lam=40000/72309 its lonely R = [72309/18202, 72309/18202] ~3.97259
+   relay word (0, 1, 2, 2) on lam ['20000/88619', '1']; at the death point its R = [3.26231, 3.47601]
+dcbdcd   start ['7', '13', '29'] target ['97/12', '55/4', '8183/276']
+   global word (0, 4, 7, 17) on lam ['0', '1196/3607']; at lam=1196/3607 its lonely R = [10821/3676, 10821/3676] ~2.94369
+   relay word (0, 3, 6, 13) on lam ['276/4367', '1']; at the death point its R = [2.33986, 2.36180]
+dcbdcd   start ['2', '13', '29'] target ['25/7', '292/21', '57583/1974']
+   global word (0, 1, 7, 17) on lam ['0', '25662/140453']; at lam=25662/140453 its lonely R = [140453/47413, 140453/47413] ~2.96233
+   relay word (0, 0, 3, 7) on lam ['0', '21714/27581']; at the death point its R = [1.24005, 1.34338]
+dcbdcd   start ['8', '17', '34'] target ['121/14', '21607/1162', '184091/5229']
+   global word (0, 6, 13, 27) on lam ['0', '59262/232997']; at lam=59262/232997 its lonely R = [698991/176324, 698991/176324] ~3.96424
+   relay word (0, 4, 9, 18) on lam ['0', '1']; at the death point its R = [2.65254, 2.73999]
+dcd      start ['2', '8', '19'] target ['96/37', '4918/555', '11134/555']
+   global word (0, 1, 6, 15) on lam ['0', '185/347']; at lam=185/347 its lonely R = [1041/268, 1041/268] ~3.88433
+   relay word (0, 0, 2, 5) on lam ['0', '1']; at the death point its R = [1.32885, 1.48218]
+dcd      start ['2', '8', '19'] target ['59/21', '185/21', '18821/966']
+   global word (0, 1, 6, 15) on lam ['0', '18354/55229']; at lam=18354/55229 its lonely R = [55229/13924, 55229/13924] ~3.96646
+   relay word (0, 0, 2, 5) on lam ['0', '1']; at the death point its R = [1.35695, 1.51352]
+paths (A, reached): {(1, True): 334, (2, True): 334, (3, True): 334, (4, True): 334} largest number of words: 3

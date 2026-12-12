@@ -1,0 +1,2 @@
+case B vectors up to 60: 19191; with an interior lonely instant: 19189; walls: [(1, 2, 3, 4), (1, 3, 4, 7)]
+seventh wall as integers (3, 5, 8, 12): residues [3, 0, 3, 2]; non-singleton components in a period: [('11/25', '19/40'), ('21/40', '14/25')]

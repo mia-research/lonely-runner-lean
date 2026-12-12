@@ -1,0 +1,5 @@
+1. True
+2. False 57/64 True
+3. [False, False, False, False, False, False, False, False] True
+4. path walls: 648 subject cases, criterion holds in 648
+5. criterion vs exact lonely set, n=8, entries <= 12: 31824/31824 agree

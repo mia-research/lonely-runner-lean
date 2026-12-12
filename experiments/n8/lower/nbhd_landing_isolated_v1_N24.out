@@ -1,0 +1,4 @@
+N=24: family members with an isolated landing 228; exit/entry coincidence with the integer equation 228; dyadic instant strictly clear 228
+  landings: {Fraction(5, 32): 61, Fraction(1, 24): 157, Fraction(3, 32): 10}
+  (exiting readings, entering readings): {((3,), (21,)): 157, ((20,), (12,)): 61, ((12,), (20,)): 10}
+  examples (readings, L, exits, entries, dyadic instant): [((1, 1, 4, 8, 12, 20, 21), Fraction(5, 32), [20], [12], Fraction(5, 16)), ((1, 1, 8, 8, 12, 20, 21), Fraction(5, 32), [20], [12], Fraction(5, 16)), ((1, 1, 8, 12, 12, 20, 21), Fraction(5, 32), [20], [12], Fraction(5, 16)), ((1, 1, 8, 12, 20, 20, 21), Fraction(5, 32), [20], [12], Fraction(5, 16)), ((1, 1, 8, 12, 20, 21, 24), Fraction(5, 32), [20], [12], Fraction(5, 16))]

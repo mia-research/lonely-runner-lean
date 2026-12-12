@@ -1,0 +1,7 @@
+'LRC.SpecN.DyadicNbhd.strict_of_clr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.DyadicNbhd.four_high_nbhd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.DyadicNbhd.layered_nbhd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.DyadicNbhd.four_high_nbhd_arrives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.DyadicNbhd.layered_nbhd_arrives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.DyadicScale.four_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.DyadicScale.layered' depends on axioms: [propext, Classical.choice, Quot.sound]

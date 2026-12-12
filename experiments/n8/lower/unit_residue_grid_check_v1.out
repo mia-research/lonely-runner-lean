@@ -1,0 +1,2 @@
+n=5, q <= 16: 304 grids, 1520 subject cases; case 1: 820, case 2: 700; failures: 0
+n=8, q <= 14: 64 grids, 512 subject cases; case 1: 304, case 2: 208; failures: 0

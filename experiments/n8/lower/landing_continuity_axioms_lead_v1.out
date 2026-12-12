@@ -1,0 +1,4 @@
+'LRC.SpecN.LandingContinuity.not_lonely_nbhd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.LandingContinuity.landing_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.LandingContinuity.strict_of_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.LandingContinuity.landing_continuous_of_width' depends on axioms: [propext, Classical.choice, Quot.sound]

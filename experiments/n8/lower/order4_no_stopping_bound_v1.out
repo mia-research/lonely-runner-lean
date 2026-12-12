@@ -1,0 +1,5 @@
+LRC.SpecN.OrderFourRegions.chain_places uses TerminationFour.four_stops_within_three_moves: false
+LRC.SpecN.OrderFourRegions.chain_places_general uses TerminationFour.four_stops_within_three_moves: false
+LRC.SpecN.OrderFourRegions.chain_two_general uses TerminationFour.four_stops_within_three_moves: false
+LRC.SpecN.OrderFourRegions.row_srs uses TerminationFour.four_stops_within_three_moves: false
+LRC.SpecN.OrderFourWords.word_set uses TerminationFour.four_stops_within_three_moves: true

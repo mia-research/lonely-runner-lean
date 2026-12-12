@@ -1,0 +1,6 @@
+KMAX 2: classes 124, scales 0..3, modulus 256
+  covered: 1 2 3 15 16 18 26
+  covered: 1 2 3 15 16 18 38
+  covered: 1 2 3 15 16 18 90
+  covered: 1 2 3 15 16 18 102
+  stopped after 5 covered

@@ -1,0 +1,2 @@
+(residues distinct mod 5, same speed order, positive, grid word = m at t=1/5, m feasible on the path at lam 0, 1/2, 1): count
+  (True, True, True, True, True): 1685

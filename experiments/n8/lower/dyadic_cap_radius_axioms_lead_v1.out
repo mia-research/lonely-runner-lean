@@ -1,0 +1,22 @@
+'LRC.SpecN.DyadicCap.landsBy_of_lonelyAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.DyadicCap.four_high_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.DyadicCap.layered_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.DyadicCap.four_high_nbhd_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.DyadicCap.layered_nbhd_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.DyadicRadius.four_high_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.DyadicRadius.layered_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LRC.SpecN.DyadicCap.LandsBy : (Fin 8 → ℝ) → Fin 8 → ℝ → Prop :=
+fun v k θ =>
+  (∀ (N : ℕ), (MomentIterationN.move 8 (Arrangement.diffSet v k))^[N] (LRC.Spec.firstReading v k) ≤ θ) ∧
+    ∃ N,
+      MomentIterationN.move 8 (Arrangement.diffSet v k)
+            ((MomentIterationN.move 8 (Arrangement.diffSet v k))^[N] (LRC.Spec.firstReading v k)) =
+          (MomentIterationN.move 8 (Arrangement.diffSet v k))^[N] (LRC.Spec.firstReading v k) ∧
+        0 < (MomentIterationN.move 8 (Arrangement.diffSet v k))^[N] (LRC.Spec.firstReading v k) ∧
+          Arrangement.LonelyAt v k
+              ((MomentIterationN.move 8 (Arrangement.diffSet v k))^[N] (LRC.Spec.firstReading v k)) ∧
+            (MomentIterationN.move 8 (Arrangement.diffSet v k))^[N] (LRC.Spec.firstReading v k) ≤ θ ∧
+              ∀ (s : ℝ),
+                0 < s →
+                  Arrangement.LonelyAt v k s →
+                    (MomentIterationN.move 8 (Arrangement.diffSet v k))^[N] (LRC.Spec.firstReading v k) ≤ s

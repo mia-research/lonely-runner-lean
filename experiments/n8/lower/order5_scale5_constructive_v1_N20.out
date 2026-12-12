@@ -1,0 +1,38 @@
+Part 1: N=20, primitive multisets 7992; landing compared where max reading <= 20
+  UB clear>=floor True: 5003
+  branch RES3: 2989
+  branch UB0: 3483
+  branch UB1: 283
+  branch UB2: 1237
+  constructed witness beyond R=4: 2461
+  constructed witness in slow window [1,4]: 5531
+  landing <= constructed witness: 7992
+  landing equals a class witness: 3071
+  landing in slow window: 7992
+  landing not a top-scale class instant: 4921
+  n_low=0: 3483
+  n_low=1: 283
+  n_low=2: 1237
+  n_low=3: 2989
+  min over vectors of RES3 candidates (of 12): 2
+  examples: {'landing <= constructed witness': ((1, 1, 1, 1), Fraction(1, 1), Fraction(1, 1)), 'landing in slow window': ((1, 1, 1, 1), Fraction(1, 1))}
+Part 2: 60000 random vectors (valuations 0..6, parts 1..400, top valuation <= 5, seed 20261212), reduced by gcd
+  UB clear>=floor True: 8567
+  branch RES1: 12825
+  branch RES2: 4776
+  branch RES3: 1217
+  branch UB0: 112
+  branch UB1: 1358
+  branch UB2: 7097
+  draw skipped: top valuation above 5: 32615
+  n_low=0: 112
+  n_low=1: 1358
+  n_low=2: 7097
+  n_low=3: 18818
+  min over vectors of RES1 good lifts (of 5): 3
+  min over vectors of RES1 |ok|: 30
+  min over vectors of RES2 good lifts (of 5): 1
+  min over vectors of RES2 |ok|: 60
+  min over vectors of RES3 candidates (of 12): 1
+  examples: {}
+python3 order5_scale5_constructive_v1.py 20 20 60000  49.05s user 0.59s system 97% cpu 51.009 total

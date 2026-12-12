@@ -1,0 +1,15 @@
+samples: 44507; landing != first lonely: 0
+words (setter sequence; m never sets a move if count shows no 'm'):
+  -        13194
+  s        10789
+  r        10525
+  rs       6059
+  sr       2244
+  srs      1696
+max word length: 3
+  example s: r=179/28, s=5849/665, word=[('s', 2)], R*=5985/5849
+  example r: r=482/55, s=85293/6380, word=[('r', 2)], R*=495/482
+  example -: r=111/20, s=29/5, word=[], R*=1
+  example rs: r=4413/620, s=32401/3658, word=[('r', 2), ('s', 3)], R*=47554/32401
+  example sr: r=1047/100, s=4193/275, word=[('s', 4), ('r', 3)], R*=1300/1047
+  example srs: r=548/245, s=118383/33320, word=[('s', 1), ('r', 1), ('s', 2)], R*=99960/39461

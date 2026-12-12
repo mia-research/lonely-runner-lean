@@ -1,0 +1,25 @@
+'LRC.SpecN.OrderFourWords.clear_of_between_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourWords.slower_clear_after_faster_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourWords.faster_after_slower_lands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourWords.word_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+@word_set : ∀ {ds : Finset ℝ},
+  (∀ d ∈ ds, 0 < d) →
+    ds.card ≤ 3 →
+      ∀ {a : ℝ},
+        a ∈ ds →
+          (∀ d ∈ ds, a ≤ d) →
+            have t0 := 1 / (↑4 * a);
+            have t1 := MomentIterationN.move 4 ds t0;
+            have t2 := MomentIterationN.move 4 ds t1;
+            have t3 := MomentIterationN.move 4 ds t2;
+            t1 = t0 ∨
+              ∃ x₁ ∈ ds,
+                x₁ ≠ a ∧
+                  IsOpening4 x₁ t1 ∧
+                    (t2 = t1 ∨
+                      ∃ x₂ ∈ ds,
+                        x₂ ≠ a ∧
+                          x₂ ≠ x₁ ∧
+                            IsOpening4 x₂ t2 ∧
+                              (x₁ < x₂ ∧ t3 = t2 ∨
+                                x₂ < x₁ ∧ (t3 = t2 ∨ IsOpening4 x₁ t3 ∧ MomentIterationN.move 4 ds t3 = t3)))

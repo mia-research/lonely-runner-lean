@@ -1,0 +1,12 @@
+the three dcbdcbd triples of order5_grammar_v1 (laps 4, 5, then d at lap 6):
+  b=152/9 c=18 d=872/45: word dcbdcbd, conditions at laps 4, 5 and end at 6: [True, True, True]
+  b=1151/68 c=8635/476 d=9349/476: word dcbdcbd, conditions at laps 4, 5 and end at 6: [True, True, True]
+  b=87/5 c=3133/170 d=77839/3910: word dcbdcbd, conditions at laps 4, 5 and end at 6: [True, True, True]
+b=97 q=2031/2000 (dcb band of laps (20, 26)): word dcbdcbdcbdcbdcbdcbdcbd (length 22), laps 20..27, R*=544000000/400121217 ~1.35959, first lonely: True
+b=197 q=2031/2000 (dcb band of laps (20, 26)): word cdbcdbcdbcdbcdbcdbcd (length 20), laps 40..47, R*=944000000/812617317 ~1.16168, first lonely: True
+b=397 q=2031/2000 (dcb band of laps (20, 26)): word dcb (length 3), laps 82..80, R*=401/397 ~1.01008, first lonely: True
+b=797 q=2031/2000 (dcb band of laps (20, 26)): word c (length 1), laps 162..162, R*=1622000/1618707 ~1.00203, first lonely: True
+ratio closer to 1, larger readings:
+b=997 q=20031/20000 (dcb band of laps (194, 258)): word dcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbdcbd (length 178), laps 200..259, R*=57600000000/44448582013 ~1.29588, first lonely: True
+b=1997 q=20031/20000 (dcb band of laps (194, 258)): word cdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcdbcd (length 158), laps 400..453, R*=82400000000/72843472647 ~1.13119, first lonely: True
+b=3997 q=20031/20000 (dcb band of laps (194, 258)): word dcb (length 3), laps 802..800, R*=4001/3997 ~1.00100, first lonely: True

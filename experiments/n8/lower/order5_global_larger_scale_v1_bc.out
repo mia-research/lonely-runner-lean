@@ -1,0 +1,4 @@
+bc      ['5', '1088/91', '106282/4277'] A=11 start ['54/11', '12', '273/11'] dist=0.0909 events=630 surviving global-instant components at R ~ []
+bc      ['5', '1088/91', '106282/4277'] A=12 start ['61/12', '143/12', '299/12'] dist=0.0833 events=718 surviving global-instant components at R ~ []
+bc      ['5', '1088/91', '106282/4277'] A=13 start ['64/13', '12', '322/13'] dist=0.0804 events=870 surviving global-instant components at R ~ []
+  -> scales 11..13 with a survivor: []

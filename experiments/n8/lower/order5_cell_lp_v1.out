@@ -1,0 +1,30 @@
+cells: 5119
+  sup R* = 3.375000  word dcb      exits(num) (6, 6, 6)  argmax b,c,d = [1.77778 2.66667 4.     ]
+  sup R* = 3.361111  word dcbdc    exits(num) (6, 6, 6, 11, 11)  argmax b,c,d = [2.18182 3.27273 4.     ]
+  sup R* = 3.039474  word cdbcd    exits(num) (6, 11, 6, 11, 21)  argmax b,c,d = [2.5124  4.      6.90909]
+  sup R* = 3.039474  word cdbcd    exits(num) (6, 11, 6, 11, 21)  argmax b,c,d = [2.59091 4.      6.90909]
+  sup R* = 3.039474  word cbdcd    exits(num) (6, 6, 16, 11, 21)  argmax b,c,d = [2.66667 4.      6.90909]
+  sup R* = 3.039474  word cdbdcd   exits(num) (6, 11, 6, 16, 11, 21)  argmax b,c,d = [2.66667 4.      6.90909]
+  sup R* = 2.875000  word cdbcd    exits(num) (6, 26, 6, 11, 46)  argmax b,c,d = [ 2.46154  4.      16.     ]
+  sup R* = 2.750000  word dcbd     exits(num) (6, 6, 6, 11)  argmax b,c,d = [2.18182 2.66667 4.     ]
+  sup R* = 2.750000  word cdbc     exits(num) (6, 11, 6, 11)  argmax b,c,d = [2.18182 4.      6.     ]
+  sup R* = 2.750000  word cdbc     exits(num) (6, 11, 6, 11)  argmax b,c,d = [2.25 4.   6.  ]
+  sup R* = 2.750000  word cbdc     exits(num) (6, 6, 11, 11)  argmax b,c,d = [2.66667 4.      4.     ]
+  sup R* = 2.750000  word cdbc     exits(num) (6, 11, 6, 11)  argmax b,c,d = [2.57143 4.      6.     ]
+  sup R* = 2.750000  word cbdc     exits(num) (6, 6, 16, 11)  argmax b,c,d = [2.66667 4.      6.22222]
+  sup R* = 2.750000  word cdbdc    exits(num) (6, 11, 6, 16, 11)  argmax b,c,d = [2.66667 4.      6.22222]
+  sup R* = 2.706349  word cdbc     exits(num) (6, 21, 6, 11)  argmax b,c,d = [ 2.70968  4.06452 14.     ]
+  sup R* = 2.684211  word cbdcd    exits(num) (6, 6, 41, 11, 51)  argmax b,c,d = [ 2.92308  4.17073 19.     ]
+  sup R* = 2.636364  word cdbc     exits(num) (6, 16, 6, 11)  argmax b,c,d = [ 2.75     4.17241 11.     ]
+  sup R* = 2.421053  word cdbcd    exits(num) (6, 26, 6, 11, 46)  argmax b,c,d = [ 2.92308  4.75    19.     ]
+  sup R* = 2.368056  word cdbc     exits(num) (6, 21, 6, 11)  argmax b,c,d = [ 3.09677  4.64516 16.     ]
+  sup R* = 2.368056  word cbdc     exits(num) (6, 6, 31, 11)  argmax b,c,d = [ 3.09677  4.64516 16.     ]
+  sup R* = 2.363636  word cdbcd    exits(num) (6, 16, 6, 11, 26)  argmax b,c,d = [ 2.75     4.65385 11.     ]
+  sup R* = 2.363636  word cbdcd    exits(num) (6, 6, 21, 11, 26)  argmax b,c,d = [ 3.14286  4.71429 11.     ]
+  sup R* = 2.333333  word dcbd     exits(num) (11, 6, 6, 21)  argmax b,c,d = [2.57143 3.375   9.     ]
+  sup R* = 2.333333  word dcbcd    exits(num) (11, 11, 6, 16, 21)  argmax b,c,d = [2.84211 7.36364 9.     ]
+  sup R* = 2.333333  word cdbcd    exits(num) (6, 31, 6, 11, 56)  argmax b,c,d = [ 3.13043  4.71429 24.     ]
+largest supremum by number of distinct setters (floats):
+  1: 1.500000 word d exits(num) (6,)  (3/2)^s = 1.500000
+  2: 2.250000 word dc exits(num) (6, 6)  (3/2)^s = 2.250000
+  3: 3.375000 word dcb exits(num) (6, 6, 6)  (3/2)^s = 3.375000

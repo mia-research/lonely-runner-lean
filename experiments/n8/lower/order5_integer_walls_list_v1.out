@@ -1,0 +1,3 @@
+wall K=(1, 2, 3, 4): lonely instants in (0,1) with (lower, upper) pinners: [('1/5', [0], [3]), ('2/5', [2], [1]), ('3/5', [1], [2]), ('4/5', [3], [0])]
+wall K=(1, 3, 4, 7): lonely instants in (0,1) with (lower, upper) pinners: [('1/5', [0], [2]), ('2/5', [1], [3]), ('3/5', [3], [1]), ('4/5', [2], [0])]
+NMAX=60: 2 walls

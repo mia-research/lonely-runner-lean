@@ -1,0 +1,2 @@
+samples 54661; rule != cascade (word or landing): 0; exit ties: 108
+rule word counts: {'-': 15365, 'r': 12759, 'rs': 8582, 's': 13477, 'sr': 2452, 'srs': 1918, 'tie': 108}

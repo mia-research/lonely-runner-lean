@@ -1,0 +1,5 @@
+arrangement [1, 5, 8, 9, 10, 12, 13, 17] subject speed 9 readings [-8, -4, -1, 1, 3, 4, 8]
+u=3: t=u/16, residues [8, 4, 13, 3, 9, 12, 8], strict True, least distance 3/16
+u=7: t=u/16, residues [8, 4, 9, 7, 5, 12, 8], strict True, least distance 1/4
+u=9: t=u/16, residues [8, 12, 7, 9, 11, 4, 8], strict True, least distance 1/4
+u=13: t=u/16, residues [8, 12, 3, 13, 7, 4, 8], strict True, least distance 3/16

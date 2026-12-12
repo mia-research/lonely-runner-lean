@@ -1,0 +1,2 @@
+classes 60 max blocked per reading by scale {0: 4, 1: 2, 2: 4, 3: 8, 4: 16}
+nodes 34327194; seven-tuples covered at every scale j = 0..4: 0; seconds 19.6

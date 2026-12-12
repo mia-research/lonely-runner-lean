@@ -1,0 +1,6 @@
+external five-low example (1, 3, 4, 5, 7, 8, 15) k = 1; least clear odd numerator u at scale D = 2^j:
+  top scale (j = 1): None
+  D = 2 u = None
+  D = 4 u = None
+  D = 8 u = 11
+  D = 16 u = 21

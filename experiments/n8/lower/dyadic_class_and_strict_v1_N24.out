@@ -1,0 +1,3 @@
+N=24: cases with a top-scale witness, by mirror pairs of phi(8) classes available: {('1,7', '3,5'): 1519831, ('3,5',): 216094, ('1,7',): 220788}
+strictness claim (no reading at valuation k => every witness strict): violations 0
+(some reading at valuation k, a strict witness exists): {(True, True): 657994, (True, False): 968631, (False, True): 330088}

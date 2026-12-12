@@ -1,0 +1,5 @@
+N=28: covered cases 103955
+landing interval is a single point: {False: 100936, True: 3019}
+least dyadic scale j - k with a clear odd numerator (j <= k+7): {1: 93604, 2: 10339, 3: 12}
+least odd q in 3..63 with a clear odd numerator over 8*2^k*q: {3: 94920, 5: 8005, 7: 908, 9: 117, 11: 4, 13: 1}
+examples by q: {3: (1, 1, 1, 3, 5, 7, 8), 5: (1, 1, 1, 8, 11, 13, 23), 7: (1, 1, 3, 4, 21, 23, 24), 9: (1, 1, 3, 4, 5, 7, 24), 11: (3, 5, 8, 11, 17, 20, 25), 13: (1, 3, 4, 5, 7, 11, 24)}

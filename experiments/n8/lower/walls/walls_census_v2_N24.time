@@ -1,0 +1,1 @@
+python3 walls_census_v2.py 24 > walls_census_v2_N24.out  55.83s user 0.49s system 98% cpu 57.470 total

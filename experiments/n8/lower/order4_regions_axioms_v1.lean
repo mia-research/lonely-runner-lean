@@ -1,0 +1,14 @@
+import LonelyRunner.LRC.Spec.OrderFourRegionsN
+open LRC.SpecN.OrderFourRegions
+#print axioms move_eq_of_max
+#print axioms chain_places
+#print axioms first_s
+#print axioms first_r
+#print axioms row_none
+#print axioms row_s
+#print axioms row_sr
+#print axioms row_srs
+#print axioms row_r
+#print axioms row_rs
+#check @chain_places
+#check @row_srs

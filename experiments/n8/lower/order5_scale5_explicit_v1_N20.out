@@ -1,0 +1,28 @@
+Part 1: N=20: primitive multisets 7992
+  clear units: 2: 716
+  clear units: 3+: 7276
+  n0: 3483
+  n1: 283
+  n3-twelve: 2989
+  strict: 2194
+  touch: 5798
+  two-same: 1237
+  witness R beyond 4: 3353
+  witness R in [1,4]: 4639
+  examples: {'few clear units': ((1, 2, 3, 5), 2)}
+Part 2: 60000 random vectors (valuations 0..6, parts 1..400, top valuation <= 5, seed 20261212)
+  clear units: 2: 282
+  clear units: 3+: 47275
+  n0: 288
+  n1: 2974
+  n3-one-top: 27997
+  n3-twelve: 2704
+  n3-two-top: 10384
+  strict: 24784
+  touch: 35216
+  two-diff: 11496
+  two-same: 4157
+  witness R beyond 4: 57754
+  witness R in [1,4]: 2246
+  examples: {'few clear units': ((24, 132, 256, 1545), 2)}
+python3 order5_scale5_explicit_v1.py 20 60000  15.13s user 0.10s system 99% cpu 15.369 total

@@ -1,0 +1,10 @@
+N=20: rule check (valuation k-1 blocked iff u a = +-1 mod 16): 7410480 checks, 0 mismatches
+covered cases 10045; by (k, readings below k, perfect tiling, T1):
+   (1, 4, True, True) 1620
+   (1, 5, False, True) 2268
+   (1, 6, False, True) 1041
+   (2, 4, True, False) 210
+   (2, 5, False, False) 1720
+   (2, 5, False, True) 100
+   (2, 6, False, False) 2886
+   (2, 6, False, True) 200

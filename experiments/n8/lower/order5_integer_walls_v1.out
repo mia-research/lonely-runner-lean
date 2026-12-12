@@ -1,0 +1,5 @@
+NMAX = 30
+  interior lonely point: robust in every direction: 37065
+  wall, robust in every direction: 2
+  mirror t -> 1-t pairs every singleton (L,U) with (U,L): True
+  wall singleton shapes (|L|,|U|) per wall: {((1, 1), (1, 1), (1, 1), (1, 1)): 2}

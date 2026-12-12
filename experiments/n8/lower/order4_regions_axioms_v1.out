@@ -1,0 +1,33 @@
+'LRC.SpecN.OrderFourRegions.move_eq_of_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.chain_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.first_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.first_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.row_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.row_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.row_sr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.row_srs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.row_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.row_rs' depends on axioms: [propext, Classical.choice, Quot.sound]
+@chain_places : ∀ {r s : ℝ},
+  1 < r →
+    r < s →
+      have ds := {1, r, s};
+      have t0 := 1 / 4;
+      have t1 := MomentIterationN.move 4 ds t0;
+      have t2 := MomentIterationN.move 4 ds t1;
+      have t3 := MomentIterationN.move 4 ds t2;
+      MomentIterationN.move 4 ds t3 = t3 ∧
+        MomentIterationN.Lonely 4 ds t3 ∧ t3 < 3 / 4 ∧ (t3 = t0 ∨ ∃ k, t3 = (↑k + (↑4)⁻¹) / r ∨ t3 = (↑k + (↑4)⁻¹) / s)
+@row_srs : ∀ {r s : ℝ},
+  1 < r →
+    r < s →
+      ∀ {A B C : ℤ},
+        |s * (1 / 4) - ↑A| < (↑4)⁻¹ →
+          ((↑4)⁻¹ ≤ circDist (r * (1 / 4)) ∨
+              ∃ B₀, |r * (1 / 4) - ↑B₀| < (↑4)⁻¹ ∧ (↑B₀ + (↑4)⁻¹) / r ≤ (↑A + (↑4)⁻¹) / s) →
+            |r * ((↑A + (↑4)⁻¹) / s) - ↑B| < (↑4)⁻¹ →
+              |s * ((↑B + (↑4)⁻¹) / r) - ↑C| < (↑4)⁻¹ →
+                MomentIterationN.move 4 {1, r, s} (1 / 4) = (↑A + (↑4)⁻¹) / s ∧
+                  MomentIterationN.move 4 {1, r, s} ((↑A + (↑4)⁻¹) / s) = (↑B + (↑4)⁻¹) / r ∧
+                    MomentIterationN.move 4 {1, r, s} ((↑B + (↑4)⁻¹) / r) = (↑C + (↑4)⁻¹) / s ∧
+                      MomentIterationN.move 4 {1, r, s} ((↑C + (↑4)⁻¹) / s) = (↑C + (↑4)⁻¹) / s

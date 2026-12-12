@@ -1,0 +1,4 @@
+N=24
+  fam: landing component of positive width 23578, landing an isolated point 228; examples of isolated landings [((1, 1, 4, 8, 12, 20, 21), Fraction(5, 32)), ((1, 1, 8, 8, 12, 20, 21), Fraction(5, 32)), ((1, 1, 8, 12, 12, 20, 21), Fraction(5, 32)), ((1, 1, 8, 12, 20, 20, 21), Fraction(5, 32))]
+  all: landing component of positive width 1426264, landing an isolated point 177708; examples of isolated landings [((1, 1, 2, 2, 3, 3, 7), Fraction(1, 8)), ((1, 1, 2, 2, 3, 3, 15), Fraction(1, 8)), ((1, 1, 2, 2, 3, 3, 23), Fraction(1, 8)), ((1, 1, 2, 2, 3, 4, 7), Fraction(1, 8))]
+  family: landing vs first clear dyadic instant at scale k: {'L < dyadic': 23806}

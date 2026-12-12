@@ -1,0 +1,19 @@
+'LRC.SpecN.OrderThreePlace.ap_global_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderThreePlace.rho_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderThreePlace.place_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderThreePlace.place_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderThreePlace.cascade_place_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderThreePlace.cascade_place_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderThreePlace.subject_iff_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderThreePlace.arrangement_place_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderThreePlace.arrangement_place_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+@arrangement_place_B : ∀ {v : Fin 3 → ℝ},
+  Function.Injective v →
+    ∀ {i j k : Fin 3},
+      i ≠ j →
+        i ≠ k →
+          j ≠ k →
+            ∀ (q : ℤ),
+              |max |v i - v k| |v j - v k| / min |v i - v k| |v j - v k| - 3 * ↑q| < 1 →
+                SubjectLonely v k ((3 * ↑q + 1) / (3 * max |v i - v k| |v j - v k|)) ∧
+                  ∀ (t : ℝ), 0 < t → t < (3 * ↑q + 1) / (3 * max |v i - v k| |v j - v k|) → ¬SubjectLonely v k t

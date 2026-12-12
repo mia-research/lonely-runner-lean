@@ -1,0 +1,6 @@
+dcb eps=1/1000: word dcb laps (1, 1, 1) R* = 3375000000/1003003001; first lonely: True; bound - R* = 1.010e-02; below bound: True
+dcbdc eps=1/1000: word dcbdc laps (1, 1, 1, 2, 2) R* = 250000/74529; first lonely: True; bound - R* = 6.712e-03; below bound: True
+dcb eps=1/100000: word dcb laps (1, 1, 1) R* = 3375000000000000/1000030000300001; first lonely: True; bound - R* = 1.012e-04; below bound: True
+dcbdc eps=1/100000: word dcbdc laps (1, 1, 1, 2, 2) R* = 2500000000/743816529; first lonely: True; bound - R* = 6.722e-05; below bound: True
+dcb eps=1/10000000: word dcb laps (1, 1, 1) R* = 3375000000000000000000/1000000300000030000001; first lonely: True; bound - R* = 1.012e-06; below bound: True
+dcbdc eps=1/10000000: word dcbdc laps (1, 1, 1, 2, 2) R* = 25000000000000/7438018016529; first lonely: True; bound - R* = 6.722e-07; below bound: True

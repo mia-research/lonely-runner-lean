@@ -1,0 +1,7 @@
+k=1: residues mod 32; normalised quartets covering scale D: 8; covering D and 2D: 0; examples []
+k=2: residues mod 64; normalised quartets covering scale D: 24; covering D and 2D: 0; examples []
+k=3: residues mod 128; normalised quartets covering scale D: 32; covering D and 2D: 0; examples []
+k=4: residues mod 256; normalised quartets covering scale D: 40; covering D and 2D: 0; examples []
+k=5: residues mod 512; normalised quartets covering scale D: 48; covering D and 2D: 0; examples []
+k=6: residues mod 1024; normalised quartets covering scale D: 56; covering D and 2D: 0; examples []
+k=7: residues mod 2048; normalised quartets covering scale D: 64; covering D and 2D: 0; examples []

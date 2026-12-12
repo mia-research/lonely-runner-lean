@@ -1,0 +1,15 @@
+relay needed b target ['229/23', '33414/2231', '937874/60237']: [(1, True, 2), (2, True, 2), (3, True, 2), (4, True, 2)]
+relay needed b target ['51/10', '32/5', '38/5']: [(1, True, 2), (2, True, 2), (3, True, 2), (4, True, 2)]
+relay needed bc target ['5', '1088/91', '106282/4277']: [(1, True, 2), (2, True, 2), (3, True, 2), (4, True, 2)]
+relay needed bd target ['59/12', '65/12', '529/60']: [(1, True, 2), (2, True, 2), (3, True, 2), (4, True, 2)]
+relay needed bd target ['24/5', '61/10', '38/5']: [(1, True, 2), (2, True, 2), (3, True, 2), (4, True, 2)]
+relay needed bdc target ['621/62', '10624/403', '471743/17329']: [(1, True, 2), (2, True, 2), (3, True, 2), (4, True, 2)]
+relay needed bdcd target ['15', '989/45', '671/18']: [(1, True, 2), (2, True, 2), (3, True, 2), (4, True, 2)]
+relay needed bdcdbc target ['136/9', '10607/612', '19787/612']: [(1, True, 2), (2, True, 2), (3, True, 2), (4, True, 2)]
+b=5 target, A=1: (True, 2, Fraction(1, 1))
+b=5 target, A=2: (True, 2, Fraction(1, 1))
+b=5 target, A=3: (True, 2, Fraction(1, 1))
+b=5 target, A=4: (True, 2, Fraction(1, 1))
+A=1 reached: 334
+reached, fewest words 1: 326
+reached, fewest words 2: 8

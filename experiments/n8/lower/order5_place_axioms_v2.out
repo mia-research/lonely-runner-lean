@@ -1,0 +1,22 @@
+'LRC.SpecN.OrderFivePlace.clear_of_int_not_dvd5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFivePlace.ap_global_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFivePlace.one_clear_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFivePlace.bound_le_of_lonely' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFivePlace.five_first_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ap_global_five : ∀ (s : ℝ) (u : ℤ),
+  u = 1 ∨ u = 2 ∨ u = 3 ∨ u = 4 →
+    ∀ (i j : Fin 5), i ≠ j → (↑5)⁻¹ ≤ circDist ((s + ↑↑i) * (↑u / 5) - (s + ↑↑j) * (↑u / 5))
+@five_first_isolation : ∀ {ds : Finset ℝ},
+  (∀ d ∈ ds, 0 < d) →
+    ds.card ≤ 4 →
+      ∀ {a : ℝ},
+        a ∈ ds →
+          (∀ d ∈ ds, a ≤ d) →
+            ∃ N,
+              MomentIterationN.move 5 ds ((MomentIterationN.move 5 ds)^[N] (1 / (↑5 * a))) =
+                  (MomentIterationN.move 5 ds)^[N] (1 / (↑5 * a)) ∧
+                MomentIterationN.Lonely 5 ds ((MomentIterationN.move 5 ds)^[N] (1 / (↑5 * a))) ∧
+                  ∀ (s : ℝ),
+                    0 < s → MomentIterationN.Lonely 5 ds s → (MomentIterationN.move 5 ds)^[N] (1 / (↑5 * a)) ≤ s
+'WordRules.no_return_after_faster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordRules.no_four_alternation' depends on axioms: [propext, Classical.choice, Quot.sound]

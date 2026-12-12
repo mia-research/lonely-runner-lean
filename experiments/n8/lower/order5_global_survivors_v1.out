@@ -1,0 +1,36 @@
+min over b, c, d of the distance to the nearest positive multiple of 5, in steps of 0.05:
+  [0.00, 0.05): survives 15, no survivor 4
+  [0.05, 0.10): survives 19, no survivor 1
+  [0.10, 0.15): survives 23, no survivor 2
+  [0.15, 0.20): survives 16, no survivor 0
+  [0.20, 0.25): survives 14, no survivor 1
+  [0.25, 0.30): survives 10, no survivor 0
+  [0.30, 0.35): survives 18, no survivor 0
+  [0.35, 0.40): survives 17, no survivor 0
+  [0.40, 0.45): survives 20, no survivor 0
+  [0.45, 0.50): survives 15, no survivor 0
+  [0.50, 0.55+: survives 159, no survivor 0
+no-survivor targets: (reading nearest a multiple of 5, its distance)
+  b        ['229/23', '33414/2231', '937874/60237']  reading c = 14.9771, distance 51/2231 ~0.0229
+  b        ['51/10', '32/5', '38/5']  reading b = 5.1000, distance 1/10 ~0.1000
+  bc       ['5', '1088/91', '106282/4277']  reading b = 5.0000, distance 0 ~0.0000
+  bd       ['59/12', '65/12', '529/60']  reading b = 4.9167, distance 1/12 ~0.0833
+  bd       ['24/5', '61/10', '38/5']  reading b = 4.8000, distance 1/5 ~0.2000
+  bdc      ['621/62', '10624/403', '471743/17329']  reading b = 10.0161, distance 1/62 ~0.0161
+  bdcd     ['15', '989/45', '671/18']  reading b = 15.0000, distance 0 ~0.0000
+  bdcdbc   ['136/9', '10607/612', '19787/612']  reading b = 15.1111, distance 1/9 ~0.1111
+targets with at least two of b, c, d within 1/5 of a multiple of 5: 4; of these no survivor at A <= 4: 2
+  b        ['229/23', '33414/2231', '937874/60237'] survivor at some A <= 4: False
+  b        ['507/50', '27509/1850', '2308899/112850'] survivor at some A <= 4: True
+  bc       ['5', '1088/91', '106282/4277'] survivor at some A <= 4: False
+  bcd      ['828/55', '75912/3245', '11807942/295295'] survivor at some A <= 4: True
+E1045 rounding starts (readings rounded, at least 1) that are global isolations (0, 1, B, C, D distinct mod 5): 31 of 334
+E1045 grid exceptions (landing born on the path) whose rounded start was a global isolation:
+  cdbc     ['13/5', '21/5', '71/10'] global-instant survivor at some A <= 4 (order5_global_starts_v1): True
+  cdbdc    ['3', '9/2', '71/10'] global-instant survivor at some A <= 4 (order5_global_starts_v1): True
+  d        ['10759/5000', '26049/10000', '10237/2500'] global-instant survivor at some A <= 4 (order5_global_starts_v1): True
+  dcbdc    ['22863/10000', '419/125', '40479/10000'] global-instant survivor at some A <= 4 (order5_global_starts_v1): True
+  dcbdc    ['24763/10000', '4309/1250', '10213/2500'] global-instant survivor at some A <= 4 (order5_global_starts_v1): True
+  dcbdcbd  ['152/9', '18', '872/45'] global-instant survivor at some A <= 4 (order5_global_starts_v1): True
+  dcdbc    ['906/77', '133733/7315', '3238104/95095'] global-instant survivor at some A <= 4 (order5_global_starts_v1): True
+targets with b within 1/5 of a multiple of 5: 19; of these no survivor: 8

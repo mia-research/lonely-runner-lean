@@ -1,0 +1,5 @@
+draws 30000: outside both theorems 7474; covered at top scale 39; covered by k {1: 10, 2: 12, 3: 6, 4: 11}
+least dyadic scale j - k with a clear odd numerator (j <= k+4): {1: 39}
+landing a single point: {False: 38, True: 1}
+cascade changes: {0: 10, 1: 17, 2: 8, 3: 2, 4: 1, 5: 1}
+examples (j-k, single point): {(1, False): ((21, 36, 68, 118, 160, 172, 180), '9/1280'), (1, True): ((31, 72, 152, 196, 252, 992, 1984), '9/2016')}

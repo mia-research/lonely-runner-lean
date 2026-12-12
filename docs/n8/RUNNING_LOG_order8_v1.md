@@ -24994,3 +24994,419 @@ Steps 1 and 2 give a point of S and (O) whenever ¬(w = x′ ∧ k ≤ 3l). ∎
 **E1037 amendment 2 (same session, end state).** The gate compile (`Fresh/NStarSixTree_B1c0.olean`) did NOT resolve this session: cap51's compile fleet held load average 300-450 for the whole session, starving the gate to ~1% CPU (1:07 of the needed ~2:30+ CPU at session end). The gate is the FIRST compile of the emitted pipeline; if it fails, the suspects are (in order): the or-tree dispatch paths against the padded 2048-leaf tree (the seven earliest dispatches failed once under a parse-cascade, whose root cause — the doc-comment/set_option mis-parse — is FIXED in the current files), and the Real-literal defeq shapes (also fixed). The full chunk queue was not started (one-compile-at-a-time honored; the gate held the slot). Resume, in order: (1) `nstar6_queue_bands_v2.sh 1` (compiles Res-if-needed, c0, c1..c73, then Band1) — resumable, skips existing oleans, gates rc + errlines; (2) same for bands 2, 3; (3) `lean Fresh/NStarSixTreeFinal.lean` per the compile recipe; (4) emit bands 4-11 (`nstar6_tree_lean_emit_v1.py nstar6_band<A>_v6.json` for A = 4..11 as their v6 jsons land) and queue; (5) if the gate fails, run the chunk compile WITHOUT `-o` first and read the FIRST error at the totality theorem in isolation (a 128-leaf micro-chunk built by cutting CHUNK=64 in the emitter re-runs in minutes). Everything else is committed: instruments (72fc9df9), Lean emission (c9f805b1), Aux + first emission (8d0161e7).
 
 **E1037 amendment 3 (same session, band-scaling finding).** Bands 4-5 (DRES fix, MAXD 16/17): band 4: 26,929 leaves / 6,705 deep / 518 strip; band 5: 59,726 leaves / 8,209 deep / 526 strip (486,017 exact corner checks, 0 violations). The leaf count grows SUPERLINEARLY with the band (5.8k → 5.6k → 2.8k → 26.9k → 59.7k): the certified bulk's granularity is set by the reading magnitudes (windows ~1/c with c up to ~13A), so bands 6-11 project to 10^5 leaves EACH — the naive full-cluster emission (~10^6 leaves) is NOT compilable. The discharge strategy for a ≳ 4 needs restructuring before queueing: either (a) coarser per-leaf region claims (the payload's box-level mixed-endpoint condition already allows big leaves where windows are robust — the growth comes from the boundary-adjacent bulk, so split-score/carve tuning may flatten it), (b) an analytic family for the large-a bulk (the census's 100%-sampled success at a ≥ 12 suggests a uniform-window existence proof at large a is the right target — it would delete bands 6-11 entirely), or (c) accept a larger per-band residue. Bands 1-3 (13,958 leaves, 174 chunks) are unaffected and remain the compilable pilot union. Gate (c0) still running at 2:45 CPU-min under the fleet's load.
+
+## E1038 (2026-12-12): order three in the displacement frame — places, first-instant property, AP global instants [L `LonelyRunner/LonelyRunner/LRC/Spec/OrderThreePlaceN.lean`; T exact 12,540/12,540]
+
+**Map:** D1–D3 of `MECHANISM_MAP_v6.md` at `n = 3`; owner's lower-orders programme (chat 2026-12-12: "lets do the lower orders first. Lets with 3 and move to a higher only once we resolve it at the lower orders").
+
+Note: `docs/n8/lower/ORDER3_DISPLACEMENT_v1.md`. Lean (axioms exactly `[propext, Classical.choice, Quot.sound]`, `experiments/n8/lower/order3_place_axioms_v1.out`): `ap_global_three` (speeds `s, s+1, s+2` lonely for every runner at `t = 1/3, 2/3`); `rho_dichotomy` (`ρ = M/m` has `ρ mod 3 ∈ [1,2]` or lies within 1 of a multiple of 3); `place_A` (lonely at `1/(3m)`, at no earlier `t > 0`); `place_B` (`k ≥ 1`; lonely at the fast reading's opening `(3k+1)/(3M)`, at no earlier `t > 0`; slow reading's coordinate in the fast reading's view, `(3k+1)/ρ`, in `(1,2)`). Exact check `experiments/n8/lower/order3_place_check_v1.py`: rule = brute-force first lonely instant = D3 cascade on 12,540 subject cases, move count 0/1 as predicted, 0 disagreements. Near the AP (`λ = g₂/g₁ = 1 + e`, `e > 0`) only the slow end subject is displaced, to `4/(3(2+e))`, the fast reading's exit next to the AP's second unit instant `2/3`; `e < 0` swaps the ends [P; T exact on six values of `e`].
+
+**Consequence:** D3 at `n = 3` gains a closed form: the cascade's landing is the subject's first lonely instant, and the single handover is a change of view from the slow reading's grid (unit `m`) to the fast reading's grid (unit `M/(3k+1)`), forced clear by `(3k+1)/(3k−1) ≤ 2`. D2's "deviation moves the isolation to a local event" holds at `n = 3` with the place named for every arrangement. The order-eight description (§0.5) is not changed by this entry: order three has one other reading, so it does not test the clause "the other readings decide whether the opening is clear". Order four is the first order where that clause is non-trivial, and it is the next rung.
+
+**E1038 amendment 1 (same session, rules-auditor-v6).** Grade correction in `ORDER3_DISPLACEMENT_v1.md` §4 and §7. The `[L]` covers the places and the first-instant property only. That the D3 cascade lands at the place is `[P; T exact]`, because no declaration in `OrderThreePlaceN.lean` refers to `move` or `inWay`. **OWED:** the Lean link `move 3 ds (1/(3m)) = place`.
+
+**E1038 amendment 2 (same session, owner: "Prove the link first").** The owed link is now proved [L]. `cascade_place_A`: in outcome A, `MomentIterationN.move 3 {m, M} (1/(3m)) = 1/(3m)`. `cascade_place_B`: in outcome B, the first move lands at `(3k+1)/(3M)` and that instant is fixed. Proof: `nextOpening_le_move` gives the lower bound (the fast reading is in the way at the bound and its opening is the place); `move_le_of_lonely` gives the upper bound (the place is lonely and not before the bound). Axioms exactly `[propext, Classical.choice, Quot.sound]` (`experiments/n8/lower/order3_place_axioms_v2.out`). Scope: the readings as the Finset `{m, M}` of positive differences, `0 < m ≤ M`. The note is now `docs/n8/lower/ORDER3_DISPLACEMENT_v2.md`; v1 is retained with a superseded stamp.
+
+**Consequence:** at `n = 3`, D3's "the landing is the least `R ≥ 1` with no reading in the way, and it is a lonely instant" now has the place in closed form, the first-instant property, and the cascade's arrival there, all in Lean. Nothing at order three is owed. The §0.5 description at order eight is unchanged, for the reason given in E1038. The next rung is order four.
+
+**E1038 amendment 3 (rules-auditor-v6 on amendment 2's note).** In `ORDER3_DISPLACEMENT_v2.md` §7, `[L]` is now scoped to readings `0 < m ≤ M`. The reduction from an arrangement's subject to `{m, M}` (signed differences `±m`, `±M`; `circDist(−x) = circDist(x)`) is graded `[P]`. An arrangement-level Lean statement of the place is a remaining formalisation item.
+
+**E1038 amendment 4 (owner: "Formalise the reduction and then start order 4").** The reduction is now in Lean [L]: `subject_iff_pair` (for any `v : Fin 3 → ℝ` and distinct `i, j, k`, `LonelyRunnerAtN 3`'s predicate for subject `k` holds at `t` iff `LonelyPair (min a b) (max a b) t`), plus `arrangement_place_A` and `arrangement_place_B` (injective `v`; lonely at the place, at no earlier `t > 0`). Axioms exactly `[propext, Classical.choice, Quot.sound]` (`experiments/n8/lower/order3_place_axioms_v3.out`). `LonelyRunner` commits `9db35483` and `26058889`. Note `ORDER3_DISPLACEMENT_v3.md`. **Consequence:** order three is resolved in the displacement frame with nothing owed. The next rung is order four.
+
+## E1039 (2026-12-12): order four opened — exact word map, the handover lemma in Lean, the word set derived [L `LonelyRunner/LonelyRunner/LRC/Spec/OrderFourWordsN.lean`; T exact 44,507 pairs; P word set]
+
+**Map:** D3 at `n = 4` (the move rule, and the clause "the other readings decide whether the opening is clear"). Owner, chat 2026-12-12: "Formalise the reduction and then start order 4".
+
+Note: `docs/n8/lower/ORDER4_DISPLACEMENT_v1.md`.
+- Exact map (`experiments/n8/lower/order4_word_map_v1.out`): over 44,507 reading pairs `1 ≤ r ≤ s`, the cascade's words are exactly `−, s, r, rs, sr, srs`. The slow reading never sets a move. Landing = brute-force first lonely instant in every sample.
+- [L] `slower_clear_after_faster_exit` (every `n ≥ 4`; axioms exactly `[propext, Classical.choice, Quot.sound]`, `experiments/n8/lower/order4_words_axioms_v1.out`; `LonelyRunner` commit `824f0b6a`): a reading at its own opening stays clear through a faster reading's exit.
+- [P] The word set follows from three facts: that lemma, `not_inWay_at_own_opening` [L], and the slow window from `four_stops_within_three_moves` [L] plus `le_move`. A faster setter after a slower one is terminal, so `rs` occurs only at the end.
+- Near the AP [T exact on 27 gap-sign patterns at `±1/1000`; P chain derivation]: inner subjects are never displaced. An end subject is displaced exactly when its span exceeds 3 times its nearest gap. Its chain is then `srs` with laps `(1, 1, 2)`, landing at `t* = 9/(4·span)` next to the AP's `u = 3` instant.
+
+**Consequence:** at `n = 4`, D3's clause "the other readings decide whether the opening is clear or force another handover" now has a mechanism. A slower reading sitting at its own opening is protected through a faster reading's exit, so handovers continue only from faster to slower. The order-eight description (§0.5) is not changed. Open at order four (note §6): closed-form word regions, the first-setter condition, a place-form reason for the slow window, and Lean for the word set, the arrangement-level places and `ap_global_four`.
+
+**E1039 amendment 1 (rules-auditor-v6).** In `ORDER4_DISPLACEMENT_v1.md`: (a) `four_first_isolation` is `[L]` for a Finset of at most three positive readings; at arrangement level the first-instant property is `[P]` until the order-four reduction is in Lean. (b) The ungraded sentence "the order where the lemma first holds" is replaced by an exact witness, `experiments/n8/lower/order3_handover_witness_v1.out`: at `n = 3`, with the slower reading at lap 1, the lemma's hypotheses do not give clearance. Order three's own handover has its slower reading at lap 0 and does not meet this case.
+
+## E1040 (2026-12-12): order four — the six word regions in closed form, and the word set in Lean [L `OrderFourWordsN.word_set`, `faster_after_slower_lands`; P regions; T exact 54,661 pairs]
+
+**Map:** D3 at `n = 4`. Owner, chat 2026-12-12: "Derive the regions and then lean the word set".
+
+- [L] `word_set` (`LonelyRunner` commit `f9ca10f6`; axioms exactly `[propext, Classical.choice, Quot.sound]`, `experiments/n8/lower/order4_words_axioms_v2.out`). For a Finset of at most three positive readings, started at the bound, the chain is `−`, `x₁`, `x₁x₂` with `x₁ < x₂` (terminal), or `x₁x₂[x₁]` with `x₂ < x₁`. Every setter is distinct from the slowest reading, and consecutive setters differ. With the fast readings `r < s`, this is exactly `−, r, s, rs, sr, srs`. The terminal step is `faster_after_slower_lands` [L].
+- [P; T exact] The regions (`ORDER4_DISPLACEMENT_v2.md` §4A). Let `B = ⋃(4k−1, 4k+1)` and `κ` the lap. The word is read off the other fast reading's coordinate in the current setter's view: `u = (4a+1)r/s`, `w = (4b+1)s/r`, `v = (4b+1)s/r`, each tested against `B`. The place is the last setter's opening. The first setter is the reading with the larger relative distance to its exit. The exact check against the D3 cascade (`experiments/n8/lower/order4_regions_check_v1.out`) finds 0 disagreements on 54,661 pairs, including 108 exit ties that land after one move.
+
+**Consequence:** order four now has a closed-form place for every reading pair, with the word set in Lean. Still open at order four (note §6): the regions table as one Lean statement, a place-form reason for the slow window, and the arrangement-level reduction, places and `ap_global_four` in Lean. The order-eight description (§0.5) is unchanged.
+
+**E1040 amendment 1 (rules-auditor-v6).** In `ORDER4_DISPLACEMENT_v2.md`, the ungraded sentence "at order five and above a slower reading survives more than one faster exit" is replaced. The bound summed over consecutive faster exits gives survival through `j` exits when `2j ≤ n − 2` [P; `j = 1` is the Lean lemma]. That is `j = 1` at orders four and five, so the original sentence was not supported at order five. How the grammar changes at order five is open.
+
+## E1041 (2026-12-12): order four at arrangement level, and the slow window as a place statement [L `OrderFourPlaceN`, commit `9cb01d77`; P link]
+
+**Map:** D1 and D3 at `n = 4`. Owner, chat 2026-12-12: "arrangement level lean and the slow window reason".
+
+- [L] `ap_global_four`: speeds `s, …, s+3`, every runner lonely at `t = 1/4, 3/4`. `arrangement_four`: for every injective `v : Fin 4 → ℝ` and every subject, the cascade landing `T` is positive, `LonelyAt v k T`, no earlier positive lonely instant, and `a·T < 3/4`. It goes through the repository's `lonelyAt_iff_lonely_diffSet` and `four_first_isolation`. `arrangement_word_set`: `diffSet v k` meets `word_set`'s hypotheses. Axioms exactly `[propext, Classical.choice, Quot.sound]` (`experiments/n8/lower/order4_place_axioms_v1.out`).
+- [L inequalities; P link via `nextOpening_eq`] The slow window in view coordinates (`ORDER4_DISPLACEMENT_v3.md` §4B). The slow reading's coordinate at a setter's opening is `(4k+1)/x`. One move multiplies it by less than `5/3` (`slow_coord_step`), so two moves keep it below `25/9` (`slow_window_two`). In `srs` the returning setter's lap satisfies `c ≤ 3a − 1`, so `(4c+1)/s < 3` (`slow_window_srs`). The tight case `a = 1, c = 2, s → 3` is the AP end subject displaced up, landing at the AP's `u = 3` instant.
+
+**Consequence:** order four is in Lean at arrangement level (places, first instant, word set, AP instants). The slow window has a reason in the framework's objects (view coordinates and laps), with its edge at the AP's second global instant. Still open at order four (note v3 §6): the regions table as one Lean statement, and one Lean statement deriving `m·T < 3/4` from §4B without `four_stops_within_three_moves`. The order-eight description (§0.5) is unchanged.
+
+**E1041 amendment 1 (rules-auditor-v6).** (a) `slow_window_two` now states `< 25/9` as well as `< 3` (`LonelyRunner` commit `9ae1b0d0`; `experiments/n8/lower/order4_place_axioms_v2.out`, all eight declarations with the standard axioms). (b) The slow-window clearance is "`[1, 3]` mod 4". Along the chains the coordinate stays in `[1, 3)`. (c) The tight case is graded `[P]` from the bounds inside `slow_window_srs`: `(4c+1)/s < (4⌊(5a+1)/3⌋+1)/(4a−1)`, which approaches 3 only at `a = 1, c = 2, s → 3⁺`. The landing `9/s` **tends to** the AP's `u = 3` instant and does not reach it. (d) "Exact sup 2.9995" is corrected to "the largest landing in the finite sample".
+
+## E1042 (2026-12-12): order four closed in the displacement frame — the regions table in Lean, and the slow window linked to the cascade without the stopping bound [L `OrderFourRegionsN`, commits `367b5171`, `99056e56`]
+
+**Map:** D3 at `n = 4`. Owner, chat 2026-12-12: "Close order 4".
+
+- [L] `row_none`, `row_s`, `row_sr`, `row_srs`, `row_r`, `row_rs` (units of the slowest reading, `{1, r, s}`, `1 < r < s`, from `1/4`): each region's in-the-way conditions give every move of its word and the fixed landing. The first setter is `first_s` / `first_r` (max exit), and `move_eq_of_max` is the max-exit rule as an equation.
+- [L] `move_image_mul`, `iterate_image_mul` (every `n`): the cascade commutes with scale.
+- [L] `chain_places`, `chain_places_general` (readings `0 < a < x < y`, bound `1/(4a)`) and `chain_two_general`. The third iterate is fixed and lonely, with `a·T < 3/4`, and it is the bound or an opening. The slowest reading's clearance comes from `slow_coord_step`, `slow_window_two` and `slow_window_srs`. A dependency-closure check (`experiments/n8/lower/order4_no_stopping_bound_v1.out`) reports that these and `row_srs` do not use `four_stops_within_three_moves`; the control `word_set` reports that it does.
+- All 15 declarations use exactly `[propext, Classical.choice, Quot.sound]` (`experiments/n8/lower/order4_regions_axioms_v2.out`). Note `docs/n8/lower/ORDER4_DISPLACEMENT_v4.md`.
+
+**Consequence:** order four is closed in the displacement frame. In Lean: the AP instants, the handover lemma, the word set, the six regions with their places, the first instant at arrangement level, and the slow window as a place statement. Graded `[P; T exact]` and not in Lean: the near-AP account and the tight case. Formalisation-only: an arrangement-level theorem free of the stopping bound, which needs ordered `diffSet`. The next rung is order five, where the summed handover bound gives `j = 1` (E1040 amendment 1) and the word set is open. The order-eight description (§0.5) is unchanged.
+
+### E1042 amendment 1 (2026-12-12): grade and scope corrections from the rules-auditor-v6 pass
+
+- The summed handover bound, `2j ≤ n − 2` (giving `j = 1` at order five), is `[P]`; the `j = 1` case is the Lean lemma `slower_clear_after_faster_exit`. E1042's Consequence line cited it without a grade.
+- In `ORDER4_DISPLACEMENT_v4.md` §5, "an end subject is displaced exactly when its span exceeds 3 times its nearest gap" is now scoped to the checked neighbourhood (gap ratios within `±1/1000` of the AP, 27 sign patterns) and to the derivation's hypotheses (`s = 3 + e`, `e > 0` small, `r` near `2`). How large a neighbourhood the statement holds in is not determined.
+
+**Map:** D3 at `n = 4`, audit pass on E1042. **Consequence:** none beyond E1042; grades unchanged except as stated.
+
+## E1043 (2026-12-12): order five opened in the displacement frame — AP instants and first-isolation in Lean, exact map, word grammar, near-AP account [L `OrderFivePlaceN`, commits `4e117f5f`, `5ade56c9`; T exact; P]
+
+**Map:** D3 at `n = 5`. Owner, chat 2026-12-12: "Start order 5".
+
+- [L] `ap_global_five`: at the AP every runner is lonely at `u/5` for `u ∈ {1, 2, 3, 4}`. `one_clear_five`: the slowest reading is clear for `R = 5t ∈ [1, 4]`.
+- [L] `five_first_isolation`: for at most four positive readings, some iterate of the cascade from `1/(5a)` is fixed and lonely and is the first lonely instant. Existence of the fixed iterate is taken from `existenceAtN_five` through `target_forms_agree`; no move bound, no word. All declarations and W1/W2: `[propext, Classical.choice, Quot.sound]` (`experiments/n8/lower/order5_place_axioms_v2.out`).
+- [T exact] `order5_word_map_v1.out` (102,196 triples) and `order5_grammar_v1.out` (154,428 strict triples): landing = brute-force first lonely instant in every case; largest landing `6875/2049` (word `dcbdc`), so `R* < 4` and the slowest reading sets no move on these samples; 60 words, longest 10.
+- [P from L; T exact] Separators between consecutive settings of a reading, forced by no-repeat, W1 and W2: `b` {cd, dc, dcd}, `c` {b, bd, db, dbd}, `d` {b, c, bc, cb, cbc}. Each occurs; no other occurs. The grammar does not bound the word: `(dcb)^k` passes every rule, and `dcbdcbd` occurs.
+- [T exact; P] Near the AP (gap ratios within `±1/1000`, 81 patterns; derivation for readings within `1/10` of `2, 3, 4` in units of the nearest gap): inner subjects are never displaced (243 of 243). An end subject is displaced exactly when its span exceeds 4 times its nearest gap. It then follows `dc` to `t = 6/(5(g1+g2+g3))` next to `2/5` when `g1 + g2 ≤ 2·g3`, and otherwise `dcb` to `t = 6/(5(g1+g2))` next to `3/5`. The rule matches all 162 end cases (`order5_near_ap_rule_v1.out`, 0 mismatches).
+- Note: `docs/n8/lower/ORDER5_DISPLACEMENT_v1.md`.
+
+**Consequence:** at order five the existing word rules fix the order of setters but not the length of the word. The stopping mechanism (a move bound, or a place statement in view coordinates) and the slow window `R* < 4` are open. Existence of the landing is in Lean only through `existenceAtN_five`. The near-AP displacement goes to the instants `u = 2` or `u = 3`, decided by the sign of `g1 + g2 − 2·g3`. The order-eight description (§0.5) is unchanged.
+
+### E1043 amendment 1 (2026-12-12): corrections from the rules-auditor-v6 pass
+
+- The separator table holds under the hypothesis that the slowest reading sets no move (the `WordRules` docstring states it "with the nearest runner clear"). That hypothesis holds on the samples and is open in general (slow window). So the separator line is `[P from L, under that hypothesis; T exact]`. The Consequence line should read: under that hypothesis, the existing word rules fix the order of setters but not the length of the word.
+- `ORDER5_DISPLACEMENT_v1.md`: the near-AP derivation's intervals are now exact rationals. Two sentences about laps, which no artefact records, were removed. The carry-upward sentence is graded. `return_needs_growth` and `return_needs_moves` have an axiom check (`experiments/n8/lower/order5_chainbounds_axioms_v1.out`, standard three).
+
+**Map:** D3 at `n = 5`, audit pass on E1043. **Consequence:** none beyond E1043 as corrected here.
+
+## E1044 (2026-12-12): order five — the slow window and stopping reduced to one return lemma; stopping at a given place in Lean [L `OrderFiveWindowN`, commit `4ec9cc76`; T exact; P; OBS]
+
+**Map:** D3 at `n = 5`. Owner, chat 2026-12-12: "Slow window r* <4 first then the stopping mechanism".
+
+- The two items are one statement. The cascade lands at the first lonely instant (`five_first_isolation`), so `R* < 4` and the place where the cascade stops both ask for a lonely instant with `R ∈ [1, 4)`.
+- [L] `lands_at_place_five`, `window_of_place`: given a lonely instant `s ≥ 1/5` (readings `≥ 1`), the cascade from `1/5` reaches a fixed, lonely iterate at or before every lonely instant `≥ 1/5`, and below `4/5` if `s` is. The proof uses `exists_fixed_of_capped` and `iterate_le_of_lonely`, not `existenceAtN_five`.
+- [L] `move_lt_three_halves`: for `t ≥ 1/5`, a move multiplies `R` by less than `3/2`. `third_iterate_lt`: the third iterate has `R < 27/8`, so words of at most three letters land in the window. Axioms: standard three (`experiments/n8/lower/order5_window_axioms_v1.out`).
+- Window law `R_i < (3/2)^{s_i}` (`s_i` = distinct setters so far). [T exact] on 207,862 visited instants: 0 violations (`order5_window_law_v1.out`). [P] for first settings, from `move_lt_three_halves`. [OBS, floating-point LP] Over 5,119 sampled cells the largest supremum is exactly the bound for one, two and three letters. [P] Exact for the two highest cells: `dcb` (1,1,1) has supremum `27/8`, approached at `(16/9, 8/3, 4)`; `dcbdc` (1,1,1,2,2) has supremum `121/36`.
+- [T exact] Returns (`order5_returns_v1.out`): 116 classes. The instant before a return is at most `0.81479·(3/2)^s`. No reading first set at lap 1 returns at lap 3 or more.
+- Note: `docs/n8/lower/ORDER5_DISPLACEMENT_v2.md` (v1 stamped superseded).
+
+**Consequence:** at order five the slow window and stopping at a place both reduce to one open statement, the return lemma: a move set by a reading that has set before stays below `(3/2)^s`. With it, `R* < 27/8 < 4`, and the cascade stops inside the window without `existenceAtN_five`. The order-eight description (§0.5) is unchanged.
+
+### E1044 amendment 1 (2026-12-12): corrections from the rules-auditor-v6 pass
+
+- The LP line: by number of distinct setters, the largest supremum is `1.500000`, `2.250000` and `3.375000` in floating point (`order5_cell_lp_v1.out`, now printed per `s`). It matches `(3/2)^s` to six places; "exactly" is withdrawn. The "two highest cells" are the two ranked highest by that floating-point LP.
+- `dcbdc`: the `[P]` argument proves the landing is below `121/36`. That the bound is approached is `[T exact]` by witness (`order5_top_cells_v1.out`: within `6.722·10⁻⁷`). The same file shows `dcb` within `1.012·10⁻⁶` of `27/8`.
+- Returns, now exact (`order5_returns_v1.out`, script corrected): the ratio before a return is at most `440000/540027`, below `22/27` (so `R < 11/4` before a return when `s = 3`, on the samples). No reading whose first setting was at lap 1 returns at lap 3 or more (0 cases, checked against the first setting's lap).
+
+**Map:** D3 at `n = 5`, audit pass on E1044. **Consequence:** none beyond E1044 as corrected here.
+
+## E1045 (2026-12-12): order five reoriented on the displacement map — the cap route withdrawn; lonely components along paths; the long words are a cluster chain [T exact on samples; P]
+
+**Map:** D3 at `n = 5`. Owner, chat 2026-12-12: "Have you drifted back into classical proofs?"; reply accepted: "Yes, reorient".
+
+- Correction of direction. E1044's window law and return lemma bound how far the cascade can run (a per-move factor multiplied over the setters). They do not say what forces a handover or where the isolation goes. The Lean results of E1044 stay proved; the return lemma is withdrawn as the open item and not pursued. Its tight case `27/8` (cell `dcb`, laps `(1, 1, 1)`, `[P]`; approach `[T exact]`) is at readings `(16/9, 8/3, 4)`, a cell boundary, not the AP, and `27/8` is not an AP instant.
+- [P] At the end AP (readings `1, 2, 3, 4`) the in-way windows meeting `[1, 4]` have union `(1, 2) ∪ (2, 3) ∪ (3, 4)`: the lonely set there is the four `φ(5)` instants, each where an exit meets an entry.
+- [T exact] `experiments/n8/lower/order5_displacement_paths_v1.out`: lonely components in `[1, 4]` tracked along straight paths, events at exact rational `λ`, 334 targets (8 per word), 1,002 paths; on every path the first component's left end equals the cascade landing. The landing's component continues a start component on 65 of 334 paths from the end AP, 29 of 334 from the inner AP `(1, 2, 3)`, and 287 of 334 from the nearest integer readings; otherwise it is born on the path, always where an exit of one reading separates from an entry of a different reading or from `R = 4`. From the end AP, no AP instant survives anywhere in `[1, 4]` at 260 of 334 targets.
+- Grid exceptions (47): every one has a reading at distance at least `0.2` from its integer (0 exceptions among the 24 paths with all readings within `0.2`); divisibility by 5 does not separate them. Why the start component dies on these paths: not understood.
+- [T exact] `order5_long_word_trace_v1.out`, `order5_cluster_chain_v1.out`: the three `dcbdcbd` triples are three readings near 17 to 20, bunched within `d/b < 1.17`, walking their lap-4 and lap-5 windows and landing at `d`'s lap-6 exit. [P] The chain conditions: `d/c, c/b < (5k+1)/(5k−1)` within lap `k`; `d/b > (5k+4)/(5k+1)` from lap `k` to `k+1`; the chain ends at `d`'s lap-`K` exit when `d/c, d/b ≥ (5K+1)/(5K−1)`. All three triples satisfy them exactly. Exact witnesses give words of length 22, 20, 178 and 158, each landing at the first lonely instant, below `R = 1.36`.
+- Note: `docs/n8/lower/ORDER5_DISPLACEMENT_v3.md` (v2 stamped superseded).
+
+**Consequence:** at order five the outcome words are not a finite set; a finite list of types has to treat the cluster chain as one type with its lap as a parameter. Along straight paths from the AP, the landing's isolation mostly comes from a component born on the way, at a separation of two readings' windows, not from an AP instant; from the nearest integer-speed point it mostly continues a start component. The next objects are the birth mechanism (which exit separates from which entry, and when) and the 47 grid exceptions. The order-eight description (§0.5) is unchanged.
+
+### E1045 amendment 1 (2026-12-12): corrections from the rules-auditor-v6 pass
+
+- Title scope: the cluster chain explains the three `dcbdcbd` triples only. The grammar sample has 13 long-word triples (10 distinct words); the other ten are not bunched (`d/c` about 1.89 to 1.92, `d`'s laps about twice the others' `[OBS from the traces]`) and are not explained.
+- "Words are not a finite set" is withdrawn as a statement. `[T exact]` witnesses reach length 178; unbounded length is a conjecture.
+- The same-`q` short rows are now in the table and accounted for (`order5_cluster_chain_v1.out`, which now prints the `dcb` band of laps per row): `b = 397`, `797`, `3997` start at laps far outside the band (laps 20 to 26 for `q = 2031/2000`, 194 to 258 for `q = 20031/20000`), and the chain does not form. The two `cdb` rows start outside the `dcb` band yet run long; the `cdb` conditions are not derived.
+- Sample: "334 targets (at most 8 per word)", not 8 per word. The path proportions hold on these 334 targets and these straight paths only. "The grid taking care of scale" is a conjecture.
+- Grid exceptions: distance from the grid is a correlate, not a distinguishing feature (263 of 287 continuations also have a reading at distance at least `0.2`). The feature is unresolved.
+- §8 now states the landing is the left end of the first component only when the landing lies in `[1, 4]`, which holds on every path checked and is open in general.
+- The slow window `R* < 4` and §4's hypothesis that the slowest reading sets no move stay open (note v3 §7, item 1). Only the return lemma, the cap route to them, is withdrawn.
+
+**Map:** D3 at `n = 5`, audit pass on E1045. **Consequence:** the open list at order five is the slow window (with the slowest reading's role), the birth mechanism, the 47 grid exceptions, the long words other than the three `dcbdcbd` triples, regions, and Lean for §5. The order-eight description (§0.5) is unchanged.
+
+### E1045 amendment 2 (2026-12-12): correction from the second rules-auditor-v6 pass
+
+- Amendment 1's first bullet misdescribed the ten long-word triples outside the `dcbdcbd` chain (`order5_long_word_trace_v1.out`, `[OBS from the traces]`). Nine have `d/c` between about 1.81 and 1.92, with `d`'s laps about twice those of `b` and `c`. One, `dbcdbcd` (`d/c` ≈ 1.120, `d/b` ≈ 1.289, laps 5, 4, 5, 6, 5, 6, 7), is bunched and repeats in the order `dbc`, which the `dcb` chain conditions do not cover. None of the ten is explained. Note v3 §9 and §7 item 4 now say this.
+
+**Map:** D3 at `n = 5`, second audit pass on E1045. **Consequence:** none beyond E1045 and amendment 1 as corrected here.
+
+## E1046 (2026-12-12): order five — displacement from every φ(5) global isolation; scale accounted for; births and deaths of lonely components [T exact on samples; P]
+
+**Map:** D3 at `n = 5`. Owner, chat 2026-12-12: "Its not just AP, its any global isolation which is phi(n). Yes Grid exceptions first then the birth mechanisim"; "given AP is scale invariant we need to make sure we aren't just testing the same thing because 1...5, 0.00001...0.00005 and 1M...8M are the same thing".
+
+- [P] Scale and offset are already removed: readings are speed differences in units of the nearest gap and `R = 5·d_min·t`, so every rescaling or offset of the AP is the one reading vector `(1, 2, 3, 4)`; the 334 targets are distinct up to scale. Starts are taken primitive (gcd 1), so a start at scale `A` is not a rescaled smaller one.
+- Starts: integer speeds distinct mod 5 (global isolation at every `t = u/5`). End subject, speeds `s, s+A, s+B, s+C, s+D`; condition `0, A, B, C, D` distinct mod 5; readings `(1, B/A, C/A, D/A)`, global instants `R = A·u`. The rounding starts of E1045 were global isolations on only 31 of 334, so E1045's grid row and its 47 exceptions are superseded.
+- [T exact] `experiments/n8/lower/order5_global_starts_v1.out`: 334 targets (at most 8 per word), nearest primitive global start at each `A = 1..4`, lonely set on `[1, 4A]`, 0 mismatches with the cascade landing. A global instant's component survives to the target at some `A ≤ 4` on 326; the landing itself continues a global instant at some `A ≤ 4` on 96.
+- Exceptions (rule 10), `order5_global_survivors_v1.out`, `order5_global_larger_scale_v1.out`, `_bc.out`: the 8 without a survivor all have `b` within `1/5` of a multiple of 5 (not sufficient: 11 others with that property survive); a global start keeps `b` off residue 0, at distance about `1/A` `[P]`. At scales 6 to 9, 7 of the 8 keep a survivor. Not understood: `b = 5`, `c = 1088/91`, `d = 106282/4277` (word `bc`), no survivor at scales 1 to 4, 6 to 9, 11 to 13; other paths, other starts and the inner-subject representation not tried.
+- [P] Births and deaths (note §11): every lonely component runs from an opening `(5k+1)/x` to an entry `(5k'−1)/y` (`R = 1`, `R = 4` are the nearest reading's lap-0 exit and lap-1 entry). Birth: `y/x` falls through `(5k'−1)/(5k+1)` with every other reading clear, so `y` leaves the way at `x`'s opening. Death: an entry reaches the opening, so a reading enters the way there. A window entering the middle splits a component without removing it.
+- Note: `docs/n8/lower/ORDER5_DISPLACEMENT_v4.md` (v3 stamped superseded).
+
+**Consequence:** on these 334 targets and straight paths from the nearest φ(5) global isolation (scales up to 9), the subject's isolation at a global instant is preserved to the target on 333; the cascade's landing is often an earlier lonely component. The handover in the speeds is a reading entering the way at the opening that holds the isolation. Open: why a lonely opening always remains after a death (the existence statement), and the one target above. The order-eight description (§0.5) is unchanged.
+
+### E1046 amendment 1 (2026-12-12): corrections from the rules-auditor-v6 pass
+
+- Scope: "every φ(5) global isolation" is withdrawn. The starts are, for each target, the nearest primitive global isolation at each scale tried (A = 1..4 for all 334; 6 to 9 and 11 to 13 for subsets), end subject only. Note v4 header and §10 heading now say so.
+- The `1/A` bound is exact: `B ≢ 0 mod 5` gives `|B/A − b| ≥ 1/A − |b − 5m|` `[P]`.
+- The 8 targets without a survivor at `A ≤ 4`: `b` within `1/5` of a multiple of 5 does not separate them from the 11 others with that property that survive. The distinguishing feature is unresolved. Scales 6 to 9 recover 7 of the 8; that is a recovery, not an explanation.
+- Counts now in an artefact (`order5_global_survivors_v1.out`): 31 of 334 E1045 rounding starts are global isolations, so 303 are not (note v4 §7 said 287 in error). Of 4 targets with two of `b, c, d` within `1/5` of a multiple of 5, 2 survive at `A ≤ 4` and one more at `A = 6`.
+- §11: "the isolation is at another lonely opening" is withdrawn as stated. If another lonely opening exists, the isolation is there; that one exists is not derived.
+
+**Map:** D3 at `n = 5`, audit pass on E1046. **Consequence:** none beyond E1046 as corrected here.
+
+### E1046 amendment 2 (2026-12-12): corrections from the second rules-auditor-v6 pass
+
+- The 7 targets recovered at scales 6 to 9: whether the same mechanism applies (rule 10, part iii) is not established, and is now marked unresolved in note v4 §10.
+- E1045's 47 grid exceptions are not simply set aside: 7 had a rounded start that was a global isolation. All 7 keep a surviving global-instant component at some `A ≤ 4`, and their landing is born on the path (`order5_global_survivors_v1.out`, now recording them). The other 40 had starts that were not global isolations.
+
+**Map:** D3 at `n = 5`, second audit pass on E1046. **Consequence:** none beyond E1046 as corrected.
+
+### E1046 amendment 3 (2026-12-12): correction from the third rules-auditor-v6 pass
+
+- Amendment 2's statement on the 7 exceptions is `[T exact]` (`order5_global_survivors_v1.out`). For them: (ii) `[T exact]`, on these 7 straight grid paths of E1045: the landing's component is born where one reading's exit separates from a different reading's entry (events `[c2+|d4-]` twice, `[d1+|c1-]`, `[c2+|d3-]` twice, `[d6+|c6-]`, `[c5+|d10-]` in `order5_displacement_paths_v1.out`); (iii) `[P]`, order five: this is the birth of note v4 §11, which covers every birth of a lonely component. Why their landing is born rather than continued from the start is not understood.
+
+**Map:** D3 at `n = 5`, third audit pass on E1046. **Consequence:** none beyond E1046 as corrected.
+
+## E1047 (2026-12-12): order five — external notes checked; word cones; every isolation is a displaced global isolation; the long words are swallow runs [P; T exact]
+
+**Map:** D3 at `n = 5`. Owner, chat 2026-12-12: "I'm been testing out another agent, lets see if there is anything worthwhile to our investigation here. Yes, please proceed with why one remains after that"; "Sorry there was one more". Six owner-supplied notes from another agent (`~/Downloads`, titles in note v5 header); each statement used here is re-derived or re-checked by our scripts.
+
+- [P] Lap words and word cones (note v5 §12): the readings admitting a lap word form a convex polyhedral cone; each lonely component is one word's interval and never splits or merges (v4 §11's "a window entering the middle splits a component" is withdrawn; the tracker recorded no merge among 8,862 listed components). [T exact] `experiments/n8/lower/order5_word_intervals_v1.out`: E1046's survival counts agree with word feasibility wherever the word's target interval lies in the tracked window; by words, 327 of 334 targets keep a global word at some `A ≤ 4`.
+- [P, any order `n`; T exact on 1,685 subject cases, `order5_word_grid_construction_v1.out`] Every lonely word of every arrangement is the word of a φ(n) global instant `t = 1/n` of an explicit integer grid with the same speed order (`D_j = n·m_j + r_j`, signed residues distinct mod `n`), and stays lonely along the straight speed path from that grid. So "a displaced global isolation" is equivalent to "lonely": it does not reduce existence. [T exact] The E1046 target `b = 5`, `c = 1088/91`, `d = 106282/4277` is resolved as a choice-of-start effect: 520 global words of other starts (scales up to 40, within reading distance `1/2`) are feasible at it (`order5_word_bc_v1.out`).
+- [P] Component rule and one swallow per fast zone (note v5 §14, from the external window note). [T exact] The note's example `(1, 58, 60, 118)`: 12 swallowed components at `d`-laps 24 to 35, landing `91/60` (`order5_swallow_example_v1.out`). All 13 long-word triples of E1045: the rule's first exposed point equals the cascade landing; swallow runs of 2 to 4 components at consecutive `d`-laps (`order5_swallow_longwords_v1.out`). The ten triples left unexplained in E1045 amendment 2 are this mechanism.
+- [T exact] The external note's three-word and four-word relay chains to a fixed grid reproduce exactly (`order5_word_chains_check_v1.out`). Their other counts are not re-checked.
+- [P, using native order four; rule-3 flag] If `d ≥ 4c` the subject is lonely: order four's instant for `1, b, c` gives a clear component of length at least `1/(2c)`, longer than a `d`-zone (`2/d`), so it is not swallowed. The order-eight analogue would use order seven as a proof step, which RULES v6 rule 3 excludes; owner ruling needed.
+- Note: `docs/n8/lower/ORDER5_DISPLACEMENT_v5.md` (v4 stamped superseded).
+
+**Consequence:** in the owner's frame, every isolation is a displaced φ(n) global isolation, with the grid chosen from the isolation's own lap word; the existence content is that the word cones cover every arrangement. "Why one remains" is: across every facet of a word cone (an exit meeting an entry) lies another cone. Proved at order five only where `d ≥ 4c` (with the rule-3 flag); open elsewhere, together with why swallow runs end. The order-eight description (§0.5) is unchanged.
+
+### E1047 amendment 1 (2026-12-12): corrections from the rules-auditor-v6 pass
+
+- The swallow mechanism is `[T exact]` on the 13 long-word triples only, not on "the long words" in general; the unbounded witnesses of E1045 are not checked by the rule.
+- The `d ≥ 4c` proof step reads correctly as: for each `x ≤ c`, the shift `1/(4c) ≤ 1/(4x)` moves `x R/5` by at most `1/20`. The v5 text had the inequality reversed.
+- The facet reformulation holds with a time bound `T`: finitely many words have a clear time `≤ T` along a straight path, so the lonely-by-`T` parameter set is a finite union of closed intervals and can end only at a facet (or where an interval passes `T`). Without a time bound it is not established (word intervals could accumulate). The Consequence line of E1047 is read with this bound.
+- §12 is derived at order five; with 5 replaced by `n` the same derivation holds `[P]`. §13 is stated for every `n`.
+
+**Map:** D3 at `n = 5`, audit pass on E1047. **Consequence:** none beyond E1047 as corrected here.
+
+## E1048 (2026-12-12): order five — the route from a global isolation; relay lemma; native order four preferred [P; T exact]
+
+**Map:** D3 at `n = 5`. Owner, chat 2026-12-12, on E1047: "If global isolation is already proven to exist, are we are showing arbitrary speeds are deformed global isolation and the individual isolation continues to exist through out the transition from global to arbitary, doesn't that existence occur all the way along the path"; and on native order four: "we could use it but if we derived its own then that may lead to something else".
+
+- Correction to E1047: "a displaced global isolation is equivalent to lonely; it does not reduce existence" holds for the grid-from-word construction only, which starts from the target's word and is circular as a proof. The owner's route starts at the proved global isolation (`ap_global_five` [L]) and carries it forward; it uses nothing about the target. That conclusion of E1047 is withdrawn.
+- [P] With a time bound `R ≤ HI`, finitely many words act along a straight path, so the λ-values reached from a global word by a chain of word intervals form `[0, r]`. The route needs one owed statement, the **relay lemma**: at every `r < 1` where a reached set ends, some word lonely at `r` (with `R ≤ HI`) continues past `r`.
+- [T exact] `experiments/n8/lower/order5_relay_cover_v1.out`, `order5_relay_detail_v1.out`: the 334 targets, nearest primitive global start at `A = 1..4`, end subject, straight paths, `R ≤ 4A`: all 1,336 paths reached, with at most 3 words; the `b = 5` target is reached at every `A` with 2 words. At `A = 1`, 102 paths use a relay; in all 102 the dying instant lies in no relay word's interval (the relay is at another instant); the relay word was lonely from λ = 0 in 27 (a non-global lonely instant of the grid), born before the death point in 74, at it in 1; in 4 the global word ends at the time bound, not at a facet.
+- Order four: the `d ≥ 4c` result (E1047) stands conditional on native order four; a derivation inside order five's own mechanism is owed (owner's preference).
+- Note: `docs/n8/lower/ORDER5_DISPLACEMENT_v6.md` §13 (corrected), §16, §17 (v5 stamped superseded).
+
+**Consequence:** the existence content at order five is the relay lemma along paths from a global grid: when a carried word dies, another word is already lonely at another instant. Observed on 1,336 paths, not derived. The order-eight description (§0.5) is unchanged; at order eight the same route starts from the four φ(8) global instants.
+
+### E1048 amendment 1 (2026-12-12): corrections from the rules-auditor-v6 pass
+
+- Scope: `ap_global_five` [L] is the AP only. The starts here are grids of integer speeds distinct mod 5; their isolation at `t = u/5` is [P] (each reading is nonzero mod 5, so `d·u/5` has fractional part in `{1/5, …, 4/5}`), not Lean. Note v6 §7 item 1 and §17 now say so.
+- "The relay is at another instant" is [P] for every relay word, by disjointness of word intervals (§12), not a count. The 27 / 74 / 1 split refers to the script's chosen relay word (the furthest-reaching), with exact λ-ends.
+- The 4 "time-bound" cases are facet deaths at reading 1's entry `R = 4`: raising the bound to 8 and 20 leaves the word's λ-interval unchanged (`experiments/n8/lower/order5_relay_timebound_v1.out`, [T exact]); same mechanism as the other deaths.
+- The 27 relay words lonely from λ = 0: why they stay lonely along the path, and whether this is the carrying mechanism, are not understood.
+
+**Map:** D3 at `n = 5`, audit pass on E1048. **Consequence:** none beyond E1048 as corrected here.
+
+## E1049 (2026-12-12): order five — relay lemma split into robustness (W) and closedness (C); wall criterion; mirror pairing; commensurable walls up to 60 [P; T exact]
+
+**Map:** D3 at `n = 5`. Owner, chat 2026-12-12: "Yes lets attack the a relay lemma", with two further owner-supplied external notes ("All-residue-grid neighbourhood and all-touch audit", "Terminal walls and resonant no-gap relays"). Note `docs/n8/lower/ORDER5_DISPLACEMENT_v7.md` §18 (v6 stamped superseded).
+
+- [T exact] `experiments/n8/lower/order5_wall_notes_check_v1.out`: the notes' wall `(24/5, 2, 6/5, 16/5)` has singletons `1/6, 1/4, 3/8` in `t ≤ 1` with the stated pinners and word λ-ranges `[1/5,1], [0,1/5], [1/5,1]`, and the later interval `[11/10, 19/16]`; the transient word `(0,1,2,3)` on `(1,2,3,6,7) → (1,2,4,5,8)` is feasible on `[1/10, 29/30]` with instants `[1/2, 19/33]` at λ = 3/5.
+- [P] Interior lonely instants survive every small change of speeds. [P, any order `n`] Wall criterion: a singleton's word continues in a direction iff `ρ_i ≥ ρ_j` (log-rates) for every lower pinner `i` and upper pinner `j`. [P] Mirror pairing: commensurable readings map `t ↦ 1/h − t`, swapping lower and upper pinners; so commensurable walls with single-pair singletons keep isolation in every direction. The external note's cases (A) and (B) at complete-residue grids re-derive.
+- [T exact] `order5_integer_walls_v1_n60.out`: all 544,973 integer reading vectors up to 60 (gcd 1): none with empty lonely set, 544,971 with an interior lonely instant, two walls, `(1,2,3,4)` and `(1,3,4,7)`, whose lonely sets are exactly `u/5`, single-pair, mirror-paired, robust in every direction. Flag: these may be the literature's tight instances for four speeds; not used, citation not checked.
+- [P] The relay lemma ⟸ (W) every lonely arrangement is locally robust + (C) a limit of lonely arrangements along the path is lonely. (W) has no existence content; open only for incommensurable walls and commensurable walls beyond 60 with a multi-pinner singleton. (C) carries existence and fails only if lonely instants escape to infinity at a limit; a uniform bound on the first lonely instant (the slow window) would give it.
+
+**Consequence:** at order five the displacement route reduces to non-escape (C) plus two named classes of (W). Isolation is tight only at the φ(5) global isolations within the audit, and the φ(5) pairing `u ↔ 5−u` is what carries it there. At order eight the mirror pairing `u ↔ 8−u` of the four odd classes is the corresponding object; the order-eight description (§0.5) is unchanged.
+
+### E1049 amendment 1 (2026-12-12): corrections from the rules-auditor-v6 pass
+
+- The wall criterion over all 24 orders is sufficient for robustness, not "iff": the converse would need lonely instants after a change to stay near the wall's singletons, which is not proved (note v7 §18.2; script docstring corrected).
+- §18 now states the straight (affine) path hypothesis that the criterion's proof uses.
+- The two walls, their instants `u/5` and their pinners are recorded in `experiments/n8/lower/order5_integer_walls_list_v1.out` (bound 60, 2 walls).
+- The order-eight mirror pairing is [P] for commensurable readings at any order `n` (`t ↦ 1/h − t` sends `1/n` to `(n−1)/n`; at a grid distinct mod `n`, class `u/n` pairs with `(n−u)/n`); walls at order eight are not tested.
+
+**Map:** D3 at `n = 5`, audit pass on E1049. **Consequence:** none beyond E1049 as corrected here.
+
+## E1050 (2026-12-12): order five — unit-residue local theorem (any n, incl. 8); torus notes placed as imported; closedness placed against the framework; rule-10 reading of the walls [P; T exact]
+
+**Map:** D3 at `n = 5`, with an order-eight local statement. Owner, chat 2026-12-12: "lets attack the closedness part if we need to. I saw you thinking about classical proofs, you haven't drifted again from the framework and cascade? What about these md is this a pathway we could formalise", with three owner-supplied external notes (note v8 header). Note `docs/n8/lower/ORDER5_DISPLACEMENT_v8.md` §18.4, §19 (v7 stamped superseded).
+
+- Drift, stated: E1049's "S open and closed" is a connectivity argument, and its suggested remedy for (C), a uniform bound on the first lonely instant, is a "when it stops" bound (imported). The wall criterion and mirror pairing are in the framework's objects. In (C)'s own terms: it fails at `r` exactly when the cascade's landing runs to infinity as λ → `r`; at rational `r` it is existence at one integer arrangement. Not attacked.
+- [P, any `n`; T exact at `n = 5, 8`] Unit-residue local theorem (external note, re-derived): at a grid with speeds distinct mod `n`, exactly φ(n) readings are units; a missing unit residue gives a strictly interior instant just after a class `u/n`, and otherwise the residue-1 and residue-`(n−1)` readings swap sides between `1/n` and `(n−1)/n`. Every subject stays lonely under every small change of all speeds. `experiments/n8/lower/unit_residue_grid_check_v1.out`: 1,520 subject cases at `n = 5`, 512 at `n = 8`, no failure. Candidate for Lean.
+- The torus notes rest on density of irrational flows (imported) and leave every rational parameter with small denominator, so every integer target, unsettled. Not proposed for Lean.
+- Rule 10 for E1049's walls (`order5_caseB_walls_v1.out`): (i) every unit residue once is necessary, not sufficient (19,189 of 19,191 such vectors up to 60 have an interior instant); (ii) what forces the two walls is not understood; (iii) same observed structure, reason not understood. The external notes' seventh wall `(24/5, 2, 6/5, 16/5)` has interior instants at `t ∈ [11/10, 19/16]` over a full period: a time-window effect.
+
+**Consequence:** the order-eight local base at every grid with speeds distinct mod 8 is [P] from the four odd classes; the existence content at order five sits in (C), which in cascade terms is non-escape of the landing. The order-eight description (§0.5) is unchanged.
+
+### E1050 amendment 1 (2026-12-12): corrections from the rules-auditor-v6 pass
+
+- Rule 7: RULES v6 allows density and bounds when the exact claim is proved; E1050 set them aside by name ("imported"), which is withdrawn. On substance the torus notes leave every integer target unsettled (a rational target is at a rational parameter); that is the reason they do not reach the walls. The (C) bound is allowed if proved; it does not say what changes or where isolation goes (rule 8).
+- §19.1 now states the uniform-neighbourhood step (case A: strict slack at a fixed instant; case B: `T_i = K_i/(n d_i)`, `T_j = (n−1)K_j/(n d_j)`, complementary conditions `K_i d_j ≤ K_j d_i` or the reverse, others strict by continuity); the step is the external note's, checked.
+- `unit_residue_grid_check_v1.out` checks the case split at grid instants, not stability under speed changes.
+- "Every unit residue once is necessary for a wall" is [P] for grid readings only; over all integer vectors up to 60 it is [T exact].
+
+**Map:** D3 at `n = 5`, audit pass on E1050. **Consequence:** none beyond E1050 as corrected here.
+
+## E1051 (2026-12-12): any order n — residue-wall lemmas in Lean (band test, φ(n) global isolation of every grid, word left end, entry criterion, post-class entry) [L; T exact]
+
+**Map:** D3, order `n` general (applies at eight). Owner, chat 2026-12-12: "This is interesting, yes lets look to formalise", with two owner-supplied external notes ("Collision-wall entry relays and the remaining modular obstruction", "Eight-runner rational-wall relay on a distant path"). Note `docs/n8/lower/ORDER5_DISPLACEMENT_v9.md` §20 (v8 stamped superseded).
+
+- [L] `LonelyRunner/LRC/Spec/UnitResidueWallsN.lean`, nested repo commit `e57f3d22`; `lake build LonelyRunner.LRC.Spec.UnitResidueWallsN` exit 0 (2,426 jobs); `#print axioms` = `[propext, Classical.choice, Quot.sound]` for `clear_of_mod`, `mod_of_clear`, `grid_global`, `word_left_end`, `exists_lonely_iff_entry`, `post_class_entry`; no `sorry`, no `native_decide`.
+- `grid_global` [L]: integer speeds pairwise distinct mod `n` are lonely, every runner, at `u/n` for every `u` coprime to `n` (the φ(n) start of the displacement route, every grid, every order).
+- `exists_lonely_iff_entry` [L]: positive integer readings have a lonely instant iff some lower-edge entry `(n m + 1)/(n K_i)` passes the residue test. An equivalence; it does not prove existence.
+- `post_class_entry` [L]: the external notes' zero-cluster first exit and upper-pinner re-entry are its cases `c = 1` and `c = 2`.
+- [T exact] `experiments/n8/lower/collision_wall_notes_check_v1.out`: the notes' four order-eight examples reproduce; the path `(1,…,8) → (2,4,6,9,12,16,21,27)` passes the criterion at all 648 subject cases with `q ≤ 16`; the criterion agrees with the exact lonely set on all 31,824 multisets of seven readings up to 12. Their 648-wall classification counts are not re-checked.
+
+**Consequence:** the start of the displacement route (global isolation of every grid) is [L] at every order, including eight, and the place an isolation begins is [L] characterised as a lower-edge entry. Owed in Lean: the neighbourhood statements (wall criterion, mirror pairing, unit-residue theorem). The order-eight description (§0.5) is unchanged.
+
+### E1051 amendment 1 (2026-12-12): corrections from the rules-auditor-v6 pass
+
+- The band test is about a reading's position `z/(n b)` (reading times instant), not the instant; note v9 §20 and the module docstring corrected (nested repo commit after `e57f3d22`, docstring only, module rebuilt).
+- Rule 10 for the near miss `(2,2,5,8,12,17,23)`: (i) the zero-cluster exit `41/64` fails as reading 17 has class residue 5 and `17 > 16`; (ii) `9/40` is reading 5's lap-1 entry, all remainders in band; why that reading and lap is not understood; (iii) outside both post-class lemmas; whether one mechanism covers it and the notes' 104 walls left by both lemmas (their count) is not understood.
+
+**Map:** D3, audit pass on E1051. **Consequence:** none beyond E1051 as corrected here.
+
+## E1052 (2026-12-12): any order n — the neighbourhoods in Lean (interior robustness, word cone, singleton survival, mirror, unit-residue cases A and B, every grid) [L]
+
+**Map:** D3, order `n` general (applies at eight). Owner, chat 2026-12-12: "Lean the neighbourhoods". Note `docs/n8/lower/ORDER5_DISPLACEMENT_v10.md` §21 (v9 stamped superseded).
+
+- [L] `LonelyRunner/LRC/Spec/UnitResidueNbhdN.lean`, nested repo commits `9ffe81d1`, `c41c7567`; `lake build LonelyRunner.LRC.Spec.UnitResidueNbhdN` exit 0 (2,427 jobs); `#print axioms` = `[propext, Classical.choice, Quot.sound]` for `lonely_nbhd_of_strict`, `word_feasible_iff`, `word_cone_convex`, `word_survives_right`, `mirror_clear`, `mirror_lower_upper`, `caseA_nbhd`, `caseB_nbhd`, `grid_nbhd`, `grid_nbhd_all`; no `sorry`, no `native_decide`.
+- `word_survives_right` [L]: on a straight path from positive readings, a feasible word stays feasible for small `t ≥ 0` when each pair is strict or has non-negative slope; at a singleton's pinner pair the slope condition is `ρ_i ≥ ρ_j` (§18.2). Sufficient only.
+- `caseA_nbhd`, `caseB_nbhd` [L]: §19.1's two cases as neighbourhoods. Case B picks `a`'s entry `K_a/(n d_a)` or `b`'s entry `(n − 1)K_b/(n d_b)` by the sign of `K_a d_b − K_b d_a`.
+- `grid_nbhd_all` [L], `n ≥ 3`: integer speeds pairwise distinct mod `n` have one neighbourhood in the real speeds on which every runner is lonely. The split is on residues `±1` of the positive readings only (at most two readings there, by distinctness), which differs from §19.1's split on all unit residues.
+
+**Consequence:** part (W) of the relay lemma holds at the start of every path from a grid, at every order including eight, in Lean. Not given: the neighbourhood's size, (W) at walls away from grids, and (C), which remains existence at integer arrangements along the path. The order-eight description (§0.5) is unchanged.
+
+## E1053 (2026-12-12): order eight, integer readings — φ(8) classes at a dyadic scale; existence in Lean for two valuation families (four_high, layered) [L; T exact]
+
+**Map:** D3 at order eight, integer readings of one subject. Owner, chat 2026-12-12: "Ok we have more ideas for you to try and formalise", with five owner-supplied external notes (note v11 header). Note `docs/n8/lower/ORDER5_DISPLACEMENT_v11.md` §22 (v10 stamped superseded).
+
+- [L] `LonelyRunner/LRC/Spec/DyadicScaleN.lean`, nested repo commit `81faa492`; `lake build LonelyRunner.LRC.Spec.DyadicScaleN` exit 0 (2,427 jobs); `#print axioms` = `[propext, Classical.choice, Quot.sound]` for `card_blk_le`, `two_adic_split`, `clr_middle`, `clr_shift`, `card_blocked_le`, `lift_cluster`, `circ_of_clr`, `four_high`, `layered`; no `sorry`, no `native_decide`.
+- `four_high` [L]: nonzero integer readings (any number), every 2-adic valuation `≤ k+2`, at most three below `k`: lonely at an odd numerator over `2^(k+3)`. `layered` [L]: clusters of at most three low readings, each lower cluster separated from those above by an empty valuation level: lonely. Mechanism: the φ(8) class instant shifted by whole laps `1/2^(t+2)`; readings divisible by `2^(t+2)` keep their place, each low reading is in the way at a quarter of the shifts at most (`card_blocked_le`, upper bound in Lean).
+- Correction to E1051 amendment 1 (near miss `(2,2,5,8,12,17,23)`): the cascade's landing is `9/136`, one move from the bound `1/16` (only reading 17 in the way), interval `[9/136, 7/96]` [T exact]. `9/40` is a later component; the question "why reading 5 at lap 1" is withdrawn as a landing question.
+- [T exact] `experiments/n8/lower/dyadic_scale_notes_check_v1.out`: the notes' cascade chains reproduce, each landing equal to the earliest lonely lower-edge time (`(1,2,3,4,5,7,8)` two changes, `(1,6,14,15,4,8,16)` eight, `(16,32,49,66,84,103,123)` five); scale-2 criterion agrees on 657,800 multisets in `1..20`; blocker count and `D/4` overlap with no mismatch; perfect quartet tilings at `D = 4, 8` show only the shapes `(s,s,s,s)` and `(s,s,s+1,s+1)`. The scale-2 criterion, overlap and quartet-shape lemmas are [P, external note], not in Lean. The 104-wall and 35,976-instance counts are theirs, not re-checked.
+- Rule 10, outside both theorems: `(1,2,3,4,5,7,8)` (tiling `(0,0,0,0)`) lands by the upper-pinner re-entry `9/56` (`post_class_entry`, `c = 2`); `(1,6,14,15,4,8,16)` (tiling `(0,1,1,0)`, eight changes) and `(16,32,49,66,84,103,123)` (component of five, five changes): (i) and (ii) recorded in note §22.6; (iii) not understood.
+
+**Consequence:** existence for integer readings at order eight is [L] on two valuation families, so on those the cascade from the bound arrives (`doorArrives_iff`, [L]) at the first lonely instant (`first_isolation_of_fixed`, [L]), once the readings-to-`LonelyForSubject` bridge below is supplied. What remains for integer readings is a consecutive-valuation component of four or more readings below the top window. The bridges from subject readings to `LonelyRunnerAt8` on integer arrangements, and from rational to integer arrangements, are [P], not in Lean. The order-eight description (§0.5) is unchanged.
+
+### E1053 amendment 1 (2026-12-12): corrections from the rules-auditor-v6 pass
+
+- `four_high` and `layered` are statements about a family of nonzero integer readings `K : ι → ℤ`; each concludes `∃ θ > 0` with every reading at least `1/8` from the integers. The odd-numerator form of `θ` is built in the proof, not stated. `layered` also assumes every valuation `≤ k+2` and nonzero readings.
+- The consequence line is conditional: arrival at the first lonely instant on these families needs the [P] bridge from readings to `LonelyForSubject` (as stated); closedness (C) at rational parameters on these families needs both [P] bridges and is not [L] (note v11 §22 corrected).
+- "The theorems fail to apply exactly when a consecutive-valuation component has four or more low readings" is [P] (hypotheses depend only on valuations; `k = v − 2` is the least admissible `k`).
+- `.out` wording: 10,979 applicable among 20,000 random draws.
+
+**Map:** D3 at order eight, audit pass on E1053. **Consequence:** none beyond E1053 as corrected here.
+
+## E1054 (2026-12-12): order eight — four_high and layered for one subject of any commensurable arrangement; the cascade arrives there [L]
+
+**Map:** D3 at order eight, subject of an arrangement. Owner, chat 2026-12-12: "Lean the subject bridge". Note `docs/n8/lower/ORDER5_DISPLACEMENT_v12.md` §23 (v11 stamped superseded).
+
+- [L] `LonelyRunner/LRC/Spec/DyadicSubjectN.lean`, nested repo commit `e62f44bc`; `lake build LonelyRunner.LRC.Spec.DyadicSubjectN` exit 0 (2,554 jobs); `#print axioms` = `[propext, Classical.choice, Quot.sound]` for `lonelyForSubject_of_readings`, `lonelyForSubject_of_scale`, `exists_int_scale`, `exists_int_scale_injective`, `four_high_subject`, `layered_subject`, `four_high_arrives`, `layered_arrives`; no `sorry`, no `native_decide`.
+- `four_high_subject`, `layered_subject` [L]: arrangement `v = c · w`, `c > 0`, `w : Fin 8 → ℤ` injective, subject `k`, the E1053 valuation hypotheses on the readings `w i − w k`: `LonelyForSubject v k`. `four_high_arrives`, `layered_arrives` [L]: `DoorArrives v k`.
+- `exists_int_scale_injective` [L]: every injective rational arrangement is such a `c · w`.
+
+**Consequence:** the two [P] bridges of E1053 amendment 1 are now [L]. Closedness (C) at a rational parameter holds in Lean for every subject whose readings (for the integer arrangement chosen) fall in the two valuation families, and the cascade from the bound arrives there (`DoorArrives`, [L]); that the arrival is the first lonely instant is [P] through `first_isolation_of_fixed`, the composition not stated. Remaining for rational arrangements: a consecutive-valuation component of four or more readings below the top window. Irrational speed ratios are outside. The order-eight description (§0.5) is unchanged.
+
+## E1055 (2026-12-12): order eight, integer readings — the residual class (four or more low readings in one component): census, covering, finer scales; complete finite check for valuations ≤ 4 [P; T exact]
+
+**Map:** D3 at order eight, integer readings of one subject, the class left by E1053–E1054. Owner, chat 2026-12-12: "Study 4+ low components". Note `docs/n8/lower/ORDER5_DISPLACEMENT_v13.md` §24 (v12 stamped superseded).
+
+- [T exact] Census, primitive multisets of seven readings (`low_component_census_v1_N20.out`, `_N28.out`): `N = 28`, 1,558,900 residual of 5,295,332; 1,454,945 of them still have a clear top-scale odd numerator (overlap); 103,955 are covered at the top scale; every covered case has a lonely cascade landing (0 to 19 changes).
+- [P; T exact] What forces the covering: a reading `2^(k−1)a` is blocked at odd `u` iff `u a ≡ ±1 mod 16` (7,410,480 checks, no mismatch). At `k = 1` every covered case (`N = 20`) is four or more odd readings whose odd parts fill the four signed classes mod 16. At `k = 2`, 300 are of this kind and 4,816 are not; what forces those is not understood.
+- [T exact] Where the isolation goes: every covered case up to `N = 36` (477,608) has a clear odd numerator at scale `k+1` (428,602), `k+2` (48,946) or `k+3` (60); 39 covered cases with valuations up to 6 and `k` up to 4 (30,000 random draws, seed `20261212`) all at `k+1`. Rule 10: the `k+3` cases at `N = 28` (12) all have `k = 1`, five odd readings, one `≡ 2 mod 4`, one of valuation 3; the 23,899 single-point landings at `N = 36` have a finer-scale witness; neither class understood beyond this.
+- [P + T exact, complete] Every seven nonzero integer readings with every 2-adic valuation `≤ 4` have a clear odd numerator `u/2^(j+3)`, `j ≤ 5`. Reductions (residues mod `2^(KMAX+6)`, sign, one odd multiplier, all-even by the previous layer, base: valuations `≤ 2` clear at `1/8`) [P]; exhaustive search `KMAX = 1` (34,327,194 nodes, Python and C agree) and `KMAX = 2` (3,147,508,129 nodes), no covered seven-tuple; controls with top scales removed find covered tuples. Not in Lean.
+
+**Consequence:** existence for integer readings at order eight is settled for every reading vector with no reading divisible by 32 (complete check, not Lean), and on the two valuation families of E1053 for all valuations (Lean). Open: the residual class with a reading of valuation `≥ 5`, a structural reason why a finer scale clears a covered top scale, and the `k = 2` covers not of the four-class kind. The order-eight description (§0.5) is unchanged.
+
+### E1055 amendment 1 (2026-12-12): rule 10 for all 60 scale-`k+3` cases at `N = 36`; control artefacts
+
+Rules audit (rules-auditor-v6) found that the rule-10 record covered only the 12 scale-`k+3` cases at `N = 28`, not all 60 at `N = 36`. [T exact] (`experiments/n8/lower/low_component_need3_shape_v1_N36.out`): all 60 have `k = 1` and one valuation profile, `(0,0,0,0,0,1,3)`: five odd readings, one `≡ 2 mod 4`, one of valuation 3. (ii) What covers scales `k+1` and `k+2` is not identified; (iii) not understood. The `KMAX = 1` control counts (640 and 2,425,856) now have artefacts: `scale_cover_k1_complete_v1_control_NS4.out`, `_NS2.out`. Note v13 §24.4 and §24.5 carry both.
+
+## E1056 (2026-12-12): the order-five "27" and the order-eight "14" count different objects [P counting; T exact]
+
+**Map:** E369/E802 outcome catalogue (`CASCADE_MECHANISM_v1.md` §5) against the external note *Order-five outcome-first cascade audit and outsider hunt* (2026-12-12). Owner, chat 2026-12-12: *"the other session is telling me arrangement type via cascade is 27, while n=8 was 14 ... I dont think we are comparing oranges to oranges"*. Note `docs/n8/lower/OUTCOME_COUNTS_n5_vs_n8_v1.md`.
+
+- [P, counting] Order eight's 14 is (opener rank, window): no move, ranks 2..7 in `W0`, ranks 1..7 in `W1`; at order `n` this is `2n − 2` (8 at `n = 5`). The note's 27 is the edge signature (exit / entry / neither for each reading above the minimum) at a landing in `W0`, under its convention at `R = 1`: `3^(n−2)` (729 at `n = 8`); 46 and 1,394 if exits at `R = 1` are recorded too. Both are fixed by `n` before any arrangement is run.
+- [T exact] Same objects at both orders (`experiments/n8/compare/outcome_objects_n5_n8_v1.out`): order five shows 4 of 8 opener classes, all in `W0`; order eight shows 7 of 14 in `W0` on random populations, and `W1` openers 1, 6, 7 on 1,600 of 12,000 perturbations of E319's vertex (`gate_vertex_perturb_v1.out`). Edge signatures seen: 20 and 21 of 27 at order five; 143, 76 and 34 of 729 at order eight. The note's three constructed rows and its `ε = 1/100` adversary reproduce exactly.
+- [T exact] No order-five landing past `W0` in 439,139 inputs here (and 110,187 in the note, its count); unproved.
+
+**Consequence:** the like-for-like comparisons are 8 against 14 and 27 against 729. The difference between the orders that is not a counting convention is the gate: order eight lands in `W1`, order five has not been seen to. The E802 owed item (completeness of the 14 iff no landing at or past 17) is unchanged.
+
+### E1056 amendment 1 (2026-12-12): Consequence line reworded
+
+Rules audit (rules-auditor-v6): the Consequence line's "The difference between the orders that is not a counting convention is the gate" claimed more than was shown. Replacement: one difference between the orders that is not a counting convention is the gate: order eight lands in `W1` [T exact, 1,600 cases], and at order five no landing past `W0` has been found (finite observation; unproved). No claim is made that it is the only such difference.
+
+## E1057 (2026-12-12): the day's Lean placed against the map; four-low claim tested; class and strictness checks [L re-checked; P; T exact]
+
+**Map:** v6 §0.5 D1, D2, D3, D13 and §13; addendum `docs/n8/MECHANISM_MAP_v6_ADDENDUM_E1038_E1057_v1.md` (DRAFT; v6 unchanged). Owner, chat 2026-12-12: *"Yes test it and then ... Lets take a pause, make sure we are integrating it correctly into our view and lets think if there are other opportunities that fall out of this."*
+
+- [L, re-checked] `lake build LonelyRunner.LRC.Spec.DyadicSubjectN LonelyRunner.LRC.Spec.UnitResidueNbhdN` (2,555 jobs); `#print axioms` standard three on eight named theorems (addendum §2). The four modules import only committed files.
+- Placement (addendum §2): `grid_global` (E1051) gives D1 all four φ(8) classes at every grid; `lonely_nbhd_of_strict` (E1052) gives D2 covering-free persistence, the persistence half of E626 without `cover_general` [P: a positive-width lonely component has a strictly clear instant]; `grid_nbhd_all` (E1052) gives D2 near every grid, no radius; the dyadic lemmas (E1053) are D1's φ(8) law at scale `2^k` with low readings as deviations removing at most a quarter of the class instants each; `four_high`/`layered` (E1053–E1054) are base-free existence and arrival (D13, D3) for two valuation families of commensurable arrangements. None derives the landing as the displaced AP isolation (E925/E1021); none is a route in §13.
+- Correction of record: the Consequence lines of E1051–E1055 said "the order-eight description (§0.5) is unchanged" without the reason the map requires; their placement is the addendum's §2 table. E1038–E1050 stand (lower orders are models, rule 3).
+- [T exact] External four-low claim: no four readings of valuation `< k` block every odd numerator at scales `2^k` and `2^(k+1)`, exhaustive over residues for `k ≤ 7` (`experiments/n8/lower/four_low_two_scale_v1_k7.out`); seven-reading corollary 0 violations in 603,909 primitive multisets in `1..36`; with a reading at valuation `k`, 13,158 need two doublings (`four_low_corollary_census_v1_N36.out`). Not Lean; the external proof is unchecked.
+- [T exact] Classes: of 1,956,713 primitive multisets in `1..24` with a top-scale witness, 216,094 have witnesses only in `{3,5}` and 220,788 only in `{1,7}`. Strictness: no reading at valuation `k` ⇒ every witness strict [P], 0 violations in 330,088; with a reading at valuation `k`, 968,631 have no strict witness (`dyadic_class_and_strict_v1_N24.out`).
+
+**Consequence:** D1 gains the four classes at every grid and at every dyadic scale [L]; D2 gains covering-free persistence and neighbourhoods of every grid [L], and the deviation reading of the dyadic families (each low reading removes at most a quarter of the class instants) [L]; D3/D13 gain arrival for two commensurable families [L], with the landing at or before the dyadic instant [P]. The obligation (the landing as the displaced AP isolation; real speeds beyond neighbourhoods) is unchanged. Opportunities, addendum §4: real neighbourhoods of strict dyadic witnesses, the cascade cap, covering-free persistence as one theorem, a four-low Lean family, walls among dyadic witnesses, the residual past valuation 4.
+
+### E1057 amendment 1 (2026-12-12): evidence levels and rule 10
+
+Rules audit (rules-auditor-v6). (1) The Consequence line's "D2 gains covering-free persistence and neighbourhoods of every grid [L]" reads: D2 gains neighbourhoods of every grid [L] and covering-free persistence, [L] for strictly clear instants (`lonely_nbhd_of_strict`) and [P] at arrangement level (a positive-width lonely component has a strictly clear instant). (2) `exists_lonely_iff_entry` is stated for positive integer readings (`0 < K j`); the addendum's row now says so. (3) Rule 10 for the 13,158 four-low cases needing two doublings: (i) four low readings and at least one of valuation exactly `k`; (ii) at scale `2^(k+1)` the readings of valuation `≥ k+1` are clear, so every gap the quartet leaves is blocked by a valuation-`k` reading [P, given the four-low claim], the external note's stated limit; (iii) what produces the witness at `2^(k+2)` is not examined: unresolved, now addendum §4 item 6.
+
+### E1057 amendment 2 (2026-12-12): October one-multiple Lean on the same ground; coverage and backup gaps
+
+Found by the memory audit and checked here. [L] `LRC.OrderEightOneMultipleNative.lonely_of_not_dvd32` (`LRC/Spec/OrderEightOneMultipleNativeN.lean`): at most seven natural disparities, exactly one a multiple of 8 and that one not of 32, have a positive eighth-clear time; `lake build LonelyRunner.LRC.Spec.OrderEightOneMultipleNativeN` succeeds and its axioms are the standard three (2026-12-12). In dyadic terms it settles, in Lean, the part of E1055's residual class with exactly one reading divisible by 8, with no limit on the low readings; E1055's complete check is wider (any number of multiples of 8 below valuation 5) but is a search. The module and its dependencies (84 `OrderEightOneMultiple*.lean` files, no `native_decide`, `sorry` or `admit`) are untracked in the nested repo and uncited in map v6. Also: E1022 and E1025–E1037 are placed by neither map v6 nor the addendum; the 2026-12-12 nested commits are on no remote; the `.out` artefacts are git-ignored. Addendum §2, §4 item 8, §5 updated.
+
+### E1057 amendment 3 (2026-12-12): scope of the one-multiple theorem as used in amendment 2
+
+Rules audit (rules-auditor-v6). Amendment 2's "settles, in Lean, the part of E1055's residual class with exactly one reading divisible by 8" reads: covers the part with exactly one reading divisible by 8 **and that reading not divisible by 32**, [L] on a `Finset ℕ` of disparities and [P] from one subject's signed integer readings to that set (absolute values; equal values collapse; `circDist` symmetric under sign). "The module and its dependencies (84 files)" reads: its dependencies are among the 84 files named `OrderEightOneMultiple*.lean`, not all of which it imports; the exact count is not computed. The addendum's §5 now says the §2-table modules are committed and the one-multiple modules are untracked.
+
+## E1058 (2026-12-12): order eight — real neighbourhoods of the dyadic families in Lean [L; P; T exact]
+
+**Map:** v6 §0.5 D2 (a deviation does not destroy isolation) and D1 (dyadic class instants), via the addendum `docs/n8/MECHANISM_MAP_v6_ADDENDUM_E1038_E1057_v1.md` §4 item 1. Owner, chat 2026-12-12: *"Real neighbourhoods Lean"*. Note `docs/n8/lower/DYADIC_ORDER8_NBHD_v1.md`.
+
+- [L] `LRC.SpecN.DyadicNbhd` (`LRC/Spec/DyadicNbhdN.lean`, commit `bfde9407`; `DyadicScaleN` commit `47818102` adds `four_high_clr`, `layered_clr` returning the clear odd numerator, statements of `four_high`/`layered` unchanged). `strict_of_clr`: clear at `u/2^(k+3)`, `u` odd, valuation not exactly `k` ⇒ distance `> 1/8`. `four_high_nbhd`, `layered_nbhd`: subject `k` of `v = c·w` (`c > 0`, `w` integer, injective), the family's hypotheses on `w i − w k` and none of valuation exactly `e` ⇒ `∀ᶠ v' in 𝓝 v, LonelyForSubject v' k`, nothing assumed of `v'`. `*_nbhd_arrives`: `DoorArrives v' k` for every injective `v'` there. Build 2,556 jobs; axioms standard three on seven theorems (`experiments/n8/lower/dyadic_nbhd_axioms_v1.out`).
+- [T exact] Scope (`dyadic_nbhd_scope_v1_N24.out`): of primitive multisets of seven readings in `1..24` realisable for one subject of an injective arrangement (each value at most twice), 1,603,972; `four_high` at the top scale 1,040,059; with no reading at valuation `k` 23,806. Example (`dyadic_nbhd_example_v1.out`): speeds `(1,5,8,9,10,12,13,17)`, subject 9, strictly clear at `t = 7/16` with least distance `1/4`; moving every speed by less than `1/7` keeps it lonely there [P].
+- Scope correction: the multiset counts of E1055 and E1057 include multisets with a value three or more times, which are not the readings of one subject of an injective arrangement; their statements about integer readings stand, their counts are over multisets.
+
+**Consequence:** D2 holds for real deviations of every speed around the commensurable arrangements of the two dyadic families with no reading at valuation `e` [L], the first statement of the dyadic line reaching irrational speeds. No radius in Lean, no landing for the nearby cascade, and the wall cases (a reading at valuation `e`) are not covered. The obligation (the landing as the displaced AP isolation; real speeds in general) is unchanged.
+
+## E1059 (2026-12-12): order eight — dyadic families: cascade cap, explicit radius, nearby landing, wall cases [L; P; T exact]
+
+**Map:** v6 §0.5 D2 (deviation keeps the isolation) and D1 (dyadic class instants); the cascade's landing as first isolation (Iteration `first_isolation_of_fixed`); addendum §4 item 1. Owner, chat 2026-12-12: *"Yes study the wall cases, then the cascade cap and then"* the three open items of E1058, *"Please use subagents if you think it a better idea"*. Two `n8-worker` subagents (walls; Lean), briefs audited. Note `docs/n8/lower/DYADIC_ORDER8_NBHD_v2.md` (v1 stamped superseded).
+
+- [L] `LRC/Spec/DyadicCapN.lean` (commit `9770c4e0`): `landsBy_of_lonelyAt` — any injective `v`, lonely at `θ > 0` ⇒ every cascade iterate from `firstReading` is `≤ θ` and some iterate is the first isolation, `≤ θ` (`LandsBy`); `four_high_cap`, `layered_cap` — the cascade lands at or before the dyadic instant `u/(2^(e+3)c)`; `*_nbhd_cap` — the same for every injective `v'` in a neighbourhood (none at valuation `e`). `LRC/Spec/DyadicRadiusN.lean` (commit `6ff0679b`): `four_high_radius`, `layered_radius` — some odd `0 < u < 2^(e+3)`: every real `v'` with all speeds within `c/(2u)` (in particular `c/2^(e+4)`) is lonely for subject `k` at `u/(2^(e+3)c)`, and lands by it when injective. Lead check: build 2,559 jobs, standard three axioms on the seven top theorems (`experiments/n8/lower/dyadic_cap_radius_axioms_lead_v1.out`), no `sorry`/`admit`/`native_decide`. Producer report `experiments/n8/lower/dyadic_cap_radius_REPORT_v1.md`.
+- [P] The landing `L(v)` is lower semicontinuous, and continuous at `v` iff its lonely component has positive width; an isolated landing is one reading's exit coinciding with another's entry, `K'(8j+1) = K(8j'−1)` (note §7).
+- [T exact] Realisable multisets in `1..24` with the `four_high_nbhd` hypotheses: 23,578 land in a positive-width component, 228 at an isolated point (all three exit/entry pairs listed; dyadic instant strictly clear in all 228); every landing is strictly before the dyadic instant (`nbhd_landing_v1_N24.out`, `nbhd_landing_isolated_v1_N24.out`). Perturbation check `nbhd_landing_perturb_v1.out`.
+- [T exact; P] Wall cases (`experiments/n8/lower/walls/WALLS_REPORT_v1.md`): edge rule by odd part mod 8 (0 failures); in `1..24` (all multisets) every member of W but three has a strictly clear instant in `(0,1]`. The three, `(1,2,3,4,5,6,7)`, `(1,2,3,4,5,7,12)`, `(1,4,5,6,7,11,13)`, have lonely set `{1/8, 3/8, 5/8, 7/8}` (checked independently, `walls_exceptions_check_v1.out`); why these three: not understood. Also not understood: 1,780 moved landings on wall points; where the component sits for 17,364 members with no strict numerator at `k+1`, `k+2`.
+
+**Consequence:** For the two dyadic families with no reading at valuation `e`, D2 now has an explicit box (`c/2^(e+4)` in every speed) and the cascade of every injective arrangement in it lands by one named instant [L]; the landing itself moves continuously unless it is an exit/entry coincidence [P], where it jumps but stays under the cap. Of the wall class at `N ≤ 24`, only three reading sets lack any strictly clear instant, and the first is the AP's. Nothing here covers arrangements outside these boxes, locates the landing, or reaches the obligation (the landing as the displaced AP isolation for all real speeds).
+
+### E1059 amendment 1 (2026-12-12, rules audit)
+
+- Scope correction (rule 12): in `four_high_radius`/`layered_radius` loneliness at `u/(2^(e+3)c)` holds on the box `c/(2u)`; the landing (`LandsBy`) is stated only on the box `c/2^(e+4)`. The first bullet's "lands by it when injective" is to be read with that smaller box.
+- Domain (rule 11): the 23,578 / 228 counts are over realisable **primitive** multisets in `1..24` (total 23,806). The [P] landing statements are for injective `v : Fin 8 → ℝ`, one subject `k`, lonely for `k`; lower semicontinuity means every `v'` near `v` has no lonely instant for `k` in `(0, L(v) − ε]`, and nothing is assumed of `v'`.
+- Rule 4: an isolated landing jumps only in the sense that the perturbed `v'` has no lonely instant near `L`; that `v'` is lonely at all is not assumed (for the 228 it follows from the cap [L]). Note §7 rewritten accordingly (`DYADIC_ORDER8_NBHD_v2.md`, edited before release).
+
+## E1060 (2026-12-12): order eight — the three point-only reading sets; landing continuity in Lean [P; T exact; L]
+
+**Map:** v6 §0.5 (φ(n) global isolations; D2, a deviation keeps the isolation); E1059 R10-1 and note §9. Owner, chat 2026-12-12: *"Study the three exceptions, then the lean landing continuity and then - Great, I think we should push these results to git hub too"*. Lean by an `n8-worker` subagent (brief audited); the exceptions study by the lead. Note `docs/n8/lower/DYADIC_ORDER8_NBHD_v3.md` §10–§12 (v2 stamped superseded).
+
+- [P] Overlap rule: blocks of readings `K`, `K'` at centres `j/K < j'/K'`, `D = Kj' − jK'`: overlap iff `K + K' > 8D`, touch iff `= 8D`, gap iff `<`. A reading set is point-only iff the covering chain of `(0,1/2]` has `K + K' ≥ 8D` at every consecutive pair; its lonely points are the equalities.
+- [P] For the readings `1..7` the chain is the Farey sequence of order 7 (`D = 1`, consecutive denominators sum to at least 8, standard Farey facts used as tools); touches are exactly the mediants `u/8`: the AP subject's lonely set in `(0,1]` is `{1/8, 3/8, 5/8, 7/8}`, the φ(8) global isolation instants, each an isolated point.
+- [T exact] The rule holds at every consecutive pair of the three chains (`experiments/n8/lower/pointonly/pointonly_chains_v1.out`). `(1,2,3,4,5,7,12)` is `1..7` with 6 doubled (`D = 2` around `2/12`); `(1,4,5,6,7,11,13)` touches at `3/8` with `D = 2`, `11 + 5 = 16`. Exhaustive search (`pointonly_search_v1.c`, outputs `_N24` to `_N48`): among all primitive multisets of seven readings in `1..N`, exactly these three are point-only for `N = 24, 32, 40, 48` (174,890,448 multisets at 48), and none has an empty lonely set.
+- Rule 10: (i) `K + K' ≥ 8D` along the chain with equality only at `1/8`, `3/8`; (ii) forced by the overlap rule; (iii) same mechanism for all three. Not understood: why there are no further solutions (no finiteness proof).
+- [L] `LRC/Spec/LandingContinuityN.lean` (commit `37e71638`): `not_lonely_nbhd` (any `v : Fin 8 → ℝ`: no lonely instant on `(0, T]` persists to a neighbourhood), `landing_continuous` (a strictly clear instant in `(L, L + ε)` ⇒ every injective nearby `v'` has its first lonely instant in `(L − ε, L + ε)`), `strict_of_interior`, `landing_continuous_of_width`. Lead check: build 2,558 jobs, standard three axioms (`experiments/n8/lower/landing_continuity_axioms_lead_v1.out`). The converse is not proved.
+
+**Consequence:** The three wall exceptions are the reading sets whose lonely set is exactly the φ(8) global isolation instants with no width; for the AP set this is derived [P] from the overlap rule, for the other two it is the same rule with `D = 2` steps [T exact]. The landing of any subject moves continuously when its lonely component has width [L]; these three are the sets where it has none anywhere. Whether more such sets exist beyond the search is open; nothing here reaches arrangements in general.

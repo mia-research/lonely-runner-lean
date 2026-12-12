@@ -1,0 +1,14 @@
+# Order five, top 5-adic scale: Lean verdict on OrderFiveScaleN.lean (v1)
+# date: 2026-12-12
+# cwd: /Users/trentpalelei/Desktop/Math Ex/LonelyRunner
+# file: LonelyRunner/LRC/Spec/OrderFiveScaleN.lean
+# sha256: 445c9076f35e5efeb7ad591013819d71d97c4d5325e7e7ad7b51e00c4e7529ed
+# lines: 137
+# lean: Lean (version 4.29.1, arm64-apple-darwin24.6.0, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+# command: lake env lean LonelyRunner/LRC/Spec/OrderFiveScaleN.lean
+# banned tokens (sorry|admit|native_decide|^axiom) used in the file: 0 (one docstring line names them)
+# ---- stdout of the command (verbatim) ----
+'LRC.SpecN.OrderFiveScale.twelve_ok' does not depend on any axioms
+'LRC.SpecN.OrderFiveScale.twelve_candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+# ---- stderr of the command (verbatim, 0 lines) ----
+# ---- exit code: 0 ----

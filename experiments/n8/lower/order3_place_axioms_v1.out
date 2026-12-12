@@ -1,0 +1,4 @@
+'LRC.SpecN.OrderThreePlace.ap_global_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderThreePlace.rho_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderThreePlace.place_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderThreePlace.place_B' depends on axioms: [propext, Classical.choice, Quot.sound]

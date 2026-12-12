@@ -1,0 +1,77 @@
+strict samples: 154428; landing != first lonely: 0; R* >= 4: 0
+max R* (exact): 6875/2049 on word dcbdc
+consecutive repeats: 0; W1 violations: 0; W2 violations: 0
+distinct words: 60; max length 10
+  -            43996  max R* = 1.000000
+  b            10933  max R* = 1.496021
+  c            27890  max R* = 1.499925
+  d            16393  max R* = 1.499888
+  bc            3063  max R* = 1.793268
+  bd            4328  max R* = 1.774194
+  cb            4170  max R* = 2.245677
+  cd            5880  max R* = 1.830374
+  db             825  max R* = 2.142857
+  dc           11089  max R* = 2.241901
+  bcd           1086  max R* = 2.025316
+  bdc           1570  max R* = 2.156863
+  cbc            230  max R* = 1.775848
+  cbd           3231  max R* = 2.247053
+  cdb             75  max R* = 2.142857
+  dbc            172  max R* = 2.012170
+  dbd            273  max R* = 1.737560
+  dcb           4946  max R* = 3.307607
+  dcd            124  max R* = 1.686421
+  bdcb             1  max R* = 1.283117
+  bdcd            89  max R* = 2.029578
+  cbcd           121  max R* = 1.926998
+  cbdc          3338  max R* = 2.749863
+  cdbc          2158  max R* = 2.749863
+  cdbd            73  max R* = 1.893332
+  dbcd            97  max R* = 1.884381
+  dbdc            67  max R* = 1.981424
+  dcbc            60  max R* = 2.016367
+  dcbd          6009  max R* = 2.749931
+  dcdb             7  max R* = 1.543284
+  bdcbd            4  max R* = 1.787485
+  bdcdb            3  max R* = 1.443750
+  cbdcb            1  max R* = 1.468320
+  cbdcd           49  max R* = 2.957746
+  cdbcd           57  max R* = 2.957746
+  cdbdc           37  max R* = 2.619048
+  dbdcd            5  max R* = 1.573088
+  dcbcd           20  max R* = 2.294200
+  dcbdc         1901  max R* = 3.355295
+  dcdbc           12  max R* = 1.918517
+  dcdbd            4  max R* = 2.195703
+  bcdbcd           1  max R* = 1.431502
+  bdcbdc           1  max R* = 1.513553
+  bdcdbc           4  max R* = 1.902259
+  cbdcbd           2  max R* = 1.510319
+  cbdcdb           1  max R* = 1.485714
+  cdbdcd          12  max R* = 2.876712
+  dcbdcd           3  max R* = 1.919733
+  dcdbcd           1  max R* = 1.553764
+  dcdbdc           3  max R* = 1.582842
+  bdcdbdc          1  max R* = 1.413911
+  cbdcdbc          1  max R* = 2.072826
+  dbcdbcd          1  max R* = 1.499755
+  dcbdcbd          3  max R* = 1.599771
+  dcdbdcd          1  max R* = 1.489737
+  bdcdbdcd         2  max R* = 1.633548
+  cbdcdbdcd        1  max R* = 1.654256
+  cdbdcdbdc        1  max R* = 1.618964
+  dcdbdcdbc        1  max R* = 1.697108
+  cdbdcdbdcd       1  max R* = 1.633563
+separators between consecutive settings of the same reading (reading, between): count
+  b: [cd] 2
+  b: [dc] 12
+  b: [dcd] 16
+  c: [b] 431
+  c: [bd] 5301
+  c: [db] 2236
+  c: [dbd] 62
+  d: [b] 484
+  d: [bc] 158
+  d: [c] 332
+  d: [cb] 7926
+  d: [cbc] 20

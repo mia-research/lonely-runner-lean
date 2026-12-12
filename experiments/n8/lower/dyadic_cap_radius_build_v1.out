@@ -1,0 +1,1327 @@
+⚠ [2423/2559] Replayed LonelyRunner.LRC.Defs
+warning: LonelyRunner/LRC/Defs.lean:55:42: This simp argument is unused:
+  Int.fract_neg
+
+Hint: Omit it from the simp argument list.
+  simp [I̵n̵t̵.̵f̵r̵a̵c̵t̵_̵n̵e̵g̵,̵ ̵h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: LonelyRunner/LRC/Defs.lean:114:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: LonelyRunner/LRC/Defs.lean:121:12: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: LonelyRunner/LRC/Defs.lean:123:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [2425/2559] Replayed LonelyRunner.LRC.ConstructionN.LemmaPass
+warning: LonelyRunner/LRC/ConstructionN/LemmaPass.lean:171:6: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [2431/2559] Replayed LonelyRunner.LRC.ConstructionN.Band
+warning: LonelyRunner/LRC/ConstructionN/Band.lean:85:26: unused variable `hn`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2432/2559] Replayed LonelyRunner.LRC.Cascade.Iteration
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:6:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:11:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:13:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:14:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:206:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:211:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:269:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:281:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:296:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:292:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:326:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:334:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:359:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:360:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:393:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:394:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:395:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:432:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:445:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:450:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:506:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:507:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:528:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:529:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:530:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:531:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:562:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:608:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:634:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:660:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:676:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:677:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:679:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:690:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:694:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:695:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:702:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:741:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:760:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:770:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:771:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:798:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:799:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:800:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:818:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:819:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:824:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:825:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:874:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:886:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:912:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:966:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:967:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Iteration.lean:1008:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [2443/2559] Replayed LonelyRunner.LRC.Cascade.Flanks
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:10:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:11:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:13:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:17:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:19:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:20:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:21:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:22:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:23:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:52:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:68:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:78:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:88:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:174:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:192:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:232:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:245:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:248:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:249:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:252:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:286:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:287:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:288:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:307:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:308:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:309:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:311:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:312:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:332:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:335:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:336:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:356:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:368:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:370:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:371:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:374:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:375:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:376:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:379:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:408:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:410:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:424:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:434:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:435:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:436:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:479:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:480:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:741:12: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:871:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:895:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:1024:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:1030:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:1034:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Flanks.lean:1117:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [2444/2559] Replayed LonelyRunner.LRC.Cascade.Arrangement
+warning: LonelyRunner/LRC/Cascade/Arrangement.lean:11:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Arrangement.lean:102:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Arrangement.lean:103:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Arrangement.lean:184:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Arrangement.lean:304:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/Arrangement.lean:315:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [2445/2559] Replayed LonelyRunner.LRC.Cascade.SmallOrders
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:6:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:7:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:8:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:17:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:18:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:19:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:20:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:63:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:103:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:118:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:119:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:121:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:124:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:125:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:126:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:156:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:158:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:195:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:209:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:229:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:230:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:321:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:366:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:238:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:391:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:394:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:401:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:409:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:447:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:450:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:460:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:470:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:485:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:519:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:539:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:556:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:560:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:567:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:569:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:583:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:590:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:616:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:618:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:620:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:622:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:623:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:624:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:630:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:653:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:678:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:679:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:709:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:745:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:749:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:794:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:796:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:797:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:842:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:843:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:869:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:948:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:975:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:990:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:998:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:1014:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/SmallOrders.lean:953:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+⚠ [2547/2559] Replayed LonelyRunner.LRC.Cascade.FourDifferences
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:7:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:8:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:17:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:20:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:21:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:29:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:43:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:52:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:67:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:72:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:73:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:92:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:157:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:160:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:162:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:166:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:169:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:190:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:210:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:211:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:220:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:227:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:287:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:311:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:325:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:335:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:338:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:339:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:361:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:369:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:269:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:277:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:392:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:393:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:395:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:412:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:420:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:421:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:422:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:437:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:449:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:455:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:478:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:484:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:526:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:538:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:593:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:597:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:600:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:609:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:616:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:626:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:628:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:630:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:631:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:639:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:640:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:641:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:642:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:643:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:644:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:657:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:666:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:725:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:728:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:729:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:743:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:748:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:790:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:815:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:834:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:837:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:860:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:932:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:938:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:944:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:959:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:975:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:983:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:993:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:1000:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:1011:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:1018:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:773:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:781:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:929:10: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:1047:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:1048:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:1049:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:1050:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:1056:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:1084:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:1086:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:1107:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:1119:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:1122:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:1151:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:1155:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:1225:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:1183:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: LonelyRunner/LRC/Cascade/FourDifferences.lean:1191:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+⚠ [2548/2559] Replayed LonelyRunner.LRC.Spec.Target
+warning: LonelyRunner/LRC/Spec/Target.lean:13:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:14:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:16:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:19:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:29:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:50:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:57:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:84:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:91:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:112:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:125:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:135:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:136:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:160:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:167:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:171:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:174:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:189:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:201:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:202:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:220:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:221:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:232:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:239:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:262:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:275:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:280:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:307:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:327:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:339:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:340:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:344:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:356:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:380:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:381:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:382:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:387:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:390:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:399:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:405:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:436:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:474:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:475:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Target.lean:479:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [2549/2559] Replayed LonelyRunner.LRC.Spec.Doors
+warning: LonelyRunner/LRC/Spec/Doors.lean:74:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Doors.lean:87:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Doors.lean:205:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Doors.lean:212:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Doors.lean:249:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Doors.lean:254:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Doors.lean:281:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Doors.lean:315:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Doors.lean:316:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Doors.lean:347:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Doors.lean:358:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Doors.lean:362:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/Doors.lean:366:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [2552/2559] Replayed LonelyRunner.LRC.Spec.UnitResidueWallsN
+warning: LonelyRunner/LRC/Spec/UnitResidueWallsN.lean:132:0: `word_left_end` does not use the following hypothesis in its type:
+  • [Fintype ι] (#3)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: LonelyRunner/LRC/Spec/UnitResidueWallsN.lean:152:0: `exists_lonely_iff_entry` does not use the following hypothesis in its type:
+  • [Fintype ι] (#4)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+⚠ [2553/2559] Replayed LonelyRunner.LRC.Spec.DyadicScaleN
+warning: LonelyRunner/LRC/Spec/DyadicScaleN.lean:7:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DyadicScaleN.lean:201:0: `lift_cluster` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#2)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: LonelyRunner/LRC/Spec/DyadicScaleN.lean:244:50: 'norm_num' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: LonelyRunner/LRC/Spec/DyadicScaleN.lean:245:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DyadicScaleN.lean:252:0: `four_high_clr` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: LonelyRunner/LRC/Spec/DyadicScaleN.lean:260:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DyadicScaleN.lean:267:0: `four_high` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: LonelyRunner/LRC/Spec/DyadicScaleN.lean:289:0: `layered_clr` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: LonelyRunner/LRC/Spec/DyadicScaleN.lean:355:0: `layered` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+⚠ [2554/2559] Replayed LonelyRunner.LRC.Spec.DyadicSubjectN
+warning: LonelyRunner/LRC/Spec/DyadicSubjectN.lean:14:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DyadicSubjectN.lean:19:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DyadicSubjectN.lean:61:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: LonelyRunner/LRC/Spec/DyadicSubjectN.lean:88:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DyadicSubjectN.lean:94:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [2555/2559] Replayed LonelyRunner.LRC.Spec.UnitResidueNbhdN
+warning: LonelyRunner/LRC/Spec/UnitResidueNbhdN.lean:62:0: `word_feasible_iff` does not use the following hypothesis in its type:
+  • [Fintype ι] (#3)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: LonelyRunner/LRC/Spec/UnitResidueNbhdN.lean:86:0: `word_cone_convex` does not use the following hypothesis in its type:
+  • [Fintype ι] (#3)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: LonelyRunner/LRC/Spec/UnitResidueNbhdN.lean:108:0: `word_survives_right` does not use the following hypothesis in its type:
+  • [Fintype ι] (#3)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: LonelyRunner/LRC/Spec/UnitResidueNbhdN.lean:121:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/UnitResidueNbhdN.lean:125:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [2556/2559] Replayed LonelyRunner.LRC.Spec.DyadicNbhdN
+warning: LonelyRunner/LRC/Spec/DyadicNbhdN.lean:19:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DyadicNbhdN.lean:102:0: `four_high_strict` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: LonelyRunner/LRC/Spec/DyadicNbhdN.lean:111:0: `layered_strict` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: LonelyRunner/LRC/Spec/DyadicNbhdN.lean:152:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DyadicNbhdN.lean:163:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [2557/2559] Replayed LonelyRunner.LRC.Spec.DyadicCapN
+warning: LonelyRunner/LRC/Spec/DyadicCapN.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DyadicCapN.lean:20:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DyadicCapN.lean:21:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DyadicCapN.lean:28:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DyadicCapN.lean:31:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DyadicCapN.lean:35:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DyadicCapN.lean:36:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DyadicCapN.lean:37:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: LonelyRunner/LRC/Spec/DyadicCapN.lean:253:0: 'LRC.SpecN.DyadicCap.firstReading_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicCapN.lean:254:0: 'LRC.SpecN.DyadicCap.landsBy_of_lonelyAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicCapN.lean:255:0: 'LRC.SpecN.DyadicCap.doorCapped_of_landsBy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicCapN.lean:256:0: 'LRC.SpecN.DyadicCap.doorArrives_of_landsBy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicCapN.lean:257:0: 'LRC.SpecN.DyadicCap.lonelyAt_of_clr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicCapN.lean:258:0: 'LRC.SpecN.DyadicCap.four_high_clr_subject' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicCapN.lean:259:0: 'LRC.SpecN.DyadicCap.layered_clr_subject' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicCapN.lean:260:0: 'LRC.SpecN.DyadicCap.four_high_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicCapN.lean:261:0: 'LRC.SpecN.DyadicCap.layered_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicCapN.lean:262:0: 'LRC.SpecN.DyadicCap.nbhd_lonelyAt_of_strict_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicCapN.lean:263:0: 'LRC.SpecN.DyadicCap.nbhd_landsBy_of_clr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicCapN.lean:264:0: 'LRC.SpecN.DyadicCap.four_high_nbhd_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicCapN.lean:265:0: 'LRC.SpecN.DyadicCap.layered_nbhd_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2558/2559] Replayed LonelyRunner.LRC.Spec.DeformationN
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:6:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:7:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:8:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:11:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:14:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:16:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:18:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:19:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:20:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:23:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:24:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:38:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:57:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:78:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:82:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:91:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:102:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:105:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:120:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: LonelyRunner/LRC/Spec/DeformationN.lean:121:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [2559/2559] Built LonelyRunner.LRC.Spec.DyadicRadiusN (12s)
+warning: LonelyRunner/LRC/Spec/DyadicRadiusN.lean:19:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: LonelyRunner/LRC/Spec/DyadicRadiusN.lean:272:0: 'LRC.SpecN.DyadicRadius.clr_emod' depends on axioms: [propext]
+info: LonelyRunner/LRC/Spec/DyadicRadiusN.lean:273:0: 'LRC.SpecN.DyadicRadius.odd_emod' depends on axioms: [propext, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicRadiusN.lean:274:0: 'LRC.SpecN.DyadicRadius.reduce_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicRadiusN.lean:275:0: 'LRC.SpecN.DyadicRadius.residue_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicRadiusN.lean:276:0: 'LRC.SpecN.DyadicRadius.margin_of_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicRadiusN.lean:277:0: 'LRC.SpecN.DyadicRadius.margin_at_instant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicRadiusN.lean:278:0: 'LRC.SpecN.DyadicRadius.lonelyAt_of_radius_clr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicRadiusN.lean:279:0: 'LRC.SpecN.DyadicRadius.radius_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicRadiusN.lean:280:0: 'LRC.SpecN.DyadicRadius.radius_of_clr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicRadiusN.lean:281:0: 'LRC.SpecN.DyadicRadius.reduce_subject' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicRadiusN.lean:282:0: 'LRC.SpecN.DyadicRadius.four_high_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LonelyRunner/LRC/Spec/DyadicRadiusN.lean:283:0: 'LRC.SpecN.DyadicRadius.layered_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2559 jobs).

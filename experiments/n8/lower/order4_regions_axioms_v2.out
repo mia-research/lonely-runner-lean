@@ -1,0 +1,37 @@
+'LRC.SpecN.OrderFourRegions.move_eq_of_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.chain_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.first_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.first_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.row_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.row_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.row_sr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.row_srs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.row_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.row_rs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.move_image_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.iterate_image_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.chain_places_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.chain_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourRegions.chain_two_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+@chain_places_general : ∀ {a x y : ℝ},
+  0 < a →
+    a < x →
+      x < y →
+        have ds := {a, x, y};
+        have T := (MomentIterationN.move 4 ds)^[3] (1 / (↑4 * a));
+        MomentIterationN.move 4 ds T = T ∧
+          MomentIterationN.Lonely 4 ds T ∧
+            a * T < 3 / 4 ∧ (T = 1 / (↑4 * a) ∨ ∃ k, T = (↑k + (↑4)⁻¹) / x ∨ T = (↑k + (↑4)⁻¹) / y)
+@row_srs : ∀ {r s : ℝ},
+  1 < r →
+    r < s →
+      ∀ {A B C : ℤ},
+        |s * (1 / 4) - ↑A| < (↑4)⁻¹ →
+          ((↑4)⁻¹ ≤ circDist (r * (1 / 4)) ∨
+              ∃ B₀, |r * (1 / 4) - ↑B₀| < (↑4)⁻¹ ∧ (↑B₀ + (↑4)⁻¹) / r ≤ (↑A + (↑4)⁻¹) / s) →
+            |r * ((↑A + (↑4)⁻¹) / s) - ↑B| < (↑4)⁻¹ →
+              |s * ((↑B + (↑4)⁻¹) / r) - ↑C| < (↑4)⁻¹ →
+                MomentIterationN.move 4 {1, r, s} (1 / 4) = (↑A + (↑4)⁻¹) / s ∧
+                  MomentIterationN.move 4 {1, r, s} ((↑A + (↑4)⁻¹) / s) = (↑B + (↑4)⁻¹) / r ∧
+                    MomentIterationN.move 4 {1, r, s} ((↑B + (↑4)⁻¹) / r) = (↑C + (↑4)⁻¹) / s ∧
+                      MomentIterationN.move 4 {1, r, s} ((↑C + (↑4)⁻¹) / s) = (↑C + (↑4)⁻¹) / s

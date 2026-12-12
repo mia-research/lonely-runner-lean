@@ -1,0 +1,25 @@
+'LRC.SpecN.OrderFourPlace.clear_of_int_not_dvd4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourPlace.ap_global_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourPlace.card_diffSet_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourPlace.arrangement_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourPlace.arrangement_word_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourPlace.slow_coord_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourPlace.slow_window_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFourPlace.slow_window_srs' depends on axioms: [propext, Classical.choice, Quot.sound]
+@arrangement_four : ∀ {v : Fin 4 → ℝ},
+  Function.Injective v →
+    ∀ (k : Fin 4),
+      ∃ a ∈ LRC.SpecN.diffSet v k,
+        (∀ d ∈ LRC.SpecN.diffSet v k, a ≤ d) ∧
+          0 < (MomentIterationN.move 4 (LRC.SpecN.diffSet v k))^[3] (1 / (↑4 * a)) ∧
+            LRC.SpecN.LonelyAt v k ((MomentIterationN.move 4 (LRC.SpecN.diffSet v k))^[3] (1 / (↑4 * a))) ∧
+              (∀ (s : ℝ),
+                  0 < s →
+                    LRC.SpecN.LonelyAt v k s →
+                      (MomentIterationN.move 4 (LRC.SpecN.diffSet v k))^[3] (1 / (↑4 * a)) ≤ s) ∧
+                a * (MomentIterationN.move 4 (LRC.SpecN.diffSet v k))^[3] (1 / (↑4 * a)) < 3 / 4
+@slow_window_srs : ∀ {r s : ℝ} {a b c : ℤ},
+  1 ≤ r →
+    r < s →
+      |s - 4 * ↑a| < 1 →
+        |(4 * ↑a + 1) * r / s - 4 * ↑b| < 1 → |(4 * ↑b + 1) * s / r - 4 * ↑c| < 1 → c ≤ 3 * a - 1 ∧ (4 * ↑c + 1) / s < 3

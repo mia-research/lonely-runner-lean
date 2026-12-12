@@ -1,0 +1,26 @@
+'LRC.SpecN.OrderFiveWindow.move_lt_three_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFiveWindow.iterate_le_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFiveWindow.third_iterate_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFiveWindow.lands_at_place_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFiveWindow.window_of_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+@lands_at_place_five : ∀ {ds : Finset ℝ},
+  (∀ d ∈ ds, 1 ≤ d) →
+    ∀ {s : ℝ},
+      1 / 5 ≤ s →
+        MomentIterationN.Lonely 5 ds s →
+          ∃ N,
+            MomentIterationN.move 5 ds ((MomentIterationN.move 5 ds)^[N] (1 / 5)) =
+                (MomentIterationN.move 5 ds)^[N] (1 / 5) ∧
+              MomentIterationN.Lonely 5 ds ((MomentIterationN.move 5 ds)^[N] (1 / 5)) ∧
+                ∀ (s' : ℝ), 1 / 5 ≤ s' → MomentIterationN.Lonely 5 ds s' → (MomentIterationN.move 5 ds)^[N] (1 / 5) ≤ s'
+@window_of_place : ∀ {ds : Finset ℝ},
+  (∀ d ∈ ds, 1 ≤ d) →
+    ∀ {s : ℝ},
+      1 / 5 ≤ s →
+        s < 4 / 5 →
+          MomentIterationN.Lonely 5 ds s →
+            ∃ N,
+              MomentIterationN.move 5 ds ((MomentIterationN.move 5 ds)^[N] (1 / 5)) =
+                  (MomentIterationN.move 5 ds)^[N] (1 / 5) ∧
+                MomentIterationN.Lonely 5 ds ((MomentIterationN.move 5 ds)^[N] (1 / 5)) ∧
+                  (MomentIterationN.move 5 ds)^[N] (1 / 5) < 4 / 5

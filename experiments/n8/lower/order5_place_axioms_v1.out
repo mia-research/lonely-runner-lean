@@ -1,0 +1,29 @@
+'LRC.SpecN.OrderFivePlace.clear_of_int_not_dvd5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFivePlace.ap_global_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderFivePlace.one_clear_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+ap_global_five : ∀ (s : ℝ) (u : ℤ),
+  u = 1 ∨ u = 2 ∨ u = 3 ∨ u = 4 →
+    ∀ (i j : Fin 5), i ≠ j → (↑5)⁻¹ ≤ circDist ((s + ↑↑i) * (↑u / 5) - (s + ↑↑j) * (↑u / 5))
+@WordRules.no_return_after_faster : ∀ {n : ℕ} [Fact (2 ≤ n)],
+  4 ≤ n →
+    ∀ {x y : ℝ},
+      0 < x →
+        x ≤ y →
+          ∀ {P Q : ℤ},
+            0 ≤ P →
+              |y * ((↑P + (↑n)⁻¹) / x) - ↑Q| < (↑n)⁻¹ →
+                (↑P + (↑n)⁻¹) / x < (↑Q + (↑n)⁻¹) / y → ¬MomentIterationN.inWay n x ((↑Q + (↑n)⁻¹) / y)
+@WordRules.no_four_alternation : ∀ {n : ℕ} [Fact (2 ≤ n)],
+  4 ≤ n →
+    ∀ {y z : ℝ},
+      0 < y →
+        0 < z →
+          ∀ {P Q P' : ℤ},
+            0 ≤ P →
+              0 ≤ Q →
+                |z * ((↑P + (↑n)⁻¹) / y) - ↑Q| < (↑n)⁻¹ →
+                  (↑P + (↑n)⁻¹) / y < (↑Q + (↑n)⁻¹) / z →
+                    |y * ((↑Q + (↑n)⁻¹) / z) - ↑P'| < (↑n)⁻¹ →
+                      (↑Q + (↑n)⁻¹) / z < (↑P' + (↑n)⁻¹) / y → MomentIterationN.inWay n z ((↑P' + (↑n)⁻¹) / y) → False
+'WordRules.no_return_after_faster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WordRules.no_four_alternation' depends on axioms: [propext, Classical.choice, Quot.sound]

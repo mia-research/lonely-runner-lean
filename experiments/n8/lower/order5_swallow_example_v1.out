@@ -1,0 +1,15 @@
+W=[61/60,59/58] ~[1.01667,1.01724]: swallowed by d's lap-24 zone
+W=[61/58,16/15] ~[1.05172,1.06667]: swallowed by d's lap-25 zone
+W=[11/10,32/29] ~[1.10000,1.10345]: swallowed by d's lap-26 zone
+W=[33/29,23/20] ~[1.13793,1.15000]: swallowed by d's lap-27 zone
+W=[71/60,69/58] ~[1.18333,1.18966]: swallowed by d's lap-28 zone
+W=[71/58,37/30] ~[1.22414,1.23333]: swallowed by d's lap-29 zone
+W=[19/15,37/29] ~[1.26667,1.27586]: swallowed by d's lap-30 zone
+W=[38/29,79/60] ~[1.31034,1.31667]: swallowed by d's lap-31 zone
+W=[27/20,79/58] ~[1.35000,1.36207]: swallowed by d's lap-32 zone
+W=[81/58,7/5] ~[1.39655,1.40000]: swallowed by d's lap-33 zone
+W=[43/30,42/29] ~[1.43333,1.44828]: swallowed by d's lap-34 zone
+W=[43/29,89/60] ~[1.48276,1.48333]: swallowed by d's lap-35 zone
+W=[91/60,89/58]: d clear at L -> exposed at R=91/60
+swallowed components: 12, d-laps [24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]; laps strictly increasing: True
+cascade: 25 moves, landing R*=91/60; first lonely (brute force): True

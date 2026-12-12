@@ -1,0 +1,30 @@
+Part 1: N=100: primitive multisets 4062416
+  clear units: 2: 379244
+  clear units: 3+: 3683172
+  n0: 1686891
+  n1: 61014
+  n3-one-top: 40235
+  n3-twelve: 1634953
+  n3-two-top: 192350
+  strict: 1174619
+  touch: 2887797
+  two-diff: 11705
+  two-same: 435268
+  witness R beyond 4: 3430856
+  witness R in [1,4]: 631560
+  examples: {'few clear units': ((1, 2, 3, 5), 2)}
+Part 2: 20000 random vectors (valuations 0..6, parts 1..400, top valuation <= 5, seed 20261212)
+  clear units: 2: 84
+  clear units: 3+: 15807
+  n0: 83
+  n1: 974
+  n3-one-top: 9312
+  n3-twelve: 902
+  n3-two-top: 3504
+  strict: 8280
+  touch: 11720
+  two-diff: 3810
+  two-same: 1415
+  witness R beyond 4: 19232
+  witness R in [1,4]: 768
+  examples: {'few clear units': ((24, 132, 256, 1545), 2)}

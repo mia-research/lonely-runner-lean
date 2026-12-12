@@ -1,0 +1,3 @@
+N=36: hypothesis (four low, none at k): least j - k {0: 583451, 1: 20458}; violations 0 []
+contrast (four low, some reading at k): least j - k {0: 2307063, 1: 73944, 2: 13158}
+examples {('contrast', 0): (1, 1, 1, 1, 2, 2, 8), ('hyp', 0): (1, 1, 1, 1, 4, 4, 8), ('contrast', 2): (1, 2, 2, 3, 5, 7, 8), ('contrast', 1): (1, 2, 2, 3, 5, 8, 9), ('hyp', 1): (1, 3, 4, 4, 5, 7, 8)}

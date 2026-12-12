@@ -1,0 +1,10 @@
+Example 1: subject 4 on (1,2,3,6,11) -> (1,3,4,5,12); readings (5-lam, 4-2lam, 3-2lam, 5+2lam)
+  word (0, 0, 0, 0): lam-interval (Fraction(0, 1), Fraction(7, 10))
+  word (1, 0, 0, 1): lam-interval (Fraction(1, 2), Fraction(5, 7))
+  word (0, 0, 0, 1): lam-interval (Fraction(5, 7), Fraction(1, 1))
+Example 2: subject 3 on V=(11/10,49/10,47/5,97/10,57/5) -> G=(1,5,8,9,12)
+  readings at lam=0: ['83/10', '9/2', '3/10', '2'], at lam=1: ['7', '3', '1', '4']
+  word (6, 3, 0, 1): lam-interval (Fraction(0, 1), Fraction(127, 737))
+  word (4, 2, 0, 1): lam-interval (Fraction(11, 181), Fraction(37, 71))
+  word (3, 1, 0, 1): lam-interval (Fraction(1, 3), Fraction(427, 437))
+  word (5, 2, 0, 3): lam-interval (Fraction(187, 197), Fraction(1, 1))

@@ -1,0 +1,17 @@
+per scale: (A, tracker survivor, global word feasible at target inside [1,4A], feasible anywhere) : count
+  (1, False, False, False): 102
+  (1, True, True, True): 232
+  (2, False, False, False): 136
+  (2, False, False, True): 3
+  (2, True, False, True): 2
+  (2, True, True, True): 193
+  (3, False, False, False): 123
+  (3, False, False, True): 10
+  (3, True, False, True): 4
+  (3, True, True, True): 197
+  (4, False, False, False): 126
+  (4, False, False, True): 4
+  (4, True, False, True): 1
+  (4, True, True, True): 203
+targets with some global word feasible at some A <= 4: 327 of 334
+feasible global words whose target interval leaves [1, 4A]: 90
