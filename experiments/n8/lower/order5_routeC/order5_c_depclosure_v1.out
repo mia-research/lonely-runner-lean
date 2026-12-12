@@ -1,0 +1,20 @@
+forbidden name LRC.OrderFiveN.existenceAtN_five exists in environment: true
+forbidden name LRC.SpecN.existenceAtN_four exists in environment: true
+forbidden name LRC.SpecN.OrderFivePlace.five_first_isolation exists in environment: true
+forbidden name LRC.SpecN.target_forms_agree exists in environment: true
+forbidden name LRC.OrderFiveN.lonelyRunnerAtN_five exists in environment: true
+forbidden name LRC.SpecN.OrderFiveCells.certA exists in environment: true
+forbidden name LRC.SpecN.OrderFiveCells.certB exists in environment: true
+forbidden name LRC.SpecN.OrderFiveNative.first_window_sorted exists in environment: true
+LRC.SpecN.OrderFiveActual.lonelyRunnerAtN_five_C: 13103 constants; pattern hits [LRC.SpecN.OrderFiveActual.existenceAtN_five_C._proof_1_1,
+ LRC.SpecN.OrderFiveActual.lonelyRunnerAtN_five_C,
+ LRC.SpecN.ExistenceAtN,
+ LRC.SpecN.lonelyRunnerAtN_of_existence,
+ LRC.SpecN.OrderFiveActual.existenceAtN_five_C]; forbidden names in closure []
+LRC.SpecN.OrderFiveActual.existenceAtN_five_C: 13039 constants; pattern hits [LRC.SpecN.OrderFiveActual.existenceAtN_five_C._proof_1_1,
+ LRC.SpecN.ExistenceAtN,
+ LRC.SpecN.OrderFiveActual.existenceAtN_five_C]; forbidden names in closure []
+LRC.SpecN.OrderFiveActual.cascade_landed: 12901 constants; pattern hits []; forbidden names in closure []
+LRC.SpecN.OrderFiveActual.landed_sorted: 12840 constants; pattern hits []; forbidden names in closure []
+LRC.SpecN.OrderFiveActual.treeN30_40: 12474 constants; pattern hits []; forbidden names in closure []
+LRC.SpecN.OrderFiveActual.widthWA: 12332 constants; pattern hits []; forbidden names in closure []

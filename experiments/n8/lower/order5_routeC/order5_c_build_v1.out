@@ -1,0 +1,9 @@
+{"domain": "B", "states": 29, "fixed_leaves": 39, "splits": 38, "words": 6, "longest_word": 3, "max_landing_R_float": 2.25}
+{"domain": "L", "states": 69, "fixed_leaves": 84, "splits": 83, "words": 23, "longest_word": 6, "max_landing_R_float": 3.375}
+{"domain": "N4_8", "states": 262, "fixed_leaves": 283, "splits": 282, "words": 40, "longest_word": 8, "max_landing_R_float": 2.333333333333333}
+{"domain": "N8_13", "states": 249, "fixed_leaves": 211, "splits": 210, "words": 47, "longest_word": 10, "max_landing_R_float": 2.234375}
+{"domain": "N13_20", "states": 279, "fixed_leaves": 244, "splits": 243, "words": 22, "longest_word": 8, "max_landing_R_float": 1.8245614035087718}
+{"domain": "N20_30", "states": 429, "fixed_leaves": 370, "splits": 369, "words": 17, "longest_word": 10, "max_landing_R_float": 1.7083333333333333}
+{"domain": "N30_40", "states": 533, "fixed_leaves": 474, "splits": 473, "words": 16, "longest_word": 10, "max_landing_R_float": 1.435897435897436}
+{"domain": "WB", "leaves": 3, "splits": 2}
+{"domain": "WA", "leaves": 74, "splits": 73}

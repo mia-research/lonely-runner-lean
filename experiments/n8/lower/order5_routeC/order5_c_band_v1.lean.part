@@ -1,0 +1,59 @@
+theorem band4_8 {b c : ℝ} (hb0 : 4 ≤ b) (hb1 : b ≤ 8) (h1 : b < (c - b) * (b + 5))
+    (h2 : (c - b) * (3 * b - 10) < 3 * b) :
+    (-576) * b⁻¹ + (676) * c⁻¹ ≤ 9 ∧ (16) * b⁻¹ + (-70) * c⁻¹ ≤ -3 := by
+  have hg1 : b + 4 / 9 ≤ c := by nlinarith
+  have hg2 : c ≤ b + 6 := by nlinarith
+  have hb : 0 < b := by linarith
+  have hc : 0 < c := by linarith
+  constructor
+  · apply recip_lin hb hc; nlinarith [mul_nonneg (sub_nonneg.2 hg1) hb.le, sq_nonneg (b - 16 / 3)]
+  · apply recip_lin hb hc
+    nlinarith [mul_nonneg (sub_nonneg.2 hg2) hb.le, mul_nonneg (sub_nonneg.2 hb0) (sub_nonneg.2 hb1)]
+
+theorem band8_13 {b c : ℝ} (hb0 : 8 ≤ b) (hb1 : b ≤ 13) (h1 : b < (c - b) * (b + 5))
+    (h2 : (c - b) * (3 * b - 10) < 3 * b) :
+    (-913952) * b⁻¹ + (1031048) * c⁻¹ ≤ 5733 ∧ (1274) * b⁻¹ + (-1751) * c⁻¹ ≤ -21 := by
+  have hg1 : b + 8 / 13 ≤ c := by nlinarith
+  have hg2 : c ≤ b + 12 / 7 := by nlinarith
+  have hb : 0 < b := by linarith
+  have hc : 0 < c := by linarith
+  constructor
+  · apply recip_lin hb hc; nlinarith [mul_nonneg (sub_nonneg.2 hg1) hb.le, sq_nonneg (b - 208 / 21)]
+  · apply recip_lin hb hc
+    nlinarith [mul_nonneg (sub_nonneg.2 hg2) hb.le, mul_nonneg (sub_nonneg.2 hb0) (sub_nonneg.2 hb1)]
+
+theorem band13_20 {b c : ℝ} (hb0 : 13 ≤ b) (hb1 : b ≤ 20) (h1 : b < (c - b) * (b + 5))
+    (h2 : (c - b) * (3 * b - 10) < 3 * b) :
+    (-748800) * b⁻¹ + (819013) * c⁻¹ ≤ 2178 ∧ (16820) * b⁻¹ + (-19808) * c⁻¹ ≤ -87 := by
+  have hg1 : b + 13 / 18 ≤ c := by nlinarith
+  have hg2 : c ≤ b + 39 / 29 := by nlinarith
+  have hb : 0 < b := by linarith
+  have hc : 0 < c := by linarith
+  constructor
+  · apply recip_lin hb hc; nlinarith [mul_nonneg (sub_nonneg.2 hg1) hb.le, sq_nonneg (b - 520 / 33)]
+  · apply recip_lin hb hc
+    nlinarith [mul_nonneg (sub_nonneg.2 hg2) hb.le, mul_nonneg (sub_nonneg.2 hb0) (sub_nonneg.2 hb1)]
+
+theorem band20_30 {b c : ℝ} (hb0 : 20 ≤ b) (hb1 : b ≤ 30) (h1 : b < (c - b) * (b + 5))
+    (h2 : (c - b) * (3 * b - 10) < 3 * b) :
+    (-3600) * b⁻¹ + (3844) * c⁻¹ ≤ 5 ∧ (2500) * b⁻¹ + (-2756) * c⁻¹ ≤ -5 := by
+  have hg1 : b + 4 / 5 ≤ c := by nlinarith
+  have hg2 : c ≤ b + 6 / 5 := by nlinarith
+  have hb : 0 < b := by linarith
+  have hc : 0 < c := by linarith
+  constructor
+  · apply recip_lin hb hc; nlinarith [mul_nonneg (sub_nonneg.2 hg1) hb.le, sq_nonneg (b - 24)]
+  · apply recip_lin hb hc
+    nlinarith [mul_nonneg (sub_nonneg.2 hg2) hb.le, mul_nonneg (sub_nonneg.2 hb0) (sub_nonneg.2 hb1)]
+
+theorem band30_40 {b c : ℝ} (hb0 : 30 ≤ b) (hb1 : b ≤ 40) (h1 : b < (c - b) * (b + 5))
+    (h2 : (c - b) * (3 * b - 10) < 3 * b) :
+    (-9600) * b⁻¹ + (10086) * c⁻¹ ≤ 7 ∧ (25600) * b⁻¹ + (-27307) * c⁻¹ ≤ -24 := by
+  have hg1 : b + 6 / 7 ≤ c := by nlinarith
+  have hg2 : c ≤ b + 9 / 8 := by nlinarith
+  have hb : 0 < b := by linarith
+  have hc : 0 < c := by linarith
+  constructor
+  · apply recip_lin hb hc; nlinarith [mul_nonneg (sub_nonneg.2 hg1) hb.le, sq_nonneg (b - 240 / 7)]
+  · apply recip_lin hb hc
+    nlinarith [mul_nonneg (sub_nonneg.2 hg2) hb.le, mul_nonneg (sub_nonneg.2 hb0) (sub_nonneg.2 hb1)]

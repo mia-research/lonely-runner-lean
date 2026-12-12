@@ -1,0 +1,19 @@
+import LonelyRunner.LRC.Spec.OrderFiveRouteCN
+#print axioms LRC.SpecN.OrderFiveActual.lonelyRunnerAtN_five_C
+#print axioms LRC.SpecN.OrderFiveActual.existenceAtN_five_C
+#print axioms LRC.SpecN.OrderFiveActual.cascade_landed
+#print axioms LRC.SpecN.OrderFiveActual.landed3
+#print axioms LRC.SpecN.OrderFiveActual.landed_sorted
+#print axioms LRC.SpecN.OrderFiveActual.step
+#print axioms LRC.SpecN.OrderFiveActual.fix
+#print axioms LRC.SpecN.OrderFiveActual.treeB
+#print axioms LRC.SpecN.OrderFiveActual.treeL
+#print axioms LRC.SpecN.OrderFiveActual.treeN4_8
+#print axioms LRC.SpecN.OrderFiveActual.treeN8_13
+#print axioms LRC.SpecN.OrderFiveActual.treeN13_20
+#print axioms LRC.SpecN.OrderFiveActual.treeN20_30
+#print axioms LRC.SpecN.OrderFiveActual.treeN30_40
+#print axioms LRC.SpecN.OrderFiveActual.widthWB
+#print axioms LRC.SpecN.OrderFiveActual.widthWA
+#print axioms LRC.SpecN.OrderFiveActual.band4_8
+#print axioms LRC.SpecN.OrderFiveActual.band30_40
