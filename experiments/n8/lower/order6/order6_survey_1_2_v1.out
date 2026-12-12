@@ -1,0 +1,7 @@
+genuine (slowest sets a move): 1 max landing 7.4 | sup-only at R = n-1 (landing below n-1 inside): 3
+genuine words: ['wzywxwyz1w']
+{"n": 6, "b": ["1", "2"], "states": 78, "leaves": 72, "fail_leaves": 4, "fulldim": 4, "maxR": 7.4}
+radius 3.13e-03 word wzywxwyzw tree-R 5.0000 simplest witness None first clear None
+radius 2.13e-03 word wzywxyzw tree-R 5.0000 simplest witness None first clear None
+radius 2.28e-04 word wzywxwyz tree-R 5.0000 simplest witness None first clear None
+radius 1.98e-04 word wzywxwyz1w tree-R 7.4000 simplest witness ['1', '2', '615/212', '805/212', '996/199'] first clear ('7363/996', 7.3926)

@@ -1,0 +1,12 @@
+R = 1      statuses [('1', 'clear', 0), ('b', 'clear', 0), ('c', 'clear', 0), ('d', 'clear', 0), ('e', 'way', 1)]
+R = 7/e    statuses [('1', 'clear', 0), ('b', 'clear', 0), ('c', 'clear', 0), ('d', 'way', 1), ('e', 'clear', 1)]
+R = 7/4    statuses [('1', 'clear', 0), ('b', 'clear', 0), ('c', 'way', 1), ('d', 'clear', 1), ('e', 'clear', 1)]
+R = 7/3    statuses [('1', 'clear', 0), ('b', 'clear', 0), ('c', 'clear', 1), ('d', 'clear', 1), ('e', 'way', 2)]
+R = 13/e   statuses [('1', 'clear', 0), ('b', 'way', 1), ('c', 'clear', 1), ('d', 'clear', 1), ('e', 'clear', 2)]
+R = 7/2    statuses [('1', 'clear', 0), ('b', 'clear', 1), ('c', 'clear', 1), ('d', 'clear', 2), ('e', 'way', 3)]
+R = 19/e   statuses [('1', 'clear', 0), ('b', 'clear', 1), ('c', 'way', 2), ('d', 'clear', 2), ('e', 'clear', 3)]
+R = 13/3   statuses [('1', 'clear', 0), ('b', 'clear', 1), ('c', 'clear', 2), ('d', 'way', 3), ('e', 'clear', 3)]
+R = 19/4   statuses [('1', 'clear', 0), ('b', 'clear', 1), ('c', 'clear', 2), ('d', 'clear', 3), ('e', 'way', 4)]
+R = 25/e   statuses [('1', 'clear', 0), ('b', 'clear', 1), ('c', 'clear', 2), ('d', 'clear', 3), ('e', 'clear', 4)]
+fixed at R = 25/e
+word: ['e', 'd', 'c', 'e', 'b', 'e', 'c', 'd', 'e'] | re-derived on the whole interval: True

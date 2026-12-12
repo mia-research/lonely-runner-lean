@@ -1,0 +1,7 @@
+(a) near-AP box grid: 4459 points, 0 where the named anchor is not clear
+(b) blocker sets [('e',), ('4',), ('3',), ('e',), ('2',), ('e',), ('3',), ('4',), ('e',)] on 102 values of e in (5, 51/10]
+    e = 501/100: landing 2500/501, moves 9
+    e = 51/10: landing 250/51, moves 9
+(c) witness: e > 5: True, so R = 1 is blocked by [('996/199', 1)]
+    second anchor R = 25/e = 4975/996 (4.9950): blockers [('805/212', 3)]; d*R = 4004875/211152 (18.9668), needs >= 19
+    d < 19e/25: True (19e/25 = 18924/4975 ~ 3.8038, d ~ 3.7972); d < 39/10: True

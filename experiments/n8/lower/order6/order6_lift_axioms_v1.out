@@ -1,0 +1,8 @@
+'LRC.SpecN.OrderSixLift.band_of_circDist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixLift.lift_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixLift.exists_clear_before_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixLift.six_high_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixLift.six_high_fast_landed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixLift.landed6_of_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixLift.six_near_ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixLift.six_near_ap_landed' depends on axioms: [propext, Classical.choice, Quot.sound]

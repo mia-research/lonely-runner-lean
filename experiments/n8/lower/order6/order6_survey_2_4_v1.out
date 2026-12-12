@@ -1,0 +1,9 @@
+genuine (slowest sets a move): 233 max landing 8.636363636363637 | sup-only at R = n-1 (landing below n-1 inside): 35
+genuine words: ['wyxwzywxy1w', 'wyxwzywxzy1w', 'wyxwzywxzy1wxy', 'wyxwzywzxy1w', 'wyxzywzxy1w', 'wzywxwyz1w', 'wzywxzwyz1w', 'wzyxzwyz1w', 'wzyxzwyz1wxy', 'wzyxzwyz1wxzy', 'wzyxzwyzwx1', 'wzyxzwyzwx1w', 'wzyxzwyzwx1x', 'wzyxzwyzwx1xw', 'wzyxzwyzwx1xy', 'wzyxzwyzwx1y', 'wzyxzwyzwx1yw', 'wzyxzwyzwx1zx', 'wzyxzwyzwx1zxw', 'wzyxzwyzwx1zy', 'wzyxzwyzwx1zyw', 'wzyxzwyzwxy1', 'wzyxzwyzwxy1w', 'wzyxzwyzwxy1x', 'wzyxzwyzwxy1y', 'wzyxzwyzwxyz1', 'wzyxzwyzx1', 'wzyxzwyzx1w', 'wzyxzwyzx1wxw', 'wzyxzwyzx1wxy', 'wzyxzwyzx1wxyw', 'wzyxzwyzx1wxzy', 'wzyxzwyzx1wxzyw', 'wzyxzwyzx1x', 'wzyxzwyzx1xw', 'wzyxzwyzx1xy', 'wzyxzwyzx1xyw', 'wzyxzwyzx1xzy', 'wzyxzwyzx1xzyw', 'wzyxzwyzx1y', 'wzyxzwyzx1yw', 'wzyxzwyzx1zx', 'wzyxzwyzx1zxw', 'wzyxzwyzx1zy', 'wzyxzwyzx1zyw', 'wzyxzwyzxw1', 'wzyxzwyzxw1w', 'wzyxzwyzxw1y', 'wzyxzwyzxw1yw', 'wzyxzwyzxwy1', 'wzyxzwyzxwz1', 'wzyxzwyzxy1', 'wzyxzwyzxy1w', 'wzyxzwyzxy1x', 'wzyxzwyzxy1xw', 'wzyxzwyzxy1y', 'wzyxzwyzxy1yw', 'wzyxzwyzxyz1', 'zyxzwyzwxy1zw', 'zyxzwyzxwy1zw', 'zyxzwyzxy1zw']
+{"n": 6, "b": ["2", "4"], "states": 2653, "leaves": 2519, "fail_leaves": 276, "fulldim": 268, "maxR": 8.636363636363637}
+radius 4.94e-03 word wzywxwyzw tree-R 5.0000 simplest witness None first clear None
+radius 2.08e-03 word wzywxyzw tree-R 5.0000 simplest witness None first clear None
+radius 7.36e-04 word zyxzwywzxyz tree-R 5.0000 simplest witness None first clear None
+radius 4.90e-04 word wzyxzwyzw tree-R 5.0000 simplest witness None first clear None
+radius 4.90e-04 word wzyxzwyzx1w tree-R 7.4000 simplest witness ['1', '209/91', '481/165', '470/123', '406/81'] first clear ('2997/406', 7.3818)
+radius 4.90e-04 word wzyxzwyzx1w tree-R 7.4000 simplest witness ['1', '498/223', '481/165', '470/123', '406/81'] first clear ('2997/406', 7.3818)
