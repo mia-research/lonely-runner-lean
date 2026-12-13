@@ -245,4 +245,34 @@ theorem gridDisplacement_of_lr {n : ℕ} (H : LonelyRunnerAtN n) (δ : ℝ) : Gr
 theorem reduction_iff {n : ℕ} (hn : 0 < n) : GridDisplacement n n ↔ LonelyRunnerAtN n :=
   ⟨reduction hn, fun H => gridDisplacement_of_lr H n⟩
 
+/-! ## 6. Lap normal form
+
+With `a_j = d_j / m` for a positive reading `m` (for instance `d_min`), a lonely instant is the
+same thing as a lap count `k ≥ 0` and a phase `z ∈ [1/n, 1 − 1/n]` with every reading clear at
+`k + z`.  The statement is an equivalent form of loneliness, not a step beyond it. -/
+
+theorem lap_normal_form {n : ℕ} (hn0 : 0 < n) {ds : Finset ℝ} {m : ℝ} (hm : m ∈ ds) (hpos : 0 < m) :
+    (∃ s, 0 < s ∧ ∀ d ∈ ds, (n : ℝ)⁻¹ ≤ circDist (d * s)) ↔
+      ∃ k : ℕ, ∃ z : ℝ, (n : ℝ)⁻¹ ≤ z ∧ z ≤ 1 - (n : ℝ)⁻¹ ∧
+        ∀ d ∈ ds, (n : ℝ)⁻¹ ≤ circDist (d / m * (k + z)) := by
+  constructor
+  · rintro ⟨s, hs, hl⟩
+    have hx : 0 ≤ m * s := by positivity
+    have hfr : Int.fract (m * s) = m * s - (⌊m * s⌋₊ : ℝ) := by
+      rw [Int.fract, natCast_floor_eq_intCast_floor hx]
+    have hm' := hl m hm
+    unfold circDist at hm'
+    refine ⟨⌊m * s⌋₊, m * s - ⌊m * s⌋₊, ?_, ?_, fun d hd => ?_⟩
+    · rw [← hfr]; exact le_trans hm' (min_le_left _ _)
+    · rw [← hfr]; linarith [le_trans hm' (min_le_right _ _)]
+    · have e : d / m * ((⌊m * s⌋₊ : ℝ) + (m * s - ⌊m * s⌋₊)) = d * s := by
+        field_simp; ring
+      rw [e]; exact hl d hd
+  · rintro ⟨k, z, hz1, -, hl⟩
+    have hn : (0 : ℝ) < (n : ℝ)⁻¹ := by positivity
+    have hz : 0 < (k : ℝ) + z := by have : (0 : ℝ) ≤ k := k.cast_nonneg; linarith
+    refine ⟨(k + z) / m, div_pos hz hpos, fun d hd => ?_⟩
+    have e : d * ((k + z) / m) = d / m * (k + z) := by ring
+    rw [e]; exact hl d hd
+
 end LRC.SpecN.ArrangementGrid
