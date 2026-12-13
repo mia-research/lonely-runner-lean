@@ -1,0 +1,51 @@
+  n=5 core 1: 10 polygons, uncertified 0
+  n=5 core 2: 10 polygons, uncertified 0
+  n=5 core 3: 1 polygons, uncertified 0
+  n=5 A: 10 polygons, uncertified 0
+  n=5 B: 10 polygons, uncertified 0
+n=5: g0 = 6/13; total polygons 41; complete: True
+  n=6 core 1: 4 polygons, uncertified 0
+  n=6 core 2: 7 polygons, uncertified 0
+  n=6 core 3: 1 polygons, uncertified 0
+  n=6 core 4: 1 polygons, uncertified 0
+  n=6 A: 37 polygons, uncertified 0, corner splits [(('1', '1'), (5, 6), '1/64')]
+  n=6 B: 25 polygons, uncertified 0, corner splits [(('0', '0'), (4, 5), '1/64')]
+n=6: g0 = 1/2; total polygons 75; complete: True
+  n=7 core 1: 7 polygons, uncertified 0
+  n=7 core 2: 1 polygons, uncertified 0
+  n=7 core 3: 7 polygons, uncertified 0
+  n=7 core 4: 1 polygons, uncertified 0
+  n=7 core 5: 1 polygons, uncertified 0
+  n=7 A: 7 polygons, uncertified 0
+  n=7 B: 10 polygons, uncertified 0
+n=7: g0 = 2/5; total polygons 34; complete: True
+  n=8 core 1: 4 polygons, uncertified 0
+  n=8 core 2: 7 polygons, uncertified 0
+  n=8 core 3: 1 polygons, uncertified 0
+  n=8 core 4: 1 polygons, uncertified 0
+  n=8 core 5: 1 polygons, uncertified 0
+  n=8 core 6: 1 polygons, uncertified 0
+  n=8 A: 15 polygons, uncertified 0
+  n=8 B: 12 polygons, uncertified 0
+n=8: g0 = 1/3; total polygons 42; complete: True
+  n=9 core 1: 16 polygons, uncertified 0
+  n=9 core 2: 4 polygons, uncertified 0
+  n=9 core 3: 1 polygons, uncertified 0
+  n=9 core 4: 1 polygons, uncertified 0
+  n=9 core 5: 1 polygons, uncertified 0
+  n=9 core 6: 1 polygons, uncertified 0
+  n=9 core 7: 1 polygons, uncertified 0
+  n=9 A: 9 polygons, uncertified 0
+  n=9 B: 12 polygons, uncertified 0
+n=9: g0 = 2/7; total polygons 46; complete: True
+  n=10 core 1: 4 polygons, uncertified 0
+  n=10 core 2: 1 polygons, uncertified 0
+  n=10 core 3: 4 polygons, uncertified 0
+  n=10 core 4: 1 polygons, uncertified 0
+  n=10 core 5: 1 polygons, uncertified 0
+  n=10 core 6: 1 polygons, uncertified 0
+  n=10 core 7: 1 polygons, uncertified 0
+  n=10 core 8: 1 polygons, uncertified 0
+  n=10 A: 9 polygons, uncertified 0
+  n=10 B: 15 polygons, uncertified 0
+n=10: g0 = 1/4; total polygons 38; complete: True

@@ -1,0 +1,7 @@
+subject A: 37 certified polygons, 24 distinct witnesses, uncertified cells: 0
+    corner sector [('0', '0'), ('1/2', '0'), ('1/2', '1/2'), ('0', '1/2')]: witness t = (0 + 5/6)/reading[1]
+    corner sector [('1', '1'), ('63/64', '1'), ('63/64', '63/64'), ('379/384', '63/64')]: witness t = (3 + 1/6)/reading[4]
+    corner sector [('1', '1'), ('379/384', '63/64'), ('1', '63/64')]: witness t = (4 + 5/6)/reading[4]
+subject B: 25 certified polygons, 20 distinct witnesses, uncertified cells: 0
+    corner sector [('0', '0'), ('1/64', '0'), ('1/64', '1/64'), ('1/80', '1/64')]: witness t = (4 + 5/6)/reading[4]
+    corner sector [('0', '0'), ('1/80', '1/64'), ('0', '1/64')]: witness t = (8 + 1/6)/reading[4]

@@ -26205,3 +26205,43 @@ Owner, chat 2026-12-14, answering "Prove the next-fold rule in Lean next?": *"Ye
 - If not, it is the next fold of the core, the half lap or the full return, reached early by the factor `4/(4 + δ)` (`later_landing`).
 
 So the displaced runner never waits as long as half a lap after `T*`. The place is named by the core's folds, and the drift `δ` only brings it forward.
+
+## E1094 (2026-12-14): the two-coordinate GRID box, every subject isolated, orders 5 to 10 (including 8) [P: symbolic lemma + exact certificate; Lean owed]
+
+**Map:** the GRID-box reduction from the owner's notes of 2026-12-13; order six and the order-eight box. Follows E1093.
+
+Owner, chat 2026-12-14, attaching two notes dated 2026-12-13 ("Inside the six-runner GRID box — a core theorem, gate cone, and residual wedge"; "Near-collision ghost-pacer capture — an all-order two-coordinate wedge"): *"I think we can extend this to a full existence proof if we reason it through"*.
+
+The box: `V = (1, …, n−2, A = n−1+δ, B = n+ε)`, `0 ≤ δ, ε ≤ 1`, `γ = B − A = 1 + ε − δ > 0`. All speeds are positive and pairwise distinct except at the excluded corner `(δ, ε) = (1, 0)`. Write `a = 1 − δ` (so `A = n − a`) and `b = ε`.
+
+- [T exact] The notes' theorems, checked on random rational points (`experiments/n8/lower/order6/box/box_notes_check_v1.py/.out`). No failures in any:
+  - note 1 §1, core subjects of the order-six box, 4,000 points;
+  - note 1 §2, the two-outsider first-gate cone, `n = 5..10`, 3,723 points;
+  - note 2, the near-collision wedge, `n = 5..12`, 2,491 points.
+- [P] **Per-lap lemma** (new; all `n ≥ 5`). For an outsider, every reading to the core is `k + c` with `k = 2, …, n−1`: for `B`, `c = b`; for `A`, `c = −a`. At an integer time `m` these readings share the phase `w = cm mod 1`, and at `m + τ` the reading `k + c` reads `w + (k + c)τ`. Witness:
+  - `τ = 0` if `w ∈ [1/n, 1 − 1/n]`;
+  - `τ = (1/n − w)/(2 + c)` if `w < 1/n`;
+  - `τ = (1 + 1/n − w)/(2 + c)` if `w > 1 − 1/n`.
+
+  Proof. The phases increase in `k`, so only `k = 2` and `k = n−1` need checking. `k = 2` sits at `1/n` (or `1 + 1/n`). The `k = n−1` bound is linear in `w`, so its endpoint cases suffice: at `w = 0` it reduces to `n − 1 + c ≤ (n−1)(2 + c)`, and at `w → 1 − 1/n` to `(n − 2)(−c) ≤ 2`. Hence every lap `[m, m+1]` has an instant at which all core readings are clear, provided `c ≥ −2/(n−2)`. That holds always for `B`, and for `A` when `a ≤ 2/(n−2)`. The witness satisfies `τ ≤ 1/n` for `B` and `τ ≤ (n−2)/(n(n−3))` for `A`. Exact check: 158,160 cases (`n = 5..12`, drift and offset on grids), no failures. The bound `2/(n−2)` is sharp for this witness: just past it, at offset just above `1 − 1/n`, the witness fails for every `n = 5..12` (same `.out`).
+- [P] **Corollary, the corner wedge.** The pair reading `γ` is clear on `[1/(nγ), (1 − 1/n)/γ]`, of length `(n−2)/(nγ)`. If that length is at least `1 + τ_max`, the window contains `[m, m + τ_max]` for an integer `m`, and the outsider is lonely there. This gives both outsiders lonely when `γ ≤ g₀(n) = min(2/(n−2), (n−2)/(n+1), (n−2)(n−3)/(n² − 2n − 2))`. For example `g₀(6) = 1/2` and `g₀(8) = 1/3`. This contains the near-collision corner `(1, 0)`, where witness times grow like `1/γ`. Exact check on 3,000 random points for each of `n = 5..10` (`box_corner_wedge_v1.py/.out`), no failures.
+- [P, exact certificate] **The rest of the square** (`box_cell_cert_v3.py/.out`; the polygons and their witnesses are in `box_cell_cert_v3_polygons.txt`).
+  - Every subject: each core subject on the whole square, each outsider on the cells not inside `γ ≤ g₀`. The square is covered by convex polygons, each with one witness `t = (j + s)/r_i`, `s ∈ {1/n, 1 − 1/n}`, where `r_i` is one of the subject's readings.
+  - Every reading is affine in `(δ, ε)`, so "reading `r_k` clear at `t` with integer part `m`" is the affine pair `(m + 1/n) r_i ≤ (j + s) r_k ≤ (m + 1 − 1/n) r_i`. Each pair, and `r_i > 0`, is checked at the polygon's vertices in exact rationals, which proves it on the whole polygon. Reading `r_i` itself sits at `j + s`, which is clear.
+  - Result: complete, with no uncertified cell, for each of `n = 5, 6, 7, 8, 9, 10` (41, 75, 34, 42, 46 and 38 polygons).
+- **Theorem** [P; the certificate part is an exact computer check; not in Lean]. For `n ∈ {5, …, 10}` and every `(δ, ε) ∈ [0, 1]² \ {(1, 0)}`, every one of the `n` runners of `V` is lonely at some time. The same holds for `C + hV` (`C ≥ 0`, `h > 0`), since readings are differences and times scale by `1/h`.
+- Rule 10, the corner splits. The certificate used them only at `n = 6` (its search tries 60 candidate witnesses per cell, `j ≤ 16 r_i`, before splitting, so this records what the search found, not that one witness is impossible): one at `(0, 0)` for `B`, direction `(4, 5)`, and one at `(1, 1)` for `A`, direction `(5, 6)`, each on a corner square of side `1/64`.
+  - (i) Feature: at those corners the subject's readings are the AP `1, …, n−1`. Its lonely instants are the units `r/n`, `gcd(r, n) = 1`.
+  - (ii) What forces the split: at `t = ±1/n` the two readings at the boundary are `k = 1` and `k = n−1`. Reading `1` is the pair reading `γ`, whose perturbation `ε − δ` (respectively `δ`-side) takes both signs. So `1/n` serves one side of a line and `(n−1)/n` the other. The lines found, `δ = 4ε/5` and `1 − ε = (6/5)(1 − δ)`, are the cone boundary of note 1 §2 and its mirror.
+  - (iii) Same mechanism, other orders: the certificate covers each corner with one witness at a unit `r ≠ ±1`: `3/5`, `4/7` (B) and `3/7` (A), `3/8`, `5/9`, `7/10`, up to sign (`grep` of the polygons file). There the boundary readings are `k ≡ ±r⁻¹ ≢ ±1`. These are core readings, whose perturbation `+ε t` has one sign, so one instant covers the whole quadrant. Such a unit exists exactly when `φ(n) > 2`, i.e. for every `n ≥ 5` except `n = 6`. This explanation is derived for the corner instant. The certificate checks it at `n = 5..10` only.
+- Scope.
+  - The box is a two-parameter slice. After translation and scaling, an arrangement of `n` speeds has `n − 2` free parameters, and this box displaces only the top two runners.
+  - Nothing here covers boxes with more displaced coordinates. The covered arrangements are exactly `C + hV`.
+  - For `n > 10` the per-lap lemma and corollary are [P], but the certificate has not been run.
+
+**Consequence:** In the two-coordinate box, existence for every subject is now proved at orders 5 to 10, order 8 included. It decomposes into three mechanisms:
+- the near-collision corner, where the per-lap lemma traps both outsiders once the pair window outlasts a lap;
+- the AP corners, at a unit instant `r/n`, split into two sectors only at `n = 6`, where the only units are `±1`;
+- a finite list of witnesses `t = (j + s)/r_i` at a reading boundary on the compact rest (69 of the 276 logged witnesses have `j = 0`).
+
+A proposed route to more coordinates, entirely open: an affine certificate wherever witness times stay bounded, and a per-lap lemma for each way the speeds can collide (pairs, triples, two disjoint pairs). Open: that witness times are bounded away from the collision sets, that a finite certificate exists there, which collision sets occur, and whether the per-lap lemma extends to them.

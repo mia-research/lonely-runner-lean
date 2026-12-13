@@ -1,0 +1,6 @@
+note 1 s1: 4000 random rational (delta, eps) points, core subjects failing: 0
+note 1 s2 cone: 3723 points in the cone, n = 5..10, failures: 0
+note 2 wedge: 2491 points, n = 5..12, failures: 0
+per-lap lemma: 158160 (n, drift, offset) cases, n = 5..12, B-drift 0..1 and A-drift down to -2/(n-2): failures 0
+   largest witness tau, B side / A side: {5: ('19/96', '19/64'), 6: ('79/480', '79/360'), 7: ('239/1680', '239/1344'), 8: ('59/480', '59/400'), 9: ('79/720', '79/618'), 10: ('47/480', '47/420'), 11: ('157/1760', '471/4708'), 12: ('13/160', '13/144')}
+   A just past a = 2/(n-2), offset just above 1-1/n, witness still clear: [(5, False), (6, False), (7, False), (8, False), (9, False), (10, False), (11, False), (12, False)]

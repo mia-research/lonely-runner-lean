@@ -1,0 +1,7 @@
+(1) gamma <= 1/2: 3000 random points, both outsiders, per-lap witness at the first integer time of the pair window: failures 0
+(2) subject A: 365 certified cells, 30 distinct witnesses, uncertified cells at depth 14: 160
+    uncertified cells (lower-left corners, first 12): [('1019/1024', '509/512'), ('1019/1024', '16289/16384'), ('16305/16384', '16289/16384'), ('16305/16384', '8145/8192'), ('8153/8192', '8145/8192'), ('8153/8192', '16291/16384'), ('16307/16384', '16291/16384'), ('16307/16384', '4073/4096'), ('4077/4096', '4073/4096'), ('4077/4096', '16293/16384'), ('16309/16384', '8147/8192'), ('16309/16384', '16295/16384')]
+    their delta range 1019/1024 1  eps range 509/512 1
+(2) subject B: 287 certified cells, 25 distinct witnesses, uncertified cells at depth 14: 127
+    uncertified cells (lower-left corners, first 12): [('0', '0'), ('0', '1/16384'), ('1/16384', '1/16384'), ('1/16384', '1/8192'), ('1/8192', '1/8192'), ('1/8192', '3/16384'), ('3/16384', '3/16384'), ('3/16384', '1/4096'), ('1/4096', '5/16384'), ('1/4096', '3/8192'), ('5/16384', '3/8192'), ('5/16384', '7/16384')]
+    their delta range 0 1/256  eps range 0 79/16384
