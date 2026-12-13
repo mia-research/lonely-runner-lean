@@ -1,0 +1,6 @@
+E1073 moves 12 landing 1250000/144739 sup 95/11 first value 55/19
+  row 8 multiplier 11/19 coefficients on (1, b, c, d, e): ['5', '0', '0', '0', '-1'] (row . x <= 0)
+  row 65 multiplier 1/19 coefficients on (1, b, c, d, e): ['0', '0', '-19', '0', '11'] (row . x <= 0)
+E1074 moves 14 landing 8075/947 sup 95/11 first value 55/19
+  row 8 multiplier 11/19 coefficients on (1, b, c, d, e): ['5', '0', '0', '0', '-1'] (row . x <= 0)
+  row 65 multiplier 1/19 coefficients on (1, b, c, d, e): ['0', '0', '-19', '0', '11'] (row . x <= 0)

@@ -1,0 +1,2 @@
+{"b": ["1", "2"], "ratio": 4.0, "states": 4029, "leaves": 4950, "words": null, "longest": 10, "seconds": 38.7, "landing_hist": {"1": 4880, "2": 35, "3": 13, "4": 18, "5": 3, "7": 1}, "best_float": 7.4, "best_word": "wzywxwyz1w", "interior_slack": 0.0022761760242793138, "interior_readings": ["1", "2636/1321", "659/227", "1318/347", "1318/263"], "exact_landing": "9731/1318", "exact_moves": 10, "certified_sup": "37/5", "certified_sup_float": 7.4}
+exit 0
