@@ -25863,3 +25863,15 @@ Owner, chat 2026-12-14: *"Lets also check what is of use in these documents"*. T
 - Background tasks: the gap cover runs and the route C tree build (b ∈ [8, 16]) were stopped by the owner. 1,179 of 2,326 tree modules had built, with no errors. `lake build` resumes from the built modules.
 
 **Consequence:** For every `n ≥ 3`, the full statement `ExistenceAtN (n−1)` implies `Lonely n` on every reading set (at most `n − 1` positive readings) with a member at least `n − 1` times every other member [L]. At order eight the Lean instance runs through order seven, so under RULES v6 rule 3 the order-eight target is unchanged by this entry. Open for the owner: whether rule 3 is meant to exclude the native order-seven theorem.
+
+## E1081 (2026-12-14): owner ruling, native lower orders are allowed as order-eight proof steps; `existence8_high_speed_tail` regraded as an order-eight region [L]
+
+**Map:** order-eight target, reading-set form (`ExistenceAt8`, equivalent to `LonelyRunnerAt8` by E1079). Follows E1080.
+
+Owner, chat 2026-12-14, answering whether RULES v6 rule 3 excludes the native order-seven theorem as a step for order eight: *"Native orders allowed"*.
+
+- Ruling: the native theorems for orders 3 to 7 (`Spec/`, built inside the framework, for example `LRC.OrderSevenNative.existenceAtN_seven`) may be used as proof steps for the order-eight claim. This restates the owner's ruling of 2026-09-25. Rule 3's exclusion still applies to stationary-runner theorems and to literature proofs, including the literature-form lower-order results. Not covered by this ruling: `LRC.OrderSevenN.existenceAtN_seven` (`Spec/RealSevenN.lean`), whose docstring says it transfers "the classical integer theorem"; it is not used here. The import closure of `HighSpeedInsertionN` (430 modules, traced by script) contains neither `RealSevenN`, nor `OrderSevenN`, nor any `IntLRC_7` or Barajas–Serra module.
+- [L] Regrade of E1080: `LRC.SpecN.HighSpeedInsertion.existence8_high_speed_tail` is an order-eight result. Every set of at most seven positive readings whose largest member is at least `7` times every other member is lonely at `1/8`. Axioms `[propext, Classical.choice, Quot.sound]` (`experiments/n8/lower/order6/grid/high_speed_insertion_axioms_v1.out`). Domain: that ratio condition only. It says nothing about where the cascade lands beyond the first lonely instant being at or before the instant it gives.
+- RULES v6 rule 3 still reads without the exception. The `rules-auditor-v6` audit of this entry returned four rule 3 findings, all from that unamended text. It also found that the entry states the ruling's scope without going beyond the quote. Amending rule 3 would need a new version of the rules file; that is put to the owner.
+
+**Consequence:** The order-eight target is proved on the region "largest reading at least seven times every other" [L]. The rest of the target is open.
