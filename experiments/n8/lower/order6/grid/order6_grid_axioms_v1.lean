@@ -15,3 +15,6 @@ open LRC.SpecN.ArrangementGrid
 #print axioms lon_lap_ge
 #print axioms lapBound_lr
 #print axioms lapBound_ge
+#print axioms exit_lt_of_blocked
+#print axioms move_factor
+#print axioms six_extreme_bound

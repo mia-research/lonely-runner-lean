@@ -1,0 +1,27 @@
+n=4: instance landing 2.999900 (laps 0.749975), 3 moves, last setter index 2 lap 2
+   CERTIFIED chamber sup R = 3 = 3.000000; laps <= 3/4 = 0.750000
+     binding: 3*x0 + -1*x2 <= 0   (y = 1 )
+n=5: instance landing 1.499963 (laps 0.299993), 1 moves, last setter index 3 lap 1
+   CERTIFIED chamber sup R = 3/2 = 1.500000; laps <= 3/10 = 0.300000
+     binding: 4*x0 + -1*x3 <= 0   (y = 1 )
+n=6: instance landing 3.799924 (laps 0.633321), 6 moves, last setter index 4 lap 3
+   CERTIFIED chamber sup R = 19/5 = 3.800000; laps <= 19/30 = 0.633333
+     binding: 5*x0 + -1*x4 <= 0   (y = 1 )
+n=7: instance landing 9.076326 (laps 1.296618), 17 moves, last setter index 4 lap 6
+   CERTIFIED chamber sup R = 473/52 = 9.096154; laps <= 473/364 = 1.299451
+     binding: 6*x0 + -1*x5 <= 0   (y = 26/33 )
+     binding: 8*x2 + -6*x4 <= 0   (y = 1/6 )
+     binding: -22*x2 + 13*x5 <= 0   (y = 2/33 )
+n=8: instance landing 10.806281 (laps 1.350785), 23 moves, last setter index 4 lap 6
+   CERTIFIED chamber sup R = 511/47 = 10.872340; laps <= 511/376 = 1.359043
+     binding: 7*x0 + -1*x6 <= 0   (y = 47/73 )
+     binding: -73*x4 + 47*x6 <= 0   (y = 1/73 )
+full precision n=5: readings ['1', '888923/500000', '2666719/1000000', '4000027/1000000']; landing 3.374870 (laps 0.674974), 3 moves
+   CERTIFIED chamber sup R = 27/8 = 3.375000; laps <= 27/40 = 0.675000
+     binding: 4*x0 + -1*x3 <= 0   (y = 4/9 )
+     binding: -6*x2 + 4*x3 <= 0   (y = 1/9 )
+     binding: -6*x1 + 4*x2 <= 0   (y = 1/6 )
+full precision n=6: readings ['1', '238829/100000', '144739/50000', '75991/20000', '500003/100000']; landing 8.636235 (laps 1.439372), 12 moves
+   CERTIFIED chamber sup R = 95/11 = 8.636364; laps <= 95/66 = 1.439394
+     binding: 5*x0 + -1*x4 <= 0   (y = 11/19 )
+     binding: -19*x2 + 11*x4 <= 0   (y = 1/19 )
