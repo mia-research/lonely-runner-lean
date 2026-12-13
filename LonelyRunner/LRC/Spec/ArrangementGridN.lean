@@ -1,0 +1,248 @@
+import LonelyRunner.LRC.Spec.DoorsN
+import LonelyRunner.LRC.Spec.UnitResidueWallsN
+
+/-!
+# Arrangement, grid proximity and displacement (general order `n`)
+
+The owner's reduction (2026-12-13), stated in the form of `LonelyRunnerAtN`:
+
+1. **Chamber.**  Labelling by speed: it suffices to treat strictly increasing arrangements with
+   positive speeds (`chamber`), and one strictly increasing labelling exists per arrangement
+   (`chamber_unique`).  A runner pushed past a neighbour is relabelled, not new.
+2. **Proximity.**  Two independent means: the scale is free (`lon_scale`, with `lon_shift`
+   for translation) and each class mod `n` is unbounded (`residue_round`).  Every strictly
+   increasing arrangement is `h·a + η` with `a` strictly increasing, pairwise distinct mod `n`,
+   `0 ≤ η < n·h`, for every small `h` (`proximity`).  At a grid every runner is lonely at
+   `u/(n h)` (`affine_grid_global`).
+3. **Displacement.**  `displaced_static`: the grid's instant survives offsets within the slack
+   of each pair; pairs whose phase is `±1/n` have slack `0`.  `GridDisplacement n δ` is the
+   owed statement for offsets up to `δ` grid units; `reduction` proves it implies the
+   conjecture at `δ = n`, the radius `proximity` delivers, and `gridDisplacement_of_lr` proves
+   the converse, so at `δ = n` the two are equivalent.  Content beyond the target needs a
+   smaller `δ` with a proximity lemma to match.
+-/
+
+namespace LRC.SpecN.ArrangementGrid
+
+open LRC.SpecN LRC.SpecN.UnitResidueWalls
+
+/-- Runner `k` of `v` is lonely at `t`, in the form used by `LonelyRunnerAtN`. -/
+def Lon (n : ℕ) (v : Fin n → ℝ) (k : Fin n) (t : ℝ) : Prop :=
+  ∀ i : Fin n, i ≠ k → (n : ℝ)⁻¹ ≤ circDist (v i * t - v k * t)
+
+/-! ## 1. Invariances -/
+
+theorem lon_shift {n : ℕ} (v : Fin n → ℝ) (c : ℝ) (k : Fin n) (t : ℝ) :
+    Lon n (fun i => v i + c) k t ↔ Lon n v k t := by
+  unfold Lon
+  have e : ∀ i, (v i + c) * t - (v k + c) * t = v i * t - v k * t := fun i => by ring
+  simp only [e]
+
+theorem lon_scale {n : ℕ} (v : Fin n → ℝ) {l : ℝ} (hl : l ≠ 0) (k : Fin n) (t : ℝ) :
+    Lon n (fun i => l * v i) k (t / l) ↔ Lon n v k t := by
+  unfold Lon
+  have e : ∀ i, l * v i * (t / l) - l * v k * (t / l) = v i * t - v k * t := fun i => by
+    field_simp
+  simp only [e]
+
+/-! ## 2. Chamber -/
+
+/-- **Chamber reduction.**  Strictly increasing arrangements with positive speeds suffice. -/
+theorem chamber {n : ℕ}
+    (H : ∀ w : Fin n → ℝ, StrictMono w → (∀ i, 0 < w i) → ∀ k, ∃ t, 0 < t ∧ Lon n w k t) :
+    LonelyRunnerAtN n := by
+  classical
+  intro v hinj k
+  have hne : (Finset.univ : Finset (Fin n)).Nonempty := ⟨k, Finset.mem_univ _⟩
+  set m := Finset.univ.inf' hne v
+  set v' : Fin n → ℝ := fun i => v i + (1 - m)
+  have hv'pos : ∀ i, 0 < v' i := fun i => by
+    have : m ≤ v i := Finset.inf'_le _ (Finset.mem_univ i)
+    simp only [v']; linarith
+  have hinj' : Function.Injective v' := fun i j h => hinj (by simpa [v'] using h)
+  set s := Finset.univ.image v'
+  have hcard : s.card = n := by
+    rw [Finset.card_image_of_injective _ hinj']; simp
+  set e := s.orderEmbOfFin hcard
+  have hmem : ∀ i, v' i ∈ s := fun i => Finset.mem_image_of_mem _ (Finset.mem_univ i)
+  have hrange : ∀ x ∈ s, ∃ j, e j = x := fun x hx => by
+    have : x ∈ Set.range e := by rw [Finset.range_orderEmbOfFin]; exact hx
+    exact this
+  have hwpos : ∀ j, 0 < e j := fun j => by
+    obtain ⟨i, -, hi⟩ := Finset.mem_image.mp (Finset.orderEmbOfFin_mem s hcard j)
+    rw [← hi]; exact hv'pos i
+  obtain ⟨k', hk'⟩ := hrange _ (hmem k)
+  obtain ⟨t, ht, hl⟩ := H e e.strictMono hwpos k'
+  refine ⟨t, ht, fun i hik => ?_⟩
+  obtain ⟨i', hi'⟩ := hrange _ (hmem i)
+  have hne' : i' ≠ k' := fun h => hik (hinj' (by rw [← hi', ← hk', h]))
+  have := hl i' hne'
+  rw [hi', hk'] at this
+  have e2 : v' i * t - v' k * t = v i * t - v k * t := by simp only [v']; ring
+  rwa [e2] at this
+
+/-- One strictly increasing labelling per arrangement: two with the same speeds agree. -/
+theorem chamber_unique {n : ℕ} {w w' : Fin n → ℝ} (hw : StrictMono w) (hw' : StrictMono w')
+    (h : Set.range w = Set.range w') : w = w' :=
+  (hw.range_inj hw').mp h
+
+/-! ## 3. Proximity -/
+
+/-- Every real lies within `[a, a + n)` of an integer `a` in any prescribed class mod `n`. -/
+theorem residue_round {n : ℕ} (hn : 0 < n) (x : ℝ) (r : ℤ) :
+    ∃ a : ℤ, (n : ℤ) ∣ a - r ∧ (a : ℝ) ≤ x ∧ x < a + n := by
+  have hnR : (0 : ℝ) < n := by exact_mod_cast hn
+  set f := ⌊(x - r) / n⌋
+  refine ⟨n * f + r, ⟨f, by ring⟩, ?_, ?_⟩
+  · have h1 : (f : ℝ) ≤ (x - r) / n := Int.floor_le _
+    have : (n : ℝ) * f ≤ x - r := by rw [le_div_iff₀ hnR] at h1; linarith
+    push_cast; linarith
+  · have h1 : (x - r) / n < f + 1 := Int.lt_floor_add_one _
+    have : x - r < (n : ℝ) * (f + 1) := by rw [div_lt_iff₀ hnR] at h1; linarith
+    push_cast; linarith
+
+/-- **Grid proximity at scale `h`, residues prescribed.**  Offsets lie in `[0, n h)`. -/
+theorem grid_near {n : ℕ} (hn : 0 < n) (v : Fin n → ℝ) (ρ : Fin n → ℤ) {h : ℝ} (hh : 0 < h) :
+    ∃ a : Fin n → ℤ, (∀ i, (n : ℤ) ∣ a i - ρ i) ∧ ∀ i, h * a i ≤ v i ∧ v i < h * a i + n * h := by
+  choose a ha using fun i => residue_round hn (v i / h) (ρ i)
+  refine ⟨a, fun i => (ha i).1, fun i => ⟨?_, ?_⟩⟩
+  · have := (ha i).2.1; rw [le_div_iff₀ hh] at this; linarith
+  · have := (ha i).2.2; rw [div_lt_iff₀ hh] at this; linarith
+
+/-- The pattern `ρ i = i` is pairwise distinct mod `n`. -/
+theorem fin_residues_distinct {n : ℕ} {a : Fin n → ℤ} (ha : ∀ i, (n : ℤ) ∣ a i - (i : ℕ))
+    (i j : Fin n) (hij : i ≠ j) : ¬ (n : ℤ) ∣ a i - a j := by
+  intro hd
+  have h2 : (n : ℤ) ∣ ((i : ℕ) : ℤ) - (j : ℕ) := by
+    have := dvd_sub hd (dvd_sub (ha i) (ha j))
+    have e : a i - a j - ((a i - (i : ℕ)) - (a j - (j : ℕ))) = ((i : ℕ) : ℤ) - (j : ℕ) := by ring
+    rwa [e] at this
+  have hi := i.isLt; have hj := j.isLt
+  have hne : (i : ℕ) ≠ (j : ℕ) := fun h => hij (Fin.ext h)
+  obtain ⟨c, hc⟩ := h2
+  rcases lt_trichotomy c 0 with h | h | h
+  · have : (n : ℤ) * c ≤ -n := by nlinarith
+    omega
+  · subst h; omega
+  · have : (n : ℤ) ≤ n * c := by nlinarith
+    omega
+
+/-- **Proximity.**  Every strictly increasing arrangement is `h·a + η` with `a` strictly
+increasing and pairwise distinct mod `n`, and `0 ≤ η i < n h`, for some `h ∈ (0, ε)`. -/
+theorem proximity {n : ℕ} (hn : 0 < n) {v : Fin n → ℝ} (hv : StrictMono v) {ε : ℝ} (hε : 0 < ε) :
+    ∃ h : ℝ, 0 < h ∧ h < ε ∧ ∃ a : Fin n → ℤ, StrictMono a ∧
+      (∀ i j, i ≠ j → ¬ (n : ℤ) ∣ a i - a j) ∧
+      ∀ i, 0 ≤ v i - h * a i ∧ v i - h * a i < n * h := by
+  classical
+  set S := (Finset.univ : Finset (Fin n × Fin n)).filter (fun p => p.1 < p.2)
+  obtain ⟨g, hg, hgS⟩ : ∃ g : ℝ, 0 < g ∧ ∀ p ∈ S, g ≤ v p.2 - v p.1 := by
+    rcases S.eq_empty_or_nonempty with hS | hS
+    · exact ⟨1, one_pos, by simp [hS]⟩
+    · refine ⟨S.inf' hS (fun p => v p.2 - v p.1), ?_, fun p hp => Finset.inf'_le _ hp⟩
+      rw [Finset.lt_inf'_iff]
+      intro p hp
+      have := hv (Finset.mem_filter.mp hp).2
+      linarith
+  have hnR : (0 : ℝ) < n := by exact_mod_cast hn
+  set h := min (ε / 2) (g / (2 * n))
+  have hh : 0 < h := lt_min (by linarith) (by positivity)
+  have hhε : h < ε := lt_of_le_of_lt (min_le_left _ _) (by linarith)
+  have hng : n * h < g := by
+    have : h ≤ g / (2 * n) := min_le_right _ _
+    have : n * h ≤ n * (g / (2 * n)) := mul_le_mul_of_nonneg_left this hnR.le
+    have e : (n : ℝ) * (g / (2 * n)) = g / 2 := by field_simp
+    linarith
+  obtain ⟨a, hres, hb⟩ := grid_near hn v (fun i => ((i : ℕ) : ℤ)) hh
+  refine ⟨h, hh, hhε, a, ?_, fin_residues_distinct hres, fun i => ⟨by linarith [(hb i).1],
+    by linarith [(hb i).2]⟩⟩
+  intro i j hij
+  have hgap := hgS (i, j) (Finset.mem_filter.mpr ⟨Finset.mem_univ _, hij⟩)
+  have h1 := (hb i).1; have h2 := (hb j).2
+  have : h * (a i : ℝ) < h * a j := by simp only at hgap; linarith
+  exact_mod_cast lt_of_mul_lt_mul_left this hh.le
+
+/-! ## 4. Grid isolation and static displacement -/
+
+theorem grid_phase {n : ℕ} (hn : 0 < n) {A h : ℝ} (hh : h ≠ 0) (a : Fin n → ℤ) (u : ℤ)
+    (i k : Fin n) :
+    (A + h * a i) * (u / (n * h)) - (A + h * a k) * (u / (n * h)) =
+      (((a i - a k) * u : ℤ) : ℝ) / n := by
+  have hnR : (n : ℝ) ≠ 0 := by exact_mod_cast hn.ne'
+  push_cast; field_simp; ring
+
+/-- **φ(n) isolation of an affine grid.**  `A + h·a` with `a` pairwise distinct mod `n`:
+every runner is lonely at `u/(n h)` for every `u` coprime to `n`. -/
+theorem affine_grid_global {n : ℕ} (hn : 2 ≤ n) (A : ℝ) {h : ℝ} (hh : h ≠ 0) (a : Fin n → ℤ)
+    (ha : ∀ i j, i ≠ j → ¬ (n : ℤ) ∣ a i - a j) {u : ℤ} (hu : IsCoprime u (n : ℤ)) (k : Fin n) :
+    Lon n (fun i => A + h * a i) k (u / (n * h)) := by
+  intro i hik
+  rw [grid_phase (by omega) hh a u i k]
+  apply clear_of_int_not_dvd hn
+  intro hd
+  exact ha i k hik (hu.symm.dvd_of_dvd_mul_right hd)
+
+/-- **Static displacement.**  Offsets `η` keep the grid's instant `u/(n h)` for runner `k` when
+each pair's drift is within that pair's slack `circDist(phase) − 1/n`.  Pairs whose phase is
+`±1/n` have slack `0`. -/
+theorem displaced_static {n : ℕ} (hn : 2 ≤ n) (A : ℝ) {h : ℝ} (hh : h ≠ 0) (a : Fin n → ℤ)
+    (η : Fin n → ℝ) (u : ℤ) (k : Fin n)
+    (hs : ∀ i, i ≠ k → |(η i - η k) * (u / (n * h))| ≤
+      circDist ((((a i - a k) * u : ℤ) : ℝ) / n) - (n : ℝ)⁻¹) :
+    Lon n (fun i => A + h * a i + η i) k (u / (n * h)) := by
+  intro i hik
+  have e : (A + h * a i + η i) * (u / (n * h)) - (A + h * a k + η k) * (u / (n * h)) =
+      (((a i - a k) * u : ℤ) : ℝ) / n + (η i - η k) * (u / (n * h)) := by
+    rw [← grid_phase (by omega) hh a u i k]; ring
+  rw [e]
+  have hL := circDist_lipschitz.dist_le_mul ((((a i - a k) * u : ℤ) : ℝ) / n +
+    (η i - η k) * (u / (n * h))) ((((a i - a k) * u : ℤ) : ℝ) / n)
+  simp only [NNReal.coe_one, one_mul, Real.dist_eq, add_sub_cancel_left] at hL
+  have := hs i hik
+  have := (abs_le.mp hL).1
+  linarith
+
+/-! ## 5. The reduction -/
+
+/-- **Owed: displacement up to `δ` grid units.**  Every strictly increasing arrangement
+`h·a + η` with positive speeds, `a` pairwise distinct mod `n` and `0 ≤ η ≤ δ h` has every
+runner lonely at some positive instant. -/
+def GridDisplacement (n : ℕ) (δ : ℝ) : Prop :=
+  ∀ h : ℝ, 0 < h → ∀ a : Fin n → ℤ, (∀ i j, i ≠ j → ¬ (n : ℤ) ∣ a i - a j) →
+    ∀ η : Fin n → ℝ, (∀ i, 0 ≤ η i ∧ η i ≤ δ * h) →
+      StrictMono (fun i => h * a i + η i) → (∀ i, 0 < h * a i + η i) →
+        ∀ k, ∃ t, 0 < t ∧ Lon n (fun i => h * a i + η i) k t
+
+/-- At `δ = 0` the arrangement is a grid and `affine_grid_global` settles it. -/
+theorem gridDisplacement_zero {n : ℕ} (hn : 2 ≤ n) : GridDisplacement n 0 := by
+  intro h hh a ha η hη _ _ k
+  have hη0 : ∀ i, η i = 0 := fun i => le_antisymm (by simpa using (hη i).2) (hη i).1
+  have hnR : (0 : ℝ) < n := by exact_mod_cast (by omega : 0 < n)
+  refine ⟨((1 : ℤ) : ℝ) / (n * h), by push_cast; positivity, ?_⟩
+  have := affine_grid_global hn 0 hh.ne' a ha (u := 1) isCoprime_one_left k
+  simpa [hη0] using this
+
+/-- **Reduction.**  Chamber + proximity: displacement at the radius `proximity` delivers
+(`δ = n`) gives the conjecture. -/
+theorem reduction {n : ℕ} (hn : 0 < n) (H : GridDisplacement n n) : LonelyRunnerAtN n := by
+  apply chamber
+  intro w hw hpos k
+  obtain ⟨h, hh, -, a, -, ha, hb⟩ := proximity hn hw one_pos
+  have hw' : w = fun i => h * a i + (w i - h * a i) := by funext i; ring
+  have hη : ∀ i, 0 ≤ w i - h * a i ∧ w i - h * a i ≤ n * h := fun i =>
+    ⟨(hb i).1, (hb i).2.le⟩
+  have hm : StrictMono (fun i => h * a i + (w i - h * a i)) := by
+    intro i j hij; simp only [add_sub_cancel]; exact hw hij
+  have hp : ∀ i, 0 < h * a i + (w i - h * a i) := fun i => by simp only [add_sub_cancel]; exact hpos i
+  have := H h hh a ha (fun i => w i - h * a i) hη hm hp k
+  rwa [← hw'] at this
+
+/-- **Converse.**  The conjecture gives displacement at every radius, so at `δ = n`
+`GridDisplacement` is equivalent to `LonelyRunnerAtN`. -/
+theorem gridDisplacement_of_lr {n : ℕ} (H : LonelyRunnerAtN n) (δ : ℝ) : GridDisplacement n δ := by
+  intro h _ a _ η _ hmono _ k
+  exact H _ hmono.injective k
+
+theorem reduction_iff {n : ℕ} (hn : 0 < n) : GridDisplacement n n ↔ LonelyRunnerAtN n :=
+  ⟨reduction hn, fun H => gridDisplacement_of_lr H n⟩
+
+end LRC.SpecN.ArrangementGrid
