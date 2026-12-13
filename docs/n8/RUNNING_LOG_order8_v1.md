@@ -25836,3 +25836,30 @@ Pushed before this entry:
 - [T exact, search only] Gap cover at `B = 30`, `λ = 1/4`, `W = 3/8` (`gap/cover_lowB_v2_B30_W3o8.out`, 1,993 s) does not close. Unresolved cells (side `≤ 1/64`): far 50,003; near `k = 1`: 7,977; near `k = 2`: 130; near `k = 3` to `5`: 0. The runs at `B = 30` (`W = 5/16`), `24` and `20` are running, slowed by the route C Lean build, with buffered output and a 2-hour cap.
 
 **Consequence:** With several add-ons, the owner's grid picture is [L] (`moved_grid_addons_lon`) under these hypotheses: `n ≥ 4`, `p ≥ 2`, `K ≥ 1`, nested runs `⌈1/ρ_{j+1}⌉ + L_{j+1} ≤ L_j` with `L_j ρ_j ≤ 1 − 2/n`, and the drift budget for `Σ ⌈1/ρ_j⌉` laps. The lonely instant is then a grid instant. Same-scale add-ons can block every grid instant while the subject is lonely elsewhere, so a general several-add-on statement needs non-grid instants. The order-eight target is now one statement in two equivalent forms in Lean. `six_high_bounded` stays at `b ≥ 100` (Lean); `B = 50` closes as a search and `B = 30` with `W = 3/8` does not.
+
+## E1080 (2026-12-14): high-speed insertion and the order `n − 1` to order `n` tail [L] (general order; not an order-eight step under RULES v6 rule 3); six colleague notes of 2026-12-13 checked [T exact]
+
+**Map:** general-order arrangement layer (`Spec/HighSpeedInsertionN.lean`). `existence8_high_speed_tail` uses the order-seven theorem as a proof step, which RULES v6 rule 3 excludes for the order-eight claim. It is recorded as a Lean fact about the order-eight objects and is **not** counted as order-eight progress. The owner's ruling of 2026-09-25 ("lower orders 3–7 are native and may be used") predates RULES v6 (2026-12-05), which outranks it where they differ; whether rule 3 is meant to exclude native lower orders is put to the owner. The notes' order-six and family checks are lower-order study cases. Follows E1079.
+
+Owner, chat 2026-12-14: *"Lets also check what is of use in these documents"*. The six notes are colleague notes of 2026-12-13 in `~/Downloads`: two-way reduction; deleted-blocker windows; high-speed insertion; two-coordinate slab; integration ledger; `d_min` scaling.
+
+- [L] `HighSpeedInsertionN.lean` (nested 8f695a5f):
+  - `insertion` (`n ≥ 3`): positive core readings `≤ A`, all clear at `1/(n−1)` at some `t₀ > 0`, and a reading `b ≥ (n−1)A`. Then all readings are clear at `1/n` at some `t > 0` with `|t − t₀| ≤ 1/(n b)`: `t₀` itself, or the nearer edge of `b`'s band. Each core reading loses at most `A/(n b) ≤ 1/(n(n−1))` of phase, which is the margin `1/(n−1) − 1/n`.
+  - `high_speed_tail` (`n ≥ 3`): `ExistenceAtN (n−1)` gives `Lonely n ds s` for some `s > 0`, for every set `ds` of at most `n − 1` positive readings with a member `b ≥ (n−1)` times every other member.
+  - `existence8_high_speed_tail`: `high_speed_tail` at `n = 8` applied to `LRC.OrderSevenNative.existenceAtN_seven`. Its conclusion: every set of at most seven positive readings whose largest member is at least `7` times every other member is lonely at `1/8`. Under rule 3 this is not a proof step for the order-eight claim (it runs through a theorem for fewer runners).
+  - Axioms (`grid/high_speed_insertion_axioms_v1.out`): each `[propext, Classical.choice, Quot.sound]`; no `sorry`, `native_decide` or `admit` in the file; `lake build LonelyRunner.LRC.Spec.HighSpeedInsertionN`, 8677 jobs, completed.
+  - Scope: existence of a lonely instant only. It does not say where the cascade lands, beyond that the first lonely instant (`first_isolation_of_fixed`) is at or before `t`. It covers no reading set whose largest member is less than `7` times the next.
+- [T exact] `grid/notes_dec13_check_v1.py/.out`:
+  - Two-coordinate slab, (8a)/(8b) (`n = 7` to `14`, `A_n ≤ u ≤ n − 1`, `n − 1 < v < n + 1`, `v > u`, readings `1, …, n − 3, u, v`): 72 one-move and 408 two-move cases. First time and move count match the note's formulas in all 480 cases.
+  - The note's guarded example (`n = 8`, `u = 11/2`, `v = 141/20`): reading `5` has phase `45/44` at `x₂ = 9/44`, at distance `1/44 < 1/8`, as stated. The cascade lands at `x = 5/8` after 12 moves.
+  - Insertion lemma: 1,737 random rational cores (`n = 4` to `9`), with the core instant taken as the cascade's order-`(n−1)` landing; 0 failures.
+  - Ledger overlap (A): the parity readings `h·{1/2, 1, 2, 5/2, 3}` normalise to `{1, 2, 4, 5, 6}`. The first time is `h t = 7/12` (3 moves), equal to the deletion theorem's `7/24` in normalised units.
+  - Ledger overlap, deletion `r = n − 1` (readings `1, …, n − 2, n`): first time `(n+1)/n²` for `n = 4` to `12`.
+- The other notes, against the Lean:
+  - "What `d_min` actually scales": `grid_addon_lon`, `moved_grid_addon_lon` and §13 already take an arbitrary step `h` with no relation to `d_min`, and `Lon` has no gate. The E1077 flexible-step test chose `h` freely. Nothing to change.
+  - "Integration ledger": its fixed-grid criterion for rational add-ons, `Σ_j ⌈2B_j/n⌉/B_j < 1`, is a different hypothesis from the nested runs of §13 (a count of bad laps per period, not separated scales). Not formalised here.
+  - The ledger's "high-speed all-subject theorem" rests on the note's AP-core-plus-one-fast theorem. That is not in the Lean and was not checked here.
+  - The two-way reduction and deleted-blocker notes were recorded in E1079.
+- Background tasks: the gap cover runs and the route C tree build (b ∈ [8, 16]) were stopped by the owner. 1,179 of 2,326 tree modules had built, with no errors. `lake build` resumes from the built modules.
+
+**Consequence:** For every `n ≥ 3`, the full statement `ExistenceAtN (n−1)` implies `Lonely n` on every reading set (at most `n − 1` positive readings) with a member at least `n − 1` times every other member [L]. At order eight the Lean instance runs through order seven, so under RULES v6 rule 3 the order-eight target is unchanged by this entry. Open for the owner: whether rule 3 is meant to exclude the native order-seven theorem.

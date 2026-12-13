@@ -1,0 +1,5 @@
+(1) slab (8a)/(8b), n = 7..14: 72 one-move and 408 two-move cases, 0 mismatches (time and move count)
+    n=8 u=11/2 v=141/20: x2 = 9/44 ; reading 5 phase 45/44 dist 1/44 < 1/8: True ; cascade first x = 5/8 12
+(2) insertion lemma, n = 4..9: 1737 cores, 0 failures
+(3) parity n=6: normalised [Fraction(1, 1), Fraction(2, 1), Fraction(4, 1), Fraction(5, 1), Fraction(6, 1)] ; first x = h t = 7/12 (note: 7/12), moves 3 ; deletion A at r=3: (n+1)/(n(r+1)) = 7/24 normalised
+(4) deletion r = n-1: [(4, True), (5, True), (6, True), (7, True), (8, True), (9, True), (10, True), (11, True), (12, True)]

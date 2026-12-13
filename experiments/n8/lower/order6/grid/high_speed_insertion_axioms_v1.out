@@ -1,0 +1,3 @@
+'LRC.SpecN.HighSpeedInsertion.insertion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.HighSpeedInsertion.high_speed_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.HighSpeedInsertion.existence8_high_speed_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
