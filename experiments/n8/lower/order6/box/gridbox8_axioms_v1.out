@@ -1,0 +1,8 @@
+'LRC.SpecN.GridBox.per_lap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.GridBox.wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.GridBox.wedge8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.GridBox.lonely_of_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.GridBox.clear_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.GridBox8.box8' depends on axioms: [propext, Classical.choice, Quot.sound]
+box8 : ∀ (δ ε : ℝ),
+  0 ≤ δ → δ ≤ 1 → 0 ≤ ε → ε ≤ 1 → 0 < 1 + ε - δ → ∀ (k : Fin 8), LRC.SpecN.LonelyForSubject (bs8 δ ε) k

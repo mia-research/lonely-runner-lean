@@ -1,0 +1,5 @@
+2400 (configuration, pair subject) cases, gap g in (0, 1/4]; no landing up to 4/g + 4: 0
+  landing before the pair window opens (impossible: the pair reading blocks): 0
+  landing inside the first pair window [1/(8g), 7/(8g)]: 2400
+  landing after the first window: 0
+  laps from window opening to landing: max 0.671, median 0.078

@@ -1,0 +1,4 @@
+line0 P: worst first tau 0.659 at (c, y, w, wy) = (-0.25, 2.0, 0.333, 0.917); phase pairs never clear by tau = 4: 0
+line0 Q: worst first tau 0.529 at (c, y, w, wy) = (0.125, 0.75, 0.0, 0.833); phase pairs never clear by tau = 4: 0
+line1 P: worst first tau 0.475 at (c, y, w, wy) = (-0.25, 0.75, 0.917, 0.833); phase pairs never clear by tau = 4: 0
+line1 Q: worst first tau 0.452 at (c, y, w, wy) = (0.0, 1.0, 0.958, 0.833); phase pairs never clear by tau = 4: 0

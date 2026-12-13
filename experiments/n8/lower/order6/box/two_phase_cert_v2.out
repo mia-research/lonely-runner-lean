@@ -1,0 +1,4 @@
+line0 P: K = 2..6, c in [-1/4, 0], y in [1, 9/4]: 2326 boxes certified (max depth 4), uncertified 0
+line0 Q: K = 2..6, c in [0, 1/4], y in [3/4, 2]: 1456 boxes certified (max depth 4), uncertified 0
+line1 P: K = 3..7, c in [-1/4, 0], y in [3/4, 2]: 1096 boxes certified (max depth 4), uncertified 0
+line1 Q: K = 3..7, c in [0, 1/4], y in [1, 9/4]: 1651 boxes certified (max depth 6), uncertified 0
