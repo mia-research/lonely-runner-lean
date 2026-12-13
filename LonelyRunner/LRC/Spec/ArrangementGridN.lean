@@ -275,4 +275,50 @@ theorem lap_normal_form {n : ℕ} (hn0 : 0 < n) {ds : Finset ℝ} {m : ℝ} (hm 
     have e : d * ((k + z) / m) = d / m * (k + z) := by ring
     rw [e]; exact hl d hd
 
+/-! ## 7. Laps: no early separation, and the lap bound
+
+Two runners whose speeds differ by `δ` are less than one slot `1/n` apart until `t = 1/(n δ)`.
+So runner `k` is not lonely before `1/(n · d_min)` (`not_lon_before`, `lon_lap_ge`).  The owner's
+proposal: separation then takes a proportionate number of laps, that is, isolation is located
+within `K_n` laps of the closest runner (`LapBound n K`, owed).  `lapBound_lr`: it gives the
+conjecture; `lapBound_ge`: any such `K` is at least `1/n`. -/
+
+theorem circDist_le_abs' (x : ℝ) : circDist x ≤ |x| := by
+  have := ConstructionN.circDist_le_abs_sub_int x 0
+  simpa using this
+
+/-- **No early isolation.**  If `|v i − v k| · t < 1/n` then runner `k` is not lonely at `t`. -/
+theorem not_lon_before {n : ℕ} {v : Fin n → ℝ} {k i : Fin n} (hik : i ≠ k) {t : ℝ}
+    (ht : 0 ≤ t) (hlt : |v i - v k| * t < (n : ℝ)⁻¹) : ¬ Lon n v k t := by
+  intro hl
+  have h1 := hl i hik
+  have e : v i * t - v k * t = (v i - v k) * t := by ring
+  rw [e] at h1
+  have h2 := circDist_le_abs' ((v i - v k) * t)
+  rw [abs_mul, abs_of_nonneg ht] at h2
+  linarith
+
+/-- At a lonely instant every reading has run at least `1/n` of a lap. -/
+theorem lon_lap_ge {n : ℕ} {v : Fin n → ℝ} {k : Fin n} {t : ℝ} (ht : 0 ≤ t) (hl : Lon n v k t)
+    (i : Fin n) (hik : i ≠ k) : (n : ℝ)⁻¹ ≤ |v i - v k| * t :=
+  not_lt.mp fun h => not_lon_before hik ht h hl
+
+/-- **Owed: the lap bound.**  Every runner is lonely within `K` laps of its closest runner:
+some `t > 0` with `Lon`, and some other runner `i` with `|v i − v k| · t ≤ K` (the closest runner
+then also satisfies it). -/
+def LapBound (n : ℕ) (K : ℝ) : Prop :=
+  ∀ v : Fin n → ℝ, Function.Injective v → ∀ k : Fin n,
+    ∃ t, 0 < t ∧ Lon n v k t ∧ ∃ i, i ≠ k ∧ |v i - v k| * t ≤ K
+
+theorem lapBound_lr {n : ℕ} {K : ℝ} (H : LapBound n K) : LonelyRunnerAtN n := by
+  intro v hv k
+  obtain ⟨t, ht, hl, -⟩ := H v hv k
+  exact ⟨t, ht, hl⟩
+
+theorem lapBound_ge {n : ℕ} (hn : 2 ≤ n) {K : ℝ} (H : LapBound n K) : (n : ℝ)⁻¹ ≤ K := by
+  have hv : Function.Injective (fun i : Fin n => ((i : ℕ) : ℝ)) := fun i j h =>
+    Fin.ext (by simp only at h; exact_mod_cast h)
+  obtain ⟨t, ht, hl, i, hik, hK⟩ := H _ hv ⟨0, by omega⟩
+  exact le_trans (lon_lap_ge ht.le hl i hik) hK
+
 end LRC.SpecN.ArrangementGrid
