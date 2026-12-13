@@ -725,4 +725,159 @@ theorem moved_grid_addon_lon {n p : ℕ} (hn : 4 ≤ n) (hp : 2 ≤ p) {h : ℝ}
         _ ≤ _ := by gcongr
     linarith
 
+/-! ## §13  Several add-ons at separated scales (E1079)
+
+Owner (chat 2026-12-14): several add-ons.  With `n − 2` add-ons the grid is one runner and the
+statement is the conjecture itself, and two add-ons at the same scale can block every grid
+instant (readings `1/2` and `7/2` over a step-`1` grid alternate in the band).  What holds is a
+nested form.  An add-on with step `ρ` per grid lap is clear on a RUN of `L` consecutive laps
+whenever `L ρ ≤ 1 − 2/n`, entered within `⌈1/ρ⌉` laps of any start (`step_run`).  If each add-on's
+run is long enough to hold the next add-on's wait and run, `⌈1/ρ_{j+1}⌉ + L_{j+1} ≤ L_j`, all
+add-ons are clear together within `Σ ⌈1/ρ_j⌉` laps (`nested_runs`).  With a moved grid of order
+`p` and drift budget for that many laps, the subject is lonely (`moved_grid_addons_lon`). -/
+
+/-- **Run lemma.**  A phase stepping up by `ρ > 0` is clear on `L` consecutive steps
+(`L ρ ≤ 1 − 2/n`), entered within `⌈1/ρ⌉` steps of any start `m0`. -/
+theorem run_clear {n : ℕ} (hn : 0 < n) (c ρ : ℝ) (hρ : 0 < ρ) (L : ℕ)
+    (hL : (L : ℝ) * ρ ≤ 1 - 2 / n) (m0 : ℕ) :
+    ∃ e : ℕ, m0 ≤ e ∧ e ≤ m0 + ⌈1 / ρ⌉₊ ∧
+      ∀ i : ℕ, i < L → (n : ℝ)⁻¹ ≤ circDist (c + ρ * ((e : ℝ) + i)) := by
+  have hn0 : (0 : ℝ) < n := by exact_mod_cast hn
+  have h2n : (2 : ℝ) / n = 2 * (n : ℝ)⁻¹ := by rw [div_eq_mul_inv]
+  set x := c + ρ * m0 with hx
+  set N : ℤ := ⌈x - (n : ℝ)⁻¹⌉ with hN
+  set g : ℝ := N + (n : ℝ)⁻¹ - x with hg
+  have hg0 : 0 ≤ g := by have := Int.le_ceil (x - (n : ℝ)⁻¹); rw [hg]; linarith
+  have hg1 : g < 1 := by have := Int.ceil_lt_add_one (x - (n : ℝ)⁻¹); rw [hg]; linarith
+  have hq0 : 0 ≤ g / ρ := div_nonneg hg0 hρ.le
+  set k := ⌈g / ρ⌉₊ with hk
+  have hk1 : g ≤ ρ * (k : ℝ) := by
+    have := Nat.le_ceil (g / ρ)
+    calc g = ρ * (g / ρ) := by field_simp
+      _ ≤ ρ * (k : ℝ) := by gcongr
+  have hk2 : ρ * (k : ℝ) < g + ρ := by
+    have := Nat.ceil_lt_add_one hq0
+    calc ρ * (k : ℝ) < ρ * (g / ρ + 1) := by gcongr
+      _ = g + ρ := by field_simp
+  have hkb : k ≤ ⌈1 / ρ⌉₊ := Nat.ceil_mono (by gcongr)
+  refine ⟨m0 + k, by omega, by omega, ?_⟩
+  intro i hi
+  have hiL : (i : ℝ) + 1 ≤ L := by exact_mod_cast hi
+  have hρi : ρ * ((i : ℝ) + 1) ≤ 1 - 2 / n := by nlinarith
+  apply clear_of_mem hn N
+  · push_cast; nlinarith
+  · push_cast; rw [h2n] at hρi; nlinarith
+
+/-- The run lemma for a reading `r` per lap (either direction of `r` mod 1). -/
+theorem step_run {n : ℕ} (hn : 0 < n) (c r : ℝ) (hr : 0 < circDist r) (L : ℕ)
+    (hL : (L : ℝ) * circDist r ≤ 1 - 2 / n) (m0 : ℕ) :
+    ∃ e : ℕ, m0 ≤ e ∧ e ≤ m0 + ⌈1 / circDist r⌉₊ ∧
+      ∀ i : ℕ, i < L → (n : ℝ)⁻¹ ≤ circDist (r * ((e : ℝ) + i) + c) := by
+  have hre : r = (⌊r⌋ : ℝ) + Int.fract r := by rw [Int.floor_add_fract]
+  rcases le_total (Int.fract r) (1 - Int.fract r) with hle | hle
+  · have hρ : circDist r = Int.fract r := by unfold circDist; rw [min_eq_left hle]
+    obtain ⟨e, h1, h2, hcl⟩ := run_clear hn c (circDist r) hr L hL m0
+    refine ⟨e, h1, h2, fun i hi => ?_⟩
+    have : r * ((e : ℝ) + i) + c =
+        (c + circDist r * ((e : ℝ) + i)) + ((⌊r⌋ * (e + i : ℕ) : ℤ) : ℝ) := by
+      rw [hρ]; push_cast; nth_rewrite 1 [hre]; ring
+    rw [this, circDist_add_int_ag]; exact hcl i hi
+  · have hρ : circDist r = 1 - Int.fract r := by unfold circDist; rw [min_eq_right hle]
+    obtain ⟨e, h1, h2, hcl⟩ := run_clear hn (-c) (circDist r) hr L hL m0
+    refine ⟨e, h1, h2, fun i hi => ?_⟩
+    have : r * ((e : ℝ) + i) + c =
+        -(-c + circDist r * ((e : ℝ) + i)) + (((⌊r⌋ + 1) * (e + i : ℕ) : ℤ) : ℝ) := by
+      rw [hρ]; push_cast; nth_rewrite 1 [hre]; ring
+    rw [this, circDist_add_int_ag, circDist_neg_ag]; exact hcl i hi
+
+/-- **Nested runs.**  Add-ons `0, …, K − 1` with steps `r j` (`circDist (r j) > 0`) and run
+lengths `L j ≥ 1`, `L j · circDist (r j) ≤ 1 − 2/n`, nested: `⌈1/ρ_{j+1}⌉ + L (j+1) ≤ L j`.
+Then for each `j < K` there is a run of `L j` laps, starting within `Σ_{i ≤ j} ⌈1/ρ_i⌉`, on
+which add-ons `0, …, j` are all clear. -/
+theorem nested_runs {n : ℕ} (hn : 0 < n) (K : ℕ) (r c : ℕ → ℝ) (L : ℕ → ℕ)
+    (hr : ∀ j, j < K → 0 < circDist (r j))
+    (hL : ∀ j, j < K → (L j : ℝ) * circDist (r j) ≤ 1 - 2 / n)
+    (hnest : ∀ j, j + 1 < K → ⌈1 / circDist (r (j + 1))⌉₊ + L (j + 1) ≤ L j) :
+    ∀ j, j < K → ∃ e : ℕ, e ≤ ∑ i ∈ Finset.range (j + 1), ⌈1 / circDist (r i)⌉₊ ∧
+      ∀ i : ℕ, i < L j → ∀ a, a ≤ j → (n : ℝ)⁻¹ ≤ circDist (r a * ((e : ℝ) + i) + c a) := by
+  intro j
+  induction j with
+  | zero =>
+    intro h0
+    obtain ⟨e, -, h2, hcl⟩ := step_run hn (c 0) (r 0) (hr 0 h0) (L 0) (hL 0 h0) 0
+    refine ⟨e, by simpa using h2, fun i hi a ha => ?_⟩
+    have : a = 0 := by omega
+    subst this; exact hcl i hi
+  | succ j ih =>
+    intro hj
+    obtain ⟨e0, he0, hcl0⟩ := ih (by omega)
+    obtain ⟨e, h1, h2, hcl⟩ :=
+      step_run hn (c (j + 1)) (r (j + 1)) (hr _ hj) (L (j + 1)) (hL _ hj) e0
+    have hn' := hnest j hj
+    refine ⟨e, ?_, fun i hi a ha => ?_⟩
+    · rw [Finset.sum_range_succ]; omega
+    · rcases Nat.lt_or_ge a (j + 1) with hlt | hge
+      · have hidx : e - e0 + i < L j := by omega
+        have := hcl0 (e - e0 + i) hidx a (by omega)
+        have hcast : ((e0 : ℝ) + ((e - e0 + i : ℕ) : ℝ)) = (e : ℝ) + i := by
+          have : e0 + (e - e0 + i) = e + i := by omega
+          exact_mod_cast this
+        rwa [hcast] at this
+      · have : a = j + 1 := by omega
+        subst this; exact hcl i hi
+
+/-- **A moved grid plus several add-ons at separated scales.**  Runners other than the subject
+`k` and the add-ons `idx j` (`j < K`, `K ≥ 1`) read `h q_i + δ_i`, `q_i` nonzero mod `p`,
+`|δ_i| ≤ D`; add-on `j` reads `r j · h` with nested runs as in `nested_runs`.  If the drift
+budget holds for `Mtot = Σ ⌈1/ρ_j⌉` laps, the subject is lonely at `(p m + 1)/(p h)` for some
+`m ≤ Mtot`.  `D = 0`, `p = n` is the exact grid. -/
+theorem moved_grid_addons_lon {n p : ℕ} (hn : 4 ≤ n) (hp : 2 ≤ p) {h : ℝ} (hh : 0 < h)
+    (v : Fin n → ℝ) (k : Fin n) (K : ℕ) (hK : 0 < K) (idx : ℕ → Fin n)
+    (q : Fin n → ℤ) (δ : Fin n → ℝ)
+    (hv : ∀ i, i ≠ k → (∀ j, j < K → i ≠ idx j) → v i - v k = h * q i + δ i)
+    (hq : ∀ i, i ≠ k → (∀ j, j < K → i ≠ idx j) → ¬ (p : ℤ) ∣ q i)
+    (r : ℕ → ℝ) (hadd : ∀ j, j < K → v (idx j) - v k = r j * h)
+    (L : ℕ → ℕ) (hr : ∀ j, j < K → 0 < circDist (r j))
+    (hL : ∀ j, j < K → (L j : ℝ) * circDist (r j) ≤ 1 - 2 / n)
+    (hL1 : ∀ j, j < K → 1 ≤ L j)
+    (hnest : ∀ j, j + 1 < K → ⌈1 / circDist (r (j + 1))⌉₊ + L (j + 1) ≤ L j)
+    {D : ℝ} (hD0 : 0 ≤ D) (hD : ∀ i, i ≠ k → (∀ j, j < K → i ≠ idx j) → |δ i| ≤ D)
+    (hbudget : D * ((p * (∑ i ∈ Finset.range K, ⌈1 / circDist (r i)⌉₊ : ℕ) + 1) / (p * h)) ≤
+      (p : ℝ)⁻¹ - (n : ℝ)⁻¹) :
+    ∃ m : ℕ, m ≤ ∑ i ∈ Finset.range K, ⌈1 / circDist (r i)⌉₊ ∧
+      Lon n v k ((p * m + 1) / (p * h)) := by
+  have hp0 : (0 : ℝ) < p := by exact_mod_cast (show 0 < p by omega)
+  obtain ⟨m, hm, hcl⟩ := nested_runs (show 0 < n by omega) K r (fun j => r j / p) L hr hL hnest
+    (K - 1) (by omega)
+  have hKs : K - 1 + 1 = K := by omega
+  rw [hKs] at hm
+  refine ⟨m, hm, ?_⟩
+  set Mt := ∑ i ∈ Finset.range K, ⌈1 / circDist (r i)⌉₊
+  have ht0 : 0 ≤ ((p : ℝ) * m + 1) / (p * h) := by positivity
+  have htM : ((p : ℝ) * m + 1) / (p * h) ≤ ((p : ℝ) * (Mt : ℕ) + 1) / (p * h) := by
+    have : (m : ℝ) ≤ (Mt : ℝ) := by exact_mod_cast hm
+    gcongr
+  intro i hik
+  have hsub : ∀ x y t : ℝ, x * t - y * t = (x - y) * t := fun x y t => by ring
+  rw [hsub]
+  by_cases hia : ∃ j, j < K ∧ i = idx j
+  · obtain ⟨j, hj, rfl⟩ := hia
+    rw [hadd j hj, show r j * h * (((p : ℝ) * m + 1) / (p * h)) =
+        r j * ((m : ℝ) + (0 : ℕ)) + r j / p by push_cast; field_simp; ring]
+    exact hcl 0 (by have := hL1 (K - 1) (by omega); omega) j (by omega)
+  · simp only [not_exists, not_and] at hia
+    have hne : ∀ j, j < K → i ≠ idx j := fun j hj => hia j hj
+    rw [hv i hik hne]
+    set t := ((p : ℝ) * m + 1) / (p * h) with htdef
+    have hphase : (h * q i + δ i) * t = ((q i : ℝ) / p + δ i * t) + ((q i * m : ℤ) : ℝ) := by
+      rw [htdef]; push_cast; field_simp; ring
+    rw [hphase, circDist_add_int_ag]
+    have hgrid : (p : ℝ)⁻¹ ≤ circDist ((q i : ℝ) / p) := clear_of_int_not_dvd hp _ (hq i hik hne)
+    have hmove := circDist_sub_abs_le ((q i : ℝ) / p) (δ i * t)
+    have hdt : |δ i * t| ≤ D * (((p : ℝ) * (Mt : ℕ) + 1) / (p * h)) := by
+      rw [abs_mul, abs_of_nonneg ht0]
+      calc |δ i| * t ≤ D * t := by gcongr; exact hD i hik hne
+        _ ≤ _ := by gcongr
+    linarith
+
 end LRC.SpecN.ArrangementGrid
