@@ -447,4 +447,76 @@ theorem doubling_lon {n : ℕ} (hn : 4 ≤ n) {v : Fin n → ℝ} {k : Fin n} {t
   rw [inv_eq_one_div]
   exact div_le_div_of_nonneg_right (by norm_num) hn0.le
 
+/-! ## §10  The endpoint reduction is an equivalence (E1075)
+
+Owner's arrangement reduction, as stated in the colleague note of 2026-12-13
+("The endpoint cone"): for one subject, divide its distances by the nearest, drop repeated
+values, pad to `n − 1` distinct values; every such tuple is realised by an arrangement with the
+subject at an end.  So the reading-set form `ExistenceAtN n` and the conjecture
+`LonelyRunnerAtN n` are equivalent.  `lonelyRunnerAtN_of_existence` (`DoorsN`) is one direction;
+`existenceAtN_of_lr` is the other: a reading set `ds` with `card ≤ n − 1` is padded with the
+values `M + 1 + j` (`M` the sum of `ds`), realised as the speeds `1` (the subject) and `1 + a`
+for each padded value `a`, all positive, and the subject's lonely instant clears every member of
+`ds`.  The padding removes the "excess of the difference-set form over the conjecture" described
+in `DoorsN`: a reading set smaller than an arrangement's own is still the reading set of a
+subset of a larger one. -/
+
+theorem existenceAtN_of_lr {n : ℕ} (h : LonelyRunnerAtN (n + 1)) : ExistenceAtN (n + 1) := by
+  classical
+  intro ds hpos hcard
+  have hcard' : ds.card ≤ n := by simpa using hcard
+  set M : ℝ := ∑ d ∈ ds, d with hMdef
+  have hM : ∀ d ∈ ds, d ≤ M := fun d hd =>
+    Finset.single_le_sum (fun x hx => (hpos x hx).le) hd
+  have hM0 : 0 ≤ M := Finset.sum_nonneg (fun x hx => (hpos x hx).le)
+  set P : Finset ℝ := (Finset.range (n - ds.card)).image (fun j : ℕ => M + 1 + j) with hPdef
+  have hPcard : P.card = n - ds.card := by
+    rw [hPdef, Finset.card_image_of_injective _ (fun a b hab => by simpa using hab),
+      Finset.card_range]
+  have hdisj : Disjoint ds P := by
+    rw [Finset.disjoint_left]
+    intro d hd hdP
+    obtain ⟨j, -, rfl⟩ := Finset.mem_image.mp hdP
+    have h1 := hM _ hd
+    have h2 : (0 : ℝ) ≤ j := Nat.cast_nonneg j
+    linarith
+  set T := ds ∪ P with hTdef
+  have hT : T.card = n := by
+    rw [hTdef, Finset.card_union_of_disjoint hdisj, hPcard]; omega
+  have hTpos : ∀ x ∈ T, 0 < x := by
+    intro x hx
+    rcases Finset.mem_union.mp hx with h1 | h1
+    · exact hpos x h1
+    · obtain ⟨j, -, rfl⟩ := Finset.mem_image.mp h1
+      have : (0 : ℝ) ≤ j := Nat.cast_nonneg j
+      linarith
+  set e := T.orderEmbOfFin hT with hedef
+  have he_mem : ∀ i, e i ∈ T := fun i => T.orderEmbOfFin_mem hT i
+  let v : Fin (n + 1) → ℝ := Fin.cons 1 (fun i => 1 + e i)
+  have hv : Function.Injective v := by
+    refine Fin.cons_injective_iff.mpr ⟨?_, ?_⟩
+    · rintro ⟨i, hi⟩
+      have := hTpos _ (he_mem i)
+      simp only at hi
+      linarith
+    · intro a b hab
+      exact e.injective (by simpa using hab)
+  obtain ⟨t, ht, hl⟩ := h v hv 0
+  refine ⟨t, ht, fun d hd => ?_⟩
+  have hdT : d ∈ (T : Set ℝ) := Finset.mem_coe.mpr (Finset.mem_union_left _ hd)
+  rw [← Finset.range_orderEmbOfFin T hT] at hdT
+  obtain ⟨i, hi⟩ := hdT
+  have h1 := hl i.succ (Fin.succ_ne_zero i)
+  have h2 : v i.succ * t - v 0 * t = d * t := by
+    simp only [v, Fin.cons_succ, Fin.cons_zero]
+    rw [← hi]; ring
+  rw [h2] at h1
+  exact h1
+
+/-- **The reading-set form is the conjecture** (`n ≥ 2`). -/
+theorem existenceAtN_iff_lr {n : ℕ} (hn : 2 ≤ n) : ExistenceAtN n ↔ LonelyRunnerAtN n := by
+  haveI : Fact (2 ≤ n) := ⟨hn⟩
+  obtain ⟨m, rfl⟩ : ∃ m, n = m + 1 := ⟨n - 1, by omega⟩
+  exact ⟨lonelyRunnerAtN_of_existence, existenceAtN_of_lr⟩
+
 end LRC.SpecN.ArrangementGrid
