@@ -519,4 +519,153 @@ theorem existenceAtN_iff_lr {n : ℕ} (hn : 2 ≤ n) : ExistenceAtN n ↔ Lonely
   obtain ⟨m, rfl⟩ : ∃ m, n = m + 1 := ⟨n - 1, by omega⟩
   exact ⟨lonelyRunnerAtN_of_existence, existenceAtN_of_lr⟩
 
+/-! ## §11  Exact grid plus one add-on: the add-on's wait (E1077)
+
+The owner's example (chat 2026-12-14): `1, 1.1, 3, 4, 5, 6`, subject `1`.  Every runner but one
+(the add-on `j`) sits on the grid `A + h·a`, with no grid runner in the subject's slot mod `n`.
+At `t = (n m + 1)/(n h)` every grid runner is clear (its phase is `(a i − a k)/n` plus an
+integer).  The add-on's reading is `r h`; its phase is `r m + r/n`, which steps by
+`ρ = circDist r` per grid lap.  The subject's band has length `2/n` and the clear arc `1 − 2/n`;
+if `ρ ≥ 2/n` two consecutive phases cannot both lie in the band, and if `ρ < 2/n` the phase
+cannot step over the clear arc, so it leaves the band within `⌈2/(n ρ)⌉` laps.  At order six
+the bound is `max 1 ⌈1/(3ρ)⌉` (`grid/grid_addon_wait_v1.py`, 33,055 exact cases).  `ρ = 0`
+(the add-on on the grid) is `grid_addon_on_grid`. -/
+
+theorem circDist_add_int_ag (x : ℝ) (z : ℤ) : circDist (x + z) = circDist x := by
+  unfold circDist; rw [Int.fract_add_intCast]
+
+theorem circDist_neg_ag (x : ℝ) : circDist (-x) = circDist x := by
+  unfold circDist
+  by_cases hx : Int.fract x = 0
+  · rw [Int.fract_neg_eq_zero.mpr hx, hx]
+  · rw [Int.fract_neg hx]; rw [min_comm]; ring_nf
+
+/-- A value `x − z ∈ [1/n, 1 − 1/n]` (`z` an integer) is clear. -/
+theorem clear_of_mem {n : ℕ} (hn : 0 < n) {x : ℝ} (z : ℤ) (h1 : (n : ℝ)⁻¹ ≤ x - z)
+    (h2 : x - z ≤ 1 - (n : ℝ)⁻¹) : (n : ℝ)⁻¹ ≤ circDist x := by
+  have hpos : (0 : ℝ) < (n : ℝ)⁻¹ := by positivity
+  have he : circDist x = circDist (x - z) := by
+    rw [show x - z = x + ((-z : ℤ) : ℝ) by push_cast; ring, circDist_add_int_ag]
+  rw [he]
+  unfold circDist
+  have hf : Int.fract (x - z) = x - z := by
+    rw [Int.fract_eq_iff]; exact ⟨by linarith, by linarith, 0, by simp⟩
+  rw [hf]
+  exact le_min h1 (by linarith)
+
+/-- **Orbit lemma.**  A phase stepping by `ρ ∈ (0, 1/2]` leaves the band `(−1/n, 1/n)`
+within `max 1 ⌈2/(n ρ)⌉` steps (`n ≥ 4`). -/
+theorem orbit_clear {n : ℕ} (hn : 4 ≤ n) (c ρ : ℝ) (hρ : 0 < ρ) (hρ2 : ρ ≤ 1 / 2) :
+    ∃ m : ℕ, m ≤ max 1 ⌈2 / (n * ρ)⌉₊ ∧ (n : ℝ)⁻¹ ≤ circDist (c + ρ * m) := by
+  have hn4 : (4 : ℝ) ≤ n := by exact_mod_cast hn
+  have hn0 : (0 : ℝ) < n := by linarith
+  have hnN : 0 < n := by omega
+  have hinv : (n : ℝ)⁻¹ ≤ 1 / 4 := by
+    rw [inv_eq_one_div]; exact div_le_div_of_nonneg_left (by norm_num) (by norm_num) hn4
+  have hinv0 : 0 < (n : ℝ)⁻¹ := by positivity
+  have h2n : 2 / ((n : ℝ) * ρ) = 2 * (n : ℝ)⁻¹ / ρ := by field_simp
+  set f := Int.fract c with hf
+  have hf0 := Int.fract_nonneg c
+  have hf1 := Int.fract_lt_one c
+  have hce : c = (⌊c⌋ : ℝ) + f := by rw [hf, Int.floor_add_fract]
+  -- a ceiling step: `m = ⌈g/ρ⌉₊` reaches `g` and overshoots by less than `ρ`
+  have hceil : ∀ g : ℝ, 0 ≤ g → g ≤ 2 * (n : ℝ)⁻¹ →
+      g ≤ ρ * (⌈g / ρ⌉₊ : ℝ) ∧ ρ * (⌈g / ρ⌉₊ : ℝ) < g + ρ ∧
+      ⌈g / ρ⌉₊ ≤ max 1 ⌈2 / (n * ρ)⌉₊ := by
+    intro g hg0 hg2
+    have hq0 : 0 ≤ g / ρ := div_nonneg hg0 hρ.le
+    refine ⟨?_, ?_, ?_⟩
+    · have := Nat.le_ceil (g / ρ)
+      calc g = ρ * (g / ρ) := by field_simp
+        _ ≤ ρ * (⌈g / ρ⌉₊ : ℝ) := by gcongr
+    · have := Nat.ceil_lt_add_one hq0
+      calc ρ * (⌈g / ρ⌉₊ : ℝ) < ρ * (g / ρ + 1) := by gcongr
+        _ = g + ρ := by field_simp
+    · refine le_max_of_le_right (Nat.ceil_mono ?_)
+      rw [h2n]; gcongr
+  rcases lt_or_ge f (n : ℝ)⁻¹ with hlow | hlow
+  · -- `f` in the lower half of the band
+    rcases le_or_gt (2 * (n : ℝ)⁻¹) ρ with hbig | hsmall
+    · refine ⟨1, le_max_left _ _, ?_⟩
+      apply clear_of_mem hnN ⌊c⌋ <;> push_cast <;> linarith
+    · obtain ⟨h1, h2, hb⟩ := hceil ((n : ℝ)⁻¹ - f) (by linarith) (by linarith)
+      refine ⟨_, hb, ?_⟩
+      apply clear_of_mem hnN ⌊c⌋ <;> linarith
+  · rcases le_or_gt f (1 - (n : ℝ)⁻¹) with hmid | hhigh
+    · refine ⟨0, Nat.zero_le _, ?_⟩
+      apply clear_of_mem hnN ⌊c⌋ <;> push_cast <;> linarith
+    · -- `f` in the upper half of the band
+      rcases le_or_gt (2 * (n : ℝ)⁻¹) ρ with hbig | hsmall
+      · refine ⟨1, le_max_left _ _, ?_⟩
+        apply clear_of_mem hnN (⌊c⌋ + 1) <;> push_cast <;> linarith
+      · obtain ⟨h1, h2, hb⟩ := hceil (1 + (n : ℝ)⁻¹ - f) (by linarith) (by linarith)
+        refine ⟨_, hb, ?_⟩
+        apply clear_of_mem hnN (⌊c⌋ + 1) <;> push_cast <;> linarith
+
+/-- The add-on's phase `r m + c` steps by `circDist r` per lap, in one direction or the other. -/
+theorem step_clear {n : ℕ} (hn : 4 ≤ n) (c r : ℝ) (hr : 0 < circDist r) :
+    ∃ m : ℕ, m ≤ max 1 ⌈2 / (n * circDist r)⌉₊ ∧ (n : ℝ)⁻¹ ≤ circDist (r * m + c) := by
+  have hf0 := Int.fract_nonneg r
+  have hf1 := Int.fract_lt_one r
+  have hre : r = (⌊r⌋ : ℝ) + Int.fract r := by rw [Int.floor_add_fract]
+  have hhalf : circDist r ≤ 1 / 2 := by
+    unfold circDist
+    rcases le_total (Int.fract r) (1 - Int.fract r) with h | h
+    · rw [min_eq_left h]; linarith
+    · rw [min_eq_right h]; linarith
+  rcases le_total (Int.fract r) (1 - Int.fract r) with hle | hle
+  · have hρ : circDist r = Int.fract r := by unfold circDist; rw [min_eq_left hle]
+    obtain ⟨m, hm, hcl⟩ := orbit_clear hn c (circDist r) hr hhalf
+    refine ⟨m, hm, ?_⟩
+    have : r * m + c = (c + circDist r * m) + ((⌊r⌋ * m : ℤ) : ℝ) := by
+      rw [hρ]; push_cast; nth_rewrite 1 [hre]; ring
+    rw [this, circDist_add_int_ag]; exact hcl
+  · have hρ : circDist r = 1 - Int.fract r := by unfold circDist; rw [min_eq_right hle]
+    obtain ⟨m, hm, hcl⟩ := orbit_clear hn (-c) (circDist r) hr hhalf
+    refine ⟨m, hm, ?_⟩
+    have : r * m + c = -(-c + circDist r * m) + (((⌊r⌋ + 1) * m : ℤ) : ℝ) := by
+      rw [hρ]; push_cast; nth_rewrite 1 [hre]; ring
+    rw [this, circDist_add_int_ag, circDist_neg_ag]; exact hcl
+
+/-- **Exact grid plus one add-on.**  Every runner but `j` on the grid `A + h·a`, none in the
+subject's slot mod `n`; the add-on's reading `r h` off the grid (`circDist r > 0`).  Then the
+subject is lonely at `(n m + 1)/(n h)` for some `m ≤ max 1 ⌈2/(n · circDist r)⌉`. -/
+theorem grid_addon_lon {n : ℕ} (hn : 4 ≤ n) (A : ℝ) {h : ℝ} (hh : h ≠ 0) (a : Fin n → ℤ)
+    {k j : Fin n} (hjk : j ≠ k) (v : Fin n → ℝ) (hv : ∀ i, i ≠ j → v i = A + h * a i)
+    (hocc : ∀ i, i ≠ k → i ≠ j → ¬ (n : ℤ) ∣ a i - a k) {r : ℝ} (hr : v j - v k = r * h)
+    (hρ : 0 < circDist r) :
+    ∃ m : ℕ, m ≤ max 1 ⌈2 / (n * circDist r)⌉₊ ∧ Lon n v k ((n * m + 1) / (n * h)) := by
+  have hn0 : (n : ℝ) ≠ 0 := by exact_mod_cast (show n ≠ 0 by omega)
+  obtain ⟨m, hm, hcl⟩ := step_clear hn (r / n) r hρ
+  refine ⟨m, hm, ?_⟩
+  intro i hik
+  by_cases hij : i = j
+  · subst hij
+    have : v i * ((n * m + 1) / (n * h)) - v k * ((n * m + 1) / (n * h)) = r * m + r / n := by
+      rw [← sub_mul, hr]; field_simp
+    rw [this]; exact hcl
+  · have hvi := hv i hij
+    have hvk := hv k (Ne.symm hjk)
+    have : v i * ((n * m + 1) / (n * h)) - v k * ((n * m + 1) / (n * h)) =
+        (((a i - a k : ℤ) : ℝ) / n) + (((a i - a k) * m : ℤ) : ℝ) := by
+      rw [hvi, hvk]; push_cast; field_simp; ring
+    rw [this, circDist_add_int_ag]
+    exact clear_of_int_not_dvd (by omega) _ (hocc i hik hij)
+
+/-- The add-on on the grid (`r` an integer not divisible by `n`): lonely at `1/(n h)`. -/
+theorem grid_addon_on_grid {n : ℕ} (hn : 2 ≤ n) (A : ℝ) {h : ℝ} (hh : h ≠ 0) (a : Fin n → ℤ)
+    {k j : Fin n} (hjk : j ≠ k) (v : Fin n → ℝ) (hv : ∀ i, i ≠ j → v i = A + h * a i)
+    (hocc : ∀ i, i ≠ k → i ≠ j → ¬ (n : ℤ) ∣ a i - a k) {z : ℤ} (hr : v j - v k = z * h)
+    (hz : ¬ (n : ℤ) ∣ z) : Lon n v k (1 / (n * h)) := by
+  have hn0 : (n : ℝ) ≠ 0 := by exact_mod_cast (show n ≠ 0 by omega)
+  intro i hik
+  by_cases hij : i = j
+  · subst hij
+    rw [← sub_mul, hr, show (z : ℝ) * h * (1 / (n * h)) = (z : ℝ) / n by field_simp]
+    exact clear_of_int_not_dvd hn z hz
+  · rw [hv i hij, hv k (Ne.symm hjk),
+      show (A + h * a i) * (1 / (n * h)) - (A + h * a k) * (1 / (n * h)) =
+        ((a i - a k : ℤ) : ℝ) / n by push_cast; field_simp; ring]
+    exact clear_of_int_not_dvd hn _ (hocc i hik hij)
+
 end LRC.SpecN.ArrangementGrid
