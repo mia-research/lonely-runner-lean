@@ -1,0 +1,5 @@
+landing before every lift place, by where the landing lies (deletion with the least lift place):
+  other piece, first period: 1417
+  same-piece (q blocks t0, not the whole piece): 975
+  e.g. other piece, first period: S = (1, 2, 4, 6, 8), deleted q = 1, g = 2, t0 = 1/12, landing 7/36, least lift place 7/12
+  e.g. same-piece (q blocks t0, not the whole piece): S = (2, 3, 6, 9, 18), deleted q = 2, g = 3, t0 = 7/108, landing 1/12, least lift place 43/108

@@ -1,0 +1,2 @@
+'LRC.SpecN.PeriodicEscape.periodic_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.ArrangementGrid.step_clear' depends on axioms: [propext, Classical.choice, Quot.sound]

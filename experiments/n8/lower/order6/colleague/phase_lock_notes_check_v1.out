@@ -1,0 +1,26 @@
+A. core (1,18,34,39,55), n = 6
+   anchors safe: [True, True, True, True]
+   corridor [61/330, 13/66] is one safe piece: True  length 2/165
+   safe set of the core in [0,1]: [('61/330', '13/66'), ('43/204', '23/108'), ('49/204', '83/330'), ('31/108', '19/66'), ('61/204', '71/234'), ('103/330', '65/204'), ('11/30', '77/204'), ('133/330', '95/234'), ('139/330', '101/234'), ('157/330', '113/234'), ('121/234', '173/330'), ('133/234', '191/330'), ('139/234', '197/330'), ('127/204', '19/30'), ('139/204', '227/330'), ('163/234', '143/204'), ('47/66', '77/108'), ('247/330', '155/204'), ('85/108', '161/204'), ('53/66', '269/330')]
+   least over b of the largest anchor-pair separation: 4/11 >= 4/11: True
+   core plus b lonely for every integer b in 2..60 (direct): True
+B. AP (1,2,3,4,5), n = 6
+   delete 5: core safe pieces [('1/6', '5/24'), ('7/18', '5/12'), ('7/12', '11/18'), ('19/24', '5/6')]
+     right exits ['5/24', '5/12', '11/18', '5/6'], max 5-phase separation 1/8; with left edges 1/3
+   delete 1: core safe pieces [('1/12', '1/6'), ('5/6', '11/12')]
+     right exits ['1/6', '11/12'], max 1-phase separation 1/4; with left edges 1/3
+C. excess family (1..n-1, n+delta)
+   130 cases (n = 4..8, delta = 1/K and three others): formula differs in 0
+D. place test, order six, integer 5-sets from [1, 24] with an imprimitive deletion core
+   kernel (every deletion core primitive) 34724
+   landing earlier than every lift place 2392
+   landing = least lift place 4540
+     e.g. (1, 2, 4, 6, 8) landing 7/36 least lift place 7/12
+     e.g. (1, 2, 4, 6, 10) landing 13/36 least lift place 7/12
+     e.g. (1, 2, 4, 6, 12) landing 7/36 least lift place 43/72
+     e.g. (1, 2, 4, 6, 14) landing 7/36 least lift place 7/12
+     e.g. (1, 2, 4, 6, 16) landing 19/96 least lift place 7/12
+     e.g. (1, 2, 4, 6, 18) landing 7/36 least lift place 7/12
+real 17.62
+user 17.47
+sys 0.05

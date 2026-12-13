@@ -25962,3 +25962,43 @@ Owner, chat 2026-12-14: *"Prove union bound in Lean"*.
   - It does not settle sets with four or more decided speeds at every level; that is the cover problem of E1083, open.
 
 **Consequence:** Order eight is proved [L] on every set of at most seven positive integers with at most three speeds whose 2-adic valuation is three or more below the largest. This is a statement about integer sets. `existenceAtN_eight_of_nat` passes to real speeds only from the full integer statement, so it gives no real-speed region by itself. Route 1's open part is now exactly the sets with four or more such speeds.
+
+## E1085 (2026-12-14): global isolation from any lonely instant, every order [L]; two colleague notes on phase locking checked exactly; their escape lemma is `step_clear`, its periodic-core form in Lean [L]; the lift place tested against the cascade at order six [T exact]
+
+**Map:** general-order cascade layer (`Cascade/Iteration.lean`, `Cascade/SmallOrders.lean`) and arrangement layer (`Spec/ArrangementGridN.lean` §11). Order six is a lower-order study case. Follows E1084.
+
+Owner, chat 2026-12-14:
+- *"I don't think we had actually finished proving order 6 via the cascade?"*, then *"Order six now"*.
+- On the two notes, "Finite escape from phase locking — real insertion without density" and "The phase-locked kernel — prime support and two-sided GRID anchors" (both 2026-12-13): *"HEre are some notes, still struggling to find out why the cascade terminates as it does"*.
+
+- [L] `LonelyRunner/LRC/Spec/GlobalIsolationN.lean` (nested c76c69b0), every order `n ≥ 2`:
+  - `inv_le_of_lonely`: with `1 ∈ ds`, a positive lonely instant is at least `1/n`.
+  - `isolated_of_lonely`: readings positive, `1 ∈ ds`, lonely at some `s > 0`. Then the cascade from `t = 1/n` reaches a fixed point `t_N ≤ s`, `ds` is lonely at `t_N`, and `t_N` is at or before every positive lonely instant.
+  - `isolated_six_of_clear`: the same at order six in the units `R = 6t`.
+  - `Landed6` (E1066) asks for `t_N < 5/6`, which fails on part of order six (E1066). This form has no bound.
+  - Axioms (`experiments/n8/lower/order6/highspeed/global_isolation_axioms_v1.out`): all three `[propext, Classical.choice, Quot.sound]`. No `sorry`, `native_decide` or `admit` in the file. `lake build LonelyRunner.LRC.Spec.GlobalIsolationN`, 2,424 jobs, completed.
+- [L] `LonelyRunner/LRC/Spec/PeriodicEscapeN.lean` (nested 6d2ca707), every order `n ≥ 4`:
+  - `periodic_escape`: readings `core` with a common period `P` (`a P ∈ ℤ`), all clear at `t₀` at threshold `1/n`, and a reading `q` with `circDist (qP) > 0`. Then some `m ≤ max 1 ⌈2/(n · circDist (qP))⌉` has every reading of `core`, and `q`, clear at `t₀ + mP`.
+  - The proof is `ArrangementGrid.step_clear` (E1077) applied to `c = q t₀`, `r = qP`. The note's short-arc escape lemma (its §1) is `step_clear`, with the same bound.
+  - Axioms (`experiments/n8/lower/order6/colleague/periodic_escape_axioms_v1.out`): `periodic_escape`, `step_clear` `[propext, Classical.choice, Quot.sound]`. `lake build LonelyRunner.LRC.Spec.PeriodicEscapeN`, 2,555 jobs, completed.
+- [T exact] The notes' claims, `experiments/n8/lower/order6/colleague/phase_lock_notes_check_v1.py/.out`:
+  - Core `(1, 18, 34, 39, 55)` at `1/6`: the four anchors `61/330`, `43/204`, `103/330`, `11/30` are clear; `[61/330, 13/66]` is one clear piece, length `2/165`; over integer add-ons `2` to `27` (not `18`) the least largest anchor-pair `b`-phase separation is `4/11`. Every integer add-on `2` to `60` leaves the six readings lonely somewhere (direct).
+  - AP `(1, 2, 3, 4, 5)` at `1/6`, deleting `5`: right exits of the core's clear pieces give separation at most `1/8`; with the left edges, `1/3`. Deleting `1`: `1/4` and `1/3`.
+  - Excess family `(1, …, n − 1, n + δ)`: first clear time equals `min{x ∈ S_n : x ≥ 1/(nδ)}` in all 130 cases (`n = 4` to `8`). The family is not an admissible input: `n` readings at `1/n`.
+- [T exact] Place test at order six, `phase_lock_notes_check_v1.out` part D and `phase_lock_place_rule10_v1.py/.out`:
+  - Domain: primitive 5-subsets of `[1, 24]`, 41,656 sets.
+  - In 34,724 every deletion core has gcd `1` (the notes' "kernel"). The lift place does not apply to them.
+  - In the other 6,932, the lift place is `t₀ + mP`: `t₀` the core's first clear time, `P = 1/g`, `m` the first lift at which the deleted reading is clear, least over deletions with `g > 1`.
+    - The cascade's landing equals the lift place in 4,540.
+    - It is earlier in 2,392.
+- Rule 10 for the 2,392:
+  - (i) The landing lies in the core's first period in all 2,392. In 975 it is later in the clear piece that starts at `t₀`: `q` blocks `t₀` but not the whole piece. In 1,417 it is in another clear piece of the core before `t₀ + P`.
+  - (ii) What forces it: the lift place follows the one point `t₀` and its lifts, and the cascade meets every clear piece of the core in order. Example `(1, 2, 4, 6, 8)`, deleting `1`: `g = 2`, `t₀ = 1/12`, landing `7/36`, lift place `7/12`.
+  - (iii) Same mechanism as the lift place (the deleted reading's phase over the core's clear set), read over the whole one-period clear set of the core instead of one anchor. Understood at this level.
+- Reading the notes against the framework:
+  - The landing is the first lonely instant [L, `isolated_of_lonely`, `first_isolation_of_fixed`]. Where the cascade stops is therefore where the first isolation is, and the notes' contribution is a place for one class.
+  - That place is: a core with a period, and one reading whose phase is not locked to the period. The landing is at or before the first period lift of a core-clear instant at which that reading is clear, within `⌈2/(n · circDist(qP))⌉` lifts.
+  - Their excess family `(1, …, n − 1, n + δ)`, `0 < δ ≤ 1`, has first clear time `min{x ∈ S_n : x ≥ 1/(nδ)}`, within `1 − 2/n` above `1/(nδ)` ([P], the note's argument, checked by hand here; [T exact] on 130 cases, `n = 4` to `8`). In that family only, the first clear time grows like `1/(nδ)` as the added reading nears phase lock.
+  - Their reduction to deletion-primitive tuples ([P], checked by hand here; not in Lean): with order `n − 1` (native here) and a deletion core of gcd `g > 1`, `periodic_escape` [L] gives the finite witness, since `gcd(g, q) = 1` makes `q/g` not an integer. The step from order `n − 1` at `1/(n − 1)` to the core clear at `1/n` is not in Lean. It leaves the kernel, which at order six is 34,724 of 41,656 sets on this window and includes the AP and the resistant core. The notes say the kernel is open.
+
+**Consequence:** "Why the cascade stops where it does" is, by `isolated_of_lonely`, the question where the first isolation is; there is no separate termination question. For sets with a periodic deletion core and a reading off phase lock, the place is now [L] up to the first lift (`periodic_escape`), and on the order-six window the landing is that lift or an earlier clear piece of the core's first period. For deletion-primitive sets, 83% of the window, the notes give no place.
