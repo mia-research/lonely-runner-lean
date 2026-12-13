@@ -668,4 +668,61 @@ theorem grid_addon_on_grid {n : ℕ} (hn : 2 ≤ n) (A : ℝ) {h : ℝ} (hh : h 
         ((a i - a k : ℤ) : ℝ) / n by push_cast; field_simp; ring]
     exact clear_of_int_not_dvd hn _ (hocc i hik hij)
 
+/-! ## §12  A moved grid plus one add-on: the drift budget (E1078)
+
+Owner (chat 2026-12-14): an arrangement not on a grid takes a little more time.  Here every
+runner but the subject `k` and the add-on `j` reads `h q_i + δ_i` from the subject, with `q_i`
+nonzero mod `p` (a grid of order `p`, any real step `h > 0`, moved by `δ_i`).  At
+`t = (p m + 1)/(p h)` a grid reading has phase `q_i/p + δ_i t` plus an integer, at distance at
+least `1/p − |δ_i| t` from the integers; the add-on leaves the band within
+`M = max 1 ⌈2/(n ρ)⌉` laps (`step_clear`).  So if the drift times the latest instant needed,
+`D · (p M + 1)/(p h)`, fits in the slack `1/p − 1/n`, the subject is lonely within `M` laps.
+At `p = n` the slack is `0` and only `D = 0` qualifies (the exact case, §11); at `p = n − 1`
+the slack is `1/(n (n − 1))`. -/
+
+/-- `circDist` moves by at most the move (from `circDist_lipschitz`). -/
+theorem circDist_sub_abs_le (x e : ℝ) : circDist x - |e| ≤ circDist (x + e) := by
+  have h := circDist_lipschitz.dist_le_mul (x + e) x
+  rw [Real.dist_eq, Real.dist_eq, show x + e - x = e by ring] at h
+  simp only [NNReal.coe_one, one_mul] at h
+  linarith [(abs_le.mp h).1]
+
+/-- **Moved grid plus one add-on.** -/
+theorem moved_grid_addon_lon {n p : ℕ} (hn : 4 ≤ n) (hp : 2 ≤ p) {h : ℝ} (hh : 0 < h)
+    (v : Fin n → ℝ) {k j : Fin n} (hjk : j ≠ k) (q : Fin n → ℤ) (δ : Fin n → ℝ)
+    (hv : ∀ i, i ≠ k → i ≠ j → v i - v k = h * q i + δ i)
+    (hq : ∀ i, i ≠ k → i ≠ j → ¬ (p : ℤ) ∣ q i)
+    {r : ℝ} (hr : v j - v k = r * h) (hρ : 0 < circDist r)
+    {D : ℝ} (hD0 : 0 ≤ D) (hD : ∀ i, i ≠ k → i ≠ j → |δ i| ≤ D)
+    (hbudget : D * ((p * (max 1 ⌈2 / (n * circDist r)⌉₊ : ℕ) + 1) / (p * h)) ≤
+      (p : ℝ)⁻¹ - (n : ℝ)⁻¹) :
+    ∃ m : ℕ, m ≤ max 1 ⌈2 / (n * circDist r)⌉₊ ∧ Lon n v k ((p * m + 1) / (p * h)) := by
+  have hp0 : (0 : ℝ) < p := by exact_mod_cast (show 0 < p by omega)
+  obtain ⟨m, hm, hcl⟩ := step_clear hn (r / p) r hρ
+  refine ⟨m, hm, ?_⟩
+  set M := max 1 ⌈2 / (n * circDist r)⌉₊
+  have ht0 : 0 ≤ ((p : ℝ) * m + 1) / (p * h) := by positivity
+  have htM : ((p : ℝ) * m + 1) / (p * h) ≤ ((p : ℝ) * (M : ℕ) + 1) / (p * h) := by
+    have : (m : ℝ) ≤ (M : ℝ) := by exact_mod_cast hm
+    gcongr
+  intro i hik
+  have hsub : ∀ x y t : ℝ, x * t - y * t = (x - y) * t := fun x y t => by ring
+  rw [hsub]
+  by_cases hij : i = j
+  · subst hij
+    rw [hr, show r * h * (((p : ℝ) * m + 1) / (p * h)) = r * m + r / p by field_simp]
+    exact hcl
+  · rw [hv i hik hij]
+    set t := ((p : ℝ) * m + 1) / (p * h) with htdef
+    have hphase : (h * q i + δ i) * t = ((q i : ℝ) / p + δ i * t) + ((q i * m : ℤ) : ℝ) := by
+      rw [htdef]; push_cast; field_simp; ring
+    rw [hphase, circDist_add_int_ag]
+    have hgrid : (p : ℝ)⁻¹ ≤ circDist ((q i : ℝ) / p) := clear_of_int_not_dvd hp _ (hq i hik hij)
+    have hmove := circDist_sub_abs_le ((q i : ℝ) / p) (δ i * t)
+    have hdt : |δ i * t| ≤ D * (((p : ℝ) * (M : ℕ) + 1) / (p * h)) := by
+      rw [abs_mul, abs_of_nonneg ht0]
+      calc |δ i| * t ≤ D * t := by gcongr; exact hD i hik hij
+        _ ≤ _ := by gcongr
+    linarith
+
 end LRC.SpecN.ArrangementGrid
