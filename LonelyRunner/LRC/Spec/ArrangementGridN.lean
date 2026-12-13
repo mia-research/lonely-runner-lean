@@ -365,4 +365,86 @@ theorem six_extreme_bound {c e : ℝ} (hc : 0 < c) (he : |e * 1 - 6 * 1| < 1)
   rw [div_lt_div_iff₀ hc (by norm_num)]
   nlinarith
 
+/-! ## §9  Slot occupancy and doubling (E1075)
+
+**Occupancy.**  The owner's grid rule (order eight, `DoubledSlotN`, `GridClassN`,
+2026-09-27): at a grid instant a runner is clear unless another runner shares its slot.
+Here at every order and for one subject: on the grid `A + h·a`, runner `k` is lonely at
+`u/(n h)` (`u` coprime to `n`) exactly when no other runner has `a i ≡ a k (mod n)`.
+`affine_grid_global` is the case where every slot is single.
+
+**Doubling.**  If every reading of runner `k` sits exactly on the edge `±1/n` at `t`,
+then at `2t` every reading is at distance exactly `2/n` (`n ≥ 4`): the subject is lonely
+at `2t` with margin `1/n`. -/
+
+theorem circDist_intCast_ag (m : ℤ) : circDist (m : ℝ) = 0 := by
+  simp [circDist]
+
+/-- **Occupancy at the grid instant.** -/
+theorem occupancy_iff {n : ℕ} (hn : 2 ≤ n) (A : ℝ) {h : ℝ} (hh : h ≠ 0) (a : Fin n → ℤ)
+    {u : ℤ} (hu : IsCoprime u (n : ℤ)) (k : Fin n) :
+    Lon n (fun i => A + h * a i) k (u / (n * h)) ↔ ∀ i, i ≠ k → ¬ (n : ℤ) ∣ a i - a k := by
+  constructor
+  · intro hl i hik hd
+    have h1 := hl i hik
+    rw [grid_phase (by omega) hh a u i k] at h1
+    obtain ⟨c, hc⟩ := hd
+    have hnR : (n : ℝ) ≠ 0 := by exact_mod_cast (show n ≠ 0 by omega)
+    have : ((((a i - a k) * u : ℤ) : ℝ) / n) = ((c * u : ℤ) : ℝ) := by
+      rw [hc]; push_cast; field_simp
+    rw [this, circDist_intCast_ag] at h1
+    have : (0 : ℝ) < (n : ℝ)⁻¹ := by positivity
+    linarith
+  · intro ha i hik
+    rw [grid_phase (by omega) hh a u i k]
+    apply clear_of_int_not_dvd hn
+    intro hd
+    exact ha i hik (hu.symm.dvd_of_dvd_mul_right hd)
+
+/-- A phase on the edge `±1/n` doubles to distance `2/n` (`n ≥ 4`). -/
+theorem circDist_double_tight {n : ℕ} (hn : 4 ≤ n) {x : ℝ} (hx : circDist x = (n : ℝ)⁻¹) :
+    circDist (2 * x) = 2 / n := by
+  have hn4 : (4 : ℝ) ≤ n := by exact_mod_cast hn
+  have hnpos : (0 : ℝ) < n := by linarith
+  have hinv : (n : ℝ)⁻¹ ≤ 1 / 4 := by
+    rw [inv_eq_one_div]; exact div_le_div_of_nonneg_left (by norm_num) (by norm_num) hn4
+  have hinv0 : 0 < (n : ℝ)⁻¹ := by positivity
+  have h2n : (2 : ℝ) / n = 2 * (n : ℝ)⁻¹ := by rw [div_eq_mul_inv]
+  unfold circDist at hx ⊢
+  set f := Int.fract x with hf
+  have hf0 := Int.fract_nonneg x
+  have hf1 := Int.fract_lt_one x
+  have hxe : x = (⌊x⌋ : ℝ) + f := by rw [hf, Int.floor_add_fract]
+  rcases le_total f (1 - f) with hle | hle
+  · rw [min_eq_left hle] at hx
+    have hfr : Int.fract (2 * x) = 2 * (n : ℝ)⁻¹ := by
+      rw [Int.fract_eq_iff]
+      refine ⟨by linarith, by linarith, 2 * ⌊x⌋, ?_⟩
+      push_cast; linarith
+    rw [hfr, h2n, min_eq_left (by linarith)]
+  · rw [min_eq_right hle] at hx
+    have hfr : Int.fract (2 * x) = 1 - 2 * (n : ℝ)⁻¹ := by
+      rw [Int.fract_eq_iff]
+      refine ⟨by linarith, by linarith, 2 * ⌊x⌋ + 1, ?_⟩
+      push_cast; linarith
+    rw [hfr, h2n, min_eq_right (by linarith)]; ring
+
+/-- **Doubling.**  Every reading on the edge at `t`: every reading at distance `2/n` at `2t`. -/
+theorem doubling {n : ℕ} (hn : 4 ≤ n) {v : Fin n → ℝ} {k : Fin n} {t : ℝ}
+    (ht : ∀ i, i ≠ k → circDist (v i * t - v k * t) = (n : ℝ)⁻¹) :
+    ∀ i, i ≠ k → circDist (v i * (2 * t) - v k * (2 * t)) = 2 / n := by
+  intro i hik
+  have := circDist_double_tight hn (ht i hik)
+  rw [show v i * (2 * t) - v k * (2 * t) = 2 * (v i * t - v k * t) by ring]
+  exact this
+
+/-- The doubled instant is lonely, with every reading `1/n` inside its clear band. -/
+theorem doubling_lon {n : ℕ} (hn : 4 ≤ n) {v : Fin n → ℝ} {k : Fin n} {t : ℝ}
+    (ht : ∀ i, i ≠ k → circDist (v i * t - v k * t) = (n : ℝ)⁻¹) : Lon n v k (2 * t) := by
+  intro i hik
+  rw [doubling hn ht i hik]
+  have hn0 : (0 : ℝ) < n := by exact_mod_cast (show 0 < n by omega)
+  rw [inv_eq_one_div]
+  exact div_le_div_of_nonneg_right (by norm_num) hn0.le
+
 end LRC.SpecN.ArrangementGrid
