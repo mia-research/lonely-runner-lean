@@ -26082,3 +26082,31 @@ Owner, chat 2026-12-14: *"Three-walk lemma"*.
 - Owed (plan v6 §4b): the lap budget; the close-pair case (a two-mover form, the pair as one walk with a widened margin, then one mover); the step from sampled certificates to a covering of each region.
 
 **Consequence:** The escape argument now handles any number of readings that return together, plus one that moves [L], at every order `n ≥ 4`. On order-six samples it certifies an isolating instant in `[1, 5]` in 1,433 of 1,500 inputs, and in all 300 with `100 ≤ b ≤ 1000`, `d − b > 8`. The place it names is a `b`-lattice instant reached after `kQ` steps. The uncertified inputs gather at small lattices and at close pairs among `c, d, e`, and why is not understood. No region of order six is newly proved.
+
+## E1089 (2026-12-14): one runner off its GRID slot, order six: when the off runner is lonely the instant it is one slot ahead of its neighbour (exact criterion), and the neighbour's landing at the next anchor of the repeating grid on samples [P; T exact]
+
+**Map:** order six, a lower-order study case. The displacement picture (rule 4) on one family. New folder `experiments/n8/lower/order6/offslot/`. Follows E1088.
+
+Owner, chat 2026-12-14: *"Say 1,2,3,4,5,5.1 in this senario, they are reference grid 1...6. ... make 1...5,5.1 with a ghost 7th runner at 6, So the ghost runner is a pacer for the grid location ... runners 1-5+6 repeat their locations while 5.1 starts slightly ahead each lap. Once you understand that you see that the grid positions have a radius, any runner not in its correct radius eventually does"*.
+
+- **The family.** Speeds `1, 2, 3, 4, 5, 5 + δ`, with `0 < δ < 1/2`. The reference grid is `1, …, 6`, and the ghost `6` paces the vacant site. Runners `1, …, 5` and the ghost return together at every integer `t`. The off runner returns `δ` further ahead each lap. `T* = 1/(6δ)` is the first instant at which the off runner is `1/6` ahead of runner `5`, that is, one slot ahead, at the edge of runner `5`'s radius.
+- [T exact] `offslot_ghost_v1.py/.out`, part (A), `δ = 1/10`, laps 0 to 3. At the events `L + 1/6` and `L + 5/6`, runners `1, …, 5` and the ghost sit on their sites at every lap. The off runner's offset from runner `5` is `δ(L + u/6)`: `1/60, 1/12, 7/60, 11/60, …`. At the `u = 1` events it passes the ghost's site between lap 1 (`−1/20`) and lap 2 (`+1/20`). At none of these events is the off runner itself lonely.
+- [P, proof in the docstring of `offslot_slot_exit_v1.py`] **Subject `5 + δ`** (readings `δ, 1 + δ, …, 4 + δ`). Reading `δ` blocks on `(0, T*)`. At `T*`, reading `k + δ` reads `k/(6δ) + 1/6`. So the first lonely instant is exactly `T*` if and only if `frac(k/(6δ)) ≤ 2/3` for `k = 1, …, 4`. For `δ = 1/m` the readings at `T*` are `(km + 1)/6`, all exact GRID sites, and the condition fails exactly when `m ≡ 5 (mod 6)`: then reading `1 + δ` reads `(m + 1)/6 ∈ ℤ`, the subject's own site.
+- [T exact] `offslot_slot_exit_v1.py/.out`:
+  - `δ = 1/m`, `m = 2, …, 200`: `T = T*` exactly when `m mod 6 ≠ 5`, with no exceptions.
+  - `δ = p/m < 1/2` in lowest terms, `m ≤ 40`, 244 cases: `T = T*` in 64; the frac rule agrees in all 244.
+  - Rule 10 for the 180 with `T > T*`: (i) some `k ≤ 4` has `frac(k/(6δ)) > 2/3`; (ii) forced, by the [P] above: that reading `k + δ` is within `1/6` of the subject's site at `T*`; (iii) where the landing then falls is not characterised for these 180, unresolved. For `δ = 1/m` it is in (4) below.
+  - `δ = 1/10`: `T = T* = 5/3`, readings at `1/6, 5/6, 1/2, 1/6, 5/6`.
+- Rule 10 for `m ≡ 5 (mod 6)` (`m = 5, 11, 17, 23, 29`):
+  - (i) Reading `1 + δ` sits exactly on the subject's site at `T*`.
+  - (ii) What forces it: `(1 + 1/m)(m/6) = (m + 1)/6 ∈ ℤ`. [T exact, `offslot_slot_exit_v1.out` part (4), `m = 5, 11, 17, 23, 29` only] The landing is then an opening of reading `4 + δ`, at `T − T* = 10/63, 22/135, 34/207, 46/279, 58/351`, increasing with `m` and below `1/6`, one grid spacing, on these five values. A limit is not derived.
+  - (iii) Same mechanism: a reading compounded onto a GRID site, here the wrong one, and the isolation taken at the next opening.
+- [T exact, `δ = 1/m`, `m = 2, …, 60` only] **Subject `5`**, the neighbour (readings `δ, 1, 2, 3, 4`), `δ = 1/m`, `m = 2, …, 60`: the first lonely instant is the first instant at or after `T*` at which the integer core `{1, 2, 3, 4}` is clear. That clear set has period 1, the minor return. Examples: `δ = 1/30`, `T* = 5`, `T = 31/6 = 5 + 1/6`; `δ = 1/12`, `T = 13/6`.
+- [T exact] `offslot_ap_v1.py/.out`, `(1, …, 5, 6 ± ε)`, `ε = 1/50, 1/200`, the off runner inside its own site's radius: every subject is lonely in lap 0. Runners `2–5` are lonely at `1/6`. The blocked neighbour is lonely just before `5/6`, the next event, set by the off reading's `1/6` edge (`ε = 1/50`: `625/753`, last setter `251/50`). There is no all-pairs isolation up to `t = 2/ε + 2` (`offslot_single_v1`, `offslot_ap_v1`).
+- In Lean: none of this entry. Open: the frac criterion as a theorem; the neighbour's rule beyond the sample.
+
+**Consequence:** In this family the place is named in the owner's terms.
+- [P] The off runner cannot be lonely before its compounded lead over its neighbour reaches one slot, `T* = 1/(6δ)`, and it is lonely at `T*` exactly when no other reading is then within `1/6` of its site (the frac criterion). For `δ = 1/m` every reading is then on a GRID site in its own frame, and the criterion fails only for `m ≡ 5 (mod 6)`, where a reading has compounded onto the subject's site.
+- [T exact] When it fails, the landing comes later: for `m = 5, …, 29` with `m ≡ 5`, less than one grid spacing later; for the 180 `p/m` cases, not characterised.
+- [T exact, `δ = 1/m`, `m ≤ 60`] The neighbour is lonely at the first anchor of the repeating grid at or after `T*`.
+- None of it is in Lean.

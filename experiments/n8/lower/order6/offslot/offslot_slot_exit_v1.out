@@ -1,0 +1,9 @@
+(1) delta = 1/m, m = 2..200: rule 'T = T* iff m mod 6 != 5' fails for []
+(2) delta = p/m < 1/2, m <= 40: 244 cases, T = T* in 64, frac rule disagrees in 0
+(3) subject 5, delta = 1/m, m = 2..60: T = first core-clear instant >= T* fails for []
+(4) delta = 1/m, m = 5 mod 6: T, T - T*, the readings at their 1/6 opening at T, reading 1 + delta at T*
+  m=5: T*=5/6, T=125/126, T-T*=10/63; opening readings at T: ['21/5']; reading 1+delta at T*: 1
+  m=11: T*=11/6, T=539/270, T-T*=22/135; opening readings at T: ['45/11']; reading 1+delta at T*: 2
+  m=17: T*=17/6, T=1241/414, T-T*=34/207; opening readings at T: ['69/17']; reading 1+delta at T*: 3
+  m=23: T*=23/6, T=2231/558, T-T*=46/279; opening readings at T: ['93/23']; reading 1+delta at T*: 4
+  m=29: T*=29/6, T=3509/702, T-T*=58/351; opening readings at T: ['117/29']; reading 1+delta at T*: 5

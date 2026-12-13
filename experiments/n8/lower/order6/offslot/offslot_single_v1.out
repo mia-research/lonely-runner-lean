@@ -1,0 +1,80 @@
+=== base AP: speeds ['1', '2', '3', '4', '5', '6']
+  event t = 0 + 1/6: off runner at 0 (slot 0 distance 0, to runner 3 1/2); isolated: ['1', '2', '3', '4', '5', '6']
+  event t = 0 + 5/6: off runner at 0 (slot 0 distance 0, to runner 3 1/2); isolated: ['1', '2', '3', '4', '5', '6']
+  event t = 1 + 1/6: off runner at 0 (slot 0 distance 0, to runner 3 1/2); isolated: ['1', '2', '3', '4', '5', '6']
+  event t = 1 + 5/6: off runner at 0 (slot 0 distance 0, to runner 3 1/2); isolated: ['1', '2', '3', '4', '5', '6']
+  first global isolation (all pairs >= 1/6) up to t = 3: 1/6 = lap 0 + 1/6
+  subject 1: readings ['1', '2', '3', '4', '5']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 2: readings ['1', '2', '3', '4']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 3: readings ['1', '2', '3']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 4: readings ['1', '2', '3']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 5: readings ['1', '2', '3', '4']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 6: readings ['1', '2', '3', '4', '5']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+=== resonant, eps = 0: speeds ['1', '2', '3', '4', '5', '9']
+  event t = 0 + 1/6: off runner at 1/2 (slot 0 distance 1/2, to runner 3 0); isolated: ['1', '2', '4', '5']
+  event t = 0 + 5/6: off runner at 1/2 (slot 0 distance 1/2, to runner 3 0); isolated: ['1', '2', '4', '5']
+  event t = 1 + 1/6: off runner at 1/2 (slot 0 distance 1/2, to runner 3 0); isolated: ['1', '2', '4', '5']
+  event t = 1 + 5/6: off runner at 1/2 (slot 0 distance 1/2, to runner 3 0); isolated: ['1', '2', '4', '5']
+  first global isolation (all pairs >= 1/6) up to t = 3: None
+  subject 1: readings ['1', '2', '3', '4', '8']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 2: readings ['1', '2', '3', '7']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 3: readings ['1', '2', '6']; first lonely 7/36; cascade lands 7/36; moves 1; setters 6
+  subject 4: readings ['1', '2', '3', '5']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 5: readings ['1', '2', '3', '4']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 9: readings ['4', '5', '6', '7', '8']; first lonely 1/24; cascade lands 1/24; moves 0; setters 
+=== eps = 1/50: speeds ['1', '2', '3', '4', '5', '451/50']
+  event t = 0 + 1/6: off runner at 151/300 (slot 0 distance 149/300, to runner 3 1/300); isolated: ['1', '2', '5']
+  event t = 0 + 5/6: off runner at 31/60 (slot 0 distance 29/60, to runner 3 1/60); isolated: ['1', '4', '5']
+  event t = 1 + 1/6: off runner at 157/300 (slot 0 distance 143/300, to runner 3 7/300); isolated: ['1', '2', '5']
+  event t = 1 + 5/6: off runner at 161/300 (slot 0 distance 139/300, to runner 3 11/300); isolated: ['1', '4', '5']
+  event t = 2 + 1/6: off runner at 163/300 (slot 0 distance 137/300, to runner 3 13/300); isolated: ['1', '2', '5']
+  event t = 2 + 5/6: off runner at 167/300 (slot 0 distance 133/300, to runner 3 17/300); isolated: ['1', '4', '5']
+  first global isolation (all pairs >= 1/6) up to t = 40: None
+  subject 1: readings ['1', '2', '3', '4', '401/50']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 2: readings ['1', '2', '3', '351/50']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 3: readings ['1', '2', '301/50']; first lonely 25/129; cascade lands 25/129; moves 1; setters 301/50
+  subject 4: readings ['1', '2', '3', '251/50']; first lonely 175/753; cascade lands 175/753; moves 1; setters 251/50
+  subject 5: readings ['1', '2', '3', '4', '201/50']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 451/50: readings ['201/50', '251/50', '301/50', '351/50', '401/50']; first lonely 25/603; cascade lands 25/603; moves 0; setters 
+=== eps = -1/50: speeds ['1', '2', '3', '4', '5', '449/50']
+  event t = 0 + 1/6: off runner at 149/300 (slot 0 distance 149/300, to runner 3 1/300); isolated: ['1', '4', '5']
+  event t = 0 + 5/6: off runner at 29/60 (slot 0 distance 29/60, to runner 3 1/60); isolated: ['1', '2', '5']
+  event t = 1 + 1/6: off runner at 143/300 (slot 0 distance 143/300, to runner 3 7/300); isolated: ['1', '4', '5']
+  event t = 1 + 5/6: off runner at 139/300 (slot 0 distance 139/300, to runner 3 11/300); isolated: ['1', '2', '5']
+  event t = 2 + 1/6: off runner at 137/300 (slot 0 distance 137/300, to runner 3 13/300); isolated: ['1', '4', '5']
+  event t = 2 + 5/6: off runner at 133/300 (slot 0 distance 133/300, to runner 3 17/300); isolated: ['1', '2', '5']
+  first global isolation (all pairs >= 1/6) up to t = 40: None
+  subject 1: readings ['1', '2', '3', '4', '399/50']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 2: readings ['1', '2', '3', '349/50']; first lonely 175/1047; cascade lands 175/1047; moves 1; setters 349/50
+  subject 3: readings ['1', '2', '299/50']; first lonely 175/897; cascade lands 175/897; moves 1; setters 299/50
+  subject 4: readings ['1', '2', '3', '249/50']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 5: readings ['1', '2', '3', '199/50', '4']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 449/50: readings ['199/50', '249/50', '299/50', '349/50', '399/50']; first lonely 25/597; cascade lands 25/597; moves 0; setters 
+=== eps = 1/500: speeds ['1', '2', '3', '4', '5', '4501/500']
+  event t = 0 + 1/6: off runner at 1501/3000 (slot 0 distance 1499/3000, to runner 3 1/3000); isolated: ['1', '2', '5']
+  event t = 0 + 5/6: off runner at 301/600 (slot 0 distance 299/600, to runner 3 1/600); isolated: ['1', '4', '5']
+  event t = 1 + 1/6: off runner at 1507/3000 (slot 0 distance 1493/3000, to runner 3 7/3000); isolated: ['1', '2', '5']
+  event t = 1 + 5/6: off runner at 1511/3000 (slot 0 distance 1489/3000, to runner 3 11/3000); isolated: ['1', '4', '5']
+  event t = 2 + 1/6: off runner at 1513/3000 (slot 0 distance 1487/3000, to runner 3 13/3000); isolated: ['1', '2', '5']
+  event t = 2 + 5/6: off runner at 1517/3000 (slot 0 distance 1483/3000, to runner 3 17/3000); isolated: ['1', '4', '5']
+  first global isolation (all pairs >= 1/6) up to t = 40: None
+  subject 1: readings ['1', '2', '3', '4', '4001/500']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 2: readings ['1', '2', '3', '3501/500']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 3: readings ['1', '2', '3001/500']; first lonely 1750/9003; cascade lands 1750/9003; moves 1; setters 3001/500
+  subject 4: readings ['1', '2', '3', '2501/500']; first lonely 1750/7503; cascade lands 1750/7503; moves 1; setters 2501/500
+  subject 5: readings ['1', '2', '3', '4', '2001/500']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 4501/500: readings ['2001/500', '2501/500', '3001/500', '3501/500', '4001/500']; first lonely 250/6003; cascade lands 250/6003; moves 0; setters 
+=== eps = -1/500: speeds ['1', '2', '3', '4', '5', '4499/500']
+  event t = 0 + 1/6: off runner at 1499/3000 (slot 0 distance 1499/3000, to runner 3 1/3000); isolated: ['1', '4', '5']
+  event t = 0 + 5/6: off runner at 299/600 (slot 0 distance 299/600, to runner 3 1/600); isolated: ['1', '2', '5']
+  event t = 1 + 1/6: off runner at 1493/3000 (slot 0 distance 1493/3000, to runner 3 7/3000); isolated: ['1', '4', '5']
+  event t = 1 + 5/6: off runner at 1489/3000 (slot 0 distance 1489/3000, to runner 3 11/3000); isolated: ['1', '2', '5']
+  event t = 2 + 1/6: off runner at 1487/3000 (slot 0 distance 1487/3000, to runner 3 13/3000); isolated: ['1', '4', '5']
+  event t = 2 + 5/6: off runner at 1483/3000 (slot 0 distance 1483/3000, to runner 3 17/3000); isolated: ['1', '2', '5']
+  first global isolation (all pairs >= 1/6) up to t = 40: None
+  subject 1: readings ['1', '2', '3', '4', '3999/500']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 2: readings ['1', '2', '3', '3499/500']; first lonely 1750/10497; cascade lands 1750/10497; moves 1; setters 3499/500
+  subject 3: readings ['1', '2', '2999/500']; first lonely 1750/8997; cascade lands 1750/8997; moves 1; setters 2999/500
+  subject 4: readings ['1', '2', '3', '2499/500']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 5: readings ['1', '2', '3', '1999/500', '4']; first lonely 1/6; cascade lands 1/6; moves 0; setters 
+  subject 4499/500: readings ['1999/500', '2499/500', '2999/500', '3499/500', '3999/500']; first lonely 250/5997; cascade lands 250/5997; moves 0; setters 
