@@ -1,5 +1,7 @@
 # Order six: plan for global isolation, the cascade's type reduction, and a proof of each type (v3)
 
+**Superseded by `ORDER6_PLAN_v4.md` (E1070, 2026-12-13).**
+
 2026-12-13. Log E1069. Supersedes `ORDER6_PLAN_v2.md` (E1068), which superseded v1 (E1067). Owner, chat
 2026-12-13, on v2's open list: *"Lets work on this"*. Earlier the same day: *"We want a proof of
 global isolation, cascade reduction of arrangement type and proof of each type for this order"*; *"no need to

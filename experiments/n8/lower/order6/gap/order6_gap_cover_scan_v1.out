@@ -1,0 +1,48 @@
+== K=4 B=1000
+B=1000 lam=1/4 W=1/8 Emax=250/17 (14.7059)
+FAR on p [0,4] x D [0,4]: 6 cells, 0 unresolved (side <= 1/64)
+NEAR k=1, E' in [0.0000, 14.7059]: 89 cells, 0 unresolved
+NEAR k=2, E' in [-14.7059, 14.7059]: 153 cells, 0 unresolved
+NEAR k=3, E' in [-14.7059, 14.7059]: 124 cells, 0 unresolved
+NEAR k=4, E' in [-14.7059, 14.7059]: 126 cells, 0 unresolved
+NEAR k=5, E' in [-14.7059, 14.7059]: 118 cells, 0 unresolved
+== K=4 B=100
+B=100 lam=1/4 W=1/8 Emax=350/13 (26.9231)
+FAR on p [0,4] x D [0,4]: 6 cells, 0 unresolved (side <= 1/64)
+NEAR k=1, E' in [0.0000, 26.9231]: 174 cells, 0 unresolved
+NEAR k=2, E' in [-26.9231, 26.9231]: 301 cells, 0 unresolved
+NEAR k=3, E' in [-26.9231, 26.9231]: 273 cells, 0 unresolved
+NEAR k=4, E' in [-26.9231, 26.9231]: 258 cells, 0 unresolved
+NEAR k=5, E' in [-26.9231, 26.9231]: 250 cells, 0 unresolved
+== K=8 B=1000
+B=1000 lam=1/4 W=1/8 Emax=250/17 (14.7059)
+FAR on p [0,8] x D [0,8]: 24 cells, 0 unresolved (side <= 1/64)
+NEAR k=1, E' in [0.0000, 14.7059]: 271 cells, 0 unresolved
+NEAR k=2, E' in [-14.7059, 14.7059]: 377 cells, 0 unresolved
+NEAR k=3, E' in [-14.7059, 14.7059]: 319 cells, 0 unresolved
+NEAR k=4, E' in [-14.7059, 14.7059]: 316 cells, 0 unresolved
+NEAR k=5, E' in [-14.7059, 14.7059]: 301 cells, 0 unresolved
+== K=8 B=100
+B=100 lam=1/4 W=1/8 Emax=350/13 (26.9231)
+FAR on p [0,8] x D [0,8]: 26 cells, 0 unresolved (side <= 1/64)
+NEAR k=1, E' in [0.0000, 26.9231]: 574 cells, 0 unresolved
+NEAR k=2, E' in [-26.9231, 26.9231]: 834 cells, 0 unresolved
+NEAR k=3, E' in [-26.9231, 26.9231]: 758 cells, 0 unresolved
+NEAR k=4, E' in [-26.9231, 26.9231]: 710 cells, 0 unresolved
+NEAR k=5, E' in [-26.9231, 26.9231]: 684 cells, 0 unresolved
+== K=16 B=1000
+B=1000 lam=1/4 W=1/8 Emax=250/17 (14.7059)
+FAR on p [0,16] x D [0,16]: 137 cells, 0 unresolved (side <= 1/64)
+NEAR k=1, E' in [0.0000, 14.7059]: 877 cells, 0 unresolved
+NEAR k=2, E' in [-14.7059, 14.7059]: 1008 cells, 0 unresolved
+NEAR k=3, E' in [-14.7059, 14.7059]: 896 cells, 0 unresolved
+NEAR k=4, E' in [-14.7059, 14.7059]: 872 cells, 0 unresolved
+NEAR k=5, E' in [-14.7059, 14.7059]: 833 cells, 0 unresolved
+== K=16 B=100
+B=100 lam=1/4 W=1/8 Emax=350/13 (26.9231)
+FAR on p [0,16] x D [0,16]: 654 cells, 857 unresolved (side <= 1/64)
+NEAR k=1, E' in [0.0000, 26.9231]: 2558 cells, 0 unresolved
+NEAR k=2, E' in [-26.9231, 26.9231]: 3350 cells, 0 unresolved
+NEAR k=3, E' in [-26.9231, 26.9231]: 2585 cells, 0 unresolved
+NEAR k=4, E' in [-26.9231, 26.9231]: 2319 cells, 0 unresolved
+NEAR k=5, E' in [-26.9231, 26.9231]: 2179 cells, 0 unresolved

@@ -1,0 +1,7 @@
+'LRC.SpecN.OrderSixGap.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixGap.gap_far_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixGap.gap_near_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixGap.far_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixGap.near_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixGap.near_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixGap.six_high_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
