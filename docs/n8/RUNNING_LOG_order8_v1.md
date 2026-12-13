@@ -25910,3 +25910,32 @@ Owner, chat 2026-12-14: *"lets work on thinking about existence and how we prove
   - Rule 10 for the sets needing `b > b0` (88,427 + 13,665 + 24): (i) feature: every one has two or more runners in class `v_max − 3` or `v_max − 4`. (ii) What forces a later level, and (iii) whether one mechanism covers the three depths `b0 + 1`, `b0 + 2`, `b0 + 3`: **not understood**. A class of two runners can block both values of its deciding bit, but that this happens under every choice of the lower bits for these sets has not been checked. This is the next step, before any finite statement is drafted. Most frequent, by `(v_max − v, runners)`: `(3, 4)`, 27,888 sets, example `(1, 2, 3, 4, 5, 7, 8)`; `(3, 5)`, 26,592; `((3, 2), (4, 4))`, 7,740; `((3, 1), (4, 5))`, 5,808; `(3, 6)`, 5,624.
 
 **Consequence:** Route 1 at order eight runs on dyadic instants `k/2^b` (`k` odd). Classes of one runner are settled by the binary greedy [P]. [open] By analogy with order seven, the proposed next step is a finite statement, a base-2 form of `AbsU5`, for classes of two or more runners at `v_max − 3` and below, on a fold of `k`. That such a finite statement exists for these classes is not shown. Nothing here is in Lean yet. The finite-window counts do not show the dyadic family always suffices.
+
+## E1083 (2026-12-14): route 1, why classes of several runners force a later dyadic level — quarter windows, the union bound [P], failure as an exact cover [T exact]
+
+**Map:** order-eight target in whole numbers (`existenceAtN_eight_of_nat`, [L], E1082); route 1, dyadic instants `k/2^b` with `k` odd. This entry answers the Rule 10 item E1082 left open: (ii) what forces a later level, and (iii) whether one mechanism covers the depths `b0 + 1`, `b0 + 2`, `b0 + 3`. Follows E1082.
+
+Owner, chat 2026-12-14: *"Yes, do that next"*, answering whether the next step is to work out why two-runner classes force a later level.
+
+- [P] **The quarter window.** At `t = k/2^b`, `k` odd, the speed `d = 2^v u` (`u` odd) with `L = b − v ≥ 4` is blocked exactly when `u k mod 2^L` lies in `W_L`, the odd residues below `2^(L−3)` or above `7·2^(L−3)`. That is, `k ∈ u^(−1) W_L`.
+  - `W_L` has `2^(L−4) + 2^(L−4) = 2^(L−3)` elements, a quarter of the `2^(L−1)` odd residues mod `2^L`. Multiplying by the odd `u` permutes the odd residues, so the blocked set of each such speed is exactly a quarter of the odd `k` mod `2^L`.
+  - Read as a set of odd residues mod `2^b`, it is still a quarter, because the condition depends on `k mod 2^L` only.
+  - Speeds with `L = 1, 2, 3` block no odd `k` (E1082). Speeds with `L ≤ 0` block every `k`; at `b ≥ v_max + 1` there are none.
+- [P] **Union bound.** At a level `b ≥ v_max + 1`, call a speed decided when `L ≥ 4`. If at most three speeds are decided, they block at most `3/4` of the odd residues mod `2^b`, so some odd `k/2^b` is lonely. At `b0 = v_max + 1` this contains the binary greedy of E1082.
+- [T exact, finite window] `experiments/n8/existence/dyadic_blocking_v1.py/.out`, 7-subsets of `[1, 30]`:
+  - (A) 1,318,489 sets have at most three decided speeds at `b0`. None is fully blocked there, as the union bound requires.
+  - (B) Profile `((3, 4),)` (four decided speeds, all at `L = 4`; 197,610 sets). There `W_4 = {1, 15}`, so the four blocked sets are the pairs `±u^(−1)` mod `16`. They cover every odd residue iff the four values `u mod 16` lie in four different pairs `{x, −x}`. "Fails at `b0`" agrees with that condition on all 197,610 sets.
+  - (C) The 24 sets needing `b0 + 3` all have the same counts per level, (level, decided speeds, sum of their quarters, fraction of odd `k` actually blocked):
+    - `b0`: 5, `5/4`, `1`
+    - `b0 + 1`: 6, `3/2`, `1`
+    - `b0 + 2`: 6, `3/2`, `1`
+    - `b0 + 3`: 7, `7/4`, between `13/16` and `31/32`
+
+    Example: `(1, 5, 6, 7, 8, 11, 13)`, five odd speeds three classes below `8`.
+- Rule 10 for the sets needing `b > b0`:
+  - (i) Feature: four or more decided speeds at `b0` (E1082: two or more in class `v_max − 3` or `v_max − 4`).
+  - (ii) What forces it: at `b0` the decided speeds' quarter windows `u^(−1) W_L` cover every odd residue. Each covers exactly a quarter, so this needs at least four decided speeds, with their windows overlapping little enough to cover. For profile `((3, 4),)` the cover is exactly the four-pairs condition (B).
+  - (iii) Mechanism: the same at every depth. A level fails iff the quarter windows cover the odd residues. A later level helps even though it decides more speeds (the top classes stop being automatic; (C)), because the windows `W_L` change with `L` and start to overlap: at `b0 + 3` the 24 deepest sets block at most `31/32` with seven quarters. Understood at this level.
+  - Not understood: why the windows always stop covering by depth `3`, or at all, in general. This is the finite statement route 1 still needs. It is checked only on this window.
+
+**Consequence:** Route 1 at order eight has two proved steps [P]. Each decided speed blocks exactly a quarter of the odd `k` at its level, so at most three decided speeds never block a level. What remains is the cover problem: four to seven quarter windows `u^(−1) W_L` cannot cover the odd residues at every level `b ≥ b0`. [open] Whether that has a finite statement, with `u` read mod a bounded power of `2`, is not shown. The windows of speeds far below `v_max` depend on `u mod 2^L` for large `L`.
