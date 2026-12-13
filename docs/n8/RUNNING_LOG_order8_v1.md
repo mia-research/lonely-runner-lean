@@ -26110,3 +26110,22 @@ Owner, chat 2026-12-14: *"Say 1,2,3,4,5,5.1 in this senario, they are reference 
 - [T exact] When it fails, the landing comes later: for `m = 5, …, 29` with `m ≡ 5`, less than one grid spacing later; for the 180 `p/m` cases, not characterised.
 - [T exact, `δ = 1/m`, `m ≤ 60`] The neighbour is lonely at the first anchor of the repeating grid at or after `T*`.
 - None of it is in Lean.
+
+## E1090 (2026-12-14): slot exit and the neighbour's anchor in Lean [L]
+
+**Map:** order six, the off-slot family of E1089, a lower-order study case; the lemmas are stated at every order `n ≥ 2`. Follows E1089.
+
+Owner, chat 2026-12-14: *"Yes, prove both"* (the two rules of E1089).
+
+- [L] `LonelyRunner/LRC/Spec/SlotExitN.lean` (namespace `LRC.SpecN.SlotExit`, nested 5e56f2f0). Threshold `1/n`, `T* = 1/(nδ)`.
+  - `slot_exit` (`n ≥ 2`, `δ > 0`, any finite `K ⊆ ℕ`): reading `δ` is blocked at every `s ∈ (0, T*)` and clear at `T*`; at `T*`, every `k + δ` (`k ∈ K`) is clear iff `Int.fract (k T*) ≤ 1 − 2/n` for every `k ∈ K`. The key step is `shift_clear_iff`: `1/n ≤ circDist (x + 1/n) ↔ Int.fract x ≤ 1 − 2/n`.
+  - `six_slot_exit` (`m ≥ 1`): the subject `5 + 1/m` in `1, 2, 3, 4, 5, 5 + 1/m`, readings `1/m` and `k + 1/m`, `k = 1, …, 4`. Reading `1/m` blocks on `(0, m/6)` and is clear at `m/6`. At `m/6` the other four are all clear iff `m mod 6 ≠ 5`. When `m mod 6 = 5`, `circDist ((1 + 1/m) · m/6) = 0`: the reading `1 + 1/m` is on the subject's site. This is E1089's [P] criterion and its `δ = 1/m` case, now [L] for every `m ≥ 1`. Together the first two parts say that `m/6` is the first lonely instant whenever `m mod 6 ≠ 5`.
+  - `core_periodic`: an integer reading is unchanged when `t` moves by `1`, the minor return.
+  - `core_clear_grid` (`n ≥ 2`): an integer reading `c` with `c mod n ≠ 0` is clear at every `L + 1/n`, `L ∈ ℤ`.
+  - `neighbour_anchor` (`n ≥ 2`, `0 < δ ≤ 1 − 2/n`, a finite integer core `C` with no element divisible by `n`): if `t₁ ≥ T*` is clear for the core and no instant of `[T*, t₁)` is, then `δ` and the core are all clear at `t₁`, and at every `s ∈ (0, t₁)` either `δ` or a core reading is blocked. The proof bounds `t₁` by the next GRID instant `⌈T* − 1/n⌉ + 1/n < T* + 1` (`core_clear_grid`), so `δ t₁ ≤ 1/n + δ ≤ 1 − 1/n`.
+  - `neighbour_six_thirty`: `δ = 1/30`, core `{1, 2, 3, 4}`: lonely at `31/6 = 5 + 1/6`, and at no earlier positive instant.
+  - Axioms (`experiments/n8/lower/order6/offslot/slot_exit_axioms_v1.out`): all eleven declarations `[propext, Classical.choice, Quot.sound]`. No `sorry`, `native_decide` or `admit` in the file. `lake build LonelyRunner.LRC.Spec.SlotExitN`, 8,273 jobs, completed.
+- Scope of `neighbour_anchor`: it takes `t₁` and its minimality on `[T*, t₁)` as hypotheses. That a least core-clear instant at or after `T*` exists for every core is not proved here; it is shown for `δ = 1/30`. E1089's check, `δ = 1/m`, `m ≤ 60`, remains [T exact].
+- Still open from E1089: where the landing falls for the 180 `p/m` cases with `T > T*`, and for `m ≡ 5 (mod 6)` beyond `m ≤ 29`.
+
+**Consequence:** For one runner off its GRID slot, in the form `δ` plus `k + δ` (`k` in a finite set of naturals, so the off runner is above every other reading), at every order `n ≥ 2` [L]: no instant before `T* = 1/(nδ)` is lonely, and `T*` is the first lonely instant iff the frac criterion holds. For the order-six bracket `5 + 1/m` [L], this holds iff `m mod 6 ≠ 5`. For the neighbour [L], given a least core-clear instant `t₁ ≥ T*`, that instant is the first lonely instant; the existence of `t₁` in general is not proved (shown for `δ = 1/30`). Still open: the landing for the 180 `p/m` cases with `T > T*`, and for `m ≡ 5 (mod 6)` beyond `m ≤ 29`. Within these hypotheses, "it next has its chance on the next anchor" is a theorem.
