@@ -26168,3 +26168,40 @@ Owner, chat 2026-12-14, attaching two notes dated 2026-12-13 ("The ghost at six 
 - If its one-slot instant `T*` falls in its own anchor set `A`, it is lonely there [L, E1090].
 - If not, it is lonely as the trajectory reaches the next fold of the core, the half lap `τ = 1/2` or the full return `τ = 1`. It arrives early by the factor `4/(4 + δ)`, through reading `4 + δ` [T exact, 207 cases, `δ < 1/2`].
 - [T exact, the same 404 cases; the local step is [P]] The equality points `1/3` and `2/3`, the folded coset, capture it only when `T*` lands on them exactly; for `η > 0` the drift removes them. The wait after `T*` is less than half a lap in every case checked, and the runner never goes round a further lap. A proof for the whole family is owed.
+
+## E1093 (2026-12-14): the off runner's later landing in Lean, for all real `0 < δ < 1/2` [L] (nested 9ae02573)
+
+**Map:** order six, the off-slot family of E1089–E1092, a lower-order study case. Follows E1092, which gave the rule [T exact] on 207 cases and left the proof owed.
+
+Owner, chat 2026-12-14, answering "Prove the next-fold rule in Lean next?": *"Yes, prove it"*.
+
+- [L] New module `LonelyRunner/LRC/Spec/LaterLandingN.lean` (nested repo; imports `SlotExitN`). `#print axioms` gives `[propext, Classical.choice, Quot.sound]` for all 15 declarations, in `experiments/n8/lower/order6/offslot/later_landing_axioms_v1.lean/.out`. There is no `sorry`, `native_decide`, `admit` or `unsafe`. `lake build LonelyRunner.LRC.Spec.LaterLandingN` completes (8,274 jobs).
+- `later_landing`. Hypotheses: `δ` real, `0 < δ < 1/2`; `τ = fract (1/(6δ))`; and one of four cases, `1/6 < τ < 1/3` with `c = 1/2`, `1/3 < τ < 1/2` with `c = 1/2`, `5/9 < τ < 2/3` with `c = 1`, or `2/3 < τ` with `c = 1`. Together the four cases are exactly `τ ∉ A`, with `A = [0, 1/6] ∪ {1/3} ∪ [1/2, 5/9] ∪ {2/3}`. Put `T = 1/(6δ) + 4(c − τ)/(4 + δ)`. Conclusion, for the readings `δ, 1 + δ, 2 + δ, 3 + δ, 4 + δ` of subject `5 + δ`:
+  - every reading is clear (`circDist ≥ 1/6`) at `T`;
+  - at every `s ∈ (0, T)` some reading is blocked.
+
+  This is the statement E1092 left owed, for every real `δ ∈ (0, 1/2)`, not just the 207 sampled values.
+- How the proof goes:
+  - `phase`: reading `k + δ` at `T* + D` equals `(kτ + (k + δ)D) + 1/6`, up to an integer.
+  - `blocked_of` and `clear_of`: the reading is blocked when that phase lies within `1/3` below an integer, and clear when it lies in `[j, j + 2/3]`.
+  - Below `T*`, the reading `δ` blocks (`slot_exit`, E1090).
+  - On `[T*, T)`, a chain of readings covers the interval. There is one covering lemma per range of `τ`:
+    - `cover_A` (`τ > 2/3`): the chain `1+δ, 2+δ, 3+δ, 4+δ`;
+    - `cover_B` (`5/9 < τ < 2/3`): `3+δ` with `j = 1`, then `1, 2, 3, 4`;
+    - `cover_C` (`1/3 < τ < 1/2`): `2+δ`, then `4+δ`;
+    - `cover_D1` (`2/9 < τ < 1/3`) and `cover_D2` (`1/6 < τ ≤ 2/9`): `(4+δ,) 3+δ, 2+δ, 4+δ`.
+
+    Each link starts before the previous one ends; the overlap is `δ` times a positive quantity (`mul_pos hδ …`). The hypothesis `δ < 1/2` is used explicitly in the clearance at `T` (`land_one`, `land_half`, and reading `δ` inside `later_landing`). Whether the covering lemmas also need it was not checked.
+  - `land_one` and `land_half` show the readings are clear at `T`. At `T`, `4·phase = 4j + (4 − k)·δD`, or `2k + (4 − k)·δD` at the half fold, so every reading has its phase in `[j, j + 2/3]`.
+- [L] `later_landing_five_mod_six`: for `m % 6 = 5` and `δ = 1/m`, the subject's readings are clear at `T = m/6 + 2m/(3(4m + 1))`, and at every `s ∈ (0, T)` one of them is blocked. This proves E1092 (3) for every such `m`.
+- [L] `anchor_fract`: on `A = [0, 1/6] ∪ {1/3} ∪ [1/2, 5/9] ∪ {2/3}`, `fract (kτ) ≤ 2/3` for `k = 1, …, 4`. This is the direction of E1092 (1) that the landing needs. The converse (no point outside `A` satisfies the criterion) is not in Lean and is not needed, because `later_landing` covers every `τ ∉ A`.
+- [L] `off_runner_landing`: for every real `0 < δ < 1/2` there is an instant `T` at which reading `δ` and the readings `k + δ` are all clear, with some reading blocked at every `s ∈ (0, T)`. The proof splits on `τ = fract T*`:
+  - if `τ ∈ A`, then `T = T*`, by `slot_exit` (E1090) with `anchor_fract`;
+  - otherwise `T = T* + 4(c − τ)/(4 + δ)`, by `later_landing`.
+- Scope: the readings only. Every pair is formed with the subject `5 + δ`. The theorem says when that one runner is lonely; it says nothing about the other five subjects or about global isolation. For `δ ≥ 1/2` nothing is stated here.
+
+**Consequence:** In the family `1, 2, 3, 4, 5, 5 + δ` with `0 < δ < 1/2`, the off runner's first lonely instant is now [L] in every case.
+- If `T*` falls in the anchor set `A`, it is `T*`: `slot_exit` and `anchor_fract` together give this value. `off_runner_landing` exports only the existence of the landing, not its value.
+- If not, it is the next fold of the core, the half lap or the full return, reached early by the factor `4/(4 + δ)` (`later_landing`).
+
+So the displaced runner never waits as long as half a lap after `T*`. The place is named by the core's folds, and the drift `δ` only brings it forward.
