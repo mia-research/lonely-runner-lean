@@ -1,0 +1,7 @@
+'LRC.OrderEightNativeMargin.existenceAtN_eight_of_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.OrderEightN.existenceAt8_iff_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.OrderEightN.lonelyRunnerAt8_iff_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.O7All.lonely_seven_nat_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.OrderSevenNative.existenceAtN_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.OrderEightN.lonely_eight_of_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.OrderEightN.lonely_eight_of_opening' depends on axioms: [propext, Classical.choice, Quot.sound]

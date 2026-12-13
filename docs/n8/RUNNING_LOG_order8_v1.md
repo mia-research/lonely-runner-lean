@@ -25875,3 +25875,38 @@ Owner, chat 2026-12-14, answering whether RULES v6 rule 3 excludes the native or
 - RULES v6 rule 3 still reads without the exception. The `rules-auditor-v6` audit of this entry returned four rule 3 findings, all from that unamended text. It also found that the entry states the ruling's scope without going beyond the quote. Amending rule 3 would need a new version of the rules file; that is put to the owner.
 
 **Consequence:** The order-eight target is proved on the region "largest reading at least seven times every other" [L]. The rest of the target is open.
+
+## E1082 (2026-12-14): route 1 to order-eight existence, the order-seven digit argument in base 2 — dyadic instants, the binary greedy [P], the hard class profiles [T exact]; correction to E1080
+
+**Map:** order-eight target in whole numbers. `existenceAtN_eight_of_nat` (`OrderEightNativeMarginN.lean:26`, [L]) reduces `ExistenceAtN 8` to sets of at most seven positive integers, and `existenceAt8_iff_residual` (`OrderEightCasesN.lean:924`, [L]) reduces it further to `EightResidual`. Axioms `[propext, Classical.choice, Quot.sound]` for both, `experiments/n8/existence/reduction_axioms_v1.out`. Template: the native order-seven proof `LRC.O7All.lonely_seven_nat_grid` (same file, same axioms), lonely instants `k/7^a` with `7 ∤ k`. Follows E1081.
+
+Owner, chat 2026-12-14: *"lets work on thinking about existence and how we prove it"*; then, choosing among four routes, *"Yes, start route 1"* (route 1: the order-seven digit argument in base 8).
+
+- Correction to E1080: R8 (`LRC.OrderEightN.lonely_eight_of_fast`, [L], axioms in `reduction_axioms_v1.out`) already gave the fast-runner region for integer sets at order eight. `high_speed_tail` is the real-reading version at every order, not a new order-eight region.
+- How order seven was closed (read from `OrderSevenAllN.lean`, `OrderSevenAbsN.lean`):
+  - Speed `d = 7^v m` behaves at level `a` like `m` at level `a − v` (`gridOK_vv`).
+  - The digits of `k` are chosen from the lowest up; class `v` is decided at digit `a − 1 − v`, and each runner blocks at most two of the seven values (`digit_block`). So a class of at most three runners leaves a free digit (`greedy_ext`).
+  - Classes of four or more go to the finite statements `AbsU5`, `AbsP1`, `AbsP2`, through the depth-two fold (`gridOK_fold`).
+- [T exact, finite window] `experiments/n8/existence/adic_family_v1.py/.out` and the controls `adic_family_control_v1.py/.out`:
+  - Every 7-subset of `[1, 30]` (2,035,800 sets) is lonely at some `k/8^a` with `a ≤ 3`, any `k`.
+  - Order seven, as a check of the method: every 6-subset of `[1, 30]` is lonely at some `k/7^a` with `a ≤ 3`.
+  - Controls: the readings `1, …, 8` pass at no `a ≤ 4`. On 2,000 random 7-sets the instants found are lonely by an independent `Fraction` check.
+- [P] Where the family `k/8^a` can fail. For an integer set the lonely set has period `1` and within one period is a finite union of closed intervals, some possibly points. A component of positive length contains some `k/8^a`, since these are dense in `(0, 1)`. So the family misses a set only if its lonely set is empty (a counterexample to order eight), or nonempty and made of isolated points only.
+- [T exact, finite window] Base 8 with classes `w = ⌊ν₂(d)/3⌋` and odd `k`, on the 7-subsets of `[1, 30]` (`adic8_classes_v1.py`, `adic8_classes_v1_N30.out`):
+  - Each runner blocks 2, 2 or 4 of the 8 values of its deciding digit, by `ν₂ mod 3`. Of these sets, every one in which each decided class costs at most `7` (888,030 sets) is lonely at some odd `k/8^(a0)`, `a0 = w_max + 1`; 0 failures. This is a count on the window, not a proof.
+  - With `k` odd, 4 sets have no lonely instant up to `a0 + 3` (`adic8_oddk_exceptions_v1.py/.out`). Rule 10:
+    - (i) Feature: all four are `2` or `4` times a set: `2·{1, …, 7}`, `2·{1, 2, 3, 4, 5, 7, 12}`, `2·{1, 4, 5, 6, 7, 11, 13}`, `4·{1, …, 7}`.
+    - (ii) What forces it: their lonely instants are `j/16` or `j/32` with `j` odd, which are `k/8^a` only with `k` even.
+    - (iii) Mechanism: halving. Each is the halved set's lonely instant divided by the common factor (`lonely_eight_of_common_factor`, `OrderEightCasesN`). Understood.
+  - So the family to use is `k/2^b` with `k` odd: the same set of instants as `k/8^a` with any `k`.
+- [P] Dyadic levels. At `t = k/2^b` with `k` odd, the speed `d = 2^v u` (`u` odd) reads `u k/2^L` mod 1, `L = b − v`.
+  - `L ≤ 0`: blocked.
+  - `L = 1, 2, 3`: the reading is an odd multiple of `1/2^L`, so clear at every odd `k`.
+  - `L ≥ 4`: clear iff the top three bits of `u k mod 2^L` are neither `000` nor `111`. Setting bit `L − 1` of `k` adds `4` mod `8` to that three-bit value. The pairs `{q, q + 4}` never both lie in `{0, 7}`, so a runner blocks at most one of the two values of its deciding bit.
+  - Binary greedy: at `b0 = v_max + 1` the classes `v_max, v_max − 1, v_max − 2` are clear at every odd `k`. If every class `v ≤ v_max − 3` has at most one runner, choosing the bits of `k` from bit `3` upward gives a lonely odd `k/2^(b0)`.
+- [T exact, finite window] `dyadic_classes_v1.py`, `dyadic_classes_v1_N30.out`, 7-subsets of `[1, 30]`:
+  - Binary greedy holds on 923,794 sets; none of them fails to be lonely at some odd `k/2^(b0)`.
+  - Of the other 1,112,006 sets, 1,009,890 are lonely at `b0` by a joint choice of bits. 88,427 need `b0 + 1`, 13,665 need `b0 + 2` and 24 need `b0 + 3`. None needs more.
+  - Rule 10 for the sets needing `b > b0` (88,427 + 13,665 + 24): (i) feature: every one has two or more runners in class `v_max − 3` or `v_max − 4`. (ii) What forces a later level, and (iii) whether one mechanism covers the three depths `b0 + 1`, `b0 + 2`, `b0 + 3`: **not understood**. A class of two runners can block both values of its deciding bit, but that this happens under every choice of the lower bits for these sets has not been checked. This is the next step, before any finite statement is drafted. Most frequent, by `(v_max − v, runners)`: `(3, 4)`, 27,888 sets, example `(1, 2, 3, 4, 5, 7, 8)`; `(3, 5)`, 26,592; `((3, 2), (4, 4))`, 7,740; `((3, 1), (4, 5))`, 5,808; `(3, 6)`, 5,624.
+
+**Consequence:** Route 1 at order eight runs on dyadic instants `k/2^b` (`k` odd). Classes of one runner are settled by the binary greedy [P]. [open] By analogy with order seven, the proposed next step is a finite statement, a base-2 form of `AbsU5`, for classes of two or more runners at `v_max − 3` and below, on a fold of `k`. That such a finite statement exists for these classes is not shown. Nothing here is in Lean yet. The finite-window counts do not show the dyadic family always suffices.

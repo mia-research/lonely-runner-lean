@@ -1,0 +1,2 @@
+(1) readings 1..8, instants k/8^a, a <= 4: None
+(2) 2,000 random 7-subsets of [1,30]: 0 failures of the Fraction check
