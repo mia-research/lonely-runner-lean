@@ -1,0 +1,11 @@
+'LRC.SpecN.EquivalenceBridges.cascade_iff_lr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.EquivalenceBridges.flank_iff_lr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.EquivalenceBridges.capped_iff_lr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.EquivalenceBridges.FAM_iff_lr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.EquivalenceBridges.congruence_of_lr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.EquivalenceBridges.existenceAt8_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.EquivalenceBridges.lonelyRunnerAt8_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.EquivalenceBridges.existenceAt8_iff_lonelyRunnerAt8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LRC.SpecN.EquivalenceBridges.one_mover_lon' depends on axioms: [propext, Classical.choice, Quot.sound]

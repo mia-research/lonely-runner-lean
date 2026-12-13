@@ -1,0 +1,13 @@
+  B: n = 6, moves 5, first time 13/30
+  B: n = 8, moves 10, first time 25/56
+  B: n = 10, moves 15, first time 41/90
+  B: n = 12, moves 22, first time 61/132
+Theorem A: 34 (n, r) pairs, 0 failures; Theorem B: 9 orders, 0 failures
+first time x for 3 <= r < ceil(n/2) (covered by neither theorem):
+  n = 6: 
+  n = 7: r=3: 15/49 (5 moves)
+  n = 8: r=3: 17/56 (6 moves)
+  n = 9: r=3: 19/63 (8 moves), r=4: 19/81 (6 moves)
+  n = 10: r=3: 31/100 (10 moves), r=4: 7/30 (7 moves)
+  n = 11: r=3: 17/55 (13 moves), r=4: 23/99 (9 moves), r=5: 23/121 (7 moves)
+  n = 12: r=3: 37/120 (14 moves), r=4: 25/108 (10 moves), r=5: 25/132 (8 moves)

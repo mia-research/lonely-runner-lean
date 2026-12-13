@@ -25794,3 +25794,45 @@ These are the "four fast readings" short-wait obligation of `ORDER6_PLAN_v4` §4
 - arrangements whose nearest order-`(n − 1)` grid is too far for the add-on's wait (on the E1077 samples, the share on a grid falls as `n` rises).
 
 Route C trees for `b ∈ [8, 16]`: Lean build still running. Nothing pushed.
+
+## E1079 (2026-12-14): several add-ons at separated scales [L]; target forms converted to the conjecture, and `ExistenceAt8 ↔ LonelyRunnerAt8` [L]; Lean integration survey; three colleague notes checked; the gap cover at `B = 30`, `W = 3/8` does not close [T exact]
+
+**Map:** general-order arrangement layer (`Spec/ArrangementGridN.lean` §13, `Spec/EquivalenceBridgesN.lean`). The order-eight bridge is a conversion between two statements of the order-eight target; it proves neither. The rest is order six, a lower-order study case under RULES v6 rule 3. Follows E1078.
+
+Owner, chat 2026-12-14:
+- *"Lets look at the whole lean and see if there aren't areas that now integrate that extend or the newer proofs might assist areas where formally it had be a parital result for example. Also we should commit and push what we have so far."*
+- *"Yes several add-ons"*.
+- On the push target, which was asked because `origin` is public: "Both".
+
+Pushed before this entry:
+- nested `d3a62f77`, to `n8cloud` (private; new branch there) and `origin` (public);
+- outer `6dad48ca`, to `backup` (private) and `origin` (public).
+
+- [L] `ArrangementGridN.lean` §13 (nested 50c0f202):
+  - `run_clear`, `step_run`: a phase stepping by `ρ = circDist r > 0` is clear on `L` consecutive laps (`L ρ ≤ 1 − 2/n`), entered within `⌈1/ρ⌉` laps of any start.
+  - `nested_runs`: add-ons `0, …, K − 1` whose runs nest, `⌈1/ρ_{j+1}⌉ + L_{j+1} ≤ L_j`, are all clear together within `Σ ⌈1/ρ_j⌉` laps.
+  - `moved_grid_addons_lon` (`n ≥ 4`, `p ≥ 2`, `K ≥ 1`): a moved grid of order `p` plus `K` such add-ons, with the drift budget for `Σ ⌈1/ρ_j⌉` laps. The subject is lonely at `(p m + 1)/(p h)` for some `m ≤ Σ ⌈1/ρ_j⌉`.
+  - Axioms (`grid/order6_grid_axioms_v1.out`): each `[propext, Classical.choice, Quot.sound]`; no `sorry`, `native_decide` or `admit` in the file; `lake build LonelyRunner.LRC.Spec.ArrangementGridN`, 2554 jobs, completed.
+- [T exact] `grid/nested_addons_example_v1.py/.out`, order six, exact grid of step `1`:
+  - (1) Grid readings `2, 4` and add-ons `1/100, 101/10, 7/2` (nested `L = 66, 6, 1`): the first lonely grid lap is `m = 18`, within the bound `112`.
+  - (2) Grid readings `2, 3, 4` and add-ons `1/2, 7/2` at one scale: no grid instant `(6m ± 1)/6` is lonely (period `2` in `m`), and the first lonely instant is `t = 7/18`. Two add-ons at one scale can block every grid instant, so the nesting hypothesis is not removable from the grid-instant form.
+  - Rule 10 for (2): (i) the two add-ons have the same step `1/2` per grid lap and differ by `3`, so at every grid instant their phases differ by exactly `1/2` mod 1. (ii) Each add-on's phase alternates between distance `1/12` and `5/12` from the integers. Exactly one of the two is at `1/12` at each grid instant: `1/2` blocks `t = 1/6, 11/6, 13/6`, and `7/2` blocks `t = 5/6, 7/6, 17/6, 19/6` (in the `.out`). (iii) The lonely instant `7/18 = 7/(6·3)` is the lap-1 exit of grid reading `3`, a cascade move, not a grid instant. It is a different mechanism: there the distances are `2/9, 1/6, 4/9, 7/36, 13/36`.
+- [L] `EquivalenceBridgesN.lean` (nested 3d85adee):
+  - `cascade_iff_lr`, `flank_iff_lr`, `capped_iff_lr`, `FAM_iff_lr` (each `↔ LonelyRunnerAtN n`, `n ≥ 2`) and `congruence_of_lr`.
+  - `existenceAt8_iff` (`Iff.rfl`), `lonelyRunnerAt8_iff`, and `existenceAt8_iff_lonelyRunnerAt8`. Before this, `ExistenceAt8` and `LonelyRunnerAt8` were linked only through `EightResidual`.
+  - `one_mover_lon`: the one-mover case of `GridDisplacement`.
+  - Axioms (`grid/equivalence_bridges_axioms_v1.out`): each `[propext, Classical.choice, Quot.sound]`; `lake build LonelyRunner.LRC.Spec.EquivalenceBridgesN`, 2555 jobs, completed.
+- Survey of the Lean tree (read-only agent; findings with file and line, recorded here as its report):
+  - No owed `Prop` and no remaining `sorry` is settled by the new theorems. `Theorem121_Main.lean:346` reduces to `LonelyRunnerAtN n` but stays open for general `n`.
+  - `GridDisplacement` and `LapBound` get special cases only. `moved_grid_addon_lon` at `p = n` forces `D = 0`, so it gives `GridDisplacement n δ` for no `δ > 0`.
+  - Out-of-date comments, not edited: `DoorsN.lean:405-411` (the "excess" remark, which also points to a findings block that does not exist); `Target.lean:40-45, 431-447, 474-476`; `Fresh/Nv_Target.lean:443`; `IntLRC_4_Bienia.lean:416` ("Path B — `sorry`", but there is no `sorry`); `IntLRC_4.lean`, lines 19, 51, 58, 109; `Theorem101_DI.lean:220-223`.
+  - Fresh's `NatLonely8` (`-- STANDING: OWED`) is equivalent to `LonelyRunnerAtN 8` once `existenceAtN_of_lr` is ported to Fresh.
+  - Duplicates: nine copies of `circDist (x + k) = circDist x` and six of the negation lemma. `clear_of_mem` duplicates `OrderFourWordsN.clear_of_between_n`. `bhk_prop11_orbit_escape` follows from `step_clear`.
+- [T exact] Colleague notes of 2026-12-13, `grid/deleted_blocker_check_v1.py/.out`:
+  - "Deleted blocker windows": Theorem A holds on 34 of 34 `(n, r)` pairs and Theorem B on 9 of 9 orders (`n = 4` to `12`); the note's four move counts reproduce.
+  - The families `{1, …, n} \ {r}` are a grid with the add-on in the subject's slot (`n ≡ 0` mod `n`), the case `grid_addon_lon` excludes.
+  - First times for `3 ≤ r < ⌈n/2⌉`, outside both theorems, are recorded in the `.out`.
+  - "After the two-way reduction": its §2 lemma (rational rank `≥ n − 2`) gives a strictly lonely instant from density of the linear phase flow on a subtorus. It gives no time bound and no word. With a lonely instant in hand, `first_isolation_of_fixed` would place the cascade's landing at or before it. Not checked or formalised here: it needs a density statement for linear flows on a subtorus in Lean, which this session did not look for. Its (E) and (R) restatements are the `ExistenceAtN` form with a first lonely instant at a band edge.
+- [T exact, search only] Gap cover at `B = 30`, `λ = 1/4`, `W = 3/8` (`gap/cover_lowB_v2_B30_W3o8.out`, 1,993 s) does not close. Unresolved cells (side `≤ 1/64`): far 50,003; near `k = 1`: 7,977; near `k = 2`: 130; near `k = 3` to `5`: 0. The runs at `B = 30` (`W = 5/16`), `24` and `20` are running, slowed by the route C Lean build, with buffered output and a 2-hour cap.
+
+**Consequence:** With several add-ons, the owner's grid picture is [L] (`moved_grid_addons_lon`) under these hypotheses: `n ≥ 4`, `p ≥ 2`, `K ≥ 1`, nested runs `⌈1/ρ_{j+1}⌉ + L_{j+1} ≤ L_j` with `L_j ρ_j ≤ 1 − 2/n`, and the drift budget for `Σ ⌈1/ρ_j⌉` laps. The lonely instant is then a grid instant. Same-scale add-ons can block every grid instant while the subject is lonely elsewhere, so a general several-add-on statement needs non-grid instants. The order-eight target is now one statement in two equivalent forms in Lean. `six_high_bounded` stays at `b ≥ 100` (Lean); `B = 50` closes as a search and `B = 30` with `W = 3/8` does not.

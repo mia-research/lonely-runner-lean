@@ -28,3 +28,7 @@
 'LRC.SpecN.ArrangementGrid.grid_addon_on_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LRC.SpecN.ArrangementGrid.circDist_sub_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LRC.SpecN.ArrangementGrid.moved_grid_addon_lon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.ArrangementGrid.run_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.ArrangementGrid.step_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.ArrangementGrid.nested_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.ArrangementGrid.moved_grid_addons_lon' depends on axioms: [propext, Classical.choice, Quot.sound]

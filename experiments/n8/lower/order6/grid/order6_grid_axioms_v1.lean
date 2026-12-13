@@ -30,3 +30,7 @@ open LRC.SpecN.ArrangementGrid
 #print axioms LRC.SpecN.ArrangementGrid.grid_addon_on_grid
 #print axioms LRC.SpecN.ArrangementGrid.circDist_sub_abs_le
 #print axioms LRC.SpecN.ArrangementGrid.moved_grid_addon_lon
+#print axioms LRC.SpecN.ArrangementGrid.run_clear
+#print axioms LRC.SpecN.ArrangementGrid.step_run
+#print axioms LRC.SpecN.ArrangementGrid.nested_runs
+#print axioms LRC.SpecN.ArrangementGrid.moved_grid_addons_lon
