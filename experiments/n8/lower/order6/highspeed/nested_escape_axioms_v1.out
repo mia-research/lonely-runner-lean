@@ -1,0 +1,2 @@
+'LRC.SpecN.NestedEscape.frozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.NestedEscape.nested_escape' depends on axioms: [propext, Classical.choice, Quot.sound]

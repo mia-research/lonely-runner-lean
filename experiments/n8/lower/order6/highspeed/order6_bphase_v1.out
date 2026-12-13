@@ -1,0 +1,18 @@
+phi=3                  region C: failures 130 of 3000
+      of these, some q/b within 1/b of an even integer: 111
+phi=3                  region D: failures 5 of 1500
+      of these, some q/b within 1/b of an even integer: 5
+phi=3                  region S: failures 37 of 3000
+      of these, some q/b within 1/b of an even integer: 0
+phi in {2,3,4}         region C: failures 6 of 3000
+      b=62.859 offsets 18.136, 19.229, 314.371; c/b~5/4 (|diff|*b=2.422), d/b~4/3 (|diff|*b=1.724), e/b~6/1 (|diff|*b=0.077) (rounded)
+      b=14.515 offsets 1.209, 12.188, 72.393; c/b~1/1 (|diff|*b=1.209), d/b~7/4 (|diff|*b=1.302), e/b~6/1 (|diff|*b=0.183) (rounded)
+      b=19.380 offsets 4.105, 23.247, 96.992; c/b~5/4 (|diff|*b=0.740), d/b~9/4 (|diff|*b=0.977), e/b~6/1 (|diff|*b=0.094) (rounded)
+      b=15.852 offsets 7.726, 8.121, 79.066; c/b~3/2 (|diff|*b=0.200), d/b~3/2 (|diff|*b=0.195), e/b~6/1 (|diff|*b=0.193) (rounded)
+      b=48.350 offsets 30.891, 32.218, 241.596; c/b~5/3 (|diff|*b=1.342), d/b~5/3 (|diff|*b=0.015), e/b~6/1 (|diff|*b=0.153) (rounded)
+      b=9.125 offsets 0.915, 9.244, 37.516; c/b~1/1 (|diff|*b=0.915), d/b~2/1 (|diff|*b=0.119), e/b~5/1 (|diff|*b=1.015) (rounded)
+phi in {2,3,4}         region D: failures 0 of 1500
+phi in {2,3,4}         region S: failures 0 of 3000
+phi in {3/2,...,9/2}   region C: failures 0 of 3000
+phi in {3/2,...,9/2}   region D: failures 0 of 1500
+phi in {3/2,...,9/2}   region S: failures 0 of 3000

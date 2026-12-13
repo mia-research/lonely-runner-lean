@@ -26035,3 +26035,29 @@ Owner, chat 2026-12-14, relaying the colleague note "Beyond the spine — residu
 - Still not in Lean, from the recent entries: the margin lift for general `n` (E1066 [P]); the fresh-opening and one-step retirement arguments and the terminal certificate of the handover notes (E1077 [P]); the gate theorem, re-entry lemma and three-fast bootstrap (`ORDER6_PLAN_v4` §6).
 
 **Consequence:** For two residue families at every order `n ≥ 4`, the cascade's landing is now [L] at an explicit instant, `1/n + 1/(nq)` or `1/n + 2/(np)`. In each, the readings that block before the landing are named, and they are the place. The deletion filter of E1085 is [L] given order `n − 1`. At order six, the samples suggest a lemma for the open high-speed regions: a common clear piece of `{1, b, c, d}` of length `2/d` in `[1, 5]` or `[7, 11]`. Such a piece settles any `e ≥ d` [L]: `OrderSixLift.exists_clear_before_six` puts an `e`-clear instant in any closed interval of length at least `2/e`, and reading `1` is clear on both windows. That the piece exists is [T exact on samples] only. The three inputs needing `[7, 11]` lie in the small-offset neighbourhood, which is not understood (Rule 10 above).
+
+## E1087 (2026-12-14): order six, high speed on the `b`-lattice — frozen readings and nested escape [L]; the lattice witnesses and the phase locks that defeat a fixed `b`-phase [T exact on samples; P]
+
+**Map:** `docs/n8/lower/ORDER6_PLAN_v5.md` §4a (new; v4 kept unchanged), the high-speed branch of order six, a lower-order study case. Follows E1086.
+
+Owner, chat 2026-12-14: *"Order six high speed"*.
+
+- [L] `LonelyRunner/LRC/Spec/NestedEscapeN.lean` (namespace `LRC.SpecN.NestedEscape`, nested 2370a304), every order `n ≥ 4`:
+  - `frozen`: if `qτ ∈ ℤ`, then `circDist (q (t₀ + jτ)) = circDist (q t₀)` for every `j`.
+  - `nested_escape`: walks `x₀ + jα` and `y₀ + jβ`; an integer `q` with `|qα − z| ≤ ε`; `circDist (qβ) > 0`; `K = max 1 ⌈2/(n · circDist (qβ))⌉`. If `circDist x₀ ≥ 1/n + Kε`, then some `k ≤ K` has both walks clear at step `kq`. The proof is `step_clear` on the second walk, with the first moving at most `Kε` (`circDist_sub_abs_le`).
+  - Axioms (`experiments/n8/lower/order6/highspeed/nested_escape_axioms_v1.out`): both `[propext, Classical.choice, Quot.sound]`. No `sorry`, `native_decide` or `admit` in the file. `lake build LonelyRunner.LRC.Spec.NestedEscapeN`, 2,555 jobs, completed.
+- [T exact on samples] `experiments/n8/lower/order6/highspeed/order6_bcentre_v1.py/.out` and `order6_bphase_v1.py/.out`. Witness family: `R_j = (6j + φ)/b ∈ [1, 5]`, where `1` and `b` are clear. Test: some `R_j` clears `c`, `d` and `e`.
+  - Regions, seed `20261214`:
+    - C: `8 < b < 100`, ratios as in E1086, 3,000 inputs;
+    - D: `100 ≤ b ≤ 1000`, `d − b > 8`, 1,500 inputs;
+    - S: `b ∈ [8, 1000]`, offsets `c − b, d − b, e − b ∈ [0, 6]`, 3,000 inputs.
+  - With `φ = 3`, the witness exists in 2,870, 1,495 and 2,963 inputs.
+  - With `φ ∈ {2, 3, 4}`, failures are 6, 0 and 0.
+  - With `φ ∈ {3/2, 2, 5/2, 3, 7/2, 4, 9/2}`, there are no failures in any region.
+- Rule 10 for the 172 failures at `φ = 3`:
+  - (i) In 116, some ratio `q/b` lies within `1/b` of an even integer: 111 of C's 130 and all 5 of D's. The other 56 are 19 in C and all 37 in S, with small offsets.
+  - (ii) [P] Exact case only: if `q = kb` with `k` an integer, then `q R_j = 6kj + kφ ≡ kφ (mod 6)` at every `j` (`frozen`). At `φ = 3` with `k` even, `q` is then blocked at every `R_j`, and at `k = 6` every integer `φ` gives `6φ ≡ 0`, while `φ = 3/2` gives `9 ≡ 3`. The failures have ratios only near such `k`: the 116 within `1/b` of an even integer, and five of the six failures at `φ ∈ {2, 3, 4}` with `e/b` within `0.2/b` of `6`. That the nearness acts like the exact case on these inputs is [OBS], not proved: the drift over the `R_j` in `[1, 5]` is about `(5/6)·b·|q/b − k|`, not shown below the margin. The sixth failure has `d/b` within `0.12/b` of `2` and `e/b` within `1.02/b` of `5`; what forces it is not understood, and that `{3/2, …, 9/2}` clears it is observed.
+  - (iii) [OBS] For the 116 and the five, a ratio near an integer `k` with `kφ ≡ 0`, the exact case of which is [P] above. This is the phase locking of E1085, read at order six's high speed. Not shown to be the same mechanism: the 56 small-offset failures (19 in C, 37 in S), the slow-offset regime of `ORDER6_PLAN_v4` §4, freed by `φ ∈ {2, 4}` on these samples, with what forces them not understood; and the sixth failure above. Unresolved.
+- Route recorded in plan v5 §4a [open]: choose `φ` to clear the frozen readings with margin, and let the moving readings escape along the lattice by `nested_escape`. Owed: a lap budget (the returns used must fit in about `2b/3` lattice instants, few for `b < 100`), the three-walk form, and the case of two walks locked at a common return time.
+
+**Consequence:** At high speed, the order-six isolation sits on the `b`-lattice, `R = (6j + φ)/b`, in every sampled input once `φ` ranges over seven values. Of the 172 failures at `φ = 3`, 116 have a ratio near an even integer, the nearly frozen case [OBS], whose exact form is [P]. The other 56, and one failure at `φ ∈ {2, 3, 4}`, are not understood. Two lemmas of the escape argument are [L] at every order `n ≥ 4`. No region of order six is newly proved: the lap budget and the three-walk lemma are owed.
