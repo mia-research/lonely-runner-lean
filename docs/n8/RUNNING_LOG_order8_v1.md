@@ -25772,3 +25772,25 @@ These are the "four fast readings" short-wait obligation of `ORDER6_PLAN_v4` §4
   - [P] The notes' fresh-opening and one-step retirement arguments and the §3 terminal certificate were checked by hand in exact rationals (report §9). Not in Lean.
 
 **Consequence:** The owner's grid-plus-add-on picture is now a theorem at every order `n ≥ 4` for exact grids, with any real step. What remains for an arbitrary arrangement is unchanged from E1076: a moved grid (drift budget), several add-ons, and arrangements far from any order-`(n − 1)` grid, which on these samples become the majority as `n` rises. The notes' terminal certificates are per-word, the kind of exact leaf certificate the route C trees compute; they bound no move count for all tuples. Route C trees for `b ∈ [8, 16]`: Lean build still running. Nothing pushed.
+
+## E1078 (2026-12-14): a moved grid plus one add-on, the drift budget, at every order `n ≥ 4` [L]
+
+**Map:** general-order arrangement layer (`Spec/ArrangementGridN.lean` §12); not an order-eight step. Follows E1077. Owner, chat 2026-12-14: *"Prove the moved grid case in Lean"*.
+
+- [L] `moved_grid_addon_lon` (nested d3a62f77), every order `n ≥ 4` and grid order `p ≥ 2`. Hypotheses:
+  - every runner but the subject `k` and the add-on `j` reads `h q_i + δ_i` from the subject, with `h > 0` any real and `q_i` nonzero mod `p`;
+  - the add-on reads `r h` with `ρ = circDist r > 0`;
+  - `|δ_i| ≤ D`, `D ≥ 0`, and the drift budget `D · (p M + 1)/(p h) ≤ 1/p − 1/n`, where `M = max 1 ⌈2/(n ρ)⌉`.
+  - Conclusion: the subject is lonely at `(p m + 1)/(p h)` for some `m ≤ M`.
+  - Proof: a grid reading's phase is `q_i/p + δ_i t` plus an integer, at distance at least `1/p − |δ_i| t` from the integers (`clear_of_int_not_dvd`, `circDist_sub_abs_le` from `circDist_lipschitz`). The add-on leaves the band within `M` laps (`step_clear`, §11).
+  - At `p = n` the slack is `0`, so only `D = 0` qualifies, which is §11. At `p = n − 1` the slack is `1/(n(n − 1))`.
+  - Axioms (`grid/order6_grid_axioms_v1.out`): `circDist_sub_abs_le`, `moved_grid_addon_lon` each `[propext, Classical.choice, Quot.sound]`. No `sorry`, `native_decide` or `admit` in the file. `lake build LonelyRunner.LRC.Spec.ArrangementGridN`, 2554 jobs, completed.
+- [T exact, one instance] `grid/moved_grid_example_v1.py/.out`: order six, `p = 5`. Subject speed `1`; grid readings `1 + D, 2, 3, 4`; add-on reading `1/10`. Then `M = 4`, and the budget is `|D| ≤ 1/126`.
+  - At `D = ±1/126` the laps `m = 2, 3, 4` are lonely.
+  - At `D = 1/20`, outside the budget, the same laps are lonely too. The budget is a sufficient condition: it charges every grid reading the worst drift at the latest lap.
+
+**Consequence:** The owner's statement "an arrangement not on a grid takes a little more time" is [L] (`moved_grid_addon_lon`) in this scope: order `n ≥ 4`, grid order `p ≥ 2`, every reading but one add-on within `D` of an order-`p` grid with no grid reading in the subject's slot mod `p`, the add-on off the grid, and `D` times the add-on's wait inside the slack. What remains for an arbitrary arrangement is unchanged:
+- several add-ons;
+- arrangements whose nearest order-`(n − 1)` grid is too far for the add-on's wait (on the E1077 samples, the share on a grid falls as `n` rises).
+
+Route C trees for `b ∈ [8, 16]`: Lean build still running. Nothing pushed.

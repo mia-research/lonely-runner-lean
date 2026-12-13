@@ -1,0 +1,3 @@
+D = 1/126   within budget: True  lonely grid laps m <= 4: [2, 3, 4]
+D = -1/126  within budget: True  lonely grid laps m <= 4: [2, 3, 4]
+D = 1/20    within budget: False lonely grid laps m <= 4: [2, 3, 4]
