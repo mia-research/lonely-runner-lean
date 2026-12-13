@@ -25705,3 +25705,46 @@ Rule 10 (the box maxima). (i) Feature: the box maximum falls from `95/11` at `b 
 **Correction to E1074.** Owner's rule above, and RULES v6 rule 2. E1074 reported results of a floating-point enumeration (`order6_path_map_v1.py`, region feasibility by HiGHS LP): the per-box leaf counts, the landing histograms, "no leaf reaches `R = 4`" for `b ≥ 4`, and "on the mapped region the largest landing is `95/11`", with `95/11` named as the candidate `K_6`. These are indicative only, not results; a tag was not an exact re-check. The exact parts of E1074 stand: the four top-chamber bounds (`37/5`, `95/11`, `361/85`, `18259/5819`), each an exact LP certificate on one chamber, and the two-word analysis (`grid/order6_path_map_twowords_v1.out`). Exact confirmation of a box maximum needs every leaf of the box: the route C Lean trees prove every move (floating point only proposes branches) and `R < 11` at each leaf, and an exact bound on each leaf's chamber is then owed. The floating-point slices for `b ∈ [16, 30]` (`grid/path_map_b16_17_r2.out` and others, uncommitted) were stopped on 2026-12-14 and are not reported.
 
 **Consequence:** The owner's arrangement reduction holds as an equivalence in Lean at every order `n ≥ 2`: the conjecture is the statement that every set of at most `n − 1` positive readings has a lonely instant (`existenceAtN_iff_lr`), so the reading space `1 ≤ b ≤ c ≤ d ≤ e` of the order-six plan is the whole of order six, and repeated readings and the subject's position add no cases. The obligation it leaves is the one plan target 1 states: a lonely instant for every reading tuple. Nothing pushed.
+
+## E1076 (2026-12-14): order six as five plus one: the owner's example `(1, 11/10, 3, 4, 5, 6)` exact; located order-five instants on the open regions [T exact on samples]; an exact grid plus one add-on waits at most `max(1, ⌈1/(3ρ)⌉)` laps [P; T exact]
+
+**Map:** order six, lower-order study case under RULES v6 rule 3, not an order-eight step; open regions of `ORDER6_PLAN_v4` §3 (high-speed branch). Follows E1075. Owner, chat 2026-12-14:
+- *"lets look at what is need here and investigate and explore this area"*;
+- *"I think we now need to import lower orders because for example 1,1.1,3 4,5, 6 can be view as a order 5 global isolations proximity with 1,3 and an addon so a 5+1 scenarion"*;
+- *"Just like 1, 1.1, 3, 4, 5, 6 takes 1.1 a lap(s) to eventually compound the separation between 1 and 1.1 for isolation any arrangement not directly relatable to a arrangemnt will just take a little more time for the isolation to appear"*.
+
+Order five is the owner's native order (ruling 2026-09-25). Report: `docs/n8/lower/ORDER6_FIVE_PLUS_ONE_v1.md`.
+
+- [T exact] The owner's example, `grid/owner_example_1_11_v1.py/.out`:
+  - Subject `1` lands at `R = 11/10` (`t = 11/6`), 3 moves; every other subject lands at `R = 1`.
+  - For subject `1`, the readings `2, 3, 4, 5` are clear at every `t = m + 1/6`, `m + 5/6` (`m < 10`). The first of these instants that also clears the add-on reading `1/10` is `t = 11/6`.
+  - The structure is an exact order-six grid with the subject's slot otherwise empty. Mod 5 the speeds are `1, 3, 4, 0, 1`.
+- [P, from the Lean statements] `six_high_fast` (`e ≥ 5d`) and `six_slow_end` (`b ≤ 25/24`) use order five on four readings with existence only (`lift_interval`: window `|R − S| ≤ 1/(5r)`, `S ∈ [6/5, 24/5)`). An add-on between those two needs the order-five instant located.
+- [T exact on 150 samples per region, seed 1; restricted form] Located order-five instants, `grid/five_plus_one_v3.py`, `five_plus_one_gap{1,2,3}_v3.out`. The grid is `t = k/(5h)` with the four non-add-on readings `h q_i`, `q_i` nonzero mod 5, and drift `≤ 1/30`.
+  - Witnesses: 66 of 150 for `8 < b < 100`; 38 for `b ≥ 100`, `d − b > 8`; 133 for `b ≤ 8` with one ratio in `(2, 5)`.
+  - Residues also distinct mod 5: 5, 4 and 9 respectively.
+  - Witnesses at the cascade landing: 0 in every region.
+  - Superseded versions, not evidence: `v1` (vacuous: every band exit is a grid instant) and `v2` (required distinct residues; 48 of 450).
+- [T exact on the same samples] Landings, `grid/open_region_landings_v1.py/.out`: max `R` `775000000/553824999`, `54500/51959`, `3500/1481`; max `(R − 1) b` (exact, rounded here to 2 places) `4.09`, `7.28`, `4.81`.
+  - Rule 10 for these early landings: (i) bounded ratios with `b` large land within about `1.2` laps of `b` after the gate; (ii) not understood; (iii) not decided.
+- [P; T exact for `r = a/q`, `q ≤ 60`, `0 < r ≤ 30`: 33,055 tested, 0 violations] Exact grid plus one add-on of reading `r h`, `grid/grid_addon_wait_v1.py/.out`.
+  - The subject is lonely at `t = (6m + 1)/(6h)` for some `m ≤ max(1, ⌈1/(3ρ)⌉)`, `ρ = dist(r, Z)`, unless `r` is an integer divisible by 6.
+  - Argument: the add-on's phase steps by `ρ` per grid lap and cannot step over the clear arc of length `2/3`.
+  - Lean owed.
+- [T exact on 24 cases] Grid moved off, `grid/grid_addon_drift_v1.py/.out`: speeds `1, 1 + σ, 3 + ε, 4 − ε, 5 + 2ε, 6`, `σ` from `1/10` to `1/100`, `ε` up to `1/10`.
+  - The cascade instant over the exact-grid instant lies in `[20/23, 67/55]`, and equals `1` for `ε ≤ 1/1000`.
+  - Rule 10 for the 13 cases with `t ≠ t0` (`grid/grid_addon_drift_why_v1.py/.out`): (i) `ε ≥ 1/200`, the cascade instant is never a grid instant, 4 are the gate `R = 1`; (ii) the one later case (`σ = ε = 1/10`) has the moved reading `21/10` in the band at `t0` (drift budget); in the 12 earlier ones the cascade meets a non-grid lonely instant first (in 5 of them `t0` is still lonely), and why those instants are lonely is not understood; (iii) later: drift budget; earlier: a different mechanism, not identified.
+  - At `p = 6` a grid reading with residue `±1` has zero slack at grid instants.
+
+**Consequence:** On the samples and the 24-case family, the owner's statement holds: an arrangement near a grid plus one add-on is isolated, with the add-on's extra wait bounded by `⌈1/(3ρ)⌉` grid laps when the grid is exact. Three things are owed for every arrangement:
+- the exact-grid bound in Lean;
+- the drift budget (the wait must fit in `slack/δ`, which is zero for residues `±1` at `p = 6`);
+- more than one add-on.
+
+These are the "four fast readings" short-wait obligation of `ORDER6_PLAN_v4` §4 read in grid terms. The route C trees for `b ∈ [8, 16]` are generated (all eight boxes, no failures) and their Lean build is running. Nothing pushed.
+- [T exact on 100 samples per order, two spreads; restricted form] Grid nearness by order (owner, chat 2026-12-14: *"As n increases, it becomes harder and harder for arrangements not to be near grid global isolations because you are adding runner between the slowest and fastest"*), `grid/grid_nearness_by_order_v1.py`, `grid_nearness_by_order_s{1,4}_v1.out`; report §7. Readings uniform on `[1, S(n − 1)]`, `S ∈ {1, 4}`; located grid of order `p = n − 1`.
+  - Witnesses with all readings on the grid, `n = 4` to `9`: `S = 1`: 90, 52, 19, 3, 0, 0 of 100; `S = 4`: 95, 70, 27, 4, 2, 0.
+  - With one add-on: `S = 1`: 100, 97, 92, 43, 6, 4; `S = 4`: 100, 99, 86, 43, 10, 1.
+  - Global witnesses (distinct residues): 0 of 1,200. Witnesses at the landing: 0 of 1,200.
+  - `S = 1`: every landing is `R = 1` (the first-gate slab). `S = 4`: max landing `R` at most about `2.02` at every `n`.
+  - On these samples grid witnesses get rarer as `n` rises; the landing stays early without them.

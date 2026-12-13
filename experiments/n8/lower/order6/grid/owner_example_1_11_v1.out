@@ -1,0 +1,7 @@
+subject 1     d_min 1/10  readings ['1', '20', '30', '40', '50'] landing R = 11/10, moves 3
+subject 11/10 d_min 1/10  readings ['1', '19', '29', '39', '49'] landing R = 1, moves 0
+subject 3     d_min 1     readings ['1', '19/10', '2', '2', '3'] landing R = 1, moves 0
+subject 4     d_min 1     readings ['1', '1', '2', '29/10', '3'] landing R = 1, moves 0
+subject 5     d_min 1     readings ['1', '1', '2', '39/10', '4'] landing R = 1, moves 0
+subject 6     d_min 1     readings ['1', '2', '3', '49/10', '5'] landing R = 1, moves 0
+subject 1: every t = m + 1/6, m + 5/6 (m < 10) clears 2, 3, 4, 5; first also clearing 1/10: t = 11/6 , R = 6 t / 10 = 11/10
