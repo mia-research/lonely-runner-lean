@@ -16,6 +16,8 @@ radius it shares) blocks until `T* = 1/(n δ)`, the instant the lead is one slot
 * `core_periodic` — integer readings repeat every unit of time (the minor return).
 * `neighbour_anchor` — the neighbour's readings `δ` and an integer core `C` with no reading divisible
   by `n`, `δ ≤ 1 − 2/n`: the first core-clear instant `t₁ ≥ T*` is the first lonely instant.
+* `least_core_clear`, `neighbour_lands`, `six_neighbour_lands` — the least core-clear instant
+  `t₁ ≥ T*` exists (and `t₁ < T* + 1`), so the neighbour's rule holds with no hypothesis on `t₁`.
 * `neighbour_six_thirty` — order six, `δ = 1/30`, core `{1, 2, 3, 4}`: lonely at `31/6`, not before.
 
 No `sorry`, no `native_decide`, no new axioms.
@@ -218,5 +220,68 @@ theorem neighbour_six_thirty :
   obtain ⟨h1, -, h2⟩ := neighbour_anchor (n := 6) (by norm_num) (by norm_num : (0 : ℝ) < 1 / 30)
     (by norm_num) _ hC (by rw [hT]; norm_num) hcore hmin
   exact ⟨h1, hcore, h2⟩
+
+/-- **The least anchor exists.**  For a finite integer core with no reading divisible by `n` and any
+`T`, there is a least instant `t₁ ≥ T` at which the core is clear, and `t₁ < T + 1`. -/
+theorem least_core_clear {n : ℕ} (hn : 2 ≤ n) (C : Finset ℕ) (hC : ∀ c ∈ C, c % n ≠ 0) (T : ℝ) :
+    ∃ t₁ : ℝ, T ≤ t₁ ∧ t₁ < T + 1 ∧ (∀ c ∈ C, (n : ℝ)⁻¹ ≤ circDist ((c : ℝ) * t₁)) ∧
+      ∀ s : ℝ, T ≤ s → s < t₁ → ∃ c ∈ C, circDist ((c : ℝ) * s) < (n : ℝ)⁻¹ := by
+  set L : ℤ := ⌈T - (n : ℝ)⁻¹⌉ with hL
+  have hL1 : T - (n : ℝ)⁻¹ ≤ L := Int.le_ceil _
+  have hL2 : (L : ℝ) < T - (n : ℝ)⁻¹ + 1 := Int.ceil_lt_add_one _
+  set s₀ : ℝ := L + (n : ℝ)⁻¹ with hs₀
+  have hs₀clr : ∀ c ∈ C, (n : ℝ)⁻¹ ≤ circDist ((c : ℝ) * s₀) := fun c hc =>
+    core_clear_grid hn c (hC c hc) L
+  set S : Set ℝ := {s | T ≤ s ∧ s ≤ s₀ ∧ ∀ c ∈ C, (n : ℝ)⁻¹ ≤ circDist ((c : ℝ) * s)} with hS
+  have hne : S.Nonempty := ⟨s₀, by linarith, le_refl _, hs₀clr⟩
+  have hbdd : BddBelow S := ⟨T, fun s hs => hs.1⟩
+  have hclosed : IsClosed S := by
+    have h1 : IsClosed {s : ℝ | T ≤ s} := isClosed_le continuous_const continuous_id
+    have h2 : IsClosed {s : ℝ | s ≤ s₀} := isClosed_le continuous_id continuous_const
+    have h3 : IsClosed {s : ℝ | ∀ c ∈ C, (n : ℝ)⁻¹ ≤ circDist ((c : ℝ) * s)} := by
+      have : {s : ℝ | ∀ c ∈ C, (n : ℝ)⁻¹ ≤ circDist ((c : ℝ) * s)} =
+          ⋂ c ∈ C, {s : ℝ | (n : ℝ)⁻¹ ≤ circDist ((c : ℝ) * s)} := by
+        ext s; simp
+      rw [this]
+      exact isClosed_biInter fun c _ =>
+        isClosed_le continuous_const (circDist_continuous.comp (continuous_const.mul continuous_id))
+    have : S = {s : ℝ | T ≤ s} ∩ ({s : ℝ | s ≤ s₀} ∩ {s : ℝ | ∀ c ∈ C, (n : ℝ)⁻¹ ≤ circDist ((c : ℝ) * s)}) := by
+      ext s; simp [hS]
+    rw [this]; exact h1.inter (h2.inter h3)
+  have hmem : sInf S ∈ S := hclosed.csInf_mem hne hbdd
+  refine ⟨sInf S, hmem.1, by linarith [hmem.2.1], hmem.2.2, fun s hs hst => ?_⟩
+  by_contra hno
+  push_neg at hno
+  have : s ∈ S := ⟨hs, by linarith [hmem.2.1], hno⟩
+  exact absurd (csInf_le hbdd this) (not_le.mpr hst)
+
+/-- **The neighbour lands at the least anchor, unconditionally.**  Readings `δ` (`0 < δ ≤ 1 − 2/n`)
+and a finite integer core with no reading divisible by `n`: some `t₁ ∈ [T*, T* + 1)` is lonely for
+`δ` and the core, it is the least core-clear instant at or after `T*`, and no earlier positive
+instant is lonely. -/
+theorem neighbour_lands {n : ℕ} (hn : 2 ≤ n) {δ : ℝ} (hδ : 0 < δ) (hδ1 : δ ≤ 1 - 2 / n)
+    (C : Finset ℕ) (hC : ∀ c ∈ C, c % n ≠ 0) :
+    ∃ t₁ : ℝ, 1 / (n * δ) ≤ t₁ ∧ t₁ < 1 / (n * δ) + 1 ∧
+      (∀ s : ℝ, 1 / (n * δ) ≤ s → s < t₁ → ∃ c ∈ C, circDist ((c : ℝ) * s) < (n : ℝ)⁻¹) ∧
+      (n : ℝ)⁻¹ ≤ circDist (δ * t₁) ∧ (∀ c ∈ C, (n : ℝ)⁻¹ ≤ circDist ((c : ℝ) * t₁)) ∧
+      ∀ s : ℝ, 0 < s → s < t₁ →
+        circDist (δ * s) < (n : ℝ)⁻¹ ∨ ∃ c ∈ C, circDist ((c : ℝ) * s) < (n : ℝ)⁻¹ := by
+  obtain ⟨t₁, hT, hT1, hcore, hmin⟩ := least_core_clear hn C hC (1 / (n * δ))
+  exact ⟨t₁, hT, hT1, hmin, neighbour_anchor hn hδ hδ1 C hC hT hcore hmin⟩
+
+/-- **Order six, the neighbour `5` in `1, 2, 3, 4, 5, 5 + δ`** (readings `δ, 1, 2, 3, 4`),
+`0 < δ ≤ 2/3`: lonely at the least instant `t₁ ∈ [1/(6δ), 1/(6δ) + 1)` at which `1, 2, 3, 4` are
+clear, and at no earlier positive instant. -/
+theorem six_neighbour_lands {δ : ℝ} (hδ : 0 < δ) (hδ1 : δ ≤ 2 / 3) :
+    ∃ t₁ : ℝ, 1 / (6 * δ) ≤ t₁ ∧ t₁ < 1 / (6 * δ) + 1 ∧
+      (6 : ℝ)⁻¹ ≤ circDist (δ * t₁) ∧
+      (∀ c ∈ ({1, 2, 3, 4} : Finset ℕ), (6 : ℝ)⁻¹ ≤ circDist ((c : ℝ) * t₁)) ∧
+      ∀ s : ℝ, 0 < s → s < t₁ →
+        circDist (δ * s) < (6 : ℝ)⁻¹ ∨
+          ∃ c ∈ ({1, 2, 3, 4} : Finset ℕ), circDist ((c : ℝ) * s) < (6 : ℝ)⁻¹ := by
+  obtain ⟨t₁, h1, h2, -, h3, h4, h5⟩ := neighbour_lands (n := 6) (by norm_num) hδ
+    (by norm_num; linarith) ({1, 2, 3, 4} : Finset ℕ) (by decide)
+  push_cast at h1 h2 h3 h4 h5
+  exact ⟨t₁, h1, h2, h3, h4, h5⟩
 
 end LRC.SpecN.SlotExit
