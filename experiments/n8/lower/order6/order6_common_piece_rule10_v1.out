@@ -1,0 +1,51 @@
+p = c-b, D = d-b, b; longest piece x d (exact clear set); 4 - min s(R) (slow-offset prediction); argmin R
+  p=0.716 D=1.928 b=79.5   piece*d=1.9385   4-min s=2.0722   at R=1.000
+  p=0.739 D=1.900 b=91.3   piece*d=1.9809   4-min s=2.1004   at R=1.000
+  p=0.743 D=2.099 b=94.9   piece*d=1.8997   4-min s=1.9008   at R=1.000
+  p=0.765 D=2.122 b=55.9   piece*d=1.8529   4-min s=1.8784   at R=1.000
+  p=0.770 D=1.997 b=78.5   piece*d=1.9896   4-min s=2.0027   at R=1.000
+  p=0.780 D=2.011 b=85.0   piece*d=1.9882   4-min s=1.9888   at R=1.000
+  p=0.847 D=1.990 b=58.9   piece*d=1.9380   4-min s=2.0102   at R=1.000
+  p=1.033 D=1.961 b=73.3   piece*d=1.8876   4-min s=2.0394   at R=1.000
+  p=1.235 D=1.879 b=51.6   piece*d=1.9974   4-min s=2.1209   at R=1.000
+  p=0.765 D=2.122 b=223.6   piece*d=1.8379   4-min s=1.8784   at R=1.000
+  p=0.847 D=1.990 b=235.5   piece*d=1.9634   4-min s=2.0102   at R=1.000
+
+Grid p, D in steps of 1/20 over p in (0, 8], D - p in [0, 8]: points with min_R s(R) > 2
+  count 22 of 25760
+  p=7/10 D=41/20 min s=2.050 at R=1.000
+  p=7/10 D=21/10 min s=2.002 at R=2.860
+  p=3/4 D=41/20 min s=2.050 at R=1.000
+  p=3/4 D=21/10 min s=2.100 at R=1.000
+  p=3/4 D=43/20 min s=2.094 at R=2.790
+  p=3/4 D=11/5 min s=2.047 at R=2.730
+  p=3/4 D=9/4 min s=2.002 at R=2.670
+  p=17/20 D=51/20 min s=2.005 at R=2.350
+  p=9/10 D=27/10 min s=2.004 at R=2.220
+  p=19/20 D=57/20 min s=2.001 at R=4.210
+  p=21/20 D=63/20 min s=2.001 at R=3.810
+  p=13/10 D=41/20 min s=2.050 at R=1.000
+  p=27/20 D=41/20 min s=2.050 at R=1.000
+  p=27/20 D=21/10 min s=2.100 at R=1.000
+  p=7/5 D=21/10 min s=2.002 at R=2.860
+  p=7/5 D=43/20 min s=2.094 at R=2.790
+  p=29/20 D=11/5 min s=2.047 at R=2.730
+  p=3/2 D=9/4 min s=2.002 at R=2.670
+  p=17/10 D=51/20 min s=2.005 at R=2.350
+  p=9/5 D=27/10 min s=2.004 at R=2.220
+  p=19/10 D=57/20 min s=2.001 at R=4.210
+  p=21/10 D=63/20 min s=2.001 at R=3.810
+
+Spread at the window edges and inside, for the 11 inputs and the AP offsets p = 1, D = 2
+  p=0.716 D=1.928  s(1)=1.928  s(5)=2.419  min inside=2.024
+  p=0.739 D=1.900  s(1)=1.900  s(5)=2.502  min inside=1.995
+  p=0.743 D=2.099  s(1)=2.099  s(5)=2.286  min inside=2.124
+  p=0.765 D=2.122  s(1)=2.122  s(5)=2.173  min inside=2.165
+  p=0.770 D=1.997  s(1)=1.997  s(5)=2.150  min inside=2.097
+  p=0.780 D=2.011  s(1)=2.011  s(5)=2.102  min inside=2.112
+  p=0.847 D=1.990  s(1)=1.990  s(5)=2.051  min inside=2.089
+  p=1.033 D=1.961  s(1)=1.961  s(5)=2.197  min inside=2.059
+  p=1.235 D=1.879  s(1)=1.879  s(5)=2.781  min inside=1.973
+  p=0.765 D=2.122  s(1)=2.122  s(5)=2.173  min inside=2.165
+  p=0.847 D=1.990  s(1)=1.990  s(5)=2.051  min inside=2.089
+  p=1.000 D=2.000  s(1)=2.000  s(5)=2.000  min inside=2.100

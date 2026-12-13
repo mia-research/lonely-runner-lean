@@ -1,0 +1,3 @@
+readings c=100 d=302/3 e=30401/300; window [59/20, 61/20] (length 1/10, 1.6666666666666667 turns of c)
+common clear set of c, d, e in the window: [(Fraction(59, 20), Fraction(89700, 30401)), (Fraction(92100, 30401), Fraction(915, 302)), (Fraction(921, 302), Fraction(61, 20))]
+first common clear piece after the window: (Fraction(61, 20), Fraction(61, 20)) (wait from window end: 0.0000)

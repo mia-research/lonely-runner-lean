@@ -1,0 +1,28 @@
+b in [40, 80], ratios c/b, d/c in [1, 2]: 0 of 4000 without a common piece of length 2/d
+b in [200, 400], ratios c/b, d/c in [1, 2]: 0 of 3000 without a common piece of length 2/d
+b in [40, 80], ratios c/b, d/c in [1, 1.1]: 23 of 4000 without a common piece of length 2/d
+  c-b=0.7074 d-b=1.9295 b=50.79 piece*d=1.9107
+  c-b=0.7312 d-b=2.1665 b=62.11 piece*d=1.9842
+  c-b=0.7414 d-b=1.9838 b=55.69 piece*d=1.8271
+  c-b=0.7607 d-b=2.1780 b=73.59 piece*d=1.9169
+  c-b=0.7835 d-b=1.9964 b=67.06 piece*d=1.9481
+  c-b=0.7867 d-b=2.3013 b=43.08 piece*d=1.9925
+  c-b=0.8293 d-b=1.9650 b=51.79 piece*d=1.9133
+  c-b=0.8309 d-b=2.0349 b=41.60 piece*d=1.9308
+  c-b=0.8653 d-b=1.9708 b=79.85 piece*d=1.9020
+  c-b=1.0236 d-b=2.0040 b=64.26 piece*d=1.9107
+  c-b=1.1140 d-b=1.9578 b=47.50 piece*d=1.9803
+  c-b=1.1193 d-b=1.9993 b=46.56 piece*d=1.8960
+  c-b=1.1413 d-b=1.9864 b=45.32 piece*d=1.8521
+  c-b=1.1965 d-b=1.9515 b=57.47 piece*d=1.9287
+  c-b=1.3215 d-b=2.0219 b=63.26 piece*d=1.9070
+  c-b=1.3244 d-b=2.0149 b=45.17 piece*d=1.9355
+  c-b=1.3329 d-b=2.0894 b=78.82 piece*d=1.9059
+  c-b=1.3535 d-b=2.0592 b=61.58 piece*d=1.9562
+  c-b=1.4221 d-b=2.2043 b=44.88 piece*d=1.8545
+  c-b=1.4442 d-b=2.2286 b=55.40 piece*d=1.9105
+  c-b=1.5099 d-b=2.3056 b=42.69 piece*d=1.9668
+  c-b=1.5147 d-b=2.2829 b=60.35 piece*d=1.9759
+  c-b=1.9749 d-b=2.9645 b=42.45 piece*d=1.9873
+b in [1000, 2000], ratios c/b, d/c in [1, 1.02]: 1 of 3000 without a common piece of length 2/d
+  c-b=0.7372 d-b=2.1313 b=1312.72 piece*d=1.9260

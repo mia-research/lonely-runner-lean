@@ -1,0 +1,2 @@
+'LRC.SpecN.OrderSixMiddle.middle_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixMiddle.middle_cover' depends on axioms: [propext, Classical.choice, Quot.sound]

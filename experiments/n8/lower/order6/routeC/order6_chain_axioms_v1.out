@@ -1,0 +1,8 @@
+'LRC.SpecN.OrderSixChain.piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixChain.lift_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixChain.six_chain_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixChain.six_chain_lift1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixChain.six_chain_lift2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixChain.six_chain_direct_landed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixChain.six_chain_lift1_landed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixChain.six_chain_lift2_landed' depends on axioms: [propext, Classical.choice, Quot.sound]

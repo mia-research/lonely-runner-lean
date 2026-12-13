@@ -1,0 +1,13 @@
+b log-uniform in [1, 8], ratios log-uniform in [1, 2]: 0 of 20000 uncovered
+b log-uniform in [1, 8], ratios log-uniform in [1, 50]: 581 of 20000 uncovered
+   uncovered ranges: b [1.043, 8.0], c/b [1.001, 49.373], d/c [1.001, 11.184], e/d [1.002, 4.994]
+b log-uniform in [1, 1000], ratios log-uniform in [1, 50]: 500 of 20000 uncovered
+   uncovered ranges: b [1.044, 929.7], c/b [1.001, 47.881], d/c [1.000, 9.481], e/d [1.000, 4.927]
+b log-uniform in [1, 1e+06], ratios log-uniform in [1, 50]: 465 of 20000 uncovered
+   uncovered ranges: b [1.053, 988756.1], c/b [1.001, 46.373], d/c [1.000, 13.323], e/d [1.002, 4.952]
+b log-uniform in [1, 1e+06], ratios log-uniform in [1, 3]: 10245 of 20000 uncovered
+   uncovered ranges: b [1.042, 998513.1], c/b [1.000, 2.999], d/c [1.000, 3.000], e/d [1.000, 2.999]
+
+Uncovered inputs by which consecutive ratios exceed 2 (b log-uniform in [1, 8] and [1, 1e6], ratios in [1, 50])
+  b in [1, 8]: 591 uncovered; {'c/b<=2,d/c<=2,e/d>2': 109, 'c/b<=2,d/c>2,e/d<=2': 108, 'c/b<=2,d/c>2,e/d>2': 114, 'c/b>2,d/c<=2,e/d<=2': 182, 'c/b>2,d/c<=2,e/d>2': 46, 'c/b>2,d/c>2,e/d<=2': 24, 'c/b>2,d/c>2,e/d>2': 8}
+  b in [1, 1e+06]: 452 uncovered; {'c/b<=2,d/c<=2,e/d<=2': 78, 'c/b<=2,d/c<=2,e/d>2': 108, 'c/b<=2,d/c>2,e/d<=2': 56, 'c/b<=2,d/c>2,e/d>2': 28, 'c/b>2,d/c<=2,e/d<=2': 172, 'c/b>2,d/c<=2,e/d>2': 5, 'c/b>2,d/c>2,e/d<=2': 5}
