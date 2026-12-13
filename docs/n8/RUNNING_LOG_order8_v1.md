@@ -25939,3 +25939,26 @@ Owner, chat 2026-12-14: *"Yes, do that next"*, answering whether the next step i
   - Not understood: why the windows always stop covering by depth `3`, or at all, in general. This is the finite statement route 1 still needs. It is checked only on this window.
 
 **Consequence:** Route 1 at order eight has two proved steps [P]. Each decided speed blocks exactly a quarter of the odd `k` at its level, so at most three decided speeds never block a level. What remains is the cover problem: four to seven quarter windows `u^(−1) W_L` cannot cover the odd residues at every level `b ≥ b0`. [open] Whether that has a finite statement, with `u` read mod a bounded power of `2`, is not shown. The windows of speeds far below `v_max` depend on `u mod 2^L` for large `L`.
+
+## E1084 (2026-12-14): route 1 in Lean — the quarter window and the union bound on dyadic instants [L]
+
+**Map:** order-eight target in whole numbers (`existenceAtN_eight_of_nat`, [L], E1082); route 1, dyadic instants `k/2^b` with `k` odd. This formalises the two [P] steps of E1083. Follows E1083.
+
+Owner, chat 2026-12-14: *"Prove union bound in Lean"*.
+
+- [L] `LonelyRunner/LRC/Spec/DyadicUnionN.lean` (namespace `LRC.DyadicUnion`, nested 81fa2142):
+  - `clear8 b d k`: `2^b ≤ 8 (d k mod 2^b) ≤ 7·2^b`, the speed `d` clear at `1/8` at `k/2^b`.
+  - `clear8_auto`: `v < b ≤ v + 3`, `u` and `k` odd → `clear8 b (2^v u) k`.
+  - `window_card` (`L ≥ 4`): at most `2^(L−3)` odd `r < 2^L` have `8r < 2^L` or `8r > 7·2^L`.
+  - `blocked_card_le` (`v + 4 ≤ b`, `u` odd): at most `2^(b−3)` odd `k < 2^b` fail `clear8 b (2^v u) k`. The proof maps `k` injectively to `(u k mod 2^b div 2^L, u k mod 2^L)` in `range 2^v × W_L`. Injectivity uses that `u` is coprime to `2^b`.
+  - `card_odd_range` (`b ≥ 1`): at least `2^(b−1)` odd numbers below `2^b`.
+  - `exists_clear_of_three` (`b ≥ 1`): every `d ∈ S` is `2^(v d) u d` with `u d` odd and `v d < b`, and at most three `d` have `v d + 4 ≤ b`. Then some odd `k < 2^b` has `clear8 b d k` for all `d ∈ S`.
+  - `lonely_of_clear8`: `clear8 b d k` → `(8 : ℝ)⁻¹ ≤ circDist (d · (k / 2^b))`.
+  - `lonely_of_three`: positive integers `S`, `b ≥ 1` above every `d.factorization 2`, and at most three `d` with `d.factorization 2 + 4 ≤ b`. Then some `t > 0` (namely `k/2^b`, `k` odd) has every `d ∈ S` at circular distance at least `1/8`.
+  - Axioms (`experiments/n8/existence/dyadic_union_axioms_v1.out`): each of the seven `[propext, Classical.choice, Quot.sound]`. No `sorry`, `native_decide` or `admit` in the file. `lake build LonelyRunner.LRC.Spec.DyadicUnionN`, 8252 jobs, completed.
+- Scope:
+  - `lonely_of_three` holds for sets of any size. At order eight it settles every set of at most seven positive integers having some level `b > v_max` with at most three speeds at `v ≤ b − 4`. Taking `b = v_max + 1`, that is at most three speeds whose 2-adic valuation is at least three below the largest.
+  - On the 7-subsets of `[1, 30]` this is 1,318,489 of 2,035,800 sets (E1083 (A), [T exact, finite window]).
+  - It does not settle sets with four or more decided speeds at every level; that is the cover problem of E1083, open.
+
+**Consequence:** Order eight is proved [L] on every set of at most seven positive integers with at most three speeds whose 2-adic valuation is three or more below the largest. This is a statement about integer sets. `existenceAtN_eight_of_nat` passes to real speeds only from the full integer statement, so it gives no real-speed region by itself. Route 1's open part is now exactly the sets with four or more such speeds.

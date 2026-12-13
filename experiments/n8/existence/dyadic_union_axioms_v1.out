@@ -1,0 +1,7 @@
+'LRC.DyadicUnion.clear8_auto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.DyadicUnion.window_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.DyadicUnion.blocked_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.DyadicUnion.card_odd_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.DyadicUnion.exists_clear_of_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.DyadicUnion.lonely_of_clear8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.DyadicUnion.lonely_of_three' depends on axioms: [propext, Classical.choice, Quot.sound]
