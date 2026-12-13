@@ -1,5 +1,7 @@
 # Order six: plan for global isolation, the cascade's type reduction, and a proof of each type (v1)
 
+**Superseded by `ORDER6_PLAN_v2.md` (E1068, 2026-12-13).**
+
 2026-12-13. Log E1067. Owner, chat 2026-12-13: *"We want a proof of global isolation, cascade reduction of
 arrangement type and proof of each type for this order"*; *"no need to push anything until we prove it"*.
 Order-six model under RULES v6 rule 3, not an order-eight step. Follows `ORDER6_DISPLACEMENT_v1.md` (E1066).

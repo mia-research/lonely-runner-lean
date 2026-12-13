@@ -1,0 +1,7 @@
+A3 trace: 1{e} -> 700/501{d} -> 70/37{c} -> 7/3{e} -> 1300/501{b} -> 7/2{d,e} -> 1900/501{c} -> 13/3
+   R=1 blockers ['e'] | 25/e blockers ['d'] | R=5 blockers ['d']
+B gate: (1) crossings 558, outside (5,7): 0 | (2) states in (5,77/13]: 20000, not to 7: 0 | (4) shallow first crossings 558, next not 7: 0
+   T_{6,1} = 77/13 ; overtaker example q=37/20 at s=6: blockers [('1', 1, Fraction(7, 1)), ('b', 2, Fraction(260, 37))]
+C cone (4): True (5): True
+D2 clear set of all five within J: [] | clear set on [1,5): [('13/12', '51/40'), ('19/12', '69/40'), ('25/12', '87/40'), ('31/12', '21/8')]
+D bootstrap sample: 0 inputs without a clear instant in [1,5)

@@ -1,0 +1,4 @@
+'LRC.SpecN.OrderSixWidth.full_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixWidth.chain_cd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixWidth.six_wide_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.OrderSixWidth.six_wide_low' depends on axioms: [propext, Classical.choice, Quot.sound]
