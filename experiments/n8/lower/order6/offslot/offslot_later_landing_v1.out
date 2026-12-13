@@ -1,0 +1,9 @@
+(1) A in [0,1): intervals [('0', '1/6'), ('1/2', '5/9')] isolated points ['1/3', '2/3', '1']
+(2) 404 cases: {'T=T*': 197, 'T-T* < D0': 167, 'T-T* > D0': 40}; violations of T - T* <= D0: [('2/7', '7/18', '1/12'), ('3/11', '154/423', '1/18'), ('2/15', '15/62', '1/12'), ('4/15', '45/128', '1/24'), ('5/17', '442/1095', '1/10'), ('5/18', '144/385', '1/15'), ('2/19', '95/234', '1/12'), ('5/19', '418/1215', '1/30'), ('3/22', '220/819', '1/9'), ('3/23', '184/855', '1/18')]
+    setters at later landings: [(('21/5',), 1), (('22/5',), 1), (('30/7',), 1), (('31/7',), 1), (('35/8',), 1), (('38/9',), 1), (('40/9',), 1), (('45/11',), 1)]
+(3) m = 5 mod 6, m <= 200: T - T* = 2m/(3(4m+1)) fails for []
+(4) refined rule: the isolated points 1/3, 2/3 of A are equality points and are lost once eta > 0;
+    the trajectory enters the next interval of A, whose left edge has moved to c - eta/4 (reading 4 + delta binds):
+    tau* not in A, c = 1/2 if tau* < 1/2 else 1:  predicted T - T* = 4(c - tau*)/(4 + delta)
+    207 cases with tau* not in A: rule exact in 207; failures []
+(5) later landings whose only reading at the 1/6 edge is 4 + delta: 207 of 207

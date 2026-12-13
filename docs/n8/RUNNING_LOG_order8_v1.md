@@ -26145,3 +26145,26 @@ Owner, chat 2026-12-14: *"Least anchor exists"*.
 - Still open from E1089: where the off runner's landing falls for the 180 `p/m` cases with `T > T*`, and for `m ≡ 5 (mod 6)` beyond `m ≤ 29`.
 
 **Consequence:** In the off-slot family at order six, the neighbour `5` of `1, 2, 3, 4, 5, 5 + δ`, `0 < δ ≤ 2/3`, is lonely, and its first lonely instant is the first anchor of the repeating grid `1, 2, 3, 4` at or after the off runner's one-slot instant `1/(6δ)`, within one lap of it [L]. The same holds at every order `n ≥ 2` for readings `δ` with `0 < δ ≤ 1 − 2/n` plus any finite core of naturals with no reading divisible by `n` (`neighbour_lands`).
+
+## E1092 (2026-12-14): the off runner's later landings, exact rule: the next fold of the core [T exact]; two notes checked [T exact]
+
+**Map:** order six, the off-slot family of E1089–E1091, a lower-order study case. Follows E1091.
+
+Owner, chat 2026-12-14, attaching two notes dated 2026-12-13 ("The ghost at six — a pacer, not a fixed safety radius"; "Arbitrary arrangements reduce to GRID boxes — the exact dynamical remainder"): *"Have a look at these and Yes look at later lands"*.
+
+- [T exact] `experiments/n8/lower/order6/offslot/notes_ghost_box_check_v1.py/.out`:
+  - Note 1 (`1, 2, 3, 4, 5, 51/10`): every table row is confirmed. The off phase is `0, 1/10, 1/5` at `t = 0, 1, 2`. At `1/6` and `5/6` the core fills five sites and the off runner (`17/20`, `1/4`) is not lonely. At `5/3` the core is at `{0, 1/3, 2/3}`, the off runner at `1/2` is lonely, and `5/3` is the first lonely instant. It is also lonely at `2`. The off phase is never `0` at `k + 1/6` or `k + 5/6` for `k < 200`; the note's parity argument proves this for all `k`.
+  - Note 2: the box construction (1) holds on 400 random rational speed sets, `n = 4` to `7`, with no failures. Checked: each lift brackets its speed, both corners are strictly increasing and positive, and both corners are globally isolated (all pairs `≥ 1/n`) at `t₀ = 1/(nh)`. In `(1, 2, 3, 7, 8, 9)` no runner is isolated at `1/6`, as stated. The note's own conclusion, that its box continuation statement is essentially the conjecture, agrees with rule 4. Its compactness transfer is conditional on a uniform horizon `T_B`, as the note says.
+- **The later landings.** Subject `5 + δ`, readings `δ` and `k + δ`, `k = 1, …, 4`, `T* = 1/(6δ)`, `τ = t mod 1`; the core `{1, 2, 3, 4}` repeats every unit. At `t = T* + D`, reading `k + δ` reads `kt + 1/6 + η` with `η = δD`. So the subject is lonely iff `frac(kτ + η) ≤ 2/3` for `k = 1, …, 4`, while `δt ≤ 5/6`.
+- [T exact] `offslot_later_landing_v1.py/.out`:
+  - (1) The off runner's anchor set `A = {τ : frac(kτ) ≤ 2/3, k = 1..4}` (the case `η = 0`) is `[0, 1/6] ∪ [1/2, 5/9]` together with the isolated points `1/3` and `2/3`. The intervals sit at and just after the core's folds: `τ = 0`, the full return, where all four sit at `0`; and `τ = 1/2`, where they sit at `1/2, 0, 1/2, 0`. The isolated points are the folded coset `{0, 1/3, 2/3}` of note 1.
+  - (2) 404 cases, `δ = p/m < 1/2` with `m ≤ 40` and `δ = 1/m` with `41 ≤ m ≤ 200`. `T = T*` in 197, which are exactly those with `τ* = frac(T*) ∈ A`; this is E1090's criterion again. Of the rest, the first guess, `T − T* ≤` the cyclic distance `D₀` from `τ*` to the next point of `A`, fails in 40.
+  - Rule 10 for the 40: (i) the next point of `A` is an isolated point, `1/3` or `2/3`. (ii) What forces it: at those points some reading is at equality, for example `frac(2 · 1/3) = 2/3`. For `η > 0`, `frac(2τ + η) > 2/3` near `τ = 1/3`, so the point is lost once the drift starts. (iii) The same mechanism as (4).
+  - (4) The rule: for `τ* ∉ A`, let `c = 1/2` if `τ* < 1/2`, and `c = 1` otherwise. Then `T − T* = 4(c − τ*)/(4 + δ)`. It is exact in all 207 cases with `τ* ∉ A`. The left edge of the next interval of `A` has moved to `c − η/4`, and reading `4 + δ` binds. (5): at all 207 later landings, `4 + δ` is the only reading at the `1/6` edge.
+  - (3) As a special case, for `δ = 1/m`, `m ≡ 5 (mod 6)` (`τ* = 5/6`, `c = 1`): `T − T* = 2m/(3(4m + 1))`, exact for every such `m ≤ 200`.
+- [P] only for the identity in the second bullet. The rule in (4) is [T exact] on the 207 cases with `δ < 1/2`, and is not in Lean. Owed: a proof that no instant of `[T*, T)` is lonely, a case analysis over the components of `A`.
+
+**Consequence:** In this family, within the 404 checked cases (`δ < 1/2`), the off runner lands at one of two places.
+- If its one-slot instant `T*` falls in its own anchor set `A`, it is lonely there [L, E1090].
+- If not, it is lonely as the trajectory reaches the next fold of the core, the half lap `τ = 1/2` or the full return `τ = 1`. It arrives early by the factor `4/(4 + δ)`, through reading `4 + δ` [T exact, 207 cases, `δ < 1/2`].
+- [T exact, the same 404 cases; the local step is [P]] The equality points `1/3` and `2/3`, the folded coset, capture it only when `T*` lands on them exactly; for `η > 0` the drift removes them. The wait after `T*` is less than half a lap in every case checked, and the runner never goes round a further lap. A proof for the whole family is owed.
