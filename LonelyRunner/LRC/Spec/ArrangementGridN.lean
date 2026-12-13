@@ -321,4 +321,48 @@ theorem lapBound_ge {n : ℕ} (hn : 2 ≤ n) {K : ℝ} (H : LapBound n K) : (n :
   obtain ⟨t, ht, hl, i, hik, hK⟩ := H _ hv ⟨0, by omega⟩
   exact le_trans (lon_lap_ge ht.le hl i hik) hK
 
+/-! ## 8. Laps advance by mod-fraction ratios
+
+In units of `d_min` with `R = n t d_min`, a reading `y` blocks at `R` in its lap `m` when
+`|y R − n m| < 1`; it leaves that lap's zone at `(n m + 1)/y`.  A reading blocked at `R` in lap `m`
+whose later exit (in its lap `l`) sets the landing gives a landing below `R · (n l + 1)/(n m − 1)`:
+the advance is a ratio of zone boundaries `n l + 1` and `n m − 1` (`exit_lt_of_blocked`).  One
+move within the same lap advances `R` by less than the factor `(n m + 1)/(n m − 1)`
+(`move_factor`).  At order six the largest landing found (log E1072, E1073) is bounded this way
+from two blocks: `e` blocked at `R = 1` in lap `1` and `c` blocked at `R = 19/e` in lap `2` give a
+landing `25/c < (25 · 19)/(11 · 5) = 95/11` (`six_extreme_bound`). -/
+
+/-- A reading blocked at `R > 0` in lap `m ≥ 1` exits at `(n l + 1)/y < R (n l + 1)/(n m − 1)`
+for any later lap `l`. -/
+theorem exit_lt_of_blocked {n m l : ℕ} {y R : ℝ} (hy : 0 < y) (hR : 0 < R)
+    (hm : (1 : ℝ) < n * m) (hb : |y * R - n * m| < 1) :
+    ((n : ℝ) * l + 1) / y < R * ((n : ℝ) * l + 1) / ((n : ℝ) * m - 1) := by
+  have h1 : (n : ℝ) * m - 1 < y * R := by have := (abs_lt.mp hb).1; linarith
+  have hd : (0 : ℝ) < (n : ℝ) * m - 1 := by linarith
+  have hnl : (0 : ℝ) < (n : ℝ) * l + 1 := by positivity
+  rw [div_lt_div_iff₀ hy hd]
+  have := mul_lt_mul_of_pos_left h1 hnl
+  nlinarith
+
+/-- **Move factor.**  Exiting the zone it blocks in, a reading advances `R` by less than the factor
+`(n m + 1)/(n m − 1)`. -/
+theorem move_factor {n m : ℕ} {y R : ℝ} (hy : 0 < y) (hR : 0 < R)
+    (hm : (1 : ℝ) < n * m) (hb : |y * R - n * m| < 1) :
+    ((n : ℝ) * m + 1) / y < R * ((n : ℝ) * m + 1) / ((n : ℝ) * m - 1) := by
+  have := exit_lt_of_blocked (l := m) hy hR hm hb
+  exact this
+
+/-- **The order-six extreme.**  `e` blocked at `R = 1` in lap `1` and `c` blocked at `R = 19/e`
+in lap `2` give the landing `25/c` below `95/11`. -/
+theorem six_extreme_bound {c e : ℝ} (hc : 0 < c) (he : |e * 1 - 6 * 1| < 1)
+    (hcb : |c * (19 / e) - 6 * 2| < 1) : 25 / c < 95 / 11 := by
+  have he5 : 5 < e := by have := (abs_lt.mp he).1; linarith
+  have he0 : 0 < e := by linarith
+  have h1 : 11 < c * (19 / e) := by have := (abs_lt.mp hcb).1; linarith
+  have h2 : 11 * e < 19 * c := by
+    have e2 : c * (19 / e) = 19 * c / e := by ring
+    rw [e2, lt_div_iff₀ he0] at h1; linarith
+  rw [div_lt_div_iff₀ hc (by norm_num)]
+  nlinarith
+
 end LRC.SpecN.ArrangementGrid
