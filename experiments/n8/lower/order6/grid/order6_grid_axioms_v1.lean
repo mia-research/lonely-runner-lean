@@ -24,3 +24,7 @@ open LRC.SpecN.ArrangementGrid
 #print axioms LRC.SpecN.ArrangementGrid.doubling_lon
 #print axioms LRC.SpecN.ArrangementGrid.existenceAtN_of_lr
 #print axioms LRC.SpecN.ArrangementGrid.existenceAtN_iff_lr
+#print axioms LRC.SpecN.ArrangementGrid.orbit_clear
+#print axioms LRC.SpecN.ArrangementGrid.step_clear
+#print axioms LRC.SpecN.ArrangementGrid.grid_addon_lon
+#print axioms LRC.SpecN.ArrangementGrid.grid_addon_on_grid

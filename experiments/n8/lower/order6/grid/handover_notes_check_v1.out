@@ -1,0 +1,8 @@
+tuple ['1', '97/40', '73/25', '191/50', '1001/200'] landing R = 8600/1001 moves 15
+word: F1 D1 C1 B1 D2 F3 C2 D3 B2 11 F6 B3 D5 C4 F7
+fresh-opening rule: violations 0 over 15 moves
+criterion (4) holds on 12 of 14 adjacent handovers; exceptions: B2->11 (old setter clear at next exit: True); F6->B3 (old setter clear at next exit: True)
+limiting tuple F = 5: landing R = 1 moves 0
+Rule 10, criterion exceptions:
+  B2->11: a_old/a_new = 97/40 (> (n-2)/2 = 2: True); old reading at next exit 679/40, next opening 17, margin 1/40; clear iff B * 7 < 17, i.e. B < 17/7
+  F6->B3: a_old/a_new = 1001/485 (> (n-2)/2 = 2: True); old reading at next exit 19019/485, next opening 41, margin 866/485; clear iff F * 760/97 < 41, i.e. F < 3977/760
