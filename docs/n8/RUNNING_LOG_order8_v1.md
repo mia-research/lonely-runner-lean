@@ -26129,3 +26129,19 @@ Owner, chat 2026-12-14: *"Yes, prove both"* (the two rules of E1089).
 - Still open from E1089: where the landing falls for the 180 `p/m` cases with `T > T*`, and for `m ≡ 5 (mod 6)` beyond `m ≤ 29`.
 
 **Consequence:** For one runner off its GRID slot, in the form `δ` plus `k + δ` (`k` in a finite set of naturals, so the off runner is above every other reading), at every order `n ≥ 2` [L]: no instant before `T* = 1/(nδ)` is lonely, and `T*` is the first lonely instant iff the frac criterion holds. For the order-six bracket `5 + 1/m` [L], this holds iff `m mod 6 ≠ 5`. For the neighbour [L], given a least core-clear instant `t₁ ≥ T*`, that instant is the first lonely instant; the existence of `t₁` in general is not proved (shown for `δ = 1/30`). Still open: the landing for the 180 `p/m` cases with `T > T*`, and for `m ≡ 5 (mod 6)` beyond `m ≤ 29`. Within these hypotheses, "it next has its chance on the next anchor" is a theorem.
+
+## E1091 (2026-12-14): the least anchor exists; the neighbour's landing without a hypothesis on `t₁` [L]
+
+**Map:** order six, the off-slot family of E1089–E1090, a lower-order study case; the lemmas hold at every order `n ≥ 2`. Follows E1090.
+
+Owner, chat 2026-12-14: *"Least anchor exists"*.
+
+- [L] `LonelyRunner/LRC/Spec/SlotExitN.lean`, nested 0448e3ed:
+  - `least_core_clear` (`n ≥ 2`, a finite core `C ⊆ ℕ` with `c mod n ≠ 0` for every `c ∈ C`, any real `T`): there is `t₁` with `T ≤ t₁ < T + 1` such that the core is clear at `t₁` and, at every `s ∈ [T, t₁)`, some core reading is blocked. Proof: the set of core-clear instants in `[T, s₀]` is closed (`circDist_continuous`), bounded below and nonempty, since it contains the GRID instant `s₀ = ⌈T − 1/n⌉ + 1/n` (`core_clear_grid`). Its infimum is in the set and is least.
+  - `neighbour_lands` (`n ≥ 2`, `0 < δ ≤ 1 − 2/n`, `C` as above): there is `t₁ ∈ [T*, T* + 1)`, `T* = 1/(nδ)`, that is the least core-clear instant at or after `T*`. Reading `δ` and every core reading are clear at `t₁`, and at every `s ∈ (0, t₁)` either `δ` or a core reading is blocked. This is `neighbour_anchor` (E1090) with its hypotheses on `t₁` discharged.
+  - `six_neighbour_lands` (`0 < δ ≤ 2/3`): order six, the neighbour `5` in `1, 2, 3, 4, 5, 5 + δ`, readings `δ, 1, 2, 3, 4`: some `t₁ ∈ [1/(6δ), 1/(6δ) + 1)` has `δ` and `1, 2, 3, 4` clear, and at every `s ∈ (0, t₁)` either `δ` or one of `1, 2, 3, 4` is blocked. That `t₁` is the least core-clear instant at or after `1/(6δ)` is `neighbour_lands` at `n = 6`; `six_neighbour_lands` does not restate it.
+  - Axioms (`experiments/n8/lower/order6/offslot/slot_exit_axioms_v2.out`): `least_core_clear`, `neighbour_lands`, `six_neighbour_lands`, `neighbour_anchor`, `slot_exit` and `six_slot_exit`, all `[propext, Classical.choice, Quot.sound]`. No `sorry`, `native_decide` or `admit` in the file. `lake build LonelyRunner.LRC.Spec.SlotExitN`, 8,273 jobs, completed.
+- This discharges E1090's open item, the existence of `t₁` in general. E1089's [T exact] neighbour check (`δ = 1/m`, `m ≤ 60`) is now covered by `six_neighbour_lands` for every `0 < δ ≤ 2/3`.
+- Still open from E1089: where the off runner's landing falls for the 180 `p/m` cases with `T > T*`, and for `m ≡ 5 (mod 6)` beyond `m ≤ 29`.
+
+**Consequence:** In the off-slot family at order six, the neighbour `5` of `1, 2, 3, 4, 5, 5 + δ`, `0 < δ ≤ 2/3`, is lonely, and its first lonely instant is the first anchor of the repeating grid `1, 2, 3, 4` at or after the off runner's one-slot instant `1/(6δ)`, within one lap of it [L]. The same holds at every order `n ≥ 2` for readings `δ` with `0 < δ ≤ 1 − 2/n` plus any finite core of naturals with no reading divisible by `n` (`neighbour_lands`).
