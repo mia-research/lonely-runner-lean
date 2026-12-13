@@ -1,0 +1,10 @@
+one-move theorem: 2400 random instances (n = 4..9), mismatches 0
+two-move theorem: 2400 random instances (n = 4..9), mismatches 0
+  n = 6: A_n first 13/72 (note 13/72), B_n first 13/66 (note 13/66)
+  n = 7: A_n first 15/98 (note 15/98), B_n first 15/91 (note 15/91)
+  n = 8: A_n first 17/128 (note 17/128), B_n first 17/120 (note 17/120)
+  n = 9: A_n first 19/162 (note 19/162), B_n first 19/153 (note 19/153)
+  n = 10: A_n first 21/200 (note 21/200), B_n first 21/190 (note 21/190)
+  n = 11: A_n first 23/242 (note 23/242), B_n first 23/231 (note 23/231)
+  n = 12: A_n first 25/288 (note 25/288), B_n first 25/276 (note 25/276)
+  n = 6 examples: 13/72 13/66

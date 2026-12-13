@@ -26002,3 +26002,36 @@ Owner, chat 2026-12-14:
   - Their reduction to deletion-primitive tuples ([P], checked by hand here; not in Lean): with order `n − 1` (native here) and a deletion core of gcd `g > 1`, `periodic_escape` [L] gives the finite witness, since `gcd(g, q) = 1` makes `q/g` not an integer. The step from order `n − 1` at `1/(n − 1)` to the core clear at `1/n` is not in Lean. It leaves the kernel, which at order six is 34,724 of 41,656 sets on this window and includes the AP and the resistant core. The notes say the kernel is open.
 
 **Consequence:** "Why the cascade stops where it does" is, by `isolated_of_lonely`, the question where the first isolation is; there is no separate termination question. For sets with a periodic deletion core and a reading off phase lock, the place is now [L] up to the first lift (`periodic_escape`), and on the order-six window the landing is that lift or an earlier clear piece of the core's first period. For deletion-primitive sets, 83% of the window, the notes give no place.
+
+## E1086 (2026-12-14): residue vacancies after the first moves, with the cascade's landing [L]; the deletion filter and the mirror [L]; the open high-speed regions of order six sized [T exact on samples]
+
+**Map:** general-order cascade and arrangement layers (`Spec/GlobalIsolationN.lean`, `Spec/PeriodicEscapeN.lean`, E1085). Order six is a lower-order study case. Follows E1085.
+
+Owner, chat 2026-12-14, relaying the colleague note "Beyond the spine — residue vacancies in primitive non-AP cascades" (2026-12-13): *"Here is a small update we should probably formalise along with any other outstanding finding we have yet formalised"*.
+
+- [T exact] `experiments/n8/lower/order6/colleague/residue_vacancy_check_v1.py/.out`. The note's first lonely times hold in every case checked, with 0 mismatches:
+  - one-move theorem: 2,400 random instances, `n = 4` to `9`;
+  - two-move theorem: 2,400 random instances, `n = 4` to `9`;
+  - families `A_n`, `B_n`: `n = 6` to `12`;
+  - order-six examples `(1, 2, 3, 8, 12)` (`13/72`) and `(1, 2, 8, 11, 12)` (`13/66`).
+- [L] `LonelyRunner/LRC/Spec/ResidueVacancyN.lean` (namespace `LRC.SpecN.ResidueVacancy`, nested 66c1034b). Readings are positive integers `A`, threshold `1/n`.
+  - `one_move` (`n ≥ 4`): `1 ∈ A`; the largest reading is `q = n k`, `k ≥ 1`; every other reading has residue in `[1, n − 2]` mod `n`. Then `A` is clear at `E = 1/n + 1/(nq)`, and at every `s ∈ (0, E)` some reading is blocked: `1` below `1/n`, `q` on `[1/n, E)`.
+  - `two_move` (`n ≥ 4`): `q = n k` and `p = q − 1` in `A`; every other reading lies below `p` with residue in `[1, n − 3]`. Then `A` is clear at `E = 1/n + 2/(np)` and blocked on `(0, E)`: `1`, then `q` on `[1/n, 1/n + 1/(nq))`, then `p` up to `E`.
+  - `landing_of_first`, `one_move_landing`, `two_move_landing`: the cascade from `t = 1/n` lands (`GlobalIsolation.Isolated`), and every fixed point it reaches equals `E`.
+  - `one_move_six`, `two_move_six`: the cascade lands at `13/72` and at `13/66` on the note's examples.
+  - Not in Lean: the note's claim that the setters are exactly `q`, then `p` (the moves themselves). The theorems give the first lonely time and the landing, not the setter word.
+  - `mirror`: a reading with `aP ∈ ℤ` is clear at `P − t` iff it is clear at `t` (E1085's second note, §2; earlier [P] in E1050).
+  - `deletion_filter` (`n ≥ 4`): `ExistenceAtN (n − 1)`; at most `n − 1` positive integer readings; one reading `q` and a common divisor `g > 1` of all the others with `g ∤ q`. Then `A` is lonely at some positive instant. The proof is order `n − 1` at `1/(n − 1)`, weakened to `1/n`, then `PeriodicEscape.periodic_escape` with `P = 1/g`. This puts in Lean the step E1085 recorded as not in Lean.
+  - Helpers: `circDist_le_abs_sub`, `clear_of_residue`.
+  - Axioms (`experiments/n8/lower/order6/colleague/residue_vacancy_axioms_v1.out`): all eleven `[propext, Classical.choice, Quot.sound]`. No `sorry`, `native_decide` or `admit` in the file. `lake build LonelyRunner.LRC.Spec.ResidueVacancyN`, 8,272 jobs, completed.
+- [T exact on samples] Order six, the open high-speed regions of `ORDER6_PLAN_v4` §3, `experiments/n8/lower/order6/highspeed/order6_residual_size_v1.py/.out`. Rational inputs, `b` and the ratios log-uniform, `c/b`, `d/c ∈ [1, 2]`, `e/d ∈ [1, 5)`.
+  - Region `8 < b < 100`: 4,000 inputs. The first lonely `R` lies in `[1, 2)` for all of them. A common clear piece of `{1, b, c, d}` of length `2/d` lies in `[1, 5]` for 3,997, and in `[1, 5]` or `[7, 11]` for all 4,000.
+  - Rule 10 for the three inputs with no such piece in `[1, 5]` (`order6_residual_T5_exceptions_v1.out`, same seed and sampler):
+    - (i) Feature: `c − b` is `0.74`, `0.94` and `1.14` (rounded), inside the small-offset range `c − b ∈ [0.70, 1.98]` of the 35 exceptions in `ORDER6_PLAN_v4` §4. The longest `[1, 5]` piece times `d` is `1.73` to `1.89`, below `2`. `d − b` is `1.48`, `1.77` and `11.19`.
+    - (ii) What forces the short `[1, 5]` pieces: not understood, as for the 35 (plan §4 (ii)). Why `[7, 11]` then holds a piece of length `2/d` (2, 4 and 6 pieces): not examined. Unresolved.
+    - (iii) Same neighbourhood as the 35; whether it is the same mechanism is not decided.
+  - Region `100 ≤ b ≤ 1000`, `d − b > 8`: 1,500 inputs. The first lonely `R` lies in `[1, 2)`, and the piece lies in `[1, 5]`, for all of them.
+  - Scope: log-uniform ratios rarely give offsets `c − b`, `d − b` below `3`. The 35 exceptions of `ORDER6_PLAN_v4` §4 lie there, so these samples say nothing about that neighbourhood.
+- Still not in Lean, from the recent entries: the margin lift for general `n` (E1066 [P]); the fresh-opening and one-step retirement arguments and the terminal certificate of the handover notes (E1077 [P]); the gate theorem, re-entry lemma and three-fast bootstrap (`ORDER6_PLAN_v4` §6).
+
+**Consequence:** For two residue families at every order `n ≥ 4`, the cascade's landing is now [L] at an explicit instant, `1/n + 1/(nq)` or `1/n + 2/(np)`. In each, the readings that block before the landing are named, and they are the place. The deletion filter of E1085 is [L] given order `n − 1`. At order six, the samples suggest a lemma for the open high-speed regions: a common clear piece of `{1, b, c, d}` of length `2/d` in `[1, 5]` or `[7, 11]`. Such a piece settles any `e ≥ d` [L]: `OrderSixLift.exists_clear_before_six` puts an `e`-clear instant in any closed interval of length at least `2/e`, and reading `1` is clear on both windows. That the piece exists is [T exact on samples] only. The three inputs needing `[7, 11]` lie in the small-offset neighbourhood, which is not understood (Rule 10 above).

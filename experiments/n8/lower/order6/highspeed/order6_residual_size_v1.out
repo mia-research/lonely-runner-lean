@@ -1,0 +1,7 @@
+region C: 4000 inputs; first lonely R by floor: [(1, 4000)]
+  T5 holds 3997, T11 holds 4000, neither 0
+region D: 1500 inputs; first lonely R by floor: [(1, 1500)]
+  T5 holds 1500, T11 holds 1500, neither 0
+real 40.04
+user 39.60
+sys 0.15
