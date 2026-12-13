@@ -26061,3 +26061,24 @@ Owner, chat 2026-12-14: *"Order six high speed"*.
 - Route recorded in plan v5 §4a [open]: choose `φ` to clear the frozen readings with margin, and let the moving readings escape along the lattice by `nested_escape`. Owed: a lap budget (the returns used must fit in about `2b/3` lattice instants, few for `b < 100`), the three-walk form, and the case of two walks locked at a common return time.
 
 **Consequence:** At high speed, the order-six isolation sits on the `b`-lattice, `R = (6j + φ)/b`, in every sampled input once `φ` ranges over seven values. Of the 172 failures at `φ = 3`, 116 have a ratio near an even integer, the nearly frozen case [OBS], whose exact form is [P]. The other 56, and one failure at `φ ∈ {2, 3, 4}`, are not understood. Two lemmas of the escape argument are [L] at every order `n ≥ 4`. No region of order six is newly proved: the lap budget and the three-walk lemma are owed.
+
+## E1088 (2026-12-14): the escape lemma for walks sharing a return time [L]; `three_escape` as a certificate inside the lap budget on order-six samples [T exact on samples]; what it leaves [not understood]
+
+**Map:** `docs/n8/lower/ORDER6_PLAN_v6.md` §4a (three-walk item now [L]) and §4b (new); v5 kept unchanged. The high-speed branch of order six, a lower-order study case. Follows E1087.
+
+Owner, chat 2026-12-14: *"Three-walk lemma"*.
+
+- [L] `LonelyRunner/LRC/Spec/NestedEscapeN.lean`, nested 80e853d9, every order `n ≥ 4`:
+  - `multi_escape`: walks `x i + j α i` for `i` in a finite set `S`; a common return time `Q` (`|Q α i − z i| ≤ ε i`); a walk `y₀ + j β` with `circDist (Qβ) > 0`; `K = max 1 ⌈2/(n · circDist (Qβ))⌉`; each `x i` clear with margin `1/n + K ε i`. Then some `k ≤ K` has every walk clear at step `kQ`.
+  - `three_escape`: the case `S = Fin 2`.
+  - Axioms (`experiments/n8/lower/order6/highspeed/nested_escape_axioms_v2.out`): `frozen`, `nested_escape`, `multi_escape` and `three_escape`, all `[propext, Classical.choice, Quot.sound]`. No `sorry`, `native_decide` or `admit` in the file. `lake build LonelyRunner.LRC.Spec.NestedEscapeN`, 2,555 jobs, completed.
+- [T exact on samples] `experiments/n8/lower/order6/highspeed/order6_three_escape_cert_v1.py/.out`. Samplers and seed as in E1087, fewer inputs.
+  - Certificate: `φ ∈ {3/2, 2, …, 9/2}`, a start instant `j0`, a return time `Q ≤ 30` and a mover among `c, d, e`, with the other two returning at `Q`. The steps `j0` to `j0 + KQ` must lie in `R ∈ [1, 5]`, and the two returning readings must be clear at `j0` with margin `1/6 + Kε`. `three_escape` then gives an instant in `[1, 5]` clearing `1, b, c, d, e`.
+  - Found in 577 of 600 (`8 < b < 100`), 300 of 300 (`100 ≤ b ≤ 1000`, `d − b > 8`) and 556 of 600 (small offsets). The return time `Q = 1` is the most frequent in all three: 259, 167 and 387.
+- Rule 10 for the 67 inputs without a certificate (`order6_three_escape_rule10_v1.py/.out`):
+  - (i) Region `8 < b < 100`: 21 of 23 have at most 15 lattice instants in `[1, 5]`, with `b` from 8.5 to 27.3. The other 2 (`b ≈ 24.6` with 17 instants, `b ≈ 27.3` with 19; closest pairs about `14.9` and `27.1` apart): no distinguishing feature identified, unresolved. Small offsets: 34 of 44 have two of `c, d, e` within `1/2` of each other. Of the other 10, 5 have at most 15 lattice instants, and 5 have their closest pair `0.50` to `1.02` apart.
+  - (ii) Not understood. Candidates, not derived: the lap budget, for the small lattices; and for a close pair at gap `g`, two walks whose steps differ by `g/b`, so that over the whole lattice their relative phase moves by at most about `2g/3`. `three_escape` has one mover, so it does not cover a moving pair.
+  - (iii) Not decided. Unresolved.
+- Owed (plan v6 §4b): the lap budget; the close-pair case (a two-mover form, the pair as one walk with a widened margin, then one mover); the step from sampled certificates to a covering of each region.
+
+**Consequence:** The escape argument now handles any number of readings that return together, plus one that moves [L], at every order `n ≥ 4`. On order-six samples it certifies an isolating instant in `[1, 5]` in 1,433 of 1,500 inputs, and in all 300 with `100 ≤ b ≤ 1000`, `d − b > 8`. The place it names is a `b`-lattice instant reached after `kQ` steps. The uncertified inputs gather at small lattices and at close pairs among `c, d, e`, and why is not understood. No region of order six is newly proved.
