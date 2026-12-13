@@ -8,3 +8,8 @@
 'LRC.SpecN.ArrangementGrid.gridDisplacement_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LRC.SpecN.ArrangementGrid.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LRC.SpecN.ArrangementGrid.reduction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.ArrangementGrid.lap_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.ArrangementGrid.not_lon_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.ArrangementGrid.lon_lap_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.ArrangementGrid.lapBound_lr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.ArrangementGrid.lapBound_ge' depends on axioms: [propext, Classical.choice, Quot.sound]

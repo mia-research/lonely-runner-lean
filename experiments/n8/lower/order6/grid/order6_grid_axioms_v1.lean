@@ -10,3 +10,8 @@ open LRC.SpecN.ArrangementGrid
 #print axioms gridDisplacement_zero
 #print axioms reduction
 #print axioms reduction_iff
+#print axioms lap_normal_form
+#print axioms not_lon_before
+#print axioms lon_lap_ge
+#print axioms lapBound_lr
+#print axioms lapBound_ge

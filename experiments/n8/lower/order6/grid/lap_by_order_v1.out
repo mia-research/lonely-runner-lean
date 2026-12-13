@@ -1,0 +1,5 @@
+n=3: largest R 1.999999  laps R/n 0.666666  (1 moves)  readings [1.0, 2.0]  | top distinct R [2.0, 1.0]
+n=4: largest R 2.999999  laps R/n 0.750000  (3 moves)  readings [1.0, 2.13541, 3.0]  | top distinct R [3.0, 1.6667, 1.0]
+n=5: largest R 3.374814  laps R/n 0.674963  (3 moves)  readings [1.0, 1.77788, 2.66681, 4.00018]  | top distinct R [3.3748, 3.3747, 3.3746, 3.3745, 3.3743]
+n=6: largest R 8.636056  laps R/n 1.439343  (13 moves)  readings [1.0, 2.3337, 2.89484, 3.82348, 5.0001]  | top distinct R [8.6361, 8.636, 8.6359, 8.5709, 8.5471]
+n=7: largest R 5.316486  laps R/n 0.759498  (12 moves)  readings [1.0, 2.3464, 3.313, 4.41499, 5.45473, 6.00014]  | top distinct R [5.3165, 4.8333, 4.4439, 4.4438, 4.4432]
