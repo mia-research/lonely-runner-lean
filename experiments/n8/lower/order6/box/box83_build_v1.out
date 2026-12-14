@@ -1,0 +1,10 @@
+L0P leaves 2326 modules 10
+L0Q leaves 1456 modules 6
+L1P leaves 1096 modules 5
+L1Q leaves 1651 modules 7
+leaves 771 (cells 723 , near 48 ) modules 7
+40
+Build completed successfully (2591 jobs).
+nice lake build LonelyRunner.LRC.Spec.GridBox83N  30103.87s user 1581.24s system 744% cpu 1:10:58.35 total
+
+[exited with code 0]
