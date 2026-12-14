@@ -163,4 +163,56 @@ theorem wedge8 {γ c : ℝ} (hc : -1 / 3 ≤ c) (hγ : 0 < γ) (hγ3 : γ ≤ 1 
   obtain ⟨t, ht, hp, hk⟩ := wedge (N := 8) (c := c) (by norm_num) (by linarith) hγ (by nlinarith)
   exact ⟨t, ht, hp, fun k h2 h7 => hk k (by exact_mod_cast h2) (by norm_num; exact_mod_cast h7) ⟨k, by simp⟩⟩
 
+/-- A phase step for the two-phase certificate: reading `wo + ro τ` with `τ = num / ri`. -/
+theorem clear_phase {wo ro ri num τ : ℝ} (m : ℤ) (hri : 0 < ri) (ht : τ = num / ri)
+    (h1 : (m + (8 : ℝ)⁻¹) * ri ≤ wo * ri + ro * num) (h2 : wo * ri + ro * num ≤ (m + 1 - (8 : ℝ)⁻¹) * ri) :
+    (8 : ℝ)⁻¹ ≤ circDist (wo + ro * τ) := by
+  have e : wo + ro * τ = (wo * ri + ro * num) / ri := by rw [ht]; field_simp
+  rw [e]
+  refine clear_between (by norm_num) m ?_ ?_
+  · rw [le_div_iff₀ hri]; linarith
+  · rw [div_le_iff₀ hri]; linarith
+
+/-- **The two-phase statement** (order eight): from core phase `w` (five consecutive readings `k + c`,
+`k = k₀, …, k₀ + 4`) and third phase `wy` (reading `y`), some `τ ∈ [0, 2]` clears all six. -/
+def TwoPhase (k₀ : ℕ) (w wy c y : ℝ) : Prop :=
+  ∃ τ : ℝ, 0 ≤ τ ∧ τ ≤ 2 ∧ (∀ k : ℕ, k₀ ≤ k → k ≤ k₀ + 4 → (8 : ℝ)⁻¹ ≤ circDist (w + ((k : ℝ) + c) * τ)) ∧
+    (8 : ℝ)⁻¹ ≤ circDist (wy + y * τ)
+
+theorem cd_int_add (z : ℤ) (x : ℝ) : circDist ((z : ℝ) + x) = circDist x := by
+  unfold circDist; rw [Int.fract_intCast_add]
+
+/-- **Near-collision bridge** (order eight).  A pair member with pair gap `0 < γ ≤ 1/4`, five core readings
+`k + c` (`k = k₀, …, k₀ + 4`) and third reading `y` is lonely, given the two-phase lemma for its `(c, y)`:
+start at `m = ⌈1/(8γ)⌉`; `[m, m + 2]` lies in the pair window `[1/(8γ), 7/(8γ)]`. -/
+theorem near_pair {γ c y : ℝ} (k₀ : ℕ) (hγ : 0 < γ) (hγ4 : γ ≤ 1 / 4)
+    (htp : ∀ w wy : ℝ, 0 ≤ w → w ≤ 1 → 0 ≤ wy → wy ≤ 1 → TwoPhase k₀ w wy c y) :
+    ∃ t : ℝ, 0 < t ∧ (8 : ℝ)⁻¹ ≤ circDist (γ * t) ∧
+      (∀ k : ℕ, k₀ ≤ k → k ≤ k₀ + 4 → (8 : ℝ)⁻¹ ≤ circDist (((k : ℝ) + c) * t)) ∧
+      (8 : ℝ)⁻¹ ≤ circDist (y * t) := by
+  set m : ℤ := ⌈1 / (8 * γ)⌉ with hm
+  have hm1 : 1 / (8 * γ) ≤ m := Int.le_ceil _
+  have hm2 : (m : ℝ) < 1 / (8 * γ) + 1 := Int.ceil_lt_add_one _
+  have hm0 : 0 < (m : ℝ) := lt_of_lt_of_le (by positivity) hm1
+  obtain ⟨τ, hτ0, hτ2, hk, hy⟩ := htp (Int.fract (c * m)) (Int.fract (y * m)) (Int.fract_nonneg _)
+    (Int.fract_lt_one _).le (Int.fract_nonneg _) (Int.fract_lt_one _).le
+  have hcf : c * m = ⌊c * m⌋ + Int.fract (c * m) := (Int.floor_add_fract _).symm
+  have hyf : y * m = ⌊y * m⌋ + Int.fract (y * m) := (Int.floor_add_fract _).symm
+  refine ⟨m + τ, by linarith, ?_, ?_, ?_⟩
+  · have e : γ * (1 / (8 * γ)) = (8 : ℝ)⁻¹ := by field_simp
+    have hγm : (8 : ℝ)⁻¹ ≤ γ * m := by nlinarith
+    have hγm2 : γ * m ≤ (8 : ℝ)⁻¹ + γ := by nlinarith
+    have hγτ : γ * τ ≤ 2 * γ := by nlinarith
+    exact clear_between (by norm_num) 0 (by push_cast; nlinarith [mul_nonneg hγ.le hτ0]) (by push_cast; nlinarith)
+  · intro k hk1 hk2
+    have e : ((k : ℝ) + c) * (m + τ) =
+        (((k : ℤ) * m + ⌊c * m⌋ : ℤ) : ℝ) + (Int.fract (c * m) + ((k : ℝ) + c) * τ) := by
+      push_cast; linear_combination hcf
+    rw [e, cd_int_add]
+    exact hk k hk1 hk2
+  · have e : y * (m + τ) = ((⌊y * m⌋ : ℤ) : ℝ) + (Int.fract (y * m) + y * τ) := by
+      linear_combination hyf
+    rw [e, cd_int_add]
+    exact hy
+
 end LRC.SpecN.GridBox
