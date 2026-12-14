@@ -1,0 +1,6 @@
+G8P grid i/96 nodes 2077 leaves 1026 max depth 20 min |C| at a leaf 33 UNCOVERED 13
+   uncovered rectangle w [1/1024, 1/512] c [-7/4096, -3/2048] |C| = 51
+   uncovered rectangle w [1/1024, 1/512] c [-3/2048, -5/4096] |C| = 50
+   uncovered rectangle w [0, 1/1024] c [-1/1024, -3/4096] |C| = 48
+   uncovered rectangle w [0, 1/1024] c [-3/4096, -1/2048] |C| = 44
+   uncovered rectangle w [0, 1/1024] c [-1/2048, -1/4096] |C| = 44

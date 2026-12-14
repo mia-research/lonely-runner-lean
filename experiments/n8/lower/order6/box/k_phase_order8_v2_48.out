@@ -1,0 +1,36 @@
+G6P grid i/48 nodes 1575 leaves 280 max depth 10 min |C| at a leaf 18 UNCOVERED 508
+   uncovered rectangle w [0, 1/32] c [-1/4, -31/128] |C| = 23
+   uncovered rectangle w [0, 1/32] c [-31/128, -15/64] |C| = 22
+   uncovered rectangle w [0, 1/32] c [-15/64, -29/128] |C| = 23
+   uncovered rectangle w [0, 1/32] c [-29/128, -7/32] |C| = 23
+   uncovered rectangle w [3/32, 1/8] c [-15/64, -29/128] |C| = 25
+G6Q grid i/48 nodes 1775 leaves 216 max depth 10 min |C| at a leaf 16 UNCOVERED 672
+   uncovered rectangle w [0, 1/32] c [0, 1/128] |C| = 24
+   uncovered rectangle w [0, 1/32] c [1/128, 1/64] |C| = 21
+   uncovered rectangle w [1/32, 1/16] c [0, 1/128] |C| = 18
+   uncovered rectangle w [1/32, 1/16] c [1/128, 1/64] |C| = 18
+   uncovered rectangle w [0, 1/32] c [1/64, 3/128] |C| = 20
+G7P grid i/48 nodes 1773 leaves 189 max depth 10 min |C| at a leaf 17 UNCOVERED 698
+   uncovered rectangle w [0, 1/32] c [-1/4, -31/128] |C| = 25
+   uncovered rectangle w [0, 1/32] c [-31/128, -15/64] |C| = 24
+   uncovered rectangle w [0, 1/32] c [-15/64, -29/128] |C| = 22
+   uncovered rectangle w [0, 1/32] c [-29/128, -7/32] |C| = 23
+   uncovered rectangle w [1/16, 3/32] c [-1/4, -31/128] |C| = 26
+G7Q grid i/48 nodes 1815 leaves 197 max depth 10 min |C| at a leaf 18 UNCOVERED 711
+   uncovered rectangle w [0, 1/32] c [1/128, 1/64] |C| = 27
+   uncovered rectangle w [1/32, 1/16] c [0, 1/128] |C| = 22
+   uncovered rectangle w [1/32, 1/16] c [1/128, 1/64] |C| = 24
+   uncovered rectangle w [0, 1/32] c [1/64, 3/128] |C| = 24
+   uncovered rectangle w [0, 1/32] c [3/128, 1/32] |C| = 24
+G8P grid i/48 nodes 1607 leaves 269 max depth 10 min |C| at a leaf 16 UNCOVERED 535
+   uncovered rectangle w [0, 1/32] c [-1/4, -31/128] |C| = 23
+   uncovered rectangle w [0, 1/32] c [-31/128, -15/64] |C| = 22
+   uncovered rectangle w [0, 1/32] c [-15/64, -29/128] |C| = 21
+   uncovered rectangle w [0, 1/32] c [-29/128, -7/32] |C| = 21
+   uncovered rectangle w [1/16, 3/32] c [-1/4, -31/128] |C| = 24
+G8Q grid i/48 nodes 1569 leaves 293 max depth 10 min |C| at a leaf 18 UNCOVERED 492
+   uncovered rectangle w [1/32, 1/16] c [0, 1/128] |C| = 22
+   uncovered rectangle w [1/32, 1/16] c [1/128, 1/64] |C| = 22
+   uncovered rectangle w [1/32, 1/16] c [1/64, 3/128] |C| = 23
+   uncovered rectangle w [1/32, 1/16] c [3/128, 1/32] |C| = 24
+   uncovered rectangle w [1/16, 3/32] c [0, 1/128] |C| = 25

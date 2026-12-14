@@ -1,0 +1,6 @@
+G7P grid i/96 nodes 2585 leaves 1212 max depth 14 min |C| at a leaf 30 UNCOVERED 81
+   uncovered rectangle w [1/16, 9/128] c [-61/256, -121/512] |C| = 56
+   uncovered rectangle w [1/16, 9/128] c [-121/512, -15/64] |C| = 56
+   uncovered rectangle w [1/16, 9/128] c [-15/64, -119/512] |C| = 55
+   uncovered rectangle w [51/128, 13/32] c [-61/256, -121/512] |C| = 55
+   uncovered rectangle w [51/128, 13/32] c [-121/512, -15/64] |C| = 55

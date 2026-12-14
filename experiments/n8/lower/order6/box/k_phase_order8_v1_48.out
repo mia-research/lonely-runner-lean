@@ -1,0 +1,24 @@
+   uncovered rectangle w [1/32, 1/16] c [-31/128, -15/64] |C| = 26
+   uncovered rectangle w [0, 1/32] c [-15/64, -29/128] |C| = 22
+G7Q grid i/48 nodes 2047 leaves 0 max depth 0 min |C| at a leaf 1000000000 UNCOVERED 1024
+   uncovered rectangle w [0, 1/32] c [0, 1/128] |C| = 28
+   uncovered rectangle w [0, 1/32] c [1/128, 1/64] |C| = 27
+   uncovered rectangle w [1/32, 1/16] c [0, 1/128] |C| = 22
+   uncovered rectangle w [1/32, 1/16] c [1/128, 1/64] |C| = 24
+   uncovered rectangle w [0, 1/32] c [1/64, 3/128] |C| = 24
+G8P grid i/48 nodes 2047 leaves 0 max depth 0 min |C| at a leaf 1000000000 UNCOVERED 1024
+   uncovered rectangle w [0, 1/32] c [-1/4, -31/128] |C| = 23
+   uncovered rectangle w [0, 1/32] c [-31/128, -15/64] |C| = 22
+   uncovered rectangle w [1/32, 1/16] c [-1/4, -31/128] |C| = 25
+   uncovered rectangle w [1/32, 1/16] c [-31/128, -15/64] |C| = 24
+   uncovered rectangle w [0, 1/32] c [-15/64, -29/128] |C| = 21
+G8Q grid i/48 nodes 2047 leaves 0 max depth 0 min |C| at a leaf 1000000000 UNCOVERED 1024
+   uncovered rectangle w [0, 1/32] c [0, 1/128] |C| = 26
+   uncovered rectangle w [0, 1/32] c [1/128, 1/64] |C| = 25
+   uncovered rectangle w [1/32, 1/16] c [0, 1/128] |C| = 22
+   uncovered rectangle w [1/32, 1/16] c [1/128, 1/64] |C| = 22
+   uncovered rectangle w [0, 1/32] c [1/64, 3/128] |C| = 23
+python3 k_phase_order8_v1.py 48 2>&1  1387.30s user 3.07s system 99% cpu 23:11.72 total
+tail -20  0.00s user 0.00s system 0% cpu 23:11.72 total
+
+[exited with code 0]

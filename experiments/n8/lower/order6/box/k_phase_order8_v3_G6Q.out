@@ -1,0 +1,7 @@
+G6Q nodes 293 leaves 141 max depth 16 leaves by level [75, 41, 25] UNCOVERED 6 time 253s
+   uncovered w [95/256, 3/8] c [0, 1/1024] |C| 114
+   uncovered w [95/256, 3/8] c [1/1024, 1/512] |C| 114
+   uncovered w [95/256, 3/8] c [1/512, 3/1024] |C| 118
+   uncovered w [159/256, 5/8] c [0, 1/1024] |C| 114
+   uncovered w [159/256, 5/8] c [1/1024, 1/512] |C| 114
+   uncovered w [159/256, 5/8] c [1/512, 3/1024] |C| 118

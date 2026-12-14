@@ -26356,3 +26356,57 @@ Owner, chat 2026-12-14: *"Yes push and also look to see if anything here is wort
 **Consequence:**
 - The two-time lemma removes the third phase from the near-collision certificate at order eight as well as at order six, at 751 affine rectangles against 6,529 multilinear boxes.
 - With `q` extra displaced readings, the same triangle inequality says a reading blocks a set of candidate times whose `y`-phases lie in an open arc of length `2ρ`. A certificate in the core phase alone, with candidate times chosen so that no `q` such arcs cover them all, would give the k-phase lemma that E1097 lists as open. Not tested.
+
+## E1099 (2026-12-14): the two-extra-phase separation lemma, near-pair members of the four-coordinate box
+
+**Map:** the GRID box with four displaced coordinates, order eight, near-collision pair members only. This is the k-phase question left open in E1097–E1098. Follows E1098.
+
+Owner, chat 2026-12-14: *"Test k-phase form"*, then *"Yes, switch"*, approving moving candidate times.
+
+- Setting. Box `V = (1, 2, 3, 4, 5 + d₀, 6 + d₁, 7 + d₂, 8 + d₃)`, `dᵢ ∈ [0, 1]`.
+  - A near-pair member `X` at ghost `s ∈ {6, 7, 8}` has pair gap `0 < γ ≤ 1/4`, four core readings `k + c` (`k = s − 4, …, s − 1`; `c = −a` for the slower member, `b` for the faster) and two extra readings `y₁`, `y₂` with independent phases `wy₁`, `wy₂`.
+  - Six cases, `G6P` to `G8Q`, with the `y`-ranges over-approximated over the case's range of `X` (`k_phase_order8_v1.py`, table `CASES`).
+- [P, by hand] **Two-arc lemma.** Reading `y` blocks time `t` exactly when `yt` lies in an open arc of length `1/4` mod 1.
+  - For a finite set `C` of core-clear times and `y` in an interval `[y₀, y₁]`, every blockable subset of `C` lies in one of finitely many maximal sets `M(s)`, with `s` just right of an arc start.
+  - If no `M₁` for `y₁` together with an `M₂` for `y₂` covers `C`, then for every `y₁`, `y₂`, `wy₁`, `wy₂` some `t ∈ C` is clear of both extra readings.
+  - The two readings enter separately: one family per reading, then a pairwise check. The `y`-intervals are cut into pieces, and the families from all pieces are checked pairwise.
+- [T exact] Attempts with **fixed** grid times (all `w ∈ [0, 1]`):
+  - `v1` used counting (`B₁ + B₂ < |C|`), grid `i/48`. Every printed case (`G7Q`, `G8P`, `G8Q`) has 0 leaves and 1,024 uncovered. Only the last 20 lines of output were kept (`k_phase_order8_v1_48.out`).
+  - [OBS, chat diagnostic, artefact not kept] At six sample points, one reading's count bound reached about 60% of `|C|` for `y` near an integer. The proposed reading is that the clusters of clear times near `t ≈ 0, 1, 2` share one `y`-phase there; it is not tested. This is the stated reason for `v2`.
+  - `v2` used the exact two-arc test.
+    - Grid `i/48`, depth 10: 492–711 uncovered per case (`k_phase_order8_v2_48.out`).
+    - Grid `i/96`, depth 14: 11–384 uncovered per case (`_96_d14_*.out`).
+    - Grid `i/96`, depth 20: for G7P, G7Q, G8P and G8Q the count went 81→80, 36→20, 21→13 and 11→10 (`_96_d20_*.out`). G6P and G6Q were stopped by me after 55 minutes without a result; the files say so.
+    - [OBS, chat diagnostics, artefacts not kept] Points sampled inside uncovered rectangles pass at `i/96` and `i/240`, and some at `i/48`. Proposed cause, not tested: near a band-edge contact no fixed time stays in its band across a rectangle. The runs above went to depth 20 only; whether deeper splitting would finish is not known.
+- [T exact] **Moving candidate times** (`k_phase_order8_v3.py`): `τ = (j + s − w)/(k + c)`, the time at which core reading `k` sits at position `s` of its band `j`. Positions `s ∈ {1/8, 7/8}`, then `{1/8, 3/8, 5/8, 7/8}`, then steps of `1/16`.
+  - [P, algebra] `(k + c)(w + (k' + c)τ) = w(k − k') + (k' + c)(j + s)`, so after scaling by `k + c > 0` every other core reading's band condition is affine in `(w, c)`; `0 ≤ τ ≤ 2` is `0 ≤ j + s − w ≤ 2(k + c)`, affine too. An affine condition holds on a rectangle iff it holds at the 4 corners.
+  - [P] `τ` is decreasing in `w` and, on `τ ≥ 0`, non-increasing in `c`, so on a rectangle its range is `[τmin, τmax]` over the corners. The phase of `y` in a piece `[y₀, y₁]` then lies in `[y₀ τmin, y₁ τmax]`.
+  - All phases `w ∈ [0, 1]`, depth ≤ 16:
+
+    | case | rectangles | uncovered |
+    |---|---|---|
+    | G7P | 60 | 0 |
+    | G7Q | 56 | 0 |
+    | G8P | 34 | 0 |
+    | G8Q | 32 | 0 |
+    | G6P | 151 | 6 |
+    | G6Q | 141 | 6 |
+
+  - The 12 uncovered rectangles sit at `c ∈ [−3/1024, 3/1024]` with `w` next to `3/8` or `5/8` (`k_phase_order8_v3_*.out`).
+- [P, arithmetic] **Gate-reachable phases.** The bridge (`near_pair`'s step) starts at `m = ⌈1/(8γ)⌉` with `w = fract(cm)` and `|c| ≤ γ`. Then `|cm| < |c|(1/(8γ) + 1) ≤ 1/8 + |c|`, so `w ∈ D = {w ≤ 1/8 + |c|} ∪ {w ≥ 7/8 − |c|}`.
+- [T exact] On `D` (`k_phase_order8_v4.py`, option `gate`): G6P covers with 64 rectangles (13 skipped as outside `D`) and G6Q with 58 (13 skipped). Nothing is uncovered (`k_phase_order8_v4_gate_*.out`).
+- **Result** [T exact certificate; not in Lean]. For every near-pair member of the order-eight four-coordinate box, every reachable core phase `w`, every `y₁`, `y₂` in the case ranges and every `wy₁`, `wy₂`, some `τ ∈ [0, 2]` clears the four core readings and both extra readings. With the window step (`γ ≤ 1/4`) the partner reading is clear there too.
+  - Covered: G7P, G7Q, G8P and G8Q on all phases; G6P and G6Q on `D`.
+- **Exception** (rule 10): the 12 rectangles of `v3` at `(w, c) ≈ (3/8, 0)` and `(5/8, 0)`, ghost 6 only.
+  - (i) Feature. At `c = 0`, `w = 3/8` or `5/8`, the exact core-clear set in `[0, 2]` is 9 closed intervals plus 6 isolated points. Examples are `t = 1/4, 3/8, 3/4` at `w = 3/8`, where readings touch band edges simultaneously (`k_phase_exception_v1.out`).
+  - (ii) What forces it: not established. An exact search found no blocking at those two points or at four nearby points (`w = 3/8 ± 1/512`, `5/8 − 1/512`, `c ∈ {0, ±1/1024}`), where the isolated points are gone. The search covered `y₁`, `y₂` on a 21 × 21 grid and `wy₁`, `wy₂` on a 48 × 48 grid, with containment decided exactly (`k_phase_exception_v1.out`, `k_phase_exception_v2.out`). That is a grid search, so the all-phase statement there is neither refuted nor proved.
+  - (iii) Same mechanism as the fixed-grid failures: **not understood**. The point lies outside `D`, so it does not enter the result.
+- Scope.
+  - Only the near-pair members of the four-coordinate box, as the two-extra-phase step.
+  - Not done for the four-coordinate box: the compact part, the other subjects, the step from the moving-time certificate to loneliness written out in full, and Lean.
+  - The six cases' `y`-ranges are over-approximations. The pair with an intervening runner is not a pair; only adjacent displaced pairs are treated.
+
+**Consequence:**
+- [T exact certificate; not in Lean; the step to loneliness not written out] The two-extra-phase form holds for the near-pair members of the order-eight four-coordinate box, with candidate times that move with the core phase (anchored at band positions) on the bridge's reachable phases.
+- The certificate stays affine in `(w, c)`. Each extra reading enters only through an interval of phases and the two-arc family check.
+- Fixed candidate times did not finish within depth 20 [T exact, four cases; two stopped]; the proposed cause is untested. The `(3/8, 0)` residual at ghost 6 is not understood.

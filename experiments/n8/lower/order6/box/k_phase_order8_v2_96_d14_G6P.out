@@ -1,0 +1,6 @@
+G6P grid i/96 nodes 2371 leaves 983 max depth 14 min |C| at a leaf 33 UNCOVERED 203
+   uncovered rectangle w [0, 1/128] c [-3/512, -1/256] |C| = 44
+   uncovered rectangle w [0, 1/128] c [-1/256, -1/512] |C| = 44
+   uncovered rectangle w [0, 1/128] c [-1/512, 0] |C| = 44
+   uncovered rectangle w [1/32, 5/128] c [-1/128, -3/512] |C| = 49
+   uncovered rectangle w [1/32, 5/128] c [-3/512, -1/256] |C| = 50

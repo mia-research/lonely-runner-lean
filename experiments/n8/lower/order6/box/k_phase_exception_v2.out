@@ -1,0 +1,4 @@
+G6Q w = 193/512 c = 0 | clear intervals 11 isolated 0 | exact blockings on grid: 0 []
+G6Q w = 191/512 c = 0 | clear intervals 13 isolated 0 | exact blockings on grid: 0 []
+G6P w = 193/512 c = -1/1024 | clear intervals 11 isolated 0 | exact blockings on grid: 0 []
+G6Q w = 319/512 c = 1/1024 | clear intervals 11 isolated 0 | exact blockings on grid: 0 []
