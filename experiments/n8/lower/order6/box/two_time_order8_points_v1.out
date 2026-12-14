@@ -1,0 +1,8 @@
+L1P w = 43/96 c = 0 | clear intervals: 15 min width 0.0024 max width 0.1071 | y failing: 0 / 401
+L1P w = 53/96 c = 0 | clear intervals: 15 min width 0.0024 max width 0.1071 | y failing: 0 / 401
+L0P w = 23/96 c = 0 | clear intervals: 13 min width 0.0035 max width 0.1250 | y failing: 0 / 401
+L0P w = 11/32 c = 0 | clear intervals: 9 min width 0.0026 max width 0.1250 | y failing: 0 / 401
+L1P w = 43/96 | grid i/48: 15 clear grid times, two-time cover False ; grid i/240: 91 clear grid times, two-time cover True
+L1P w = 53/96 | grid i/48: 15 clear grid times, two-time cover False ; grid i/240: 91 clear grid times, two-time cover True
+L0P w = 23/96 | grid i/48: 17 clear grid times, two-time cover False ; grid i/240: 95 clear grid times, two-time cover True
+L0P w = 11/32 | grid i/48: 17 clear grid times, two-time cover False ; grid i/240: 87 clear grid times, two-time cover True

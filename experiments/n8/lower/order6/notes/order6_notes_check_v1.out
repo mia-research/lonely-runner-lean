@@ -1,0 +1,4 @@
+A. distinct masks per parameter: [15, 15, 14] | triples without a common time: 0
+B1. tail (gamma <= 1/24), 4 x 256 uniform rectangles: uncovered 0
+B2. 16 gate cells x 64 uniform X-pieces = 1024 pieces: uncovered 0
+window: [k, k+5/3] inside [1/(6g), 5/(6g)] for k = ceil(1/(6g)) iff 1/(6g) + 1 + 5/3 <= 5/(6g) iff g <= 1/4: True

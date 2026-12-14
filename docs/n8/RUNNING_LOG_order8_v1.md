@@ -26326,3 +26326,33 @@ Owner, chat 2026-12-14: *"Yes order eight, the three coordinates and we should f
   - The two generators are fixed to this box: order eight, three coordinates, these two pairs.
 
 **Consequence:** E1096 moves from [P, exact certificate] to [L]. The two-phase lemma is in Lean as four case theorems, and `near_pair` is the bridge from a lemma of this shape to loneliness near a collision. Open: a k-phase lemma for more displaced coordinates, and whether `near_pair`'s window step (stated here for five core readings, one third reading, `γ ≤ 1/4`, `τ ≤ 2`) generalises to it.
+
+## E1098 (2026-12-14): three incoming notes checked; the two-time separation lemma at order eight
+
+**Map:** incoming notes (owner relay, 2026-12-14) on the GRID boxes at orders six and eight; the near-collision pair members of E1096–E1097. Follows E1097.
+
+Owner, chat 2026-12-14: *"Yes push and also look to see if anything here is worthwhile"*. The notes are "Project integration audit — what now joins and what remains", "Order-six gaps — full subject-one atlas and a lower-order collision collar" and "Order-six near-pair strip — two core times force a cascade landing".
+
+- Pushed: nested b24a357a to `n8cloud` and `origin`; outer 6294eab5 to `backup` and `origin`.
+- **Integration audit note.**
+  - Its open items for the order-eight three-coordinate box are settled by E1096–E1097:
+    - its assertion (B), clearance within two laps of an integer start, is `twoPhase_*` with `τ ≤ 2`, [L];
+    - its window step (A)⇒(B) is `near_pair`, [L];
+    - the `0.671` question is answered in E1096 (measured from the window opening, not from an integer start).
+  - Its scope point, that eight speeds have six free parameters after shift and scale, agrees with E1096's scope line.
+  - Its alternative target, one bounded sequence of GRID first landings per subject, is not tested here.
+- **Order-six subject-one atlas** (box `(1, 2, 3, 4 + α, 5 + δ, 6 + ε)`, `ρ = 1/6`). [T exact; independent check] Eleven fixed times in `[1/6, 5/6]` clear every reading of the speed-1 subject over the closed cube. The check is `experiments/n8/lower/order6/notes/order6_notes_check_v1.py/.out`, written without the note's verifier: per parameter 15, 15 and 14 attained masks, and no triple without a common time.
+- **Order-six collision collar.** It rests on the lower-order landing bound. That bound is our [L] `OrderFiveActual.Landed` / `cascade_landed` (`OrderFiveRouteCN.lean`, nested 1e65669c): the cascade lands below normalised time `4/5`, i.e. physical `t < 4/(5 d_min)`. The note's Lipschitz step (`(4/5)(1/24) = 1/30`, `1/5 − 1/30 = 1/6`) is arithmetic, checked by hand [P].
+- **Order-six near-pair strip.** [T exact; independent check] Both certificates reproduce with uniform grids in place of the note's bisection: tail `γ ≤ 1/24`, 1,024 rectangles, none uncovered; 16 gate cells × 64 pieces, none uncovered (same `.out`).
+- **Two-time separation lemma** [P, by hand; from the order-six note]. If a reading `y` blocks both `u` and `v`, i.e. `circDist(wy + yu) < ρ` and `circDist(wy + yv) < ρ`, then `circDist(y(v − u)) < 2ρ`. Hence two core-clear times with `circDist(y(v − u)) ≥ 2ρ` leave one of them clear of `y` for every phase `wy`, and the phase `wy` drops out of the certificate.
+- [T exact] **At order eight** (`two_time_order8_v1.py/.out`, `v2`): the statement tested is E1097's four `TwoPhase` cases with `wy` eliminated. For all `w ∈ [0, 1]`, `c` in the case range and `y` in the case's `y` range, there is a pair of grid times `u < v` in `[0, 2]` (the pair may depend on `y`) that both clear the five core readings, with `{y(v − u)} ∈ [1/4, 3/4]`. Checked as: the union over all pairs of robust times of the closed `y`-intervals covers the `y` range.
+  - Time grid `i/48`: uncovered rectangles at depth 12 in all four cases (302, 134, 19, 71). At four points (`c = 0`, `w = 43/96, 53/96` for L1P; `23/96, 33/96` for L0P) the point-level two-time test fails on the `i/48` grid (15 or 17 clear grid times) and passes on the `i/240` grid (87 to 95). The exact core-clear set in `[0, 2]` there is 9 to 15 intervals of widths from about `0.0024` to `0.125`. Why the `i/48` grid fails is not understood: the narrowest interval is also narrower than the `i/240` spacing. On those four points the exact continuous criterion (`y`·(clear set) not inside an open arc of length `1/4`) holds for all 401 sampled `y` (`two_time_order8_points_v1.py/.out`).
+  - Time grid `i/240`: covered in all four cases, 308 + 146 + 117 + 180 = 751 rectangles, none uncovered.
+  - Every constraint in this form is affine: core phases are affine in `(w, c)` for a fixed time, and the separation condition is affine in `y` for a fixed `v − u`. The E1097 form needs products `w·y` and `c·wy` with product hints.
+- Scope.
+  - The order-six results are for the three-coordinate order-six box only. By the notes' own account, the third displaced subject for `1/24 < γ ≤ 1/4` and the region away from the strips are not settled there.
+  - The order-eight result re-proves cases already [L] in E1097 by a different certificate. It is not in Lean.
+
+**Consequence:**
+- The two-time lemma removes the third phase from the near-collision certificate at order eight as well as at order six, at 751 affine rectangles against 6,529 multilinear boxes.
+- With `q` extra displaced readings, the same triangle inequality says a reading blocks a set of candidate times whose `y`-phases lie in an open arc of length `2ρ`. A certificate in the core phase alone, with candidate times chosen so that no `q` such arcs cover them all, would give the k-phase lemma that E1097 lists as open. Not tested.
