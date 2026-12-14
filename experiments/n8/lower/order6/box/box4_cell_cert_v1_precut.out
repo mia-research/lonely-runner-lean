@@ -1,0 +1,26 @@
+# Run of box4_cell_cert_v1.py BEFORE the cut leaf was added (16-way splits, time leaves only); the script was then
+# edited to use box4_cover_v1 (cut leaves) and that rerun was stopped. Subject 7 fails at the AP corner cell.
+subject 0 cells 1786 near 0 splits 119 max depth 6 time 6s
+subject 1 cells 2026 near 0 splits 135 max depth 5 time 8s
+subject 2 cells 3526 near 0 splits 235 max depth 7 time 13s
+subject 3 cells 1 near 0 splits 0 max depth 0 time 0s
+subject 4 cells 13158 near 388 splits 903 max depth 6 time 49s
+subject 5 cells 11801 near 680 splits 832 max depth 6 time 47s
+subject 6 cells 5979 near 412 splits 426 max depth 6 time 25s
+Traceback (most recent call last):
+  File "/Users/trentpalelei/Math Ex/experiments/n8/lower/order6/box/box4_cell_cert_v1.py", line 73, in <module>
+    tr = build(k, [(F(0), F(1))] * D, 0)
+  File "/Users/trentpalelei/Math Ex/experiments/n8/lower/order6/box/box4_cell_cert_v1.py", line 66, in build
+    return ('split', c, mids, [build(k, list(ch), depth + 1) for ch in product(*[((lo, m), (m, hi)) for (lo, hi), m in zip(c, mids)])])
+                               ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/trentpalelei/Math Ex/experiments/n8/lower/order6/box/box4_cell_cert_v1.py", line 66, in build
+    return ('split', c, mids, [build(k, list(ch), depth + 1) for ch in product(*[((lo, m), (m, hi)) for (lo, hi), m in zip(c, mids)])])
+                               ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/trentpalelei/Math Ex/experiments/n8/lower/order6/box/box4_cell_cert_v1.py", line 66, in build
+    return ('split', c, mids, [build(k, list(ch), depth + 1) for ch in product(*[((lo, m), (m, hi)) for (lo, hi), m in zip(c, mids)])])
+                               ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  [Previous line repeated 4 more times]
+  File "/Users/trentpalelei/Math Ex/experiments/n8/lower/order6/box/box4_cell_cert_v1.py", line 64, in build
+    assert depth < MAXD, (k, c)
+           ^^^^^^^^^^^^
+AssertionError: (7, [(Fraction(0, 1), Fraction(1, 128)), (Fraction(0, 1), Fraction(1, 128)), (Fraction(0, 1), Fraction(1, 128)), (Fraction(0, 1), Fraction(1, 128))])

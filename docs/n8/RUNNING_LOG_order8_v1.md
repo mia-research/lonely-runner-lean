@@ -26410,3 +26410,98 @@ Owner, chat 2026-12-14: *"Test k-phase form"*, then *"Yes, switch"*, approving m
 - [T exact certificate; not in Lean; the step to loneliness not written out] The two-extra-phase form holds for the near-pair members of the order-eight four-coordinate box, with candidate times that move with the core phase (anchored at band positions) on the bridge's reachable phases.
 - The certificate stays affine in `(w, c)`. Each extra reading enters only through an interval of phases and the two-arc family check.
 - Fixed candidate times did not finish within depth 20 [T exact, four cases; two stopped]; the proposed cause is untested. The `(3/8, 0)` residual at ghost 6 is not understood.
+## E1100 (2026-12-14): the k-phase lemma in Lean
+
+**Map:** the GRID box with four displaced coordinates, order eight, near-collision pair members (the two-extra-phase step of E1099), now in Lean. Follows E1099.
+
+Owner, chat 2026-12-14: *"Lean this lemma then the rest of the box"*.
+
+- A certificate in a Lean-checkable form (`k_phase_order8_v5.py`, gate domain `D` of E1099).
+  - Per `(w, c)` rectangle there is ONE anchor core reading `k` and candidate times `τ_a = (n_a − w)/(k + c)`, `n_a = j_a + s_a`, each clearing the other three core readings on the whole rectangle (affine after scaling, as in E1099).
+  - [P, algebra] With `z = y/(k + c)`: `y(τ_a − τ_b) = z(n_a − n_b)`. The starting phases `w` and `wy` cancel from differences.
+  - [P, by hand] **Separation.** If reading `y` blocks both `a` and `b` (phase within `1/8` of an integer at both), then `circDist(z(n_b − n_a)) < 1/4`. So if `z(n_b − n_a) ∈ [m + 1/4, m + 3/4]` for all `z` in a piece, `y` blocks at most one of `a`, `b` there.
+  - [T exact] Covers (`k_phase_order8_v5_*.out`):
+
+    | case | leaves | skipped (outside `D`) | max candidates per leaf | uncovered |
+    |---|---|---|---|---|
+    | G6P | 23 | 11 | 12 | 0 |
+    | G6Q | 31 | 15 | 10 | 0 |
+    | G7P | 21 | 6 | 9 | 0 |
+    | G7Q | 22 | 2 | 8 | 0 |
+    | G8P | 15 | 2 | 10 | 0 |
+    | G8Q | 14 | 1 | 9 | 0 |
+
+- [T exact] **2-SAT refutations** (`k_phase_twosat_v1.py`, `.out`, `.json`).
+  - Per leaf and per block of `z`-pieces for `y₁` and `y₂`, take `x_a` = "`y₁` blocks `a`". Coverage says that if `a` is no witness then `y₁` or `y₂` blocks `a`.
+  - A pair separated for `y₁` gives `x_a → ¬x_b`. A pair separated for `y₂` gives `¬x_a → x_b`.
+  - The certificate is two implication paths, `x_a ⇝ ¬x_a` and `¬x_a ⇝ x_a`.
+  - Totals: 1,005 blocks, 7,086 edges over the 126 leaves.
+- An attempt that tracked the phase `u = wy − zw` and `z` separately (`k_phase_lean_cert_v1.py`) fails its own assertion: separate intervals lose the correlation between `u` and `z`. It is kept as a record.
+- [OBS] `k_phase_core_shapes_v1.py`: three-candidate cores close a minority of piece pairs (G6P 889 of 4,917). This is why general 2-SAT paths are used (`k_phase_core_shapes_v1.out`).
+- **Lean** (nested repo `LonelyRunner/LRC/Spec/`, commit `1b01597f`):
+  - `KPhaseN.lean`: `CoreGood`, `KPhase`, `Blk`, `kphase_witness`, `not_both` (the separation step), `near_pair4`.
+    - `near_pair4` is the bridge from E1097 with two extra readings. The gate hypothesis is used only on `w ≤ 1/8 + |c| ∨ 7/8 − |c| ≤ w`.
+  - `KPhase{G6P,…,G8Q}_*.lean` (34 leaf modules) and `KPhase{case}N.lean` hold the generated proofs (`k_phase_lean_gen_v1.py`).
+    - Each candidate's `CoreGood` is one lemma (`clear_phase` per core reading). Each 2-SAT block is one lemma (chains of `not_both`).
+    - The `(w, c)` tree closes skipped nodes by the gate hypothesis.
+  - `kPhase_G6P` … `kPhase_G8Q`: for `0 ≤ w ≤ 1` with the gate hypothesis, `c` in the case range and `y₁`, `y₂` in the case ranges, `KPhase k₀ w c y₁ y₂`.
+  - [L] `#print axioms` for `not_both`, `near_pair4` and the six cases is `[propext, Classical.choice, Quot.sound]` (`kphase_axioms_v1.out`). No `sorry`, `admit`, `native_decide` or `unsafe` in `KPhase*.lean` (the one grep match is the docstring sentence saying so). Build: 2,594 jobs, 4 min.
+- Lean caught a certificate-recording error. In the first `k_phase_twosat_v1.py`, the upper end of a `y₂` block was written as `(index + 1)·width` with the position index in place of the piece index. The certificate search itself was right; the recorded interval was wrong. `linarith` failed on the bound. Fixed, all six cases regenerated, and the block intervals checked to tile each `z₁`-run without gaps.
+- Scope: the near-pair members only, on the case ranges. The cases' `y`-ranges are E1099's over-approximations. The `(3/8, 0)` residual of E1099 lies outside `D` and is not used.
+
+**Consequence:**
+- [L, the six cases and `near_pair4`] The two-extra-phase step for the near-pair members of the order-eight four-coordinate box is in Lean: on a pair with gap `0 < γ ≤ 1/4`, `|c| ≤ γ`, the member has a positive time with the partner reading, the four core readings and both extra readings clear, given the case ranges.
+- What it leaves: the compact part and the other subjects of the four-coordinate box (E1101).
+## E1101 (2026-12-14): the order-eight four-coordinate box in Lean, every subject
+
+**Map:** the GRID box with four displaced coordinates, order eight, all subjects. Completes the box begun in E1099–E1100. Follows E1100.
+
+Owner, chat 2026-12-14: *"Lean this lemma then the rest of the box"*.
+
+- Setting. `V = (1, 2, 3, 4, 5 + d₀, 6 + d₁, 7 + d₂, 8 + d₃)`, `0 ≤ dᵢ ≤ 1`, with `0 < 1 + d₁ − d₀`, `0 < 1 + d₂ − d₁`, `0 < 1 + d₃ − d₂`.
+  - [P, arithmetic] These three are the only pairs that can coincide in the box. Every other pair differs by at least `1`. So the hypotheses are injectivity.
+- A cover by boxes in `d`, one tree per subject. A leaf closes its box in one of three ways:
+  - `time`: one time `t = (j + s)/rᵢ` with `rᵢ` a reading (affine in `d`), every other reading clear on the whole box.
+  - `near`: the subject is in an adjacent displaced pair whose gap is `≤ 1/4` on the whole box; closed by `near_pair4` and the matching `kPhase` case (E1100).
+  - `cut`: the box is cut by one affine plane, with a `time` or `near` payload on each side.
+  - [P] A `time` condition after scaling by `rᵢ > 0` is affine in `d`. Its minimum over a box is `f(centre) − Σ |gᵢ| hᵢ`, which is how the cover checks it. On a cut side it is checked at every vertex of the polytope (box vertices on that side plus the plane's crossings of box edges).
+- [T exact] First cover, `box4_cover_v1` lineage (`box4_cell_cert_v1_precut.out`): `time` and `near` leaves only, 16-way splits.
+  - Subjects 0 to 6 needed 38,277 time leaves (1 for subject 3, 1,786 to 13,158 for each of the others) and 1,480 near leaves (subjects 4, 5, 6). The script counts the two types separately (`cnt[nd[0]]`).
+  - Subject 7 failed at the corner box `[0, 1/128]⁴`.
+  - A rerun with cut leaves added (`box4_cover_v1.py`) was stopped by me before finishing. At box83's rate of about 39 CPU-seconds per leaf (`box83_build_v1.out`), about 39,800 leaves would need more than two days of wall time.
+- **Exception** (rule 10): the AP corner for subject 7 (speed `8 + d₃`).
+  - (i) Feature. At `d = 0` the readings are `7, 6, …, 1`. The lonely times in `(0, 1)` are `u/8` with `u` odd. At each of them exactly two readings sit on band edges (`box4_corner_v1.out`).
+  - (ii) What forces it. A time anchored at one tight reading keeps the other in band only on one side of a plane through the corner [T exact, `box4_corner_v1.py`]:
+    - `u = 1` and `u = 7` need `7d₂ ≤ 6d₃` and `7d₂ ≥ 6d₃`;
+    - `u = 3` and `u = 5` need `5d₀ ≤ 2d₃` and `5d₀ ≥ 2d₃`.
+    - Each pair covers the corner, but no box with a corner at `0` lies on one side of either plane.
+  - (iii) Mechanism. This is the tightness of the AP, where every lonely time has two readings exactly on band edges. [P, from the `u = 3` condition] In box83 `d₀ = 0`, so `5d₀ ≤ 2d₃` holds everywhere and one anchored time serves the corner. The box83 cover had only time and near leaves and closed subject 7 with 89 boxes (`box3_cell_cert_v1.out`, E1097). The cut leaf at the corner in v2 uses the `(1/8, 7/8)` pair along `7d₂ = 6d₃` (`box4_corner_v1.out`).
+- [OBS, floating point, design estimate only] `box4_radius_estimate_v1.py`: best anchored-time radius at 3,000 random points, outside the near region. Placing one cube per point at its best time would need about 88 (subject 0), 1,126 (4), 524 (5) and 173 (7) cubes (`box4_radius_estimate_v1.out`). This was the reason for v2; it proves nothing.
+- [T exact] **Cover v2** (`box4_cover_v2.py`, `box4_cell_cert_v2.py`, `box4_cell_cert_v2.out`).
+  - Candidate times are ranked (float) by the box they cover and checked exactly.
+  - Splits are binary on the longest side.
+  - Cuts are along a pair's gap plane (`near` on the small side) or along the one failing plane of a time.
+
+    | subject | near | time | cut | leaves | max depth |
+    |---|---|---|---|---|---|
+    | 0 | 0 | 10 | 21 | 31 | 8 |
+    | 1 | 0 | 1 | 0 | 1 | 0 |
+    | 2 | 0 | 1 | 0 | 1 | 0 |
+    | 3 | 0 | 1 | 0 | 1 | 0 |
+    | 4 | 4 | 67 | 138 | 209 | 15 |
+    | 5 | 8 | 89 | 205 | 302 | 12 |
+    | 6 | 3 | 40 | 106 | 149 | 12 |
+    | 7 | 1 | 15 | 37 | 53 | 11 |
+
+  - 747 leaves in all: 224 time, 507 cut, 16 near. A `near` payload inside a cut is counted under cut.
+- **Lean** (nested repo, commit `42b27986`): `GridBox84_0` … `GridBox84_12` (leaf lemmas) and `GridBox84N.lean` (binary trees, `subject0` … `subject7`, `box84`), generated by `box4_lean_gen_v1.py`.
+  - `box84 (d₀ d₁ d₂ d₃) (0 ≤ dᵢ ≤ 1) (0 < 1 + d₁ − d₀) (0 < 1 + d₂ − d₁) (0 < 1 + d₃ − d₂) : ∀ k : Fin 8, LonelyForSubject (bs84 d₀ d₁ d₂ d₃) k`, with `bs84 = ![1, 2, 3, 4, 5 + d₀, 6 + d₁, 7 + d₂, 8 + d₃]`.
+  - [L] `#print axioms box84` is `[propext, Classical.choice, Quot.sound]` (`box84_axioms_v1.out`, which also prints the statement and `bs84`). No `sorry`, `admit`, `native_decide` or `unsafe` in `GridBox84*.lean` (the one grep match is the docstring sentence).
+  - Build: 2,608 jobs, 13 min 25 s wall, 6,614 CPU-seconds (`box84_build_v1.out`). That is about 9 CPU-seconds per leaf; box83 took about 39.
+  - Regenerating all 40 `KPhase*` files and all 14 `GridBox84*` files from the saved certificate data gives files byte-identical to the committed ones (checked by `cmp`; artefact not kept).
+- Scope. The box fixes the four slower runners at `1, 2, 3, 4` and moves each faster runner within `[q, q + 1]`. It is a four-parameter family of arrangements, not all of order eight. The near-pair step uses E1099's over-approximated `y`-ranges, which the Lean proof checks at each use.
+
+**Consequence:**
+- [L, `box84`] Every runner of `(1, 2, 3, 4, 5 + d₀, 6 + d₁, 7 + d₂, 8 + d₃)` is lonely at some positive time, for all `dᵢ ∈ [0, 1]` with the speeds distinct. This includes the AP corner and every near-collision of adjacent displaced runners.
+- With box8 (E1095) and box83 (E1097), the GRID boxes with two, three and four displaced coordinates at order eight are in Lean.
+- Not done: boxes with displaced slower runners, and boxes with displacements beyond one unit.

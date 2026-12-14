@@ -1,0 +1,8 @@
+'LRC.SpecN.GridBox.not_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.GridBox.near_pair4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.GridBox.kPhase_G6P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.GridBox.kPhase_G6Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.GridBox.kPhase_G7P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.GridBox.kPhase_G7Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.GridBox.kPhase_G8P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.SpecN.GridBox.kPhase_G8Q' depends on axioms: [propext, Classical.choice, Quot.sound]

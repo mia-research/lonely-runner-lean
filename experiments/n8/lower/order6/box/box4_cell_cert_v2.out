@@ -1,0 +1,8 @@
+subject 0 near 0 time 10 cut 21 leaves 31 binary splits 30 max depth 8 time 15s
+subject 1 near 0 time 1 cut 0 leaves 1 binary splits 0 max depth 0 time 0s
+subject 2 near 0 time 1 cut 0 leaves 1 binary splits 0 max depth 0 time 0s
+subject 3 near 0 time 1 cut 0 leaves 1 binary splits 0 max depth 0 time 0s
+subject 4 near 4 time 67 cut 138 leaves 209 binary splits 208 max depth 15 time 45s
+subject 5 near 8 time 89 cut 205 leaves 302 binary splits 301 max depth 12 time 53s
+subject 6 near 3 time 40 cut 106 leaves 149 binary splits 148 max depth 12 time 33s
+subject 7 near 1 time 15 cut 37 leaves 53 binary splits 52 max depth 11 time 14s

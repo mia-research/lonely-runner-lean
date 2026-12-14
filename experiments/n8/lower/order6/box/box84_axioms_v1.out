@@ -1,0 +1,16 @@
+'LRC.SpecN.GridBox84.box84' depends on axioms: [propext, Classical.choice, Quot.sound]
+LRC.SpecN.GridBox84.box84 : ∀ (d₀ d₁ d₂ d₃ : ℝ),
+  0 ≤ d₀ →
+    d₀ ≤ 1 →
+      0 ≤ d₁ →
+        d₁ ≤ 1 →
+          0 ≤ d₂ →
+            d₂ ≤ 1 →
+              0 ≤ d₃ →
+                d₃ ≤ 1 →
+                  0 < 1 + d₁ - d₀ →
+                    0 < 1 + d₂ - d₁ →
+                      0 < 1 + d₃ - d₂ →
+                        ∀ (k : Fin 8), LRC.SpecN.LonelyForSubject (LRC.SpecN.GridBox84.bs84 d₀ d₁ d₂ d₃) k
+def LRC.SpecN.GridBox84.bs84 : ℝ → ℝ → ℝ → ℝ → Fin 8 → ℝ :=
+fun d₀ d₁ d₂ d₃ => ![1, 2, 3, 4, 5 + d₀, 6 + d₁, 7 + d₂, 8 + d₃]
